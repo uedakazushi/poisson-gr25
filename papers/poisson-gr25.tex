@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.1
+% 2026-12-06 / v0.2
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -42,9 +42,9 @@
 \DeclareMathOperator{\Ext}{Ext}
 \DeclareMathOperator{\im}{im}
 \DeclareMathOperator{\Stab}{Stab}
-\title{$\Gr(2,5)$のPoisson構造：\\最大トーラス不変部分の分類と四つの既約成分}
+\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\最大トーラス不変部分の分類と既約成分の下界}
 \author{}
-\date{2026年12月6日\quad v0.1}
+\date{2026年12月6日\quad v0.2}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -52,14 +52,16 @@
 固定した最大トーラスに不変なPoissonスキームを、
 共通の6次元線形空間に沿って交わる12個の7次元線形空間の被約和として決定する。
 このスキームはCohen--Macaulayである。
-また、全Poissonスキームの中に、次元27、26、25、25、
-一般の階数がそれぞれ6、2、6、4である四つの相異なる既約成分を特定する。
+また、全Poissonスキームの中に、27次元の1成分、26次元の1成分、
+25次元の4成分、24次元の12成分、合計18個の相異なる既約成分を特定する。
 26次元成分はPlücker線形系による有理写像から構成され、
 $\Gr(5,10)$ のアフィン錐に同型である。
 成分性には、具体的な整数係数のJacobi線形化行列の非零小行列式を用い、
 再現可能な有限体上の証明書を与える。
-二つの25次元成分は、標準構造に一つの根ベクトルの外積を加えた線形族から得られる。
-これら四成分が全Poissonスキームを尽くすという主張は行わない。
+残る17成分は標準構造とBelavin--Drinfeld型の根の対応から得られ、
+一般階数4または6を持つ。さらに、これら18成分のいずれにも属さない
+Cremmer--Gervais型の点を与え、全成分数が少なくとも19であることを示す。
+全成分の網羅性と追加成分の幾何学的同定は未解決として残る。
 \end{abstract}
 \tableofcontents
 
@@ -104,7 +106,19 @@ $\Pois(X)^T$は12個の7次元線形空間の被約和であり、
 である。
 \end{theorem}
 
-\begin{theorem}[全Poissonスキームの四成分]\label{thm:components-intro}
+\begin{theorem}[成分数の下界]\label{thm:main-count}
+$\Pois(\Gr(2,5))$は少なくとも19個の既約成分を持つ。
+うち18個は、表\ref{tab:bd}の17個の$r$型成分と、
+26次元の$\operatorname{Cone}(\Gr(5,10))$に同型な成分として明示できる。
+追加成分の一つを通る明示点では、一般階数6、安定化Lie環の次元1、
+全Poissonスキームの接空間次元26となる。
+その追加成分の次元について本稿が証明する範囲は24以上26以下である。
+\end{theorem}
+
+定理\ref{thm:main-count}は第\ref{sec:bd}節で証明する。
+まず、その構成の基本となる四つの例を述べる。
+
+\begin{theorem}[基本となる四成分]\label{thm:components-intro}
 次の四つは$\Pois(X)$の相異なる既約成分である。
 \begin{enumerate}
 \item
@@ -130,10 +144,10 @@ $G$飽和の閉包$\Cdis$は25次元で、一般の階数は4である。
 四成分はすべて、全Poissonスキームの滑らかな点を含む。
 \end{theorem}
 
-この四成分の存在は、全体の成分数が4であるという意味ではない。
+下界19は、全体の成分総数を決定するものではない。
 また定理\ref{thm:torus-intro}の12という数は、固定した$T$の不変部分における成分数である。
 $S_5$はこれらを推移的に置換し、その$G$飽和の閉包は一つの成分$\Cstd$となる。
-完全分類のためには、これらに含まれない構造の有無と成分、
+完全分類のためには、明示した18成分の外にある成分の幾何学的同定、
 階数4の層、非トーラス不変な構造、境界と同型の問題が残る。
 
 \subsection{先行研究との関係}
@@ -304,6 +318,7 @@ a^2-f^2,\quad b^2-f^2,\quad c^2-f^2,\quad d^2-f^2,\quad e^2-f^2,\\
 ab-ad+bd-f^2,\qquad ac-ae+ce-f^2,\\
 bc-bf+cf-f^2,\qquad de-df+ef-f^2.
 \end{gathered}
+\end{equation}
 このとき
 \[
 \Pois(X)^T\simeq\A^6\times\Spec(R/I)
@@ -767,6 +782,240 @@ $T_{\bullet}=(\ker\chi_{\bullet})^\circ$は3次元であり、各族を点ごと
 ここで用いた族は低次元の線形空間であるが、成分性の検証では全252次元の候補空間を使った。
 特定の$r$-matrixのパラメータ内でのみ変形を調べた結果ではない。
 
+\section{系統的な構成と成分数の下界19}\label{sec:bd}
+
+前節の二つの単矢印型を、$A_4$の部分的な根の対応により拡張する。
+本節の成分性は、通常の$r$-matrixの分類をGrassmannianへそのまま移した主張ではない。
+全252方向のJacobi方程式と、Grassmannian上の安定化群を用いる。
+
+\subsection{族の統一的な定義}
+
+単純根を$\alpha_i=\varepsilon_i-\varepsilon_{i+1}$（$1\le i\le4$）とする。
+$\tau:D\to\{1,2,3,4\}$は単射で、隣接関係を保ち、反復によるcycleを持たないものとする。
+すなわち、$i,j\in D$について
+$|i-j|=1\iff|\tau(i)-\tau(j)|=1$であり、
+各$i\in D$の反復は有限回で$D$を出る。
+これは$A_4$のadmissible Belavin--Drinfeld datumである
+\cite[Definition 2.1, Theorem 2.2]{LV26}。
+原典の書誌と現代表記の関係については\cite{BD84}を参照するが、
+本稿の実際の式・検証は以下の規約による。
+
+正根$\alpha_i+\cdots+\alpha_{j-1}$に$e_\alpha=E_{ij}$、$e_{-\alpha}=E_{ji}$を対応させる。
+$\tau$はChevalley生成元$e_{\alpha_i}\mapsto e_{\alpha_{\tau(i)}}$から
+該当する正根部分Lie環へ延長する。
+区間の順序を反転する場合の符号もこの延長で定める。
+\[
+R_\tau=\Pstd-
+2\sum_{\alpha>0}\ \sum_{\substack{m\ge1\\\tau^m\alpha\ \text{defined}}}
+\rho(e_{-\alpha})\wedge\rho(\tau^m e_\alpha)
+\]
+とおく。
+$s\in\wedge^2\h$には、$\iota_\chi(A\wedge B)=\chi(A)B-\chi(B)A$という規約で
+\begin{equation}\label{eq:bd-cartan}
+\iota_{\alpha_{\tau(i)}-\alpha_i}s=h_{\alpha_i}+h_{\alpha_{\tau(i)}}
+\qquad(i\in D),\qquad h_{\alpha_i}=E_{ii}-E_{i+1,i+1}
+\end{equation}
+を課す。
+その解の一つを$s_0$、同次解空間を$K_\tau$とし、
+\begin{equation}\label{eq:bd-family}
+L_\tau=\C(R_\tau+\rho(s_0))+\rho(K_\tau),\qquad
+\mathcal C_\tau=\overline{G\cdot L_\tau}
+\end{equation}
+と定める。$s_0$の選択は$L_\tau$を変えない。
+$d=|D|$、$h=4-d$とし、
+\[
+H_\tau=\left(\bigcap_{i\in D}\ker(\alpha_{\tau(i)}-\alpha_i)\right)^\circ
+\subset T
+\]
+とおく。矢印$i\mapsto\tau(i)$の有向グラフは、単射性とcycleを持たない条件により
+鎖の非交和である。単純根の基底に関する各鎖の辺の差は線形独立なので、
+$d$個の指標$\alpha_{\tau(i)}-\alpha_i$は独立であり、$\dim H_\tau=h$である。
+同次条件は$s\in\wedge^2\operatorname{Lie}(H_\tau)$と同値なので、
+$\dim K_\tau=\binom h2$を得る。
+アフィン条件の解$s_0$は有限個の有理線形方程式から得られ、証明書に収録する。
+
+このCartan条件は対称部分を固定した定数CYBEの標準式から得られるが、
+本稿では、全ての該当する$L_\tau$の基底の自己・相互Jacobi括弧が零であることを
+整数多項式の恒等式として直接検証する。
+従って$\lambda=0$という境界を含め、$L_\tau$のすべての元がPoissonである。
+ここで対称部分の非退化性と、Grassmannian上の二重ベクトル場の階数は別の条件である。
+
+\begin{theorem}\label{thm:17}
+表\ref{tab:bd}の17個の$\mathcal C_\tau$は、互いに相異なる
+全Poissonスキームの既約成分である。
+次元は$d=0,1,2$に対してそれぞれ27、25、24であり、
+一般階数は表の通りである。
+一般の安定化群の連結成分は$h=4-d$次元トーラスに共役である。
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{17個の$r$型成分。小行列式の数値は$65521$を法とする剰余。
+Jacobi小行列の次数は$252-\dim\mathcal C_\tau$、族小行列の次数は$\dim\mathcal C_\tau$。}
+\label{tab:bd}
+\begin{tabular}{lrrrr}
+\toprule
+$\tau$&成分次元&一般階数&Jacobi小行列式&族小行列式\\ \midrule
+$\varnothing$&27&6&22014&17947\\
+$1\mapsto2$&25&6&32596&39385\\
+$1\mapsto3$&25&4&20481&34713\\
+$1\mapsto4$&25&6&33355&58420\\
+$2\mapsto1$&25&6&17906&9363\\ \midrule
+$1\mapsto2,\ 2\mapsto3$&24&6&52052&30318\\
+$1\mapsto3,\ 2\mapsto4$&24&4&6027&48865\\
+$1\mapsto4,\ 2\mapsto3$&24&4&64825&16629\\
+$1\mapsto2,\ 3\mapsto4$&24&6&740&33440\\
+$1\mapsto4,\ 3\mapsto1$&24&6&25386&63078\\
+$1\mapsto4,\ 3\mapsto2$&24&6&56904&15817\\
+$1\mapsto3,\ 4\mapsto1$&24&4&65296&15570\\
+$2\mapsto1,\ 3\mapsto2$&24&6&19916&55516\\
+$2\mapsto1,\ 4\mapsto3$&24&6&56243&44883\\
+$2\mapsto3,\ 4\mapsto1$&24&4&37020&54580\\
+$3\mapsto1,\ 4\mapsto2$&24&6&36535&51930\\
+$3\mapsto2,\ 4\mapsto1$&24&4&28938&15817\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[成分性と階数]
+$h$次元トーラス$H_\tau$は$L_\tau$を点ごとに固定する。
+従って
+\begin{equation}\label{eq:bd-dim}
+\dim\mathcal C_\tau\leq24+\left(1+\binom h2\right)-h.
+\end{equation}
+右辺は$d=0,1,2$に対して27、25、24である。
+表の非零小行列式は、この次元に等しい族・軌道の微分の階数下界と、
+Jacobiの微分の階数下界を与える。
+命題\ref{prop:std-component}の議論を各々に適用し、
+成分性と全Poissonスキームの一般点での滑らかさを得る。
+
+証明書は、$K_\tau$の有理基底と分母を払った$L_\tau$の整数基底を保存する。
+基底係数を順に$(1,7,11,17,23,29,31)$から必要な個数だけ取った点で検証する。
+軌道微分の$(24-h)$次小行列式も非零であるため、
+一般安定化群の連結成分はちょうど$H_\tau$である。
+一般階数6の主張は一つのチャート点での非零6次Pfaffianによる。
+階数4の主張では、族の6次Pfaffianの全三次係数が零であることを偏極により検証し、
+一つの点で非零4次Pfaffianを確認する。
+指定点で6次Pfaffianが零という事実だけから一般階数4を結論してはいない。
+\end{proof}
+
+\subsection{17成分を区別する理由}\label{subsec:bd-distinct}
+
+\begin{lemma}\label{lem:regular-torus}
+表\ref{tab:bd}の全ての$H_\tau$について、$V$上の5個のウェイトは相異なる。
+従って$Z_G(H_\tau)=T$である。
+\end{lemma}
+
+\begin{proof}
+$H_\tau$のLie環は
+\[
+\sum_{i=1}^5u_i=0,\qquad
+u_{\tau(i)}-u_{\tau(i)+1}=u_i-u_{i+1}\quad(i\in D)
+\]
+という整数係数の線形方程式で与えられる。
+表の各場合に解空間上の座標関数$u_1,\ldots,u_5$が相異なることを確認する。
+付属証明書には有理基底とこの確認を収録する。
+相異なる1次元ウェイト空間を持つトーラスを中心化する行列は対角行列だけである。
+\end{proof}
+
+$\mathcal C_\tau$と$\mathcal C_{\tau'}$が同じ成分であると仮定する。
+各々の$G$飽和の構成可能像はこの成分に稠密であり、
+一般の二つの族の点$\pi,\pi'$を$g\in G$で結べる。
+安定化群の連結成分を共役する$g$は、その中心化群も共役するので、
+補題\ref{lem:regular-torus}により$g\in N_G(T)$である。
+
+一般点の零ウェイト成分を$\rho(\wedge^2\h)$で割ると、非零の標準直線が残る。
+従って$g$のWeyl像はこの直線を保存し、定理\ref{thm:torus-intro}により$D_5$に属する。
+ここで$\tau^m\alpha-\alpha$という非零ウェイトは$\mathfrak{sl}_5$の根ではない。
+実際、$\alpha,\tau^m\alpha$は相異なる同じ高さの正根であり、
+$A_4$の区間根で始点または終点が一致すれば同じ根となるため、
+その差の平方長は根の平方長2より大きい。
+命題\ref{prop:action}の核は随伴表現なので、このウェイトの部分には核がない。
+また、各交差項は相異なる負根と正根の組による$\wedge^2\g$の基底項である。
+従って同じウェイトに複数の交差項があっても互いに相殺しない。
+
+従って$R_\tau$の非零ウェイト成分の支持集合は、$W$の中でも
+ちょうど交差項の支持集合であり、$T$共役で変化しない。
+表の17支持集合は$D_5$で互いに移り合わない。
+これは10個の置換$i\mapsto\pm i+b\pmod5$を作用させる有限な確認であり、
+証明書は各支持の辞書式最小代表を保存して相異なることを確認する。
+よって上の$g$は存在せず、17成分は相異なる。
+これで定理\ref{thm:17}の証明が完了する。
+
+admissible maps自体は$|D|=0,1,2,3$に対して$1,12,16,4$個ある。
+$|D|\leq2$の支持集合を$D_5$で割ると$1,4,12$個になる。
+本稿は各支持クラスから一つの代表を選んで成分を分離している。
+同じ支持クラス内のすべての特殊点の同型分類を、この有限確認から結論しない。
+前節の二つの25次元成分は表の$1\mapsto2$と$1\mapsto3$に一致する：
+$\lambda t\ne0$で$T$共役により$t=-2\lambda$へ正規化できるためである。
+
+\subsection{18明示成分の外側にある構造}\label{subsec:cg}
+
+$\tau_{\mathrm{CG}}$を$1\mapsto2\mapsto3\mapsto4$とする。
+次の整数係数の構造を取る：
+\begin{align}
+\pi_{\mathrm{CG}}
+={}&5\left(\Pstd-
+2\sum_{\substack{1\leq i<j\leq5\\1\leq m\leq5-j}}
+\rho(E_{ji})\wedge\rho(E_{i+m,j+m})\right)\notag\\
+&-3T_{12}-T_{13}+T_{14}-3T_{23}-T_{24}-3T_{34}.
+\label{eq:cg}
+\end{align}
+これは式\eqref{eq:bd-family}のCremmer--Gervais型の点である。
+
+\begin{proposition}\label{prop:outside}
+$\pi_{\mathrm{CG}}$は一般階数6のPoisson構造で、
+安定化Lie環の次元は1である。
+これは表\ref{tab:bd}の17成分と$\Crat$のいずれにも属さない。
+さらに
+\[
+\dim T_{\pi_{\mathrm{CG}}}\Pois(X)=26
+\]
+である。
+\end{proposition}
+
+\begin{proof}
+Jacobiの恒等的な消滅は整数係数で確認する。
+$z=(1,2,3,5,7,11)$での6次Pfaffianは$236687000$である。
+軌道微分の23次小行列式は$65521$を法として2253であり、
+一方、対角成分が等差数列となる1次元トーラスがこの点を固定する。
+従って安定化Lie環の次元は1である。
+
+表の成分は、一般の点で少なくとも2次元の安定化Lie環を持つ。
+安定化Lie環の次元が2以上という条件は、24方向の軌道微分の階数が22以下という閉条件である。
+従って各閉包のすべての点でその条件を満たす。
+よって$\pi_{\mathrm{CG}}$は17成分の外にある。
+$\Crat$の全点は一般階数2以下なので、階数6の$\pi_{\mathrm{CG}}$を含まない。
+
+Jacobi微分の226次小行列式の剰余は52131であり、接空間次元は26以下である。
+加えて有理数上の正確な消去により、Jacobi微分のkernelに入る26個の独立な
+$W$の元を構成した。その入力関係を証明書に保存し、
+各関係のJacobi像が整数係数で零であること、
+$W$への像の26次小行列式が$65521$を法として11431であることを確認する。
+従って接空間次元は26以上でもあり、等号を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:atleast19}
+$\Pois(\Gr(2,5))$は少なくとも19個の既約成分を持つ。
+そのうち18個は、表\ref{tab:bd}の17成分と$\Crat$として明示される。
+$\pi_{\mathrm{CG}}$を含む追加成分の少なくとも一つは次元24以上26以下であり、
+一般階数は6である。
+\end{corollary}
+
+\begin{proof}
+17成分と26次元の$\Crat$は相異なる18成分である。
+命題\ref{prop:outside}により、その和集合に含まれない点があるから少なくとも一つの追加成分がある。
+$G$軌道とスカラー方向を合わせた24次小行列式の剰余は42991なので、
+$G\cdot(\C\pi_{\mathrm{CG}})$の閉包は24次元である。
+この既約閉包を含む成分の次元は24以上であり、
+$\pi_{\mathrm{CG}}$での接空間次元26により26以下である。
+階数6という開条件を満たす点を含むため、一般階数は6である。
+\end{proof}
+
+この追加成分の次元が26であること、楕円FO族と一致すること、
+またこれらで全成分を尽くすことは、本稿では未証明である。
+接空間次元26だけから局所次元26や滑らかさを推論しない。
+
 \section{既知の別構成と完全分類に残る問題}\label{sec:remaining}
 
 \subsection{楕円曲線からの構造}
@@ -801,7 +1050,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 本稿は全局候補空間を二つの方法で明示し、全$T$固定部分を分類し、
-全Poissonスキームの四つの成分を確定した。
+全Poissonスキームの18個の成分を明示し、成分数の下界19を証明した。
 完全分類へ進むには、少なくとも次が必要である。
 \begin{enumerate}
 \item 楕円型およびここで扱わないBelavin--Drinfeld型の大域構造について、
@@ -862,6 +1111,7 @@ Lie微分のCartan4方向は零で、軌道部分の階数は20である。
 python3 -m pip install -r requirements.txt
 python3 scripts/verify_torus.py
 python3 scripts/verify_components.py
+python3 scripts/verify_bd_components.py
 latexmk
 \end{verbatim}
 最初の検証はSymPy 1.14.0を用いて有理数上で
@@ -870,6 +1120,11 @@ Jacobi ideal、Gröbner基底、12枝、巡回対称性、Pfaffian、Casimirを�
 保存済みの証明書と再構成した小行列式を照合する。
 証明書は\texttt{certificates/components.json}、
 チャート上の多項式演算は\texttt{scripts/polyvectors.py}にある。
+第\ref{sec:bd}節の17成分と追加点の証明書は
+\texttt{certificates/bd\_components.json}にあり、
+\texttt{verify\_bd\_components.py}が全整数・有理数恒等式と小行列式を再構成する。
+有理Cartan基底、分母を払う係数、指定点、$D_5$支持、
+追加点のJacobi kernelの26個の独立な元も保存する。
 
 本稿の数学的証明はBorel--Weil--Bott、既約表現、代数幾何の次元論と、
 上記の有限計算を組み合わせたものである。

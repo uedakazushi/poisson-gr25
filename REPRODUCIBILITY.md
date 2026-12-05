@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.1
+2026-12-06 / v0.2
 
 ## 数学的計算
 
@@ -10,6 +10,7 @@ Python 3.12.16、SymPy 1.14.0で実行。成分性のコードはPython標準ラ
 python3 -m pip install -r requirements.txt
 python3 scripts/verify_torus.py
 python3 scripts/verify_components.py
+python3 scripts/verify_bd_components.py
 ```
 
 `verify_torus.py` は有理数上で核関係、Jacobi idealの9生成元との一致、lex Gröbner基底、12枝、位数10の置換安定化群、Pfaffian因数分解、Casimir、cyclic Gaussian点の係数1/2、軌道次元20を検算する。実行済みでPASS。
@@ -27,6 +28,10 @@ python3 scripts/verify_components.py
 
 証明書の再生成は `python3 scripts/verify_components.py --write-certificate`。通常の検証では上書きせず、defaultの照合モードを使う。JSON内の行列添字は0始まり、原稿の行列添字は1始まり。
 
+`verify_bd_components.py` はA4のadmissible maps全33個を列挙し、採用した17代表についてCartan縮約条件、全self/mixed Jacobi、族・軌道・Jacobi微分の小行列式、中心化群の正則性、D5支持による相違、一般階数を検証する。rank4の6代表については族全体の最高Pfaffianの全三次偏極を検証する。さらにCG点のJacobi、軌道次元23、接空間次元26、軌道＋スカラー方向24を検証する。接空間の下界には26個の独立な有理核方向と整数の零関係を使う。保存済み `certificates/bd_components.json` との完全一致を実行確認した。
+
+同スクリプトの証明書再生成は `python3 scripts/verify_bd_components.py --write-certificate`。再計算は標準ライブラリだけで行い、証明書の18入力（17成分とCG点）についてCartan条件をFractionで確認する。全33候補についての成分性を主張するものではない。各小行列式の値は主原稿の表とJSONに保存している。
+
 ## 組版
 
 ```sh
@@ -35,7 +40,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-この保存時点では実行環境のLuaLaTeX format・LuaTeX-jaの不足を修復中で、主原稿の組版とPDF表示は未確認。環境固有のパスは共有設定へ入れていない。VS Code UIの動作も未確認。
+実行環境で不足していたLuaLaTeX format・LuaTeX-ja等を一時的に補い、LuaLaTeX＋BibTeXによる18頁のPDF生成とSyncTeX生成を確認した。未解決参照・未解決引用・overfull/underfull・missing glyph・TeX errorがないことと、主要な定理・表・参考文献のPDF表示を確認した。環境固有のパスは共有設定へ入れていない。通常のTeX Live / MacTeXでは上記の `latexmk` を用いる。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 
