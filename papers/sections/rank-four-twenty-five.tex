@@ -1,0 +1,143 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.5
+\section{一般階数4の25次元成分}\label{sec:rank-four-twenty-five}
+
+$q$における二次障害の5次元方向から、さらに25次元の全Poisson成分を構成する。
+ここでは一点のJacobi接空間だけでは成分次元が決まらないため、
+二次障害を局所化した次元上界と、被約成分の接錐の等次元性を用いる。
+
+\subsection{二次の五パラメータ族}
+
+$q$は式\eqref{eq:pure-twenty-open}の点とする。
+$T=E_{23}+E_{54}$と置き、$\mathbf a=(a,b,c,d,e)\in\A^5$に対して
+\begin{equation}\label{eq:twenty-five-quadratic-family}
+ \begin{split}
+ \Psi(\mathbf a)=q
+ &+\rho(E_{12}-aE_{13})\wedge
+       \rho\bigl(aT+bE_{42}+c(E_{52}-E_{43})+dE_{53}\bigr)\\
+ &+e\,\rho(E_{43})\wedge\rho(E_{53})
+ \end{split}
+\end{equation}
+と定める。これはパラメータについて全次数2の大域bivector族である。
+その$G$飽和閉包を$C_{25,4}:=\overline{G\Psi(\A^5)}$と書く。
+
+\begin{theorem}\label{thm:twenty-five-rank-four-component}
+$C_{25,4}$は全$\Pois(X)$の25次元既約成分であり、一般Poisson階数は4である。
+既出の25次元$r$行列型成分とは異なり、$\mathcal D_{20}$を含む。
+パラメータ$(1,2,3,4,5)$の点の$G$軌道次元は22、全Poisson接空間次元は27である。
+\end{theorem}
+
+\subsection{二次障害の局所化}
+
+前節までの18個の法方向$\bar N_i$と、その二次障害ideal$I_2$を用いる。
+族\eqref{eq:twenty-five-quadratic-family}の$q$における五つの法微分は、順に
+\[
+ \bar N_4,\quad\bar N_{12},\quad\bar N_{13},\quad
+ \bar N_{14},\quad\bar N_{17}
+\]
+である。$h=x_4x_{17}$と置くと、次の上界が成り立つ。
+
+\begin{lemma}\label{lem:localized-five-bound}
+$\dim V(I_2)\cap D(h)\le5$である。
+\end{lemma}
+
+\begin{proof}
+19個の多項式$g_1,\ldots,g_{19}$について、整数$0\le k_j\le3$と有理係数多項式を用いた
+\begin{equation}\label{eq:sequential-localization-certificate}
+ h^{k_j}g_j=\sum_i a_{ij}f_i+\sum_{\ell<j}b_{\ell j}g_\ell
+\end{equation}
+という恒等式がある。ここで$f_i$は$I_2$の40個の二次生成式である。
+従って帰納的に$g_j\in I_2\C[\mathbf x]_h$となる。
+19個の$g_j$の、次数付き逆辞書式順序に関する先頭単項式で生成される
+単項式idealの根基は、次の台を持つ単項式で生成される。
+\begin{align*}
+ &\{2\},\{3\},\{5\},\{7\},\{8\},\{9\},\{10\},\{11\},\{15\},\\
+ &\{0,6\},\{0,16\},\{1,4\},\{1,13\},\{1,16\},
+   \{4,6\},\{4,16\},\{6,13\},\{13,16\},\{0,4,12\}.
+\end{align*}
+任意の6元部分集合はこのいずれかを含み、
+$\{0,1,12,14,17\}$はいずれも含まない。
+従ってその単項式idealの次元は5であり、$V(g_1,\ldots,g_{19})$の次元は5以下である。
+$V(I_2)\cap D(h)$はこの零点集合に含まれるので結論を得る。
+
+\texttt{scripts/verify\_rank\_four\_twenty\_five.py}は、$q$のJacobi微分と18法方向から
+40個の二次式を再計算した上で、式\eqref{eq:sequential-localization-certificate}を
+順に全て有理数上で展開して検査する。
+また全$\binom{18}{6}=18564$個の6元部分集合を検査する。
+係数証明書は\texttt{certificates/rank\_four\_twenty\_five.json}に保存しており、
+検証に計算代数システムは必要ない。
+\end{proof}
+
+\begin{lemma}\label{lem:component-bound-from-direction}
+$Y\subset\Pois(X)$を$G$不変な被約既約部分多様体とし、$q\in Y$とする。
+$q$を通る$Y$内の曲線の法方向初項$\bar v\in K$が$h(\bar v)\ne0$を満たすなら、
+$\dim Y\le25$である。
+\end{lemma}
+
+\begin{proof}
+$D=\dim Y$とする。$q$の軌道に横断する232次元のアフィン線形スライス$S$と、
+$G$内の20次元局所横断部分を選ぶ。
+群作用による写像から$W$への写像は$q$で\'{e}taleであり、$G$不変性によって、
+$Y$の引戻しは20次元の滑らかな因子と$Y\cap S$の積となる。
+従って$(Y\cap S)_{\mathrm{red}}$は$q$の近傍で純$D-20$次元である。
+この\'{e}taleな積の形式的逆写像で曲線を$(g(t),s(t))$へ持ち上げる。
+その軌道成分を消した$s(t)$はスライス内の形式曲線であり、
+法方向初項は同じ$\bar v$なので$h(\bar v)\ne0$が保たれる。
+
+ここで、複素有限型の被約な純$d$次元局所スキームの接錐は純$d$次元である。
+実際、各既約成分の拡大Rees環は整域で次元$d+1$を持ち、
+変形パラメータは非零因子である。
+基礎環は複素有限型環の局所化なので普遍鎖状であり、
+主ideal定理と次元公式により、このパラメータで切った特殊fiberの各既約成分は次元$d$を持つ。
+この特殊fiberが接錐である。
+被約な等次元スキームについても既約成分ごとに適用できる。
+
+従って$q$における$(Y\cap S)_{\mathrm{red}}$の接錐は純$D-20$次元である。
+214個の独立な一次Jacobi条件を除去した後、この接錐は$V(I_2)$に含まれる。
+点$\bar v$は接錐上にあり$h(\bar v)\ne0$なので、
+その点を含む接錐の成分の$D(h)$との交わりも次元$D-20$を持つ。
+補題\ref{lem:localized-five-bound}により$D-20\le5$となる。
+\end{proof}
+
+\subsection{成分性と相違}
+
+\begin{proof}[定理\ref{thm:twenty-five-rank-four-component}の証明]
+式\eqref{eq:twenty-five-quadratic-family}を五つのパラメータと六つの大セル変数について展開すると、
+全Jacobi係数と$6\times6$ Pfaffianが恒等的に零となる。
+上記の再現コードは11変数の疎多項式としてこれを厳密に検査する。
+従って全パラメータでPoisson条件が成立し、階数は4以下である。
+$q$の軌道方向と五つのパラメータ微分を合わせた正確な階数は25であり、
+$\dim C_{25,4}\ge25$である。
+
+この像閉包を含む任意の全Poisson成分を、被約構造を入れて$Y$とする。
+連結群$G$は$Y$を保存する。
+曲線$\Psi(t,2t,3t,4t,5t)$の法方向初項は
+\[
+ \bar v=\bar N_4+2\bar N_{12}+3\bar N_{13}+4\bar N_{14}+5\bar N_{17}
+\]
+であり、$h(\bar v)=5\ne0$である。
+補題\ref{lem:component-bound-from-direction}より$\dim Y\le25$となる。
+従って$C_{25,4}$自体が25次元の既約成分である。
+
+パラメータ$(1,2,3,4,5)$と大セルの点$(x_0,\ldots,x_5)=(1,0,0,1,2,3)$で、
+座標$0,1,2,4$の$4\times4$ Pfaffianは10となる。
+従って一般階数は4である。
+同じパラメータの点では、$G$軌道方向の階数が22、
+Jacobi微分の階数が225であることを$\mathbb Q$上で確認する。
+従ってその全Poisson接空間次元は$252-225=27$である。
+
+既出の25次元$r$行列型成分は、一矢印型の四つである。
+各定義族は固定された3次元トーラスに不変なので、その$G$飽和の各点の軌道次元は21以下である。
+軌道次元が21以下という条件は作用微分の小行列式の消滅で与えられる閉条件であるため、
+飽和閉包の全点でも同じ上界が成り立つ。
+今回の成分は軌道次元22の点を含むので、これら四成分と異なる。
+他の既出成分とは次元が異なる。
+最後に$\Psi(0)=q$より、$\mathcal D_{20}=\overline{Gq}\subset C_{25,4}$である。
+\end{proof}
+
+前節の有限安定化元$g$は、法方向
+$\{4,12,13,14,17\}$と$\{6,12,14,16,17\}$を交換する。
+従って対応するもう一つの5次元線形方向も、族の$g$像として同じ$C_{25,4}$内に実現される。
+局所方向を二つの大域成分として重複加算しない。
+また、指定標本の接空間次元27だけから成分の一般非被約性を主張しない。
+全成分の尽性と、残る非線形な二次障害の方向の高次延長は未決定である。

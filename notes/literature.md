@@ -1,6 +1,6 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-06 / v0.4。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-06 / v0.5。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 1. 全分類の位置づけ
 
@@ -37,7 +37,7 @@ Z. Hua and A. Polishchuk, *Feigin–Odesskii brackets associated with Kodaira cy
 - Remark 3.2.1: 可換代数群によって不変なPoisson bivectorにはLie algebraのwedge^2によるtwistを加えられる。T-leavesは変わらない。
 - この論文のsymplectic leavesの分類は特定のFO/twisted standard bracketについての分類。全Poisson tensorsの分類と混同しない。
 
-本研究では、HP25の可換図式から拡張束による階数公式を導き、固定したdegree5 stable bundle $\xi$のrankが1,2,3,4の場合の一般階数が、それぞれ6,6,2,6であることを証明した（主原稿 `prop:fo-rank`, `cor:fo-generic-ranks`、下記§13）。degree5 line bundleのČech式とその行列転置は二つの純26次元成分を与え、theta groupの作用により純Heisenberg族、さらにreverse/forward CG成分と同定した（`thm:elliptic-components`, `thm:elliptic-heisenberg`, `thm:cg-heisenberg`）。rank2・3・4の束からのFO構成との成分比較は未証明であり、この同定と区別する。
+本研究では、HP25の可換図式から拡張束による階数公式を導き、固定したdegree5 stable bundle $\xi$のrankが1,2,3,4の場合の一般階数が、それぞれ6,6,2,6であることを証明した（主原稿 `prop:fo-rank`, `cor:fo-generic-ranks`、下記§13）。degree5 line bundleのČech式とその行列転置は二つの純26次元成分を与え、theta groupの作用により純Heisenberg族、さらにreverse/forward CG成分と同定した（`thm:elliptic-components`, `thm:elliptic-heisenberg`, `thm:cg-heisenberg`）。rank2・3・4の束からのFO構成は、それぞれ反転Gaussian・Gaussian・純−成分へ同定済みである（`thm:all-stable-fo-components`）。この結論は全H5分解・level降下・射影空間への自然性を追加して得るもので、HP25自体の定理として引用しない。
 
 ## 4. 名前による混同を避けるべき論文
 
@@ -210,7 +210,7 @@ E. Karolinsky, *On Centralizers of Belavin–Drinfeld r-Matrices*, Journal of Ma
 
 ## 13. 楕円FO族の確定結果と残る成分比較
 
-階数公式、固定した束に対する一般性、degree5 line bundleの明示族と純CG成分の同定は証明済みである。証明の正本は主原稿 `sec:elliptic` と [elliptic_geometry.md](elliptic_geometry.md)。rank2・3・4の束からのFO構成の成分比較と、以下のCasimir構成の完成は残る課題である。
+階数公式、固定した束に対する一般性、degree5 line bundleの明示族と純CG成分の同定は証明済みである。証明の正本は主原稿 `sec:elliptic` と [elliptic_geometry.md](elliptic_geometry.md)。rank2・3・4の束からのFO構成の成分比較は以下に述べる通り解決済みである。明示Casimir構成の完成は残る課題である。
 
 ### 拡張束による階数公式
 
@@ -248,7 +248,7 @@ H. Lange and P. E. Newstead, *Coherent systems on elliptic curves*, Internationa
 
 M. F. Atiyah, *Vector bundles over an elliptic curve*, Proceedings of the London Mathematical Society (3) **7** (1957), 414–452. DOI: 10.1112/plms/s3-7.1.414. [一次論文PDF](https://math.berkeley.edu/~nadler/atiyah.classification.pdf)。上記の定理・補題は本文で確認済み。
 
-### 純Heisenberg・CG成分との同定と未証明の比較
+### 純Heisenberg・CG成分と四つのstable-bundle FO族の同定
 
 $C:y^2=x^3+ax+b$、$L=\mathcal O_C(5p_\infty)$について、Čech/Massey式は主原稿の三次元線形族$\Pi_0+a\Pi_a+b\Pi_b$に一致する。`scripts/verify_elliptic_component.py` はこの等式を$\mathbb Q[a,b]$で検証し、全Jacobi恒等式、純126表現への包含、全252方向の接空間計算による26次元成分性を独立に検証する。
 
@@ -258,7 +258,17 @@ theta groupについては D. Mumford, *On the equations defining abelian variet
 
 さらに、任意のdegree5 stable bundle $\xi$（$\gcd(\operatorname{rk}\xi,5)=1$）のFO構造もHeisenberg固定部分の$G$飽和に入る。[elliptic_geometry.md](elliptic_geometry.md) §5の証明は、determinantによるtheta groupの写像が中心を$z\mapsto z^r$に送ることから$e_\xi^r=e_{\det\xi}$を導き、交換子pairingの非退化性を確認する。この帰着は全大域Poisson構造にHeisenberg対称性があるという主張ではない。
 
-**未証明の成分比較**は、rank2のFO族と反転Gaussian成分$\mathcal C_{\mathrm{ref}}$、rank3のFO族とGaussian成分$\mathcal C_{\mathrm{rat}}$、rank4のFO族と転置族$\mathcal C_-$の一致である。一般階数の一致やHeisenberg帰着だけではこれらを結論しない。
+**成分比較は任意の正のrankについて証明済み**であり、閉包は順に$\mathcal C_+,\mathcal C_{\mathrm{ref}},\mathcal C_{\mathrm{rat}},\mathcal C_-$となる。任意の正のrank rは5を法とする剰余へ還元する。主原稿 `thm:all-stable-fo-components`、`cor:all-positive-rank-fo` と [elliptic_geometry.md](elliptic_geometry.md) §6を参照。一般階数の一致だけからではなく、順序付きlevel5によるP¹への降下、SL2(F5)の完全性と中心作用、17固定成分の完全分解、同じ束のP⁴-FO構造への自然性を用いる。
+
+### 射影FO構造の区別に使う一次資料
+
+A. Chirvasitu, R. Kanda and S. P. Smith, *The symplectic leaves for the elliptic Poisson bracket on projective space defined by Feigin–Odesskii and Polishchuk*, [arXiv:2210.13042v3](https://arxiv.org/pdf/2210.13042)（2023-12-11）。Theorem1.2(1)、Theorem1.5とその直後の記述を確認した。n=5、直線束のFO構造q5,1では零次元の葉、すなわちPoisson零点集合は楕円曲線そのものとなる。
+
+Markarian–Polishchuk [MP24, §3.2, Lemma3.2.1(i), Lemma3.2.3]では、rank2 degree5の束によるq5,2の零点集合は、その双対束の射影束と同型の楕円ruled surfaceとなる。零点集合の次元の違いは、基底・スカラーを変えても保たれる。本研究はこれをFO rank2族と純＋族の区別に使う。
+
+同じ三著者の *Feigin and Odesskii’s elliptic algebras*, [arXiv:1812.09550v3](https://arxiv.org/html/1812.09550v3)（2020-06-23）, Proposition5.5はQ_(n,n−1)が全パラメータで可換多項式環となることを証明する。本稿のq5,4=0には、次数1の線束5本の和をmiddle termとする独立幾何証明も付けた（`lem:rank-four-projective-zero`）。未確認の量子化と幾何FOの対応を、この証明の追加仮定としない。以上は確認したpreprint版を指定した引用であり、刊行版の書誌は未照合。
+
+P. Seidel and R. Thomas, *Braid group actions on derived categories of coherent sheaves*, Duke Mathematical Journal **108** (2001), no.1, 37–108, [arXiv:math/0001043v2](https://arxiv.org/pdf/math/0001043)。Definition2.7、Proposition2.10のinverse spherical twistのdg構成と自己同値性を確認した。これをO_Cに適用した普遍拡張、Atiyahの束の分類、HP25 Lemma2.2.1のMassey式を組み合わせ、Grassmannianのmultiplicity 2でもrank rとr+5のFO構造がG＋非零スカラーで同型と証明する（`prop:fo-rank-periodicity`）。このGrassmannianへの適用は本稿の議論であり、ST01自体のPoisson分類定理として引用しない。
 
 ### Plücker一次式によるCasimir mapの候補
 
@@ -300,19 +310,23 @@ M. Weber, *Kepler’s small stellated dodecahedron as a Riemann surface*, Pacifi
 
 本研究の曲線f(t,w)=(w−2)(w−4)²+4t⁵(w−6)=0は、x=(w−4)/2、y=−tによりこの既知模型へ変換される。Bring曲線そのものやその種数を新しい曲線の発見として主張しない。今回証明するのは、Heisenberg固定Poissonスキーム内での次数15の完全線形系による実現と、全252方向での26次元成分性である。PGL5軌道の粗モジュライがBring曲線そのものであるという主張はしていない。
 
+M. Kaneko and M. Kuwata, *Bianchi’s elliptic quintic curves and several modular function fields of level ten*, Frontiers in Combinatorics and Number Theory **1** (2026), 1–15, DOI [10.3934/fcnt.2026001](https://doi.org/10.3934/fcnt.2026001)、[arXiv:2510.27395v2](https://arxiv.org/html/2510.27395v2)。一次本文の式(1.1)、式(4.4)、Theorem4.1を確認した。ξ³−ξ²+φ⁵ξ+φ⁵=0は、level5付きBianchi楕円五次曲線に非零2-torsionを付加したBring曲線の模型である。本稿の f(t,w) は φ=t、ξ=(4−w)/2 の代入でこの式の−8倍に一致する。Gaussianの基底曲線の五つのPlücker関係もBianchiの式と一致し、さらに pr_+Π_B=40t²pr_+Γ(1,t) を全係数で確認した（`prop:bring-two-torsion`）。
+
+一般点の安定化群25元、射影安定化群50元、G共役条件がA5軌道と一致すること、粗商B/A5≅P¹への一般次数60は、MP24の射影FO零点集合と偏極付き楕円scrollの自己同型群を用いる本稿の議論である（`prop:bring-rational-quotient`）。曲線の既知のmodular表示と、Grassmannian上のPoisson構造の成分性・同型判定を区別する。
+
 ## 15. 現在の主結果に対する新規性照合の範囲
 
-本研究では、17個の$r$-matrix型成分と六つの26次元成分、合計**23個の相異なる既約成分**を明示した。次元別の個数は27次元が1、26次元が6、25次元が4、24次元が12である。六つの26次元成分は可換冪零安定化群の成分$C_{\mathrm{nil}}$、Bring成分$\mathcal C_{\mathrm B}$、Gaussian成分$\mathcal C_{\mathrm{rat}}$、そのCauchy反転$\mathcal C_{\mathrm{ref}}=R(\mathcal C_{\mathrm{rat}})$、二つの純成分$\mathcal C_\pm$である。Gaussian成分の一般階数は2、残る五成分の一般階数は6。Cauchy反転$R$が任意のPoisson構造を保存するわけではない。
+本研究では、17個の$r$-matrix型成分と七つの26次元成分、新しい25次元階数4成分$C_{25,4}$、合計**25個の相異なる既約成分**を明示した。次元別の個数は27次元が1、26次元が7、25次元が5、24次元が12である。七つの26次元成分は一般階数4の成分$C_4$、可換冪零安定化群の成分$C_{\mathrm{nil}}$、Bring成分$\mathcal C_{\mathrm B}$、Gaussian成分$\mathcal C_{\mathrm{rat}}$、そのCauchy反転$\mathcal C_{\mathrm{ref}}=R(\mathcal C_{\mathrm{rat}})$、二つの純成分$\mathcal C_\pm$である。Gaussian成分の一般階数は2、$C_4$は4、残る五成分の一般階数は6。Cauchy反転$R$が任意のPoisson構造を保存するわけではない。
 
 純成分$\mathcal C_\pm$はHeisenberg不変五次曲線の$G$飽和、reverse/forward CG変形成分、degree5直線束FO族とその転置族として同定済みである。CG点は各26次元成分の滑らかな点であり、その変形の成分次元は確定している。主張の仮定・定義・検証範囲の正本は主原稿と再現コードであり、この文献比較自体は有限証明書の検証を代替しない。
 
-全成分の尽性は、主原稿 `thm:three-finite-problems` により、mixed部分の94変数ideal、純$W_-$部分の42変数ideal、純$W_+$部分の38変数idealの最小素分解と包含判定へ帰着した。純二つは消去後idealまで生成済みで、生成式は906個・1085個、通常次数はどちらも最大6。これは最小生成系やGröbner基底を計算したという意味ではない。mixedの94変数idealの完全な高次数展開、三つの最小素分解、pure成分の包含の全判定は未完了である。純20次元成分D20については26次元成分C_nilへの真の包含を証明し、全体の成分でないことを確定した。**23は確定した総数ではなく、証明済みの下界である。** 各成分内の全特殊軌道の同型分類と非被約構造も別の未解決問題として残る。
+全成分の尽性は、主原稿 `thm:three-finite-problems` により、mixed部分の94変数ideal、純$W_-$部分の42変数ideal、純$W_+$部分の38変数idealの最小素分解と包含判定へ帰着した。純二つは消去後idealまで生成済みで、生成式は906個・1085個、通常次数はどちらも最大6。これは最小生成系やGröbner基底を計算したという意味ではない。mixedの94変数idealの完全な高次数展開、三つの最小素分解、pure成分の包含の全判定は未完了である。純20次元成分D20については26次元成分C_nil・C_4と25次元成分C_25,4への真の包含を証明し、全体の成分でないことを確定した。**25は確定した総数ではなく、証明済みの下界である。** 各成分内の全特殊軌道の同型分類と非被約構造も別の未解決問題として残る。
 
 文献比較としての結論は次の通り。
 
 - BD triples、Cartan parameters、modified CYBE、Lie algebra上での安定化torusは既知。これらから作るGrassmannian上の各族の存在も、新規性をそのまま主張すべき部分ではない。
-- 本研究で証明した追加的な結論は、Grassmannian上の**全大域bivector252方向**における23成分の成分性と区別、像の安定化群、全T固定schemeと全Heisenberg固定schemeの網羅性・scheme構造、CG変形と楕円型構成の同定、および全成分の尽性を判定する三つの有限問題への帰着である。12変数のHeisenberg全固定schemeの17素成分への分解は有理数上で検証済みである。この固定部分の分類から全成分の尽性を結論しない。純部分の1024/224型条件と最小twistの因子分解可能な軌跡も分類した。
+- 本研究で証明した追加的な結論は、Grassmannian上の**全大域bivector252方向**における25成分の成分性と区別、像の安定化群、全T固定schemeと全Heisenberg固定schemeの網羅性・scheme構造、CG変形と楕円型構成の同定、および全成分の尽性を判定する三つの有限問題への帰着である。12変数のHeisenberg全固定schemeの17素成分への分解は有理数上で検証済みである。この固定部分の分類から全成分の尽性を結論しない。純部分の1024/224型条件と最小twistの因子分解可能な軌跡も分類した。さらに純W_±内の全階数6開部分は既知C_±のsmoothな26次元開部分であることを、最大重みへの退化と純接空間の正確な計算により証明した。従って未知の純成分の一般階数は4以下である。
 - これらと同等の成分性・固定schemeの分類・尽性還元を、確認済みのBD、GSSV、Yakimov、Lu–Matviichuk、Liu–Voloshyn、Hua–Polishchuk、foliation文献で見つけていない。**検索で見つからないことは新規性の証明ではなく、包括的な新規性の最終確認は未完了**とする。
 - Gaussian構成の基礎となる制限同型は[BFM23, Lemma 3.5]、rational foliation構成は[CPV09]、楕円Grassmannian Poisson構成は[HP25]、楕円曲線上の束・coherent systemは[Atiyah57, LN05]、theta groupは[Mumford66]、非可換変形は[Rains22]に先行する。既知の構成と今回の成分性・同定・有限計算を区別して引用する。
-- 未解決なのは、三つの局所idealの最小素分解と包含判定による全成分の尽性、全境界と特殊軌道の同型条件、rank2・3・4の束からのFO族との成分比較、非可換変形との具体的比較である。証明済みの23成分・純CG/Heisenberg/直線束FOの同定と混同しない。
+- 未解決なのは、三つの局所idealの最小素分解と包含判定による全成分の尽性、全境界と特殊軌道の同型条件、固定楕円曲線のFOパラメータの明示対応、非可換変形との具体的比較である。証明済みの25成分・純CG/Heisenberg/直線束FOの同定と混同しない。
 

@@ -1,6 +1,6 @@
 # Gr(2,5) の Poisson 構造：現行研究ノート
 
-2026-12-06 / v0.4
+2026-12-06 / v0.5
 
 本文に証明のある内容は `papers/poisson-gr25.tex` のラベルを参照する。本書は未解決の核心、今後有効な構成、誤った尽性を避けるための障害をまとめる。
 
@@ -12,7 +12,7 @@
 - 同型分類：PGL5軌道。スカラー倍を割る場合は別途G_mを明示する。
 - 一般階数2/4/6の層：成分と同じ分割ではない。C_st自身に階数2と4がある。
 
-23個の相異なる成分を明示したが、完全分類ではない。全成分の尽性は94・42・38変数の三つの局所問題へ帰着している。有限次元の方程式を与えることと、既約分解を決めることを区別する。成分の次元はスカラー倍を割らない値である。
+25個の相異なる成分を明示したが、完全分類ではない。全成分の尽性は94・42・38変数の三つの局所問題へ帰着している。有限次元の方程式を与えることと、既約分解を決めることを区別する。成分の次元はスカラー倍を割らない値である。
 
 ## 2. 二つの全候補表示
 
@@ -41,7 +41,7 @@ AC=AD=BD=BE=CE=0
 
 で表される。5本の座標直線が円状に接続するKodaira I5型の五角形である。一方、一般の5次元線形系では滑らかな楕円normal quinticが基底となる。一般fiberの閉包は次数5del Pezzo面で、その反標準楕円曲線を除いたものが一般葉。
 
-この記述をHua–PolishchukのFO構造と自動的に同一視しない。degree5のline bundle ξを用いるFO構成ではmiddle termはrank3, degree5。一方、rank3, degree5のstable ξを用いればmiddle termはrank5となり、一般Poisson階数2であることを本文 `prop:fo-rank`, `cor:fo-generic-ranks` で証明した。後者とGaussian tensorの一致は未証明。`literature.md` 第13節にdeterminantによるCasimir mapの方針と残る障害を記し、階数公式の証明は `elliptic_geometry.md` と主原稿を参照する。
+この記述をHua–PolishchukのFO構造と自動的に同一視しない。degree5のline bundle ξを用いるFO構成ではmiddle termはrank3, degree5。一方、rank3, degree5のstable ξを用いればmiddle termはrank5となり、一般Poisson階数2であることを本文 `prop:fo-rank`, `cor:fo-generic-ranks` で証明した。このrank3 FO族の閉包とGaussian成分の一致は `cor:rank-three-gaussian` で証明済みである。特定の楕円曲線のPlücker Casimir mapとの明示対応は引き続き有用な課題である。`literature.md` 第13節にその候補を記し、階数公式と成分同定の証明は `elliptic_geometry.md` と主原稿を参照する。
 
 ## 5. r型17成分と区別の仕組み
 
@@ -61,7 +61,7 @@ A4のnilpotent isometric partial mapsは、定義域サイズ0,1,2,3について
 
 区別の要点は一般のconnected stabilizer Hτとその中心化群。V上の5個のHτ-weightが相異なるため、中心化群は最大トーラスT。同じ成分なら一般の族の点を結ぶG元はN(T)に属し、零ウェイトの標準直線からWeyl元はD5に制限される。交差項のweightは根でないのでδgに消されず、その支持のD5軌道が17代表を区別する。支持が一致することだけから同型や同一成分性を主張する必要はない。
 
-通常のBD分類は非退化対称部分を持つr∈g⊗gについての分類で、Grassmannianの全Poisson構造の分類ではない。像の核δgと、∧³gからJacobi標的への776次元の核を忘れない。r型17成分にGaussian・反転Gaussian・純二成分・Bring成分・C_nilという六つの26次元成分を加えて23個となる。四つの最大BD点は、その四26次元成分の滑らかな点に帰属する（本文 `prop:maximal-bd-gaussian-membership`, `thm:cg-pair`）。同じ支持クラス内の全特殊点の同型は、依然として支持だけからは結論していない。
+通常のBD分類は非退化対称部分を持つr∈g⊗gについての分類で、Grassmannianの全Poisson構造の分類ではない。像の核δgと、∧³gからJacobi標的への776次元の核を忘れない。r型17成分にGaussian・反転Gaussian・純二成分・Bring成分・C_nil・C_4という七つの26次元成分、および新しい25次元階数4成分C_25,4を加えて25個となる。四つの最大BD点は、その四26次元成分の滑らかな点に帰属する（本文 `prop:maximal-bd-gaussian-membership`, `thm:cg-pair`）。同じ支持クラス内の全特殊点の同型は、依然として支持だけからは結論していない。
 
 ## 6. CGの全局変形・Heisenberg・楕円型の同定
 
@@ -81,7 +81,9 @@ g(z)\cdot\Pi_-(q(z)/3,z^5/q(z))=q(z)\Psi_-(1,z)
 
 次数5直線束のFO構造のČech/Massey式は三つの互いに可換な大域bivectorsの線形族として明示でき、そのG飽和はC_+に一致する。E[5]のtheta groupによるHeisenberg不変性と純固定部分の完全分類を使う。転置族はC_-に一致。楕円幾何・全パラメータ式・階数公式の証明は [elliptic_geometry.md](elliptic_geometry.md) と本文 `sec:elliptic` を参照。
 
-局所表示はパラメータ表示の存在を意味し、全特殊軌道の同型条件まで決定していない。また高階数の束からのFO族について、rank r=1,2,3,4に対する一般階数6,6,2,6は証明したが、r=2と反転Gaussian、r=3とGaussian、r=4と転置族との一致は未証明である。
+局所表示はパラメータ表示の存在を意味し、全特殊軌道の同型条件まで決定していない。degree5・rank r=1,2,3,4のFO族の閉包は、順にC_+、C_ref、C_rat、C_-と確定した（`thm:all-stable-fo-components`）。順序付きlevel5で追加被覆なしにP¹からH5固定射影スキームへ写り、群の完全性が定数像を、平面の交差が平面像を、種数がBring像を除く。四つの五次曲線を一般階数とP⁴上の零点集合で区別する。逆球面twistの普遍拡張でrankを5増やしてもFO構造はG＋scaleで変わらない（`prop:fo-rank-periodicity`）。従って任意の正のrankを四つの剰余へ還元できる（`cor:all-positive-rank-fo`）。固定楕円曲線の明示パラメータ対応は未決。
+
+`thm:pure-symplectic-uniqueness` により、純スキーム Z_± の階数6開部分は既知成分C_±の滑らかな26次元開部分に一致する。一般rank6の構造をある2-planeで評価し、3＋2分解の最大重みへ退化すると、純−では非退化3×3対称行列、純＋では可逆な3×3行列という唯一のLevi軌道へ移る。両模型の純Jacobi階数100から証明する。従ってF12⊂C_-も解決し、両pureの未知成分はrank≤4。詳細と厳密行列は `notes/pure_structure.md` と主原稿を参照。
 
 ## 7. 最小twistと除数因子付きの構造
 
@@ -92,6 +94,10 @@ Cauchy分解から∧²T(-1)の一方の直和因子はSym²Qであり、H⁰(Sy
 `thm:factorized-minimal-twist` は μ(q,s) がPoissonとなる条件を分類する。rank q=1 なら任意のs、rank q=2,3ならs(im q,V)=0、rank q=4,5では非零解なし。被約な像は14次元族F14と12次元族F12の和である。一般階数はそれぞれ2と6。F14の一般点σはC_-に入らず、純20次元成分D20に入る。
 
 `thm:pure-twenty` のD20は二つの垂直構造B(v,s)+B(w,t)、s(w,-)=t(v,-)=0の閉包である。一般階数4、Gの開軌道を持ち、pure tangent次元20。一般点qでfull tangent次元38であり、純+のcompatibleな二方向によりmixed族へ変形する。従ってD20は全Poissonスキームの成分ではない（`prop:pure-twenty-mixed`）。さらに18個の法方向の二次障害を計算し、局所次元26以下を証明した。qの4次元可換冪零安定化Lie環aによる族 q+ρ(Λ²a) は軌道込みで26次元を持つので、全Poisson成分 C_nil となる。D20⊊C_nil。一般軌道20、一般階数6で、H5由来の五つの26次元成分（一般軌道24）とは異なる。
+
+同じqから、六パラメータの次数6以下の多項式族Φ4を構成した（`thm:rank-four-component`）。全Jacobiと6次Pfaffianはパラメータ付きで恒等0、指定4次Pfaffianは−960であり、一般階数4。基点で族＋軌道の微分階数26、指定標本でJacobi階数226から、G飽和閉包 C_4 は全体の26次元成分となる。既知の26次元成分の一般階数は2または6なので相異なる。D20⊂C_nil∩C_4であるが、交わり全体は未決。標本は滑らかで軌道22、一般軌道次元は未決。
+
+`thm:twenty-five-rank-four-component` は、同じqからの五パラメータ二次族Ψによって25次元・一般階数4の成分 C_25,4 を与える。法方向はN4,N12,N13,N14,N17。h=x4x17で局所化した二次障害の次元は5以下で、19逐次所属恒等式と18564部分集合の検査で証明する。h≠0の曲線の接方向と被約成分の等次元接錐により、これを含む全成分の次元は25以下。標本orbit22なので、既知25次元r型四成分の全点orbit≤21と区別できる。標本の接空間27は一般非被約性を意味しない。有限安定化元gで交換される二つの5次元線形方向は同じC_25,4に属する。
 
 `prop:projective-poisson-projection` は全Poisson構造のP(V)への下降を与える。純W_-の条件は1024型のみ、純W_+はそれに224型を加えたもの。転置はpure+をpure−へ送るが逆は偽で、σが反例である。証明の所在と計算入力は [pure_structure.md](pure_structure.md) を参照。
 
@@ -148,13 +154,72 @@ Bring曲線のアフィン模型は
 f(t,w)=(w-2)(w-4)^2+4t^5(w-6)=0.
 \]
 
-x=(w−4)/2, y=−t により、既知の巡回模型 (x−1)y⁵=(x+1)x² に一致する。t⁵=−(w−2)(w−4)²/[4(w−6)] から絶対既約性と、w=2,4,6,∞での完全分岐により種数4を得る。曲線の次数15の完全線形系の12座標がH5固定空間を張る。射影化したC_Bの一般PGL5粗商は、B上のA5作用を用いて有理曲線と証明できる（`prop:bring-rational-quotient`）。個々の軌道の同型条件や境界まで分類したものではない。
+x=(w−4)/2, y=−t により、既知の巡回模型 (x−1)y⁵=(x+1)x² に一致する。t⁵=−(w−2)(w−4)²/[4(w−6)] から絶対既約性と、w=2,4,6,∞での完全分岐により種数4を得る。曲線の次数15の完全線形系の12座標がH5固定空間を張る。射影化したC_Bの一般PGL5粗商は B/A5≅P¹ と双有理同型であり、Bからの一般次数は60である（`prop:bring-rational-quotient`）。一般点のベクトルの安定化群はH5（25元）、射影安定化群はH5⋊〈J〉（50元）。従って一般の固定Bring点どうしがG共役となる条件は、A5軌道が一致することである。証明は、Gaussian射影のq5,2の零点集合である偏極付き楕円scrollの自己同型群による上界50と、唯一のSylow5部分群を使う。特異fiberや特別な安定化群を持つ境界の同型条件は未分類である。
 
 `verify_genus4_component.py` は分母を払った族の23個のJacobi係数がQ[t,w]/(f)で零であることを確認する。有限体点 t=1,w=305 mod65521 では orbit24、family26、Jacobi226 の非零小行列式を得る。fがwについてmonicな整数モデル上で、これらは標数0の関数の非消滅を証明するために使う。有限体点を複素点と呼ばない。一般階数6、反転後も階数6かつ非Poisson、両純射影非零、orbit24により、従来の21成分と区別する。
+
+### Gaussianの基底楕円曲線と非零2-torsion
+
+**同定済み。** 本文 `prop:bring-two-torsion` に証明を置く。Gaussian族 Γ(1,t) の五つのPlücker一次式の共通零点を E_t とする。e_i= p̃_{i,i+1}, d_i=p̃_{i,i+2} とおけば、e_i+td_{i+2}=0 をPlücker関係へ代入した五つの式は
+
+\[
+td_i^2+t^2d_{i-1}d_{i+1}-d_{i-2}d_{i+2}=0.
+\]
+
+x_i=d_{2i} により、これは Kaneko–Kuwata の Bianchi 楕円正規五次曲線の式(1.1)、φ=t となる。ξ=(4−w)/2 によって f(t,w)=−8(ξ³−ξ²+t⁵ξ+t⁵) であり、同論文の式(4.4)、定理4.1はこの三次被覆を E_t の非零2-torsion点を選ぶ曲線と同定する。対応する点は
+
+\[
+(x_0:x_1:x_2:x_3:x_4)
+=(t^3(\xi+1):t\xi:\xi^2:\xi^2:t\xi).
+\]
+
+従って B は X(Γ(5)∩Γ₀(2)) の模型である。これはパラメータ曲線の幾何的同定であり、G共役によるPoisson構造の全同型条件ではない。さらに全大域係数の比較で pr_+Π_B(t,w)=40t²pr_+Γ(1,t) が成立するので、パラメータ t は実際のGaussian射影とも整合する。`verify_genus4_component.py` は五つのPlücker代入、Bianchi方程式、三次式、射影恒等式を有理数係数で検証する。
+
+一次資料：M. Kaneko–M. Kuwata, *Bianchi's elliptic quintic curves and several modular function fields of level ten*, Frontiers in Combinatorics and Number Theory **1** (2026), 1–15, DOI [10.3934/fcnt.2026001](https://doi.org/10.3934/fcnt.2026001)、[arXiv:2510.27395v2](https://arxiv.org/html/2510.27395v2)。式番号はarXiv v2による。楕円曲線と2-torsionによるBring曲線の記述自体は既知であり、本研究で計算したPoisson族・射影・全成分性との関係を区別する。
+
+### 5-isogenousなTate表示
+
+u=t⁵ とおき、別のTate曲線
+
+\[
+E_u:\quad Y^2+(1+u)XY+uY=X^3+uX^2
+\]
+
+を考える。その判別式は −u⁵(u²+11u−1)、c₄は u⁴+12u³+14u²−12u+1 である。P=(0,0) に対して 2P=(−u,u²), 3P=(−u,0)=−2P となるので、滑らかな一般fiberでPは位数5を持つ。二倍写像の核の非零点は
+
+\[
+4X^3+(u^2+6u+1)X^2+2(u^2+u)X+u^2=0,
+\qquad 2Y+(1+u)X+u=0
+\]
+
+で与えられる。Bring模型上で
+
+\[
+X=-\frac{(w-4)^2}{(w-6)^2}
+\]
+
+を代入すると、この三次式は f(t,w) を法として零になる。逆写像は
+
+\[
+w=\frac{6u(X+1)^2+26X^2+6X}{u(X+1)^2+5X^2+X}.
+\]
+
+従って、tに関するBring曲線の次数3の関数体拡大は、上のTate曲線で非零2-torsion点を一つ選ぶ三次拡大と同型である。逆式の分母は関数体内で非零であり、分母を払った逆写像恒等式は 4(w−5)²f(t,w)=0 に一致する。正逆の恒等式を `verify_genus4_component.py` が整数多項式演算で確認する。
+
+このTate曲線はGaussian線形切断 E_t 自身ではない。例えば j は t=0 で極位数25を持ち、E_t の極位数5と異なる。両者は5-isogenousであることも確認できる。Tate曲線を短いWeierstrass形へ直し、P=(0,0)が生成する位数5の部分群についてVélu公式を適用すると、商の不変量は
+
+\[
+\begin{aligned}
+c'_4&=u^4-228u^3+494u^2+228u+1,\\
+c'_6&=-u^6-522u^5+10005u^4+10005u^2+522u-1.
+\end{aligned}
+\]
+
+これらは Kaneko–Kuwata 命題3.1のBianchi曲線の短いWeierstrass形の係数と、u=t⁵ により完全に一致する。Véluの和では非零核点 ±P,±2P の短い x 座標が b₂/12 と b₂/12−u を各2回取り、A′=A−5∑(3x_Q²+A), B′=B−7∑(5x_Q³+3Ax_Q+2B) を使う。この有理数係数計算も同じ検証コードへ収める。公式の正確な規約は [A. Sutherland, 18.783 Lecture 5 (2023), slide 13](https://math.mit.edu/classes/18.783/2023/LectureSlides5.pdf) を参照。これにより、二つの楕円曲線の2-torsion被覆が同型になることも説明される。主原稿の有理粗商の証明はこの補助Tate表示には依存しない。
 
 ## 12. 次の着手順序
 
 1. 42・38変数idealを再生成し、既知C_-・C_+・D20との比較、飽和、素分解を行う。純二表現の1024/224型条件とP⁴への下降を簡約に用いる。
 2. mixed94変数について、重みを保った段階的消去を改善し、既知成分のmixed部分の局所枝との対応を付ける。各r型成分の純二表現への射影も明示して比較する。
-3. 分解済みのH5固定スキームを用いて、全stable-bundle FO族と五つの26次元成分を比較する。全Poisson成分の一般点がH5を持つとは仮定しない。Bring曲線の正規化群作用と同型条件も調べる。
+3. 解決したdegree5・全正階数のFO成分同定を使い、明示パラメータ・境界・Bring族との幾何的比較を進める。全Poisson成分の一般点がH5を持つとは仮定しない。Bring曲線の正規化群作用と同型条件も調べる。
 4. 成分の境界・交点・特殊安定化群を調べ、同型の条件を記述する。先行研究の具体的な仮定と本稿の新規性の確認を並行する。

@@ -1,0 +1,168 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.4
+\section{一般階数4の26次元成分}\label{sec:rank-four-component}
+
+純20次元成分$\mathcal D_{20}$の開軌道代表$q$から、
+$C_{\mathrm{nil}}$とは異なる26次元成分を構成する。
+この成分の一般階数は4である。
+以下の族は六つのパラメータについて明示的な多項式であり、
+全Jacobi恒等式と全Pfaffianの消滅をパラメータ付きで検査する。
+
+\subsection{六パラメータの明示式}
+
+行列$A,B\in\mathfrak{gl}_5$に対して
+$A\wedge_\rho B:=\rho(A)\wedge\rho(B)$と略記する。
+$H_i=E_{ii}-E_{55}$（$1\le i\le4$）とし、
+\[
+ D=4H_1-2H_2-H_3,\qquad
+ T=E_{23}+E_{54},\qquad C=E_{43}-E_{52}
+\]
+および
+\[
+ K=4E_{12}\wedge_\rho E_{23}
+    +E_{13}\wedge_\rho(H_3-2H_2)
+    +4E_{14}\wedge_\rho E_{43}
+\]
+を用いる。21個の大域bivectorを表\ref{tab:rank-four-basis}で定める。
+
+\begin{table}[htbp]
+\centering
+\caption{一般階数4の族を記述するbivector。}
+\label{tab:rank-four-basis}
+\begin{tabular}{clcl}
+\toprule
+$i$&$A_i$&$i$&$A_i$\\\midrule
+0&$E_{12}\wedge_\rho E_{15}$&11&$E_{14}\wedge_\rho E_{24}$\\
+1&$K$&12&$E_{14}\wedge_\rho E_{42}$\\
+2&$E_{13}\wedge_\rho E_{15}$&13&$E_{14}\wedge_\rho E_{53}$\\
+3&$E_{13}\wedge_\rho T$&14&$E_{14}\wedge_\rho D$\\
+4&$E_{13}\wedge_\rho E_{24}$&15&$E_{12}\wedge_\rho E_{24}$\\
+5&$E_{13}\wedge_\rho E_{42}$&16&$E_{12}\wedge_\rho T$\\
+6&$E_{13}\wedge_\rho C$&17&$-E_{12}\wedge_\rho D$\\
+7&$E_{13}\wedge_\rho E_{53}$&18&$E_{12}\wedge_\rho E_{42}$\\
+8&$E_{13}\wedge_\rho D$&19&$-E_{12}\wedge_\rho C$\\
+9&$E_{14}\wedge_\rho E_{15}$&20&$E_{12}\wedge_\rho E_{53}$\\
+10&$E_{14}\wedge_\rho T$&&\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+パラメータを$\mathbf t=(r,u,w,m,n,p)$とし、
+\[
+ d=rw+u-1,\qquad e=rw+2u-1,\qquad z=nr-m
+\]
+と置く。$d\ne0$上で次の係数を定める。
+\begin{align*}
+ f_0&=\frac{nr(5u+1)}2,&
+ f_1&=-\frac{nr}2,&
+ f_2&=-n^2r^2-\frac{5nruz}{2d},\\
+ f_3&=\frac{z^2}{d},&
+ f_4&=-\frac{rze}{d},&
+ f_5&=-\frac{wz}{d},\\
+ f_6&=\frac{nz}{d},&
+ f_7&=-\frac{pz}{d},&
+ f_8&=\frac{nr}2+\frac{uz}{d},\\
+ f_9&=\frac{5nr^2u}2,&
+ f_{10}&=-rz,&
+ f_{11}&=r^2e,\\
+ f_{12}&=rw,&
+ f_{13}&=pr,&
+ f_{14}&=-ru.
+\end{align*}
+残る六成分は
+\[
+ (f_{15},f_{16},f_{17},f_{18},f_{19},f_{20})=(re,m,u,w,n,p)
+\]
+とする。
+分母を払った
+\begin{equation}\label{eq:rank-four-polynomial-family}
+ \Phi_4(\mathbf t)=-2d\left(q+\sum_{i=0}^{20}f_i(\mathbf t)A_i\right)
+\end{equation}
+は、全$\A^6$上で定義された全次数6以下の多項式族である。
+特に$\Phi_4(0)=2q$となる。
+
+\begin{theorem}\label{thm:rank-four-component}
+\[
+ C_4:=\overline{G\Phi_4(\A^6)}
+\]
+は全$\Pois(X)$の26次元既約成分であり、一般Poisson階数は4である。
+$\mathcal D_{20}$は$C_4$にも含まれる。
+パラメータ$(r,u,w,m,n,p)=(1,2,3,4,5,6)$の点は
+全Poissonスキームの滑らかな点であり、その$G$軌道の次元は22である。
+\end{theorem}
+
+\begin{proof}
+大セルの六変数とパラメータ六変数を合わせた整数係数多項式環で、
+$\Phi_4$の15個のbivector係数は合計1176項を持つ。
+各Jacobi係数を、微分を大セルの六変数だけに作用させて展開すると、
+全て厳密に零となる。
+また$6\times6$ Pfaffianもパラメータ付きで恒等的に零となる。
+これらの恒等式は\texttt{scripts/verify\_rank\_four\_component.py}で、
+Python標準ライブラリによる整数係数の疎多項式演算だけで再計算する。
+従って全パラメータでPoisson条件が成立し、階数は4以下である。
+
+$\mathbf t=0$における六つのパラメータ微分と$G\cdot2q$の軌道方向を合わせた階数は26である。
+一方、指定したパラメータ$(1,2,3,4,5,6)$におけるJacobi微分の階数は
+$\mathbb Q$上で226であり、その点の全Poisson接空間次元は26である。
+$C_4$は既約な像閉包なので、前者の階数から次元は26以上、
+後者の接空間から26以下である。
+従って$C_4$は26次元の既約成分であり、指定点は滑らかである。
+この点の軌道方向の正確な階数は22である。
+各階数について、同じコードが有理数上の消去と非零有限体小行列式を確認し、
+結果を\texttt{certificates/rank\_four\_component.json}と照合する。
+
+指定したパラメータと大セルの点$(x_0,\ldots,x_5)=(1,0,0,1,2,3)$において、
+座標$0,1,2,4$に対応する$4\times4$ Pfaffianは$-960$となる。
+従って一般階数はちょうど4である。
+最後に、cocharacter$\operatorname{diag}(t,1,1,t,t)$は$q$を$tq$へ写すので、
+$\Phi_4(0)=2q$から$q\in C_4$を得る。
+$G$不変性と閉性により$\mathcal D_{20}=\overline{Gq}\subset C_4$となる。
+\end{proof}
+
+\subsection{二つの六次元局所方向を交換する対称性}
+
+前節の18個の法方向の基底を$\bar N_0,\ldots,\bar N_{17}$と書く。
+有理表示$q+\sum f_iA_i$の$q$における法接空間は
+\[
+ L_1=\langle\bar N_0,\bar N_4,\bar N_5,
+                   \bar N_{12},\bar N_{13},\bar N_{14}\rangle
+\]
+である。
+$\kappa^3=2$とし、置換行列$P=(15)(23)$に対して
+\[
+ g=\operatorname{diag}(1,2,\kappa,\kappa^2,2\kappa)P
+\]
+と置くと、$gq=q$、$g^2=2\kappa I$となる。
+法空間上の作用は
+\begin{align*}
+ g\bar N_0&=-\kappa^2\bar N_1,&
+ g\bar N_4&=-\kappa\bar N_6,&
+ g\bar N_5&=2\bar N_{11},\\
+ g\bar N_{12}&=-2\kappa\bar N_{17},&
+ g\bar N_{13}&=\kappa^2\bar N_{16},&
+ g\bar N_{14}&=-\bar N_{14}
+\end{align*}
+である。従って$g$は$L_1$と
+\[
+ L_2=\langle\bar N_1,\bar N_6,\bar N_{11},
+                   \bar N_{14},\bar N_{16},\bar N_{17}\rangle
+\]
+を交換する。
+この等式は$\mathbb Q(\kappa)$の基底$1,\kappa,\kappa^2$ごとに、
+軌道接空間を法とした全大セル係数の比較で検証する。
+同じ\texttt{verify\_rank\_four\_component.py}がその検査も行う。
+
+したがって二次障害の零点集合に現れる二つの6次元線形方向$L_1,L_2$は、
+族とその$g$像により、同じ大域成分$C_4$内の実際の変形で実現される。
+これらを二つの相異なる大域成分として数えることはできない。
+
+次元により$C_4$は17個の$r$行列型成分と異なる。
+既出の26次元成分の一般階数は2または6なので、一般階数4の$C_4$はそれらとも異なる。
+これにより、相異なる全Poisson成分の下界はさらに一つ増える。
+また
+\[
+ \mathcal D_{20}\subset C_{\mathrm{nil}}\cap C_4
+\]
+という20次元の共通部分が得られる。
+これは交わり全体を決定した主張ではない。
+指定標本での軌道次元22と、成分全体の一般軌道次元の決定も区別する。

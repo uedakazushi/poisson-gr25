@@ -1,6 +1,6 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-06 / v0.3
-\section{二つの純表現に属する楕円型成分}\label{sec:elliptic}
+% 2026-12-06 / v0.5
+\section{楕円型構成と四つのFO成分}\label{sec:elliptic}
 
 本節では、三次元線形族の$G$飽和から二つの26次元既約成分を構成する。
 一方の族は次数5の直線束のFeigin--Odesskii構成から導かれるが、
@@ -9,6 +9,9 @@ Poisson性と成分性の証明は、以下に示す有限個の行列単位の�
 この二成分を純Heisenberg族および二つのCremmer--Gervais型成分と同定する。
 同定には全パラメータでのČech式とtheta groupによる不変性を使い、
 同じ次元や純表現に属することだけから結論しない。
+さらに全Heisenberg固定スキームの分類とlevel構造を用いて、
+次数5のstable bundleによるFO構成を四つの26次元成分へ同定する。
+束の任意の正階数はinverse spherical twistによって5を法とする剰余へ還元できる。
 
 \subsection{明示的な三次元線形族}
 
@@ -384,10 +387,285 @@ $\mathcal E_-\subset\mathcal C_-$、さらに等号が得られる。
 この議論は$\mathsf T$が全Poissonスキームを保存することを仮定しない。
 \end{proof}
 
-\begin{remark}
-転置族を階数4、次数5のFO構成と同定すること、
-階数3、次数5のFO構成を$\Crat$と同定することは残る問題である。
-系\ref{cor:fo-generic-ranks}の階数の一致だけではこれらの同定は従わない。
-定理\ref{thm:elliptic-heisenberg}は二つの純成分について異なる構成を結び付けるが、
-全Poissonスキームの網羅性は主張しない。
-\end{remark}
+\subsection{レベル構造による四つの固定曲線への帰着}
+
+以下では束の階数を$1\le r\le4$、次数を5に固定する。
+原始5乗根$\zeta$を選び、$Y(5)$を順序付きsymplectic level 5構造を持つ
+滑らかな楕円曲線のmoduli曲線とする。
+各曲線$(C,0)$上で$\det\xi\simeq\OO_C(5\cdot0)$を課す。
+Atiyahの一意性\cite[Theorem 7直後のCorollary (i)]{Atiyah57}から、
+この条件を満たすstable bundle $\xi$の同型類は一意である。
+一般のdegree 5のdeterminantも平行移動でこの形に移るので、
+この正規化は$G$同型類の比較を制限しない。
+
+\begin{lemma}\label{lem:fo-level-descent}
+FO構造の射影類は代数的写像
+\[
+ f_r:Y(5)\longrightarrow
+ Z_H:=\PP\bigl(\Pois(X)^{H_5}\bigr)
+\]
+を定める。交換子指標に応じて両群を同一視すると、
+これはレベル構造の変換と$N_G(H_5)/H_5$の作用に関して同変であり、
+追加の有限被覆を必要としない。
+さらに$X(5)\simeq\PP^1$への一意的な延長$\bar f_r$を持つ。
+\end{lemma}
+
+\begin{proof}
+$\xi$を保存する平行移動の群を$K(\xi)$とすると、
+determinantによる一意性から$K(\xi)=C[5]$である。
+simple bundle $\xi$のtheta group $\mathcal G(\xi)$は$C[5]$の
+$\C^*$による中心拡大である。
+determinantの準同型は中心上で$z\mapsto z^r$なので、交換子pairingは
+\[
+ e_\xi(x,y)^r=e_{\det\xi}(x,y)
+\]
+を満たす。右辺は非退化であり、$r$は5と互いに素なので、左辺も非退化である。
+Mumfordのtheta groupの議論\cite[Section 1]{Mumford66}、または
+固有ベクトルを巡回させる直接計算により、5次元空間
+$\Ext^1(\xi,\OO_C)$での射影作用はSchr\"odinger表現となる。
+Massey productとSerre pairingの自然性は補題\ref{lem:fo-theta-invariance}と同じであり、
+この作用はFO構造を保存する。
+
+順序付きlevel構造を$(P,Q)$とする。
+その二つの射影作用は、束の同型のスカラー倍によらず一意に定まる。
+交換子は、$r$と双対の規約で決まる固定の原始5乗根$\zeta^{k_r}$である。
+従って射影基底を選んで、この順序付き対を
+$(D,S^{k_r})$へ移せる。
+ここで、この対の$\PGL_5$内の中心化群はちょうど$H_5$である。
+実際、射影的に$D,S$と可換な行列$A$は
+$ADA^{-1}=\alpha D$、$ASA^{-1}=\beta S$を満たし、
+$\alpha^5=\beta^5=1$となる。
+ある$D^aS^b$で割ると両者と線形に可換するため、
+Schr\"odinger表現の既約性からスカラー行列となる。
+従って二つの射影基底の差は$H_5$に属し、FO tensorを変えない。
+liftの正規化に現れる5乗根や固有ベクトルの選択は、この中で消える。
+
+相対stable bundleは局所的に選べ、重なり上の同型の曖昧さはスカラーである。
+相対拡張束の完全列、接続写像およびtrace pairingによるFO構成
+\cite[Lemma 2.2.1の証明]{HP25}は代数的でbase changeと可換である。
+従って局所的なtensorは上記の射影基底により降下する。
+束のスカラー自己同型も、楕円微分形式の非零スカラー倍も、射影類には影響しない。
+各滑らかな曲線でtensorが非零であることは系\ref{cor:fo-generic-ranks}による。
+これで$f_r$が得られ、構成からlevel変換に関する同変性も従う。
+$(P,Q)$を$(-P,-Q)$に移す中心元は、後述のとおりtargetにも射影的に自明に作用する。
+
+最後に$\Gamma(5)$の像の$\operatorname{PSL}_2(\mathbb Z)$内の指数は60、cuspは12個であり、
+楕円固定点はない。従って
+$g(X(5))=1+60/12-12/2=0$である。
+滑らかな完備曲線から射影スキームへの有理写像は延長するので、
+$\bar f_r:\PP^1\to Z_H$を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:fo-four-curves}
+$\bar f_r$は非定数であり、その像は
+定理\ref{thm:heis-full}の四つの有理正規五次曲線のいずれかに等しい。
+12個の射影平面およびBring曲線には含まれない。
+\end{theorem}
+
+\begin{proof}
+Schr\"odinger群の交換子を保つ正規化群の作用は
+\[
+ N_G(H_5)/H_5\simeq\SL_2(\mathbb F_5)
+\]
+を与える。核が$H_5$であることは前補題の中心化群の計算による。
+式\eqref{eq:heis-planes}の$F,Q$が標準生成元を実現するので全射でもある。
+この群は完全群である。例えば$h=\operatorname{diag}(2,3)$による
+上三角unipotent行列$u(t)$の交換子は$u(3t)$であり、
+下三角の場合も同様なので、群を生成する二つのunipotent部分群が交換子群に入る。
+
+中心$-I$の代表は$J(e_i)=e_{-i}$である。
+固定空間の基底に対し
+\[
+ Jc_d=-c_d,\qquad Jb_{dr}=-b_{dr}
+\]
+となる。後者は和の添字を$j=-i-r$に移し、wedgeの二因子を交換すれば分かる。
+従って$J$は$W^{H_5}$全体に$-\mathrm{id}$で作用する。
+もし$\bar f_r$が定数なら、その像の直線は$\SL_2(\mathbb F_5)$の
+1次元表現となる。しかし完全群の1次元表現は自明であり、中心の作用と矛盾する。
+従って像は既約曲線である。
+
+像は正規化群不変である。
+もし式\eqref{eq:heis-planes}の平面の一つに含まれれば、共役して
+$\PP(L_i)$に含まれるとでき、同時に$\PP(FL_i)$にも含まれる。
+しかし$L_i\cap FL_i=0$である。
+これは定理\ref{thm:heis-full}の交差計算に含まれ、
+$F$の固定空間上の表示からも直接確認できる。
+従って平面への包含はない。
+また$\PP^1$から種数4の滑らかな曲線への非定数写像は
+Riemann--Hurwitzに反するので、Bring曲線も像にならない。
+定理\ref{thm:heis-full}の尽性から、残る四つの五次曲線の一つが像である。
+\end{proof}
+
+\begin{corollary}\label{cor:rank-three-gaussian}
+階数3、次数5のstable bundleに付随するFO族を、楕円曲線、基底および
+非零スカラーについて動かした閉包は$\Crat$に等しい。
+\end{corollary}
+
+\begin{proof}
+系\ref{cor:fo-generic-ranks}によりこの族は一般階数2である。
+定理\ref{thm:fo-four-curves}の四曲線のうち、一般階数2なのはGaussian曲線のみである。
+その曲線全体が射影像であるため、スカラーと$G$作用を加えた閉包は$\Crat$となる。
+\end{proof}
+
+\subsection{射影空間へのFO構造の下降と四成分の同定}
+
+\begin{lemma}\label{lem:fo-projective-naturality}
+$V=\Ext^1(\xi,\OO_C)$とする。
+命題\ref{prop:projective-poisson-projection}の
+$\operatorname{pr}_+:H^0(\Gr(2,V),\wedge^2T)\to H^0(\PP(V),\wedge^2T)$は、
+同じ$\xi$と同じ楕円微分形式から構成したFO tensorを対応させる。
+\end{lemma}
+
+\begin{proof}
+$L=\C u\subset V$と$\alpha,\beta\in L^\perp$を取る。
+$L\subset U\subset\ker\alpha\cap\ker\beta$を満たす2次元部分空間$U$を選べる。
+$u\otimes\alpha,u\otimes\beta$は、トレース形式で同一視した
+$T_L^*\PP(V)$と$T_U^*\Gr(2,V)$の双方に属する。
+任意のLie作用から来る二重ベクトル場は、この二元上で同じ値を持つので、
+$\operatorname{pr}_+$の評価もこれで計算できる。
+
+Hua--PolishchukのMassey表示\cite[Lemma 2.2.1, Proposition 2.2.2]{HP25}を
+この二元に適用すると、Grassmannian側の値は
+\[
+ \bigl\langle m_3(\alpha,u,\beta),u\bigr\rangle
+\]
+となる。これは$\dim W=1$の同じ式、すなわち$\PP(V)$上のFO tensorの値である。
+任意の$\alpha,\beta$で一致するため、大域的な等式を得る。
+全体符号は両側で同じMassey productの規約を採用する。
+\end{proof}
+
+\begin{lemma}\label{lem:rank-four-projective-zero}
+階数4、次数5のstable bundle $\xi$に対して、$\PP\Ext^1(\xi,\OO_C)$上の
+FO tensorは恒等的に零である。
+\end{lemma}
+
+\begin{proof}
+相異なる次数1の直線束$L_1,\ldots,L_5$を、積が$\det\xi$となるように選ぶ。
+それぞれの非零切断の零点も相異なるとできる。
+$E=\bigoplus_iL_i$への全成分が非零な切断は部分束$\OO_C\subset E$を与える。
+商$\xi'$がstableでなければ、階数$k\le3$、次数$\ge k+1$の不安定化部分束があり、
+その$E$内の逆像は階数$k+1$、傾斜$\ge1$となる。
+$E$は傾斜1のpolystable bundleなので、等号が成り立ち、この逆像は
+相異なる$L_i$の真部分直和である。しかしそれは全成分が非零の切断を含まない。
+従って$\xi'$はstableであり、determinantの一意性から$\xi'\simeq\xi$である。
+
+この拡張の近傍ではmiddle termの半安定性は開条件である。
+半安定な階数5、次数5の束はAtiyahの分類によって
+$h^0\End E\ge5$を満たす。
+命題\ref{prop:fo-rank}の式を$d=1$に適用すると
+$\operatorname{rank}\Pi=5-h^0\End E=0$となる。
+従って射影空間の非空開集合でtensorが零であり、大域的に零である。
+この結論は$q_{5,4}=0$という既知の性質とも一致する
+\cite[Proposition 5.5]{CKSalgebras20}。
+\end{proof}
+
+\begin{theorem}\label{thm:all-stable-fo-components}
+$\mathcal F_r$を、滑らかな楕円曲線上の階数$r\in\{1,2,3,4\}$、次数5の
+stable bundleに付随する$\Gr(2,5)$上のFO構造について、
+基底とスカラーも動かして得る集合のZariski閉包とする。このとき
+\[
+ \mathcal F_1=\mathcal C_+,\qquad
+ \mathcal F_2=\mathcal C_{\mathrm{ref}},\qquad
+ \mathcal F_3=\Crat,\qquad
+ \mathcal F_4=\mathcal C_-.
+\]
+従ってこれらは相異なる四つの26次元既約成分である。
+\end{theorem}
+
+\begin{proof}
+$r=1$は定理\ref{thm:elliptic-heisenberg}、$r=3$は
+系\ref{cor:rank-three-gaussian}による。
+$r=4$では補題\ref{lem:fo-projective-naturality}と
+補題\ref{lem:rank-four-projective-zero}から$\operatorname{pr}_+\Pi=0$となるので、
+族は純$W_-$内にある。定理\ref{thm:fo-four-curves}の四曲線のうち
+この条件を満たすのは$\Psi_-$のみであり、$\mathcal F_4=\mathcal C_-$を得る。
+
+$r=2$では$\PP^4$への射影は型$q_{5,2}$のFO構造であり、
+その零点集合は楕円曲線上のruled surfaceである
+\cite[Lemma 3.2.1(i), Lemma 3.2.3]{MP24}。
+一方、$r=1$の射影$q_{5,1}$の零点集合は楕円曲線そのものである
+\cite[Theorem 1.2(1)]{CKSleaves23}。
+従ってこれら二つは、基底と非零スカラーの変更を許しても同型ではない。
+$\mathcal F_2$は射影が非零なので$\mathcal C_-$ではなく、
+一般階数6なので$\Crat$でもない。
+もし$\mathcal C_+$なら、二つの非定数level写像の像がともに$\Psi_+$となり、
+滑らかな楕円曲線に対応する稠密開部分が交わる。
+これは上記の零点集合の次元の違いと矛盾する。
+従って定理\ref{thm:fo-four-curves}の残る可能性は
+$\mathcal F_2=\mathcal C_{\mathrm{ref}}$である。
+\end{proof}
+
+\subsection{球面的捻りによる束の階数の周期性}
+
+\begin{proposition}\label{prop:fo-rank-periodicity}
+$C$を滑らかな複素楕円曲線、$\xi$を次数5、正の階数$r$のstable bundleとする。
+$\gcd(r,5)=1$とし、$\xi'$を同じdeterminant、階数$r+5$のstable bundleとする。
+ある線形同型
+\[
+ \Ext^1(\xi,\OO_C)\simeq\Ext^1(\xi',\OO_C)
+\]
+によって、両Grassmannian上のFO tensorは非零スカラー倍を除いて一致する。
+この主張は$\Gr(2,5)$上の構造について成立する。
+\end{proposition}
+
+\begin{proof}
+$\OO_C$は1-spherical objectである。
+Seidel--Thomasのinverse twist
+$F=T_{\OO_C}^{-1}$はdg圏の自己同値であり
+\cite[Definition 2.7, Proposition 2.10]{ST01}、
+\[
+ F(\xi)\longrightarrow\xi\longrightarrow
+ \operatorname{RHom}(\xi,\OO_C)^*\otimes\OO_C
+ \longrightarrow F(\xi)[1]
+\]
+という三角形を持つ。
+正傾斜から$\Hom(\xi,\OO_C)=0$、Riemann--Rochから
+$\dim\Ext^1(\xi,\OO_C)=5$なので、これは完全列
+\[
+ 0\longrightarrow\Ext^1(\xi,\OO_C)^*\otimes\OO_C
+ \longrightarrow F(\xi)\longrightarrow\xi\longrightarrow0
+\]
+を与える。従って$F(\xi)$は階数$r+5$、次数5で同じdeterminantを持つ束である。
+自己同値はsimple性を保つ。
+楕円曲線上のindecomposable bundleは半安定であり、
+$\gcd(r+5,5)=1$だから$F(\xi)$はstableである。
+determinantによる一意性\cite[Theorem 7とそのCorollary (i)]{Atiyah57}から
+$F(\xi)\simeq\xi'$となる。
+
+同じinverse twistを$\OO_C$に適用すると、
+$\operatorname{RHom}(\OO_C,\OO_C)^*\simeq\C\oplus\C[1]$の
+恒等写像の成分を打ち消して$F(\OO_C)\simeq\OO_C$を得る。
+従って$F$は表示のExt空間の線形同型を誘導する。
+さらに$F$はdg自己同値なので、compositionと定義されたtriple Massey productを保つ。
+FO pairing\cite[Lemma 2.2.1]{HP25}はこのMassey productと、
+合成後の$\Ext^1(\OO_C,\OO_C)$へのtraceで表される。
+この1次元空間上で、$F$と選んだ$F(\OO_C)\simeq\OO_C$は
+traceを一つの非零スカラー倍に変えるだけである。
+Massey productの不定性は同補題の余接条件の下で消える。
+$F(\OO_C^{\oplus2})\simeq\OO_C^{\oplus2}$でも
+compositionと行列traceに同じ議論を適用できるので、
+Grassmannianの二重ベクトル場も一つの非零スカラー倍を除いて対応する。
+この議論は二つの対象とその直和のdg構造を用い、multiplicity 2を直接扱っている。
+\end{proof}
+
+\begin{corollary}\label{cor:all-positive-rank-fo}
+任意の正整数$r$で$\gcd(r,5)=1$とし、
+$\bar r\in\{1,2,3,4\}$を$r$の5を法とする剰余とする。
+次数5、階数$r$のstable bundleによるFO族の閉包は
+定理\ref{thm:all-stable-fo-components}の$\mathcal F_{\bar r}$に等しい。
+従って、任意の正の階数を許したstable-bundle FO構成の成分は
+$\mathcal C_+,\mathcal C_{\mathrm{ref}},\Crat,\mathcal C_-$の四つである。
+\end{corollary}
+
+\begin{proof}
+同じ楕円曲線と同じdegree 5のdeterminantに対して、
+階数$\bar r$のstable bundleから命題\ref{prop:fo-rank-periodicity}を反復する。
+得られる束は、determinantによる一意性から任意に与えた階数$r$の束に一致する。
+各段階でFO構造は基底と非零スカラーの変更を除いて保たれるため、
+族全体の閉包も一致する。
+\end{proof}
+
+この結論はstable-bundle FO構成の成分比較であり、
+全Poisson構造の尽性を主張しない。
+同じ一般階数から成分を同定したのでもなく、
+level構造の降下、固定スキームの完全分解、射影空間への自然性を用いている。

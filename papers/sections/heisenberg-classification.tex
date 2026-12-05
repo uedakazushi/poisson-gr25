@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-06 / v0.4
+% 2026-12-06 / v0.5
 \section{Heisenberg固定スキームの完全分解とBring曲線成分}
 \label{sec:heis-classification}
 
@@ -137,6 +137,66 @@ $\Pi_B$および$R\Pi_B$の6次Pfaffianはそれぞれ334、49569である。
 一般orbit次元24により、全点のorbit次元が22以下の17個の$r$型成分とも異なる。
 \end{proof}
 
+\subsection{Gaussianの基底楕円曲線と非零2-torsion}
+
+\begin{proposition}\label{prop:bring-two-torsion}
+式\eqref{eq:heis-gaussian}の五つの一次式$f_i(1,t)$の共通零点を$E_t\subset X$とする。
+一般の$t$で$E_t$は滑らかな楕円正規五次曲線である。
+Bring曲線の次数3の写像$B\to\PP^1_t$は、$E_t$の非零2-torsion点を一つ選ぶ被覆と同型である。
+また$\operatorname{pr}_+=(1+R)/2$に対して
+\begin{equation}\label{eq:bring-gaussian-projection}
+ \operatorname{pr}_+\Pi_B(t,w)
+ =40t^2\operatorname{pr}_+\Gamma(1,t)
+\end{equation}
+が成り立つ。
+\end{proposition}
+
+\begin{proof}
+添字を$\Z/5\Z$で取り、$e_i=\widetilde p_{i,i+1}$、
+$d_i=\widetilde p_{i,i+2}$とおく。
+$f_i(1,t)=e_i+td_{i+2}=0$を五つのPl\"ucker関係へ代入すると、
+符号を除いて
+\[
+ td_i^2+t^2d_{i-1}d_{i+1}-d_{i-2}d_{i+2}=0\quad(i\in\Z/5\Z)
+\]
+を得る。$x_i=d_{2i}$と置き$t$で割れば
+\begin{equation}\label{eq:bring-bianchi}
+ x_i^2+t x_{i+2}x_{i-2}-t^{-1}x_{i+1}x_{i-1}=0.
+\end{equation}
+これは\cite[式(1.1)]{KK26}のBianchi曲線$E_\phi$の$\phi=t$であり、
+原点は$O=(0:t:-1:1:-t)$と取れる。
+$t(t^{10}+11t^5-1)\ne0$で滑らかである
+\cite[命題3.1]{KK26}。
+
+$\xi=(4-w)/2$と置くと、恒等式
+\[
+ f(t,w)=-8(\xi^3-\xi^2+t^5\xi+t^5)
+\]
+が成り立つ。右辺の三次式は\cite[式(4.4), 定理4.1]{KK26}のものであり、
+その根$\xi$に対応する非零2-torsion点は
+\[
+ (x_0:x_1:x_2:x_3:x_4)
+ =(t^3(\xi+1):t\xi:\xi^2:\xi^2:t\xi)
+\]
+で与えられる。この座標を式\eqref{eq:bring-bianchi}へ代入した剰余は
+$f$を法としてすべて零である。
+$\xi=t x_2/x_1$により逆に復元できるので、次数3の関数体拡大が一致する。
+反転$[-1]$が$x_i\mapsto x_{-i}$であることは
+\cite[補題3.3]{KK26}で確認されている。
+従ってこの曲線は、level 5構造と非零2-torsion点を持つ楕円曲線の
+モジュラー曲線$X(\Gamma(5)\cap\Gamma_0(2))$でもある\cite[\S4]{KK26}。
+
+最後に式\eqref{eq:bring-gaussian-projection}は、
+式\eqref{eq:bring-coefficients}と\eqref{eq:heis-gaussian}を
+全大域係数について比較して得る。
+上のPl\"ucker代入、三次式、点の座標および射影の恒等式は
+\texttt{verify\_genus4\_component.py}が有理数係数で検証する。
+\end{proof}
+
+この命題は固定パラメータ曲線と、そのGaussian射影の幾何を同定する。
+異なるパラメータに対応するPoisson構造が$G$共役となる条件や、
+$\mathcal C_{\mathrm B}$全体の幾何的構成を分類したという意味ではない。
+
 \subsection{12個の線形成分と全固定ideal}
 
 $F=(\zeta^{ij})_{0\le i,j\le4}$、
@@ -220,16 +280,29 @@ Hilbert級数の一致だけによる推測ではない。
 \subsection{Bring成分の射影的な有理商}
 
 \begin{proposition}\label{prop:bring-rational-quotient}
-$\PP(\mathcal C_{\mathrm B})$の$G$作用に関するRosenlicht商は有理曲線である。
-従って、その関数体は$\C(u)$に同型である。
+$J(e_i)=e_{-i}$とおく。
+$B$のある非空な$A_5$不変開部分$B^\circ$の各点$b$について
+\[
+ \operatorname{Stab}_G(\Pi_B(b))=H_5,\qquad
+ \operatorname{Stab}_G([\Pi_B(b)])=H_5\rtimes\langle J\rangle
+\]
+であり、その位数はそれぞれ25、50である。
+$b,b'\in B^\circ$に対して
+\[
+ [\Pi_B(b)]\sim_G[\Pi_B(b')]
+ \quad\Longleftrightarrow\quad b'\in A_5\cdot b.
+\]
+従って$\PP(\mathcal C_{\mathrm B})$の$G$作用に関するRosenlicht商は
+$B/A_5\simeq\PP^1$と双有理同型であり、$B$から商への一般次数は60である。
 \end{proposition}
 
 \begin{proof}
-$H_5$の正規化群は、その標準二生成元の交換子形式を保つ。
+まず$H_5$の正規化群は、その標準二生成元の交換子形式を保つ。
 射影Schr\"odinger表現の一意性により
 $N_G(H_5)/H_5\simeq\mathrm{SL}_2(\mathbb F_5)$であり、
 上の$F,Q$がその商を生成する。
-固定部分の基底\eqref{eq:heis-basis}における直接計算は$F^2=-1$を与える。
+固定部分の基底\eqref{eq:heis-basis}における直接計算は
+$F^2=J=-1$を与える。最後の等号は$W^{H_5}$上の作用を表す。
 従って射影固定部分への作用は
 $\mathrm{PSL}_2(\mathbb F_5)\simeq A_5$を経由する。
 定理\ref{thm:heis-full}によれば$B$は唯一の次数15の曲線成分なので、この作用で保たれる。
@@ -239,6 +312,57 @@ $\mathrm{PSL}_2(\mathbb F_5)\simeq A_5$を経由する。
 \]
 を満たす。よって$A_5$作用は非自明であり、$A_5$の単純性から忠実である。
 
+次に一般点の安定化群を調べる。
+$A=\bigwedge^2V^*$、$F_t=\langle f_0(1,t),\ldots,f_4(1,t)\rangle\subset A$、
+$W_t=F_t^\perp\subset\bigwedge^2V$とおくと
+$E_t=X\cap\PP(W_t)$である。
+外積双対の同型
+\[
+ \bigwedge^5 A\simeq
+ \bigwedge^5\!\bigl(\bigwedge^2V\bigr)\otimes(\det V)^{-4}
+\]
+は$\det F_t$を$\det W_t$へ送る。
+体積形式を固定して$\mathrm{SL}(V)$表現として比較すると、
+この表現から$H^0(\PP(V),\bigwedge^2T)$への同変写像の空間は1次元である。
+これは対象の126次元既約表現が一度だけ現れるためである。
+従って、非零な二写像$\psi_+\Phi$と
+\cite[Theorem A]{MP24}の$\pi_{5,2}$は一つの非零スカラー倍を除いて一致する。
+ここで$F_t$と、そのannihilatorである$W_t$を区別している。
+式\eqref{eq:bring-gaussian-projection}から、$\psi_+\Pi_B$は
+$E_t$上のstable rank 2, degree 5 bundle
+$\mathcal V_t=\mathcal U^*|_{E_t}$に付随する$q_{5,2}$である。
+その零点集合は、偏極$\OO(1)$で埋め込まれたscroll
+\[
+ S_{E_t}\simeq\PP(\mathcal V_t^*)\subset\PP(V)
+\]
+である\cite[Lemma 2.2.1, Lemmas 3.2.1(i), 3.2.3]{MP24}。
+
+一般$t$では$j(E_t)\ne0,1728$である。
+$S_{E_t}$の射影自己同型はAlbanese写像であるrulingを保ち、
+$h\in\operatorname{Aut}(E_t)$を誘導する。
+さらに$\OO(1)$を保つので、rulingによる直像を取ると
+$h^*\mathcal V_t\simeq\mathcal V_t$を得る。
+同じ$h$を誘導する二つの自己同型の差は束の自己同型であり、
+stable性からスカラーなので射影的には自明である。
+原点を$\det\mathcal V_t\simeq\OO_{E_t}(5\cdot0)$となるように選べば、
+$h^*\det\mathcal V_t\simeq\det\mathcal V_t$を満たす自己同型は
+$E_t[5]\rtimes\{\pm1\}$の50個だけである。
+従って$\operatorname{Stab}_G([\Pi_B])$の位数は50以下である。
+ここでは偏極の保存が必要であり、束をline bundleで捻ることを許す
+抽象的なprojective bundleの自己同型を数えてはいない。
+
+一方、$H_5$は$\Pi_B$を固定し、$J$は全$W^{H_5}$で$-1$として作用する。
+よって$H_5\rtimes\langle J\rangle$の50元が射影安定化群に入る。
+これで射影安定化群の等式が従い、$H_5J$は$\Pi_B$を$-\Pi_B$へ送るので
+ベクトルそのものの安定化群は$H_5$である。
+これらが成立する開集合の全$A_5$移動の共通部分を$B^\circ$とする。
+
+$g[\Pi_B(b)]=[\Pi_B(b')]$ならば、$gH_5g^{-1}$は
+$\operatorname{Stab}_G([\Pi_B(b')])$の位数25の部分群である。
+位数50の群のSylow 5部分群は一意なので$gH_5g^{-1}=H_5$、
+すなわち$g\in N_G(H_5)$である。
+従って一般点の$G$共役はちょうど$A_5$軌道に一致する。
+
 $h=g(B/A_5)$とおく。Riemann--Hurwitz公式は
 $6=60(2h-2)+R$を与える。
 曲線上の点の安定化群は巡回的であり、$A_5$の非自明な巡回部分群の位数は2、3、5である。
@@ -247,12 +371,11 @@ $h=1$なら$R=6$となって矛盾し、$h\ge2$も不可能である。
 従って$B/A_5\simeq\PP^1$である。
 
 $G\times B\dashrightarrow\PP(\mathcal C_{\mathrm B})$は支配的で、
-一般orbit次元は24、射影成分の次元は25である。
-従って有理商の関数体は超越次数1を持ち、その$B$への引戻しは
-$A_5$不変である。これは$\C(B)^{A_5}\simeq\C(u)$の部分体であるから、
-L\"urothの定理によって自身も有理関数体である。
+一般射影安定化群は有限、射影成分の次元は25である。
+Rosenlicht商は曲線であり、上の共役条件から$B/A_5$からの写像は一般に単射である。
+標数0なのでこれは双有理同型となる。
+忠実な$A_5$作用の一般軌道は60点であるため、最後の次数の主張も従う。
 \end{proof}
 
-この命題は有理商の双有理型を決定する。
-$B$上の二点が$G$共役となることと$A_5$軌道が一致することの同値や、
-商写像の正確な一般次数までは主張していない。
+この命題は一般点の同型条件を決定する。
+特異な楕円fiberや特別な安定化群を持つ境界点の同型条件までは主張していない。

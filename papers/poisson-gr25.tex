@@ -44,9 +44,9 @@
 \DeclareMathOperator{\Ext}{Ext}
 \DeclareMathOperator{\im}{im}
 \DeclareMathOperator{\Stab}{Stab}
-\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\二十三の既約成分とHeisenberg固定スキーム}
+\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\二十五の既約成分とHeisenberg固定スキーム}
 \author{}
-\date{2026年12月6日\quad v0.4}
+\date{2026年12月6日\quad v0.5}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -54,15 +54,22 @@
 固定した最大トーラスに不変なPoissonスキームを、
 共通の6次元線形空間に沿って交わる12個の7次元線形空間の被約和として決定する。
 このスキームはCohen--Macaulayである。
-また、全Poissonスキームの中に、27次元の1成分、26次元の6成分、
-25次元の4成分、24次元の12成分、合計23個の相異なる既約成分を明示する。
-26次元の六成分は、Plücker線形系の錐、そのCauchy反転、
+また、全Poissonスキームの中に、27次元の1成分、26次元の7成分、
+25次元の5成分、24次元の12成分、合計25個の相異なる既約成分を明示する。
+26次元の七成分は、Plücker線形系の錐、そのCauchy反転、
 二つの純表現内のHeisenberg不変五次曲線、Bring曲線、
-および可換冪零安定化Lie代数による変形から構成される。
+可換冪零安定化Lie代数による変形、
+および一般階数4の六パラメータ多項式族から構成される。
+さらに、一般階数4の五パラメータ二次族から、既知の$r$型と異なる25次元成分を得る。
 全Heisenberg固定スキームは、12個の3次元線形空間、
 四つの有理正規五次曲線の錐、次数15のBring曲線の錐の被約和として決定する。
 純二成分をCremmer--Gervais点の非障害変形、
 楕円Feigin--Odesskii族とその転置族により記述する。
+さらに次数5のstable bundleによるFO族の閉包を、
+任意の正の階数について純二成分、線形系成分とその反転へすべて同定する。
+束の階数の5周期性は逆球面twistにより証明する。
+各純126次元部分の階数6開部分は、既知の純成分内の滑らかな26次元開部分に一致し、
+未知の純成分は一般階数4以下に限られる。
 成分性は全252方向のJacobi線形化、二次障害による局所次元上界と
 整数係数の非零小行列式で証明し、
 再現可能な証明書を与える。
@@ -113,8 +120,8 @@ $\Pois(X)^T$は12個の7次元線形空間の被約和であり、
 である。
 \end{theorem}
 
-\begin{theorem}[二十三の相異なる既約成分]\label{thm:main-count}
-$\Pois(\Gr(2,5))$には次の23個の相異なる既約成分がある。
+\begin{theorem}[二十五の相異なる既約成分]\label{thm:main-count}
+$\Pois(\Gr(2,5))$には次の25個の相異なる既約成分がある。
 \begin{enumerate}
 \item 表\ref{tab:bd}の17個の$r$型成分：27次元1個、25次元4個、24次元12個。
 \item $\Crat$、$\mathcal C_{\mathrm{ref}}=R(\Crat)$、$\mathcal C_+$、$\mathcal C_-$の四成分。
@@ -124,19 +131,31 @@ $\Crat$の一般階数は2、残る三成分の一般階数は6である。
 一般階数は6、一般安定化群は有限である。
 \item 可換冪零安定化群による26次元成分$C_{\mathrm{nil}}$。
 一般階数は6、一般軌道次元は20、安定化群の単位成分は$\mathbb G_a^4$である。
+\item 六パラメータ多項式族から得る26次元成分$C_4$。
+一般階数は4で、純20次元成分$\mathcal D_{20}$を$C_{\mathrm{nil}}$と共有する。
+\item 五パラメータ二次族から得る25次元成分$C_{25,4}$。
+一般階数は4で、$\mathcal D_{20}$を含み、軌道次元22の点を持つ。
 \end{enumerate}
 $\Crat$と$R(\Crat)$は$\operatorname{Cone}\Gr(5,10)$に線形同型である。
 $\mathcal C_\pm$は二つの126次元既約表現内に含まれ、
 互いに負の行列転置で同型となる。
+次数5、階数$r=1,2,3,4$のstable bundleによるFO族の閉包は
+順に$\mathcal C_+,\mathcal C_{\mathrm{ref}},\Crat,\mathcal C_-$である
+（定理\ref{thm:all-stable-fo-components}）。
+任意の正の階数については、5を法とする剰余に従って同じ四成分へ還元する
+（系\ref{cor:all-positive-rank-fo}）。
 Cremmer--Gervais型の順向き・逆向きの点はそれぞれ$\mathcal C_-$、$\mathcal C_+$の滑らかな点であり、
 明示した三パラメータ族と$G$作用がそのZariski開近傍を覆う。
 \end{theorem}
 
 証明と明示式は第\ref{sec:bd}--\ref{sec:elliptic}節と
-第\ref{sec:heis-classification}節、第\ref{sec:nilpotent-component}節に置く。
+第\ref{sec:heis-classification}節、第\ref{sec:nilpotent-component}節、
+第\ref{sec:rank-four-component}節、第\ref{sec:rank-four-twenty-five}節に置く。
 Heisenberg全固定部分は定理\ref{thm:heis-full}で完全分類する。
 また、第\ref{sec:pure-structure}節では射影空間への下降と純部分の条件を、
 第\ref{sec:pure-twenty}節では全体の成分にはならない20次元純成分を扱う。
+定理\ref{thm:pure-symplectic-uniqueness}により、両純部分の階数6開部分は既知の$\mathcal C_\pm$内で
+26次元かつ純Poissonスキームとして滑らかであり、未知の純成分は一般階数4以下に限られる。
 全分類に向けて、第\ref{sec:classification-reduction}節では
 混合部分と二つの純部分を三つの局所問題へ帰着する。
 まず、その構成の基本となる四つの例を述べる。
@@ -167,7 +186,7 @@ $G$飽和の閉包$\Cdis$は25次元で、一般の階数は4である。
 四成分はすべて、全Poissonスキームの滑らかな点を含む。
 \end{theorem}
 
-23個という下界は、全体の成分総数を決定するものではない。
+25個という下界は、全体の成分総数を決定するものではない。
 また定理\ref{thm:torus-intro}の12という数は、固定した$T$の不変部分における成分数である。
 $S_5$はこれらを推移的に置換し、その$G$飽和の閉包は一つの成分$\Cstd$となる。
 完全分類のためには、三つの局所idealに追加の最小素成分がないかを決定し、
@@ -213,7 +232,12 @@ $\C^5$上のHeisenberg不変な二次Poisson構造を扱う。
 従ってその分類をGrassmannianの固定スキームの分類として用いることはできない。
 Bring曲線そのものとその巡回五重被覆表示は既知であり
 \cite[Proposition 3.1]{Weber05}、\cite[Section 2]{BDH24}、
-本稿の寄与として扱うのはそのPoisson族への出現と全252方向での成分性である。
+level 5付き楕円曲線の非零2-torsionによるmodular表示も既知である
+\cite[Equation (4.4), Theorem 4.1]{KK26}。
+本稿ではこの模型をGaussian族の基底楕円曲線と明示的に同定し、
+Poisson族への出現、全252方向での成分性、一般点の安定化群と同型条件を証明する。
+またSeidel--Thomasの逆球面twist\cite[Definition 2.7, Proposition 2.10]{ST01}と
+Massey式の自然性から、stable-bundle FO構成の束の階数の5周期性を導く。
 
 Markarian--Polishchuk \cite{MP24}の題名にも$G(2,5)$が現れるが、
 主対象は$\PP^4$上の括弧と、周囲のGrassmannianに実現される楕円曲線であり、
@@ -1038,6 +1062,8 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/elliptic-families}
 \input{sections/pure-twenty}
 \input{sections/nilpotent-component}
+\input{sections/rank-four-component}
+\input{sections/rank-four-twenty-five}
 \input{sections/classification-reduction}
 
 \section{全分類に残る問題}\label{sec:remaining}
@@ -1055,20 +1081,23 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 本稿は全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-全Poissonスキームの23個の相異なる成分を明示した。
-純部分の20次元成分$\mathcal D_{20}$は$C_{\mathrm{nil}}$に真に含まれるため、
+全Poissonスキームの25個の相異なる成分を明示した。
+純部分の20次元成分$\mathcal D_{20}$は$C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$に真に含まれるため、
 全体の成分数に加算しない。
 全Poisson構造の完全分類を最優先目標とし、次の課題を残す。
 \begin{enumerate}
 \item 第\ref{sec:classification-reduction}節の94、42、38変数の局所問題の最小素成分を決定する。
-純部分の成分が混合成分に含まれる可能性も判定し、全体の成分数を確定する。
-\item 既知23成分との局所的な対応を付け、追加成分があれば構成する。
+純部分では階数6開部分の分類を用いて全Pfaffian係数を零とする階数4以下に絞り、
+既知純成分の境界との包含を判定する。
+純成分が混合成分に含まれる可能性も判定し、全体の成分数を確定する。
+\item 既知25成分との局所的な対応を付け、追加成分があれば構成する。
 局所idealの生成と最小素分解の完了を区別する。
 \item 階数2全体を$\Crat$と同一視せず、非代数可積分な葉、
-最小twistの因子分解可能な二族の和、$C_{\mathrm{nil}}$の高次障害・交点、
+最小twistの因子分解可能な二族の和、$C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$の高次障害・交点、
 除数因子付き構造を含む境界を分析する。
 \item 全成分の交点、正規化・特異点、特殊軌道とパラメータ間の同型条件を決定する。
-楕円型の階数2構成と$\Crat$、階数2束型のFO構造と$R(\Crat)$の比較も継続する。
+次数5・任意の正の階数の束のFO成分の一致は解決済みであり、
+固定楕円曲線の明示パラメータ対応を残す。
 \end{enumerate}
 現段階では完全分類と主張せず、成分数の下界や特定の不変部分の分類を中間成果と位置づける。
 
@@ -1129,6 +1158,8 @@ python3 scripts/verify_heisenberg_decomposition.py
 python3 scripts/verify_pure_structure.py
 python3 scripts/verify_pure_twenty.py
 python3 scripts/verify_nilpotent_component.py
+python3 scripts/verify_rank_four_component.py
+python3 scripts/verify_rank_four_twenty_five.py
 latexmk
 \end{verbatim}
 最初の検証はSymPy 1.14.0を用いて有理数上で
@@ -1145,12 +1176,16 @@ Jacobi ideal、Gröbner基底、12枝、巡回対称性、Pfaffian、Casimirを�
 Heisenberg・変形・局所還元の検証は、Heisenberg固定部分の23二次式と純五次曲線のideal、
 反転線形系、CG順逆両族の全係数Jacobi、Heisenbergとの共役式、
 楕円族の全パラメータMassey式、三点での局所sliceを扱う。
-Bring族の検証は整数モデル上の恒等式と非零小行列式を確認する。
+Bring族の検証は整数モデル上の恒等式と非零小行列式、
+Gaussian基底の2-torsion表示と射影恒等式を確認する。
 Heisenberg全固定部分の分解は、Singularを用いて素idealの交わりと元のidealを有理数上で比較する。
 純構造の検証はcharacterの重複度、最小twistのJacobi idealの根基、
+階数6の両模型の純接空間次元26と9変数Pfaffian恒等式、
 20次元純成分と混合変形の恒等式・接空間を扱う。
 可換冪零安定化群の成分では、二次障害の30個のideal所属証明を
 有理数上で展開し、単項式idealの次元上界を全31824個の部分集合について検査する。
+一般階数4の二成分では、12変数または11変数で全Jacobi・Pfaffian恒等式を確認する。
+25次元成分の局所化上界は19本の逐次所属恒等式と18564個の部分集合検査による。
 各入力と小行列式は対応するJSONに保存し、保存証明書への完全照合を行う。
 大きな局所方程式の展開は再生成コマンドで取得でき、通常の一式には重複収録しない。
 具体的な実行範囲は第\ref{sec:classification-reduction}節と

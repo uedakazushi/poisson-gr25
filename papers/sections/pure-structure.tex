@@ -1,12 +1,13 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-06 / v0.4
+% 2026-12-06 / v0.5
 \section{純部分のJacobi条件と最小twistの因子分解}\label{sec:pure-structure}
 
 本節では$R$の固有空間による記号
 $W_-=V_{(2,0,1,0)}$、$W_+=V_{(0,1,0,2)}$を用いる。
 射影空間との比較により二つの純部分のJacobi条件の違いを明らかにし、
 最小twistから得る因子分解可能な族を分類する。
-これらは純部分全体の分類とは区別する。
+さらに、両純部分の一般階数6の構造がそれぞれ既知の楕円型成分を尽くすことを示す。
+残る純部分の分類は一般階数4以下に限られる。
 
 \subsection{射影空間への一方向の下降}
 
@@ -246,3 +247,119 @@ q=e_1^2+e_2^2+e_3^2,\qquad s=e_4^*\wedge e_5^*
 この定理の二成分は、因子分解可能な軌跡における成分である。
 全純部分の既約成分、あるいは全$\Pois(X)$の既約成分であるという主張ではない。
 固定した$q$上の計算では根基を決定しており、Jacobiスキームの非被約構造も区別する。
+
+\subsection{両純部分の一般階数6の完全分類}
+
+$Z_\pm=\Pois(X)\cap W_\pm$を純Poissonスキームとし、
+$Z_\pm^{(6)}$を、$X$上の少なくとも一点で階数6となる二重ベクトル場の開部分とする。
+したがって、これは一般階数6の構造の軌跡である。
+
+\begin{theorem}\label{thm:pure-symplectic-uniqueness}
+スキームとして
+\[
+Z_-^{(6)}=(\mathcal C_-)^{(6)},\qquad
+Z_+^{(6)}=(\mathcal C_+)^{(6)}
+\]
+が成り立ち、両辺は26次元の滑らかなスキームである。
+従って$Z_\pm$の$\mathcal C_\pm$以外の既約成分は、すべて一般階数4以下である。
+
+また$\mathcal F_{12}\subset\mathcal C_-$であり、この包含は退化した境界点も含む。
+純$W_-$に属する一般階数6のPoisson構造は、双対射影空間$Y^\vee$上でもPoissonとなる。
+ここでの滑らかさは純スキーム$Z_\pm$についての主張であり、
+全252次元空間内の$\Pois(X)$についての主張ではない。
+\end{theorem}
+
+\begin{proof}
+$S\in X$と分解$V=U\oplus S$を固定し、$\dim U=3$とする。
+$\lambda(t)=\operatorname{diag}(tI_U,I_S)$を$G$の一径数部分群とする。
+式\eqref{eq:factorized-tensor-map}とその双対の偏極により、
+\[
+W_-=\bigl(\operatorname{Sym}^2V\otimes\wedge^2V^*\bigr)/\mathfrak{sl}(V),
+\qquad
+W_+=\bigl(\wedge^2V\otimes\operatorname{Sym}^2V^*\bigr)/\mathfrak{sl}(V).
+\]
+後者の写像は
+$(v\wedge w)\otimes\varphi^2\mapsto
+\rho(v\otimes\varphi)\wedge\rho(w\otimes\varphi)$で定まる。
+これらの表現の$\lambda$重みは2以下であり、最大重み空間は
+\begin{equation}\label{eq:pure-maximal-weight-fibers}
+(W_-)_2=\operatorname{Sym}^2U\otimes\wedge^2S^*,\qquad
+(W_+)_2=\wedge^2U\otimes\operatorname{Sym}^2S^*
+\end{equation}
+である。随伴核の重みは$-1,0,1$だけなので、この重みでは商による消失はない。
+
+$T_SX=\Hom(S,U)$には重み1が作用する。
+従って$S$での評価は重み2以外を消し、
+式\eqref{eq:pure-maximal-weight-fibers}から
+$\wedge^2\Hom(S,U)$の対応するCauchy直和因子への同型となる。
+これは$\rho(E_{i4}),\rho(E_{i5})$の$S$での値からも直接確認できる。
+
+この二つのファイバーで非退化な二重ベクトル場を調べる。
+純$-$側は対称$3\times3$行列$Q$で表され、二重ベクトル場の階数は$2\rank Q$である。
+非退化な$Q$は$\operatorname{GL}(U)$の合同作用に関して一軌道であり、代表は
+\begin{equation}\label{eq:pure-minus-symplectic-model}
+q_- = \sum_{i=1}^3\rho(E_{i4})\wedge\rho(E_{i5})
+\end{equation}
+と取れる。
+
+純$+$側では$\Hom(S,U)$の基底を$(a_1,b_1,a_2,b_2,a_3,b_3)$とする。
+行を$(12),(13),(23)$、列を$0,1,2$で添字付けした行列$M$に対し、
+\[
+P_M=\sum_{i<j}\left\{
+m_{ij,0}a_i\wedge a_j+
+m_{ij,1}(a_i\wedge b_j+b_i\wedge a_j)+
+m_{ij,2}b_i\wedge b_j\right\}
+\]
+と書けば
+\begin{equation}\label{eq:pure-plus-pfaffian-determinant}
+\operatorname{Pf}(P_M)=\det M.
+\end{equation}
+これは三次式の六つの項を展開すれば確認できる。
+$\operatorname{GL}(U)\to\operatorname{GL}(\wedge^2U)$は複素数上で全射なので、
+可逆な$M$も一つのLevi軌道である。$M=I_3$の代表は
+\begin{equation}\label{eq:pure-plus-symplectic-model}
+q_+=\rho(E_{14})\wedge\rho(E_{24})
+ +\rho(E_{14})\wedge\rho(E_{35})
+ +\rho(E_{15})\wedge\rho(E_{34})
+ +\rho(E_{25})\wedge\rho(E_{35})
+\end{equation}
+となる。両モデルに現れる行列はすべて$S$から$U$への写像で、互いに可換である。
+従って$q_\pm$はPoissonである。
+
+両モデルで、純126次元空間に制限した線形化Jacobi写像の階数は100である。
+\texttt{scripts/verify\_pure\_structure.py}は有理数上でこの階数を計算し、
+非零100次小行列も証明書に保存する。
+式\eqref{eq:pure-plus-pfaffian-determinant}は9変数の恒等式として検証する。
+従って
+\begin{equation}\label{eq:pure-model-tangent-dimensions}
+\dim T_{q_-}Z_-=\dim T_{q_+}Z_+=26.
+\end{equation}
+
+任意の$\pi\in Z_\pm^{(6)}$について、$\pi(S)$が非退化となる$S$を選ぶ。
+重み分解を$\pi=\sum_{w\le2}\pi_w$とすると、
+\begin{equation}\label{eq:pure-evaluation-degeneration}
+s^2\lambda(s^{-1})\pi=\sum_{w\le2}s^{2-w}\pi_w
+\longrightarrow\pi_2\qquad(s\longrightarrow0)
+\end{equation}
+は多項式的な退化である。
+評価の同型と上のLevi軌道の記述により、極限$\pi_2$は$q_\pm$と共役である。
+純Poissonスキームの各既約成分は連結群$G\times\mathbf G_m$で保たれるので、
+一般階数6の点を含む成分は$q_\pm$も含む。
+
+既に構成した26次元成分$\mathcal C_\pm$は純$W_\pm$に含まれ、一般階数6である。
+従って同じ退化により$q_\pm\in\mathcal C_\pm$となる。
+式\eqref{eq:pure-model-tangent-dimensions}と合わせると、
+$q_\pm$における$Z_\pm$の局所環は26次元の正則局所環であり、
+この点を通る既約成分は$\mathcal C_\pm$だけである。
+従って一般階数6のすべての点が$\mathcal C_\pm$に属する。
+
+さらに、式\eqref{eq:pure-evaluation-degeneration}の極限は滑らかな点である。
+滑らかな軌跡の開性から、この曲線上のある$s\ne0$の点も滑らかである。
+その点は$\pi$と$G\times\mathbf G_m$で移り合うため、$\pi$自身も純スキームの滑らかな点である。
+これにより開部分スキームとしての等号を得る。
+
+$\mathcal F_{12}$の稠密な開部分は階数6なので、
+閉集合$\mathcal C_-$への包含が全$\mathcal F_{12}$へ延びる。
+最後に$\mathcal C_-=-\theta\mathcal C_+$と
+式\eqref{eq:pure-transpose-inclusion}から、双対射影空間上のPoisson性が従う。
+\end{proof}

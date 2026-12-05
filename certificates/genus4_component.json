@@ -255,6 +255,140 @@
   "exact_jacobi_remainders_over_Q_t_w_mod_f": 23,
   "shear_identity": "Q.Pi(t,w)=zeta^4 Pi(zeta^3*t,w)",
   "shear_identity_verified_all_coefficients": true,
+  "auxiliary_tate_two_torsion": {
+    "u": "t^5",
+    "curve": "y^2+(1+u)*x*y+u*y=x^3+u*x^2",
+    "two_torsion_cubic": "4*x^3+(u^2+6*u+1)*x^2+2*(u^2+u)*x+u^2",
+    "x": "-(w-4)^2/(w-6)^2",
+    "inverse_w": "(6*u*(x+1)^2+26*x^2+6*x)/(u*(x+1)^2+5*x^2+x)",
+    "cubic_remainder_zero": true,
+    "inverse_identity_verified": true,
+    "gaussian_elliptic_curve_identification_claimed": false,
+    "velu_quotient_kernel": "<(0,0)> of order 5",
+    "velu_quotient_c4_terms": [
+      [
+        0,
+        0,
+        "1"
+      ],
+      [
+        5,
+        0,
+        "228"
+      ],
+      [
+        10,
+        0,
+        "494"
+      ],
+      [
+        15,
+        0,
+        "-228"
+      ],
+      [
+        20,
+        0,
+        "1"
+      ]
+    ],
+    "velu_quotient_c6_terms": [
+      [
+        0,
+        0,
+        "-1"
+      ],
+      [
+        5,
+        0,
+        "522"
+      ],
+      [
+        10,
+        0,
+        "10005"
+      ],
+      [
+        20,
+        0,
+        "10005"
+      ],
+      [
+        25,
+        0,
+        "-522"
+      ],
+      [
+        30,
+        0,
+        "-1"
+      ]
+    ],
+    "velu_quotient_equals_bianchi_short_weierstrass_coefficients": true
+  },
+  "gaussian_two_torsion_geometry": {
+    "source": "Kaneko--Kuwata, arXiv:2510.27395v2, Eq.(1.1),(4.4), Theorem 4.1",
+    "plucker_elimination": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "quadric_index": 3,
+        "sign": 1
+      },
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "quadric_index": 2,
+        "sign": -1
+      },
+      {
+        "indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "quadric_index": 1,
+        "sign": 1
+      },
+      {
+        "indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "quadric_index": 0,
+        "sign": -1
+      },
+      {
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "quadric_index": 4,
+        "sign": 1
+      }
+    ],
+    "bianchi_coordinates": "x_i=d_(2i mod 5), phi=t",
+    "xi": "(4-w)/2",
+    "bring_equation_is_minus_eight_times_bianchi_cubic": true,
+    "two_torsion_point": "[t^3*(xi+1):t*xi:xi^2:xi^2:t*xi]",
+    "five_bianchi_equation_remainders_zero": true,
+    "cauchy_plus_identity": "pr_+(Pi_B)=40*t^2*pr_+(Gamma(1,t))",
+    "cauchy_plus_identity_verified_all_coefficients": true,
+    "poisson_G_orbit_classification_claimed": false
+  },
   "test_point_mod_prime": {
     "t": 1,
     "w": 305,

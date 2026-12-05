@@ -12,6 +12,7 @@ needed.  The geometric component and genus arguments are in the manuscript.
 """
 from argparse import ArgumentParser
 from fractions import Fraction
+from itertools import combinations
 from pathlib import Path
 import json
 
@@ -98,6 +99,156 @@ def encode_polynomial(a):
     return [[i,j,str(c)] for (i,j),c in sorted(a.items())]
 
 
+def tate_two_torsion_check():
+    """Tate 2-torsion and the coefficients of its cyclic 5-isogeny quotient."""
+    one={(0,0):1};u={(5,0):1};u2=multiply(u,u)
+    a={(0,2):1,(0,1):-8,(0,0):16}   # (w-4)^2
+    b={(0,2):1,(0,1):-12,(0,0):36}  # (w-6)^2
+    a2=multiply(a,a);b2=multiply(b,b)
+    # x=-a/b in 4x^3+(u^2+6u+1)x^2+2(u^2+u)x+u^2.
+    term=add({},multiply(a2,a),-4)
+    term=add(term,multiply(add(add(u2,u,6),one),multiply(a2,b)))
+    term=add(term,multiply(add(u2,u),multiply(a,b2)),-2)
+    term=add(term,multiply(u2,multiply(b2,b)))
+    assert not remainder(term)
+    # Inverse rational map:
+    # w=[6u(x+1)^2+26x^2+6x]/[u(x+1)^2+5x^2+x].
+    ba=add(b,a,-1);square=multiply(ba,ba);ab=multiply(a,b)
+    den=add(add(multiply(u,square),a2,5),ab,-1)
+    num=add(add({},multiply(u,square),6),a2,26)
+    num=add(num,ab,-6)
+    relation=add(multiply({(0,1):1},den),num,-1)
+    factor={(0,2):4,(0,1):-40,(0,0):100}
+    assert relation==multiply(factor,curve_equation())
+    assert remainder(den)
+    # Short Weierstrass coordinates for the Tate curve, then Velu's formula
+    # for the kernel {+/-P,+/-2P}, P=(0,0), 2P=(-u,u^2).
+    scale=lambda q,c:{m:Fraction(c)*v for m,v in q.items()}
+    b2=add(add(one,u,6),u2)
+    b4=add(u,u2)
+    c4=add(multiply(b2,b2),b4,-24)
+    c6=add(scale(multiply(multiply(b2,b2),b2),-1),multiply(b2,b4),36)
+    c6=add(c6,u2,-216)
+    A=scale(c4,Fraction(-1,48));B=scale(c6,Fraction(-1,864))
+    x1=scale(b2,Fraction(1,12));x2=add(x1,u,-1)
+    t_sum={};w_sum={}
+    for x in (x1,x2):
+        x2_poly=multiply(x,x)
+        t_sum=add(t_sum,add(scale(x2_poly,3),A),2)
+        w_term=add(scale(multiply(x2_poly,x),5),multiply(A,x),3)
+        w_term=add(w_term,B,2)
+        w_sum=add(w_sum,w_term,2)
+    quotient_c4=scale(add(A,t_sum,-5),-48)
+    quotient_c6=scale(add(B,w_sum,-7),-864)
+    assert quotient_c4=={(20,0):1,(15,0):-228,(10,0):494,(5,0):228,(0,0):1}
+    assert quotient_c6=={(30,0):-1,(25,0):-522,(20,0):10005,
+                          (10,0):10005,(5,0):522,(0,0):-1}
+    return {
+        'u':'t^5',
+        'curve':'y^2+(1+u)*x*y+u*y=x^3+u*x^2',
+        'two_torsion_cubic':'4*x^3+(u^2+6*u+1)*x^2+2*(u^2+u)*x+u^2',
+        'x':'-(w-4)^2/(w-6)^2',
+        'inverse_w':'(6*u*(x+1)^2+26*x^2+6*x)/(u*(x+1)^2+5*x^2+x)',
+        'cubic_remainder_zero':True,
+        'inverse_identity_verified':True,
+        'gaussian_elliptic_curve_identification_claimed':False,
+        'velu_quotient_kernel':'<(0,0)> of order 5',
+        'velu_quotient_c4_terms':encode_polynomial(quotient_c4),
+        'velu_quotient_c6_terms':encode_polynomial(quotient_c6),
+        'velu_quotient_equals_bianchi_short_weierstrass_coefficients':True,
+    }
+
+
+def gaussian_two_torsion_check(basis):
+    """Exact coordinates for the Gaussian elliptic curve and its 2-torsion.
+
+    The external geometric input identifying inversion is Kaneko--Kuwata,
+    arXiv:2510.27395v2, Lemma 3.3 and Theorem 4.1.  Every displayed
+    substitution and the Cauchy projection identity are checked here.
+    """
+    # For this calculation the six polynomial variables are (t,d0,...,d4).
+    t6 = P.variable(0)
+    ds = [P.variable(i+1) for i in range(5)]
+    ps = {}
+    for i in range(5):
+        for j,v in (((i+1) % 5,P.mul(t6,ds[(i+2) % 5])),
+                    ((i+2) % 5,ds[i])):
+            scale = -1 if j == (i+1) % 5 else 1
+            if i > j:
+                scale = -scale
+            pair = tuple(sorted((i,j)))
+            v = {m:scale*c for m,c in v.items()}
+            assert pair not in ps or ps[pair] == v
+            ps[pair] = v
+    quadrics = []
+    for i in range(5):
+        q = P.mul(t6,P.mul(ds[i],ds[i]))
+        q = P.add(q,P.mul(P.mul(t6,t6),P.mul(ds[(i-1) % 5],ds[(i+1) % 5])))
+        q = P.add(q,P.mul(ds[(i-2) % 5],ds[(i+2) % 5]),-1)
+        quadrics.append(q)
+    plucker_relations = []
+    for a,b,c,d in combinations(range(5),4):
+        relation = P.add(P.mul(ps[a,b],ps[c,d]),P.mul(ps[a,c],ps[b,d]),-1)
+        relation = P.add(relation,P.mul(ps[a,d],ps[b,c]))
+        matches = [(i,sign) for i,q in enumerate(quadrics) for sign in (1,-1)
+                   if relation == {m:sign*v for m,v in q.items()}]
+        assert len(matches) == 1
+        plucker_relations.append({'indices':[a,b,c,d],
+                                 'quadric_index':matches[0][0],
+                                 'sign':matches[0][1]})
+    # x_i=d_(2i) changes the quadrics to t*x_i^2+t^2*x_(i+2)*x_(i-2)
+    # -x_(i+1)*x_(i-1), i.e. t times the Bianchi equation.
+    xs = [ds[2*i % 5] for i in range(5)]
+    for i in range(5):
+        q = P.mul(t6,P.mul(xs[i],xs[i]))
+        q = P.add(q,P.mul(P.mul(t6,t6),P.mul(xs[(i+2) % 5],xs[(i-2) % 5])))
+        q = P.add(q,P.mul(xs[(i+1) % 5],xs[(i-1) % 5]),-1)
+        assert q == quadrics[2*i % 5]
+
+    one = {(0,0):Fraction(1)}
+    t = {(1,0):Fraction(1)}
+    t2 = multiply(t,t)
+    t3 = multiply(t2,t)
+    t5 = multiply(t2,t3)
+    xi = {(0,0):Fraction(2),(0,1):Fraction(-1,2)}
+    xi2 = multiply(xi,xi)
+    cubic = add(add(multiply(xi2,xi),xi2,-1),multiply(t5,xi))
+    cubic = add(cubic,t5)
+    assert cubic == {m:Fraction(-c,8) for m,c in curve_equation().items()}
+    # Cleared coordinates of the nonzero 2-torsion point from Thm.4.1.
+    point = [multiply(t3,add(xi,one)),multiply(t,xi),xi2,xi2,multiply(t,xi)]
+    for i in range(5):
+        q = multiply(t,multiply(point[i],point[i]))
+        q = add(q,multiply(t2,multiply(point[(i+2) % 5],point[(i-2) % 5])))
+        q = add(q,multiply(point[(i+1) % 5],point[(i-1) % 5]),-1)
+        assert not remainder(q)
+    assert point[1] == point[4] and point[2] == point[3]
+
+    # pr_+(Pi_B)=40*t^2*pr_+(Gamma(1,t)); factors of 1/2 cancel.
+    family = {}
+    for coefficient,q in zip(coefficients(),basis):
+        qp = P.badd(q,H.reflection(q))
+        for m,c in coefficient.items():
+            family[m] = P.badd(family.get(m,[{} for _ in P.pairs]),qp,c)
+    for i,q in enumerate(H.gaussian_curve()):
+        m = i+2,0
+        family[m] = P.badd(family.get(m,[{} for _ in P.pairs]),
+                          P.badd(q,H.reflection(q)),-40)
+    assert all(not any(q) for q in family.values())
+    return {
+        'source':'Kaneko--Kuwata, arXiv:2510.27395v2, Eq.(1.1),(4.4), Theorem 4.1',
+        'plucker_elimination':plucker_relations,
+        'bianchi_coordinates':'x_i=d_(2i mod 5), phi=t',
+        'xi':'(4-w)/2',
+        'bring_equation_is_minus_eight_times_bianchi_cubic':True,
+        'two_torsion_point':'[t^3*(xi+1):t*xi:xi^2:xi^2:t*xi]',
+        'five_bianchi_equation_remainders_zero':True,
+        'cauchy_plus_identity':'pr_+(Pi_B)=40*t^2*pr_+(Gamma(1,t))',
+        'cauchy_plus_identity_verified_all_coefficients':True,
+        'poisson_G_orbit_classification_claimed':False,
+    }
+
+
 def combine(cs, basis, prime):
     q = [{} for _ in P.pairs]
     for c,b in zip(cs,basis):
@@ -175,6 +326,8 @@ def compute_certificate():
         'exact_jacobi_remainders_over_Q_t_w_mod_f':23,
         'shear_identity':'Q.Pi(t,w)=zeta^4 Pi(zeta^3*t,w)',
         'shear_identity_verified_all_coefficients':True,
+        'auxiliary_tate_two_torsion':tate_two_torsion_check(),
+        'gaussian_two_torsion_geometry':gaussian_two_torsion_check(basis),
         'test_point_mod_prime':{'t':t,'w':w,'f_t':ft,'f_w':fw},
         'test_point_role':'Nonzero minors on the integral model; not a claimed complex point.',
         'orbit':oc,

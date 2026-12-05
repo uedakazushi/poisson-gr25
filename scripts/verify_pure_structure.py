@@ -5,7 +5,9 @@ The geometric projection theorem and multiplicity-one argument are proved
 in papers/sections/pure-structure.tex.  This script verifies their explicit
 nonvanishing witnesses, the character multiplicities, and the classification
 of factorized minimal-twist tensors q*s for every rank of the symmetric q.
-It does not classify the full pure sectors or the full Poisson scheme.
+It also verifies the two smooth maximal-weight models used to classify
+the generically symplectic locus in each pure sector.  Lower-rank pure
+structures and the full Poisson scheme are not classified here.
 
 All calculations use the Python standard library and the repository core.
 """
@@ -165,13 +167,73 @@ def factorized_classification():
     q3=diagonal_tensor_basis(3)[PAIRS5.index((3,4))]
     orbit_rank,_=rational_kernel([P.sparse_column(P.lie_derivative(f,q3)) for f in P.vectors])
     assert orbit_rank==12
-    pure_rank,_=rational_kernel([
-        P.sparse_column(P.linearized(q3,P.badd(q,C.cauchy_swap(q),-1))) for q in P.B])
+    pure_columns=[
+        P.sparse_column(P.linearized(q3,P.badd(q,C.cauchy_swap(q),-1))) for q in P.B]
+    pure_rank,_=rational_kernel(pure_columns)
     assert pure_rank==100
+    pure_minor=minor_certificate(pure_columns)
+    assert pure_minor['rank_mod_prime']==100
+    assert not any(P.linearized(q3,q3))
     return {'two_form_variable_pairs_zero_based':PAIRS5,'rank_normal_forms':records,
             'factorized_reduced_components_dimensions':[14,12],
             'rank_three_witness_orbit_dimension':orbit_rank,
-            'rank_three_witness_pure_tangent_dimension':126-pure_rank}
+            'rank_three_witness_pure_tangent_dimension':126-pure_rank,
+            'rank_three_witness_pure_Jacobi_minor':pure_minor}
+
+
+def pure_plus_symplectic_model():
+    terms=[(0,3,1,3,1),(0,3,2,4,1),(0,4,2,3,1),(1,4,2,4,1)]
+    q=from_matrix_units(terms)
+    assert not any(P.linearized(q,q))
+    assert not any(P.badd(q,C.cauchy_swap(q),-1))
+    columns=[P.sparse_column(P.linearized(q,P.badd(b,C.cauchy_swap(b)))) for b in P.B]
+    rank,_=rational_kernel(columns)
+    minor=minor_certificate(columns)
+    assert rank==100 and minor['rank_mod_prime']==100
+    orbit_rank,_=rational_kernel([P.sparse_column(P.lie_derivative(v,q)) for v in P.vectors])
+    assert orbit_rank==15
+    point=[1,0,0,1,2,3]
+    pfaffian=P.evaluate(P.bivector_pfaffian(q),point)
+    assert pfaffian==-32
+
+    # A general element of wedge^2 U tensor Sym^2 S^* is a 3 by 3 matrix M.
+    # All polynomials below have NINE variables.  Use a matching unit and
+    # a two-by-two base case; the chart-only six-variable Pfaffian is not used.
+    variables=[]
+    for i in range(9):
+        mon=[0]*9;mon[i]=1;variables.append({tuple(mon):1})
+    matrix=[[{} for _ in range(6)] for _ in range(6)]
+    def add_entry(i,j,value):
+        matrix[i][j]=P.add(matrix[i][j],value)
+        matrix[j][i]=P.add(matrix[j][i],value,-1)
+    for row,(i,j) in enumerate(combinations(range(3),2)):
+        add_entry(2*i,2*j,variables[3*row])
+        add_entry(2*i,2*j+1,variables[3*row+1])
+        add_entry(2*i+1,2*j,variables[3*row+1])
+        add_entry(2*i+1,2*j+1,variables[3*row+2])
+    def pfaffian_nine(mat):
+        if not mat:return {(0,)*9:1}
+        if len(mat)==2:return mat[0][1].copy()
+        value={}
+        for j in range(1,len(mat)):
+            ids=[i for i in range(len(mat)) if i not in (0,j)]
+            sub=[[mat[a][b] for b in ids] for a in ids]
+            value=P.add(value,P.mul(mat[0][j],pfaffian_nine(sub)),(-1)**(j+1))
+        return value
+    determinant={}
+    for perm in permutations(range(3)):
+        sign=(-1)**sum(perm[i]>perm[j] for i in range(3) for j in range(i+1,3))
+        term=P.mul(P.mul(variables[perm[0]],variables[3+perm[1]]),variables[6+perm[2]])
+        determinant=P.add(determinant,term,sign)
+    pf=pfaffian_nine(matrix)
+    assert pf==determinant and len(pf)==6
+    return {'matrix_unit_lift':terms,'Poisson_and_pure_plus':True,
+            'pure_Jacobi_rank_Q':rank,'pure_tangent_dimension':126-rank,
+            'pure_Jacobi_minor':minor,'orbit_dimension':orbit_rank,
+            'rank_six_witness':{'point':point,'pfaffian':pfaffian},
+            'fiber_matrix_variable_count':9,
+            'fiber_Pfaffian_equals_determinant':True,
+            'fiber_Pfaffian_terms':[[list(m),c] for m,c in sorted(pf.items())]}
 
 
 def heisenberg_projection():
@@ -199,12 +261,15 @@ def compute_certificate():
     multiplicities=schur_multiplicities()
     witnesses=structural_witnesses()
     factorized=factorized_classification()
+    plus_model=pure_plus_symplectic_model()
     h5=heisenberg_projection()
     print('Multiplicity-one Jacobi constraints and projective counterexamples verified.')
     print('All five ranks of q: factorized Poisson classification verified over Q.')
     print('Heisenberg P4 projection matrix verified coefficientwise.')
-    return {'schema_version':1,'field':'Q','character':multiplicities,
+    print('Both pure symplectic models have exact tangent dimension 26; Pf(M)=det(M).')
+    return {'schema_version':2,'field':'Q','character':multiplicities,
             'witnesses':witnesses,'factorized_classification':factorized,
+            'pure_plus_symplectic_model':plus_model,
             'heisenberg_projection':h5,'full_pure_classification_claimed':False}
 
 

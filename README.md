@@ -1,6 +1,6 @@
 # poisson-gr25
 
-2026-12-06 / v0.4
+2026-12-06 / v0.5
 
 ## 最優先目標
 
@@ -8,7 +8,7 @@
 
 ## 現在の到達点
 
-**全 Poisson 構造の完全分類は未完成。現在は23個の相異なる既約成分を明示し、全成分の尽性を94・42・38変数の三つの有限問題へ帰着した。** 固定最大トーラス不変部分と、12次元のHeisenberg全固定部分はスキームとして完全分類した。
+**全 Poisson 構造の完全分類は未完成。現在は25個の相異なる既約成分を明示し、全成分の尽性を94・42・38変数の三つの有限問題へ帰着した。** 固定最大トーラス不変部分と、12次元のHeisenberg全固定部分はスキームとして完全分類した。
 
 最初に [研究方針](00_research_plan.md) と [AGENTS.md](AGENTS.md) を読む。主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex)。正本はこのリポジトリの main。
 
@@ -20,12 +20,23 @@
 | 二つの純126次元表現内のCG・楕円型成分 | 2 | 26 | 6 | 0 | 2 |
 | Bring曲線からの混合成分 | 1 | 26 | 6 | 0 | 2 |
 | 可換冪零安定化群を持つ混合成分 | 1 | 26 | 6 | 4 | 6 |
+| 純20次元成分からの階数4混合成分 C_4 | 1 | 26 | 4 | 未決 | 未決 |
+| 純20次元成分からの階数4混合成分 C_25,4 | 1 | 25 | 4 | 未決 | 未決 |
 | 単矢印の r 型 | 4 | 25 | 6が3個、4が1個 | 3 | 4 |
 | 二矢印の r 型 | 12 | 24 | 6が7個、4が5個 | 2 | 2 |
 
 次元はスカラー倍を同一視しないアフィン Poisson スキームの次元。成分性は全252方向のJacobi線形化、二次障害による局所次元上界、整数・有限体の非零小行列式を用いて証明する。17個の r 型成分の相違は、一般安定化トーラスの中心化群と非零ウェイト支持の D5 軌道で判別する。
 
-六つの26次元成分のうち四つは、線形系の錐とその反転、および二つの純Heisenberg不変五次曲線のG飽和として構成する。純二成分は順向き・逆向きのCremmer–Gervais点を通り、全次数5の多項式族がその全局変形を与える。各CG点は全Poissonスキームの滑らかな点で、そのZariski開近傍はG作用と三パラメータ族で覆われる。純二成分は、次数5の直線束からの楕円FO族とその転置族にも一致する。
+七つの26次元成分のうち四つは、線形系の錐とその反転、および二つの純Heisenberg不変五次曲線のG飽和として構成する。純二成分は順向き・逆向きのCremmer–Gervais点を通り、全次数5の多項式族がその全局変形を与える。各CG点は全Poissonスキームの滑らかな点で、そのZariski開近傍はG作用と三パラメータ族で覆われる。純二成分は、次数5の直線束からの楕円FO族とその転置族にも一致する。さらに、次数5のstable bundleからのFO族の閉包を、任意の正の階数についてすべて同定した。
+
+| 束の階数 r の5を法とする剰余 | FO族の閉包 | 一般Poisson階数 |
+|---:|---|---:|
+| 1 | 純＋成分 C_+ | 6 |
+| 2 | 反転Gaussian成分 C_ref | 6 |
+| 3 | Gaussian成分 C_rat | 2 |
+| 4 | 純−成分 C_- | 6 |
+
+同定にはlevel 5付きの族のP¹への降下、H5固定スキームの完全分解、射影空間へのFO構造の自然性を用いる。逆球面twist T_O⁻¹による普遍拡張で束の階数を5増やしても、FO構造はG作用と非零スカラー倍を除いて保たれる。従って表は任意の正整数r（gcd(r,5)=1）に適用される。固定楕円曲線の明示パラメータ対応は残る課題である。
 
 Bring成分は、種数4のBring曲線
 
@@ -33,15 +44,21 @@ Bring成分は、種数4のBring曲線
 (w-2)(w-4)^2+4t^5(w-6)=0
 \]
 
-でパラメータ付けられる混合族から得た。これは次数15の完全線形系でHeisenberg固定空間の射影化へ埋め込まれる。射影化してPGL5で割った一般の粗商は有理曲線であることも、正規化群のA5作用とLürothの定理から証明した。
+でパラメータ付けられる混合族から得た。これは次数15の完全線形系でHeisenberg固定空間の射影化へ埋め込まれる。この曲線はGaussian族の基底楕円曲線に非零2-torsionを付加したmodular curveでもある。一般点の安定化群はH5の25元、射影安定化群は50元。一般の射影Poisson構造の同型条件はパラメータが同じA5軌道に属することであり、粗商は B/A5≅P¹、Bからの一般次数は60である。
 
-残る成分 C_nil は、純20次元成分の開軌道代表qと、その4次元可換冪零安定化Lie環aを用いた q+ρ(Λ²a) のG飽和閉包である。一般軌道次元20、一般安定化群の単位成分はG_a⁴、一般階数6。18変数の二次障害idealの次元が6以下であることを、30個の厳密なideal所属恒等式から証明する。
+成分 C_nil は、純20次元成分の開軌道代表qと、その4次元可換冪零安定化Lie環aを用いた q+ρ(Λ²a) のG飽和閉包である。一般軌道次元20、一般安定化群の単位成分はG_a⁴、一般階数6。18変数の二次障害idealの次元が6以下であることを、30個の厳密なideal所属恒等式から証明する。
 
-**23は正確な総数ではなく、証明済みの下界。** 全成分の尽性は、混合部分の94変数idealと、純部分の42・38変数idealの最小素分解・包含判定へ帰着する。純二つの消去後idealは実際に生成済み（906式・1085式、最大次数6）。混合部分の完全展開と三つの最小素分解は未完了である。純部分の20次元成分 D20 は C_nil に真に含まれ、全体の成分ではない。特殊軌道の同型と非被約構造も別に残る。
+成分 C_4 は、同じqからの六パラメータ多項式族のG飽和閉包である。全パラメータについてJacobi恒等式と6次Pfaffianの消滅を整数係数で確認し、一般階数4を証明した。軌道込みの微分階数26と、指定標本の全Poisson接空間次元26から成分性を得る。この標本は滑らかで軌道次元22だが、一般軌道次元は未決。D20は C_nil と C_4 の両方に含まれる。
+
+さらに、qからの五パラメータ二次族は、一般階数4の25次元成分 C_25,4 を与える。18変数の二次障害idealを局所化した次元上界5を19本の厳密な所属恒等式で証明し、被約成分の接錐の等次元性と合わせて成分性を得る。軌道次元22の点を持つため、既知の25次元r型四成分（全点の軌道次元21以下）と異なる。D20はこの成分にも含まれる。
+
+**25は正確な総数ではなく、証明済みの下界。** 全成分の尽性は、混合部分の94変数idealと、純部分の42・38変数idealの最小素分解・包含判定へ帰着する。純二つの消去後idealは実際に生成済み（906式・1085式、最大次数6）。混合部分の完全展開と三つの最小素分解は未完了である。純部分の20次元成分 D20 は C_nil、C_4、C_25,4 に真に含まれ、全体の成分ではない。特殊軌道の同型と非被約構造も別に残る。
 
 固定最大トーラス T の不変部分は、共通の A⁶ に沿って交わる **12個の A⁷ の被約和**であり、Cohen–Macaulay。12という数は全 Poisson スキームの成分数ではない。標準7次元族では階数2・4・6の軌跡と退化因子も明示した。
 
 Heisenberg全固定スキームは、**12個の A³、4個の有理正規五次曲線の錐、1個の次数15・種数4のBring曲線の錐の被約和**で、計17成分を持つ。各素idealの交わりと23個のJacobi二次式のidealが一致することを有理数上で確認した。これは固定部分の完全分類であり、全Poisson成分の尽性とは異なる。
+
+**各純126次元部分で、一般階数6のPoisson構造はすべて既知の C_± に属する。** この開部分は純Poissonスキームとして滑らかな26次元スキームであり、未知の純成分は一般階数4以下に限られる。最大重みへの退化と二つの模型の純接空間次元26から証明した。全Poissonスキームにおける滑らかさとは区別する。
 
 また、射影空間 P⁴ への自然な射影がPoisson構造を保つこと、純二表現のJacobi条件の関係、最小twistからの因子分解可能な構造の分類を得た。純 W_- 内の20次元成分は一般階数4でGの開軌道を持つが、全Poissonスキームの既約成分ではない。
 
@@ -57,7 +74,7 @@ Heisenberg全固定スキームは、**12個の A³、4個の有理正規五次�
 - [全トーラス不変部分の検証](scripts/verify_torus.py)、[基本四族の成分性の検証](scripts/verify_components.py)、[17成分と追加点の検証](scripts/verify_bd_components.py)。
 - [基本四族の証明書](certificates/components.json)、[17成分と追加点の証明書](certificates/bd_components.json)。明示式・入力・小行列の添字・有理核関係を保存。
 - [Heisenberg固定部分と四つの26次元成分](scripts/verify_heisenberg_families.py)、[CG全局変形](scripts/verify_cg_deformations.py)、[CGとHeisenbergの明示同定](scripts/verify_cg_heisenberg.py)。
-- [Bring成分](scripts/verify_genus4_component.py)、[Heisenberg全固定部分](scripts/verify_heisenberg_decomposition.py)、[純部分の構造](scripts/verify_pure_structure.py)、[純20次元成分と混合変形](scripts/verify_pure_twenty.py)、[可換冪零安定化群の成分](scripts/verify_nilpotent_component.py)。
+- [Bring成分](scripts/verify_genus4_component.py)、[Heisenberg全固定部分](scripts/verify_heisenberg_decomposition.py)、[純部分の構造](scripts/verify_pure_structure.py)、[純20次元成分と混合変形](scripts/verify_pure_twenty.py)、[可換冪零安定化群の成分](scripts/verify_nilpotent_component.py)、[26次元・一般階数4の成分](scripts/verify_rank_four_component.py)、[25次元・一般階数4の成分](scripts/verify_rank_four_twenty_five.py)。
 - [純部分と射影空間のノート](notes/pure_structure.md)。
 - [楕円族とČech式](scripts/verify_elliptic_component.py)、[三つの局所問題](scripts/verify_borel_reduction.py)、[楕円幾何ノート](notes/elliptic_geometry.md)。各検証に対応するJSONを `certificates/` に置く。
 
@@ -80,6 +97,8 @@ python3 scripts/verify_heisenberg_decomposition.py
 python3 scripts/verify_pure_structure.py
 python3 scripts/verify_pure_twenty.py
 python3 scripts/verify_nilpotent_component.py
+python3 scripts/verify_rank_four_component.py
+python3 scripts/verify_rank_four_twenty_five.py
 latexmk
 ```
 
