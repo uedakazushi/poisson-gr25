@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.4
+% 2026-12-06 / v0.6
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -44,9 +44,9 @@
 \DeclareMathOperator{\Ext}{Ext}
 \DeclareMathOperator{\im}{im}
 \DeclareMathOperator{\Stab}{Stab}
-\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\二十五の既約成分とHeisenberg固定スキーム}
+\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\純部分の尽性と二十七の既約成分}
 \author{}
-\date{2026年12月6日\quad v0.5}
+\date{2026年12月6日\quad v0.6}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -55,12 +55,15 @@
 共通の6次元線形空間に沿って交わる12個の7次元線形空間の被約和として決定する。
 このスキームはCohen--Macaulayである。
 また、全Poissonスキームの中に、27次元の1成分、26次元の7成分、
-25次元の5成分、24次元の12成分、合計25個の相異なる既約成分を明示する。
+25次元の7成分、24次元の12成分、合計27個の相異なる既約成分を明示する。
 26次元の七成分は、Plücker線形系の錐、そのCauchy反転、
 二つの純表現内のHeisenberg不変五次曲線、Bring曲線、
 可換冪零安定化Lie代数による変形、
 および一般階数4の六パラメータ多項式族から構成される。
-さらに、一般階数4の五パラメータ二次族から、既知の$r$型と異なる25次元成分を得る。
+さらに、一般階数4の五パラメータ二次族と五パラメータ有理族から、
+一般安定化群の単位成分が$\mathbb G_a^2$である二つの25次元成分を得る。
+別の次数6の一パラメータ多項式族は、一般階数4・有限安定化群を持つ25次元成分を与え、
+その射影化は$\PGL_5$の稠密開軌道を持つ。
 全Heisenberg固定スキームは、12個の3次元線形空間、
 四つの有理正規五次曲線の錐、次数15のBring曲線の錐の被約和として決定する。
 純二成分をCremmer--Gervais点の非障害変形、
@@ -68,13 +71,15 @@
 さらに次数5のstable bundleによるFO族の閉包を、
 任意の正の階数について純二成分、線形系成分とその反転へすべて同定する。
 束の階数の5周期性は逆球面twistにより証明する。
-各純126次元部分の階数6開部分は、既知の純成分内の滑らかな26次元開部分に一致し、
-未知の純成分は一般階数4以下に限られる。
+二つの純126次元部分は被約スキームとして完全に決定する。
+純プラス側は既知の26次元成分、純マイナス側は既知の26次元成分と
+20次元成分の和であり、後者は混合成分に真に含まれる。
+純プラス側の特異点集合も階数2の11次元族として決定する。
 成分性は全252方向のJacobi線形化、二次障害による局所次元上界と
 整数係数の非零小行列式で証明し、
 再現可能な証明書を与える。
-さらに全既約成分の尽性を三つの局所Jacobi idealの最小素分解と包含判定へ帰着する。
-軌道方向と線形方程式を除いた変数数は94、42、38である。
+全既約成分の尽性に残る問題は、軌道方向と線形方程式を除いた
+混合94変数の局所Jacobi idealの最小素分解である。
 全成分の尽性、特殊化と同型の完全な分類は未解決であり、これを最優先課題とする。
 \end{abstract}
 \tableofcontents
@@ -120,8 +125,8 @@ $\Pois(X)^T$は12個の7次元線形空間の被約和であり、
 である。
 \end{theorem}
 
-\begin{theorem}[二十五の相異なる既約成分]\label{thm:main-count}
-$\Pois(\Gr(2,5))$には次の25個の相異なる既約成分がある。
+\begin{theorem}[二十七の相異なる既約成分]\label{thm:main-count}
+$\Pois(\Gr(2,5))$には次の27個の相異なる既約成分がある。
 \begin{enumerate}
 \item 表\ref{tab:bd}の17個の$r$型成分：27次元1個、25次元4個、24次元12個。
 \item $\Crat$、$\mathcal C_{\mathrm{ref}}=R(\Crat)$、$\mathcal C_+$、$\mathcal C_-$の四成分。
@@ -135,6 +140,11 @@ $\Crat$の一般階数は2、残る三成分の一般階数は6である。
 一般階数は4で、純20次元成分$\mathcal D_{20}$を$C_{\mathrm{nil}}$と共有する。
 \item 五パラメータ二次族から得る25次元成分$C_{25,4}$。
 一般階数は4で、$\mathcal D_{20}$を含み、軌道次元22の点を持つ。
+\item 五パラメータ有理族から得る25次元成分$C_{25,4}^{\mathrm{nl}}$。
+一般階数は4で、$\mathcal D_{20}$を含む。
+この成分と$C_{25,4}$の一般安定化群の単位成分は$\mathbb G_a^2$であり、一般軌道次元は22である。
+\item 次数6の一パラメータ族から得る25次元成分$C_{25,\mathrm{fin}}$。
+一般階数は4、一般安定化群は有限で、射影化は$G$の稠密開軌道を持つ。
 \end{enumerate}
 $\Crat$と$R(\Crat)$は$\operatorname{Cone}\Gr(5,10)$に線形同型である。
 $\mathcal C_\pm$は二つの126次元既約表現内に含まれ、
@@ -150,14 +160,21 @@ Cremmer--Gervais型の順向き・逆向きの点はそれぞれ$\mathcal C_-$�
 
 証明と明示式は第\ref{sec:bd}--\ref{sec:elliptic}節と
 第\ref{sec:heis-classification}節、第\ref{sec:nilpotent-component}節、
-第\ref{sec:rank-four-component}節、第\ref{sec:rank-four-twenty-five}節に置く。
+第\ref{sec:rank-four-component}節、第\ref{sec:rank-four-twenty-five}節、
+第\ref{sec:nonlinear-rank-four}節、第\ref{sec:mixed-finite-stabilizer}節に置く。
 Heisenberg全固定部分は定理\ref{thm:heis-full}で完全分類する。
 また、第\ref{sec:pure-structure}節では射影空間への下降と純部分の条件を、
 第\ref{sec:pure-twenty}節では全体の成分にはならない20次元純成分を扱う。
-定理\ref{thm:pure-symplectic-uniqueness}により、両純部分の階数6開部分は既知の$\mathcal C_\pm$内で
-26次元かつ純Poissonスキームとして滑らかであり、未知の純成分は一般階数4以下に限られる。
-全分類に向けて、第\ref{sec:classification-reduction}節では
-混合部分と二つの純部分を三つの局所問題へ帰着する。
+定理\ref{thm:pure-exhaustiveness}により、被約スキームとして
+\[
+(\Pois(X)\cap W_+)_{\mathrm{red}}=\mathcal C_+,
+\qquad
+(\Pois(X)\cap W_-)_{\mathrm{red}}=\mathcal C_-\cup\mathcal D_{20}
+\]
+を得る。純プラス側の階数4以上は滑らかで、特異点集合は階数2の11次元族である。
+純マイナス側の階数4以上は被約である。
+全分類に向けて、第\ref{sec:classification-reduction}節で構成する三つの局所問題のうち、
+未知の成分の尽性には混合94変数問題だけが残る。
 まず、その構成の基本となる四つの例を述べる。
 
 \begin{theorem}[基本となる四成分]\label{thm:components-intro}
@@ -186,10 +203,10 @@ $G$飽和の閉包$\Cdis$は25次元で、一般の階数は4である。
 四成分はすべて、全Poissonスキームの滑らかな点を含む。
 \end{theorem}
 
-25個という下界は、全体の成分総数を決定するものではない。
+27個という下界は、全体の成分総数を決定するものではない。
 また定理\ref{thm:torus-intro}の12という数は、固定した$T$の不変部分における成分数である。
 $S_5$はこれらを推移的に置換し、その$G$飽和の閉包は一つの成分$\Cstd$となる。
-完全分類のためには、三つの局所idealに追加の最小素成分がないかを決定し、
+完全分類のためには、混合94変数の局所idealに追加の最小素成分がないかを決定し、
 境界・特殊安定化群・同型の条件を記述する必要がある。
 
 \subsection{先行研究との関係}
@@ -219,6 +236,9 @@ Grassmannianへの制限や階数が上がるPoisson変形の排除は別途必�
 Benedetti--Kuster--Muniz \cite[Proposition 3.3, Theorem 5.1]{BKM26}は
 最小次数のfoliationを扱う。特に$H^0(\Omega_X^4(4))\ne0$であり、
 本稿のtwist 5を最小twistと呼ぶことはできない。
+同文献の高余次元部分は族の構成を扱い、その尽性や成分性を一般には決定していない。
+本稿の純階数2分類は、Cauchy成分の共通因子を大域化して全構造を尽くす点を追加する。
+純部分全体の尽性には、さらに階数4の評価退化と横断接錐のideal一致を用いる。
 
 Hua--Polishchuk \cite[Section 2.2]{HP25}は楕円曲線を含むCalabi--Yau曲線から
 Grassmannian上のFeigin--Odesskii構造を構成する。
@@ -1061,10 +1081,13 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/cg-deformations}
 \input{sections/elliptic-families}
 \input{sections/pure-twenty}
+\input{sections/pure-exhaustiveness}
 \input{sections/nilpotent-component}
 \input{sections/rank-four-component}
 \input{sections/rank-four-twenty-five}
+\input{sections/nonlinear-rank-four}
 \input{sections/classification-reduction}
+\input{sections/mixed-finite-stabilizer}
 
 \section{全分類に残る問題}\label{sec:remaining}
 
@@ -1081,20 +1104,22 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 本稿は全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-全Poissonスキームの25個の相異なる成分を明示した。
-純部分の20次元成分$\mathcal D_{20}$は$C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$に真に含まれるため、
+純二表現内の被約部分を完全に分類し、全Poissonスキームの27個の相異なる成分を明示した。
+純部分の20次元成分$\mathcal D_{20}$は
+$C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
 全Poisson構造の完全分類を最優先目標とし、次の課題を残す。
 \begin{enumerate}
-\item 第\ref{sec:classification-reduction}節の94、42、38変数の局所問題の最小素成分を決定する。
-純部分では階数6開部分の分類を用いて全Pfaffian係数を零とする階数4以下に絞り、
-既知純成分の境界との包含を判定する。
-純成分が混合成分に含まれる可能性も判定し、全体の成分数を確定する。
-\item 既知25成分との局所的な対応を付け、追加成分があれば構成する。
+\item 第\ref{sec:classification-reduction}節の混合94変数問題の最小素成分を決定する。
+純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
+純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
+\item 既知の混合25成分との局所的な対応を付け、追加成分があれば構成する。
 局所idealの生成と最小素分解の完了を区別する。
 \item 階数2全体を$\Crat$と同一視せず、非代数可積分な葉、
-最小twistの因子分解可能な二族の和、$C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$の高次障害・交点、
+最小twistの因子分解可能な二族の和、$\mathcal D_{20}$を共有する四成分の高次障害・交点、
 除数因子付き構造を含む境界を分析する。
+命題\ref{prop:quadratic-seven-branches}の七つの二次障害錐の枝を、
+実際の局所Poisson成分と自動的に同一視しない。
 \item 全成分の交点、正規化・特異点、特殊軌道とパラメータ間の同型条件を決定する。
 次数5・任意の正の階数の束のFO成分の一致は解決済みであり、
 固定楕円曲線の明示パラメータ対応を残す。

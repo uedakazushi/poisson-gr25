@@ -115,13 +115,13 @@ $M\subset\operatorname{in}(I_2)$なので$\dim\C[\mathbf x]/I_2\le6$となる。
 式\eqref{eq:nilpotent-formal-slice}と
 $I_2\subset\operatorname{in}(J)$により、所望の局所次元上界が従う。
 
-計算資産\texttt{scripts/verify\_nilpotent\_component.py}は、
+計算資産\path{scripts/verify_nilpotent_component.py}は、
 18個の$N_i$がJacobi核に属し軌道方向の補空間を張ることを検査し、
 式\eqref{eq:nilpotent-quadratic-obstruction}から40二次式を再計算する。
 続いて30個のidealへの所属恒等式をすべて有理数上で展開して確認し、
 18個の添字の7元部分集合$\binom{18}{7}=31824$個をすべて検査する。
 入力となる基底、係数$a_{ij}$、$g_j$は
-\texttt{certificates/nilpotent\_component.json}に収めた。
+\path{certificates/nilpotent_component.json}に収めた。
 この証明書の発見にはSingular~4.4.1を用いたが、
 検査はPython標準ライブラリだけで行い、Gr\"obner計算のブラックボックスには依存しない。
 \end{proof}
@@ -165,3 +165,80 @@ $\mathbb Q$上で222であり、全Poissonスキームの接空間次元は30で
 これは指定した一点の正確な結果である。
 現段階では成分の一般点におけるJacobi階数を有理関数体上で計算していないため、
 この数値だけから一般非被約性を主張しない。
+
+\subsection{二次障害錐の七つの被約成分}
+
+同じ18変数の二次障害ideal $I_2$については、根基全体を決定できる。
+これは高次のJacobi方程式を含む実際の横断局所スキームの分解とは区別する。
+座標集合$F$に対して
+$L(F)=(x_i\mid i\notin F)$と置く。
+
+\begin{proposition}\label{prop:quadratic-seven-branches}
+$I_2$の根基は、表\ref{tab:quadratic-seven-branches}の五つの座標素idealと、
+下記の二つの非線形な素ideal $P_5,P_7$の交わりである。
+従って二次障害錐の被約台は、6次元の三成分と5次元の四成分からなる。
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{二次障害錐の五つの線形な素成分。}
+\label{tab:quadratic-seven-branches}
+\begin{tabular}{ccl}
+\toprule
+素ideal&次元&自由座標の添字$F$\\\midrule
+$P_1=L(F)$&5&$6,12,14,16,17$\\
+$P_2=L(F)$&6&$12,13,14,15,16,17$\\
+$P_3=L(F)$&6&$0,4,5,12,13,14$\\
+$P_4=L(F)$&5&$4,12,13,14,17$\\
+$P_6=L(F)$&6&$1,6,11,14,16,17$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+二つの非線形idealは有理グラフの閉包で定義する。
+$h_5=x_0x_4x_5x_{11}$とし、$J_5$を
+\[
+\begin{gathered}
+x_2,x_3,x_7,x_8,x_9,x_{10},x_{15},\\
+x_4x_1+x_0x_{11},\quad x_4x_6+x_5x_{11},\quad x_0x_{12}+x_5^2,\\
+x_0x_{13}-x_4x_5,\quad x_0x_{16}-x_5x_{11},\quad x_0x_{17}-x_4x_{11}
+\end{gathered}
+\]
+で生成されるidealとすると、$P_5=J_5:h_5^\infty$である。
+また$h_7=x_5x_{11}$とし、$J_7$を
+\[
+x_0,x_1,x_2,x_3,x_4,x_6,x_7,x_8,x_9,x_{10},x_{15},
+\quad 2x_5x_{16}+x_{11}x_{12},\quad x_5x_{17}-2x_{11}x_{13}
+\]
+で生成されるidealとすると、$P_7=J_7:h_7^\infty$である。
+
+\begin{proof}
+$J_5$を$h_5$で局所化すると、自由座標は
+$x_0,x_4,x_5,x_{11},x_{14}$であり、残りは一意に有理式で決まる。
+$J_7$では自由座標は$x_5,x_{11},x_{12},x_{13},x_{14}$である。
+従って両局所化環はLaurent多項式環であり、その収縮$P_5,P_7$は絶対素で次元5である。
+五つの座標idealも絶対素である。
+
+$K=P_1\cap\cdots\cap P_7$とする。
+有理数上で$I_2\subset K$を検査し、$K$の次数付き逆辞書式標準基底
+$g_1,\ldots,g_{42}$の全てについて
+\[
+g_i^4\in I_2\qquad(1\le i\le42)
+\]
+を剰余零により検査する。
+従って$K\subset\sqrt{I_2}\subset K$となり、根基の等号を得る。
+さらに七つのidealの全ての順序付き対について非包含を検査するので、
+この分解は最小である。
+
+\path{scripts/verify_quadratic_branches.py}は、$q$のJacobi微分から
+40二次式を再生成し、二つの飽和グラフのideal一致、上の全所属と非包含を
+Singular~4.4.1で厳密に検証する。
+素idealの有限生成系と検証範囲は
+\path{certificates/quadratic_branches.json}に収めた。
+素分解アルゴリズムの出力を仮定せず、指定した七つの素idealを直接検証する。
+\end{proof}
+
+七つの二次障害錐の成分を、七つの全Poisson成分として数えてはならない。
+高次障害で失われる方向や、一つの大域成分に属する複数の接錐の枝があり得る。
+また二次障害錐の被約台が既知の族の接錐で覆われても、
+同じ接錐の台を共有する別の局所枝を、それだけで排除することはできない。

@@ -1,0 +1,318 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.6
+\section{二つの純部分の尽性}\label{sec:pure-exhaustiveness}
+
+$Z_\pm=\Pois(X)\cap W_\pm$とする。
+本節では一般階数4および2の構造を扱い、
+定理\ref{thm:pure-symplectic-uniqueness}を純部分全体へ拡張する。
+
+\begin{theorem}\label{thm:pure-exhaustiveness}
+被約スキームとして
+\begin{equation}\label{eq:pure-exhaustion}
+ (Z_+)_{\mathrm{red}}=\mathcal C_+,
+ \qquad
+ (Z_-)_{\mathrm{red}}=\mathcal C_-\cup\mathcal D_{20}
+\end{equation}
+である。
+$Z_+$の一般階数4以上の部分は滑らかな26次元スキームであり、
+$Z_-$の一般階数4以上の部分は被約である。
+
+純$+$側の一般階数2以下の軌跡の被約構造は、
+次の二つの閉既約部分多様体の和である。
+\begin{align}
+ \mathcal F^+_{11}
+  &=\{\nu(B,\varphi^2):B\text{ は可分解},\ \varphi\in V^*\},
+       \label{eq:pure-plus-rank-two-eleven}\\
+ \mathcal F^+_{10}
+  &=\{\nu(B,\varphi^2):B\in\wedge^2\ker\varphi,\ \varphi\in V^*\}.
+       \label{eq:pure-plus-rank-two-ten}
+\end{align}
+ここで
+$\nu(u\wedge v,\varphi^2)=
+\rho(u\otimes\varphi)\wedge\rho(v\otimes\varphi)$であり、添字はアフィン次元を表す。
+純$-$側の一般階数2以下の軌跡は、被約に取ると
+定理\ref{thm:factorized-minimal-twist}の$\mathcal F_{14}$である。
+
+さらに$Z_+$の特異点集合は$\mathcal F^+_{11}$である。
+式\eqref{eq:pure-exhaustion}から純スキーム全体の被約性は主張しない。
+特に階数2以下に支持を持つ冪零構造は、別の問題である。
+\end{theorem}
+
+\subsection{階数4の評価模型}
+
+以下、行列単位の外積は$\rho_2$による像を意味する。
+最大重みの評価空間\eqref{eq:pure-maximal-weight-fibers}を用い、
+純$-$側と純$+$側の模型をそれぞれ
+\begin{equation}\label{eq:pure-rank-four-models}
+ q_{-,4}=E_{14}\wedge E_{15}+E_{24}\wedge E_{25},
+ \qquad
+ q_{+,4}=E_{14}\wedge E_{24}+E_{15}\wedge E_{25}
+\end{equation}
+とする。現れる行列は互いに可換なので、両点ともPoissonである。
+
+一般階数4の純$-$構造は、評価が階数4となる$S\in X$を選び、
+式\eqref{eq:pure-evaluation-degeneration}で最大重みへ退化させると、
+階数2の対称$3\times3$行列に対応する。
+$\operatorname{GL}(U)$の合同作用により、これは$q_{-,4}$と共役である。
+
+純$+$側の評価を、式\eqref{eq:pure-plus-pfaffian-determinant}の行列$M$で表す。
+その行空間は$\operatorname{Sym}^2S^*$の部分空間である。
+階数4なら、この行空間には平方でない二次形式が存在する。
+実際、行空間が1次元でその生成元が平方ならbivectorの階数は2であり、
+行空間が2次元以上なら、その射影化はVeronese二次曲線に含まれない。
+$\operatorname{GL}(U)\to\operatorname{GL}(\wedge^2U)$の全射性と
+$\operatorname{GL}(S)$の作用により、その行を第$(12)$行の$x^2+y^2$へ移せる。
+さらに$U$上の$\operatorname{diag}(1,1,t)$により、
+第$(13)$・$(23)$行を消すと$q_{+,4}$へ退化する。
+最大重み空間の可逆$M$は純階数6の構造を与えるため、
+その閉包に属する$q_{+,4}$は$\mathcal C_+$に含まれる。
+
+純126次元空間に制限したJacobi線形化の階数は
+\begin{equation}\label{eq:pure-rank-four-linear-ranks}
+ \rank d_{q_{-,4}}J|_{W_-}=96,
+ \qquad
+ \rank d_{q_{+,4}}J|_{W_+}=100
+\end{equation}
+である。計算は有理数上で行い、非零小行列の添字と剰余値も
+\path{certificates/pure_exhaustiveness.json}に収録した。
+したがって$q_{+,4}$は$Z_+$の滑らかな26次元の点であり、
+この点を通る成分は$\mathcal C_+$だけである。
+各既約成分は連結群$G\times\mathbf G_m$で保たれるので、
+上の退化から全純$+$階数4点が$\mathcal C_+$に属する。
+滑らかな軌跡の開性と同じ退化により、それらはすべて滑らかである。
+
+\subsection{純マイナスの十九変数接錐}
+
+$q_2=q_{-,4}$と略記する。その軌道次元は11、純接空間次元は30であり、
+軌道に横断する純接空間は19次元である。
+軌道の11方向を\'{e}taleに分離し、96個の独立な一次Jacobi条件を形式的に消去すると、
+\begin{equation}\label{eq:pure-nineteen-formal-slice}
+ \widehat{\mathcal O}_{Z_-,q_2}
+ \simeq\C[[y_1,\ldots,y_{11}]]\widehat\otimes
+       \C[[x_0,\ldots,x_{18}]]/\mathfrak a,
+ \qquad \mathfrak a\subset(\mathbf x)^2
+\end{equation}
+を得る。法基底$N_0,\ldots,N_{18}$上の二次障害
+\[
+ \frac12\left[\sum x_iN_i,\sum x_iN_i\right]
+              \bmod\operatorname{im}d_{q_2}J
+\]
+の係数空間は25次元である。その整数係数基底は合計89項を持つ。
+それらの生成するidealを$I_2$と書けば、
+$I_2\subset\operatorname{in}(\mathfrak a)$である。
+
+\begin{lemma}\label{lem:pure-nineteen-decomposition}
+$\C[x_0,\ldots,x_{18}]$で
+\[
+ A=(x_2,x_7,x_{12},x_{15}),\qquad
+ N=J:(x_0x_3)^\infty
+\]
+と置く。ここで$J$は次の十式で生成される。
+\begin{align*}
+ &x_0x_4-x_1x_3,\quad
+ 2x_0x_{12}-x_3(3x_{15}-x_2),\quad
+ x_3(x_7-x_{12})-2x_0(x_{15}-x_2),\\
+ &x_3x_6-x_0(2x_{11}+x_{14}),\quad
+ x_0(x_9-x_6)-x_3(x_{14}-x_{11}),\\
+ &2x_0x_3x_{10}-x_0^2(2x_8+x_{13})+x_3^2(x_8-x_{13}),\\
+ &x_0(x_5-x_{10})-x_3(x_8-x_{13}),\quad x_{16},\quad x_{17},\quad x_{18}.
+\end{align*}
+このとき
+\begin{equation}\label{eq:pure-nineteen-decomposition}
+ I_2=A\cap N,
+ \qquad \dim V(A)=15,\qquad \dim V(N)=9
+\end{equation}
+であり、$A,N$は互いに包含しない絶対素idealである。
+\end{lemma}
+
+\begin{proof}
+$A$については明らかである。
+$x_0x_3\ne0$上では$J$の方程式を逐次解くことができ、自由変数は
+\[
+ x_0,x_1,x_2,x_3,x_8,x_{11},x_{13},x_{14},x_{15}
+\]
+である。残る十変数はこれらの有理式として一意に決まる。
+したがって局所化した$J$は整域を定め、その収縮$N$は絶対素で次元9である。
+このグラフには$x_2\ne0$の点があるので$V(N)\not\subset V(A)$であり、
+逆の非包含は次元から従う。
+
+idealの等号は有理数上の二方向の剰余計算で確認する。
+次数付き逆辞書式順序$x_0>\cdots>x_{18}$で、
+$I_2$と$N$の標準基底はそれぞれ76本、45本である。
+$I_2$の25生成元を$A\cap N$の標準基底で割った剰余と、
+$A\cap N$の生成元を$I_2$の標準基底で割った剰余は、いずれもすべて零である。
+\path{scripts/verify_pure_exhaustiveness.py}は
+式\eqref{eq:pure-rank-four-linear-ranks}、19個の法ベクトル、25二次障害を
+大セル上のSchouten括弧から再生成し、Singular~4.4.1にこの計算を渡す。
+係数の全入力と階数証明書を同名のJSONに収録する。
+生成した入力の等号検査は$\Q$上であり、有限体の零判定は用いない。
+\end{proof}
+
+\begin{proposition}\label{prop:pure-minus-rank-four-local}
+$q_2$の近傍で$Z_-$は$\mathcal C_-\cup\mathcal D_{20}$にスキームとして一致し、被約である。
+その横断接錐は$V(A)\cup V(N)$である。
+\end{proposition}
+
+\begin{proof}
+$q_2+tE_{34}\wedge E_{35}$は$t\ne0$で純階数6のPoisson構造なので、
+$q_2\in\mathcal C_-$である。また式\eqref{eq:pure-twenty-family}から
+$q_2\in\mathcal D_{20}$である。
+\eqref{eq:pure-nineteen-formal-slice}の横断部分における
+これらの被約和の完備idealを$\mathfrak b$とする。
+$\mathfrak a\subset\mathfrak b$である。
+
+既約多様体の閉点における接錐は、その多様体と同じ純次元を持つ。
+これは拡張Rees環による法錐への退化が整な全空間を持ち、
+特殊ファイバーが一つの非零因子で切られることから従う。
+普遍鎖状性と主ideal定理により、その各既約成分の次元は元の次元に等しい。
+\'{e}taleな横断と完備化の後にも、この等次元性を適用できる。
+従って$\mathcal C_-$の横断接錐は純次元15であり、
+$V(I_2)=V(A)\cup V(N)$に含まれるため、その台は$V(A)$である。
+特に対応するinitial idealは$A$に含まれる。
+
+一方、$\mathcal D_{20}$の横断接錐は純次元9である。
+この成分内の実際の曲線
+\[
+ q_2+tE_{11}\wedge E_{13}
+\]
+の法接ベクトルは$N_7/2$であり、$V(A)$の外にある。
+この等式は軌道方向を法として有理数上で検証する。
+従って$\mathcal D_{20}$の横断接錐の少なくとも一つの成分は$V(N)$に等しい。
+これだけから、対応するinitial idealが$N$に含まれる。
+ここでは$\mathcal D_{20}$の接錐全体が$V(N)$だとは仮定していない。
+
+積の横断表示の中で二つの成分のidealをそれぞれ
+$\mathfrak b_C,\mathfrak b_D$と書けば、
+$\mathfrak b=\mathfrak b_C\cap\mathfrak b_D$である。よって
+\[
+ I_2\subset\operatorname{in}(\mathfrak a)
+ \subset\operatorname{in}(\mathfrak b)
+ \subset\operatorname{in}(\mathfrak b_C)\cap
+             \operatorname{in}(\mathfrak b_D)
+ \subset A\cap N=I_2.
+\]
+全てが等号となる。
+完備局所環で包含する二つのidealのinitial idealが等しければ、
+最低次数項を順次消去する完備性の議論により両idealは等しい。
+従って$\mathfrak a=\mathfrak b$である。
+被約な有限型$\C$多様体の局所環は解析的に被約なので、
+完備化の忠実平坦性から、元の局所スキームでも被約な和に一致する。
+\end{proof}
+
+全純$-$階数4点は$q_2$へ退化する。
+その点を含む別の既約成分があれば$q_2$も含むため、
+命題\ref{prop:pure-minus-rank-four-local}に矛盾する。
+また被約な軌跡の開性と同じ退化により、全階数4点で$Z_-$は被約である。
+
+\subsection{階数2の共通因子と大域化}
+
+階数2のbivectorは関数体上で可分解である。
+$T_X=Q\otimes S^*$のCauchy分解について、
+可分解なbivectorが純$+$側に属すれば二つの生成ベクトルは$S^*$の共通因子を持ち、
+純$-$側に属すれば$Q$の共通因子を持つ。
+前者は$S^*$の基底$x,y$を用いて生成ベクトルを
+$a\otimes x+b\otimes y$、$c\otimes x+d\otimes y$と書くと、
+他方のCauchy成分の消滅が$ad=bc$ in $\operatorname{Sym}^2Q$となることから分かる。
+必要なら基底と生成ベクトルを交換して$a\ne0$としてよい。
+$a,b$が独立なら多項式環の一意分解性から二つの生成ベクトルが比例してしまう。
+従って$b=\lambda a$、$d=\lambda c$であり、共通因子$x+\lambda y$を持つ。
+後者も、$a\wedge c=b\wedge d=a\wedge d+b\wedge c=0$から同様に従う。
+
+この関数体上の共通因子直線を対応する束の中で飽和させ、反射的包を取る。
+$\operatorname{Pic}(X)=\Z[\OO(1)]$なので、得られる直線束は$L=\OO(k)$である。
+余次元1の離散付値環上で飽和部分は原始的であるため、
+bivectorから共通因子を二回除いた残余係数にも極は生じない。
+余次元2以上の補集合を越えてHartogs延長を行うと、
+純$+$側では非零切断
+\[
+ L\longrightarrow S^*,\qquad
+ \beta\in H^0(X,\wedge^2Q(2k))
+\]
+を、純$-$側では非零切断
+\[
+ L\longrightarrow Q,\qquad
+ s\in H^0(X,\OO(2k+1))
+\]
+を得る。
+
+純$+$側では、$k\ge1$なら
+$H^0(S^*(-k))=H^0(S(1-k))=0$であり、
+$k\le-1$なら$\wedge^2Q(2k)=Q^*(1+2k)$の全局切断が零となる。
+従って$k=0$である。
+$H^0(S^*)=V^*$、$H^0(\wedge^2Q)=\wedge^2V$により、
+全ての純$+$階数2構造は$\nu(B,\varphi^2)$と表される。
+
+純$-$側では$s\ne0$から$k\ge0$である。
+一方、$H^0(Q(-1))=0$である。
+実際、$Q(-1)\simeq\wedge^2Q^*\subset\wedge^2V^*\otimes\OO_X$であり、
+全ての2平面を消す定数交代形式は零しかない。
+従って$k\ge1$も不可能であり、$k=0$となる。
+こうして全ての純$-$階数2構造は$\mu(v^2,s)$で表され、
+その軌跡は$\mathcal F_{14}$である。
+定理\ref{thm:pure-twenty}の$\pi_0$はこの14次元既約族の14次元軌道を持ち、
+$\pi_0\in\mathcal D_{20}$なので$\mathcal F_{14}\subset\mathcal D_{20}$である。
+
+\subsection{純プラスの三つの非零階数2軌道}
+
+$\nu(B,\varphi^2)$がPoissonであるための必要十分条件は
+\begin{equation}\label{eq:pure-plus-rank-two-jacobi}
+ B\wedge\iota_\varphi B=0,
+ \quad\text{すなわち}\quad
+ B\text{ が可分解、または }\iota_\varphi B=0
+\end{equation}
+である。必要性は命題\ref{prop:projective-poisson-projection}により射影空間で調べられる。
+$\varphi=e_5^*$、$B=B_0+v\wedge e_5$と書くと、
+$\varphi=1$のアフィンチャート上のbivectorは$B_0+E\wedge v$である。
+ここで$B_0$は定係数、$E$はEuler場であり、Jacobi条件は$v\wedge B_0=0$となる。
+$v\ne0$なら$B_0=v\wedge w$と書けるので$B$が可分解であり、
+$v=0$なら$\iota_\varphi B=0$である。
+逆に可分解な場合は二つの場のLie括弧がその張る空間に入り、
+$\iota_\varphi B=0$の場合は現れる場が互いに可換なので、Grassmannian上でもPoissonである。
+
+条件\eqref{eq:pure-plus-rank-two-jacobi}の非零点は、$G$作用に関して次の三軌道となる。
+\begin{center}
+\begin{tabular}{ccl}
+代表&軌道次元&条件\\\hline
+$q_9=E_{15}\wedge E_{25}$&9&$B$可分解、$\varphi|_{\im B}=0$\\
+$q_{10}=E_{15}\wedge E_{25}+E_{35}\wedge E_{45}$&10&$\rank B=4$、$\iota_\varphi B=0$\\
+$q_{11}=E_{11}\wedge E_{21}$&11&$B$可分解、$\varphi|_{\im B}\ne0$.
+\end{tabular}
+\end{center}
+線形代数による標準形に加えて、三つの軌道次元を有理数上の作用微分で確認する。
+共通因子の一意性により、$\nu(B,\varphi^2)$から$[\varphi]$を復元でき、
+固定した$\varphi$について$B$も復元できる。
+従って\eqref{eq:pure-plus-rank-two-eleven}と
+\eqref{eq:pure-plus-rank-two-ten}の次元はそれぞれ11、10である。
+射影パラメータ空間の固有性から両族は閉じており、
+その非零な交わりは$q_9$の軌道である。
+
+次の二つの一次族は純$+$のPoisson族である。
+\begin{equation}\label{eq:pure-plus-rank-two-pencils}
+ q_{11}+tE_{23}\wedge E_{43},\qquad
+ q_{10}+t(E_{12}\wedge E_{35}+E_{15}\wedge E_{32}).
+\end{equation}
+自己・交差Jacobi恒等式を全チャート多項式として確認し、
+$t=1$ではある4次Pfaffianがそれぞれ$-16,-32$となる。
+よって両一般元は階数4であり、既に証明した純$+$階数4分類から
+$q_{11},q_{10}\in\mathcal C_+$となる。
+$q_9$はそれらの軌道閉包に入り、原点も含め、全純$+$階数2点が$\mathcal C_+$に属する。
+
+最後に$q_9,q_{10},q_{11}$の純Poisson接空間次元はそれぞれ$47,26,47$である。
+全体の被約台は26次元の$\mathcal C_+$であるから、
+$q_{10}$は滑らかであり、$q_9,q_{11}$は特異である。
+原点の接空間は126次元なので原点も特異である。
+階数4以上の滑らかさと三軌道の分類により、特異点集合は$\mathcal F^+_{11}$となる。
+以上で定理\ref{thm:pure-exhaustiveness}を証明した。
+
+\begin{corollary}\label{cor:only-mixed-exhaustion-remains}
+全$\Pois(X)$の未知の既約成分は、純部分に含まれない。
+全既約成分の尽性を調べるための新たな最小素分解は、
+定理\ref{thm:three-finite-problems}の混合94変数問題だけで足りる。
+\end{corollary}
+
+\begin{proof}
+純部分の被約既約成分は$\mathcal C_+,\mathcal C_-,\mathcal D_{20}$である。
+前二者は既知の全Poisson成分であり、$\mathcal D_{20}$は
+命題\ref{prop:pure-twenty-mixed}により混合族に真に含まれる。
+したがってそれ以外の全Poisson成分は混合点を持つ。
+\end{proof}

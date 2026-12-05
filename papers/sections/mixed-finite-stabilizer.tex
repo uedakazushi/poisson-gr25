@@ -1,0 +1,153 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.6
+\section{有限安定化群を持つ25次元混合成分}\label{sec:mixed-finite-stabilizer}
+
+混合94変数のスライスから、既出の全成分と異なる25次元成分を構成する。
+この成分は一般階数4を持ち、その射影化には$G$の稠密開軌道がある。
+したがって一般の射影Poisson構造の同型型は一つである。
+これは94変数idealの最小素分解を仮定しない、実際の多項式族による成分定理である。
+
+\subsection{次数6の一パラメータ族}
+
+外積の$\rho$による像を$\wedge_\rho$と書く。
+$H_i=E_{ii}-E_{55}$として、
+\begin{align}
+ q_{\mathrm f}={}&\pi_{\mathrm m}
+   +E_{42}\wedge_\rho E_{45}-E_{12}\wedge_\rho E_{42}\notag\\
+ &+E_{43}\wedge_\rho(-4H_1+6H_2-9H_3+6H_4)
+   +5E_{13}\wedge_\rho E_{52}+10E_{12}\wedge_\rho E_{53}
+ \label{eq:mixed-finite-base}
+\end{align}
+と置く。ここで$\pi_{\mathrm m}$は式\eqref{eq:three-basepoints}の混合最高点である。
+
+以下の係数を簡潔かつ一意に記すため、順序付きLie環基底を
+\[
+\begin{split}
+(X_0,\ldots,X_{23})=(&E_{12},E_{13},E_{14},E_{15},E_{21},E_{23},
+ E_{24},E_{25},E_{31},E_{32},E_{34},E_{35},\\
+ &E_{41},E_{42},E_{43},E_{45},E_{51},E_{52},E_{53},E_{54},
+ H_1,H_2,H_3,H_4)
+\end{split}
+\]
+とし、$0\le i<j\le23$を辞書式順序に並べた
+$X_i\wedge_\rho X_j$を$B_0,\ldots,B_{275}$と書く。
+これは252次元空間の生成系であり、線形独立性は仮定しない。
+例えば$B_{45}=E_{14}\wedge_\rho E_{15}$、
+$B_{69}=E_{15}\wedge_\rho E_{25}$である。
+
+$Q_0=q_{\mathrm f}$とし、残る係数を次のように定める。
+\begin{align*}
+ Q_1={}&5B_{244}-22B_{19}+43B_{20}+15B_{74}+8B_{21}
+       -135B_{121}-150B_{60}-75B_{40}\\
+      &+90B_{120}+90B_{122}-60B_{119}+35B_{30}
+       -20B_{200}+55B_{55}-12B_{22},\\
+ Q_2={}&5\bigl(105B_{110}+88B_{10}+66B_{62}-105B_{31}-210B_5
+       +90B_{131}-9B_{63}-24B_{64}\\
+      &\hspace{18mm}+8B_{71}-84B_{65}+15B_{152}-45B_{155}
+       -88B_{201}+405B_{224}+405B_{210}\bigr),\\
+ Q_3={}&75\bigl(90B_{123}-88B_{53}+88B_{143}+90B_{48}-8B_{72}
+       -216B_{174}-405B_{179}\\
+      &\hspace{18mm}+405B_{218}-810B_{226}-405B_{220}
+       +405B_{94}+405B_{260}-405B_{15}\bigr),\\
+ Q_4={}&30375\bigl(-30B_{133}+8B_{187}+15B_{102}+15B_{267}
+       -15B_{104}+15B_{128}\\
+      &\hspace{24mm}-8B_{182}+8B_{184}-15B_{192}-15B_{58}\bigr),\\
+ Q_5={}&455625\bigl(15B_{135}-15B_{87}-8B_{125}+8B_{195}-8B_{197}\bigr),\\
+ Q_6={}&54675000B_{126}.
+\end{align*}
+これにより全アフィン直線上の族
+\begin{equation}\label{eq:mixed-finite-family}
+ \Phi_{\mathrm f}(t)=\sum_{n=0}^6t^nQ_n
+\end{equation}
+を得る。
+
+\begin{theorem}\label{thm:mixed-finite-component}
+式\eqref{eq:mixed-finite-family}はPoisson構造の多項式族であり、
+\[
+ C_{25,\mathrm{fin}}:=\overline{G\Phi_{\mathrm f}(\A^1)}
+\]
+は全$\Pois(X)$の25次元既約成分である。
+一般Poisson階数は4、一般$G$軌道の次元は24で、一般安定化群は有限である。
+$q_{\mathrm f}$は全Poissonスキームの滑らかな点であり、
+そこを通る成分は$C_{25,\mathrm{fin}}$だけである。
+
+さらに$\PP(C_{25,\mathrm{fin}})$には$G$の稠密開軌道がある。
+一般の射影安定化群も有限であり、一般の射影Poisson構造は互いに同型である。
+スカラー倍を同一視しない一般$G$軌道の商は1次元である。
+\end{theorem}
+
+\begin{proof}
+全係数を整数で保持して大セル上でSchouten括弧を展開すると、
+各$0\le d\le12$について
+\begin{equation}\label{eq:mixed-finite-jacobi-coefficients}
+ \sum_{i+j=d}[Q_i,Q_j]=0
+\end{equation}
+となる。従って二次障害だけでなく全Jacobi恒等式が成立する。
+この計算と以下の階数・Pfaffianの計算は
+\path{scripts/verify_mixed_finite_stabilizer.py}で再現する。
+入力の明示係数と非零小行列式の証明書は
+\path{certificates/mixed_finite_stabilizer.json}に収める。
+
+$q_{\mathrm f}$における$G$軌道の接方向と$Q_1$を合わせた階数は25である。
+軌道の接方向だけの階数は24である。
+一方、全252方向についてのJacobi微分の階数は227である。
+いずれも有理数上の消去と非零有限体小行列式を照合する。
+従って族の像閉包の次元は25以上、全Poisson接空間の次元は25であり、
+$q_{\mathrm f}$の局所環は正則で次元25となる。
+この像閉包は既約成分であり、$q_{\mathrm f}$はその唯一の成分上の滑らかな点である。
+軌道次元24は$\dim G$に等しいため、一般安定化群は有限である。
+
+cocharacter
+\[
+ g(s)=\operatorname{diag}(1,s^3,s^6,s,s^4)\in G
+\]
+について、各係数の重みは$-5+2n$であり、
+\begin{equation}\label{eq:mixed-finite-scaling}
+ g(s)\Phi_{\mathrm f}(t)=s^{-5}\Phi_{\mathrm f}(s^2t)
+ \qquad(s\ne0)
+\end{equation}
+を得る。この等式も七つの係数について直接検査する。
+したがって$t\ne0$の全点は$G\times\C^*$の作用で互いに同値である。
+また既約成分は連結なスカラー群で保存される。
+$t\ne0$の像は族全体に稠密なので、
+\[
+ C_{25,\mathrm{fin}}
+ =\overline{(G\times\C^*)\Phi_{\mathrm f}(1)}.
+\]
+この軌道は25次元であり、射影化後は$G$の24次元稠密開軌道を与える。
+具体的にも、$\Phi_{\mathrm f}(1)$の軌道方向にスカラー方向を加えた
+25次の非零小行列式を証明書に収める。
+従って一般の射影安定化群も有限である。
+
+$\Phi_{\mathrm f}(1)$の$6\times6$ Pfaffianは大セル多項式として恒等的に零である。
+式\eqref{eq:mixed-finite-scaling}により、$t\ne0$ではすべて階数4以下となる。
+閉性により$t=0$と$G$飽和閉包でも同じである。
+一方、$q_{\mathrm f}$を大セルの点$(1,0,0,1,2,3)$で評価し、
+座標$0,1,2,3$に対応する$4\times4$ Pfaffianを取ると$-50$である。
+従って成分の一般階数はちょうど4である。
+一般軌道の次元24と成分の次元25の差から、アフィンの一般軌道商の次元は1となる。
+\end{proof}
+
+\subsection{既出成分との相違と境界の一因子}
+
+$C_{25,\mathrm{fin}}$は次元により既出の24・26・27次元成分と異なる。
+既出の25次元$r$型四成分では一般軌道の次元は21であり、
+既出の二つの25次元・一般階数4の成分では一般軌道の次元は22である。
+軌道微分の小行列式による閉条件から、それぞれの閉包の全点でも
+軌道の次元は21以下、22以下である。
+従って24次元軌道を持つ$C_{25,\mathrm{fin}}$とは一致しない。
+これにより全Poisson成分の下界がさらに一つ増える。
+
+式\eqref{eq:mixed-finite-scaling}の$t=0$の場合は
+$g(s)q_{\mathrm f}=s^{-5}q_{\mathrm f}$である。
+従ってこの特別な点ではスカラー倍が$G$軌道に吸収される。
+その軌道閉包
+\[
+ D_{\mathrm f}:=\overline{Gq_{\mathrm f}}
+ \subset C_{25,\mathrm{fin}}
+\]
+は24次元の既約因子であり、$\Phi_{\mathrm f}$は$q_{\mathrm f}$でこれを横断する。
+一方、一般の$t\ne0$ではスカラーを加えた軌道が25次元となる。
+この特別軌道と一般射影軌道を区別する必要がある。
+$D_{\mathrm f}$が境界全体を尽くすという主張、および有限安定化群の具体的な同定は行わない。
+混合94変数idealの残りの最小素idealと全成分の尽性も未決である。

@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.5
+2026-12-06 / v0.6
 
 ## 数学的計算
 
@@ -23,6 +23,10 @@ python3 scripts/verify_pure_twenty.py
 python3 scripts/verify_nilpotent_component.py
 python3 scripts/verify_rank_four_component.py
 python3 scripts/verify_rank_four_twenty_five.py
+python3 scripts/verify_nonlinear_rank_four.py
+python3 scripts/verify_pure_exhaustiveness.py --singular Singular
+python3 scripts/verify_mixed_finite_stabilizer.py
+python3 scripts/verify_quadratic_branches.py --singular Singular
 ```
 
 `verify_torus.py` は有理数上で核関係、Jacobi idealの9生成元との一致、lex Gröbner基底、12枝、位数10の置換安定化群、Pfaffian因数分解、Casimir、cyclic Gaussian点の係数1/2、軌道次元20を検算する。実行済みでPASS。
@@ -46,7 +50,7 @@ python3 scripts/verify_rank_four_twenty_five.py
 
 ## 成分・同定・全成分への還元
 
-既存8本の正常終了と、証明書を持つ7本の保存JSONとの完全一致を確認済み。Bring成分・純構造・純20次元成分・可換冪零成分・26次元階数4成分・25次元階数4成分の6本も実行し、保存JSONとの完全一致を確認した。これらはPython標準ライブラリのみを用いる。Heisenberg全固定スキームのideal分解もSingular 4.4.1で実行し、保存JSONとの完全一致を確認した。計15本を実行確認済みである。既存8本は以前の実行確認、追加7本は現版での実行確認であり、形式証明とは区別する。
+v0.5までに、既存8本の正常終了と、証明書を持つ7本の保存JSONとの完全一致を確認済み。Bring成分・純構造・純20次元成分・可換冪零成分・26次元階数4成分・25次元階数4成分の6本も実行し、保存JSONとの完全一致を確認した。これらはPython標準ライブラリのみを用いる。Heisenberg全固定スキームのideal分解もSingular 4.4.1で実行し、保存JSONとの完全一致を確認した。計15本を実行確認済みである。既存8本は以前の実行確認、追加7本もv0.5段階での実行確認であり、形式証明とは区別する。
 
 | 検証コード | 確認する内容 |
 |---|---|
@@ -79,7 +83,25 @@ python3 scripts/verify_borel_reduction.py \
 
 消去前の全係数式は三つとも生成済みで、mixed/純W_-/純W_+について5656/5274/5656個。純二つの高次消去も実行済みで、42変数は906生成式・233594項、38変数は1085生成式・195049項、両方とも最大通常次数6となる。大きな展開出力は再生成できるため追跡しない。コード中のsector名 `pure_plus` は最高ウェイトλのW_-側、`pure_minus` は最高ウェイトμのW_+側に対応する（Cauchy対合の符号とは逆）。本文・研究方針ではW_-/W_+を使う。
 
-**混合94変数idealの完全な高次展開、三つの最小素ideal分解、pure成分の包含の全判定は未完了。** 純20次元成分についてはC_nil・C_4・C_25,4への真の包含を確認した。両純スキームの階数6開部分はC_±のsmoothな26次元開部分と決定済みであり、未分類の純成分は階数4以下に絞られる。 906/1085式は定数係数の線形関係を除いた生成系であり、Gröbner基底や最小生成系ではない。全成分の尽性を確定したとは報告しない。
+**混合94変数idealの完全な高次展開・最小素分解・全成分の尽性は未完成。** 純42・38変数の全面的なGröbner分解は未実行だが、純部分の被約成分の尽性は `verify_pure_exhaustiveness.py` の小さい模型の計算と本文の幾何的証明で決定済み。D20はC_nil・C_4・C_25,4・C_25,4^nlに真に含まれる。906/1085式は定数係数の線形関係を除いた生成系であり、Gröbner基底や最小生成系ではない。
+
+## 純尽性と二つの追加成分、二次障害の根基
+
+v0.6では次の4本を今回実行し、保存JSONとの完全一致を確認した。既存15本の全てを今回再実行したという意味ではない。新しい証明は原稿へ統合し、独立な論理レビューも行った。形式証明器による検証は未実施。
+
+| 検証コード | 今回確認した内容 |
+| --- | --- |
+| `verify_pure_exhaustiveness.py` | 純−階数4模型のJacobi階数96・軌道11・法19、25二次式89項、SingularによるI2=A∩Nの双方向包含（標準基底76/45）、純＋階数4模型の接空間26、階数2三軌道と二つの階数4への一次族 |
+| `verify_nonlinear_rank_four.py` | 五パラメータ有理族の全11変数Jacobi/Pf6恒等式、標本orbit22/族25/Jacobi225、Pf4=456、二つの5変数有理グラフによる局所上界、旧族との正規化群商での階数8対≤7、両族の一般Ga²安定化群 |
+| `verify_mixed_finite_stabilizer.py` | 次数6族の全13次数のJacobi係数、cocharacter恒等式、基点orbit24/族25/Jacobi227、非零Pf4=-50、t=1のPf6恒等0とorbit＋scale25、射影開軌道 |
+| `verify_quadratic_branches.py` | D20開軌道点の18変数40二次障害を再計算、指定七素idealの交わりK、二つのLaurentグラフの飽和一致、I2⊂KとKの42標準基底各4乗∈I2、全42順序付き対の非包含。二次障害錐の根基は6次元3枝＋5次元4枝 |
+
+純19変数idealと二次障害錐七枝の検証にはSingular 4.4.1を用いる。非線形25次元成分の通常検証はPython標準ライブラリだけで完結し、別途行ったSingular飽和次元5の検査を証明の入力にしない。
+
+Singularの `sat` と `sat_with_exp` の返り値を区別する。4.4.1では `sat(I,H)` 自体がidealであり、`sat(I,H)[1]` は最初の生成元だけになる。現行コードは `sat(I,H)` または明示的にリストを返す `sat_with_exp(I,H)[1]` を使う。Singularは `ERROR` 後も処理を続け終了コード0を返し得るため、Python側で成功標識とエラー行の不在を確認する。
+
+純＋の117変数rank≤2スキームから(ac,bc)への消去は今回未再実行。再開に必要な入力だけを `notes/pure_exhaustiveness.md` に保持し、確定した純尽性定理の入力にはしていない。
+
 
 楕円族の境界計算は `python3 scripts/verify_elliptic_component.py --boundaries` で再現できる。指定6点の有理数上の接空間次元26,26,26,32,32,36を実行確認した。幾何学的なtheta group同定、Borel退化、負根群の多項式積分解は原稿の証明を入力とし、数値計算だけの結論としない。
 
@@ -91,7 +113,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-実行環境で不足していたLuaLaTeX format・LuaTeX-ja等を一時的に補い、LuaLaTeX＋BibTeXで61頁、819892 bytesのPDFとSyncTeXを生成した。未解決参照・未解決引用・overfull/underfull・missing glyph・TeX error・Warningは0件。表紙と新節の数式・日本語・頁端を表示確認した。純階数6定理、Bringの2-torsion・安定化群、FO周期性、二つの階数4成分の頁を確認し、61頁にページ外テキストはない。PDFのSHA256は `92726113cf7b90cd1d22d46d4885f8cd9d4f451a9fb7dcf99696b79a2db5eb4c`。環境固有のパスは共有設定へ入れていない。VS Code UIでの操作は未確認。
+2026-12-06の統合版はLuaLaTeXで74ページへ組版し、未解決参照・Overfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、表紙と新しい純尽性・非線形成分・有限安定化群成分の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

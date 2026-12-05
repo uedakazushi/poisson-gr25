@@ -316,17 +316,20 @@ M. Kaneko and M. Kuwata, *Bianchi’s elliptic quintic curves and several modula
 
 ## 15. 現在の主結果に対する新規性照合の範囲
 
-本研究では、17個の$r$-matrix型成分と七つの26次元成分、新しい25次元階数4成分$C_{25,4}$、合計**25個の相異なる既約成分**を明示した。次元別の個数は27次元が1、26次元が7、25次元が5、24次元が12である。七つの26次元成分は一般階数4の成分$C_4$、可換冪零安定化群の成分$C_{\mathrm{nil}}$、Bring成分$\mathcal C_{\mathrm B}$、Gaussian成分$\mathcal C_{\mathrm{rat}}$、そのCauchy反転$\mathcal C_{\mathrm{ref}}=R(\mathcal C_{\mathrm{rat}})$、二つの純成分$\mathcal C_\pm$である。Gaussian成分の一般階数は2、$C_4$は4、残る五成分の一般階数は6。Cauchy反転$R$が任意のPoisson構造を保存するわけではない。
+本研究では17個のr行列型成分、七つの26次元成分、三つの25次元・一般階数4の成分を合わせ、**27個の相異なる既約成分**を明示した。次元別には27次元が1、26次元が7、25次元が7、24次元が12。追加した有理族C_25,4^nlは一般Ga²安定化群を持ち、C_25,finは一般有限安定化群を持ってその射影化がPGL5の稠密開軌道を持つ。成分性と相違の証明は主原稿、有限計算の正本は各検証コードと証明書にある。
 
-純成分$\mathcal C_\pm$はHeisenberg不変五次曲線の$G$飽和、reverse/forward CG変形成分、degree5直線束FO族とその転置族として同定済みである。CG点は各26次元成分の滑らかな点であり、その変形の成分次元は確定している。主張の仮定・定義・検証範囲の正本は主原稿と再現コードであり、この文献比較自体は有限証明書の検証を代替しない。
+純成分C_±はHeisenberg不変五次曲線のG飽和、順逆CG変形成分、次数5直線束FO族とその転置族として同定済み。さらに純二表現内の被約スキームの既約成分を、C_+とC_-∪D20として尽くした。D20は四つの混合成分に真に含まれるので全体の成分に数えない。全成分の尽性に残るのは混合94変数idealの最小素分解であり、既知の混合25成分以外の存在は未決である。**27は総数でなく下界**である。
 
-全成分の尽性は、主原稿 `thm:three-finite-problems` により、mixed部分の94変数ideal、純$W_-$部分の42変数ideal、純$W_+$部分の38変数idealの最小素分解と包含判定へ帰着した。純二つは消去後idealまで生成済みで、生成式は906個・1085個、通常次数はどちらも最大6。これは最小生成系やGröbner基底を計算したという意味ではない。mixedの94変数idealの完全な高次数展開、三つの最小素分解、pure成分の包含の全判定は未完了である。純20次元成分D20については26次元成分C_nil・C_4と25次元成分C_25,4への真の包含を証明し、全体の成分でないことを確定した。**25は確定した総数ではなく、証明済みの下界である。** 各成分内の全特殊軌道の同型分類と非被約構造も別の未解決問題として残る。
+2026-12-06に、今回の純尽性・混合成分と直接関係する次の一次本文を再確認した。
+
+- [Belmans–Smirnov, arXiv:1911.09414v2](https://arxiv.org/html/1911.09414v2) のTheorems A/BとIntroduction：全局polyvectorの表現論と高次コホモロジーを与える。Jacobi零点スキームの既約成分を決めるものではない。
+- [Benedetti–Kuster–Muniz, arXiv:2604.05553v2](https://arxiv.org/html/2604.05553v2) のTheorem5.1とIntroduction末尾：高余次元の最小次数foliation族を構成する。これらの族が成分を尽くすかは同論文では未解決としている。本稿の純rank2の共通因子分類と、rank4評価模型・接錐idealを使う純尽性は、この構成だけからは従わない。
+- [Hua–Polishchuk, 訂正済みarXiv:2404.03935v2](https://arxiv.org/html/2404.03935v2) の§2.2、Theorem3.2.2：GrassmannianのFO構成とKodaira cycleの場合のtwisted standard構造を扱う。全大域Poissonスキームや今回の有限安定化群成分の尽性を与えるものではない。
 
 文献比較としての結論は次の通り。
 
-- BD triples、Cartan parameters、modified CYBE、Lie algebra上での安定化torusは既知。これらから作るGrassmannian上の各族の存在も、新規性をそのまま主張すべき部分ではない。
-- 本研究で証明した追加的な結論は、Grassmannian上の**全大域bivector252方向**における25成分の成分性と区別、像の安定化群、全T固定schemeと全Heisenberg固定schemeの網羅性・scheme構造、CG変形と楕円型構成の同定、および全成分の尽性を判定する三つの有限問題への帰着である。12変数のHeisenberg全固定schemeの17素成分への分解は有理数上で検証済みである。この固定部分の分類から全成分の尽性を結論しない。純部分の1024/224型条件と最小twistの因子分解可能な軌跡も分類した。さらに純W_±内の全階数6開部分は既知C_±のsmoothな26次元開部分であることを、最大重みへの退化と純接空間の正確な計算により証明した。従って未知の純成分の一般階数は4以下である。
-- これらと同等の成分性・固定schemeの分類・尽性還元を、確認済みのBD、GSSV、Yakimov、Lu–Matviichuk、Liu–Voloshyn、Hua–Polishchuk、foliation文献で見つけていない。**検索で見つからないことは新規性の証明ではなく、包括的な新規性の最終確認は未完了**とする。
-- Gaussian構成の基礎となる制限同型は[BFM23, Lemma 3.5]、rational foliation構成は[CPV09]、楕円Grassmannian Poisson構成は[HP25]、楕円曲線上の束・coherent systemは[Atiyah57, LN05]、theta groupは[Mumford66]、非可換変形は[Rains22]に先行する。既知の構成と今回の成分性・同定・有限計算を区別して引用する。
-- 未解決なのは、三つの局所idealの最小素分解と包含判定による全成分の尽性、全境界と特殊軌道の同型条件、固定楕円曲線のFOパラメータの明示対応、非可換変形との具体的比較である。証明済みの25成分・純CG/Heisenberg/直線束FOの同定と混同しない。
-
+- BD triples、Cartan parameters、modified CYBE、標準Poisson構造、Cartan twist、楕円FO構成は既知である。これらから得る族の存在と、本稿での全252方向の成分性・相違・境界・同定を区別する。
+- 本稿の追加的な主張は27成分の成分性と区別、全T固定・全Heisenberg固定スキーム、純二表現の被約成分の尽性、CG/FOとの同定、一般安定化群と特定の同型条件、および残る全尽性の94変数問題への還元である。純19変数二次障害idealそのものの分解と、D20点の18変数二次障害の根基七分解は異なる計算である。
+- 確認済みのBD、GSSV、Yakimov、Lu–Matviichuk、Liu–Voloshyn、Hua–Polishchuk、foliation文献には、今回の純尽性や二つの追加25次元成分と同等の定理を見いだしていない。**検索で見つからないことは新規性の証明ではなく、包括的な先行性の最終確認は未了**である。
+- Gaussian構成の制限同型は[BFM23, Lemma3.5]、rational foliation構成は[CPV09]、楕円Grassmannian Poisson構成は[HP25]、束とcoherent systemは[Atiyah57,LN05]、theta groupは[Mumford66]、非可換変形は[Rains22]に先行する。既知の入力を適切に引用する。
+- 未解決なのは混合94変数の最小素分解による全成分の尽性、全境界と特殊軌道の同型条件、低階数に支持する冪零構造、固定楕円曲線のFOパラメータの明示対応、非可換変形との具体的比較である。純部分の被約尽性を、特殊軌道や非被約構造まで含む完全分類と読み替えない。

@@ -1,9 +1,10 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-06 / v0.3
-\section{全成分の尽性を判定する三つの有限問題}\label{sec:classification-reduction}
+% 2026-12-06 / v0.6
+\section{全成分の尽性と残る混合九十四変数問題}\label{sec:classification-reduction}
 
 以下では、既に構成した成分の尽性を証明するための、全成分を漏らさない有限問題を与える。
-最小素idealの分解はまだ行っていない。
+三つの局所問題を一様に構成した後、純部分の尽性を用いて
+未解決の最小素分解を混合部分一つに絞る。
 一方、必要な基点、線形スライス、正次数、Jacobi一次項の階数は決定できる。
 この還元の対象は被約Poissonスキームの既約成分であり、
 各成分内の特殊軌道の同型分類や非被約構造の決定とは区別する。
@@ -194,6 +195,33 @@ pure sectorでも、そのPoissonスキームの既約成分はそれぞれ$Z_\l
 これは、元の252変数空間への明示的な写像を用いる有限なideal包含判定である。
 従って、三つの最小素ideal分解とこの包含判定を完成すれば、全成分の網羅性が決まる。
 
+ただし純部分については、第\ref{sec:pure-exhaustiveness}節で
+階数ごとの幾何と小さい模型での局所ideal一致により、
+この大きな全面分解を経ずに被約成分の尽性と必要な包含を決定した。
+これを用いると次の形になる。
+
+\begin{corollary}\label{cor:mixed-count}
+$A_{\mathrm m}$を混合94変数の正次数付き多項式環、
+$I_{\mathrm m}$を消去後のJacobi idealとする。
+全Poissonスキームの既約成分のうち純なものは$\mathcal C_+,\mathcal C_-$だけであり、
+他の成分は$A_{\mathrm m}/I_{\mathrm m}$の最小素idealと一対一に対応する。
+従って
+\[
+ \#\operatorname{Irr}(\Pois(X))
+ =2+\#\operatorname{Min}(A_{\mathrm m}/I_{\mathrm m}).
+\]
+対応する混合成分とスライス成分の次元差は12である。
+本稿の構成は、右辺の最小素idealが少なくとも25個あることを与える。
+\end{corollary}
+
+\begin{proof}
+純部分に関する系\ref{cor:only-mixed-exhaustion-remains}と
+積表示\eqref{eq:mixed-product-slice}を用いる。
+この開集合は全ての混合成分と交わり、他の因子は既約で次元12である。
+したがって成分の一対一対応、次元差、個数の式を得る。
+既知27成分のうち純なものは二つなので、最後の下界が従う。
+\end{proof}
+
 付属の\texttt{verify\_borel\_reduction.py}は、スライスに用いる基底、正次数、
 Jacobi一次項の$\mathbb Q$上の階数、表の数値を再計算する。
 証明書は\texttt{certificates/borel\_reduction.json}である。
@@ -212,10 +240,12 @@ pureの二つについては、\texttt{--eliminate-pure-slices DIR}により
 idealの最小生成系やGr\"obner基底を求めたという意味ではない。
 出力は元の変数を表す多項式置換も含み、再生成時に生成式数・項数・次数を照合する。
 
-\emph{mixedの94変数idealの完全な高次数展開、三つの最小素ideal分解、
-pure成分の包含判定はまだ実行していない。}
+\emph{mixedの94変数idealの完全な高次数展開と最小素ideal分解は未完成である。}
 本節では、有限な多項式消去の存在と次数の上界を証明し、
 全ての入力・一次項の階数・変数の次数分布に加えて、pure二つの消去後idealを計算した。
-この実行範囲と未解決部分を区別したうえで、全既約成分の尽性を判定する具体的な有限問題を与える。
-最小素ideal分解と上記の包含判定が完了しても、
+純部分の最小素成分は第\ref{sec:pure-exhaustiveness}節の幾何的証明で決定しており、
+906・1085式への全面的なGr\"obner分解を実行したという意味ではない。
+次節ではmixedスライスの最高次数の二方向から新成分を構成する。
+個別の支持の解析と全94変数の尽性は区別する。
+混合最小素idealの分解が完了しても、
 各成分内の全特殊軌道の同型分類、および非被約構造の決定は別の問題として残る。
