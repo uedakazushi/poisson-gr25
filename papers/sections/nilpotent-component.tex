@@ -1,0 +1,167 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.4
+\section{可換冪零安定化群を持つ26次元成分}\label{sec:nilpotent-component}
+
+前節の純成分$\mathcal D_{20}$を含む全Poisson成分を一つ決定する。
+この成分の一般$G$軌道は20次元であり、一般軌道24次元の既出の26次元成分とは異なる。
+成分性の上界は、$\mathcal D_{20}$の開軌道代表$q$における18変数の二次障害から証明する。
+全局所idealの最小素分解は用いない。
+
+\subsection{安定化Lie代数による六つの変形}
+
+$q$を式\eqref{eq:pure-twenty-open}の点とし、
+\begin{equation}\label{eq:nilpotent-stabilizer}
+ \begin{split}
+ Z_1&=E_{12},\qquad Z_2=E_{42}-E_{13},\\
+ Z_3&=E_{52}-E_{43},\qquad Z_4=E_{53},\qquad
+ \mathfrak a=\langle Z_1,Z_2,Z_3,Z_4\rangle
+ \end{split}
+\end{equation}
+と置く。これらの行列は$\langle e_2,e_3\rangle$を
+$\langle e_1,e_4,e_5\rangle$へ写し、後者の上では零である。
+従って任意の$A,B\in\mathfrak a$に対して$AB=0$であり、
+$\mathfrak a$は4次元の可換冪零Lie代数である。
+対応する連結群は$U=1+\mathfrak a\simeq\mathbb G_a^4$である。
+
+直接計算により$\mathcal L_{\rho(Z_i)}q=0$が成立する。
+従って
+\begin{equation}\label{eq:nilpotent-family}
+ q_{\mathbf t}=q+\sum_{1\le i<j\le4}
+    t_{ij}\,\rho(Z_i)\wedge\rho(Z_j)
+ \qquad(\mathbf t\in\A^6)
+\end{equation}
+はPoisson族である。
+実際、$q$との交差bracketは不変性により零であり、
+六つの追加項の自己・交差bracketは$\mathfrak a$の可換性により零となる。
+以下、この族の$G$飽和閉包を
+\[
+ C_{\mathrm{nil}}:=\overline{G\{q_{\mathbf t}:\mathbf t\in\A^6\}}
+\]
+と書く。
+
+\begin{theorem}\label{thm:nilpotent-component}
+$C_{\mathrm{nil}}$は全$\Pois(X)$の26次元既約成分であり、
+一般Poisson階数は6、一般$G$軌道次元は20である。
+一般点の安定化群の単位成分は$\mathbb G_a^4$に同型である。
+さらに
+\[
+ \mathcal D_{20}=\overline{Gq}\subsetneq C_{\mathrm{nil}}
+\]
+である。
+\end{theorem}
+
+次の局所上界を先に証明する。
+
+\subsection{十八変数の二次障害による局所次元上界}
+
+$d_q\colon W\to H^0(\bigwedge^3T_X)$をJacobi方程式の$q$における微分とする。
+表\ref{tab:pure-twenty-ranks}より$\operatorname{rank}d_q=214$、
+$\dim\ker d_q=38$、$\dim\mathfrak gq=20$である。
+従って$K:=\ker d_q/\mathfrak gq$は18次元となる。
+
+軌道に横断する232次元アフィン線形スライスを取り、
+その中で214個の独立な一次Jacobi条件を形式的陰関数定理により除去する。
+これにより$q$における完備局所環は
+\begin{equation}\label{eq:nilpotent-formal-slice}
+ \widehat{\mathcal O}_{\Pois(X),q}\simeq
+ \C[[y_1,\ldots,y_{20}]]\widehat\otimes
+ \C[[x_0,\ldots,x_{17}]]/J
+\end{equation}
+と書ける。ここで$J\subset(x_0,\ldots,x_{17})^2$であり、
+$y_i$は軌道の方向である。
+この積表示は、軌道方向の20次元部分と線形スライスから$W$への群作用写像が
+$q$で\'{e}taleであること、およびJacobiスキームの$G$不変性から従う。
+
+$K$の基底を$N_0,\ldots,N_{17}$で持ち上げる。
+二次障害は
+\begin{equation}\label{eq:nilpotent-quadratic-obstruction}
+ \frac12\left[\sum_i x_iN_i,\sum_i x_iN_i\right]
+   \pmod{\operatorname{im}d_q}
+\end{equation}
+の係数で与えられる。
+その係数多項式の空間の次元は40であり、整数係数の基底を取ると全203項となる。
+これらの二次式が生成するidealを$I_2\subset\C[x_0,\ldots,x_{17}]$とする。
+$I_2$は$J$の通常次数に関するinitial idealに含まれる。
+
+\begin{lemma}\label{lem:nilpotent-local-bound}
+$\dim\C[x_0,\ldots,x_{17}]/I_2\le6$であり、
+$\dim_q\Pois(X)\le26$である。
+\end{lemma}
+
+\begin{proof}
+後述の正確な証明書は、40個の二次式$f_i$に対する30個の恒等式
+\[
+ g_j=\sum_{i=1}^{40}a_{ij}f_i,
+ \qquad a_{ij}\in\mathbb Q[x_0,\ldots,x_{17}]
+\]
+を与える。
+次数付き逆辞書式順序$x_0>\cdots>x_{17}$に関して、
+$\operatorname{in}(g_j)$が生成する単項式idealを$M$と置く。
+$\sqrt M$の生成元の台は次の30個である。
+\begin{align*}
+ &\{2\},\{3\},\{7\},\{8\},\{9\},\{10\},\\
+ &\{0,6\},\{0,11\},\{0,15\},\{0,16\},
+   \{1,4\},\{1,5\},\{1,13\},\{1,15\},\\
+ &\{4,6\},\{4,11\},\{4,15\},\{4,16\},
+   \{5,6\},\{5,15\},\{6,13\},\{6,15\},\\
+ &\{11,12\},\{11,13\},\{11,15\},
+   \{0,5,17\},\{1,12,16\},\{4,5,17\},\\
+ &\{5,13,16\},\{0,4,12,17\}.
+\end{align*}
+任意の7元部分集合はこのいずれかを含み、
+6元部分集合$\{0,4,5,12,13,14\}$はいずれも含まない。
+従って$\dim\C[\mathbf x]/M=6$である。
+$M\subset\operatorname{in}(I_2)$なので$\dim\C[\mathbf x]/I_2\le6$となる。
+式\eqref{eq:nilpotent-formal-slice}と
+$I_2\subset\operatorname{in}(J)$により、所望の局所次元上界が従う。
+
+計算資産\texttt{scripts/verify\_nilpotent\_component.py}は、
+18個の$N_i$がJacobi核に属し軌道方向の補空間を張ることを検査し、
+式\eqref{eq:nilpotent-quadratic-obstruction}から40二次式を再計算する。
+続いて30個のidealへの所属恒等式をすべて有理数上で展開して確認し、
+18個の添字の7元部分集合$\binom{18}{7}=31824$個をすべて検査する。
+入力となる基底、係数$a_{ij}$、$g_j$は
+\texttt{certificates/nilpotent\_component.json}に収めた。
+この証明書の発見にはSingular~4.4.1を用いたが、
+検査はPython標準ライブラリだけで行い、Gr\"obner計算のブラックボックスには依存しない。
+\end{proof}
+
+この計算は$J$の全生成式や最小素分解を求めたものではない。
+例えば$q$を重み1の固有ベクトルとするcocharacter
+$\operatorname{diag}(t,1,1,t,t)$に対する相対次数は、
+$K$上で$1$が4個、$0$が8個、$-1$が6個となる。
+従って前節までの正次数だけによる有限消去を、そのままこの点に適用することはできない。
+
+\subsection{成分性、軌道、他の成分との区別}
+
+\begin{proof}[定理\ref{thm:nilpotent-component}の証明]
+族\eqref{eq:nilpotent-family}の六つの方向と$q$の軌道方向を合わせた階数は26である。
+これは整数係数多項式に関する正確な階数計算で確認する。
+従って$\dim C_{\mathrm{nil}}\ge26$である。
+一方、$q\in C_{\mathrm{nil}}$であり、補題\ref{lem:nilpotent-local-bound}により
+$q$を通る全Poisson成分の次元は26以下である。
+$C_{\mathrm{nil}}$は既約な像閉包なので、26次元の既約成分となる。
+
+$U=1+\mathfrak a$は族の各点を固定するため、
+その$G$飽和上の安定化群の次元は4以上であり、軌道次元は20以下である。
+$q$の軌道次元は20なので、一般軌道次元はちょうど20となる。
+一般点の安定化群の単位成分は、そこに含まれる$G$共役な$U$と同じ次元であるから、
+$\mathbb G_a^4$に同型である。
+
+パラメータを辞書順の組$(12),(13),(14),(23),(24),(34)$に対して
+$(1,2,3,4,5,6)$と取る。
+この点のPfaffianは大セルの点$(a,b,c,d,e,f)=(1,0,0,1,2,3)$で$-48$となる。
+従って一般階数は6である。
+最後に$\overline{Gq}=\mathcal D_{20}$は$C_{\mathrm{nil}}$に含まれ、
+次元が異なるので包含は真である。
+\end{proof}
+
+$C_{\mathrm{nil}}$は次元により17個の$r$行列型成分と異なる。
+また一般軌道次元20により、一般軌道次元24の既出の26次元成分とも異なる。
+従ってこの成分は、それまでの成分に重複していない。
+
+上記パラメータ$(1,2,3,4,5,6)$の点では、全Jacobi微分の階数が
+$\mathbb Q$上で222であり、全Poissonスキームの接空間次元は30である。
+これは指定した一点の正確な結果である。
+現段階では成分の一般点におけるJacobi階数を有理関数体上で計算していないため、
+この数値だけから一般非被約性を主張しない。

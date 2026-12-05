@@ -1,0 +1,177 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.4
+\section{純部分における20次元成分}\label{sec:pure-twenty}
+
+この節では、$W_-$内のPoissonスキームに、既出の純26次元成分とは異なる
+20次元成分を構成する。以下の成分性は
+\[
+\Pois_-(X):=\Pois(X)\cap W_-
+\]
+というスキーム論的交わりについての主張である。
+さらにこの成分を真に含むmixedなPoisson族を構成するので、
+20次元純成分は全$\Pois(X)$の成分ではない。
+次節では、これを含む26次元成分$C_{\mathrm{nil}}$を決定する。
+20次元純成分自体は全体の成分数の下界には加算しない。
+
+\subsection{二つの垂直Poisson構造の和}
+
+$V=\C^5$とし、$v\in V$、$s\in\bigwedge^2V^*$に対して
+\begin{equation}\label{eq:vertical-poisson}
+ B(v,\varphi\wedge\psi)
+   :=\rho(v\otimes\varphi)\wedge\rho(v\otimes\psi)
+\end{equation}
+を$s$について線形に延長する。
+これは$v$について二次であり、$\operatorname{Sym}^2V\otimes\bigwedge^2V^*$から
+$W_-$への線形写像を定める。
+実際、$L\in\Gr(2,V)$における値は
+$\bar v^{\,2}\otimes s|_L$であり、Cauchy分解の
+$\operatorname{Sym}^2(V/L)\otimes\bigwedge^2L^*$の側に属する。
+
+\begin{lemma}\label{lem:vertical-compatible}
+任意の$v,s$について$B(v,s)$は階数2以下のPoisson構造である。
+さらに$v,w\in V$、$s,t\in\bigwedge^2V^*$が
+\begin{equation}\label{eq:vertical-cross-annihilation}
+ s(w,-)=0,\qquad t(v,-)=0
+\end{equation}
+を満たすなら、$B(v,s)$と$B(w,t)$はcompatibleである。
+\end{lemma}
+
+\begin{proof}
+$v\ne0$の場合、有理写像
+$p_v\colon\Gr(2,V)\dashrightarrow\Gr(2,V/\C v)$の定義域で、
+$B(v,s)$は2次元の垂直接束の外積に属する。
+この分布は可積分なので、その三次外積が零であることからJacobi恒等式が従う。
+恒等式は大域的な多項式恒等式であり、全$X$上で成立する。
+$v=0$の場合は自明である。
+
+第二の主張では、$s\in\bigwedge^2\operatorname{Ann}(w)$、
+$t\in\bigwedge^2\operatorname{Ann}(v)$である。
+$\varphi(w)=\psi(v)=0$なら
+\[
+[v\otimes\varphi,w\otimes\psi]
+ =\varphi(w)v\otimes\psi-\psi(v)w\otimes\varphi=0.
+\]
+従って二つのLie部分空間
+$v\otimes\operatorname{Ann}(w)$、$w\otimes\operatorname{Ann}(v)$は互いに可換であり、
+対応する二つのbivectorの交差Schouten bracketも零である。
+\end{proof}
+
+異なる直線$[v],[w]\in\PP(V)$と条件\eqref{eq:vertical-cross-annihilation}を動かし、
+\begin{equation}\label{eq:pure-twenty-family}
+ \mathcal D_{20}:=\overline{\{B(v,s)+B(w,t):
+ [v]\ne[w],\ s(w,-)=t(v,-)=0\}}
+\end{equation}
+と置く。正確には、異なる直線の対の上のtautological lineを
+$\mathcal L_1,\mathcal L_2$と書くと、この族は階数12のベクトル束
+\[
+ \bigl(\mathcal L_1^{\otimes2}\otimes
+            \textstyle\bigwedge^2\operatorname{Ann}(\mathcal L_2)\bigr)
+ \oplus
+ \bigl(\mathcal L_2^{\otimes2}\otimes
+            \textstyle\bigwedge^2\operatorname{Ann}(\mathcal L_1)\bigr)
+\]
+の像である。底の次元は8なので、$\mathcal D_{20}$は既約で次元は20以下である。
+
+\begin{theorem}\label{thm:pure-twenty}
+$\mathcal D_{20}$は$\Pois_-(X)$の20次元既約成分であり、一般階数は4である。
+さらに$G=\PGL(V)$の開軌道を持ち、その代表として
+\begin{align}
+ \pi_0&=\rho(E_{11})\wedge\rho(E_{12})
+             +\rho(E_{13})\wedge\rho(E_{14}),\label{eq:pure-twenty-base}\\
+ q&=\pi_0+2\rho(E_{52})\wedge\rho(E_{54})
+             -2\rho(E_{53})\wedge\rho(E_{55})\label{eq:pure-twenty-open}
+\end{align}
+の$q$を取れる。
+$\pi_0$と$q$はいずれも$\Pois_-(X)$の滑らかな点である。
+全$\Pois(X)$における接空間次元は、それぞれ80と38である。
+\end{theorem}
+
+\begin{proof}
+$v=e_1$、$w=e_5$、
+$s=e_1^*\wedge e_2^*+e_3^*\wedge e_4^*$と置く。
+$t=0$で$\pi_0$を、
+$t=2(e_2^*\wedge e_4^*-e_3^*\wedge e_5^*)$で$q$を得る。
+固定した$v,w,s$に対して$t\in\bigwedge^2\operatorname{Ann}(v)$を動かすと、
+\[
+ \pi_0+\sum_{2\le i<j\le5}
+       t_{ij}\,\rho(E_{5i})\wedge\rho(E_{5j})
+\]
+という6パラメータのアフィン線形Poisson族になる。
+
+表\ref{tab:pure-twenty-ranks}は大セル上の整数係数多項式から、
+$\mathbb Q$上の消去で得た階数である。
+再現用コード\texttt{scripts/verify\_pure\_twenty.py}は、
+この線形族の全28組の自己・交差Jacobi恒等式を厳密に検査し、
+各階数について標数0の消去と素数65521を法とする非零小行列式の両方を確認する。
+入力と選択した行・列は\texttt{certificates/pure\_twenty.json}に記録している。
+
+\begin{table}[htbp]
+\centering
+\caption{20次元純成分の二つの点における正確な階数。}
+\label{tab:pure-twenty-ranks}
+\begin{tabular}{lrr}
+\toprule
+写像または空間&$\pi_0$&$q$\\\midrule
+$\mathfrak{sl}_5\to W$, $A\mapsto\mathcal L_{\rho(A)}\pi$&14&20\\
+$W_-\to H^0(\bigwedge^3T_X)$, $\eta\mapsto[\pi,\eta]$&106&106\\
+$W\to H^0(\bigwedge^3T_X)$, $\eta\mapsto[\pi,\eta]$&172&214\\
+$\dim T_\pi\Pois_-(X)$&20&20\\
+$\dim T_\pi\Pois(X)$&80&38\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+$q$の$G$軌道は$\mathcal D_{20}$内にあり次元20なので、
+$\dim\mathcal D_{20}=20$であり、この軌道は開かつ稠密である。
+一方、$\pi_0$における純スキームの接空間次元も20なので、
+$\pi_0$を通る純スキームの既約成分の次元は20以下である。
+従って$\mathcal D_{20}$はその成分であり、$\pi_0$は滑らかである。
+$q$も同じ接空間次元を持つので滑らかである。
+なお、$\pi_0$の軌道方向と上記6方向を合わせた階数は20であり、
+この線形族は$\pi_0$の純接空間を軌道とともに張る。
+
+階数については、\eqref{eq:pure-twenty-family}の各項の階数が2以下なので全体の階数は4以下である。
+大セルの行列を
+$X=\left(\begin{smallmatrix}a&b\\c&d\\e&f\end{smallmatrix}\right)$とし、
+$A(\pi)_{ij}=\pi_{2i,2j+1}$（この式だけ$i,j=0,1,2$）で対称$3\times3$行列を表すと、
+\[
+ A(q)=(1+ad-bc)
+ \begin{pmatrix}a\\c\\e\end{pmatrix}
+ \begin{pmatrix}a&c&e\end{pmatrix}
+ +2\bigl(-c-af+be\bigr)
+ \begin{pmatrix}0&0&0\\0&0&0\\0&0&1\end{pmatrix}.
+\]
+$(a,b,c,d,e,f)=(1,0,0,1,2,3)$で、座標$0,1,4,5$に対応する
+$4\times4$ Pfaffianは$-12$となる。
+従って$q$の一般階数は4であり、開軌道を通じて$\mathcal D_{20}$の一般階数も4である。
+\end{proof}
+
+\begin{proposition}\label{prop:pure-twenty-mixed}
+$\mathcal D_{20}$は全$\Pois(X)$の既約成分ではない。
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:pure-twenty-open}の$q$に対して
+\[
+ N=2\rho(E_{12})\wedge\rho(E_{42}),\qquad
+ M=2\rho(E_{43})\wedge\rho(E_{53})
+\]
+と置く。これらは$W_+$に属し、$q,N,M$は自己bracketと相互bracketがすべて零である。
+この六つの多項式恒等式も\texttt{verify\_pure\_twenty.py}で厳密に確認する。
+したがって$q+aN+bM$はmixedな2パラメータPoisson族である。
+$q$の20次元軌道接空間は$W_-$に含まれ、$N,M\in W_+$は線形独立なので、
+この族の$G$飽和の微分階数は$(q,a,b)=(q,0,0)$で22となる。
+従ってその像閉包は$\mathcal D_{20}=\overline{Gq}$を真に含む既約なPoisson部分多様体である。
+\end{proof}
+
+\begin{remark}\label{rem:pure-twenty-status}
+この結果により、42変数の純$W_-$問題を既出の26次元成分一つだけで置き換えることはできない。
+$\mathcal D_{20}$は純26次元成分とは異なる既約成分である。
+またGaussian成分の一般階数は2であり、反転Gaussian成分の純$W_-$内の点は
+$R\pi=-\pi$を満たすためGaussian成分にも属する。
+従って一般階数4の$\mathcal D_{20}$は、これら二つの成分にも含まれない。
+全$\Pois(X)$における$q$の接空間には純接空間より18方向多い。
+命題\ref{prop:pure-twenty-mixed}は、そのうち2方向が実際にmixedな変形を与えることを示す。
+次節ではさらに6方向を延長して、$\mathcal D_{20}$を含む全Poisson成分を決定する。
+全局所変形の高次障害と、その他の成分への包含は未決定である。
+\end{remark}

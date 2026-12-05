@@ -1,0 +1,248 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.4
+\section{純部分のJacobi条件と最小twistの因子分解}\label{sec:pure-structure}
+
+本節では$R$の固有空間による記号
+$W_-=V_{(2,0,1,0)}$、$W_+=V_{(0,1,0,2)}$を用いる。
+射影空間との比較により二つの純部分のJacobi条件の違いを明らかにし、
+最小twistから得る因子分解可能な族を分類する。
+これらは純部分全体の分類とは区別する。
+
+\subsection{射影空間への一方向の下降}
+
+$Y=\PP(V)$を1次元部分空間の射影空間とする。
+$G$作用から誘導される全局二重ベクトル場の写像は
+\[
+\operatorname{pr}_+:W\longrightarrow H^0(Y,\wedge^2T_Y),\qquad
+\ker\operatorname{pr}_+=W_-,\qquad
+H^0(Y,\wedge^2T_Y)\simeq W_+
+\]
+と書ける。双対射影空間$Y^\vee=\PP(V^*)$への対応は
+$W_-$と$H^0(Y^\vee,\wedge^2T_{Y^\vee})$を同一視する。
+
+\begin{proposition}\label{prop:projective-poisson-projection}
+$\operatorname{pr}_+$は$\Pois(X)$を$\Pois(Y)$へ送る。
+より正確には、$G$同変な全射
+\[
+\kappa:H^0(X,\wedge^3T_X)\longrightarrow H^0(Y,\wedge^3T_Y)
+\]
+が存在し、Schouten括弧と両射影が可換になる。
+$\kappa$の核は1024次元の$V_{(1,1,1,1)}$である。
+\end{proposition}
+
+\begin{proof}
+トレース形式を用いると、$L\in Y$での余接空間は
+$\Hom(V/L,L)\subset\g$と同一視される。
+その任意の三元$A_1,A_2,A_3$は、4次元の$V/L$内に
+少なくとも1次元の共通核を持つ。
+その中の直線の$V$内での逆像を$U$とすると、$\dim U=2$であり、
+三元はすべて$\Hom(V/U,U)$に属する。
+これは$U\in X$での余接空間である。
+従って
+\[
+\ker\rho_3^X\subset\ker\rho_3^Y.
+\]
+$\rho_3^X$の全射性から$\kappa$が定義される。
+二元の場合にも同じ議論が使え、二重ベクトル場の射影を得る。
+この射影が$W_-$を消すことは
+$\rho_Y(E_{14})\wedge\rho_Y(E_{15})=0$から分かり、
+$\rho_Y(E_{15})\wedge\rho_Y(E_{25})\ne0$なので$W_+$上で同型である。
+
+射影空間のEuler完全列から
+\[
+H^0(Y,\wedge^3T_Y)=V_{(0,0,1,3)},\qquad \dim=224.
+\]
+$\rho_3^Y$は全射であり、式\eqref{eq:h3decomp}と比較して
+$\kappa$の核を得る。Lie作用から来るSchouten括弧の対応により
+\[
+\kappa([\pi,\pi])=[\operatorname{pr}_+\pi,\operatorname{pr}_+\pi]
+\]
+が成り立つ。
+\end{proof}
+
+純$W_+$上でも逆向きの含意は成立しない。
+実際、$a=\rho(H_1)\wedge\rho(H_2)$、$\eta=a+Ra\in W_+$とすれば、
+$\operatorname{pr}_+\eta=2\rho_Y(H_1)\wedge\rho_Y(H_2)$はPoissonである。
+しかしチャート変数を$z_0,\ldots,z_5$とすると、式\eqref{eq:jacobi}の一係数は
+\begin{equation}\label{eq:pure-plus-extra-obstruction}
+J(\eta)_{012}=z_0^2z_3-z_0z_1z_2\ne0
+\end{equation}
+となる。Grassmannian側には射影空間側より強い条件がある。
+
+\subsection{1024型と224型の条件}
+
+\begin{theorem}\label{thm:pure-jacobi-comparison}
+純$W_-$上のJacobi idealの二次生成空間は、1024次元の既約表現である。
+純$W_+$上では、224次元と1024次元の二つの既約表現の直和であり、
+その次元は1248である。
+
+さらに、行列転置による線形同一視$\theta:W_+\to W_-$の下で、
+スキームとして
+\begin{equation}\label{eq:pure-transpose-inclusion}
+-\theta\bigl(\Pois(X)\cap W_+\bigr)
+=\bigl(\Pois(X)\cap W_-\bigr)\cap\Pois(Y^\vee)
+\end{equation}
+が成り立つ。右辺では$W_-$と$Y^\vee$上の全局二重ベクトル場を同一視している。
+従って転置は純$+$側のPoisson構造を純$-$側へ送るが、その逆は一般には成立しない。
+\end{theorem}
+
+\begin{proof}
+命題\ref{prop:projective-poisson-projection}により、
+$\operatorname{Sym}^2W_-$上のSchouten括弧の像は1024型の中にある。
+$a-Ra$の自己括弧は非零であるため、その像は1024型全体である。
+純$+$側では、式\eqref{eq:pure-plus-extra-obstruction}が1024型への射影の非消滅を示す。
+224型の非消滅は、次項の例の転置を射影空間へ移して確認できる。
+各像が既約表現であることから、二次生成空間の次元を得る。
+
+1024型の重複度を確認する。
+\[
+W_-=\mathbb S_{(3,1,1)}V\otimes\det(V)^{-1}.
+\]
+$\operatorname{Sym}^2\mathbb S_{(3,1,1)}V$における
+$\mathbb S_{(4,3,2,1,0)}V$の重複度は1である。
+これは五つの箱の半標準tableauによる126次元のcharacterを用い、
+対称二乗のcharacterにWeylの交代和を適用して求められる。
+同じ計算で、双対224型に対応する$(5,2,1,1,1)$の重複度も1となる。
+計算は\texttt{verify\_pure\_structure.py}に収録し、
+tableauの全126個と120項の交代和を整数演算で確認する。
+
+1024型は外部自己同型$g\mapsto g^{-T}$で保たれる。
+従って重複度1により、転置で比較した両純部分の1024型Schouten写像は、
+標的の線形同型と非零定数倍を除いて一致する。
+一方、純$+$側の残りの224型条件は、まさに$Y$上のJacobi条件である。
+転置はこれを$Y^\vee$上の224型条件に移す。
+二次生成空間の一致を得るので、結論は零点集合だけでなくスキームについて成立する。
+\end{proof}
+
+\begin{example}\label{ex:pure-minus-projective-failure}
+行列単位の外積の$\rho_2$による像として
+\[
+\sigma=\rho(E_{11})\wedge\rho(E_{12})
+       +\rho(E_{13})\wedge\rho(E_{14})
+\]
+を取る。$\mathfrak{gl}_5$の中心は作用しないので、$E_{11}$はそのまま用いてよい。
+現れる行列はすべて像が$\C e_1$に含まれ、Grassmannian上で張る分布の階数は2である。
+そのLie括弧も同じ行列空間に入るため、三重外積は零となり$\sigma$はPoissonである。
+$Y$上では各外積が零なので$\sigma\in W_-$である。
+
+双対射影空間のチャート$[1:z_0:z_1:z_2:z_3]$上の像は
+\[
+z_1\partial_0\wedge\partial_1+
+z_2\partial_0\wedge\partial_2+
+z_3\partial_0\wedge\partial_3+
+\partial_1\wedge\partial_2
+\]
+であり、そのJacobi係数$J_{012}$は$-2$である。
+従って式\eqref{eq:pure-transpose-inclusion}の右辺は
+$\Pois(X)\cap W_-$の真の閉部分スキームである。
+特に$\sigma\notin\mathcal C_-$である。
+実際、$\mathcal C_-=-\theta\mathcal C_+$の全点は$Y^\vee$上でPoissonとなる。
+
+この点の軌道次元は14、純$W_-$内のPoisson接空間次元は20、
+全$W$内のPoisson接空間次元は80である。
+これらは有理数上のJacobi・軌道行列の消去で確認する。
+従って既知の26次元成分$\mathcal C_-$だけで純$-$部分を尽くすことはできない。
+この点を通る純20次元成分は定理\ref{thm:pure-twenty}で構成する。
+命題\ref{prop:pure-twenty-mixed}により、それは全Poissonスキームの成分ではない。
+\end{example}
+
+\subsection{因子分解可能な最小twist族の分類}
+
+$\wedge^2T_X(-1)$の純$-$直和因子は$\operatorname{Sym}^2Q$であり、
+$H^0(X,\operatorname{Sym}^2Q)=\operatorname{Sym}^2V$である。
+Pl\"ucker一次式を掛ける写像を
+\[
+\mu:\operatorname{Sym}^2V\otimes\wedge^2V^*\longrightarrow W_-
+\]
+と書く。この写像は
+\begin{equation}\label{eq:factorized-tensor-map}
+\mu\bigl(v^2,\varphi\wedge\psi\bigr)
+=\rho(v\otimes\varphi)\wedge\rho(v\otimes\psi)
+\end{equation}
+とその偏極で定まり、全射で、核は24次元の随伴表現である。
+Pieri分解
+$\operatorname{Sym}^2V\otimes\wedge^3V
+=\mathbb S_{(3,1,1)}V\oplus\mathbb S_{(2,1,1,1)}V$
+からも、この核と像を確認できる。
+
+\begin{theorem}\label{thm:factorized-minimal-twist}
+$q\in\operatorname{Sym}^2V\setminus\{0\}$、
+$s\in\wedge^2V^*\setminus\{0\}$とし、$A=\im(q:V^*\to V)$とする。
+$\mu(q,s)$がPoissonであるための必要十分条件は、次のいずれかである。
+\begin{enumerate}
+\item $\rank q=1$。
+\item $\rank q\in\{2,3\}$で、$s(A,V)=0$。
+\end{enumerate}
+$\rank q\ge4$の場合には非零の解$s$は存在しない。
+
+従って因子分解可能なPoisson構造の被約な軌跡は、
+次の二つの相異なる閉既約部分多様体の和である。
+\begin{align*}
+\mathcal F_{14}&=\{\mu(v^2,s):v\in V,\ s\in\wedge^2V^*\},\\
+\mathcal F_{12}&=\{\mu(q,s):s\text{ は可分解},\ \im q\subset\ker s\}.
+\end{align*}
+添字はアフィン次元を表す。
+$\mathcal F_{14}$の非零点の一般階数は2、
+$\mathcal F_{12}$の一般点の階数は6である。
+\end{theorem}
+
+\begin{proof}
+$\rank q=1$では$q=v^2$と書ける。
+式\eqref{eq:factorized-tensor-map}に現れる全ベクトル場は
+$X\dashrightarrow\Gr(2,V/\C v)$の垂直接空間に入り、
+その階数は2である。任意の$s$についてPoisson性が従う。
+
+$r=\rank q\in\{2,3\}$では、$U\cap A=0$となる開集合を取る。
+$X\dashrightarrow\Gr(2,V/A)$のファイバーは$\Hom(U,A)$であり、
+適当なチャート上で$q$による二重ベクトル場は、
+この$2r$次元ファイバー上の定係数非退化Poisson構造になる。
+$\mu(q,s)$はそれにPl\"ucker一次式$s(U)$を掛けたものである。
+非退化二重ベクトル場$P$の階数が4以上なら、
+$Z\mapsto Z\wedge P$は単射である。
+従って$s(U)P$がPoissonであることは、$s(U)$が各ファイバー上で一定であることと同値である。
+これは$s(A,V)=0$と同値である。
+
+残る階数も含め、短い有限計算による一様な確認を与える。
+複素数上で$q$を$e_1^2+\cdots+e_r^2$へ移し、
+$s=\sum_{i<j}s_{ij}e_i^*\wedge e_j^*$とする。
+このとき
+\[
+\mu(q,s)=\sum_{i<j}s_{ij}\sum_{a=1}^r
+                \rho(E_{ai})\wedge\rho(E_{aj}).
+\]
+10変数$s_{ij}$におけるJacobi二次式と、それらに変数を掛けて得る
+三次式の線形空間の次元は次の通りである。
+\begin{center}
+\begin{tabular}{c|rrrrr}
+$r$&1&2&3&4&5\\\hline
+二次式の次元&0&44&49&49&49\\
+三次式の次元&0&210&219&220&220
+\end{tabular}
+\end{center}
+$r=2,3$では$i,j>r$の変数だけが許され、
+それ以外の変数を一つでも含む三次単項式はすべてJacobi idealに属する。
+$r=4,5$では10変数の全220個の三次単項式がidealに属する。
+有理数上の行消去でこれらの包含を一つずつ検証するため、
+とくに$r=4,5$では全変数が根基に入り、非零解が存在しない。
+この計算は\texttt{scripts/verify\_pure\_structure.py}で再現できる。
+
+二つの族が閉であることは、対応する射影パラメータ空間からの写像を用いれば分かる。
+第一は$\PP(V)\times\PP(\wedge^2V^*)$、
+第二は$\Gr(3,V)$上の$\PP(\operatorname{Sym}^2A)$をパラメータとする。
+非零の$q,s$の積は零切断にはならないので、これらの射影写像は全点で定義される。
+従ってその像のアフィン錐は閉既約であり、次元はそれぞれ14以下、12以下である。
+例\ref{ex:pure-minus-projective-failure}の軌道次元は14であり、
+\[
+q=e_1^2+e_2^2+e_3^2,\qquad s=e_4^*\wedge e_5^*
+\]
+の像の軌道次元は12なので、両次元で等号となる。
+第二の点では$A\cap U=0$上で階数6となり、第一の族の階数2と区別される。
+また第二の族の双対射影空間上の像はPoissonであるが、
+例\ref{ex:pure-minus-projective-failure}はそうでないため、第一の族も第二に含まれない。
+階数2の場合の$s$は可分解であり、その核は3次元なので、
+上で分類した全構造がこの二族の和に入る。
+\end{proof}
+
+この定理の二成分は、因子分解可能な軌跡における成分である。
+全純部分の既約成分、あるいは全$\Pois(X)$の既約成分であるという主張ではない。
+固定した$q$上の計算では根基を決定しており、Jacobiスキームの非被約構造も区別する。

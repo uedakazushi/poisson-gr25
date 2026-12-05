@@ -1,0 +1,258 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.4
+\section{Heisenberg固定スキームの完全分解とBring曲線成分}
+\label{sec:heis-classification}
+
+本節では、命題\ref{prop:heis-12}の12変数の固定スキームを完全に分解する。
+全$\Pois(X)$の尽性とは別の主張である。
+四つの五次曲線の錐のほかに、12個の三次元線形空間と、
+Bring曲線を次数15で埋め込んだ曲線の錐が現れる。
+最後の錐の$G$飽和は、既出の成分と異なる26次元既約成分を与える。
+
+\subsection{Bring曲線による明示族}
+
+\begin{equation}\label{eq:bring-model}
+ f(t,w)=(w-2)(w-4)^2+4t^5(w-6)
+       =w^3-10w^2+(32+4t^5)w-32-24t^5
+\end{equation}
+とし、$f=0$の滑らかな射影モデルを$B$とする。
+式\eqref{eq:heis-basis}の順序の基底
+\[
+ \mathcal H=(c_1,c_2,b_{10},b_{11},b_{12},b_{13},b_{14},
+                       b_{20},b_{21},b_{22},b_{23},b_{24})
+\]
+に対して$\Pi_B(t,w)=\sum_j a_j(t,w)\mathcal H_j$を次の係数で定める。
+\begin{equation}\label{eq:bring-coefficients}
+\begin{aligned}
+a_{c_1}&=t^2(4t^5+5w^2-20w-8),&
+a_{c_2}&=t^2(28t^5+5w^2-40w+64),\\
+a_{b_{10}}&=10(4t^5-w^2+6w-8),&
+a_{b_{11}}&=t^2(4t^5-5w^2+20w-8),\\
+a_{b_{12}}&=-40t^4,&
+a_{b_{13}}&=-10t(8t^5+w^2-6w+8),\\
+a_{b_{14}}&=20t^3(4-w),&
+a_{b_{20}}&=20t^4w,\\
+a_{b_{21}}&=20t^3(6-w),&
+a_{b_{22}}&=t^2(-12t^5-5w^2+40w-56),\\
+a_{b_{23}}&=10t(4t^5+w^2-6w+8),&
+a_{b_{24}}&=40t^5.
+\end{aligned}
+\end{equation}
+
+\begin{lemma}\label{lem:bring-curve}
+$f$は絶対既約で、$B$の種数は4である。
+式\eqref{eq:bring-coefficients}の射影像の閉包は、
+$B$の次数15の完全線形系による埋込みである。
+また$\Pi_B$は$\Q[t,w]/(f)$上で大域Poisson構造を与える。
+\end{lemma}
+
+\begin{proof}
+$\C(w)$上で
+\[
+ t^5=-\frac{(w-2)(w-4)^2}{4(w-6)}
+\]
+を考える。右辺の$w=2$における位数は1なので5乗ではなく、
+このKummer拡大は次数5である。従って$f$は絶対既約である。
+$w=2,4,6,\infty$だけが完全分岐し、その位数は順に$1,2,-1,-2$である。
+Riemann--Hurwitz公式から$2g(B)-2=-10+4\cdot4=6$を得る。
+各分岐点の上の点を$P_2,P_4,P_6,P_\infty$と書く。
+
+式\eqref{eq:heis-pure-param}の五次単項式の係数ベクトルを
+$A_0^\pm,\ldots,A_5^\pm$、すなわち
+$\Psi_\pm(s,t)=\sum s^{5-i}t^iA_i^\pm$とおく。
+$\Pi_B/(2t^2)$を基底$(A_i^+,A_i^-)$で書いた座標は
+\begin{align}
+ x&=(-1+t^5,-2t^2,-t^4,-t,2t^3,-1-t^5),\notag\\
+ y&=\Bigl(-t^5-3+5w-w^2,
+ \frac{4t^5-w^2+6w-8}{2t^2},t(5-w),\notag\\
+ &\hspace{2em}
+ \frac{-w^2+6w-6t^5-8}{2t},t^2w,
+ \frac{w^2-10w+6t^5+18}{2}\Bigr).
+\label{eq:bring-pure-coordinates}
+\end{align}
+ここで末尾の二つの基底はそれぞれ6次元の純固定部分の基底であり、
+全体は$W^{H_5}$の基底である。
+$t$の位数は四点で順に$1,2,-1,-2$である。
+上式の分母を持つ二つの座標も$P_2,P_4$で正則であり、
+全12座標の極は
+\[
+ D=5P_6+10P_\infty
+\]
+に抑えられる。$P_6,P_\infty$で$x_0$または$x_5$がそれぞれ極位数5、10を持つ。
+
+これら12個の有理関数は線形独立である。
+実際、$\sum a_i x_i+\sum b_i y_i=0$の$w^2$係数を比較すると
+$b_1=b_3=0$, $b_5=2b_0$、次に$w$係数から
+$b_0=b_2=b_4=0$を得る。残る$x_i$は$1,t,\ldots,t^5$の基底である。
+$\deg D=15>2g-2$なのでRiemann--Roch公式から$h^0(D)=12$であり、
+これが完全線形系である。次数15は$2g+1$以上なので$D$は非常に豊富である。
+例えば長さ2の任意の部分スキーム$Z\subset B$について
+$H^1(D-Z)=0$を使えば、点と接方向の分離が直接従う。
+
+大域性は$\mathcal H_j$が大域双ベクトル場であることから従う。
+23個のJacobi二次式に式\eqref{eq:bring-coefficients}を代入し、
+$w^3=10w^2-(32+4t^5)w+32+24t^5$で割ると、
+全剰余は$\Q[t,w]$で厳密に零となる。
+この検証は\texttt{verify\_genus4\_component.py}に実装されている。
+\end{proof}
+
+$u=(w-4)/2$, $v=-t$と置くと
+$f=-8((u-1)v^5-(u+1)u^2)$である。
+これはBring曲線の巡回表示である\cite[\S2]{BDH24}。
+従ってここでいうBring曲線は具体的なパラメータ曲線の同定であり、
+Poisson構造の同型類の粗モジュライ空間を同定したという意味ではない。
+
+\begin{theorem}\label{thm:genus4-component}
+\[
+ \mathcal C_{\mathrm B}
+ =\overline{G\cdot\{\lambda\Pi_B(t,w):f(t,w)=0,\ t\ne0\}}
+\]
+は$\Pois(X)$の26次元既約成分である。
+一般点は全Poissonスキームの滑らかな点で、一般階数は6、一般安定化群は有限である。
+この成分は第\ref{sec:heisenberg}節までに得た21個の成分のいずれとも異なる。
+\end{theorem}
+
+\begin{proof}
+絶対既約性から飽和閉包は既約であり、次元は$24+2=26$以下である。
+族の微分としてスカラー方向と
+$f_w\partial_t-f_t\partial_w$方向を取る。
+$p=65521$上の点$(t,w)=(1,305)$で、$f=0$, $f_w=10927\ne0$であり、
+orbitの24次小行列式、族の26次小行列式、全252方向のJacobi微分の
+226次小行列式は順に
+\[
+ 29927,\qquad20038,\qquad58936\pmod p
+\]
+である。行列の指定行・列を含む証明書は
+\texttt{certificates/genus4\_component.json}にある。
+これらは有限体上の点を複素点と見なす議論ではない。
+$f$は$w$についてモニックなので$\Z[t,w]/(f)$は$\Z[t]$上自由であり、
+この非零特殊化は標数0の関数体上で各小行列式が非零であることを証明する。
+よって一般点で像の次元と全接空間の次元が26に一致し、成分性と一般滑らかさを得る。
+
+同じ特殊化とチャート点$(1,2,3,5,7,11)$で、
+$\Pi_B$および$R\Pi_B$の6次Pfaffianはそれぞれ334、49569である。
+両Cauchy射影も非零である。
+従って$\mathcal C_{\mathrm B}$は二つの純成分には含まれず、
+階数2の$\Crat$にも、その$R$像$\mathcal C_{\mathrm{ref}}$にも含まれない。
+一般orbit次元24により、全点のorbit次元が22以下の17個の$r$型成分とも異なる。
+\end{proof}
+
+\subsection{12個の線形成分と全固定ideal}
+
+$F=(\zeta^{ij})_{0\le i,j\le4}$、
+$Q=\operatorname{diag}(\zeta^{i(i-1)/2})_{0\le i\le4}$とおく。
+これらの射影類は$H_5$を正規化する。
+二つの三次元線形空間
+\[
+ L_1=\langle c_1,c_2,3b_{11}+b_{22}\rangle,\qquad
+ L_2=\langle c_1,c_2,-b_{11}+3b_{22}\rangle
+\]
+から、12個の空間
+\begin{equation}\label{eq:heis-planes}
+ \mathcal L=\{L_1,L_2\}\cup
+ \{Q^kF\cdot L_i:0\le k\le4,\ i=1,2\}
+\end{equation}
+を得る。$c_1,c_2,b_{11},b_{22}$以外を零としたJacobi idealは
+$(b_{11}-3b_{22})(3b_{11}+b_{22})$で生成されるので、$L_1,L_2$はPoissonである。
+
+\begin{theorem}\label{thm:heis-full}
+$(\Pois(X))^{H_5}$は被約であり、その既約成分は正確に次の17個である：
+式\eqref{eq:heis-planes}の12個の$\A^3$、
+$\Gamma,R\Gamma,\Psi_+,\Psi_-$の四つの有理正規五次曲線の錐、
+および補題\ref{lem:bring-curve}の次数15のBring曲線の錐。
+埋込成分はない。座標環のHilbert級数は
+\begin{equation}\label{eq:heis-full-hilbert}
+ \frac{1+9z+22z^2-18z^4-2z^5}{(1-z)^3}
+\end{equation}
+であり、Hilbert多項式は$6d^2+47d-65$である。
+\end{theorem}
+
+\begin{proof}
+$S=\Q[c_1,c_2,b_{10},\ldots,b_{24}]$、$I\subset S$を23個のJacobi二次式のidealとする。
+
+\texttt{verify\_heisenberg\_decomposition.py}は次の正確な標準基底計算を行う。
+計算対象と正常終了条件を証明書にも保存する。
+
+まず$\Q(\zeta)$上で12個の線形idealを構成し、すべてのJacobi式の消滅と相異性を確認する。
+その交わり$K$の被約標準基底の係数はすべて$\Q$に属する。
+これはGalois不変な12平面の和の$\Q$への降下を明示している。
+次に
+\[
+ g=c_1b_{21}-3c_2b_{21}-b_{20}b_{23}+b_{24}^2,
+ \qquad N=I:g^\infty
+\]
+を計算する。$N$の標準基底は51個の二次式からなり、
+\[
+ H_{S/N}(z)=\frac{1+10z+4z^2}{(1-z)^2},\qquad N:g=N.
+\]
+51式すべてに式\eqref{eq:bring-coefficients}を代入した剰余は零である。
+従って$N$はBring曲線錐の素ideal$P_B$に含まれる。
+補題\ref{lem:bring-curve}による完全線形系の埋込みから、
+$S/P_B$のHilbert多項式も$15d-3$である。
+従って$P_B/N$は有限長の次数付き加群である。
+$N:g=N$なので$g$の乗法はこの加群上単射である一方、
+正次数の$g$は有限長加群上で冪零である。よって$P_B=N$であり、
+計算で得た51式が絶対素idealであることが分かる。
+
+四つの五次曲線のidealは、それぞれの6次元線形包の方程式と、
+五次Veronese座標における10個のHankel小行列式で生成する。
+これらを$P_\Gamma,P_{R\Gamma},P_+,P_-$とすると、正確な計算は
+\[
+ I=K\cap P_\Gamma\cap P_{R\Gamma}\cap P_+\cap P_-\cap N
+\]
+を与える。両方向の標準基底剰余が零であることを確認しており、
+Hilbert級数の一致だけによる推測ではない。
+全idealの被約標準基底は96式で、次数別個数は$23,37,25,7,4$
+（次数2から6）である。その先頭単項式から式\eqref{eq:heis-full-hilbert}を得る。
+各因子は絶対素idealで、互いに含まれないので、
+この交わりが全極小素ideal分解である。従って被約性と埋込成分の不存在が従う。
+\end{proof}
+
+12平面のうち6対は$\A^2$で交わり、他の60対は原点だけで交わる。
+射影化すると、四つの五次曲線は互いに交わらず、Bring曲線とも交わらない。
+各平面は各五次曲線と1点、Bring曲線と長さ2の部分スキームで交わる。
+アフィン錐の交わりは必ずしも被約ではない。
+例えばBring曲線錐と各五次曲線錐の交わりは、原点に支えを持つ長さ7のスキームである。
+これらの交わりの計算も同じ証明書に含める。
+本定理は$H_5$固定部分における完全分類であり、
+任意のPoisson構造がこの有限群を安定化群に含むとは主張しない。
+
+\subsection{Bring成分の射影的な有理商}
+
+\begin{proposition}\label{prop:bring-rational-quotient}
+$\PP(\mathcal C_{\mathrm B})$の$G$作用に関するRosenlicht商は有理曲線である。
+従って、その関数体は$\C(u)$に同型である。
+\end{proposition}
+
+\begin{proof}
+$H_5$の正規化群は、その標準二生成元の交換子形式を保つ。
+射影Schr\"odinger表現の一意性により
+$N_G(H_5)/H_5\simeq\mathrm{SL}_2(\mathbb F_5)$であり、
+上の$F,Q$がその商を生成する。
+固定部分の基底\eqref{eq:heis-basis}における直接計算は$F^2=-1$を与える。
+従って射影固定部分への作用は
+$\mathrm{PSL}_2(\mathbb F_5)\simeq A_5$を経由する。
+定理\ref{thm:heis-full}によれば$B$は唯一の次数15の曲線成分なので、この作用で保たれる。
+さらに式\eqref{eq:bring-coefficients}は全係数について
+\[
+ Q\cdot\Pi_B(t,w)=\zeta^4\Pi_B(\zeta^3t,w)
+\]
+を満たす。よって$A_5$作用は非自明であり、$A_5$の単純性から忠実である。
+
+$h=g(B/A_5)$とおく。Riemann--Hurwitz公式は
+$6=60(2h-2)+R$を与える。
+曲線上の点の安定化群は巡回的であり、$A_5$の非自明な巡回部分群の位数は2、3、5である。
+従って各分岐軌道の寄与は$60(1-1/e)\ge30$である。
+$h=1$なら$R=6$となって矛盾し、$h\ge2$も不可能である。
+従って$B/A_5\simeq\PP^1$である。
+
+$G\times B\dashrightarrow\PP(\mathcal C_{\mathrm B})$は支配的で、
+一般orbit次元は24、射影成分の次元は25である。
+従って有理商の関数体は超越次数1を持ち、その$B$への引戻しは
+$A_5$不変である。これは$\C(B)^{A_5}\simeq\C(u)$の部分体であるから、
+L\"urothの定理によって自身も有理関数体である。
+\end{proof}
+
+この命題は有理商の双有理型を決定する。
+$B$上の二点が$G$共役となることと$A_5$軌道が一致することの同値や、
+商写像の正確な一般次数までは主張していない。
