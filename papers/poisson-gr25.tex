@@ -1,0 +1,881 @@
+% 2026-12-06 / v0.1
+% LuaLaTeX はリポジトリの .latexmkrc で指定する。
+\RequirePackage{fix-cm}
+\documentclass[a4paper,11pt]{ltjsarticle}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm]{geometry}
+\usepackage{booktabs,longtable}
+\usepackage[unicode,pdfusetitle,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}[section]
+\newtheorem{proposition}[theorem]{命題}
+\newtheorem{lemma}[theorem]{補題}
+\newtheorem{corollary}[theorem]{系}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定義}
+\newtheorem{example}[theorem]{例}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{注意}
+\renewcommand{\proofname}{証明}
+\newcommand{\C}{\mathbb C}
+\newcommand{\A}{\mathbb A}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\g}{\mathfrak g}
+\newcommand{\h}{\mathfrak h}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Pstd}{\pi_{\mathrm{st}}}
+\newcommand{\Cstd}{\mathcal C_{\mathrm{st}}}
+\newcommand{\Crat}{\mathcal C_{\mathrm{rat}}}
+\newcommand{\Cadj}{\mathcal C_{\mathrm{adj}}}
+\newcommand{\Cdis}{\mathcal C_{\mathrm{dis}}}
+\DeclareMathOperator{\Gr}{Gr}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\PGL}{PGL}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Pois}{Pois}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\Pf}{Pf}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\Stab}{Stab}
+\title{$\Gr(2,5)$のPoisson構造：\\最大トーラス不変部分の分類と四つの既約成分}
+\author{}
+\date{2026年12月6日\quad v0.1}
+\begin{document}
+\maketitle
+\begin{abstract}
+複素Grassmannian $X=\Gr(2,5)$ の正則Poisson構造の分類を考える。
+固定した最大トーラスに不変なPoissonスキームを、
+共通の6次元線形空間に沿って交わる12個の7次元線形空間の被約和として決定する。
+このスキームはCohen--Macaulayである。
+また、全Poissonスキームの中に、次元27、26、25、25、
+一般の階数がそれぞれ6、2、6、4である四つの相異なる既約成分を特定する。
+26次元成分はPlücker線形系による有理写像から構成され、
+$\Gr(5,10)$ のアフィン錐に同型である。
+成分性には、具体的な整数係数のJacobi線形化行列の非零小行列式を用い、
+再現可能な有限体上の証明書を与える。
+二つの25次元成分は、標準構造に一つの根ベクトルの外積を加えた線形族から得られる。
+これら四成分が全Poissonスキームを尽くすという主張は行わない。
+\end{abstract}
+\tableofcontents
+
+\section{Introduction}\label{sec:intro}
+
+正則Poisson構造を分類するには、全局二重ベクトル場の線形空間を計算するだけでなく、
+Schouten括弧による二次方程式の零点スキームを理解する必要がある。
+本稿では、標数0の代数閉体として$\C$を用い、
+\[
+V=\C^5,\qquad X=\Gr(2,V),\qquad G=\PGL(V),\qquad
+\g=\mathfrak{sl}(V)
+\]
+とする。Grassmannianは2次元\emph{部分空間}を表す。
+$\OO_X(1)$はPlücker偏極であり、$\dim X=6$、$K_X=\OO_X(-5)$である。
+$W=H^0(X,\wedge^2T_X)$とおき、
+\begin{equation}\label{eq:poisscheme}
+\Pois(X)=\{\pi\in W\mid[\pi,\pi]=0\}
+\end{equation}
+を二次方程式で定義されたアフィンスキームとして扱う。
+スカラー倍は同一視しない。自己同型による同型は$G$作用による軌道の同値である。
+
+\subsection{主結果}
+
+対角最大トーラス$T\subset G$のLie環を$\h$とする。
+$E_{ij}$は行列単位、$\rho$は無限小作用およびその外冪を表す。
+\begin{equation}\label{eq:standard}
+\Pstd=\sum_{1\leq i<j\leq5}\rho(E_{ij})\wedge\rho(E_{ji}),
+\qquad
+L=\rho(\wedge^2\h)\oplus\C\Pstd
+\end{equation}
+と定める。無限小作用の符号の違いは二重ベクトル場の定義を変えない。
+
+\begin{theorem}[最大トーラス不変部分]\label{thm:torus-intro}
+$\Pois(X)^T$は12個の7次元線形空間の被約和であり、
+各成分は$wL$（$w\in S_5$）の相異なるものに一致する。
+相異なる成分の交わりはすべて$\rho(\wedge^2\h)\simeq\A^6$である。
+添字集合は5記号の円順序を反転まで同一視した集合である。
+このスキームはCohen--Macaulayで、Hilbert級数は
+\[
+\frac{1+5u+6u^2}{(1-u)^7}
+\]
+である。
+\end{theorem}
+
+\begin{theorem}[全Poissonスキームの四成分]\label{thm:components-intro}
+次の四つは$\Pois(X)$の相異なる既約成分である。
+\begin{enumerate}
+\item
+$\Cstd=\overline{G\cdot L}$は27次元で、一般の構造の階数は6である。
+一般の点は$\Pois(X)$の滑らかな点である。
+\item
+$A=H^0(X,\OO_X(1))$とする。Euler contractionと制限による写像
+\[
+\Phi:\wedge^5A\xrightarrow{\ \sim\ }
+H^0(X,\Omega_X^4(5))\simeq W
+\]
+は同型である。この同型による可分解5ベクトルの錐の像
+\[
+\Crat=\Phi\bigl(\operatorname{Cone}(\Gr(5,A))\bigr)
+\]
+は26次元の既約成分である。零でないすべての点は一般階数2を持ち、
+一般の点は$\Pois(X)$の滑らかな点である。
+\item 第\ref{sec:arrows}節の隣接根型の5次元線形族$L_{\mathrm{adj}}$の
+$G$飽和の閉包$\Cadj$は25次元で、一般の階数は6である。
+\item 同節の離れた根型の5次元線形族$L_{\mathrm{dis}}$の
+$G$飽和の閉包$\Cdis$は25次元で、一般の階数は4である。
+\end{enumerate}
+四成分はすべて、全Poissonスキームの滑らかな点を含む。
+\end{theorem}
+
+この四成分の存在は、全体の成分数が4であるという意味ではない。
+また定理\ref{thm:torus-intro}の12という数は、固定した$T$の不変部分における成分数である。
+$S_5$はこれらを推移的に置換し、その$G$飽和の閉包は一つの成分$\Cstd$となる。
+完全分類のためには、これらに含まれない構造の有無と成分、
+階数4の層、非トーラス不変な構造、境界と同型の問題が残る。
+
+\subsection{先行研究との関係}
+
+Belmans--Smirnov \cite[Theorems A, B]{BS23}はcominuscule Grassmannianの
+全局多重ベクトル場と高次コホモロジーを表現論的に計算している。
+そのIntroductionは、高次元でのSchouten自己括弧の零点分類が未解決であることを指摘する。
+本稿の252次元の候補空間と1248次元の括弧の標的は、この一般論の具体例である。
+
+標準構造とCartan部分によるtwistは既知である。
+Gekhtman--Shapiro--Stolin--Vainshtein
+\cite[Theorems 1.1, 4.3]{GSSV12}は、固定した自然なクラスター構造と
+適合するPoisson括弧を分類する。
+Yakimov \cite[Theorem 1.1, Corollary 1.2]{Yak10}は標準構造の巡回不変性と
+反転による反Poisson対称性を示す。
+これらは、適合性を仮定しない全$T$不変大域構造の網羅性や、
+その被約スキーム構造を直接述べる定理ではない。
+本稿ではJacobi ideal自体を計算してこの点を扱う。
+
+$\Phi$の同型性は、
+Benedetti--Faenzi--Muniz \cite[Lemma 3.5]{BFM23}の制限写像の全射性と次元計算の帰結でもある。
+ここでは最高ウェイトベクトルを用いる直接の証明を併記する。
+射影空間上の有理写像から得られるfoliationの安定性は
+Cukierman--Pereira--Vainsencher \cite[Theorems 1.2, 3.1]{CPV09}が扱うが、
+Grassmannianへの制限や階数が上がるPoisson変形の排除は別途必要である。
+本稿の26次元成分性は全$W$上のJacobi線形化で確認する。
+Benedetti--Kuster--Muniz \cite[Proposition 3.3, Theorem 5.1]{BKM26}は
+最小次数のfoliationを扱う。特に$H^0(\Omega_X^4(4))\ne0$であり、
+本稿のtwist 5を最小twistと呼ぶことはできない。
+
+Hua--Polishchuk \cite[Section 2.2]{HP25}は楕円曲線を含むCalabi--Yau曲線から
+Grassmannian上のFeigin--Odesskii構造を構成する。
+その\emph{訂正済み}arXiv v2、Theorem 3.2.2ではKodaira cycleの場合に
+標準構造へCartan由来のtwistを加えることが必要である。
+旧版の標準構造との同一視を用いない。
+Markarian--Polishchuk \cite{MP24}の題名にも$G(2,5)$が現れるが、
+主対象は$\PP^4$上の括弧と、周囲のGrassmannianに実現される楕円曲線であり、
+$X$上の全Poisson構造の分類ではない。
+近年の行列空間上の変形論 \cite{LM26,LV26}についても、
+指定されたトーラス作用・log-canonical部分・admissibilityの条件と、
+射影Grassmannian上の全大域構造の問題を区別する。
+
+以下の具体的な成分性と$T$固定スキームの計算については、
+本稿に証明と再現資産を与える。ただし、個々の結論の先行性に関する最終的な確認は未了である。
+他研究リポジトリの未公表定理は入力としていない。
+
+\section{全局二重ベクトル場とJacobi方程式}\label{sec:global}
+
+\subsection{表現論的な候補空間}
+
+$S$を階数2のtautological部分束、$Q$を階数3の商束とする。
+$T_X=S^\vee\otimes Q$であり、Cauchy分解から
+\begin{align}
+\wedge^2T_X&=(S^2S^\vee\otimes\wedge^2Q)
+\oplus(\wedge^2S^\vee\otimes S^2Q),\\
+\wedge^3T_X&=(S^3S^\vee\otimes\wedge^3Q)
+\oplus(\mathbb S_{(2,1)}S^\vee\otimes\mathbb S_{(2,1)}Q)
+\end{align}
+を得る。$V_{(a_1,a_2,a_3,a_4)}$は、$V$の最高ウェイトを$\omega_1$とする
+$\SL_5$の最高ウェイト$\sum a_i\omega_i$の既約表現を表す。
+Borel--Weil--Bottにより
+\begin{align}
+W&=V_{(2,0,1,0)}\oplus V_{(0,1,0,2)},&
+\dim W&=126+126=252,\label{eq:wdecomp}\\
+H^0(X,\wedge^3T_X)
+&=V_{(0,0,1,3)}\oplus V_{(1,1,1,1)},&
+h^0(\wedge^3T_X)&=224+1024=1248.\label{eq:h3decomp}
+\end{align}
+2次元商を表すGrassmannianの規約では224次元表現は双対になる。
+本稿では部分空間の規約を一貫して用いる。
+
+\begin{proposition}\label{prop:action}
+$\rho_p:\wedge^p\g\to H^0(X,\wedge^pT_X)$は$p=2,3$で全射である。
+Lie括弧$b:\wedge^2\g\to\g$のトレース形式による双対を
+$\delta:\g\to\wedge^2\g$とすれば、
+\[
+0\longrightarrow\g\xrightarrow{\delta}\wedge^2\g
+\xrightarrow{\rho_2} W\longrightarrow0
+\]
+は完全列である。特に$\dim\ker\rho_2=24$、$\dim\ker\rho_3=776$である。
+\end{proposition}
+
+\begin{proof}
+上記Cauchy分解の各束の大域切断は互いに非同型な既約$G$表現である。
+$\rho_p$の像は$G$部分表現であり、各点で
+$\wedge^p\g\to\wedge^pT_xX$は全射だから、
+各束成分への評価も非零である。従ってすべての大域切断の既約成分が像に入る。
+
+トレース形式で$(\g/\mathfrak p)^\vee$を$\mathfrak p^\perp\subset\g$と同一視する。
+Grassmannianの場合、$\mathfrak p^\perp$は一方の矩形ブロックだけからなる可換部分Lie環である。
+$x\in\g$、$u,v\in\mathfrak p^\perp$に対して
+$\langle\delta x,u\wedge v\rangle=\tr(x[u,v])=0$である。
+よって$\rho_2\delta=0$。
+$b$は全射なので$\delta$は単射であり、
+$\binom{24}{2}-252=24$から核がちょうど$\delta\g$になる。
+$p=3$では$\binom{24}{3}-1248=776$である。
+\end{proof}
+
+\begin{corollary}\label{cor:fulljacobi}
+すべてのPoisson構造は、$\wedge^2\g/\delta\g$の元$r$について
+\[
+\rho_3([r,r])=0
+\]
+という条件で記述される。これは代表元の選択に依存しない。
+\end{corollary}
+
+これは全候補を失わない有限次元の二次方程式表示であるが、
+既約成分や軌道の完全分類そのものではない。
+また$r$が通常の修正古典Yang--Baxter方程式を満たすことは十分な構成条件を与えるが、
+その方程式の分類だけから上の商の全解を分類したと結論することはできない。
+核$\delta\g$と$\ker\rho_3$の処理が必要である。
+
+\subsection{計算に用いる一つのチャート}\label{subsec:chart}
+
+Plücker座標$p_{12}\ne0$のbig cellを
+\[
+\begin{pmatrix}I_2\\Z\end{pmatrix},\qquad
+Z=\begin{pmatrix}x_3&y_3\\x_4&y_4\\x_5&y_5\end{pmatrix},
+\qquad z=(x_3,y_3,x_4,y_4,x_5,y_5)
+\]
+で表す。ブロック行列$A=(A_{ij})_{1\le i,j\le2}$の無限小作用は
+\begin{equation}\label{eq:vf}
+\delta_AZ=A_{21}+A_{22}Z-ZA_{11}-ZA_{12}Z
+\end{equation}
+である。この符号では$A\mapsto\delta_A$はLie括弧について反準同型だが、
+零であるというSchouten条件には影響しない。
+$P=(P_{ij})$を二重ベクトル場の反対称係数行列とすればJacobi方程式は
+\begin{equation}\label{eq:jacobi}
+J(P)_{ijk}=\sum_{\ell=1}^6
+\bigl(P_{i\ell}\partial_\ell P_{jk}
++P_{j\ell}\partial_\ell P_{ki}
++P_{k\ell}\partial_\ell P_{ij}\bigr)=0\quad(i<j<k)
+\end{equation}
+である。大域切断の稠密開集合への制限は単射なので、
+このチャート上の多項式係数の消滅は大域Jacobi条件と同値である。
+非被約な係数基底に対しても、有限次元ベクトル空間の単射をテンソルすることで同じ結論が成り立つ。
+
+\section{最大トーラス不変部分の完全分類}\label{sec:torus}
+
+\subsection{12変数への縮約}
+
+$\wedge^2\g$の零ウェイト部分は$\wedge^2\h$と
+10個の根対$E_{ij}\wedge E_{ji}$の和である。
+命題\ref{prop:action}の核の零ウェイト部分は4次元で、具体的には
+\begin{equation}\label{eq:gradient}
+\sum_{i<j}(u_i-u_j)\rho(E_{ij})\wedge\rho(E_{ji})=0
+\qquad(u_1,\ldots,u_5\in\C)
+\end{equation}
+で与えられる。従って$c_{i5}=0$とする代表を選べば、
+すべての$T$不変二重ベクトル場は一意に
+\begin{equation}\label{eq:torus-gauge}
+\rho(s)+\sum_{1\le i<j\le4}c_{ij}\rho(E_{ij})\wedge\rho(E_{ji}),
+\qquad s\in\wedge^2\h
+\end{equation}
+と書ける。
+根対は$T$不変であり、$s$とのSchouten括弧は零である。
+従ってJacobi方程式は$s$に依存しない。
+\[
+(a,b,c,d,e,f)=(c_{12},c_{13},c_{14},c_{23},c_{24},c_{34})
+\]
+とおく。
+
+\begin{theorem}\label{thm:torus-ideal}
+$R=\C[a,b,c,d,e,f]$、次の9個の二次式が生成するidealを$I$とする：
+\begin{equation}\label{eq:nine}
+\begin{gathered}
+a^2-f^2,\quad b^2-f^2,\quad c^2-f^2,\quad d^2-f^2,\quad e^2-f^2,\\
+ab-ad+bd-f^2,\qquad ac-ae+ce-f^2,\\
+bc-bf+cf-f^2,\qquad de-df+ef-f^2.
+\end{gathered}
+このとき
+\[
+\Pois(X)^T\simeq\A^6\times\Spec(R/I)
+\]
+がスキームとして成り立つ。
+\end{theorem}
+
+\begin{proof}
+式\eqref{eq:vf}から、Cartan部分を除いた括弧は表\ref{tab:brackets}となる。
+これを式\eqref{eq:jacobi}へ代入する。
+20個の$J_{ijk}$のチャート変数に関する係数を二次式とみなした線形包は、
+式\eqref{eq:nine}の線形包と一致する。
+この有限個の恒等式は、表の展開によって直接確認でき、
+付属の\texttt{verify\_torus.py}は両方の係数行列とその結合行列の階数が
+すべて$\mathbb Q$上で9であることを確認する。
+従って生成ideal自体が一致し、零点集合だけの一致ではない。
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\caption{式\eqref{eq:torus-gauge}の根対部分の括弧}\label{tab:brackets}
+\begin{tabular}{ll@{\qquad}ll}
+\toprule
+組&括弧&組&括弧\\ \midrule
+$x_3,y_3$&$-x_3y_3(a-b+d)$&
+$x_3,x_4$&$x_3x_4(b-c+f)$\\
+$x_3,y_4$&$-x_4y_3(a-b+e-f)$&
+$x_3,x_5$&$b x_3x_5$\\
+$x_3,y_5$&$-x_5y_3(a-b)$&
+$y_3,x_4$&$x_3y_4(a-c+d+f)$\\
+$y_3,y_4$&$y_3y_4(d-e+f)$&
+$y_3,x_5$&$x_3y_5(a+d)$\\
+$y_3,y_5$&$d y_3y_5$&
+$x_4,y_4$&$-x_4y_4(a-c+e)$\\
+$x_4,x_5$&$c x_4x_5$&
+$x_4,y_5$&$-x_5y_4(a-c)$\\
+$y_4,x_5$&$x_4y_5(a+e)$&
+$y_4,y_5$&$e y_4y_5$\\
+$x_5,y_5$&$-a x_5y_5$&&\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[定理\ref{thm:torus-intro}の証明]
+式\eqref{eq:nine}はlex順序$a>b>c>d>e>f$のGröbner基底であり、
+先頭単項式は
+\[
+a^2,\ ab,\ ac,\ b^2,\ bc,\ c^2,\ d^2,\ de,\ e^2
+\]
+である。これはBuchbergerの判定、または付属の正確な有理数計算で検証できる。
+従って$R/I$は$\C[f]$上の自由加群で、その基底は
+\[
+\{1,a,b,c\}\{1,d,e\}
+\]
+の12個の単項式である。特に$f$は非零因子であり、$R/I$は1次元Cohen--Macaulay環である。
+
+$f$を可逆にすると、$a/f,\ldots,e/f$はすべて$\pm1$である。
+残りの式は4頂点の各三角形が有向3-cycleを持たないという条件になる。
+実際、辺の符号$u,v,w\in\{\pm1\}$に対し$uv-uw+vw$は
+有向3-cycleのとき$-3$、それ以外は1である。
+有向3-cycleを持たないtournamentは全順序であり、
+24個の全順序を同時符号反転まで同一視して12本の直線を得る。
+$f=1$での12点は被約である。局所化$(R/I)[f^{-1}]$が被約で、
+$f$は非零因子だから$R/I$も被約となる。
+標準単項式の次数は0が1個、1が5個、2が6個であり、Hilbert級数が従う。
+各直線の交わりは原点であり、そこでの接空間は6次元なので特異点は原点だけである。
+$\A^6$因子を戻すと、主張の交わりと特異集合を得る。
+
+最後に、5を末尾に置く4記号の全順序を
+$\Pstd$の$S_5$共役へ対応させる。
+巡回移動による差は式\eqref{eq:gradient}で零となり、逆順は符号反転を与える。
+これ以外の同一視は4記号の順序からないので、12本は5記号の円順序を反転まで割ったものとなる。
+\end{proof}
+
+\section{27次元の標準成分}\label{sec:standard}
+
+\subsection{成分性と一般の同型分類}
+
+$\Cstd=\overline{G\cdot L}$とする。
+$T$は$L$を点ごとに固定するので、
+$\dim\Cstd\leq\dim G-\dim T+\dim L=24-4+7=27$である。
+
+\begin{proposition}\label{prop:std-component}
+$\Cstd$は27次元の既約成分であり、一般の点で$\Pois(X)$は滑らかである。
+\end{proposition}
+
+\begin{proof}
+$H_i=E_{ii}-E_{55}$（$1\leq i\leq4$）とし、順序
+$(12,13,14,23,24,34)$で
+\[
+\pi_{\mathrm a}=\Pstd+\sum_{i<j}s_{ij}\rho(H_i)\wedge\rho(H_j),
+\qquad (s_{ij})=(1,3,7,11,17,23)
+\]
+を取る。
+Jacobiの線形化$dJ_{\pi_{\mathrm a}}:W\to H^0(\wedge^3T_X)$を
+276個の生成元$\rho(E_\alpha)\wedge\rho(E_\beta)$で表す。
+付属証明書は、その225次小行列式が素数$p=65521$を法として29922であることを示す。
+従って標数0での階数は少なくとも225であり、
+$\dim T_{\pi_{\mathrm a}}\Pois(X)\leq252-225=27$である。
+
+一方、$G$軌道の接方向と$L$の7方向を合わせた行列には、
+同じ素数を法として3691となる27次小行列式がある。
+従って$G\times L\to W$の像の次元は少なくとも27である。
+以上から$\Cstd$の次元と$\Pois(X)$の局所次元と接空間次元は$\pi_{\mathrm a}$で
+すべて27に等しい。
+したがってその局所環は正則であり、$\Cstd$はその点を通る一意の既約成分である。
+$G\times L$は既約なので、その像の閉包はこの成分全体に一致する。
+有限体の非零小行列式を用いる論理と再現法は付録\ref{sec:cert}に記す。
+\end{proof}
+
+\begin{proposition}\label{prop:generic-moduli}
+$L$の適当な稠密開集合上で、二つの点が$G$共役であることは、
+位数10の二面体群$D_5$で同値であることと同値である。
+従って$\Cstd$の一般の軌道のパラメータは$L/D_5$で記述され、
+その次元は7である。
+\end{proposition}
+
+\begin{proof}
+$\pi_{\mathrm a}$の軌道接空間の階数は20であり、
+$\h$は安定化Lie環に入るので、一般の$\pi\in L$で
+$\Stab_G(\pi)^\circ=T$である。
+二つのそのような点を結ぶ$g\in G$は$T$を正規化する。
+$N_G(T)/T=S_5$であり、$L$を保つ部分群は定理\ref{thm:torus-intro}より
+標準直線を保つ$D_5$である。
+$t\ne0$の点は固定スキームのただ一つの成分に属するため、
+別の成分へ移す置換は二つの一般点を結ばない。
+巡回置換は$\Pstd$を保ち、反転は$\Pstd$を$-\Pstd$へ送る。
+Cartan部分には通常の置換作用を施す。
+\end{proof}
+
+一般の点では$\dim HP^1(X,\pi)=4$、$\dim HP^2(X,\pi)=7$でもある。
+ここでPoissonコホモロジーはLichnerowicz複体の超コホモロジーを意味する。
+高次の層コホモロジーの消滅 \cite[Theorem A]{BS23} により大域切断複体で計算でき、
+次数1の核は$\h$、次数2の核は27次元で、次数1からの像は20次元である。
+これは一般点についての主張であり、境界で一定とはしない。
+
+\subsection{一般階数と退化因子}\label{subsec:ranks}
+
+\[
+\pi(t,s)=t\Pstd+\sum_{i<j\leq4}s_{ij}\rho(H_i)\wedge\rho(H_j),
+\qquad
+s_*=\frac15(1,-3,3,1,-3,1)
+\]
+とおく。反対称$4\times4$行列$s$のPfaffianを
+$\Pf(s)=s_{12}s_{34}-s_{13}s_{24}+s_{14}s_{23}$とする。
+
+\begin{proposition}\label{prop:rank}
+$t\ne0$なら
+\[
+\rank_{\mathrm{gen}}\pi(t,s)=2+\rank(s-ts_*).
+\]
+$t=0$なら$\rank_{\mathrm{gen}}\pi(0,s)=\rank(s)$である。
+特に非零$t$について、階数2の軌跡は$s=ts_*$、階数4の軌跡は
+$\Pf(s-ts_*)=0,\ s\ne ts_*$、階数6の軌跡は$\Pf(s-ts_*)\ne0$である。
+\end{proposition}
+
+\begin{proof}
+$\pi_*=\pi(1,s_*)$の4次小Pfaffianはすべて零であり、
+\[
+x_3,\quad y_5,\quad
+m_{34}=x_3y_4-x_4y_3,\quad m_{45}=x_4y_5-x_5y_4
+\]
+はCasimirである。式\eqref{eq:vf}からの直接計算で確認できる。
+これら4つの$T$ウェイトは独立である。
+例えば$\varepsilon_i$を標準文字とすれば、
+対応するウェイトは
+$\varepsilon_3-\varepsilon_1$、
+$\varepsilon_5-\varepsilon_2$、
+$\varepsilon_3+\varepsilon_4-\varepsilon_1-\varepsilon_2$、
+$\varepsilon_4+\varepsilon_5-\varepsilon_1-\varepsilon_2$であり、
+トレース零部分上で独立である。
+従って一般の点で$\pi_*$の像と$T$軌道の接空間は補空間になる。
+$\pi(t,s)=t\pi_*+\rho(s-ts_*)$をこの直和で計算すれば階数公式を得る。
+\end{proof}
+
+実際、6次Pfaffianは次の完全な因数分解を持つ：
+\begin{align}
+\Pf(P(t,s))&=2t\,Q(t,s)\,x_3y_5m_{34}m_{45},\label{eq:pfaff}\\
+Q(t,s)&=t^2+t(s_{12}+3s_{13}+s_{14}+3s_{23}+3s_{24}+s_{34})
+-5\Pf(s)\notag\\
+&=-5\Pf(s-ts_*).\notag
+\end{align}
+$p_{12}=1$のチャートから大域化すると、階数6の構造の退化因子は
+\begin{equation}\label{eq:cyclicD}
+D=\{p_{12}p_{23}p_{34}p_{45}p_{15}=0\}
+\end{equation}
+である。これは5つの異なるPlücker超平面切断の被約和である。
+$\Cstd$の一般点は、この因子の$G$移動を退化因子として持つ。
+単純正規交差の条件は満たすと仮定しない。
+
+\section{線形系による26次元の階数2成分}\label{sec:rational}
+
+\subsection{Euler contractionと制限}
+
+$A=H^0(X,\OO_X(1))=\wedge^2V^\vee$とする。
+局所自明化の下で、$f_0,\ldots,f_4\in A$に対し
+\begin{equation}\label{eq:phi}
+\Phi(f_0\wedge\cdots\wedge f_4)=
+\sum_{i=0}^4(-1)^i f_i\,
+df_0\wedge\cdots\wedge\widehat{df_i}\wedge\cdots\wedge df_4
+\end{equation}
+と定める。右辺は$\Omega_X^4(5)$の切断として自明化に依存せず、
+$K_X=\OO_X(-5)$により二重ベクトル場と同一視できる。
+この同一視のスカラーはbig cellの体積形式
+$dx_3\wedge dy_3\wedge dx_4\wedge dy_4\wedge dx_5\wedge dy_5$で固定する。
+
+\begin{proposition}\label{prop:phi-isom}
+$\Phi:\wedge^5A\to W$は同型である。
+\end{proposition}
+
+\begin{proof}
+Benedetti--Faenzi--Muniz \cite[Lemma 3.5]{BFM23}を$p=4,d=0$に適用すると、
+$\PP(\wedge^2V)$から$X$への制限は全射である。
+Euler contractionにより
+$H^0(\PP^9,\Omega_{\PP^9}^4(5))=\wedge^5A$であり、
+両辺の次元は$\binom{10}{5}=252$だから同型となる。
+
+直接には、$\wedge^5A$も式\eqref{eq:wdecomp}の二つの126次元既約表現の和であり、
+それぞれの最高ウェイトベクトルについて
+\begin{align}
+\Phi(p_{24}\wedge p_{25}\wedge p_{34}\wedge p_{35}\wedge p_{45})
+&=\rho(E_{14})\wedge\rho(E_{15}),\\
+\Phi(p_{15}\wedge p_{25}\wedge p_{35}\wedge p_{45}\wedge p_{34})
+&=-\rho(E_{15})\wedge\rho(E_{25})
+\end{align}
+となる。式\eqref{eq:phi}の展開で得られ、どちらも非零である。
+Schurの補題からも同型性が従う。
+\end{proof}
+
+\begin{proposition}\label{prop:rational-poisson}
+$\xi=f_0\wedge\cdots\wedge f_4\ne0$が可分解なら、
+$\Phi(\xi)$は一般階数2のPoisson構造である。
+その葉は有理写像
+\[
+F_U:X\dashrightarrow\PP(U^\vee),\qquad U=\langle f_0,\ldots,f_4\rangle
+\]
+のファイバーに沿う。$U$が一般なら、一般の葉は滑らかな次数5 del Pezzo曲面から
+滑らかな反標準楕円曲線を除いたものである。
+\end{proposition}
+
+\begin{proof}
+$f_0\ne0$上で式\eqref{eq:phi}は
+\[
+f_0^5\,d(f_1/f_0)\wedge\cdots\wedge d(f_4/f_0)
+\]
+となる。$\Phi$は単射なので、この4形式は恒等的には零でない。
+従って四つの比は一般点で独立であり、対応する二重ベクトル場の像は
+その共通kernelである2次元の可積分分布になる。
+2次元の可積分分布に沿った二重ベクトル場はPoissonである。
+稠密開集合でのJacobi消滅は大域的な消滅を与える。
+
+一般の$U$の基底軌跡$B$は$X$の5つの超平面による滑らかな線形切断である。
+$\deg X=5$と随伴公式により$\deg B=5$、$K_B=\OO_B$である。
+Bertiniと連結性から$B$は滑らかな楕円曲線になる。
+一般ファイバーの閉包$S$は4つの超平面による滑らかな切断で、
+$K_S=\OO_S(-1)$、$K_S^2=5$である。
+さらに$B\in|-K_S|$であり、$S\setminus B$では写像は滑らかで
+Poisson構造は非退化である。連結な$S\setminus B$が一つの葉になる。
+\end{proof}
+
+\subsection{全Poissonスキームの既約成分であること}
+
+$\Crat$は命題\ref{prop:phi-isom}により
+$\operatorname{Cone}(\Gr(5,10))$に同型な26次元閉既約部分スキームである。
+階数2構造の中での成分性だけでは、全Poissonスキームにおける成分性は従わない。
+次の検証では全252方向を使う。
+
+\begin{proposition}\label{prop:rat-component}
+$\Crat$は$\Pois(X)$の26次元既約成分であり、一般の点で$\Pois(X)$は滑らかである。
+\end{proposition}
+
+\begin{proof}
+Plücker座標を
+\[
+(p_{12},p_{13},p_{14},p_{15},p_{23},p_{24},p_{25},p_{34},p_{35},p_{45})
+\]
+の順に並べ、次の行列の5行で切断$f_0,\ldots,f_4$を指定する：
+\begin{equation}\label{eq:five-by-ten}
+M=\left(\begin{array}{ccccc|rrrrr}
+1&0&0&0&0&2&-2&0&0&2\\
+0&1&0&0&0&0&1&-1&-2&1\\
+0&0&1&0&0&0&-2&1&1&0\\
+0&0&0&1&0&-1&1&2&0&1\\
+0&0&0&0&1&-1&-1&-1&-2&0
+\end{array}\right).
+\end{equation}
+$\pi_{\mathrm b}=\Phi(f_0\wedge\cdots\wedge f_4)$とする。
+$dJ_{\pi_{\mathrm b}}$の226次小行列式は$65521$を法として40810であり、
+$\dim T_{\pi_{\mathrm b}}\Pois(X)\leq252-226=26$である。
+一方、$\Crat$は非零点$\pi_{\mathrm b}$で滑らかな26次元の錐である。
+具体的にも、$M$の右半分の25方向とスカラー方向による行列には、
+$65521$を法として21847となる26次小行列式がある。
+局所次元と接空間次元が26に一致するので、命題\ref{prop:std-component}と同じ議論で
+$\Crat$が全Poissonスキームの既約成分となる。
+\end{proof}
+
+$\Cstd$と$\Crat$の次元は異なり、前者の一般階数は6、
+後者の非零点の一般階数は2である。従って相異なる成分である。
+残る二つの成分を第\ref{sec:arrows}節で構成する。
+
+一般の$\pi\in\Crat$では$G$軌道の次元は24である。
+実際、上の$\pi_{\mathrm b}$の軌道微分の24次小行列式は
+$65521$を法として12825であり、安定化Lie環は零である。
+従って一般の軌道の粗商の次元は2、$HP^1(X,\pi)=0$、
+$\dim HP^2(X,\pi)=2$である。これを全特殊軌道の同型分類とは主張しない。
+
+\subsection{二成分の交わりと非トーラス不変な例}\label{subsec:intersection}
+
+\begin{proposition}\label{prop:intersection}
+式\eqref{eq:phi}の規約で
+\[
+\Phi(p_{12}\wedge p_{23}\wedge p_{34}\wedge p_{45}\wedge p_{15})
+=\tfrac12\pi_*
+\]
+が成り立つ。従って$\pi_*\in\Cstd\cap\Crat$である。
+さらに、集合として
+\[
+\Crat\cap(G\cdot L)=G\cdot(\C\pi_*)
+\]
+が成り立ち、この集合の次元は21である。
+\end{proposition}
+
+\begin{proof}
+最初の恒等式は式\eqref{eq:phi}と\eqref{eq:vf}の15個の係数比較で得られる。
+$T$が$\Phi(\wedge^5U)$の非零元を固定するとき、$\Phi$の同変性と単射性から
+$U$は$T$安定である。
+$A$の10個のウェイト空間は相異なる1次元空間なので、
+$U$は5個のPlücker座標を選んだものとなる。
+その外積が零ウェイトであることは、5頂点上の選んだ5辺で
+各頂点の次数が2であることに等しい。
+単純グラフでこの条件を満たすものはHamiltonian 5-cycleだけである。
+したがって$\Crat$の$T$不変な非零点は12本のcycle直線であり、
+それらは$S_5$で共役である。
+任意の$G\cdot L$の点を$L$へ戻せば交わりの主張が従う。
+$\pi_*$の$G$軌道の接空間は20次元であり、スカラー方向はその零ウェイト部分に入らない。
+従ってスカラー方向を加えた次元は21である。
+\end{proof}
+
+この命題では$G\cdot L$とその閉包$\Cstd$を区別している。
+閉包の境界に現れる交わりをすべて分類したという主張ではない。
+
+\begin{example}\label{ex:non-torus}
+$\pi=\rho(E_{14})\wedge\rho(E_{15})$はPoissonであり、非零である。
+$E_{14},E_{15}$は可換なのでJacobi条件が従う。
+これは最高ウェイト$2\omega_1+\omega_3$の最高ウェイトベクトルである。
+その直線の安定化群は放物部分群で、ベクトル自身の安定化群は
+その非自明な最高ウェイト指標のkernelである。
+従って安定化群の階数は3であり、階数4の最大トーラスを含まない。
+よってこの構造は、いかなる自己同型を施しても$T$不変にはならない。
+命題\ref{prop:phi-isom}により$\Crat$には属する。
+\end{example}
+
+なお$\Crat$は全階数2構造を尽くさない。
+$\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒等的に零にならないように選ぶ。
+その基底$H,H'$から作った$\rho(H)\wedge\rho(H')$の一般の葉は、
+4次元の$T$軌道にZariski稠密である。
+これに対し$\Crat$の非零構造は四つの独立な有理Casimirを持ち、
+一般の葉のZariski閉包は2次元である。
+両者は同じ階数でも幾何が異なる。
+
+\section{二つの25次元成分}\label{sec:arrows}
+
+$T_{ij}=\rho(H_i)\wedge\rho(H_j)$とおき、
+\[
+Q_{\mathrm{adj}}=\rho(E_{21})\wedge\rho(E_{23}),\qquad
+Q_{\mathrm{dis}}=\rho(E_{21})\wedge\rho(E_{34})
+\]
+を考える。これらの添字は根$\alpha_1=\varepsilon_1-\varepsilon_2$と
+$\alpha_2=\varepsilon_2-\varepsilon_3$、または
+$\alpha_3=\varepsilon_3-\varepsilon_4$の隣接・非隣接を表す。
+通常のBelavin--Drinfeld構成の単矢印に関係するが、
+以下の証明はその分類定理や規格化の同定に依存しない。
+
+\begin{definition}\label{def:arrow-families}
+$\lambda,a,b,c,t\in\C$として
+\[
+\pi_{\bullet}(\lambda,a,b,c,t)=\lambda\Pstd+tQ_{\bullet}
++\sum_{i<j}s_{ij}^{\bullet}T_{ij}
+\]
+と定める。ただし係数の順序は$(12,13,14,23,24,34)$で、
+\begin{align}
+s^{\mathrm{adj}}&=(a,\,2a+\lambda,\,2b-c,\,a,\,b,\,c),\label{eq:adj-family}\\
+s^{\mathrm{dis}}&=(-a+b+\lambda,\,a+c-\lambda,\,b+c+\lambda,\,a,\,b,\,c).
+\label{eq:dis-family}
+\end{align}
+像の5次元線形空間をそれぞれ$L_{\mathrm{adj}},L_{\mathrm{dis}}$とし、
+その$G$飽和の閉包を$\Cadj,\Cdis$とする。
+\end{definition}
+
+\begin{lemma}\label{lem:arrow-poisson}
+$L_{\mathrm{adj}}$と$L_{\mathrm{dis}}$の全ての元はPoissonである。
+また$T$はこれらの線形空間を保存する。
+\end{lemma}
+
+\begin{proof}
+隣接根型の基底は
+\[
+\Pstd+T_{13},\quad T_{12}+2T_{13}+T_{23},\quad
+2T_{14}+T_{24},\quad -T_{14}+T_{34},\quad Q_{\mathrm{adj}},
+\]
+離れた根型の基底は
+\[
+\begin{gathered}
+\Pstd+T_{12}-T_{13}+T_{14},\quad
+-T_{12}+T_{13}+T_{23},\\
+T_{12}+T_{14}+T_{24},\quad
+T_{13}+T_{14}+T_{34},\quad Q_{\mathrm{dis}}
+\end{gathered}
+\]
+である。
+各々の5個の自己括弧および10個の相異なる組のSchouten括弧は零となる。
+式\eqref{eq:vf}、\eqref{eq:jacobi}による有限個の整数多項式恒等式であり、
+付属コードは15組すべてを係数ごとに検証する。
+二次性から線形空間全体のJacobi条件が従う。
+最初の4個の基底は零ウェイト、最後の基底はそれぞれ
+\[
+\chi_{\mathrm{adj}}=-\varepsilon_1+2\varepsilon_2-\varepsilon_3,\qquad
+\chi_{\mathrm{dis}}=-\varepsilon_1+\varepsilon_2+\varepsilon_3-\varepsilon_4
+\]
+のウェイトベクトルなので$T$安定性も従う。
+\end{proof}
+
+\begin{theorem}\label{thm:arrow-components}
+$\Cadj$と$\Cdis$は、全Poissonスキームの相異なる25次元既約成分である。
+一般の階数はそれぞれ6と4である。
+両成分の一般の点で、安定化群の連結成分は3次元トーラスに共役であり、
+$\dim HP^1=3$、$\dim HP^2=4$である。
+\end{theorem}
+
+\begin{proof}
+$T$は各線形族を保存するため、$G\times L_{\bullet}\to W$の各ファイバーには
+$(g,\pi)\mapsto(gh^{-1},h\pi)$による自由な$T$軌道が含まれる。
+従って
+\[
+\dim\overline{G\cdot L_{\bullet}}\leq24+5-4=25.
+\]
+両族で$(\lambda,a,b,c,t)=(1,7,11,17,1)$とする。
+このとき$dJ$の227次小行列式の剰余は、それぞれ35039、52238となる。
+軌道方向と5個の族方向の行列には、
+それぞれ17197、23923を剰余とする25次小行列式がある。
+すべて$p=65521$を法として非零である。
+命題\ref{prop:std-component}と同じ次元と接空間の議論から、
+二つの閉包は25次元既約成分であり、指定点で全Poissonスキームは滑らかである。
+
+隣接根型の指定点は、チャート上の
+$z=(1,2,3,5,7,11)$で6次Pfaffianが$-8096$であるから一般階数6である。
+離れた根型については、5変数の三次式である6次Pfaffianが恒等的に零である。
+付属コードはこの三次式の偏極により、重複を許す基底三つ組35個の係数を
+整数多項式としてすべて零と確認する。
+指定点の上記$z$において、座標番号$(1,2,3,5)$の4次Pfaffianは$-14470$である。
+従って離れた根型の一般階数はちょうど4であり、両成分は異なる。
+
+$T_{\bullet}=(\ker\chi_{\bullet})^\circ$は3次元であり、各族を点ごとに固定する。
+軌道微分の21次小行列式が両方で非零なので、
+一般の安定化群の連結成分はちょうど$T_{\bullet}$である。
+従って$HP^1$の次元は3、$HP^2$の次元は$25-21=4$となる。
+\end{proof}
+
+次元の違いから、これらは$\Cstd,\Crat$とも相異なる。
+従って定理\ref{thm:components-intro}が従う。
+ここで用いた族は低次元の線形空間であるが、成分性の検証では全252次元の候補空間を使った。
+特定の$r$-matrixのパラメータ内でのみ変形を調べた結果ではない。
+
+\section{既知の別構成と完全分類に残る問題}\label{sec:remaining}
+
+\subsection{楕円曲線からの構造}
+
+滑らかな楕円曲線$C$、次数5の直線束$\mathcal L$、
+$\omega_C$の自明化を取る。
+\[
+V_C=\Ext^1(\mathcal L,\OO_C),\qquad\dim V_C=5
+\]
+であり、$\Gr(2,V_C)$の点は、2次元部分空間$U\subset V_C$に対応する拡張
+\[
+0\longrightarrow U^\vee\otimes\OO_C\longrightarrow E
+\longrightarrow\mathcal L\longrightarrow0
+\]
+で表される。
+Hua--Polishchuk \cite[Lemma 2.2.1, Proposition 2.2.2]{HP25}はこの空間に
+Massey積で記述されるPoisson構造を与える。
+本稿ではその族のJacobi係数による明示表示、安定化群、
+$\Cstd$や他成分との包含関係を確定していない。
+既知の構成の存在と、全成分の分類とを区別する。
+
+\subsection{単純正規交差の制約}
+
+Lima--Pereira \cite[Theorem 1]{LP14}によれば、
+Picard群が$\mathbb Z$の偶数次元Fano多様体で、
+被約単純正規交差の退化因子を持つ一般非退化Poisson構造が存在すれば、
+その多様体は射影空間である。
+従って$\Gr(2,5)$上の一般非退化構造の退化因子は
+被約単純正規交差にはできない。
+式\eqref{eq:cyclicD}が被約であることと、単純正規交差であることを混同しない。
+
+\subsection{分類の未解決部分}
+
+本稿は全局候補空間を二つの方法で明示し、全$T$固定部分を分類し、
+全Poissonスキームの四つの成分を確定した。
+完全分類へ進むには、少なくとも次が必要である。
+\begin{enumerate}
+\item 楕円型およびここで扱わないBelavin--Drinfeld型の大域構造について、
+全252方向の接空間、自己同型群、既知成分との関係を調べる。
+\item 全階数2軌跡を$\Crat$と同一視せず、
+非代数可積分な葉、除数因子を持つ二重ベクトル場、
+最小twistのfoliationからの構成を分けて分析する。
+\item 階数4・6の構造に対する退化因子と不変部分多様体の制約を用い、
+既知の族の網羅性または新しい成分を証明する。
+\item $\Cstd\cap\Crat$の境界、各成分の正規化・特異点・
+商スタックと特殊安定化群を決定する。
+\end{enumerate}
+これらの未解決部分を、単に252変数のJacobi方程式を書いたことで解決したとは扱わない。
+
+\appendix
+\section{成分性の有限計算と再現可能な証明書}\label{sec:cert}
+
+\subsection{行列の定義と証明書の意味}
+
+$\g$の基底は、$(i,j)$の辞書式順序による20個の$E_{ij}$（$i\ne j$）、
+続いて$H_1,\ldots,H_4$とする。
+その2つ組の辞書式順序により276個の二重ベクトル場$B_\alpha$を作る。
+式\eqref{eq:jacobi}の$\pi+\epsilon B_\alpha$における$\epsilon$係数を列とする。
+行は三つ組の辞書式番号と、6変数の単項式の指数ベクトルで指定する。
+計算はすべて整数係数の疎多項式で行い、最後の行列階数検出にのみ有限体を用いる。
+
+証明書の素数は$p=65521$である。これは$\sqrt p$以下の試し割りで素数と確認できる。
+証明書は選択した行・列と行列式の剰余を保存し、
+検証プログラムは式\eqref{eq:vf}と\eqref{eq:jacobi}から行列を再構成して照合する。
+整数行列の小行列式が$p$を法として非零なら、その整数は非零である。
+従って有限体計算は標数0の階数の\emph{下界}を厳密に与える。
+階数の上界は、Poisson族の既知の接方向または族の次元から得ており、
+有限体で零になった小行列式だけに基づくものではない。
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+点&Jacobi小行列次数&行列式 mod $p$&族接空間次数&行列式 mod $p$\\
+\midrule
+$\pi_{\mathrm a}$&225&29922&27&3691\\
+$\pi_{\mathrm b}$&226&40810&26&21847\\
+隣接根型&227&35039&25&17197\\
+離れた根型&227&52238&25&23923\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+$\pi_{\mathrm b}$の族接方向は、行列\eqref{eq:five-by-ten}の右$5\times5$部分の各係数を変える25方向と
+スカラー方向である。
+非零のGrassmann錐の局所座標を直接用いている。
+$\pi_{\mathrm a}$では24個のLie微分方向とCartanの6方向、標準構造の1方向を用いる。
+Lie微分のCartan4方向は零で、軌道部分の階数は20である。
+
+\subsection{再生成手順と検証の範囲}
+
+リポジトリ直下から以下を実行する。
+\begin{verbatim}
+python3 -m pip install -r requirements.txt
+python3 scripts/verify_torus.py
+python3 scripts/verify_components.py
+latexmk
+\end{verbatim}
+最初の検証はSymPy 1.14.0を用いて有理数上で
+Jacobi ideal、Gröbner基底、12枝、巡回対称性、Pfaffian、Casimirを検証する。
+成分性の検証はPython標準ライブラリのみを使い、
+保存済みの証明書と再構成した小行列式を照合する。
+証明書は\texttt{certificates/components.json}、
+チャート上の多項式演算は\texttt{scripts/polyvectors.py}にある。
+
+本稿の数学的証明はBorel--Weil--Bott、既約表現、代数幾何の次元論と、
+上記の有限計算を組み合わせたものである。
+原稿の論理点検、整数・有理数・有限体計算の実行、LuaLaTeX組版を区別する。
+形式証明器による検証、外部査読、および包括的な先行性確認は実施していない。
+
+\bibliographystyle{alpha}
+\bibliography{references}
+\end{document}

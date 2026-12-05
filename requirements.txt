@@ -1,0 +1,2 @@
+# Only scripts/verify_torus.py needs an external Python package.
+sympy==1.14.0
