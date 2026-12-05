@@ -14,7 +14,8 @@ from fractions import Fraction as Q
 from pathlib import Path
 import json
 import polyvectors as P
-from verify_pure_twenty import open_orbit_point, exact_rank_certificate
+from verify_pure_twenty import open_orbit_point
+from verify_bd_components import rational_kernel
 from verify_borel_reduction import reflection
 from verify_nilpotent_component import (
     from_B, obstruction_projection, quadratic_obstructions)
@@ -36,7 +37,7 @@ def wed(i,j,k,l):
     return P.wedge(e(i,j),e(k,l))
 
 def rank(vectors):
-    return exact_rank_certificate([P.sparse_column(v) for v in vectors])['rank_Q']
+    return rational_kernel([P.sparse_column(v) for v in vectors])[0]
 
 def eval_params(f,values):
     out=[]
