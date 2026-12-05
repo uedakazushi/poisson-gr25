@@ -1,0 +1,188 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.6
+\section{一般重複度8の23次元混合成分}\label{sec:nonreduced-component}
+
+前節の1次元枝の非零点から、23次元の新しい大域成分が得られる。
+ここでは閉切片の非被約性だけでなく、全Poissonスキームの完成局所環を決定する。
+一般点の被約な台は滑らかであるが、その横断方向には長さ8のArtin代数が残る。
+
+\subsection{点と横断Artin代数の明示式}
+
+前節の$U_i$を用い、
+\begin{equation}\label{eq:nonreduced-point}
+ q_{\mathrm{nr}}
+ =\pi_{\mathrm m}+2U_6-U_7+6U_8-3U_9+2U_{10}
+\end{equation}
+と置く。これは表\ref{tab:mixed-high-components}の1次元枝における$x_{10}=2$の点である。
+$H=G\times\C^*$とし、第二因子はPoisson bivectorのスカラー倍として作用させる。
+
+局所環を記述するため、変数$y_0,\ldots,y_4$と
+$u=y_3y_4$、$v=y_4^2$を用いる。
+次の二つの対称行列を定める。
+\[
+A=\begin{pmatrix}
+1080&126&237&240&-111\\
+126&468&-65&212&149\\
+237&-65&42&-18&21\\
+240&212&-18&96&102\\
+-111&149&21&102&0
+\end{pmatrix},\qquad
+B=\begin{pmatrix}
+1080&24&288&240&-264\\
+24&400&-116&144&132\\
+288&-116&110&16&-98\\
+240&144&16&96&0\\
+-264&132&-98&0&102
+\end{pmatrix}.
+\]
+$0\le i\le j\le4$、$(i,j)\ne(3,4),(4,4)$に対する13個の二次式
+\begin{equation}\label{eq:nonreduced-quadrics}
+ 102y_iy_j-A_{ij}u-B_{ij}v
+\end{equation}
+が生成するidealを$J$とし、
+\[
+ \mathcal A=\C[y_0,\ldots,y_4]/J
+\]
+と置く。除外した二組では同じ式は恒等的に零である。
+
+\begin{lemma}\label{lem:nonreduced-artin}
+$\mathcal A$はHilbert関数$(1,5,2)$を持つ長さ8の局所Artin代数である。
+その最大idealを$\mathfrak n$とすると$\mathfrak n^3=0$であり、
+\[
+ 1,y_0,y_1,y_2,y_3,y_4,u,v
+\]
+がベクトル空間としての基底となる。
+\end{lemma}
+
+\begin{proof}
+式\eqref{eq:nonreduced-quadrics}は、$u,v$以外の13個の二次単項式を
+$u,v$の線形結合として一意に表している。
+従って$J$の次数2部分の次元は13であり、商の次数2部分の基底は$u,v$である。
+13個の式に五つの変数を掛けた65個の三次式について、
+35個の三次単項式に関する係数行列の階数は$\mathbb Q$上で35である。
+これを有理数上の消去と35次の非零有限体小行列式で確認する。
+従って全三次単項式が$J$に入り、それ以降の次数の部分も零である。
+Hilbert関数と長さ、および最大idealの三乗消滅が従う。
+\end{proof}
+
+\begin{theorem}\label{thm:nonreduced-component}
+\[
+ C_{23,\mathrm{nr}}:=\overline{Hq_{\mathrm{nr}}}
+\]
+を被約な軌道閉包として定義する。
+これは全$\Pois(X)$の23次元既約成分の被約な台であり、
+$q_{\mathrm{nr}}$を通る成分はこれだけである。
+一般Poisson階数は4、一般$G$軌道の次元は22である。
+射影化には$G$の稠密開軌道がある。
+
+全Poissonスキームの完成局所環は
+\begin{equation}\label{eq:nonreduced-completed-ring}
+ \widehat{\mathcal O}_{\Pois(X),q_{\mathrm{nr}}}
+ \simeq
+ \C[[z_1,\ldots,z_{23}]]\widehat\otimes_{\C}\mathcal A
+\end{equation}
+である。従ってこの成分に沿う一般重複度は8であり、
+全Poissonスキームはこの成分の一般点で非被約である。
+稠密開$H$軌道上の全Poisson接空間の次元は28である。
+\end{theorem}
+
+\begin{proof}
+まず、式\eqref{eq:nonreduced-point}の全Jacobi係数は整数係数で零となる。
+$q_{\mathrm{nr}}$における全252方向のJacobi微分の階数は224であり、
+全Poisson接空間は28次元である。
+$G$軌道の接方向の階数は22、それに$q_{\mathrm{nr}}$自身を加えた
+$H$軌道の接方向の階数は23である。
+さらに
+\begin{equation}\label{eq:nonreduced-normal-basis}
+ (N_0,N_1,N_2,N_3,N_4)=(U_3,U_6,U_7,U_8,U_9)
+\end{equation}
+はJacobi微分の核に属し、$H$軌道方向と合わせて28次元を張る。
+したがって、これらは$H$軌道に対する全法接空間の基底である。
+これらの階数は全て有理数上の消去と非零有限体小行列式で確認する。
+
+$H$内で軌道方向を与える23次元の滑らかな局所切片を選び、
+全bivector空間内でその方向に横断するアフィン線形空間$S$を取る。
+作用写像は$(1,q_{\mathrm{nr}})$で微分が同型となるため、この点で\'etaleである。
+Poisson条件は$H$不変なので、完成局所環は23個の滑らかな変数と
+$\Pois(X)\cap S$の完成局所環の積に分かれる。
+この操作には安定化群の還元性や軌道の閉性は必要なく、作用写像の微分の同型だけを使う。
+
+$S$内でJacobi一次項の独立な224条件を形式的に消去すると、
+式\eqref{eq:nonreduced-normal-basis}を座標方向とする五変数の完成局所表示
+\[
+ R=\C[[y_0,\ldots,y_4]]/\mathfrak a,\qquad
+ \mathfrak a\subset(y_0,\ldots,y_4)^2
+\]
+を得る。このidealの二次部分は、$[N_i,N_j]$をJacobi微分の像で割った
+二次障害写像で与えられる。
+全大セル係数の厳密計算ではその像は13次元であり、
+式\eqref{eq:nonreduced-quadrics}の二次式の線形空間と一致する。
+ここでは既に$H$軌道の全23方向を除いているので、
+スカラー方向を法変数として重複計上しない。
+
+高次項が新たな関係を与えないことを示す。
+$\mathfrak m=(y_0,\ldots,y_4)$と置く。
+以下では$J$を完成冪級数環へ延長したidealも同じ記号で表す。
+$\mathfrak a$の生成元の二次部分は$J$を生成するので、
+補題\ref{lem:nonreduced-artin}の$\mathfrak m^3\subset J$から
+\[
+ \mathfrak m^3\subset\mathfrak a+\mathfrak m^4
+\]
+となる。$R$の最大idealを$\overline{\mathfrak m}$とすれば
+$\overline{\mathfrak m}^{3}=\overline{\mathfrak m}^{4}$である。
+中山の補題を有限生成$R$加群$\overline{\mathfrak m}^{3}$に適用して、
+$\overline{\mathfrak m}^{3}=0$を得る。
+従って$\mathfrak m^3\subset\mathfrak a$であり、
+各定義式の三次以上の部分は既に$\mathfrak a$に属する。
+その二次部分も$\mathfrak a$に属するから$J\subset\mathfrak a$である。
+逆に、全定義式の二次部分は$J$に入り、三次以上の部分も$\mathfrak m^3\subset J$に入る。
+したがって完成環で$\mathfrak a=J$となり、式\eqref{eq:nonreduced-completed-ring}を得る。
+
+この完成局所環の被約環は23次元の正則局所環で、最小素idealは一つである。
+一方、$Hq_{\mathrm{nr}}$は23次元なので、その閉包は唯一の23次元成分となる。
+実際、各既約成分は連結群$H$で保存されるので、
+$q_{\mathrm{nr}}$を通るどの成分もこの軌道閉包を含み、局所次元23により一致する。
+連結群$H$の作用により、同じ形式局所記述がその稠密開軌道上の各点で成立する。
+形式積のHilbert--Samuel重複度は横断Artin代数の長さ8である。
+唯一の被約な台は$q_{\mathrm{nr}}$で滑らかなので、その重複度は1である。
+重複度の加法公式\cite[Lemma 43.15.3, Tag 0AZX]{Stacks0AZX}から、
+全スキームのこの成分に沿う一般点での長さも8と分かる。
+これは開軌道上での大域的な積分解を主張するものではない。
+$H$軌道の被約な台は滑らかな23次元多様体だが、
+全スキームの接空間は$23+5=28$次元であり、一般非被約性も直接読み取れる。
+
+$q_{\mathrm{nr}}$の$6\times6$ Pfaffianは大セル多項式として恒等的に零である。
+大セルの点$(1,0,0,1,2,3)$で、座標$0,1,2,3$に対応する
+$4\times4$ Pfaffianは90となる。
+従って$q_{\mathrm{nr}}$およびその$H$軌道のPoisson階数は4であり、
+閉包の一般階数も4である。
+一般$G$軌道の次元22は同じ稠密開$H$軌道上で一定である。
+最後に$H$軌道をスカラー倍で割ると、射影化の22次元稠密開$G$軌道が得られる。
+\end{proof}
+
+全ての入力、階数、二次式の比較、35個の三次単項式のideal所属は
+\path{scripts/verify_nonreduced_component.py}で再計算し、
+\path{certificates/nonreduced_component.json}と照合する。
+再検証はPython標準ライブラリによる厳密な多項式演算と線形代数だけを使う。
+上の形式局所環の論証は、この有限計算とは区別した数学的な証明である。
+
+\subsection{1次元枝の帰属と残る混合問題}
+
+表\ref{tab:mixed-high-components}の1次元枝を
+\[
+ \psi(t)=\pi_{\mathrm m}
+ +t\bigl(U_6-\tfrac12U_7+3U_8-\tfrac32U_9+U_{10}\bigr)
+\]
+と書く。元のcocharacter$\nu(s)=\operatorname{diag}(s^4,s^3,s^2,s,1)$に対して
+\[
+ \nu(s)\psi(t)=s^7\psi(s^{-7}t)
+\]
+となる。従って全ての$t\ne0$は$H$作用で$\psi(2)=q_{\mathrm{nr}}$と同値である。
+閉性により、この1次元枝の全体が$C_{23,\mathrm{nr}}$に含まれる。
+既出の全成分の次元は24以上なので、この23次元成分はそれらと異なる。
+
+これにより、最高二次数の四枝のうち5次元枝は$C_{25,\mathrm{fin}}$、
+1次元枝は$C_{23,\mathrm{nr}}$に入ると分かった。
+二つの3次元枝の帰属と、低次数の自由座標を戻した全94変数問題の尽性は残る。
+本節の一般非被約性は全252方向のJacobi微分と完全な法接空間に基づくものであり、
+前節の13変数閉切片の非被約性から推論したものではない。

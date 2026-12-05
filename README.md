@@ -8,7 +8,7 @@
 
 ## 現在の到達点
 
-**全Poisson構造の完全分類は未完成。27個の相異なる既約成分を明示し、純二表現内の被約なPoissonスキームの既約成分をすべて決定した。未知の全成分の尽性は混合94変数問題だけに絞られた。**
+**全Poisson構造の完全分類は未完成。28個の相異なる既約成分を明示し、純二表現内の被約なPoissonスキームの既約成分をすべて決定した。未知の全成分の尽性は混合94変数問題だけに絞られた。**
 
 純部分は
 \[
@@ -19,6 +19,8 @@
 である。純＋の階数4以上は滑らか、純−の階数4以上は被約である。純＋の特異点集合は階数2の11次元族。D20は既知の混合成分に真に含まれるので、全成分数に加算しない。純部分全体の冪零構造や全特殊軌道の同型分類は未決である。
 
 25次元・一般階数4の二つの成分を追加した。一方は五パラメータ有理族からの C_25,4^nl（一般安定化群の単位成分Ga²）、もう一方は次数6の一パラメータ多項式族からの C_25,fin（一般安定化群有限）である。C_25,finの射影化はPGL5の稠密開軌道を持ち、一般の射影Poisson構造は一つの同型型になる。復元待ちだった純尽性と有理族を正確な計算で再認証し、証明・コード・証明書を現行原稿へ統合した。
+
+さらに23次元・一般階数4の成分 C_23,nr を得た。全Poissonスキームはその一般点で非被約であり、横断局所環はHilbert関数(1,5,2)、長さ8のArtin環である。被約な成分の一般点はG×G_mの一つの軌道をなし、一般G軌道は22次元、その射影化には稠密開G軌道がある。これは13変数への制限だけでなく、全252方向のJacobi変形から得た結論である。
 
 最初に [研究方針](00_research_plan.md) と [AGENTS.md](AGENTS.md) を読む。主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex)。正本はこのリポジトリの main。
 
@@ -36,6 +38,7 @@
 | 有限安定化群と射影開軌道を持つ C_25,fin | 1 | 25 | 4 | 0 | 1 |
 | 単矢印の r 型 | 4 | 25 | 6が3個、4が1個 | 3 | 4 |
 | 二矢印の r 型 | 12 | 24 | 6が7個、4が5個 | 2 | 2 |
+| 一般重複度8の成分 C_23,nr | 1 | 23 | 4 | 2 | 1 |
 
 次元はスカラー倍を同一視しないアフィン Poisson スキームの次元。成分性は全252方向のJacobi線形化、二次障害による局所次元上界、整数・有限体の非零小行列式を用いて証明する。17個の r 型成分の相違は、一般安定化トーラスの中心化群と非零ウェイト支持の D5 軌道で判別する。
 
@@ -68,7 +71,9 @@ Bring成分は、種数4のBring曲線
 
 C_25,fin は混合最高点の二つの次数8方向から得た点pを通る。pの軌道次元24、全Poisson接空間次元25であり、残る一方向を次数6の多項式族へ延長した。軌道と族の微分が25次元の接空間を張るため、pは新しい25次元成分の滑らかな点である。全族の一般階数は4、一般アフィン軌道商は1次元で、射影化はPGL5の稠密開軌道を持つ。具体的な有限安定化群と全境界は未決である。
 
-**27は正確な総数ではなく、証明済みの下界。** 次元別には27次元1個・26次元7個・25次元7個・24次元12個。全成分の尽性に残るのは、混合94変数idealの最小素分解と既知の混合25成分との対応である。純42・38変数idealの全面的なGröbner分解は不要になった。D20の開軌道点での18変数二次障害錐の根基も、6次元3枝と5次元4枝へ完全分解したが、これは高次障害を含む局所Poissonスキームの尽性とは異なる。
+**28は正確な総数ではなく、証明済みの下界。** 次元別には27次元1個・26次元7個・25次元7個・24次元12個・23次元1個。全成分の尽性に残るのは、混合94変数idealの最小素分解と既知の混合26成分との対応である。純42・38変数idealの全面的なGröbner分解は不要になった。D20の開軌道点での18変数二次障害錐の根基も、6次元3枝と5次元4枝へ完全分解したが、これは高次障害を含む局所Poissonスキームの尽性とは異なる。
+
+混合94変数の最高二次数だけを残す13変数閉部分は、48二次式と15三次式で定義される。その被約部分をA⁵∪A³∪A³∪A¹へ完全分解し、A⁵⊂C_25,fin、A¹⊂C_23,nrを決定した。制限スキーム自体の位数3冪零元と、全方向の局所計算によるC_23,nrの横断長さ8は別の結果である。次は残る二つのA³枝で低次数方向を戻し、横断変形と障害を調べる。
 
 固定最大トーラス T の不変部分は、共通の A⁶ に沿って交わる **12個の A⁷ の被約和**であり、Cohen–Macaulay。12という数は全 Poisson スキームの成分数ではない。標準7次元族では階数2・4・6の軌跡と退化因子も明示した。
 
@@ -89,6 +94,8 @@ Heisenberg全固定スキームは、**12個の A³、4個の有理正規五次�
 - [再現手順と検証範囲](REPRODUCIBILITY.md)。
 - [純部分の尽性](scripts/verify_pure_exhaustiveness.py)、[第二の25次元階数4成分](scripts/verify_nonlinear_rank_four.py)、[有限安定化群の25次元成分](scripts/verify_mixed_finite_stabilizer.py)、[二次障害錐の七枝](scripts/verify_quadratic_branches.py)。各計算に同名のJSON証明書がある。
 - [混合部分の研究ノート](notes/mixed_classification.md)：新成分の構成と94変数問題の次の着手方法。
+- [最高二次数の13変数部分](notes/mixed_high_weights.md) と [検証コード](scripts/verify_mixed_high_weights.py)：四線形枝の被約分解、19本の三乗所属恒等式、残る横断変形の入口。
+- [一般非被約な23次元成分の検証](scripts/verify_nonreduced_component.py)：全252方向のJacobi階数、23軌道方向を除く13二次障害、全三次単項式の所属と横断Artin環の長さ8。
 - [全トーラス不変部分の検証](scripts/verify_torus.py)、[基本四族の成分性の検証](scripts/verify_components.py)、[17成分と追加点の検証](scripts/verify_bd_components.py)。
 - [基本四族の証明書](certificates/components.json)、[17成分と追加点の証明書](certificates/bd_components.json)。明示式・入力・小行列の添字・有理核関係を保存。
 - [Heisenberg固定部分と四つの26次元成分](scripts/verify_heisenberg_families.py)、[CG全局変形](scripts/verify_cg_deformations.py)、[CGとHeisenbergの明示同定](scripts/verify_cg_heisenberg.py)。
@@ -120,6 +127,8 @@ python3 scripts/verify_rank_four_twenty_five.py
 python3 scripts/verify_nonlinear_rank_four.py
 python3 scripts/verify_pure_exhaustiveness.py --singular Singular
 python3 scripts/verify_mixed_finite_stabilizer.py
+python3 scripts/verify_mixed_high_weights.py
+python3 scripts/verify_nonreduced_component.py
 python3 scripts/verify_quadratic_branches.py --singular Singular
 latexmk
 ```

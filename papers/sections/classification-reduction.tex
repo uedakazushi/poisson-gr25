@@ -201,7 +201,7 @@ pure sectorでも、そのPoissonスキームの既約成分はそれぞれ$Z_\l
 これを用いると次の形になる。
 
 \begin{corollary}\label{cor:mixed-count}
-$A_{\mathrm m}$を混合94変数の正次数付き多項式環、
+$A_{\mathrm m}=\C[x_1,\ldots,x_{94}]$を混合94変数の正次数付き多項式環、
 $I_{\mathrm m}$を消去後のJacobi idealとする。
 全Poissonスキームの既約成分のうち純なものは$\mathcal C_+,\mathcal C_-$だけであり、
 他の成分は$A_{\mathrm m}/I_{\mathrm m}$の最小素idealと一対一に対応する。
@@ -211,7 +211,7 @@ $I_{\mathrm m}$を消去後のJacobi idealとする。
  =2+\#\operatorname{Min}(A_{\mathrm m}/I_{\mathrm m}).
 \]
 対応する混合成分とスライス成分の次元差は12である。
-本稿の構成は、右辺の最小素idealが少なくとも25個あることを与える。
+本稿の構成は、右辺の最小素idealが少なくとも26個あることを与える。
 \end{corollary}
 
 \begin{proof}
@@ -219,7 +219,8 @@ $I_{\mathrm m}$を消去後のJacobi idealとする。
 積表示\eqref{eq:mixed-product-slice}を用いる。
 この開集合は全ての混合成分と交わり、他の因子は既約で次元12である。
 したがって成分の一対一対応、次元差、個数の式を得る。
-既知27成分のうち純なものは二つなので、最後の下界が従う。
+ここで用いるのは代数的な開集合の積同型であり、完備局所環の分枝数ではない。
+既知28成分のうち純なものは二つなので、最後の下界が従う。
 \end{proof}
 
 付属の\texttt{verify\_borel\_reduction.py}は、スライスに用いる基底、正次数、
