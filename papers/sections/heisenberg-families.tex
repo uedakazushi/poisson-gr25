@@ -1,0 +1,219 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.3
+\section{Heisenberg不変部分と四つの26次元成分}\label{sec:heisenberg}
+
+\subsection{Cauchy分解の反転}
+
+Cauchy分解に関する$G$同変な線形対合$R:W\to W$を、
+$S^2S^\vee\otimes\wedge^2Q$上で$+1$、
+$\wedge^2S^\vee\otimes S^2Q$上で$-1$として定める。
+その固有空間は
+\[
+ W_+=V_{(0,1,0,2)},\qquad W_-=V_{(2,0,1,0)}.
+\]
+チャートの座標を$z_{a\alpha}$（$1\le a\le3$, $1\le\alpha\le2$）と書くと、
+双ベクトル場の係数に対して
+\begin{equation}\label{eq:cauchy-reflection}
+ (R\pi)_{a\alpha,b\beta}=\pi_{a\beta,b\alpha}
+\end{equation}
+である。この写像がすべてのPoisson構造を保存するとは主張しない。
+実際、$\rho(H_1)\wedge\rho(H_2)$はPoissonであるが、その$R$像はPoissonでない。
+以下では個々の族についてJacobi恒等式を証明する。
+
+\subsection{12次元の固定部分}
+
+$\zeta$を1の原始5乗根とし、$G$内の有限群
+\[
+ H_5=\langle [\operatorname{diag}(1,\zeta,\zeta^2,\zeta^3,\zeta^4)],
+ [e_i\mapsto e_{i+1}]\rangle\simeq(\mathbb Z/5\mathbb Z)^2
+\]
+を固定する。線形持上げはHeisenberg群をなす。
+添字を巡回的に扱うため、この節では$i,j\in\mathbb Z/5\mathbb Z$に対して
+$\widetilde E_{ij}=E_{i+1,j+1}$、
+$\widetilde p_{ij}=p_{i+1,j+1}$と書き、後者には反対称性を適用する。
+
+次の12個の大域双ベクトル場を定める：
+\begin{align}
+ c_d&=\sum_i\rho(\widetilde E_{ii})\wedge
+                  \rho(\widetilde E_{i+d,i+d})\quad(d=1,2),\notag\\
+ b_{dr}&=\sum_i\rho(\widetilde E_{i,i+d})\wedge
+                    \rho(\widetilde E_{i+r,i+r-d})
+       \quad(d=1,2,\ r=0,\ldots,4).
+\label{eq:heis-basis}
+\end{align}
+
+\begin{proposition}\label{prop:heis-12}
+式\eqref{eq:heis-basis}は$W^{H_5}$の基底である。
+この12変数上のJacobi idealは、23個の線形独立な二次式で生成される。
+各$W_\pm^{H_5}$は6次元である。
+\end{proposition}
+
+\begin{proof}
+対角生成元に関する不変性は$i-j+k-l\equiv0\pmod5$、
+巡回生成元に関する不変性は定義の和から従う。
+$\wedge^2\mathfrak{gl}_5$の不変部分は、対角部分の二つの巡回和と、
+互いに逆の非零対角ウェイトを持つ根ベクトルの十個の巡回和で張られる。
+$I$を単位行列とすると、$\wedge^2\mathfrak{gl}_5\to W$の核は
+$(I\wedge\g)\oplus\delta\g$である。
+$\mathfrak{sl}_5^{H_5}=0$なので、この両直和因子の$H_5$不変部分は零である。
+有限群の不変部分を取る関手は標数0では完全であるから、
+$(\wedge^2\mathfrak{gl}_5)^{H_5}\to W^{H_5}$は同型である。
+従って上の12個は$W^{H_5}$を尽くす。独立性は指定12次小行列式でも確認でき、
+その剰余は$65521$を法として65321である。
+
+この基底の78個の自己・相互括弧から、チャート単項式ごとに二次式を作る。
+有理数上の正確な行消去で階数23を得る。
+全二次式とその23生成元の相互包含を同じ消去で確認するので、
+零点集合だけでなくidealが一致する。
+符号ごとに$q+Rq$と$q-Rq$を取ると各々6個の独立な元が得られる。
+直和の次元が12なので、これらがそれぞれの固定部分を尽くす。
+入力と二次式の全係数は\texttt{heisenberg\_families.json}に保存する。
+\end{proof}
+
+\subsection{純成分の固定スキームの完全分類}
+
+次の順序の基底を取る：
+\begin{align*}
+ (e^+_0,\ldots,e^+_5)
+  &=(1+R)(c_1,c_2,b_{12},b_{13},b_{14},b_{24}),\\
+ (e^-_0,\ldots,e^-_5)
+  &=(1-R)(c_1,c_2,b_{10},b_{13},b_{14},b_{20}).
+\end{align*}
+ここで添字$b_{dr}$は式\eqref{eq:heis-basis}の$d,r$である。
+六つの同次五次式
+\begin{align}
+ x^+(s,t)&=(3s^5+t^5,\ s^5-3t^5,\ 5s^4t,\ 10s^3t^2,\ 10s^2t^3,\ 5st^4),\notag\\
+ x^-(s,t)&=(-3s^5-t^5,\ -s^5+3t^5,\ 5s^4t,\ 10s^2t^3,\ 10s^3t^2,\ 5st^4),\notag\\
+ \Psi_\pm(s,t)&=\sum_{i=0}^5x_i^\pm(s,t)e_i^\pm
+ \label{eq:heis-pure-param}
+\end{align}
+を定める。
+
+\begin{theorem}\label{thm:heis-pure}
+$(\Pois(X)\cap W_\pm)^{H_5}$は、式\eqref{eq:heis-pure-param}の像である
+有理正規五次曲線のアフィン錐と、スキームとして一致する。
+従って被約・既約であり、座標環は
+$\C[s^5,s^4t,s^3t^2,s^2t^3,st^4,t^5]$である。
+その$G$飽和の閉包は、全$\Pois(X)$の26次元既約成分である。
+一般階数は6、一般の安定化群は有限である。
+\end{theorem}
+
+\begin{proof}
+各符号の6変数に制限したJacobi二次式の空間は10次元である。
+$x^+=M_+(s^5,s^4t,\ldots,t^5)^t$という可逆な線形変換を用いると、
+これらの二次式の線形空間は、
+\[
+ \begin{pmatrix}m_0&m_1&m_2&m_3&m_4\\m_1&m_2&m_3&m_4&m_5\end{pmatrix}
+\]
+の10個の$2\times2$小行列式の線形空間と一致する。
+例えば$m_0=(3x_0+x_1)/10$, $m_5=(x_0-3x_1)/10$、
+$m_1=x_2/5$, $m_2=x_3/10$, $m_3=x_4/10$, $m_4=x_5/5$である。
+負号の場合は$x_0,x_1$を反転し$x_3,x_4$を交換する。
+両方向の線形包含を有理数上で検算する。
+このHankel小行列式idealは有理正規五次曲線の錐の素idealであるから、
+固定スキームについての主張を得る。
+
+$G\times\A^2$からの像の次元は26以下である。
+$(s,t)=(1,2)$で、$G$作用と二つのパラメータの微分に非零の26次小行列式があり、
+全252方向のJacobi微分に非零の226次小行列式がある。
+従って局所次元と接空間次元が26に一致し、成分性が従う。
+軌道微分の24次小行列式と6次Pfaffianも非零である。
+具体的な値は表\ref{tab:heis-cert}に示す。
+\end{proof}
+
+\subsection{線形系成分の反転}
+
+五つのPlücker一次式
+\[
+ f_i(s,t)=s\widetilde p_{i,i+1}+t\widetilde p_{i+2,i+4}\quad(i=0,\ldots,4)
+\]
+を用いて
+\begin{equation}\label{eq:heis-gaussian}
+ \Gamma(s,t)=\Phi\bigl(f_0(s,t)\wedge\cdots\wedge f_4(s,t)\bigr)
+\end{equation}
+とおく。対角生成元は$f_i$に同じcharacter$\zeta^{2i+1}$で作用し、
+巡回生成元は五つの式を巡回置換するので、$\Gamma(s,t)$は$H_5$不変である。
+
+\begin{theorem}\label{thm:reflected-component}
+$G\cdot\Gamma(\A^2)$は$\Crat$に稠密であり、
+\[
+ \mathcal C_{\mathrm{ref}}=R(\Crat)
+\]
+は全Poissonスキームの26次元既約成分である。
+これは$\operatorname{Cone}\Gr(5,10)$に線形同型であり、一般階数は6である。
+$\Crat$と$\mathcal C_{\mathrm{ref}}$の一般安定化群は有限で、
+一般点は$W_+$と$W_-$の両方へ非零に射影される。
+\end{theorem}
+
+\begin{proof}
+$\Gamma(s,t)=\sum_{i=0}^5s^{5-i}t^i\Gamma_i$と展開する。
+自己括弧と反転後の自己括弧の各パラメータ単項式係数は
+\[
+ \sum_{i+j=k}[\Gamma_i,\Gamma_j]=0,\qquad
+ \sum_{i+j=k}[R\Gamma_i,R\Gamma_j]=0\quad(0\le k\le10)
+\]
+であることを整数係数で検証する。前半は線形系構成からも従うが、後半は独立に検証する。
+$(1,2)$で$G$とパラメータの微分の階数が26なので、
+$\overline{G\cdot\Gamma(\A^2)}=\Crat$である。
+$R$は$G$同変な線形同型であるから、反転族の飽和閉包は$R(\Crat)$となり、
+その全点がPoissonである。
+同点における全Jacobi微分の226次小行列式により成分性が従う。
+軌道微分、Cauchy両射影、Pfaffianの非消滅を確認して残りを得る。
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+族&軌道24次&族26次&Jacobi 226次&6次Pfaffian\\
+\midrule
+$\Gamma$&7941&15696&12657&0\\
+$R\Gamma$&7941&15696&45368&$-8365962$\\
+$\Psi_+$&54000&7814&467&$-259286238000$\\
+$\Psi_-$&27000&34714&39019&$764685162000$\\
+\bottomrule
+\end{tabular}
+\caption{パラメータ$(1,2)$における証明書。
+小行列式は$65521$を法とする剰余、Pfaffianは
+$z=(1,2,3,5,7,11)$での整数値。}
+\label{tab:heis-cert}
+\end{table}
+
+四つの成分は相異なる。二つの純成分は互いに異なる固有空間に含まれ、
+残る二つは両射影が非零で、一般階数2と6により区別される。
+さらに一般軌道次元が24であるから、全点の軌道次元が22以下である
+表\ref{tab:bd}の17成分のいずれとも異なる。
+従ってこの段階で21個の相異なる成分が得られた。
+次節では純成分をCremmer--Gervais点の変形として記述する。
+12変数の全$H_5$固定スキームの既約分解と、全$\Pois(X)$の尽性は、
+この固定部分の計算だけではまだ決定していない。
+
+\subsection{残る二つの最大BD点の帰属}
+
+\begin{proposition}\label{prop:maximal-bd-gaussian-membership}
+$\tau_2=(1\mapsto3,2\mapsto4,4\mapsto1)$、
+$\tau_3=(1\mapsto4,3\mapsto1,4\mapsto2)$とし、
+\[
+S_0=T_{12}-3T_{13}+3T_{14}+T_{23}-3T_{24}+T_{34},\qquad
+\pi_2=5R_{\tau_2}+S_0,\quad \pi_3=5R_{\tau_3}-S_0
+\]
+とおく。このとき
+\begin{align*}
+\pi_2&=10\Phi\bigl(p_{12}\wedge(p_{14}-p_{23})\wedge(p_{15}-p_{24})
+\wedge(p_{25}-p_{34})\wedge p_{45}\bigr),\\
+R\pi_3&=-10\Phi\bigl(p_{13}\wedge(p_{14}+p_{23})\wedge(p_{15}+p_{24})
+\wedge(p_{25}+p_{34})\wedge p_{35}\bigr).
+\end{align*}
+従って$\pi_2$は$\Crat$に、$\pi_3$は$R(\Crat)$に属する。
+いずれも全Poissonスキームの滑らかな点であり、そこを通る成分は一意である。
+\end{proposition}
+\begin{proof}
+二つの恒等式は、各五つのPl\"ucker一次式を式の順序でGaussian写像に入れ、
+整数係数のチャート多項式として全係数を比較して確認する。
+両点における全252方向のJacobi微分の階数は$\mathbb Q$上で226であり、
+接空間次元は26である。
+それぞれ26次元の既約成分に属するので、局所次元も26となり滑らかさが従う。
+\end{proof}
+
+残る順向き・逆向きの二点は次節の純成分に属する。
+従って定義域サイズ3の四つのBD点は、四つの26次元成分の滑らかな点としてすべて説明される。

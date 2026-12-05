@@ -1,0 +1,329 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.3
+\section{Cremmer--Gervais点の全局変形と二つの純成分}\label{sec:cg-deformations}
+
+式\eqref{eq:cg}の整数正規化を$\pi_0=\pi_{\mathrm{CG}}$とする。
+この点の26次元接空間のうち、23次元は$G$軌道の方向である。
+本節では残る3方向を、スカラー倍と二つの変形パラメータによって同時に積分する。
+その結果、$\pi_0$を通る成分が26次元であり、
+$\pi_0$自体が全Poissonスキームの滑らかな点であることを示す。
+さらに、転置で得る第二の成分を構成し、両成分を
+第\ref{sec:heisenberg}節の純Heisenberg不変族の$G$飽和と同定する。
+
+\subsection{二つの変形方向と多項式による延長}
+
+以下の外積表示はすべて$\rho_2$による$W$への像を意味し、
+$H_i=E_{ii}-E_{55}$とする。七つの二重ベクトル場を
+\begin{align}
+A_-={}&E_{12}\wedge E_{15}+E_{13}\wedge E_{25}
+ +E_{14}\wedge E_{35}+E_{24}\wedge E_{25}
+ -E_{15}\wedge E_{23}-E_{15}\wedge E_{34},\notag\\
+A_+={}&E_{31}\wedge E_{52}-E_{32}\wedge E_{51}
+ +E_{41}\wedge E_{42}+E_{41}\wedge E_{53}
+ -E_{43}\wedge E_{51}+E_{51}\wedge E_{54},\notag\\
+U_0={}&E_{12}\wedge E_{21}+3E_{12}\wedge E_{43}
+ -2E_{13}\wedge E_{31}-3E_{13}\wedge E_{42}+E_{14}\wedge E_{41}\notag\\
+&+E_{21}\wedge E_{23}+E_{21}\wedge E_{34}-2E_{23}\wedge E_{32}
+ -E_{24}\wedge E_{31}-2E_{24}\wedge E_{42}\notag\\
+&+E_{32}\wedge E_{34}+E_{34}\wedge E_{43}
+ +H_1\wedge H_3-H_1\wedge H_4+H_2\wedge H_4,\notag\\
+V_0={}&E_{12}\wedge E_{54}-E_{14}\wedge E_{52}
+ +E_{23}\wedge E_{54}-E_{24}\wedge E_{53},\notag\\
+D_-={}&E_{13}\wedge E_{14},\notag\\
+E_+={}&E_{31}\wedge E_{52}-E_{32}\wedge E_{51}
+ +E_{41}\wedge E_{53}-E_{43}\wedge E_{51}
+ +3E_{52}\wedge E_{53},\notag\\
+F_+={}&E_{41}\wedge E_{42}
+\label{eq:cg-auxiliary}
+\end{align}
+で定める。添字$0,-,+$は、後述する1次元トーラスに関する
+ウェイト$0,-5,5$を区別するためのものである。
+$q=1+uv$とおき、
+\begin{align}
+\Pi_-(u,v)={}&q^2\pi_0+30uqA_-+10vA_+
+ +10q(q-1)U_0+30(q-1)V_0\notag\\
+&+90u(q-1)D_-+10v(q-1)E_++10v(q^2-1)F_+
+\label{eq:cg-polynomial}
+\end{align}
+と定める。これは全次数5の整数係数多項式族であり、$q=0$でも定義される。
+
+\begin{proposition}\label{prop:cg-polynomial}
+任意の$(u,v)\in\A^2$に対して$\Pi_-(u,v)$は大域Poisson構造である。
+また
+\[
+\Pi_-(0,0)=\pi_0,\qquad
+\partial_u\Pi_-(0,0)=30A_-,\qquad
+\partial_v\Pi_-(0,0)=10A_+
+\]
+であり、$[\pi_0,A_-]=[\pi_0,A_+]=[A_-,A_-]=[A_+,A_+]=0$となる。
+混合括弧$[A_-,A_+]$は零ではないが、
+\begin{equation}\label{eq:cg-second-order}
+[\pi_0,U_0+3V_0]=-30[A_-,A_+]
+\end{equation}
+を満たす。
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:vf}により各項をbig cell上の整数係数多項式として表示し、
+式\eqref{eq:jacobi}に代入する。
+$\Pi_-$に現れるパラメータ単項式は
+\[
+1,\quad u,\quad v,\quad uv,\quad u^2v,\quad uv^2,\quad u^2v^2,
+\quad u^2v^3
+\]
+であり、Jacobi式には22種類のパラメータ単項式が現れる。
+各係数は6個のチャート変数の整数係数多項式として恒等的に零となる。
+この全係数検証、四つの消滅括弧、混合括弧の非消滅、および
+式\eqref{eq:cg-second-order}を
+\texttt{scripts/verify\_cg\_deformations.py}で再現できる。
+大域切断のbig cellへの制限は単射であるため、これらは大域的な恒等式である。
+基点と一階微分は式\eqref{eq:cg-polynomial}から直ちに従う。
+\end{proof}
+
+式\eqref{eq:cg-second-order}は二次の混合障害を明示的に消している。
+命題はさらに高次の補正を有限個の項で与えており、
+二つの非自明な方向を同時に延長している。
+
+\subsection{成分性と基点の滑らかさ}
+
+\begin{theorem}\label{thm:cg-component}
+\[
+\mathcal C_-=
+\overline{\{g\cdot(\lambda\Pi_-(u,v))\mid
+g\in G,\ (\lambda,u,v)\in\A^3\}}
+\]
+は$\Pois(X)$の26次元既約成分である。
+$\pi_0$は$\Pois(X)$の滑らかな点であり、$\mathcal C_-$は
+$\pi_0$を通る唯一の既約成分である。
+この成分の一般の点のPoisson階数は6、$G$軌道次元は24である。
+\end{theorem}
+
+\begin{proof}
+\[
+h(t)=\operatorname{diag}(t^{-2},t^{-1},1,t,t^2)\pmod{\C^*}
+\quad(t\in\C^*)
+\]
+とおく。$\pi_0,U_0,V_0$のウェイトは0、
+$A_-,D_-$のウェイトは$-5$、$A_+,E_+,F_+$のウェイトは5である。
+従って
+\begin{equation}\label{eq:cg-torus-action}
+h(t)\cdot\Pi_-(u,v)=\Pi_-(t^{-5}u,t^5v).
+\end{equation}
+写像
+\[
+f_-:G\times\A^3\longrightarrow\Pois(X),\qquad
+(g,\lambda,u,v)\longmapsto g\cdot\bigl(\lambda\Pi_-(u,v)\bigr)
+\]
+の各ファイバーは、
+$(g,\lambda,u,v)\mapsto(gh(t)^{-1},\lambda,t^{-5}u,t^5v)$
+による自由な1次元軌道を含む。
+よって$\dim\mathcal C_-\leq24+3-1=26$である。
+
+点$(1,1,0,0)$での微分は、24個のLie微分方向と
+$\pi_0,30A_-,10A_+$で与えられる。
+この行列の26次小行列式は、素数$65521$を法として$10337$である。
+従って微分の階数は26以上であり、像の閉包の次元も26以上となる。
+これで$\dim\mathcal C_-=26$を得た。
+
+一方、$\pi_0$でのJacobi微分の226次小行列式の剰余は$52131$である。
+$\dim W=252$より
+\[
+\dim T_{\pi_0}\Pois(X)\leq252-226=26.
+\]
+$\pi_0$を通る26次元閉既約部分多様体$\mathcal C_-$があるので、
+局所次元と接空間次元はともに26である。
+従って局所環は正則であり、$\pi_0$は滑らかである。
+この点を通る成分は一つだけで、それは$\mathcal C_-$に一致する。
+
+$\pi_0$の階数6の証明は命題\ref{prop:outside}にあり、階数6は開条件である。
+また$\Pi_-(1,0)=\pi_0+30A_-$での軌道微分の24次小行列式の剰余は
+$30627$である。$\dim G=24$だから、一般の軌道次元は24である。
+指定した小行列式の行・列と剰余は
+\texttt{certificates/cg\_deformations.json}に保存されている。
+\end{proof}
+
+\begin{corollary}[局所変形のパラメータ表示]\label{cor:cg-local}
+$\pi_0$のあるZariski開近傍内の任意のPoisson構造は、
+$G$の作用の後で$\lambda\Pi_-(u,v)$と書ける。
+基点でのPoissonコホモロジーは
+\[
+\dim HP^1(X,\pi_0)=1,\qquad
+\dim HP^2(X,\pi_0)=3
+\]
+であり、$HP^2$の$h(t)$ウェイトは$-5,0,5$である。
+その3方向は$A_-,\pi_0,A_+$で表される。
+一方、$\mathcal C_-$の一般の点では
+$HP^1=0$、$\dim HP^2=2$である。
+\end{corollary}
+
+\begin{proof}
+$f_-$の始域は滑らかであり、標的も$\pi_0$で滑らかである。
+前定理の微分は全射なので、$f_-$は$(1,1,0,0)$で滑らかな射である。
+従ってその像は$\pi_0$の開近傍を含む。
+これは形式的な変形についても、スカラーと二つのパラメータを持つ族が
+$G$作用を許してすべての局所変形を与えることを意味する。
+
+Borel--Weil--Bottによる高次コホモロジーの消滅により、
+ここでの$HP^1$は安定化Lie環、$HP^2$はJacobi微分の核を軌道方向で割った空間である。
+基点でのウェイト別の次元は次表の通りである。
+有理数上でJacobi微分の核を計算し、各関係の像の消滅と独立性を
+上記プログラムで厳密に検証している。
+\begin{center}
+\begin{tabular}{c*{11}{r}}
+\toprule
+ウェイト&$-5$&$-4$&$-3$&$-2$&$-1$&$0$&$1$&$2$&$3$&$4$&$5$\\
+\midrule
+Jacobi核&1&1&2&3&4&4&4&3&2&1&1\\
+軌道方向&0&1&2&3&4&3&4&3&2&1&0\\
+$HP^2$&1&0&0&0&0&1&0&0&0&0&1\\
+\bottomrule
+\end{tabular}
+\end{center}
+従って基点のコホモロジーについての主張を得る。
+一般の点では成分は滑らかで接空間次元が26、軌道次元が24なので結論が従う。
+\end{proof}
+
+この局所表示はパラメータの存在を主張するものである。
+境界点を含めたパラメータ間のすべての同型関係は、別途決定する必要がある。
+
+\subsection{転置と二つの既約表現への包含}
+
+行列転置が$\wedge^2\g$に誘導する線形写像を$\theta$とする。
+Lie括弧の反転とトレース形式の不変性から
+$\theta\delta=-\delta\,{}^t$であるので、
+命題\ref{prop:action}により$\theta$は$W$の線形自己同型に降りる。
+その同変性は
+\begin{equation}\label{eq:transpose-twisted}
+\theta(g\cdot w)=g^{-T}\cdot\theta(w)
+\qquad(g\in G,\ w\in W)
+\end{equation}
+である。
+
+式\eqref{eq:cg-auxiliary}と\eqref{eq:cg}の行列単位をすべて転置し、
+全体に負号を掛けることによって
+\[
+\Pi_+(u,v)=-\theta\Pi_-(u,v),\qquad
+\pi_+=\Pi_+(0,0)=-\theta\pi_0
+\]
+を定める。$\pi_+$は根の対応$2\mapsto1,3\mapsto2,4\mapsto3$の
+整数正規化点に一致する。
+
+\begin{theorem}\label{thm:cg-pair}
+$\Pi_+(u,v)$も全パラメータでPoisson構造を与え、
+\[
+\mathcal C_+=\overline{G\cdot\{\lambda\Pi_+(u,v)\}}
+\]
+は26次元既約成分である。$\pi_+$は全Poissonスキームの滑らかな点であり、
+定理\ref{thm:cg-component}と系\ref{cor:cg-local}の局所表示・コホモロジーの主張が
+$+$側にも成立する。
+さらに
+\begin{equation}\label{eq:cg-purity}
+\mathcal C_-\subset V_{(2,0,1,0)},\qquad
+\mathcal C_+\subset V_{(0,1,0,2)}.
+\end{equation}
+従って二成分は相異なり、その集合としての交わりは原点だけである。
+負の転置$-\theta$は両成分の線形同型を与える。
+\end{theorem}
+
+\begin{proof}
+転置した族についても、Jacobi式の22個のパラメータ係数がすべて零となることを
+整数係数で検証する。$\pi_+$でのJacobi微分、軌道微分、
+軌道と3パラメータを合わせた微分の小行列式は、
+$65521$を法としてそれぞれ
+\[
+\begin{array}{c|ccc}
+ &\text{Jacobi微分}&\text{軌道微分}&\text{全族の微分}\\\hline
+\text{次数}&226&23&26\\
+\text{剰余}&41484&33887&55184
+\end{array}
+\]
+である。また$\Pi_+(1,0)$の軌道微分の24次小行列式の剰余は$3448$である。
+同じ次元比較によって成分性、滑らかさ、局所表示を得る。
+この証明は、$\theta$が任意のPoisson構造をPoisson構造へ移すことを前提としない。
+
+Cauchy分解の二つの直和因子を区別する対合$R$は、
+チャートの行添字$a,b\in\{1,2,3\}$と列添字$\alpha,\beta\in\{1,2\}$を用いて
+\begin{equation}\label{eq:cg-cauchy-involution}
+(RP)_{a\alpha,b\beta}=P_{a\beta,b\alpha}
+\end{equation}
+と書ける。その$-1$固有空間は$V_{(2,0,1,0)}$、
+$+1$固有空間は$V_{(0,1,0,2)}$である。
+式\eqref{eq:cg-auxiliary}の七つのベクトルと$\pi_0$はすべて$R=-1$を満たし、
+負の転置で得た八つのベクトルはすべて$R=+1$を満たす。
+これはチャート係数の線形恒等式として直接確認できる。
+$R$は$G$同変なので式\eqref{eq:cg-purity}を得る。
+式\eqref{eq:wdecomp}の二つの直和因子は原点でのみ交わるため、
+非零点を含む両成分は相異なり、交わりは原点である。
+最後に式\eqref{eq:transpose-twisted}が両飽和閉包の対応を与える。
+\end{proof}
+
+\subsection{純Heisenberg不変族との明示的な同定}
+
+式\eqref{eq:heis-pure-param}の五次斉次族を$\Psi_\pm(s,t)$と書く。
+その基底は、12個のHeisenberg不変基底$q_i$の順序を固定し、
+$q_i\pm Rq_i$から先頭の独立な6個を選んだものである。
+以下の式では、その基底と正規化を用いる。
+
+\begin{theorem}\label{thm:cg-heisenberg}
+$z\ne0$かつ$q(z)=1+z^5/3\ne0$とし、
+\begin{equation}\label{eq:cg-heisenberg-diagonal}
+g(z)=\operatorname{diag}\left(1,z,z,1,\frac{q(z)}{z^2}\right)\pmod{\C^*}
+\end{equation}
+とおく。このとき
+\begin{align}
+g(z)\cdot\Pi_-\left(\frac{q(z)}3,\frac{z^5}{q(z)}\right)
+ &=q(z)\Psi_-(1,z),\label{eq:cg-heisenberg-minus}\\
+g(z)^{-T}\cdot\Pi_+\left(\frac{q(z)}3,\frac{z^5}{q(z)}\right)
+ &=q(z)\Psi_+(1,z)\label{eq:cg-heisenberg-plus}
+\end{align}
+が成り立つ。従って
+\begin{equation}\label{eq:cg-heisenberg-component}
+\mathcal C_\pm=
+\overline{G\cdot\{\Psi_\pm(s,t)\mid(s,t)\in\A^2\}}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+まず式\eqref{eq:cg-heisenberg-minus}を全チャート係数で検証する。
+座標$z_{a\alpha}$の対角ウェイトは$\epsilon_{a+2}-\epsilon_\alpha$である。
+従ってチャート単項式$z^m\partial_i\wedge\partial_j$の
+押し出し作用に関するウェイトを$w=(w_1,\ldots,w_5)$とすると、
+$g(z)$の作用は係数を
+\[
+z^{w_2+w_3-2w_5}q(z)^{w_5}
+\]
+倍する。式\eqref{eq:cg-polynomial}に
+$(u,v)=(q(z)/3,z^5/q(z))$を代入し、
+両辺に$q(z)$を一度掛ければ、比較すべき全係数は$\mathbb Q[z]$に属する。
+その次数は高々15であり、435個の係数位置で差がすべて零となる。
+これは\texttt{scripts/verify\_cg\_heisenberg.py}により、
+二項展開と有理数の四則演算だけで再現できる。
+
+同じ基底の行列単位による表示を転置すると、各$s^{5-k}t^k$係数について
+\begin{equation}\label{eq:heisenberg-transpose}
+-\theta\Psi_-(s,t)=\Psi_+(s,t)
+\end{equation}
+が成立する。Heisenberg群の生成元を、5乗根による対角行列と巡回置換行列に取ると、
+$g\mapsto g^{-T}$は前者をその逆元、後者をそれ自身に移すので、
+この式は不変部分空間の対応とも整合する。
+式\eqref{eq:transpose-twisted}から式\eqref{eq:cg-heisenberg-plus}を得る。
+プログラムは$+$側も独立に510個の係数位置で検証する。
+
+式\eqref{eq:cg-heisenberg-minus}より、$\Psi_-$の錐の稠密開部分は
+$\mathcal C_-$に含まれる。斉次次数が5で基礎体が$\C$であるため、
+任意のスカラー倍は$(s,t)$の共通倍で表せる。
+閉包を取れば、右辺の$G$飽和閉包が$\mathcal C_-$に含まれる。
+
+逆に、$uv(1+uv)\ne0$を満たす一般の$(u,v)$を取る。
+$z^5=3uv$となる$z$を選び、$q=1+uv$とする。
+さらに$t^5=3u/q$を選べば、式\eqref{eq:cg-torus-action}により
+\[
+h(t)\cdot\Pi_-(u,v)=\Pi_-\left(\frac q3,\frac{z^5}{q}\right).
+\]
+よって一般のCG族は、スカラー倍を許してHeisenberg族と$T$共役である。
+閉包を取って逆包含を得る。$+$側は負の転置から従う。
+\end{proof}
+
+この同定により、CG点での局所変形と純Heisenberg不変部分の分類は、
+同じ二つの26次元成分を記述する。
+全Poissonスキームの尽性や、境界点の完全な軌道分類はこの同定の主張に含まれない。

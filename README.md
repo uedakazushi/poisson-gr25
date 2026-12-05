@@ -8,7 +8,7 @@
 
 ## 現在の到達点
 
-**Gr(2,5) 上の全 Poisson 構造の完全分類は未完成。固定最大トーラス不変部分をスキームとして完全分類し、全 Poisson スキームの18個の相異なる既約成分を明示した。さらに、それらの外の点を構成し、成分総数が少なくとも19であることを証明した。**
+**全 Poisson 構造の完全分類は未完成。現在は21個の相異なる既約成分を明示し、全成分の尽性を94・42・38変数の三つの有限問題へ帰着した。** 固定最大トーラス不変部分と、二つの純126次元表現内のHeisenberg固定部分はスキームとして完全分類した。
 
 最初に [研究方針](00_research_plan.md) と [AGENTS.md](AGENTS.md) を読む。主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex)。正本はこのリポジトリの main。
 
@@ -16,12 +16,16 @@
 | --- | ---: | ---: | --- | ---: | ---: |
 | 標準構造＋Cartan twist の G 飽和閉包 | 1 | 27 | 6 | 4 | 7 |
 | 5次元 Plücker 線形系からの階数2成分 | 1 | 26 | 2 | 0 | 2 |
+| 線形系成分のCauchy反転 | 1 | 26 | 6 | 0 | 2 |
+| 二つの純126次元表現内のCG・楕円型成分 | 2 | 26 | 6 | 0 | 2 |
 | 単矢印の r 型 | 4 | 25 | 6が3個、4が1個 | 3 | 4 |
 | 二矢印の r 型 | 12 | 24 | 6が7個、4が5個 | 2 | 2 |
 
 次元はスカラー倍を同一視しないアフィン Poisson スキームの次元。成分性は全252方向の Jacobi 線形化と整数・有限体の非零小行列式を用いて証明する。17個の r 型成分の相違は、一般安定化トーラスの中心化群と非零ウェイト支持の D5 軌道で判別する。
 
-Cremmer–Gervais 型の明示点は、一般階数6、軌道次元23、Poisson 接空間次元26を持ち、上表の18成分のいずれにも属さない。従って**追加成分が存在し、その少なくとも一つの次元は24〜26**。正確な次元・幾何学的な同定・これ以外の成分の有無は未解決である。
+四つの26次元成分は、線形系の錐とその反転、および二つの純Heisenberg不変五次曲線のG飽和として構成する。純二成分は順向き・逆向きのCremmer–Gervais点を通り、全次数5の多項式族がその全局変形を与える。各CG点は全Poissonスキームの滑らかな点で、そのZariski開近傍はG作用と三パラメータ族で覆われる。純二成分は、次数5の直線束からの楕円FO族とその転置族にも一致する。
+
+**21は正確な総数ではなく、証明済みの下界。** 全成分の尽性は、混合部分の94変数idealと、純部分の42・38変数idealの最小素分解・包含判定へ帰着する。純二つの消去後idealは実際に生成済み（906式・1085式、最大次数6）。混合部分の完全展開と三つの最小素分解は未実行である。特殊軌道の同型と非被約構造も別に残る。
 
 固定最大トーラス T の不変部分は、共通の A⁶ に沿って交わる **12個の A⁷ の被約和**であり、Cohen–Macaulay。12という数は全 Poisson スキームの成分数ではない。標準7次元族では階数2・4・6の軌跡と退化因子も明示した。
 
@@ -36,6 +40,8 @@ Cremmer–Gervais 型の明示点は、一般階数6、軌道次元23、Poisson 
 - [再現手順と検証範囲](REPRODUCIBILITY.md)。
 - [全トーラス不変部分の検証](scripts/verify_torus.py)、[基本四族の成分性の検証](scripts/verify_components.py)、[17成分と追加点の検証](scripts/verify_bd_components.py)。
 - [基本四族の証明書](certificates/components.json)、[17成分と追加点の証明書](certificates/bd_components.json)。明示式・入力・小行列の添字・有理核関係を保存。
+- [Heisenberg固定部分と四つの26次元成分](scripts/verify_heisenberg_families.py)、[CG全局変形](scripts/verify_cg_deformations.py)、[CGとHeisenbergの明示同定](scripts/verify_cg_heisenberg.py)。
+- [楕円族とČech式](scripts/verify_elliptic_component.py)、[三つの局所問題](scripts/verify_borel_reduction.py)、[楕円幾何ノート](notes/elliptic_geometry.md)。各検証に対応するJSONを `certificates/` に置く。
 
 標準＋Cartan族、Euler contraction・制限写像、楕円曲線からのFO構成は既知の入力。具体的な網羅性・成分性は本稿に証明を置くが、先行性の包括的な最終確認は未了。形式証明・外部査読は未実施。
 
@@ -46,6 +52,11 @@ python3 -m pip install -r requirements.txt
 python3 scripts/verify_torus.py
 python3 scripts/verify_components.py
 python3 scripts/verify_bd_components.py
+python3 scripts/verify_heisenberg_families.py
+python3 scripts/verify_cg_deformations.py
+python3 scripts/verify_cg_heisenberg.py
+python3 scripts/verify_elliptic_component.py
+python3 scripts/verify_borel_reduction.py
 latexmk
 ```
 

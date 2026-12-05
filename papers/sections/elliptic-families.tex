@@ -1,0 +1,393 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.3
+\section{二つの純表現に属する楕円型成分}\label{sec:elliptic}
+
+本節では、三次元線形族の$G$飽和から二つの26次元既約成分を構成する。
+一方の族は次数5の直線束のFeigin--Odesskii構成から導かれるが、
+Poisson性と成分性の証明は、以下に示す有限個の行列単位の式だけから再現できる。
+さらにtheta groupの作用と第\ref{sec:heisenberg}節の固定部分の分類を用い、
+この二成分を純Heisenberg族および二つのCremmer--Gervais型成分と同定する。
+同定には全パラメータでのČech式とtheta groupによる不変性を使い、
+同じ次元や純表現に属することだけから結論しない。
+
+\subsection{明示的な三次元線形族}
+
+この小節に限り、式を簡潔に書くため0始まりの行列単位
+$F_{ij}=E_{i+1,j+1}$を使い、
+\[
+[ij\mid kl]=F_{ij}\wedge F_{kl}\in\wedge^2\mathfrak{gl}_5
+\qquad(0\le i,j,k,l\le4)
+\]
+と略記する。対角成分も$F_{ii}$そのものを表す。
+中心は$X$上に自明に作用するので、以下の式は$\wedge^2\g$の元として
+射影してから作用させても同じである。
+三つの元$R_0,R_a,R_b$を次の式で定義する。
+\begin{subequations}\label{eq:elliptic-lifts}
+\begin{align}
+4R_0={}&-2[02\mid10]-2[03\mid20]-2[04\mid30]-4[01\mid21]\notag\\
+ &-4[02\mid31]-4[03\mid41]-4[01\mid32]-4[02\mid42]\notag\\
+ &-4[01\mid43]-2[00\mid12]-2[13\mid21]-2[14\mid31]\notag\\
+ &-2[13\mid32]-2[14\mid42]-4[13\mid43]-2[00\mid23]\notag\\
+ &-2[11\mid23]-2[24\mid32]-2[24\mid43]-2[00\mid34]\notag\\
+ &-2[11\mid34]-2[12\mid33]-2[22\mid34]-2[12\mid44]
+       -2[23\mid44],\label{eq:elliptic-r0}\\
+4R_a={}&-[01\mid40]+2[11\mid20]+2[11\mid41]+2[10\mid21]\notag\\
+ &-2[23\mid30]-2[24\mid40]-4[21\mid31]-[21\mid42]\notag\\
+ &-2[20\mid33]+3[33\mid41]+3[31\mid43]-[00\mid41]\notag\\
+ &-2[20\mid44]-[22\mid41],\label{eq:elliptic-ra}\\
+4R_b={}&2[00\mid40]+4[10\mid20]+3[11\mid40]+3[10\mid41]\notag\\
+ &-4[21\mid30]-4[20\mid31]-[20\mid42]+3[33\mid40]\notag\\
+ &+4[31\mid41]+3[30\mid43]-[22\mid40].\label{eq:elliptic-rb}
+\end{align}
+\end{subequations}
+$\Pi_i=\rho(R_i)$とし、$R_i$中の各$F_{jk}$を$F_{kj}$に置き換えたものを
+$R_i^\top$、その像を$\Pi_i^\top$と書く。
+\begin{equation}\label{eq:elliptic-family}
+\pi(\lambda,a,b)=\lambda\Pi_0+a\Pi_a+b\Pi_b,
+\qquad
+\pi^\top(\lambda,a,b)=\lambda\Pi_0^\top+a\Pi_a^\top+b\Pi_b^\top.
+\end{equation}
+
+\begin{lemma}\label{lem:elliptic-poisson}
+式\eqref{eq:elliptic-family}の両方は、すべての
+$(\lambda,a,b)\in\A^3$に対して大域Poisson構造を与える。
+\end{lemma}
+
+\begin{proof}
+大域性は行列単位の無限小作用の外積という表示から従う。
+式\eqref{eq:vf}で二重ベクトル場をチャート上の多項式として書き、
+式\eqref{eq:jacobi}を用いると、それぞれの三つ組について
+\[
+[\Pi_i,\Pi_j]=0\quad(i,j\in\{0,a,b\},\ i\le j)
+\]
+という六つの恒等式が得られる。転置した三つ組についても同じ六つの
+恒等式を別途計算する。すべての係数の消滅を整数演算で確認するコードは
+\texttt{scripts/verify\_elliptic\_component.py}である。
+元の三つ組のチャート上の非零単項式の総数は順に60、7、9であり、
+全体の計算は式\eqref{eq:elliptic-lifts}から有限回の多項式演算で再現できる。
+双線型性から任意の線形結合についてJacobi恒等式が成り立つ。
+\end{proof}
+
+\begin{theorem}\label{thm:elliptic-components}
+\[
+\mathcal E_+=\overline{G\cdot\langle\Pi_0,\Pi_a,\Pi_b\rangle},
+\qquad
+\mathcal E_-=\overline{G\cdot\langle\Pi_0^\top,\Pi_a^\top,\Pi_b^\top\rangle}
+\]
+は$\Pois(X)$の相異なる26次元既約成分である。
+各成分の一般点は$\Pois(X)$の滑らかな点であり、
+Poisson構造の一般階数は6、安定化Lie環は零である。
+\end{theorem}
+
+\begin{proof}[成分性と階数の証明]
+$\pi_* =\pi(1,-1,1)$、$\pi_*^\top=\pi^\top(1,-1,1)$を取る。
+Jacobi写像の微分の全252方向を考え、orbit方向と族の三方向を併せて計算する。
+表\ref{tab:elliptic-minors}は、素数$p=65521$を法とする非零小行列式である。
+行と列の添字を含む全証明書は
+\texttt{certificates/elliptic\_component.json}に保存されている。
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+ &orbit（24次）&族（26次）&Jacobi（226次）\\
+\midrule
+$\pi_*$&52721&4563&41616\\
+$\pi_*^\top$&59121&41521&54889\\
+\bottomrule
+\end{tabular}
+\caption{楕円型二成分の非零小行列式。値は法65521。}
+\label{tab:elliptic-minors}
+\end{table}
+族微分に使う27本のベクトルは24本のorbit方向と三つの族方向である。
+これらすべてがJacobi微分の核に入ることは整数係数で確認した。
+従って、選んだ各点でJacobi微分の核は26次元以上である一方、
+226次小行列式から26次元以下であり、ちょうど26次元となる。
+
+$G\times\A^3$は既約であるから、その像の閉包は既約である。
+族微分の26次小行列式は閉包の次元を26以上に抑え、
+Poissonスキームの接空間次元26は26以下に抑える。
+したがって閉包は26次元の既約成分であり、各選択点では
+局所環の次元と埋込み次元がともに26となる。
+局所環は正則であるから、その点はスキームの滑らかな点である。
+
+チャートの行順座標$(x_0,\ldots,x_5)=(1,2,3,5,7,11)$で、
+両構造の反対称行列のPfaffianはそれぞれ$-63$と$126872$である。
+従って両成分の一般階数は6。
+また$G$の次元は24であり、orbit微分の階数24から
+選んだ各点のLie安定化環は零である。
+同じことは開性によって一般点でも成り立つ。
+相異性は次の補題から従う。
+\end{proof}
+
+\subsection{二つの射影空間への写像と純性}
+
+\begin{lemma}\label{lem:elliptic-purity}
+$\wedge^2\g$から$\PP(V)$および$\PP(V^*)$への無限小作用は、
+$W$からの$G$同変写像$\psi_+,\psi_-$を誘導し、
+\begin{equation}\label{eq:elliptic-projection}
+(\psi_+,\psi_-):W\xrightarrow{\ \sim\ }
+H^0(\PP(V),\wedge^2T)\oplus H^0(\PP(V^*),\wedge^2T)
+\end{equation}
+は同型である。それぞれの標的は126次元であり、
+\[
+\mathcal E_+\subset\ker\psi_-,\qquad
+\mathcal E_-\subset\ker\psi_+.
+\]
+特に$\mathcal E_+$と$\mathcal E_-$は相異なる。
+\end{lemma}
+
+\begin{proof}
+命題\ref{prop:action}による$\wedge^2\g\to W$の核は24次元である。
+この核の有理数体上の全基底を疎行列消去で求め、
+二つの射影空間への作用がすべての基底元を零に送ることを厳密に確認する。
+従って二つの写像は$W$を経由する。
+ここで$\PP(V)$のチャート$[1:z_0:z_1:z_2:z_3]$を用いれば、
+射影空間への無限小作用も式\eqref{eq:vf}と同様の二次以下の多項式であり、
+有限計算の入力は行列単位のみである。
+
+射影Euler列の外冪から、$H^1(\PP^4,T)=0$を用いて
+\[
+h^0(\PP^4,\wedge^2T)=
+\dim(\wedge^2V)h^0(\OO_{\PP^4}(2))-h^0(T)=10\cdot15-24=126
+\]
+を得る。二つの写像を併せたものは、法65521で値55168となる
+252次小行列式を持つので、同型\eqref{eq:elliptic-projection}となる。
+
+式\eqref{eq:elliptic-lifts}を通常の射影空間に作用させた像は三つとも非零で、
+双対射影空間に作用させた像は三つとも恒等的に零である。
+転置するとこの二つの結論が入れ替わる。
+これらも前記コードの\texttt{projective\_maps\_certificate}で、
+有理数係数多項式の全係数を検証する。
+$\psi_\pm$は$G$同変なので包含は$G$飽和とその閉包に拡張する。
+二つの核の交わりは零であるから、26次元の両成分は相異なる。
+\end{proof}
+
+\begin{remark}
+式\eqref{eq:wdecomp}のうち$\ker\psi_+$は$V_{(2,0,1,0)}$、
+$\ker\psi_-$は$V_{(0,1,0,2)}$である。
+行列単位の転置は、接束のCauchy分解で一方の因子の符号を反転する
+線型写像とは異なる操作である。
+転置がすべての$\Pois(X)$を保存するという主張は用いていない。
+\end{remark}
+
+\subsection{拡張束とFeigin--Odesskii構造の階数}
+
+$C$を滑らかな楕円曲線、$\xi$を正次数のendosimpleな束とし、
+$\End(\xi)=\C$、$H^0(C,\xi^*)=0$と仮定する。
+$n=\deg\xi=h^1(C,\xi^*)$、$\dim U=d$とおく。
+Hua--Polishchuk \cite[Section 2.2]{HP25}の構成は、
+$U^*\to\Ext^1(\xi,\OO_C)$が単射である拡張
+\begin{equation}\label{eq:fo-extension}
+0\longrightarrow A=U\otimes\OO_C\xrightarrow{i}E
+\xrightarrow{p}\xi\longrightarrow0
+\end{equation}
+の空間$\Gr(d,\Ext^1(\xi,\OO_C))$にPoisson構造を与える。
+
+\begin{proposition}\label{prop:fo-rank}
+式\eqref{eq:fo-extension}の点$e$におけるFO構造の階数は
+\begin{equation}\label{eq:fo-rank}
+\rank\Pi_e=d(n-d)+1-h^0(C,\underline{\End}E)
+\end{equation}
+である。
+\end{proposition}
+
+\begin{proof}
+$\mathcal B=\underline{\End}(E,A)$を$A$を保存する自己準同型の束とする。
+\cite[Lemma 2.2.1の証明、式(2.3), (2.5)]{HP25}で用いられる列は
+\begin{align}
+0&\longrightarrow U\otimes\xi^*\longrightarrow\mathcal B
+\longrightarrow\underline{\End}\xi\oplus\End(U)\otimes\OO_C
+\longrightarrow0,\label{eq:fo-preserving}\\
+0&\longrightarrow\mathcal B\longrightarrow\underline{\End}E
+\longrightarrow U^*\otimes\xi\longrightarrow0.\label{eq:fo-quotient}
+\end{align}
+式\eqref{eq:fo-preserving}の接続写像は
+$(c,a)\in\C\oplus\End(U)$を、全体の符号を除き$(a-c)e$に送る。
+$e:U^*\to\Ext^1(\xi,\OO_C)$の単射性により、核は対角スカラーのみである。
+また$H^0(U\otimes\xi^*)=0$なので$h^0(\mathcal B)=1$。
+$\deg\mathcal B=-dn$であるから、Riemann--RochとSerre双対性により
+\[
+h^0(\mathcal B^*)=dn+1.
+\]
+
+式\eqref{eq:fo-quotient}をtrace pairingによって双対化すると
+\[
+0\longrightarrow U\otimes\xi^*\longrightarrow\underline{\End}E
+\longrightarrow\mathcal B^*\longrightarrow0
+\]
+となる。その接続写像
+\[
+\delta:H^0(\mathcal B^*)\longrightarrow\Ext^1(\xi,A)
+\]
+の階数は、左端の大域切断が零であることから
+$dn+1-h^0(\underline{\End}E)$である。
+
+$F=\End(U)e$とおくと$\dim F=d^2$。
+上の長完全列で$\delta$に続く写像は
+\[
+j:\Ext^1(\xi,A)\longrightarrow\Ext^1(E,E),
+\qquad j(\eta)=i[1]\circ\eta\circ p
+\]
+である。拡張triangleにおいて$e\circ p=0$なので、
+$\eta=a[1]\circ e$なら$j(\eta)=0$。
+したがって
+\[
+F\subset\ker j=\im\delta.
+\]
+\cite[Lemma 2.2.1の証明、Step 1--2]{HP25}の可換図式では、
+$H^0(\mathcal B^*)$からGrassmannianの余接空間への写像は全射であり、
+Poisson写像$\Pi_e^\sharp$は$\delta$の像を$F$で割って得られる。
+従ってその階数は
+$dn+1-h^0(\underline{\End}E)-d^2$となる。
+\end{proof}
+
+\begin{corollary}\label{cor:fo-generic-ranks}
+$\xi$を任意に固定した次数5、階数$r\in\{1,2,3,4\}$のstable bundleとする。
+$\Gr(2,\Ext^1(\xi,\OO_C))$上のFO構造の一般階数は
+\[
+\begin{array}{c|rrrr}
+r&1&2&3&4\\\hline
+\rank\Pi&6&6&2&6
+\end{array}
+\]
+である。
+\end{corollary}
+
+\begin{proof}
+Lange--Newstead \cite[Introductionの主定理(iv)]{LN05}を
+coherent systemの型$(n,d,k)=(r+2,5,2)$に適用する。
+$0<\alpha<5/r$ならmoduliは非空である。
+同論文のTheorem 4.3とProposition 4.6により、一般のcoherent systemで
+$\OO_C^2\to E$は部分束であり、$E$は$\gcd(r+2,5)$個の
+同じ傾斜を持つ相異なるstable bundleの直和、商$\xi_0$はpolystableである。
+商の階数$r$と次数5は互いに素なので$\xi_0$はstableである。
+$E$の正傾斜から$\Hom(E,\OO_C)=0$であり、
+拡張パラメータ$U^*\to\Ext^1(\xi_0,\OO_C)$も単射となる。
+
+Atiyah \cite[Theorem 7直後のCorollary (i), p.~434]{Atiyah57}により、
+階数と次数が互いに素であるindecomposable bundleはdeterminantで一意に決まる。
+楕円曲線の平行移動は$\operatorname{Pic}^5(C)$に推移的に作用するので、
+ある平行移動$t_x$について$t_x^*\xi_0\simeq\xi$である。
+拡張全体をpullbackすることで、固定した任意の$\xi$に対して
+上の自己準同型次元を持つ$E$が存在する。
+
+$r=1,2,4$では$E$はstableであり、安定性の開性により
+Grassmannianの非空開集合で$h^0(\underline{\End}E)=1$となる。
+$r=3$では、半安定な階数5、次数5の束を次数1の直線束の逆で捻り、
+次数0の束に帰着する。
+\cite[Theorem 5(ii), Corollary 1, Lemma 17(i)]{Atiyah57}によると、
+各indecomposable因子は$F_m\otimes M$の形で、
+その自己準同型空間は$m$次元である。
+従って半安定領域では$h^0(\underline{\End}E)\ge5$。
+上で得た相異なる五つの直線束の直和では等号となるので、
+半安定性の開性とコホモロジーの半連続性から非空開集合で等号が成立する。
+Grassmannianは既約だから、命題\ref{prop:fo-rank}を適用して結論を得る。
+\end{proof}
+
+\subsection{theta groupによるHeisenberg族との同定}
+
+滑らかなWeierstrass曲線と直線束
+\[
+C_{a,b}:y^2=x^3+ax+b,\qquad L=\OO_C(5p_\infty),
+\qquad4a^3+27b^2\ne0
+\]
+に対して、$H^0(L)$の基底$(1,x,y,x^2,xy)$を取る。
+\cite[Lemma 2.2.1, Proposition 2.2.2]{HP25}のtriple Massey productを
+Čech代表で計算すると、全体の符号の選択を除き
+\[
+\pi_{C_{a,b},L}=\Pi_0+a\Pi_a+b\Pi_b
+\]
+となる。形式局所座標、Serre双対基底、主部の射影表、および
+この等式をすべての$a,b$について得る導出は
+\texttt{notes/elliptic\_geometry.md}第2節に記す。
+\texttt{cech\_formula\_certificate}は係数環$\mathbb Q[a,b]$で
+この等式を形式的に再計算する。したがって有限個の特殊値からの推測ではない。
+ここでは成分性をその同定に依存させず、
+補題\ref{lem:elliptic-poisson}と定理\ref{thm:elliptic-components}で独立に証明した。
+
+\begin{lemma}\label{lem:fo-theta-invariance}
+次数5の直線束$L$によるFO構造は、適切な基底を選ぶと
+標準射影Heisenberg群$H_5$に不変である。
+\end{lemma}
+
+\begin{proof}
+$K(L)=\{x\in C\mid t_x^*L\simeq L\}$とおくと$K(L)=C[5]$である。
+実際、$\operatorname{Pic}^0(C)\simeq C$の同一視において
+$t_x^*L\otimes L^{-1}$は、符号の規約を除き$5x$に対応する。
+theta groupは中心拡大
+\[
+1\longrightarrow\C^*\longrightarrow\mathcal G(L)
+\longrightarrow K(L)\longrightarrow1
+\]
+であり、その元は平行移動と$L$の同型の組である。
+Mumford \cite[Section 1, Theorem 1, Proposition 3, Theorem 2]{Mumford66}
+によって、交換子pairingは非退化であり、$H^0(C,L)$は
+中心が通常の指標で作用する唯一の5次元既約表現である。
+従ってその射影像は、基底の選択により
+\[
+D=\operatorname{diag}(1,\zeta,\zeta^2,\zeta^3,\zeta^4),
+\qquad S(e_i)=e_{i+1}\quad(i\bmod5)
+\]
+で生成される$H_5$となる。
+$\Ext^1(L,\OO_C)\simeq H^0(L)^*$では反傾表現となるが、
+その射影群も同じ$H_5$に共役である。
+
+任意の平行移動は楕円曲線上の正則微分形式を保存する。
+従ってpullbackはtriple Massey productと、その後のSerre pairingを保存する。
+Massey productの原始元の選択による不定性は、
+\cite[Lemma 2.2.1]{HP25}の余接空間上のpairingでは消える。
+同補題の式から、$\mathcal G(L)$の作用はFO構造を保存する。
+中心はGrassmannianに自明に作用するので、射影像$H_5$による不変性を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:elliptic-heisenberg}
+第\ref{sec:heisenberg}節の純Heisenberg族の$G$飽和の閉包を
+$\mathcal C_+,\mathcal C_-$と書く。このとき
+\[
+\mathcal E_+=\mathcal C_+,\qquad
+\mathcal E_-=\mathcal C_-.
+\]
+従って定理\ref{thm:cg-heisenberg}の同定により、元の三次元族の成分は
+reverse CG成分、転置三次元族の成分はforward CG成分と一致する。
+\end{theorem}
+
+\begin{proof}
+$\lambda\ne0$かつ$4a^3+27\lambda b^2\ne0$であれば、
+\[
+\pi(\lambda,a,b)=\lambda\pi(1,a/\lambda,b/\lambda)
+\]
+は滑らかな曲線から得たFO構造の定数倍である。
+補題\ref{lem:fo-theta-invariance}によって、ある$g\in G$について
+$g\pi(\lambda,a,b)$は$H_5$不変である。
+補題\ref{lem:elliptic-purity}による純性は$G$作用で保存されるので、
+この点は$W_+^{H_5}\cap\Pois(X)$に入る。
+定理\ref{thm:heis-pure}はこの固定Poissonスキームが
+式\eqref{eq:heis-pure-param}の有理正規五次曲線の錐に一致することを示す。
+従って$\pi(\lambda,a,b)\in\mathcal C_+$である。
+上記のパラメータは$\A^3$の稠密開集合をなすから、
+$\mathcal E_+\subset\mathcal C_+$となる。
+両者は既約で26次元なので等号を得る。
+
+転置については、命題\ref{prop:action}の核$\delta\g$が
+Lie代数自己同型$A\mapsto-A^t$で保存されることに注意する。
+従って$(A\wedge B)\mapsto A^t\wedge B^t$は$W$の線型写像
+$\mathsf T$を誘導し、$\theta(g)=(g^{-1})^t$に対して
+\[
+\mathsf T(gq)=\theta(g)\mathsf T(q)
+\]
+を満たす。標準群$H_5$は$\theta$で保存される。
+よって上で$g\pi$が$H_5$不変なら、
+$\theta(g)\pi^\top=\mathsf T(g\pi)$も$H_5$不変である。
+$\pi^\top$のPoisson性は補題\ref{lem:elliptic-poisson}で既に独立に示しており、
+その純性は反対側である。従って同じ議論で
+$\mathcal E_-\subset\mathcal C_-$、さらに等号が得られる。
+この議論は$\mathsf T$が全Poissonスキームを保存することを仮定しない。
+\end{proof}
+
+\begin{remark}
+転置族を階数4、次数5のFO構成と同定すること、
+階数3、次数5のFO構成を$\Crat$と同定することは残る問題である。
+系\ref{cor:fo-generic-ranks}の階数の一致だけではこれらの同定は従わない。
+定理\ref{thm:elliptic-heisenberg}は二つの純成分について異なる構成を結び付けるが、
+全Poissonスキームの網羅性は主張しない。
+\end{remark}

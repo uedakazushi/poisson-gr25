@@ -1,6 +1,6 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-06 / v0.2。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。
+確認日・版: 2026-12-06 / v0.3。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 1. 全分類の位置づけ
 
@@ -37,7 +37,7 @@ Z. Hua and A. Polishchuk, *Feigin–Odesskii brackets associated with Kodaira cy
 - Remark 3.2.1: 可換代数群によって不変なPoisson bivectorにはLie algebraのwedge^2によるtwistを加えられる。T-leavesは変わらない。
 - この論文のsymplectic leavesの分類は特定のFO/twisted standard bracketについての分類。全Poisson tensorsの分類と混同しない。
 
-楕円族のgeneric nondegeneracyについての本研究で検討可能な直接的方針: degree5, rank3, determinant Lのstable bundle Eを取り、genericな2 global sectionsからO_C^2 subbundleを作る。固定middle term Eの拡張空間がsymplecticであることからopen symplectic leafを得られるはず。ここでは詳細のrank formula、存在、葉の局所性を未検証としている。
+本研究では、HP25の可換図式から拡張束による階数公式を導き、固定したdegree5 stable bundle $\xi$のrankが1,2,3,4の場合の一般階数が、それぞれ6,6,2,6であることを証明した（主原稿 `prop:fo-rank`, `cor:fo-generic-ranks`、下記§13）。degree5 line bundleのČech式とその行列転置は二つの純26次元成分を与え、theta groupの作用により純Heisenberg族、さらにreverse/forward CG成分と同定した（`thm:elliptic-components`, `thm:elliptic-heisenberg`, `thm:cg-heisenberg`）。rank2・3・4の束からのFO構成との成分比較は未証明であり、この同定と区別する。
 
 ## 4. 名前による混同を避けるべき論文
 
@@ -175,14 +175,14 @@ r_{\mathrm{BD}}=r_0+\sum_{\gamma>0}e_{-\gamma}\otimes e_\gamma
 
 $\lambda\ne0$かつ$Q$の係数が非零の範囲ではtorus共役で$-2\lambda Q$を任意の$tQ$に変えられる。$\lambda=0$はtriangular CYBEへの境界、$t=0$は非自明BD tripleからtrivial tripleへの退化であり、前者まで非退化BD分類で網羅したと説明してはならない。
 
-研究中の座標との対応は次の通り。$H_i=\rho(E_{ii})$ ($1\le i\le4$)を基底とし、$s=\sum_{i<j\le4}s_{ij}H_i\wedge H_j$と書く。
+主原稿の座標との対応は次の通り。$H_i=E_{ii}-E_{55}$ ($1\le i\le4$)を基底とし、$s=\sum_{i<j\le4}s_{ij}H_i\wedge H_j$と書く。Grassmannian上ではその像$\rho(s)$を使う。
 
 | type | $\alpha,\beta$ | $w=\beta-\alpha$ | $\iota_w s$ | $(s_{12},s_{13},s_{14},s_{23},s_{24},s_{34})$ |
 |---|---|---|---|---|
 | adjacent | $e_1-e_2,e_2-e_3$ | $(-1,2,-1,0,0)$ | $\lambda(H_1-H_3)$ | $(a,2a+\lambda,2b-c,a,b,c)$ |
 | disjoint | $e_1-e_2,e_3-e_4$ | $(-1,1,1,-1,0)$ | $\lambda(H_1-H_2+H_3-H_4)$ | $(-a+b+\lambda,a+c-\lambda,b+c+\lambda,a,b,c)$ |
 
-表の2本のcontractionは記号的に直接計算して確認した。したがって族そのものは既知のBD構成に由来する。一方、Grassmannianの全Poisson schemeにおける既約成分性はBD分類の結論ではない。
+表の2本のcontractionは、上記の$H_i=E_{ii}-E_{55}$基底で独立に記号計算して確認した。両行とも$w_5=0$なので$w(H_i)=w_i$であり、$\iota_w s$の$H_i$係数は、それぞれ$(\lambda,0,-\lambda,0)$と$(\lambda,-\lambda,\lambda,-\lambda)$となる。係数和が零なので右辺の$E_{55}$成分も消える。これは指定した基底で表の式が成立するという確認であり、別のCartan基底で同一tensorを表す場合には座標変換が必要である。したがって族そのものは既知のBD構成に由来する。一方、Grassmannianの全Poisson schemeにおける既約成分性はBD分類の結論ではない。
 
 ## 12. BD中心化群とGrassmannian上の成分性の違い
 
@@ -208,47 +208,57 @@ E. Karolinsky, *On Centralizers of Belavin–Drinfeld r-Matrices*, Journal of Ma
 
 最後の比較の出典: S. Evens and J.-H. Lu, *On the variety of Lagrangian subalgebras, II*, Annales Scientifiques de l'École Normale Supérieure (4) **39** (2006), no.2, 347–379, DOI: 10.1016/j.ansens.2005.11.004, arXiv:math/0409236v2。Introductionと§2.11の対象は$\mathfrak g\oplus\mathfrak g$のLagrangian Lie subalgebrasの多様体$\mathcal L$である。https://www.numdam.org/article/ASENS_2006_4_39_2_347_0.pdf
 
-## 13. 次の優先課題：楕円FO族とrational/Gaussian成分の比較
+## 13. 楕円FO族の確定結果と残る成分比較
 
-この節は**証明未完成の研究方針**であり、既存の定理や今回検証済みの主結果に含めない。特にFO族とGaussian成分の同一性、以下のrank公式の完全な証明、全楕円族の成分性は未完成である。
+階数公式、固定した束に対する一般性、degree5 line bundleの明示族と純CG成分の同定は証明済みである。証明の正本は主原稿 `sec:elliptic` と [elliptic_geometry.md](elliptic_geometry.md)。rank2・3・4の束からのFO構成の成分比較と、以下のCasimir構成の完成は残る課題である。
 
-滑らかな楕円曲線$C$上のstable bundle $\xi$を$\operatorname{rk}\xi=3$, $\deg\xi=5$として、[HP25, §2.2]の拡張
+### 拡張束による階数公式
 
-\[
-0\longrightarrow U\otimes\mathcal O_C\longrightarrow E\longrightarrow\xi\longrightarrow0,
-\qquad\dim U=2
-\]
-
-を考える。$V=\operatorname{Ext}^1(\xi,\mathcal O_C)$は5次元で、その非退化な拡張類を$\operatorname{Gr}(2,V)$でparameterizeする。middle term $E$はrank5, degree5であり、一般には相異なるdegree1 line bundlesの直和となることが期待される。この存在問題に直接役立つ一次資料は次である。
-
-H. Lange and P. E. Newstead, *Coherent systems on elliptic curves*, International Journal of Mathematics **16** (2005), no.7, 787–805. DOI: 10.1142/S0129167X05003090. arXiv:math/0411064v3。
-
-- https://arxiv.org/pdf/math/0411064
-- 著者自身の刊行情報: https://www.liverpool.ac.uk/~newstead/papers
-- Introductionの主定理(iv): $n\ge2,k\ge1,\alpha>0$のとき、$G(\alpha;n,d,k)$の非空性は$(n-k)\alpha<d$かつ「$k<d$、または$k=d$かつ$(n,d)=1$」と同値。
-- **Theorem 4.3**: 非空の場合はsmooth irreducibleで、一般のunderlying bundleは$\gcd(n,d)$個のpairwise nonisomorphic stable bundlesの直和。
-- **Proposition 4.6**: $0<k<n$の一般coherent systemは$0\to\mathcal O_C^k\to E\to G\to0$の形で、$G$もpairwise nonisomorphic stable summandsからなるpolystable bundle。
-- $(n,d,k)=(5,5,2)$、$0<\alpha<5/3$に適用すると、$E=L_1\oplus\cdots\oplus L_5$で$L_i$は相異なるdegree1 line bundles、商$G$はrank3degree5なのでstable、という拡張が存在する。**固定した任意の$\xi$の全拡張空間における一般性へ移す際の同定・支配性は、本文で別途説明する必要がある。**
-
-### rank公式の候補と厳密化すべき箇所
-
-$\mathcal B=\underline{\operatorname{End}}(E,U\otimes\mathcal O_C)$とする。[HP25, Lemma 2.2.1の証明, (2.3),(2.5)]には
+滑らかな楕円曲線$C$上の正次数のendosimple bundle $\xi$について、$H^0(\xi^*)=0$、$n=\deg\xi$、$\dim U=d$とする。[HP25, §2.2]の拡張
 
 \[
-0\to U\otimes\xi^*\to\mathcal B\to
-\underline{\operatorname{End}}\xi\oplus\operatorname{End}(U)\otimes\mathcal O_C\to0,
-\]
-\[
-0\to\mathcal B\to\underline{\operatorname{End}}E\to U^*\otimes\xi\to0
+0\longrightarrow U\otimes\mathcal O_C\xrightarrow{i}E\xrightarrow{p}\xi\longrightarrow0
 \]
 
-がある。$\xi$がpositive stableで拡張parameterがinjectiveなら$h^0(\mathcal B)=1$で、$\deg\mathcal B=-10$、Riemann–Rochから$h^0(\mathcal B^*)=11$となる。第二の列を双対化して得るconnecting mapのrankは$11-h^0(\operatorname{End}E)$となるはずであり、さらにGrassmannian tangentへの商で$\operatorname{End}(U)$による4次元を除けば
+のclass $e$が$U^*\to\operatorname{Ext}^1(\xi,\mathcal O_C)$として単射なら、主原稿 `prop:fo-rank` は
 
 \[
-\operatorname{rank}\Pi=7-h^0(\operatorname{End}E)
+\operatorname{rank}\Pi=d(n-d)+1-h^0(C,\operatorname{End}E)
 \]
 
-が得られる。**この商の4次元部分がconnecting mapの像に含まれることを、HPのdiagramの各写像と一致させて完全に検証する必要がある。** 包含を示す候補は、extension class $e$と商$p:E\to\xi$が$e\circ p=0$を満たすことをSerre dualityに適用する議論である。$E=\bigoplus_{i=1}^5L_i$なら$h^0\operatorname{End}E=5$なのでrank2を予測する。rank1またはrank2のdegree5 bundle $\xi$ではmiddle termのrankが3または4となり、generic stable middle termを使えばrank6を予測する。これらは今回の独立した厳密rank計算ではない。
+を証明する。[HP25, Lemma 2.2.1の証明, (2.3),(2.5)]の束$\mathcal B=\underline{\operatorname{End}}(E,U\mathcal O_C)$について$h^0\mathcal B=1$、$h^0\mathcal B^*=dn+1$となる。接続写像$\delta:H^0\mathcal B^*\to\operatorname{Ext}^1(\xi,U\mathcal O_C)$の像は$F=\operatorname{End}(U)e$を含む。これは次の写像$j(\eta)=i[1]\eta p$に対して、extension triangleの$ep=0$から$j(F)=0$となるためである。$\dim F=d^2$を除くと公式を得る。本文の証明を論理点検し、この包含について独立担当による内容確認も行った。形式証明器での検証ではない。
+
+### 任意に固定したdegree5の束に対する一般階数
+
+H. Lange and P. E. Newstead, *Coherent systems on elliptic curves*, International Journal of Mathematics **16** (2005), no.7, 787–805. DOI: 10.1142/S0129167X05003090. [arXiv:math/0411064v3](https://arxiv.org/pdf/math/0411064)。刊行情報は[著者の研究一覧](https://www.liverpool.ac.uk/~newstead/papers)とも照合した。
+
+- Introduction主定理(iv)をcoherent systemの型$(n,d,k)=(r+2,5,2)$に適用すると、$0<\alpha<5/r$でmoduliは非空。
+- Theorem 4.3とProposition 4.6により、一般の$E$は$\gcd(r+2,5)$個の同じ傾斜の相異なるstable bundleの直和であり、$\mathcal O_C^2\to E$は部分束、商はpolystableとなる。$r\in\{1,2,3,4\}$なら商はstable。
+- Atiyah57, Theorem 7直後のCorollary(i), p.434は、coprime rank/degreeのindecomposable bundleがdeterminantで一意に決まることを示す。楕円曲線の平行移動の$\operatorname{Pic}^5(C)$への推移性により、上の存在を任意に固定した$\xi$へ移せる。
+- 安定性・半安定性の開性、自己準同型空間の半連続性から、固定$\xi$のGrassmannianの一般点に結論を移す。$r=3$で半安定領域の$h^0\operatorname{End}E\ge5$を示す際は、Atiyah57, Theorem 5(ii), Corollary 1, Lemma 17(i)を使う。
+
+従って主原稿 `cor:fo-generic-ranks` により、任意に固定したdegree5 stable bundleについて次が成り立つ。
+
+| $\operatorname{rk}\xi$ | $\operatorname{rk}E$ | 一般の $h^0\operatorname{End}E$ | Poisson一般階数 |
+|---:|---:|---:|---:|
+| 1 | 3 | 1 | 6 |
+| 2 | 4 | 1 | 6 |
+| 3 | 5 | 5 | 2 |
+| 4 | 6 | 1 | 6 |
+
+M. F. Atiyah, *Vector bundles over an elliptic curve*, Proceedings of the London Mathematical Society (3) **7** (1957), 414–452. DOI: 10.1112/plms/s3-7.1.414. [一次論文PDF](https://math.berkeley.edu/~nadler/atiyah.classification.pdf)。上記の定理・補題は本文で確認済み。
+
+### 純Heisenberg・CG成分との同定と未証明の比較
+
+$C:y^2=x^3+ax+b$、$L=\mathcal O_C(5p_\infty)$について、Čech/Massey式は主原稿の三次元線形族$\Pi_0+a\Pi_a+b\Pi_b$に一致する。`scripts/verify_elliptic_component.py` はこの等式を$\mathbb Q[a,b]$で検証し、全Jacobi恒等式、純126表現への包含、全252方向の接空間計算による26次元成分性を独立に検証する。
+
+theta groupについては D. Mumford, *On the equations defining abelian varieties. I*, Inventiones Mathematicae **1** (1966), no.4, 287–354, DOI: 10.1007/BF01389737, [一次論文PDF](https://pazuki.perso.math.cnrs.fr/index_fichiers/Mumford66.pdf) の§1 Theorem 1 (p.293), Proposition 3 (pp.295–296), Theorem 2 (p.297)を使う。degree5 line bundleのtheta groupが5次元Schrödinger表現を与えることと、平行移動に関するMassey product・Serre pairingの自然性から、FO tensorは射影Heisenberg不変となる。
+
+本研究の純Heisenberg固定Poisson schemeの分類を併用すると、直線束FO族の成分は純$+$の$\mathcal C_+$、転置族の成分は純$-$の$\mathcal C_-$と一致する。主原稿 `thm:cg-heisenberg` の明示共役式により、前者はreverse CG、後者はforward CGの成分である。これらを別々の成分として重複加算しない。
+
+さらに、任意のdegree5 stable bundle $\xi$（$\gcd(\operatorname{rk}\xi,5)=1$）のFO構造もHeisenberg固定部分の$G$飽和に入る。[elliptic_geometry.md](elliptic_geometry.md) §5の証明は、determinantによるtheta groupの写像が中心を$z\mapsto z^r$に送ることから$e_\xi^r=e_{\det\xi}$を導き、交換子pairingの非退化性を確認する。この帰着は全大域Poisson構造にHeisenberg対称性があるという主張ではない。
+
+**未証明の成分比較**は、rank2のFO族と反転Gaussian成分$\mathcal C_{\mathrm{ref}}$、rank3のFO族とGaussian成分$\mathcal C_{\mathrm{rat}}$、rank4のFO族と転置族$\mathcal C_-$の一致である。一般階数の一致やHeisenberg帰着だけではこれらを結論しない。
 
 ### Plücker一次式によるCasimir mapの候補
 
@@ -258,13 +268,13 @@ $Y=\operatorname{Pic}^1(C)$上で、$L\in Y$に対し
 A_L=H^0(C,\xi\otimes L^{-1}),\qquad B_L=H^1(C,L^{-1})
 \]
 
-とおく。rankはそれぞれ2と1であり、拡張から$A_L\to U\otimes B_L$が生じる。行列式は拡張parameterのPlücker一次式である。正規化したPoincaré bundleとFourier–Mukaiのrank/degree変換を使うと、$A$のdegreeは$-3$、$B$のdegreeは1となり、
+とおく。ここでは$\operatorname{rk}\xi=3$、$\deg\xi=5$、$\dim U=2$とする。rankはそれぞれ2と1であり、拡張から$A_L\to U\otimes B_L$が生じる。行列式は拡張parameterのPlücker一次式である。正規化したPoincaré bundleとFourier–Mukaiのrank/degree変換によって$\deg A=-3$、$\deg B=1$、従って
 
 \[
 N=(\det A)^{-1}\otimes B^{\otimes2}
 \]
 
-のdegreeは5となる。このときdeterminantは5つのPlücker一次式を与え、$\operatorname{Gr}(2,5)\dashrightarrow\mathbb P H^0(Y,N)$という写像が得られるはずである。その零点集合は$H^0(E\otimes L^{-1})\ne0$となる$L$で決まり、middle term $E$の同型類のみに依存する。従って、fixed-middle-term symplectic leavesの記述を使えばCasimir mapの候補となる。
+のdegreeが5となることを目指す。このfamilyとしての構成と正規化を含むdegree計算は**証明未完成**である。完成すれば、determinantが5つのPlücker一次式を与え、$\operatorname{Gr}(2,5)\dashrightarrow\mathbb P H^0(Y,N)$という写像が得られる見込みである。各$L$での行列式の消滅は$H^0(E\otimes L^{-1})\ne0$と同値なので、middle term $E$の同型類のみに依存する。fixed-middle-term symplectic leavesの記述を適用できればCasimir mapの候補となるが、その適用定理と仮定も別途明示する必要がある。
 
 次に必要なのは、(a) 上のfamilyとdegree計算を正規化を含めて厳密に構成する、(b) 得られる5つのPlücker一次式の独立性と写像のgeneric rank4を示す、(c) common kernelのrank2 foliationがGaussian族のものと一致し、そのbivectorとの比が定数となることを示す、という3点である。特にbase elliptic curveと元の$C$の同定にはdual Grassmannianの取り違えを避ける必要がある。
 
@@ -279,13 +289,17 @@ E. M. Rains, *Filtered deformations of elliptic algebras*, arXiv:2107.13540v2 (2
 
 ## 14. 現在の主結果に対する新規性照合の範囲
 
-主研究側では17個の$r$-matrix型成分とGaussian26次元成分の計18成分を明示し、Cremmer–Gervais型の点がそれらの全閉包の外にあることから全成分数の下界19を得ている。**この文献ノートは主研究側の証明書を再検証したものではない。** 主張の正確な仮定・型・次元・検証状態は主原稿と再現コードを正本とする。
+本研究では、17個の$r$-matrix型成分と四つの26次元成分、合計**21個の相異なる既約成分**を明示した。次元別の個数は27次元が1、26次元が4、25次元が4、24次元が12である。四つの26次元成分はGaussian成分$\mathcal C_{\mathrm{rat}}$、そのCauchy反転$\mathcal C_{\mathrm{ref}}=R(\mathcal C_{\mathrm{rat}})$、二つの純成分$\mathcal C_\pm$である。Gaussian成分の一般階数は2、残る三成分の一般階数は6。Cauchy反転$R$が任意のPoisson構造を保存するわけではない。
+
+純成分$\mathcal C_\pm$はHeisenberg不変五次曲線の$G$飽和、reverse/forward CG変形成分、degree5直線束FO族とその転置族として同定済みである。CG点は各26次元成分の滑らかな点であり、その変形の成分次元は確定している。主張の仮定・定義・検証範囲の正本は主原稿と再現コードであり、この文献比較自体は有限証明書の検証を代替しない。
+
+全成分の尽性は、主原稿 `thm:three-finite-problems` により、mixed部分の94変数ideal、純$W_-$部分の42変数ideal、純$W_+$部分の38変数idealの最小素分解と包含判定へ帰着した。純二つは消去後idealまで生成済みで、生成式は906個・1085個、通常次数はどちらも最大6。これは最小生成系やGröbner基底を計算したという意味ではない。mixedの94変数idealの完全な高次数展開、三つの最小素分解、pure成分がmixed成分の閉包に含まれるかの判定は未実行である。**21は確定した総数ではなく、証明済みの下界である。** 各成分内の全特殊軌道の同型分類と非被約構造も別の未解決問題として残る。
 
 文献比較としての結論は次の通り。
 
 - BD triples、Cartan parameters、modified CYBE、Lie algebra上での安定化torusは既知。これらから作るGrassmannian上の各族の存在も、新規性をそのまま主張すべき部分ではない。
-- 本研究の追加的な結論は、Grassmannian上の**全大域bivector252方向**における成分性、像の安定化群、異なる型の成分の区別、Gaussian成分性、全T固定schemeの網羅性とscheme構造、および全成分数の具体的な下界にある。
-- これらの18明示成分・下界19に相当する主張を、確認済みのBD、GSSV、Yakimov、Lu–Matviichuk、Liu–Voloshyn、Hua–Polishchuk、foliation文献で見つけていない。**検索で見つからないことは新規性の証明ではなく、包括的な新規性の最終確認は未完了**とする。
-- 特にGaussian構成の基礎となる制限同型は[BFM23, Lemma 3.5]、rational foliation構成は[CPV09]、楕円Grassmannian Poisson構成は[HP25]、非可換変形は[Rains22]に先行する。
-- Cremmer–Gervais型の残りの成分の完全な記述、BD退化の全包含関係、楕円FO族との同定、全Poisson構造の網羅性はこの文献調査では解決していない。これらを今回の確定済み分類と混同しない。
+- 本研究で証明した追加的な結論は、Grassmannian上の**全大域bivector252方向**における21成分の成分性と区別、像の安定化群、全T固定schemeと純Heisenberg固定schemeの網羅性・scheme構造、CG変形と楕円型構成の同定、および全成分の尽性を判定する三つの有限問題への帰着である。12変数のHeisenberg全固定schemeの最小素分解はまだ計算しておらず、純固定部分の分類から全pure成分の尽性を結論しない。
+- これらと同等の成分性・固定schemeの分類・尽性還元を、確認済みのBD、GSSV、Yakimov、Lu–Matviichuk、Liu–Voloshyn、Hua–Polishchuk、foliation文献で見つけていない。**検索で見つからないことは新規性の証明ではなく、包括的な新規性の最終確認は未完了**とする。
+- Gaussian構成の基礎となる制限同型は[BFM23, Lemma 3.5]、rational foliation構成は[CPV09]、楕円Grassmannian Poisson構成は[HP25]、楕円曲線上の束・coherent systemは[Atiyah57, LN05]、theta groupは[Mumford66]、非可換変形は[Rains22]に先行する。既知の構成と今回の成分性・同定・有限計算を区別して引用する。
+- 未解決なのは、三つの局所idealの最小素分解と包含判定による全成分の尽性、全境界と特殊軌道の同型条件、rank2・3・4の束からのFO族との成分比較、非可換変形との具体的比較である。証明済みの21成分・純CG/Heisenberg/直線束FOの同定と混同しない。
 

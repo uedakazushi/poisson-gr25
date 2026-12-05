@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.2
+% 2026-12-06 / v0.3
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -42,9 +42,9 @@
 \DeclareMathOperator{\Ext}{Ext}
 \DeclareMathOperator{\im}{im}
 \DeclareMathOperator{\Stab}{Stab}
-\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\最大トーラス不変部分の分類と既約成分の下界}
+\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\二十一の既約成分と全分類への局所還元}
 \author{}
-\date{2026年12月6日\quad v0.2}
+\date{2026年12月6日\quad v0.3}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -52,16 +52,17 @@
 固定した最大トーラスに不変なPoissonスキームを、
 共通の6次元線形空間に沿って交わる12個の7次元線形空間の被約和として決定する。
 このスキームはCohen--Macaulayである。
-また、全Poissonスキームの中に、27次元の1成分、26次元の1成分、
-25次元の4成分、24次元の12成分、合計18個の相異なる既約成分を特定する。
-26次元成分はPlücker線形系による有理写像から構成され、
-$\Gr(5,10)$ のアフィン錐に同型である。
-成分性には、具体的な整数係数のJacobi線形化行列の非零小行列式を用い、
-再現可能な有限体上の証明書を与える。
-残る17成分は標準構造とBelavin--Drinfeld型の根の対応から得られ、
-一般階数4または6を持つ。さらに、これら18成分のいずれにも属さない
-Cremmer--Gervais型の点を与え、全成分数が少なくとも19であることを示す。
-全成分の網羅性と追加成分の幾何学的同定は未解決として残る。
+また、全Poissonスキームの中に、27次元の1成分、26次元の4成分、
+25次元の4成分、24次元の12成分、合計21個の相異なる既約成分を明示する。
+26次元の四成分は、Plücker線形系の錐、そのCauchy反転、
+二つの純表現内のHeisenberg不変五次曲線から構成される。
+純二成分をCremmer--Gervais点の非障害変形、
+楕円Feigin--Odesskii族とその転置族により記述する。
+成分性は全252方向のJacobi線形化と整数係数の非零小行列式で証明し、
+再現可能な証明書を与える。
+さらに全既約成分の尽性を三つの局所Jacobi idealの最小素分解と包含判定へ帰着する。
+軌道方向と線形方程式を除いた変数数は94、42、38である。
+全成分の尽性、特殊化と同型の完全な分類は未解決であり、これを最優先課題とする。
 \end{abstract}
 \tableofcontents
 
@@ -106,16 +107,24 @@ $\Pois(X)^T$は12個の7次元線形空間の被約和であり、
 である。
 \end{theorem}
 
-\begin{theorem}[成分数の下界]\label{thm:main-count}
-$\Pois(\Gr(2,5))$は少なくとも19個の既約成分を持つ。
-うち18個は、表\ref{tab:bd}の17個の$r$型成分と、
-26次元の$\operatorname{Cone}(\Gr(5,10))$に同型な成分として明示できる。
-追加成分の一つを通る明示点では、一般階数6、安定化Lie環の次元1、
-全Poissonスキームの接空間次元26となる。
-その追加成分の次元について本稿が証明する範囲は24以上26以下である。
+\begin{theorem}[二十一の相異なる既約成分]\label{thm:main-count}
+$\Pois(\Gr(2,5))$には次の21個の相異なる既約成分がある。
+\begin{enumerate}
+\item 表\ref{tab:bd}の17個の$r$型成分：27次元1個、25次元4個、24次元12個。
+\item $\Crat$、$\mathcal C_{\mathrm{ref}}=R(\Crat)$、$\mathcal C_+$、$\mathcal C_-$の四成分。
+いずれも26次元で、一般安定化群は有限。
+$\Crat$の一般階数は2、残る三成分の一般階数は6である。
+\end{enumerate}
+$\Crat$と$R(\Crat)$は$\operatorname{Cone}\Gr(5,10)$に線形同型である。
+$\mathcal C_\pm$は二つの126次元既約表現内に含まれ、
+互いに負の行列転置で同型となる。
+Cremmer--Gervais型の順向き・逆向きの点はそれぞれ$\mathcal C_-$、$\mathcal C_+$の滑らかな点であり、
+明示した三パラメータ族と$G$作用がそのZariski開近傍を覆う。
 \end{theorem}
 
-定理\ref{thm:main-count}は第\ref{sec:bd}節で証明する。
+証明と明示式は第\ref{sec:bd}--\ref{sec:elliptic}節に置く。
+全分類に向けて、第\ref{sec:classification-reduction}節では
+混合部分と二つの純部分を三つの局所問題へ帰着する。
 まず、その構成の基本となる四つの例を述べる。
 
 \begin{theorem}[基本となる四成分]\label{thm:components-intro}
@@ -144,11 +153,11 @@ $G$飽和の閉包$\Cdis$は25次元で、一般の階数は4である。
 四成分はすべて、全Poissonスキームの滑らかな点を含む。
 \end{theorem}
 
-下界19は、全体の成分総数を決定するものではない。
+21個という下界は、全体の成分総数を決定するものではない。
 また定理\ref{thm:torus-intro}の12という数は、固定した$T$の不変部分における成分数である。
 $S_5$はこれらを推移的に置換し、その$G$飽和の閉包は一つの成分$\Cstd$となる。
-完全分類のためには、明示した18成分の外にある成分の幾何学的同定、
-階数4の層、非トーラス不変な構造、境界と同型の問題が残る。
+完全分類のためには、三つの局所idealに追加の最小素成分がないかを決定し、
+境界・特殊安定化群・同型の条件を記述する必要がある。
 
 \subsection{先行研究との関係}
 
@@ -782,7 +791,7 @@ $T_{\bullet}=(\ker\chi_{\bullet})^\circ$は3次元であり、各族を点ごと
 ここで用いた族は低次元の線形空間であるが、成分性の検証では全252次元の候補空間を使った。
 特定の$r$-matrixのパラメータ内でのみ変形を調べた結果ではない。
 
-\section{系統的な構成と成分数の下界19}\label{sec:bd}
+\section{\texorpdfstring{$r$}{r}行列型成分の系統的構成}\label{sec:bd}
 
 前節の二つの単矢印型を、$A_4$の部分的な根の対応により拡張する。
 本節の成分性は、通常の$r$-matrixの分類をGrassmannianへそのまま移した主張ではない。
@@ -949,7 +958,7 @@ $|D|\leq2$の支持集合を$D_5$で割ると$1,4,12$個になる。
 前節の二つの25次元成分は表の$1\mapsto2$と$1\mapsto3$に一致する：
 $\lambda t\ne0$で$T$共役により$t=-2\lambda$へ正規化できるためである。
 
-\subsection{18明示成分の外側にある構造}\label{subsec:cg}
+\subsection{Cremmer--Gervais型の基点}\label{subsec:cg}
 
 $\tau_{\mathrm{CG}}$を$1\mapsto2\mapsto3\mapsto4$とする。
 次の整数係数の構造を取る：
@@ -995,47 +1004,15 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 従って接空間次元は26以上でもあり、等号を得る。
 \end{proof}
 
-\begin{corollary}\label{cor:atleast19}
-$\Pois(\Gr(2,5))$は少なくとも19個の既約成分を持つ。
-そのうち18個は、表\ref{tab:bd}の17成分と$\Crat$として明示される。
-$\pi_{\mathrm{CG}}$を含む追加成分の少なくとも一つは次元24以上26以下であり、
-一般階数は6である。
-\end{corollary}
+この点の接空間だけでは成分性は従わない。
+第\ref{sec:cg-deformations}節で実際の変形族を構成し、26次元成分と滑らかさを証明する。
 
-\begin{proof}
-17成分と26次元の$\Crat$は相異なる18成分である。
-命題\ref{prop:outside}により、その和集合に含まれない点があるから少なくとも一つの追加成分がある。
-$G$軌道とスカラー方向を合わせた24次小行列式の剰余は42991なので、
-$G\cdot(\C\pi_{\mathrm{CG}})$の閉包は24次元である。
-この既約閉包を含む成分の次元は24以上であり、
-$\pi_{\mathrm{CG}}$での接空間次元26により26以下である。
-階数6という開条件を満たす点を含むため、一般階数は6である。
-\end{proof}
+\input{sections/heisenberg-families}
+\input{sections/cg-deformations}
+\input{sections/elliptic-families}
+\input{sections/classification-reduction}
 
-この追加成分の次元が26であること、楕円FO族と一致すること、
-またこれらで全成分を尽くすことは、本稿では未証明である。
-接空間次元26だけから局所次元26や滑らかさを推論しない。
-
-\section{既知の別構成と完全分類に残る問題}\label{sec:remaining}
-
-\subsection{楕円曲線からの構造}
-
-滑らかな楕円曲線$C$、次数5の直線束$\mathcal L$、
-$\omega_C$の自明化を取る。
-\[
-V_C=\Ext^1(\mathcal L,\OO_C),\qquad\dim V_C=5
-\]
-であり、$\Gr(2,V_C)$の点は、2次元部分空間$U\subset V_C$に対応する拡張
-\[
-0\longrightarrow U^\vee\otimes\OO_C\longrightarrow E
-\longrightarrow\mathcal L\longrightarrow0
-\]
-で表される。
-Hua--Polishchuk \cite[Lemma 2.2.1, Proposition 2.2.2]{HP25}はこの空間に
-Massey積で記述されるPoisson構造を与える。
-本稿ではその族のJacobi係数による明示表示、安定化群、
-$\Cstd$や他成分との包含関係を確定していない。
-既知の構成の存在と、全成分の分類とを区別する。
+\section{全分類に残る問題}\label{sec:remaining}
 
 \subsection{単純正規交差の制約}
 
@@ -1049,21 +1026,20 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 
 \subsection{分類の未解決部分}
 
-本稿は全局候補空間を二つの方法で明示し、全$T$固定部分を分類し、
-全Poissonスキームの18個の成分を明示し、成分数の下界19を証明した。
-完全分類へ進むには、少なくとも次が必要である。
+本稿は全$T$固定部分、二つの純表現内の全$H_5$固定部分をスキームとして分類し、
+全Poissonスキームの21個の相異なる成分を明示した。
+全Poisson構造の完全分類を最優先目標とし、次の課題を残す。
 \begin{enumerate}
-\item 楕円型およびここで扱わないBelavin--Drinfeld型の大域構造について、
-全252方向の接空間、自己同型群、既知成分との関係を調べる。
-\item 全階数2軌跡を$\Crat$と同一視せず、
-非代数可積分な葉、除数因子を持つ二重ベクトル場、
-最小twistのfoliationからの構成を分けて分析する。
-\item 階数4・6の構造に対する退化因子と不変部分多様体の制約を用い、
-既知の族の網羅性または新しい成分を証明する。
-\item $\Cstd\cap\Crat$の境界、各成分の正規化・特異点・
-商スタックと特殊安定化群を決定する。
+\item 第\ref{sec:classification-reduction}節の94、42、38変数の局所問題の最小素成分を決定する。
+純部分の成分が混合成分に含まれる可能性も判定し、全体の成分数を確定する。
+\item 既知21成分との局所的な対応を付け、追加成分があれば構成する。
+局所idealの生成と最小素分解の完了を区別する。
+\item 階数2全体を$\Crat$と同一視せず、非代数可積分な葉、
+除数因子付き構造、最小twistのfoliationを含む境界を分析する。
+\item 全成分の交点、正規化・特異点、特殊軌道とパラメータ間の同型条件を決定する。
+楕円型の階数2構成と$\Crat$、階数2束型のFO構造と$R(\Crat)$の比較も継続する。
 \end{enumerate}
-これらの未解決部分を、単に252変数のJacobi方程式を書いたことで解決したとは扱わない。
+現段階では完全分類と主張せず、成分数の下界や特定の不変部分の分類を中間成果と位置づける。
 
 \appendix
 \section{成分性の有限計算と再現可能な証明書}\label{sec:cert}
@@ -1112,6 +1088,11 @@ python3 -m pip install -r requirements.txt
 python3 scripts/verify_torus.py
 python3 scripts/verify_components.py
 python3 scripts/verify_bd_components.py
+python3 scripts/verify_heisenberg_families.py
+python3 scripts/verify_cg_deformations.py
+python3 scripts/verify_cg_heisenberg.py
+python3 scripts/verify_elliptic_component.py
+python3 scripts/verify_borel_reduction.py
 latexmk
 \end{verbatim}
 最初の検証はSymPy 1.14.0を用いて有理数上で
@@ -1125,6 +1106,13 @@ Jacobi ideal、Gröbner基底、12枝、巡回対称性、Pfaffian、Casimirを�
 \texttt{verify\_bd\_components.py}が全整数・有理数恒等式と小行列式を再構成する。
 有理Cartan基底、分母を払う係数、指定点、$D_5$支持、
 追加点のJacobi kernelの26個の独立な元も保存する。
+新しい五本の検証は、Heisenberg固定部分の23二次式と純五次曲線のideal、
+反転線形系、CG順逆両族の全係数Jacobi、Heisenbergとの共役式、
+楕円族の全パラメータMassey式、三点での局所sliceを扱う。
+各入力と小行列式は同名のJSONに保存し、既存証明書への完全照合を行う。
+大きな局所方程式の展開は再生成コマンドで取得でき、通常の一式には重複収録しない。
+具体的な実行範囲は第\ref{sec:classification-reduction}節と
+\texttt{REPRODUCIBILITY.md}に記す。
 
 本稿の数学的証明はBorel--Weil--Bott、既約表現、代数幾何の次元論と、
 上記の有限計算を組み合わせたものである。

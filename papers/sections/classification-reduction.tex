@@ -1,0 +1,221 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.3
+\section{全成分の尽性を判定する三つの有限問題}\label{sec:classification-reduction}
+
+以下では、既に構成した成分の尽性を証明するための、全成分を漏らさない有限問題を与える。
+最小素idealの分解はまだ行っていない。
+一方、必要な基点、線形スライス、正次数、Jacobi一次項の階数は決定できる。
+この還元の対象は被約Poissonスキームの既約成分であり、
+各成分内の特殊軌道の同型分類や非被約構造の決定とは区別する。
+
+\subsection{最高ウェイトによる三点への還元}
+
+式\eqref{eq:wdecomp}の二つの126次元表現を、ここでは$W_\lambda=W_-$、$W_\mu=W_+$と書く。
+右辺の$W_\pm$は$R$の固有値による記法であり、左辺の添字は、和が零の5成分表示による最高ウェイト
+\[
+\lambda=(2,0,0,-1,-1),\qquad
+\mu=(1,1,0,0,-2)
+\]
+に対応する。最高ウェイトベクトルとして
+\begin{equation}\label{eq:three-basepoints}
+\pi_\lambda=\rho(E_{14})\wedge\rho(E_{15}),\qquad
+\pi_\mu=\rho(E_{15})\wedge\rho(E_{25}),\qquad
+\pi_{\mathrm m}=\pi_\lambda+\pi_\mu
+\end{equation}
+を取る。現れる三つの行列単位は互いに可換なので、これらはいずれもPoissonである。
+Cauchy分解の符号反転$R$に対しては$R\pi_\lambda=-\pi_\lambda$、$R\pi_\mu=\pi_\mu$となる。
+これにより、最高ウェイトの記号と$R$の固有値の記号を区別する。
+
+\begin{proposition}\label{prop:three-degenerations}
+$\Pois(X)$の既約成分は次の三種類に分かれる。
+\begin{enumerate}
+\item $W_\lambda$に含まれる成分は$\pi_\lambda$を含む。
+\item $W_\mu$に含まれる成分は$\pi_\mu$を含む。
+\item 両射影が非零の一般点を持つ成分は$\pi_{\mathrm m}$を含む。
+\end{enumerate}
+第三の場合、その成分は$\pi_\lambda$と$\pi_\mu$の両方も含む。
+\end{proposition}
+
+\begin{proof}
+$G$とスカラー群は連結なので各既約成分を保存する。
+既約表現への射影が非零なら、その$G$軌道上で最高ウェイト係数が恒等的に零になることはない。
+従って第三の場合、一般の$G$共役を取れば両最高係数$a,b$が非零となる。
+正則dominant cocharacter
+\[
+\nu(t)=\operatorname{diag}(t^4,t^3,t^2,t,1)\in G
+\]
+は両最高ウェイトに値7を取り、他の全ウェイトには7より小さい値を取る。
+したがって$t^{-7}\nu(t)\pi$の$t\to\infty$での極限は
+$a\pi_\lambda+b\pi_\mu$である。
+対角行列$\operatorname{diag}(s,1,1,1,1)$は$\pi_\lambda,\pi_\mu$にそれぞれ$s^2,s$を掛ける。
+スカラー倍も併用すれば両係数を1にでき、$\pi_{\mathrm m}$を得る。
+第一、第二の場合も、同じ極限で対応する最高ウェイトベクトルに到達する。
+
+最後に$\lambda-\mu=\alpha_1-\alpha_4$である。
+正則dominant cocharacterの指数を$(5,3,2,1,0)$、$(5,4,3,2,0)$に替えると、
+一方の最高ウェイトの値が他方より大きくなる。
+これらの極限で第三の成分から$\pi_\lambda$、$\pi_\mu$の両方を得る。
+\end{proof}
+
+これはBorel固定点による二点還元を具体化したものである。
+実際、$\PP(W)$のBorel固定点は$[\pi_\lambda],[\pi_\mu]$だけである。
+第三の場合には和$\pi_{\mathrm m}$を基点にすることで、より小さいスライスを得る。
+
+\subsection{代数的な正規化と負根群の除去}
+
+最高係数$a,b$が非零の開集合では、
+$s=b/a$とスカラー$c=a/b^2$を作用させれば
+$cs^2a=csb=1$となる。
+この操作と逆操作はLaurent多項式で表されるので、根の選択は不要である。
+従ってこの開集合は、二つの最高係数を1に固定したスキームと
+$(\C^*)^2$の積に同型である。
+pureな二つの場合は、最高係数一つをスカラー倍で1にする。
+
+次に負根群を除く。
+pureの場合、最高ウェイトの放物部分群の反対側の冪単根基$N_\lambda,N_\mu$を用いる。
+これはいずれも8次元であり、その根は
+\[
+E_{ji}\quad(i<j,\ \eta_i>\eta_j,\quad \eta=\lambda\text{ または }\mu)
+\]
+で与えられる。
+mixedの場合は10次元の全負根群$N_{\mathrm m}$を用いる。
+各根ベクトルの基点での作用は線形独立であり、
+それらを正次数について同次な座標基底の最初の8個または10個に選ぶ。
+その双対座標を零としたアフィン線形スライスを$S_\lambda,S_\mu,S_{\mathrm m}$とする。
+
+\begin{lemma}\label{lem:unipotent-slice}
+最高係数を固定したアフィン空間は、対応する$N_\bullet$と$S_\bullet$の積に多項式同型である。
+この同型はPoissonスキームにも制限される。
+\end{lemma}
+
+\begin{proof}
+$t^7\nu(t^{-1})$により、最高係数以外の座標はすべて正の次数を持つ。
+負根群を次数の小さい順に作用させる。
+次数$d$の群パラメータを$t_d$、零にしたい次数$d$の座標を$x_d$と書くと、変換は
+\[
+x_d\longmapsto x_d+M_dt_d+F_d(x_{<d},t_{<d})
+\]
+という形を持つ。
+基点での作用ベクトルを座標基底に選んだことにより、$M_d$は定数可逆行列である。
+正次数性から、残る項$F_d$は次数$d$未満の座標と群パラメータだけに依存する。
+より小さい次数の座標は変化しないため、各段階で$t_d$を一意に多項式として解ける。
+これを順に行えば、任意の点を一意にスライスへ移す多項式写像を得る。
+逆写像は群作用そのものである。
+$\Pois(X)$は$G$不変な閉部分スキームなので、この積同型はその部分スキームにも制限される。
+\end{proof}
+
+対応するJacobiスキームを$Z_{\mathrm m}\subset S_{\mathrm m}$、
+$Z_\lambda\subset S_\lambda$、$Z_\mu\subset S_\mu$とする。
+mixedの最高係数非零開集合は
+\begin{equation}\label{eq:mixed-product-slice}
+(\C^*)^2\times\A^{10}\times Z_{\mathrm m}
+\end{equation}
+に同型であり、pureの場合の対応する開集合は
+$\C^*\times\A^8\times Z_\lambda$、$\C^*\times\A^8\times Z_\mu$に同型である。
+最高係数を二つ固定したので、mixedの場合にも次数0の比の方向は残らない。
+
+\subsection{94、42、38変数への有限多項式消去}
+
+線形スライスにJacobi方程式を制限し、基点での一次項を計算すると
+表\ref{tab:three-slice-ranks}を得る。
+階数はすべて$\mathbb Q$上の正確な消去で確認する。
+なお全252方向での接空間次元は、$\pi_{\mathrm m},\pi_\lambda,\pi_\mu$で順に106、136、120であり、
+全$G$軌道の次元は12、9、9である。
+pure二行の一次項の階数は、126次元の部分表現に制限した計算である。
+
+\begin{table}[htbp]
+\centering
+\caption{三つのスライスにおける線形Jacobi条件の消去。}
+\label{tab:three-slice-ranks}
+\begin{tabular}{lrrr}
+\toprule
+場合&線形スライスの変数数&Jacobi一次項の階数&消去後の変数数\\ \midrule
+mixed、基点$\pi_{\mathrm m}$&240&146&94\\
+$W_\lambda$内、基点$\pi_\lambda$&117&75&42\\
+$W_\mu$内、基点$\pi_\mu$&117&79&38\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{lemma}\label{lem:positive-polynomial-elimination}
+正次数付き多項式環における同次idealの一次項の階数が$r$なら、
+対応するスキームは$r$個少ない変数を持つ正次数付き多項式環の剰余として表示できる。
+残るidealは原点の極大idealの二乗に含まれる。
+この表示は有限な多項式置換で得られる。
+\end{lemma}
+
+\begin{proof}
+次数を保つ線形座標変換により、独立な一次項を持つ方程式を
+$x_i+Q_i=0$とする。$Q_i$は通常次数が二次以上であり、重みは$x_i$と同じである。
+全変数の重みが正なので、$Q_i$に現れる各変数の重みは$x_i$より小さい。
+重みの小さい順に代入すれば、各$x_i$は残りの変数の有限な多項式で表される。
+これを他の方程式に代入すればよい。
+\end{proof}
+
+\begin{theorem}\label{thm:three-finite-problems}
+$Z_{\mathrm m},Z_\lambda,Z_\mu$はそれぞれ94、42、38変数の正次数付き多項式環の剰余として表示できる。
+消去後の変数の次数は2から8であり、その個数は表\ref{tab:three-slice-weights}の通りである。
+定義idealは重み付き次数24以下、従って通常次数12以下の多項式で生成できる。
+\end{theorem}
+
+\begin{proof}
+変数数は表\ref{tab:three-slice-ranks}と補題\ref{lem:positive-polynomial-elimination}による。
+次数ごとの一次項の核から負根群と最高係数の方向を除くと、
+表\ref{tab:three-slice-weights}を得る。
+式\eqref{eq:h3decomp}の二つの最高ウェイトを5成分表示すると
+$(1,1,1,0,-3)$と$(2,1,0,-1,-2)$であり、
+$\nu$で評価した全ウェイトは$-10$以上10以下である。
+Jacobi方程式の重みは$14-\langle\kappa,\nu\rangle$なので4以上24以下である。
+同次な多項式代入は重みを変えない。
+残る変数の最小次数は2だから、通常次数の上界は12となる。
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\caption{消去後の変数の正次数と個数。}
+\label{tab:three-slice-weights}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+次数&2&3&4&5&6&7&8&合計\\ \midrule
+$Z_{\mathrm m}$&7&12&20&21&21&11&2&94\\
+$Z_\lambda$&2&5&9&9&9&5&3&42\\
+$Z_\mu$&2&5&9&8&8&4&2&38\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{網羅性の証明に残る計算と実行状況}
+
+全てのmixed成分は最高係数二つの非零開集合と交わる。
+式\eqref{eq:mixed-product-slice}の他の因子は既約なので、
+mixed成分は$Z_{\mathrm m}$の最小素idealと一対一に対応する。
+pure sectorでも、そのPoissonスキームの既約成分はそれぞれ$Z_\lambda,Z_\mu$の最小素idealに対応する。
+そのうちmixed成分の閉包に含まれるものを除けば、全Poissonスキームのpure成分が残る。
+これは、元の252変数空間への明示的な写像を用いる有限なideal包含判定である。
+従って、三つの最小素ideal分解とこの包含判定を完成すれば、全成分の網羅性が決まる。
+
+付属の\texttt{verify\_borel\_reduction.py}は、スライスに用いる基底、正次数、
+Jacobi一次項の$\mathbb Q$上の階数、表の数値を再計算する。
+証明書は\texttt{certificates/borel\_reduction.json}である。
+コード内の\texttt{pure\_plus}は$W_\lambda=W_-$、\texttt{pure\_minus}は$W_\mu=W_+$を表す。
+\texttt{--write-slice-equations DIR}を指定すると、
+消去前の240、117、117変数における全Jacobi係数方程式を生成する。
+実際に生成した非零係数式の個数は、順に5656、5274、5656である。
+これらは独立な方程式の数ではなく、単一チャートの全係数の数である。
+再生成できる大きな出力はリポジトリに重複収録しない。
+
+pureの二つについては、\texttt{--eliminate-pure-slices DIR}により
+高次数の消去後idealまで実際に展開した。
+42変数の場合は906個、38変数の場合は1085個の生成式を得ており、
+その通常次数はどちらも最大6である。
+これらは定数係数の線形関係を除いた生成系であり、
+idealの最小生成系やGr\"obner基底を求めたという意味ではない。
+出力は元の変数を表す多項式置換も含み、再生成時に生成式数・項数・次数を照合する。
+
+\emph{mixedの94変数idealの完全な高次数展開、三つの最小素ideal分解、
+pure成分の包含判定はまだ実行していない。}
+本節では、有限な多項式消去の存在と次数の上界を証明し、
+全ての入力・一次項の階数・変数の次数分布に加えて、pure二つの消去後idealを計算した。
+この実行範囲と未解決部分を区別したうえで、全既約成分の尽性を判定する具体的な有限問題を与える。
+最小素ideal分解と上記の包含判定が完了しても、
+各成分内の全特殊軌道の同型分類、および非被約構造の決定は別の問題として残る。
