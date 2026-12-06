@@ -1,0 +1,132 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.22
+\section{四様体の全被約Poisson空間の三十三成分}
+\label{sec:fourfold-full-classification}
+
+ここまでの全最高項・全低次補正・全アフィン部分の結果を統合する。
+成分は常に全五十六次元双ベクトル空間内の
+$\Pois(Y_4)$ の既約成分を意味し、固定最高項ファイバーの成分と区別する。
+$G=\operatorname{Aut}(Y_4)$、$H=G\times\mathbb G_m$ と置く。
+
+\begin{theorem}\label{thm:fourfold-full-reduced-classification}
+滑らかな次数五del Pezzo四様体 $Y_4$ の全正則Poisson空間の
+被約台は、正確に三十三個の既約成分を持つ。
+次元の多重集合は
+\[
+       \boxed{16,\ 11,\ 10,\ 9^{\times3},\ 8^{\times14},\ 7^{\times13}}.
+\]
+一般階数二の全成分は四つで、次元は $16,11,7,7$。
+一般階数四の全成分は二十九個で、次元は
+\[
+                      10,\ 9^{\times3},\ 8^{\times14},\ 7^{\times11}.
+\]
+全成分を一般の最高係数次数別に並べると、次表になる。
+\begin{table}[htbp]
+\centering
+\caption{全成分の一般最高次数による分類}
+\label{tab:fourfold-full-components-by-degree}
+\small
+\begin{tabular}{cclc}
+ 最高次数&一般階数&全成分&個数\\\hline
+ 4&2&$\mathcal G_4$&1\\
+ 4&4&$\mathcal C_{10,4},D_C,\mathcal E_{9,4},
+              C_4^{\mathrm{oo}},D_A,D_B,\mathcal Q_7$&7\\
+ 3&4&$\mathcal C^{(3)}_9,\mathcal C^{(3)}_{8,a},\mathcal C^{(3)}_{8,b},
+              \mathcal C^{(3)}_{7,G},\mathcal C^{(3)}_{7,\mathrm{ng}}$&5\\
+ 2&2&$\mathcal C_{11},\mathcal C_{7,\mathrm{Lie}},\mathcal C_{7,\mathrm{aff}}$&3\\
+ 2&4&$Z_0,Z_1,Z_2,Z_3,C_2^{\mathrm{oo}},
+             \mathcal C^{(2)}_{8,0},\mathcal C^{(2)}_{8,1},\mathcal C^{(2)}_{8,2},\mathcal Z_8$&9\\
+ 2&4&$\mathcal N_{7,A},\mathcal N_{7,B},\mathcal N_{7,C},\mathcal N_{7,D}$&4\\
+ 1&4&$\mathcal A_{7,\mathrm{dbl}},\mathcal A_{7,\mathrm{cub}},
+              \mathcal A_{7,\mathrm{mod2}},\mathcal A_{7,\mathrm{vert}}$&4
+\end{tabular}
+\end{table}
+各成分の定義は対応する前節の明示族の $G$ または $H$ 飽和閉包である。
+従ってこの定理は単なる成分数の上界ではなく、全点を含む有限個の具体的な閉集合を与える。
+\end{theorem}
+
+\begin{proof}
+全双ベクトルの係数次数は高々四であり、$G$ のアフィン作用は次数の
+フィルトレーションを保つ。全Poisson構造をその最高次数によって分ける。
+
+最高次数四の全点は、定理\ref{thm:fourfold-quartic-exhaustion}により
+表の最初の八成分に含まれる。この主張は最高残余の全根の型と
+全九十八式を使い、根の衝突や特殊な定数項を除いていない。
+
+最高次数三では、最高項の被約全分類により
+$\mathcal G^{(3)}_6\cup\mathcal B^{(3)}_5\cup\mathcal B^{(3)}_4$ で尽くされる。
+Gaussian最高項については定理\ref{thm:fourfold-gaussian-cubic-fibers}が
+全軌道・全四十三補正方向を覆う。
+非Gaussian補正が残る最高項は $\Theta_0$ のLevi軌道だけで、
+その三つの枝は $P_1,P_2,P_3$ である。
+第一枝は $\mathcal C^{(3)}_{7,G}$、第二枝は $\mathcal C^{(3)}_9$、
+第三枝は $\mathcal C_{10,4}$ に全て含まれる
+（定理\ref{thm:fourfold-gaussian-cubic-seven}、
+\ref{thm:fourfold-R1-cubic-nine}、
+命題\ref{prop:fourfold-gaussian-cubic-P3-C10}）。
+非Gaussian最高項は定理\ref{thm:fourfold-nongaussian-cubic-exhaustion}により尽くされ、
+既知の四次成分と表の三つの非Gaussian三次成分に入る。
+同定には全特殊比率と $\mathcal B^{(3)}_4$ の全境界も含まれる。
+
+最高次数二の全点は、最高項の共変量が半単純非零・冪零非零・零である
+三つの場合に分かれる。
+第\ref{sec:fourfold-quadratic-classification}、
+\ref{sec:fourfold-nilpotent-corrections}、
+\ref{sec:fourfold-zero-covariant-corrections}節は、各々の全一次・定数補正を決定する。
+零共変量の $\Theta_7$ ファイバーの三枝についても、
+$R_2,R_3$ は第\ref{sec:fourfold-zero-branch-membership}節、
+$R_1$ の全パラメータは命題\ref{prop:fourfold-R1-full-transition}により
+$\mathcal C^{(3)}_9$ に入る。
+従ってこの層で未帰属の点は残らない。
+階数二の全被約台をまとめた定理\ref{thm:fourfold-rank-two-exhaustiveness}も併用すると、
+一般最高次数二の全成分は表の十六個となる。
+$\mathcal C_{11}$ は $\langle\Theta_{46},\ldots,\Theta_{55}\rangle$ の飽和閉包であり、
+最高次数は一般に二である。
+
+次数一以下の階数四部分の被約台は
+定理\ref{thm:fourfold-affine-rank-four-exhaustion}の正確二十三成分で覆われる。
+定理\ref{thm:fourfold-affine-membership}、
+\ref{thm:fourfold-affine-cube-membership}は、この二十三個それぞれの
+全Poisson成分への包含を与える。
+全体の新成分は $\mathcal A_{7,\mathrm{mod2}}$、
+$\mathcal A_{7,\mathrm{vert}}$ の二つだけであり、既存の二つと合わせて表の四つになる。
+次数一以下の階数二部分と零構造は、既に全階数二分類に含まれる。
+
+以上で、全Poisson空間の全幾何点が表の三十三閉集合の和に含まれる。
+各閉集合が既約な全成分であることは、前節までの実際の族の次元と
+全Jacobi接空間または全形式局所環の認証による。
+有限個の閉集合による全点被覆なので、別の全既約成分は存在しない。
+
+相異性も確認する。一般最高次数の異なる成分は、次数の閉フィルトレーションで区別される。
+同じ最高次数では一般階数と次元を用いる。
+四次部分、二次部分、既存一次部分の相互分離は各構成定理で証明済みである。
+三次の八次元成分二つは一般 $G$ 軌道次元八・七で区別される。
+三次の七次元成分二つは、最高三次項のGaussian性で区別される。
+一次の新二成分はmodularベクトル場が二重根型であり、既存二つの三単根型と異なる。
+新二つの間は一般 $G$ 軌道次元六・七で区別される。
+従って表に重複はなく、次元と階数を集計して結論を得る。
+\end{proof}
+
+\subsection{スキーム構造と同型分類の到達範囲}
+
+被約全成分の尽性は、全Poissonスキームが被約であることを意味しない。
+例えば $\mathcal C^{(3)}_{7,G}$ の稠密軌道上の全完成環は
+\[
+                 \C[[t_1,\ldots,t_7,x]]/(x^2)
+\]
+であり、一般重複度二である。
+一次の三成分
+$\mathcal A_{7,\mathrm{dbl}},\mathcal A_{7,\mathrm{cub}},\mathcal A_{7,\mathrm{mod2}}$
+は一般重複度三、$\mathcal A_{7,\mathrm{vert}}$ は一般重複度十一を持つ。
+後者の全法環の極大イデアル進Hilbert関数は $(1,4,5,1)$ である。
+また既存の $\mathcal C_{10,4}$、$\mathcal C_{11}$、$\mathcal Z_8$ の
+一般重複度はそれぞれ四・五・五である。
+
+$\mathcal C^{(3)}_9$ の指定点で得た長さ十・Hilbert関数 $(1,3,3,3)$ は、
+実際の九次元族に横断する閉切片の値である。
+本稿ではこれを同成分の一般重複度や、指定点の唯一成分性とは同一視しない。
+この成分の一般横断環、全有限安定化群、一般商の具体的正規形、
+各成分間の全交叉スキームと全特殊自己同型軌道は、なお別途決定する必要がある。
+
+以上の三十三という数と完全な被約被覆は本文の証明と厳密係数計算の結論である。
+包括的な先行性確認、形式証明器による確認、外部査読を済ませたという主張はしない。

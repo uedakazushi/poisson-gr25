@@ -1,0 +1,145 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.22
+\section{三重根modular型の四アフィン成分の全帰属}
+\label{sec:fourfold-affine-cube-membership}
+
+本節では定理\ref{thm:fourfold-affine-rank-four-exhaustion}の
+三重根modular型から得られる四つの階数四成分を扱う。
+以下の $Z_0$ は定理\ref{thm:intrinsic-fourfold-eight-components}の
+トーラス固定由来の八次元全成分である。
+
+\begin{theorem}\label{thm:fourfold-affine-cube-membership}
+三重根modular型の四つのアフィン成分は、次の全成分に含まれる。
+\[
+\begin{array}{c|c|c}
+ \text{固定最高一次部の層}&\text{アフィン成分の次元}&\text{包含先}\\\hline
+ \text{二平面の水平部分}&7&Z_0\\
+ a=2/3\text{ の垂直部分}&7&\mathcal E_{9,4}\\
+ a=-5/6\text{ の垂直部分}&7&\mathcal C^{(3)}_{8,a}\cap\mathcal C^{(3)}_{8,b}\\
+ \text{三空間の跳躍二次曲面}&8&\mathcal C^{(3)}_9
+\end{array}
+\]
+従ってこの四部分から新たな全Poisson成分は生じない。
+\end{theorem}
+
+\subsection{水平部分と二つの七次元垂直部分}
+
+\begin{proof}[水平部分の包含]
+$q_r=r\Theta_{34}-\Theta_{51}/6-\Theta_{52}/3$、
+$\eta_r=K/18-r\Theta_{23}$ と置く。全 $r$ について
+\[
+ [q_r,q_r]=[q_r,\eta_r]=[\eta_r,\eta_r]=0,\qquad
+ \mathcal L_{\partial_a}\eta_r=q_r,\qquad
+ \mathcal L_{\partial_a}^2\eta_r=0.
+\]
+従って
+\[
+ q_r+t\eta_r=t\exp(t^{-1}\mathcal L_{\partial_a})\eta_r
+ \quad(t\ne0).
+\]
+$\eta_r\in\langle K,\Theta_{23}\rangle$ なので、左辺の全曲線は
+閉集合 $Z_0$ に入る。$r=2$ における $G$ 軌道次元は六、
+$r$ 方向を加えた実族の微分階数は七である。
+これは既知の七次元水平成分に稠密であるから、その全体が $Z_0$ に含まれる。
+\end{proof}
+
+垂直七成分の代表を
+\[
+ q_+=\tfrac23\Theta_{34}-\tfrac16\Theta_{51}-\tfrac13\Theta_{52}+\Theta_{45},
+ \qquad
+ q_-=-\tfrac56\Theta_{34}-\tfrac16\Theta_{51}-\tfrac13\Theta_{52}+\Theta_{42}
+\]
+とする。全Jacobi接次元は順に十三・十二であり、
+両者の $G$ 軌道次元は七である。従って各軌道は対応するアフィン成分に稠密である。
+
+\begin{proof}[$a=2/3$ の包含]
+次の明示曲線を取る。
+\begin{align*}
+ p_+(t)={}&q_+
+ +t(4\Theta_{20}-4\Theta_{32}+4\Theta_{33}-2\Theta_{39}-2\Theta_{40}+\Theta_{46})\\
+ &+t^2(6\Theta_{10}-9\Theta_{14}-6\Theta_{15}+6\Theta_{27}-18\Theta_{31}-3\Theta_{38})\\
+ &+t^3(36\Theta_9-18\Theta_{13}-36\Theta_{22}-18\Theta_{26})
+ +t^4(108\Theta_2-54\Theta_6).
+\end{align*}
+元の全百二十八Jacobi式への代入は $\mathbb Q[t]$ 上で零である。
+外部スカラーと $h,z$ を合わせた重み作用
+$(8\,\mathrm{scalar}+h+z)/4$ により、全 $t\ne0$ は同じ $H$ 軌道に入る。
+有理重みは有限被覆を取って整数化してよい。
+$p_+(1)$ の全接・$G/H$ 軌道次元は $9/8/8$ であり、最高三次項の
+Pfaffianの $a=0,b=1,c=0$ への制限は
+\[
+                         108(d-3)^2(d+6)
+\]
+である。$\mathcal B^{(3)}_5$ の元のPfaffianは二次形式の三乗なので、
+この最高項はその外にある。純三次の全分類と
+命題\ref{prop:fourfold-cubic-b4-boundary}により、
+これは $\mathcal B^{(3)}_4$ の稠密最高項軌道に属する。
+その全低次ファイバーは並進四空間であり、全体が $\mathcal E_{9,4}$ に入る。
+閉性によって $q_+\in\mathcal E_{9,4}$、稠密性によって垂直成分全体の包含を得る。
+\end{proof}
+
+\begin{proof}[$a=-5/6$ の包含]
+$p_-(t)=q_-+\sum_{k=1}^{11}t^kA_k$ と置く。係数を全て示す。
+\begin{align*}
+ A_1={}&-5\Theta_{19}+3\Theta_{35}+\Theta_{43},\\
+ 6A_2={}&101\Theta_{20}-17\Theta_{32}-\Theta_{39}-70\Theta_{40}-4\Theta_{49},\\
+ 3A_3={}&141\Theta_{17}+189\Theta_{25}-254\Theta_{33}+591\Theta_{41}+52\Theta_{46},\\
+ 6A_4={}&4963\Theta_{10}-1796\Theta_{18}+2944\Theta_{29}
+                      +5784\Theta_{30}+364\Theta_{37}-316\Theta_{47},\\
+ 3A_5={}&10368\Theta_{14}+12340\Theta_{15}+4662\Theta_{23}
+                        -13794\Theta_{31}-3868\Theta_{38},\\
+ 3A_6={}&448\Theta_5+20426\Theta_8-24094\Theta_{16}
+                     +20580\Theta_{24}-6656\Theta_{27}-4270\Theta_{36},\\
+ 3A_7={}&349468\Theta_9-11264\Theta_{12}+275282\Theta_{22}+180736\Theta_{28},\\
+ 3A_8={}&247296\Theta_3+2766638\Theta_7+809984\Theta_{13}+1551872\Theta_{26},\\
+ 3A_9={}&-3186176\Theta_4+9683968\Theta_{11}-4290048\Theta_{21},\\
+ 3A_{10}={}&-8253952\Theta_2-31962112\Theta_6,\qquad
+ 3A_{11}=13522432\Theta_0.
+\end{align*}
+全百二十八Jacobi式への代入は $\mathbb Q[t]$ 上で恒等的に零となる。
+重み作用 $(10\,\mathrm{scalar}+h+7z/5)/2$ が $A_k$ に重み $k$ を与えるので、
+全非零点は一つの $H$ 軌道に属する。
+$p_-(1)$ の最高次数は三、最高項のPfaffianは非零、
+全接・$G/H$ 軌道次元は $8/8/8$ である。
+系\ref{cor:fourfold-cubic-eight-orbit-recognition}により
+$p_-(1)\in\mathcal C^{(3)}_{8,a}$。従って閉性と稠密性から全垂直成分の包含を得る。
+
+同じ基点から、全接・$G/H$ 軌道次元 $8/7/8$ を持つ別の正確多項式曲線も得られる。
+その全係数は証明書の \texttt{additional\_exact\_curves} の第一項に収録し、
+同じ元の全Jacobi式、最高項の非Gaussian性、重み作用と全階数を検証する。
+同じ認識系の第二項から $\mathcal C^{(3)}_{8,b}$ への包含も従う。
+これは二つの全成分がこの七次元境界を共有することを示す。
+\end{proof}
+
+\subsection{八次元垂直部分}
+
+\begin{proof}[八次元成分の包含]
+このアフィン成分の稠密 $H$ 軌道代表は
+\[
+ q_8=\Theta_{42}+\Theta_{48}+\tfrac23\Theta_{51}-\tfrac13\Theta_{52}
+\]
+である。全接・$G/H$ 軌道次元は $12/7/8$ である。
+\begin{align*}
+ p_8(t)={}&q_8+t(3\Theta_{32}+3\Theta_{39}-3\Theta_{40}-3\Theta_{46}+\Theta_{49})\\
+         &+9t^2(\Theta_{29}-\Theta_{30}-\Theta_{37})-27t^3\Theta_{27}
+\end{align*}
+は全パラメータでPoissonであり、
+\[
+ \operatorname{Pf}(p_8(t))=-(3dt+1)^2(3bdt+b-3c^2t).
+\]
+$t\ne0$ ではWeyl反射、スカラー $-1/(27t^3)$、
+$(a,b,c)$ の並進 $(-1/(3t),-1/(9t^2),-1/(27t^2))$ によって
+定理\ref{thm:fourfold-R1-cubic-nine}の $P_2(u,s,w,z)$ に移り、
+\[
+ (u,s,w,z)=
+ \left(-\frac1{243t^4},\frac2{9t^2},-\frac2{81t^3},
+                       \frac{3t+2}{2187t^6}\right)
+\]
+となる。これは全Euler係数の有理関数恒等式である。
+従って $q_8\in\mathcal C^{(3)}_9$、さらに稠密 $H$ 軌道の閉包全体が同成分に入る。
+\end{proof}
+
+検証器 \texttt{verify\_fourfold\_affine\_cube\_membership.py} は、
+元の全Jacobi式、全パラメータの復元恒等式、全五十六方向の接空間、
+実際の族と群軌道の階数を再計算する。
+有限jetの接方向や法錐だけを、高次曲線の存在・全族の包含へ読み替える箇所はない。

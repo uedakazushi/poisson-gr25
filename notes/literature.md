@@ -1,12 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-07 / v0.18。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-07 / v0.22。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 線形切断に関する一次資料
 
 [線形切断の文献比較](linear_section_literature.md) に、MayanskiyのV5分類・Gaussian同型・21/23次元、Loray–Pereira–TouzetのRat/Aff分類、Ito–Kanemitsu–Takamatsu–TanakaのnetとV5埋込み、Dubouloz–Kishimoto–Monteroの四・五様体のambient共役について、一次本文の定理・節・書誌を記す。V5の全幾何点延長・二次冪零元の正確7次元・長さ4交叉・同変section不存在は、既知分類と本稿の計算からの帰結であり先行性未確認。四・五様体の零fiberとCartan族等の全非零fiberの具体的分類も、本稿で得た結果として文献の主張と区別する。四・五様体の全Poisson分類はこれらの文献からは得られない。
 
-四・五様体の内在的全Jacobi・二Borel点・Gaussian全成分・四様体の四つの8次元成分・五様体の二つの16次元成分は、本稿の `intrinsic-classification.tex`、`intrinsic-fourfold.tex`、`intrinsic-fivefold.tex` に証明を置く。DKM24のvector group compactificationや埋込みの一意性から、Poisson分類そのものが従うとは扱わない。具体結果の先行性は未確認。2026-12-06にはDKM24刊行版Theorem 1.1、§3、Proposition 3.11、§4を改めて確認し、標準射影に沿う極の例も直接計算した。
+四様体の全56方向のJacobi零点集合の被約台を正確33成分へ分解する結果の正本は `fourfold-full-classification.tex` である。DKM24のvector group compactificationと群作用、KuznetsovのHankel開軌道上の同変Poisson直線を既知の入力とし、全幾何点の被約成分分解を本研究の成果として区別する。2026-12-07に [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf) Theorem 1.1・Corollary 3.14、および [Kuznetsov arXiv:2611.07079v1](https://arxiv.org/html/2611.07079v1) §3・Lemma 3.3・Corollary 3.5を一次本文で確認した。後者はスカラー倍を除く同変Poisson構造の一意性であり、全56方向の成分分解ではない。一次資料を対象とする今回の検索ではY4全Poisson成分の競合する尽性定理を確認できなかったが、不存在や包括的な新規性を保証しない。五様体の全成分尽性も、これらの文献からは得られない。
 
 ## 次数二還元と射影空間の葉層
 

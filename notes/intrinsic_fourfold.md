@@ -1,10 +1,10 @@
 # 次数5 del Pezzo四様体の内在的Poisson分類
 
-2026-12-07 / v0.21
+2026-12-07 / v0.22
 
 ## 現在の到達点
 
-内在的な全56変数のJacobi idealは128個の独立二次式で生成される。全成分はBorel固定点q_Bを含む。**相異なる26成分を認証済み**：一般rank2は正確四つ（Gaussian16、非Gaussian11、7が二つ）、rank4は22個（10、9×2、8×12、7×7）。rank≤2被約台の正確六成分は [全分類](fourfold_rank_two_classification.md)、四次開の正確八成分は [四次尽性](fourfold_quartic_nonzero.md) を参照。本ノートは全方程式、Gaussianとトーラス固定由来の四成分を扱う。新しい入口は [三次分類とE9](fourfold_cubic_classification.md)、[Θ7の全局所環とZ8](fourfold_zero_branch_membership.md)、[アフィンrank4の23成分](fourfold_affine_classification.md)。**成分の正確な総数・次数三以下の全局所枝の尽性は未決**。
+内在的な全56変数のJacobi idealは128個の独立二次式で生成される。全成分はBorel固定点q_Bを含む。[全被約成分](fourfold_full_classification.md) は**正確33個**（16,11,10,9×3,8×14,7×13）であり、一般rank2は正確四つ、rank4は正確29個である。本ノートは全方程式、Gaussianとトーラス固定由来の四成分を扱う。全被覆は [Gaussian三次fiber](fourfold_gaussian_cubic_fibers.md)、[非Gaussian三次境界](fourfold_cubic_boundary.md)、全二次補正、[R1全族](fourfold_R1_membership.md)、[アフィン全帰属](fourfold_affine_membership.md) へ進む。全特殊軌道・境界の厚み・C3_9一般局所構造は残る。
 
 証明の正本は `papers/sections/intrinsic-fourfold.tex`。主ラベルは `thm:intrinsic-fourfold-capture`、`thm:intrinsic-fourfold-gaussian-component`、`thm:intrinsic-fourfold-torus`、`thm:intrinsic-fourfold-eight-components`、`cor:intrinsic-fourfold-generic-moduli`、`prop:intrinsic-fourfold-full-equations`、`prop:intrinsic-fourfold-local-data`。
 

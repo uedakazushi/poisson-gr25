@@ -1,0 +1,394 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.22
+\section{アフィン二十三族の全成分への帰属と二つの非被約成分}
+\label{sec:fourfold-affine-membership}
+
+本節は定理\ref{thm:fourfold-affine-rank-four-exhaustion}の二十三族を
+全 Poisson 成分へ同定する。閉部分の成分数を全成分数へ加算するのではなく、
+各族全体の包含を実際の退化で示す。そのうち二族だけから、
+既存の成分と異なる七次元全成分が得られる。
+以下の包含先は必ずしも唯一ではない。
+
+三単根型の七代表に対応する飽和を $S_j$、二重根型の九水平曲線に対応する飽和を
+$H_j$ と書く。$S_5,H_5$ は一般階数二なので本節の表から除く。
+二重根型の垂直四族 $V_1,V_2,V_3,V_4$ は、一次部の六座標で順に
+\[
+ (0,0,-5/6,1/3,0,0),\quad (0,0,-8/15,-4/15,0,0),\quad
+ (0,0,2/3,1/3,0,0),\quad (0,0,8/3,4/3,0,0)
+\]
+上の全定数ファイバーの飽和とする。
+トーラス固定成分 $Z_0,Z_1,Z_2,Z_3$ は
+定理\ref{thm:intrinsic-fourfold-eight-components}の記法である。
+
+\begin{theorem}\label{thm:fourfold-affine-membership}
+次数一以下・階数四の二十三族には次の全族包含が成り立つ。
+\[
+\begin{array}{c|c@{\qquad}c|c}
+ \text{族}&\text{包含先}&\text{族}&\text{包含先}\\\hline
+ S_1&Z_0&S_2&\mathcal A_{7,\mathrm{dbl}}\\
+ S_3&Z_0&S_4&\mathcal A_{7,\mathrm{cub}}\\
+ S_6&Z_1&S_7&\mathcal C^{(2)}_{8,0}\\\hline
+ H_1&Z_2&H_2&Z_2\\
+ H_3&Z_3&H_4&Z_3\\
+ H_6&\mathcal C^{(3)}_{8,b}&H_7&Z_1\\
+ H_8&\mathcal A_{7,\mathrm{mod2}}&H_9&Z_3\\
+ V_1&C_2^{\mathrm{oo}}&V_2&\mathcal A_{7,\mathrm{vert}}\\
+ V_3&Z_1&V_4&\mathcal C^{(2)}_{8,0}
+\end{array}
+\]
+三重根型の水平七次元族は $Z_0$、$a=2/3$ の垂直七次元族は
+$\mathcal E_{9,4}$、$a=-5/6$ の垂直七次元族は
+$\mathcal C^{(3)}_{8,a}\cap\mathcal C^{(3)}_{8,b}$、跳躍二次曲面上の八次元族は
+$\mathcal C^{(3)}_{9}$ に含まれる。
+零 modular 型の八次元族 $U_{8,\mathrm{aff}}$ 全体は
+$\mathcal C_{10,4}$ に含まれる。
+
+従って一般最高次数が一である全成分は、
+$\mathcal A_{7,\mathrm{dbl}},\mathcal A_{7,\mathrm{cub}},
+\mathcal A_{7,\mathrm{mod2}},\mathcal A_{7,\mathrm{vert}}$
+の正確四つである。
+\end{theorem}
+
+最後の結論では定理\ref{thm:fourfold-rank-two-exhaustiveness}の
+一般階数二の全分類も用いる。
+一般階数二の全成分の一般最高次数は二以上であり、
+次数一以下に含まれる全成分は一般階数四となる。
+三重根型の四包含は定理\ref{thm:fourfold-affine-cube-membership}で証明する。
+本節では残る十九族を扱う。
+
+\subsection{全族を捕捉する退化の原理}
+
+$G$ は係数次数を保ち、$H=G\times\mathbb G_m$ も各アフィン族を保つ。
+七次元の既約アフィン族上で $\dim Hq=7$ を確認したとする。
+閉じた $H$ 不変成分 $Z$ に $q$ が入れば、
+$\overline{Hq}$ は当該七次元族そのものであるから、族全体が $Z$ に入る。
+この次元確認なしに一点の包含を全族の包含へ読み替えない。
+
+次の初等的公式を用いる。
+純二次 Poisson 双ベクトル $\eta,\rho$ と定数ベクトル場 $v$ が
+\[
+ [\eta,\rho]=0,\qquad \mathcal L_v^2\eta=0
+\]
+を満たすとする。$\beta=\mathcal L_v\eta$、
+$C=\tfrac12\mathcal L_v^2\rho$ と置くと
+\begin{equation}\label{eq:fourfold-affine-torus-limit}
+ p(t)=\beta+C+t(\eta+\mathcal L_v\rho)+t^2\rho
+      =\exp(t^{-1}\mathcal L_v)(t\eta+t^2\rho)\qquad(t\ne0)
+\end{equation}
+である。左辺は $t=0$ でも正則で、全 Jacobi 条件を満たす。
+従って $\eta+t\rho$ が一つの純二次トーラス平面の群変換に属すれば、
+$p(0)$ は対応する全成分 $Z_i$ に入る。
+
+\[
+ K=\Theta_{14}-2\Theta_{15}-4\Theta_{31}-2\Theta_{38},\qquad
+ (r_0,r_1,r_2,r_3,r_4)
+ =(\Theta_{23},\Theta_{15}+2\Theta_{31}+\Theta_{38},
+   \Theta_{31},\Theta_{15},\Theta_{38})
+\]
+と置く。$r_4$ の平面は Weyl 作用により $Z_3$ と同じ全成分を与える。
+$e^{se}$ は $\exp(s\mathcal L_e)$ の略記とする。
+次表は $g(\eta+t\rho)=\alpha(t)K+\delta(t)r_i$ と $v$ を指定する。
+これにより $\eta,\rho$ は一意に明示される。
+\[
+\begin{array}{c|c|c|c|c}
+ &i&g&\alpha(t)&\delta(t)\\\hline
+ S_1&0&e^{-f/\sqrt{-3}}e^{(-1+\sqrt{-3})e/2}
+       &\sqrt{-3}/6&\sqrt{-3}(1+t)/2\\
+ S_3&0&e^{-f/2}e^e&2/9&4(1+t)/3\\
+ S_6&1&1&4&9+t\\
+ H_1&2&1&-1/2&t-3\\
+ H_3&4&e^{f/2}&1&3+t\\
+ H_4&4&1&1/4&3/2+t\\
+ H_7&1&e^{-\sqrt2 f/4}e^{\sqrt2 e}&\sqrt2(2+18t)&\sqrt2(3+36t)\\
+ H_9&4&e^{e/2}&-4/3&4+16t/45
+\end{array}
+\]
+\[
+\begin{array}{c|c|c}
+ &(v_a,v_b,v_c,v_d)&C=\tfrac12\mathcal L_v^2\rho\\\hline
+ S_1&(2,-4/3,4/3,-2)&\tfrac23(\Theta_{42}+\Theta_{45}-\Theta_{53}+3\Theta_{54}+\Theta_{55})\\
+ S_3&(-11/32,1/32,1/32,-11/32)&(-\Theta_{42}+\Theta_{45}+\Theta_{53}+\Theta_{55})/32\\
+ S_6&(-1/9,0,0,1/9)&-4\Theta_{54}/81\\
+ H_1&(0,-1/3,0,-2/3)&-2\Theta_{45}/9\\
+ H_3&(0,-1/3,-1/6,-1/12)&\Theta_{44}/18+\Theta_{45}/36\\
+ H_4&(0,-1/3,0,4/3)&4\Theta_{45}/9\\
+ H_7&(-1/3,0,0,0)&\Theta_{55}\\
+ H_9&(-3/8,-3/2,0,0)&\Theta_{55}
+\end{array}
+\]
+全八行で $\mathcal L_v\eta$ は指定したアフィン族の一次部であり、
+$\mathcal L_v^2\eta=0$、$\dim Gp(0)=6$、$\dim Hp(0)=7$ となる。
+$H_9$ の一次部は正規化された第九曲線のパラメータ $1/10$ を三十倍した
+\[
+ 2\Theta_{19}+3\Theta_{34}+8\Theta_{35}+10\Theta_{43}
+       +4\Theta_{48}+3\Theta_{50}+3\Theta_{51}
+\]
+である。$H_7$ の一次部は第七曲線のパラメータ一である。
+全 Jacobi の多項式恒等式、指定された群変換、軌道階数は
+有理数上、または表示した二次体上で正確に検算する。
+式\eqref{eq:fourfold-affine-torus-limit}と稠密軌道の原理が表の八つの包含を与える。
+
+\paragraph{稠密軌道を持たない水平族 $H_2$.}
+この族の一般 $H$ 軌道は六次元なので、七次元族の一標本への還元はできない。
+全パラメータ $u$ を残して
+\[
+ \beta_u=\tfrac13\Theta_{43}+\tfrac16\Theta_{19}+u\Theta_{35}
+                  +\tfrac13\Theta_{48},\qquad
+ \eta_u=-\tfrac12\Theta_{14}+\Theta_{15}+3u\Theta_{31}+\Theta_{38}
+       =-\tfrac12\bigl(K+(4-6u)r_2\bigr)
+\]
+と置く。$\beta_u=\mathcal L_{-\partial_b/3}\eta_u$、
+$\mathcal L_{\partial_b}\beta_u=0$ であるから
+\[
+ \beta_u+t\eta_u=\exp(-\mathcal L_{\partial_b}/(3t))(t\eta_u)
+\]
+は全 $u,t$ について正確な Poisson 族である。
+一般 $u$ で全定数核は三次元、平行移動像も三次元で一致する。
+従ってこの恒等式と平行移動が水平族の稠密開部分を覆い、閉包により全 $H_2$ を覆う。
+跳躍点だけに現れる垂直成分はこの論法に含めず、以下で別に扱う。
+
+\paragraph{共鳴する三単根型 $S_7$.}
+$\eta=-\tfrac12(K+\tfrac32r_0)$、
+$v=(-\partial_a+\partial_d)/9$、$C_0=\Theta_{54}+\Theta_{44}/6$ と置く。
+第七代表 $\beta=\mathcal L_v\eta$ には
+\[
+ \tfrac12\mathcal L_v^2\eta=-C_0/18,\qquad
+ \beta+t\eta=\exp(t^{-1}\mathcal L_v)(t\eta)+C_0/(18t)
+\]
+が成り立つ。非零 $t$ で共鳴定数係数は非零なので、
+定理\ref{thm:fourfold-semisimple-lower-fibers}より
+この点は $\mathcal C^{(2)}_{8,0}$ に属す。
+$\dim G\beta=7$ であるから $S_7$ 全体が同成分に含まれる。
+
+\subsection{残る水平族と垂直族の実際の変形}
+
+$H_6$ では
+\begin{align*}
+ q_6&=\tfrac1{24}\Theta_{19}+\tfrac16\Theta_{35}
+                 +\tfrac13\Theta_{43}+\tfrac1{12}\Theta_{48}+\Theta_{50},\\
+ A_6&=-\tfrac1{48}\Theta_{14}+\tfrac1{24}\Theta_{15}
+                 +\tfrac1{12}\Theta_{31}-2\Theta_{33}+\tfrac16\Theta_{38}+\Theta_{46},\\
+ B_6&=-\tfrac14\Theta_{12}-\Theta_{28}
+\end{align*}
+により $q_6+tA_6+t^2B_6$ が全 Jacobi 条件を満たす。
+$t=1$ の点に $e^ee^{-f}e^e$、全体の $-1$ 倍、
+$(-1/6,0,-2,0)$ の平行移動を順に施すと、正確に
+\[
+ \Theta_2+\tfrac14\Theta_6+\tfrac1{48}\Theta_{14}-\tfrac1{12}\Theta_{31}
+                         -\tfrac1{288}\Theta_{51}-\tfrac1{72}\Theta_{52}
+\]
+となる。これは式\eqref{eq:fourfold-cubic-quarter-family}の非零パラメータ
+$-1/12$ の点であり、$\mathcal C^{(3)}_{8,b}$ の開 $H$ 軌道に属す。
+非零 $t$ について、座標の $t$ 倍と双ベクトルの $t$ 倍の合成は
+次数 $d$ の係数に $t^{d-1}$ を掛ける。
+従って表示した曲線の全非零点は同じ $H$ 軌道に属し、
+$\dim Gq_6=7$ と合わせて全 $H_6$ が同成分に入る。
+
+垂直族の三点を
+\begin{align*}
+ q_{V_1}&=\tfrac16\Theta_{19}-\tfrac56\Theta_{35}
+                  +\Theta_{42}+\tfrac13\Theta_{43}+\tfrac13\Theta_{48},\\
+ q_{V_3}&=\tfrac16\Theta_{19}+\tfrac23\Theta_{35}
+                  +\tfrac13\Theta_{43}+\tfrac13\Theta_{48}+\Theta_{53},\\
+ q_{V_4}&=\tfrac23\Theta_{19}+\tfrac83\Theta_{35}
+                  +\tfrac13\Theta_{43}+\tfrac43\Theta_{48}+\Theta_{54}
+\end{align*}
+とする。いずれも $H$ 軌道は七次元である。
+$V_3$ には、$a(t)=(9t^2-t)/2$ として
+\begin{equation}\label{eq:fourfold-affine-V3-limit}
+\begin{split}
+ q_{V_3}(t)={}&a(t)\Theta_{14}+t(\Theta_{15}+2\Theta_{31}+\Theta_{38})
+    +(1/6+3t/2)\Theta_{19}+\tfrac23\Theta_{35}\\
+   &+\tfrac13\Theta_{43}+(1/3-3t)\Theta_{48}+\Theta_{53}
+\end{split}
+\end{equation}
+という全 Poisson 曲線がある。一般 $t$ の最高項の $r_1/K$ 比は
+$18t/(9t-1)$ であり、共鳴値でも Gaussian 値でもない。
+定理\ref{thm:fourfold-semisimple-lower-fibers}より一般点は $Z_1$ に属し、
+$q_{V_3}(0)=q_{V_3}$ から全 $V_3\subset Z_1$ を得る。
+
+$V_1,V_4$ の退化は、二次の標準形から一径数群で直接構成できる。
+\begin{align*}
+ B_{V_1}&=-40i(K+\tfrac95r_1)+\Theta_{54}/16+\Theta_{44}/48,\\
+ B_{V_4}&=-\tfrac12(K+\tfrac32r_0)+\Theta_{54}+\Theta_{44}/6
+\end{align*}
+および
+\[
+\begin{array}{c|c|c}
+ &g&u=(u_a,u_b,u_c,u_d)\\\hline
+ V_1&e^{2if}e^{ie/4}&(1/64,i/96,1/48,i/8)\\
+ V_4&e^{f/16}&(0,-4/3,-1/6,1/48)
+\end{array}
+\]
+を用いて、$b=g^{-1}\exp(\mathcal L_u)B$ とする。
+両点で全接次元・$G$ 軌道次元・$H$ 軌道次元は $(8,7,8)$ であり、
+非零共鳴定数を持つので順に $C_2^{\mathrm{oo}},\mathcal C^{(2)}_{8,0}$ に属す。
+Euler 基底の $h,z$ 重みを $h_j,z_j$ とすると、
+\[
+ b_{V_1}(t)=\sum_jt^{(6+h_j+z_j)/2}b_j\Theta_j,\qquad
+ b_{V_4}(t)=\sum_jt^{(10+5h_j+z_j)/10}b_j\Theta_j
+\]
+は非零係数を持つ全項で指数が非負整数となり、定数項はそれぞれ
+$q_{V_1},q_{V_4}$ と一致する。
+非零 $t$ では実際の $H$ 作用なので、これらは指定した成分内の多項式曲線である。
+従って $V_1\subset C_2^{\mathrm{oo}}$、$V_4\subset\mathcal C^{(2)}_{8,0}$ を得る。
+
+\subsection{零 modular 型全体を十次元成分へ入れる退化}
+
+$Q_0,Q_1,Q_2$ と $L_6=Q_0\wedge\wedge^2\langle Q_1,Q_2,a,b\rangle$ は
+定理\ref{thm:fourfold-quartic-ten-component}のものとする。
+パラメータ $t,\lambda$ に対して
+\begin{align*}
+ f_0&=1+tc+\lambda t^2a+\lambda t^3Q_0,\qquad k_1=b,\\
+ k_2&=c+\lambda t^2Q_0,\qquad
+ k_3=d-\lambda tb+\lambda t^2Q_1,\\
+ k_4&=Q_2+\lambda a+2\lambda tQ_0
+\end{align*}
+と置く。$\lambda t\ne0$ では、
+$a\mapsto a+1/(\lambda t^2),\ c\mapsto c+1/t$ による平行移動後の切断を
+上付き $'$ で表して
+\[
+ f_0=\lambda t^3Q'_0,\quad
+ k_2=-\lambda t a'+\lambda t^2Q'_0,\quad
+ k_3=\lambda t^2Q'_1,\quad
+ k_4=Q'_2+2k_2/t+\lambda a'
+\]
+となる。従って
+\[
+                   f_0\wedge\wedge^2\langle k_1,k_2,k_3,k_4\rangle
+\]
+の全点は $\mathcal C_{10,4}$ に属す。
+$t=0$ の Euler 像は、任意の六係数 $u,v,w,c_3,c_4,c_5$ に対して
+\begin{equation}\label{eq:fourfold-affine-unimodular-limit}
+ u\Theta_{48}+v\Theta_{50}+w\Theta_{51}
+   +\lambda(u\Theta_{42}+v\Theta_{44}+w\Theta_{45})
+   +c_3\Theta_{53}+c_4\Theta_{54}+c_5\Theta_{55}
+\end{equation}
+となる。
+これは一標本の退化ではない。第一行 $(u,v,w)$ が非零である
+\[
+ \rank\begin{pmatrix}u&v&w\\c_0&c_1&c_2\end{pmatrix}\le1
+\]
+の稠密開部分を、$\lambda$ を含む全七パラメータで覆う。
+決定式多様体は既約で、第一行が零の場合もその閉包に入る。
+従って固定模型の全点とその $G$ 飽和が十次元成分に含まれ、
+$U_{8,\mathrm{aff}}\subset\mathcal C_{10,4}$ が証明される。
+
+\subsection{新しい二つの七次元全成分}
+
+次の二点を取る。
+\begin{align*}
+ q_m={}&8\Theta_{17}+\Theta_{19}+2\Theta_{20}+4\Theta_{32}+5\Theta_{34}
+       -8\Theta_{35}+9\Theta_{43}+4\Theta_{44}-8\Theta_{45}\\
+      &\hspace{7mm}+2\Theta_{48}-2\Theta_{50}+5\Theta_{51}+\Theta_{55},\\
+ q_v={}&-\tfrac2{15}\Theta_{19}-\tfrac8{15}\Theta_{35}
+                  +\Theta_{42}+\tfrac13\Theta_{43}-\tfrac4{15}\Theta_{48}.
+\end{align*}
+$q_m$ は $H_8$ の点、$q_v$ は $V_2$ の点であり、いずれも階数四である。
+
+\begin{theorem}\label{thm:fourfold-affine-two-new-components}
+\[
+ \mathcal A_{7,\mathrm{mod2}}=\overline{Hq_m},\qquad
+ \mathcal A_{7,\mathrm{vert}}=\overline{Gq_v}
+\]
+は相異なる七次元全 Poisson 成分であり、一般最高次数は一、一般階数は四である。
+それぞれの稠密軌道上で全完成局所環は
+\begin{align*}
+ \widehat{\OO}_{\Pois,q_m}&\simeq
+       \C[[t_1,\ldots,t_7,x,y]]/(x^2,xy,y^2),\\
+ \widehat{\OO}_{\Pois,q_v}&\simeq
+       \C[[t_1,\ldots,t_7,a,b,c,d]]/I_v
+\end{align*}
+であり、
+\begin{equation}\label{eq:fourfold-affine-vertical-ideal}
+\begin{split}
+ I_v=\bigl(&a^2-\tfrac25ab-\tfrac{16}5b^2,
+ ac+\tfrac{40}{133}bc+\tfrac{4077}{2660}bd,
+ ad-\tfrac8{25}bd, d^2,\\
+ &c^3-\tfrac{6265}{82944}ab-\tfrac{2765}{10368}b^2,
+ bc^2, c^2d\bigr).
+\end{split}
+\end{equation}
+従って一般横断 Hilbert 関数と一般重複度は順に
+$(1,2)$・三、および $(1,4,5,1)$・十一である。
+一般 $G,H$ 軌道次元はそれぞれ $(6,7),(7,7)$ であり、
+一般 $G$ 安定化 Lie 代数は順に
+\[
+ \langle\partial_b,\partial_d-\tfrac12\partial_c-\tfrac18\partial_a\rangle,
+                   \qquad \langle\partial_b\rangle
+\]
+となる。
+\end{theorem}
+
+\begin{proof}
+全五十六方向から、次の正確な階数を得る。
+\[
+\begin{array}{c|c|c|c|c}
+ &\rank D_q&\dim T_q\Pois&\dim Gq&\dim Hq\\\hline
+ q_m&47&9&6&7\\
+ q_v&45&11&7&7
+\end{array}
+\]
+Lie 安定化核も全八自己同型方向で表示した空間と一致する。
+全 Jacobi 恒等式と非零 Pfaffian を正確に確認する。
+
+$q_m$ では軌道七方向を除いた全二法方向の二次障害が
+$(x^2,xy,y^2)$ を張る。
+四十七像方向を形式的陰関数定理で消去した全残余イデアルを $I$、
+法変数の最大イデアルを $\mathfrak m$ とすれば
+$I\subset\mathfrak m^2$ および
+$\mathfrak m^2\subset I+\mathfrak m^3$ である。
+$\mathfrak m^2/I$ に Nakayama を適用すると $I=\mathfrak m^2$ を得る。
+従って二次切断だけでなく全完成環が上の平方零環である。
+
+$q_v$ は $6\operatorname{id}+\mathcal L_h+\mathcal L_z$ の重み零の点である。
+Euler 列を昇順に選んだ全像補空間と軌道補空間から、法接空間には
+\begin{align*}
+ N_a&=\tfrac{21}{16}\Theta_{10}-\tfrac14\Theta_{14}
+                      +\tfrac12\Theta_{15}-\tfrac58\Theta_{23}+\Theta_{31},\\
+ N_b&=-\Theta_{23}+\Theta_{38},\\
+ N_c&=-2\Theta_{17}+\tfrac85\Theta_{25}+\Theta_{41},\\
+ N_d&=-\tfrac{135}{32}\Theta_{17}-\tfrac1{32}\Theta_{18}
+       +\tfrac{87}{32}\Theta_{25}-\tfrac12\Theta_{29}
+       +\tfrac18\Theta_{30}-\tfrac7{16}\Theta_{37}+\Theta_{47}
+\end{align*}
+を選べる。その重みは $(6,6,4,4)$ で全て正である。
+像四十五方向、軌道七方向、これら四方向を合わせた行列の階数は五十六である。
+
+全像変数を形式的に消去すると、重み零以下の像変数の解は零となる。
+実際、形式解は一意で重みを保ち、正重み法変数の非定数単項式は
+重み零以下の項を持てない。
+正重み像変数については、各方程式の線形係数が単元であり、
+右辺はより低い正重み変数だけを含む。重み順に消去すれば有限個の多項式で止まる。
+従ってここで得る残余は全法模型であり、Taylor jet ではない。
+
+元の全百二十八 Jacobi 式への再代入と線形行簡約から得る五十式のイデアルは、
+式\eqref{eq:fourfold-affine-vertical-ideal}の七式のイデアルと一致する。
+両方向の Gröbner 除算でこの一致を確認する。
+商には
+\[
+                 1,d,c,cd,c^2,b,bd,bc,b^2,a,ab
+\]
+という十一元の標準単項式基底があり、
+最大イデアル冪の次元は順に $11,10,6,1,0$ である。
+表示の非斉次式が $c^3$ と二次式を同一視するため、
+単なる標準単項式の通常次数を Hilbert 関数と呼ばず、
+乗算行列から最大イデアルの濾過を計算する。
+
+両横断環は零次元で、被約台は一点である。
+実際の七次元軌道と全完成環の積分解により、各点を通る全成分は唯一で、
+その閉包が表示した七次元成分となる。
+二者はアフィン閉部分の相異なる成分 $H_8,V_2$ であるから一致しない。
+既知の一次二成分とは modular ベクトルの一般根型が異なり、
+一般最高次数二以上の全成分とは閉じた次数条件により区別できる。
+軌道の稠密性とスキームを保つ群作用により、これらの横断環と重複度は一般値となる。
+\end{proof}
+
+以上、全アフィン二十三族の被約な帰属は完了した。
+この結論は特殊点での全成分の交叉スキーム、全特殊軌道の同型条件、
+各境界での冪零構造まで一括して決めるものではない。
+本節の再現資産は
+\texttt{scripts/verify\_fourfold\_affine\_membership.py} と
+\texttt{certificates/fourfold\_affine\_membership.json} である。
+実際の全パラメータ恒等式、全五十六方向の階数、重み付き全消去、
+イデアルの両包含を保持し、標本の一般化や有限 jet の外挿を用いない。

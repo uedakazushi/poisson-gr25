@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-07 / v0.21
+2026-12-07 / v0.22
 
 ## 四・五様体の全内在的分類
 
@@ -15,13 +15,18 @@ python3 scripts/verify_fourfold_quartic_components.py
 python3 scripts/verify_fourfold_quartic_ten_component.py
 python3 scripts/verify_fourfold_quartic_classification.py
 python3 scripts/verify_fourfold_cubic_classification.py --singular Singular
+python3 scripts/verify_fourfold_gaussian_cubic_fibers.py --singular Singular
+python3 scripts/verify_fourfold_cubic_boundary.py --singular Singular
 python3 scripts/verify_fourfold_quartic_nonzero.py --singular Singular
 python3 scripts/verify_fourfold_quadratic_classification.py --singular Singular
 python3 scripts/verify_fourfold_nilpotent_corrections.py
 python3 scripts/verify_fourfold_zero_covariant_corrections.py --singular Singular
 python3 scripts/verify_fourfold_zero_branch_membership.py --singular Singular
+python3 scripts/verify_fourfold_R1_membership.py
 python3 scripts/verify_fourfold_affine_components.py
 python3 scripts/verify_fourfold_affine_classification.py --singular Singular
+python3 scripts/verify_fourfold_affine_membership.py
+python3 scripts/verify_fourfold_affine_cube_membership.py
 python3 scripts/verify_fourfold_residual.py
 python3 scripts/verify_fourfold_rank_four_local.py
 python3 scripts/verify_fourfold_rank_two_degree.py
@@ -51,13 +56,18 @@ python3 scripts/verify_sixfold_q30_completion.py
 | `verify_fourfold_quartic_ten_component.py` | L6の全相互括弧とPfaffian、q2の全56方向の接12・実族10・全二法二次正則列、全Q[s]の二法核と二次像恒等式を検証。一般Hilbert関数(1,2,1)・重複度4、一般同型(s,λ²)、安定化自明・有理性には本文の全形式環と群作用の証明を併用。q0の真正三次初期式も検証するが、全quartic尽性・q0の唯一成分性は主張しない |
 | `verify_fourfold_quartic_classification.py` | 全56 Euler基底から、最高係数と四平行移動を除く全21変数98式を再構成。最上位14式と二つのtransvectantの線形包一致、SL2表現作用、純六次冪固定fiberの全ideal=(c0,c1,c2,w²)、Sym6残余零の半単純一点・冪零三点の全fiber、新Q7の全接7・G軌道7を検証。全四次開のスキーム同型と全層の帰属は本文の同変性・閉包の論証を併用。全素分解は未実施 |
 | `verify_fourfold_cubic_classification.py` | 純三次12方向の全8二次式、G6/B5/B4の幾何的素、実多項式写像からの消去、根基の両包含を検証。59非零剰余の各三乗所属と47平方非零はnilradical全体の三乗零とは区別する。新E9の全接9・実族9・非零Pfaffian、五根の全60三点像、全群作用・μ3・一般同型を確認。B4全fiber A4、B5幾何的一般全fiber A4×双数の線形階数・全パラメータ核・二次障害も検証 |
+| `verify_fourfold_gaussian_cubic_fibers.py` | Gaussian三次錐の全チャートの小行列式・単位ideal、五例外の全43低次消去と全128式再代入、Θ0の四被約枝、P1の全一法二重環、P3全族のC10への明示退化を検証。全Gaussian最高項の被覆と全成分性は本文の群作用・形式消去を併用 |
+| `verify_fourfold_cubic_boundary.py` | 非Gaussian三次の全最高項被覆、B5の全一変数例外（r=1/4と二次無理比率を含む）・固定fiberのideal、B4全境界、各枝の全帰属、三つの新全成分の全接/G/Hと安定化を検証。全43低次方向を保持 |
+| `verify_fourfold_R1_membership.py` | R1全族・P2族・全五パラメータ変形の元128式、実群作用での復元、全56=実族9+像44+法3、四次までの厳密所属からNakayamaによる全局所次元9と指定法切片の長さ10を検証。一般重複度10や指定点の唯一性は主張しない |
+| `verify_fourfold_affine_membership.py` | 三単根六族、二重根十二族、零modular全族の帰属、全パラメータpencil、H7/H9の正確純二次退化、一次の新七成分二つの全局所環を検証。A7,mod2は全二法m²、A7,vertは全四正法・長さ11・Hilbert(1,4,5,1)。cube四族は次の独立検証器 |
+| `verify_fourfold_affine_cube_membership.py` | 三重根の四アフィン成分をZ0/E9/C3_8,a∩C3_8,b/C3_9へ含める全係数多項式曲線を検証。全128式Q[t]/Q[r,t]恒等式、群作用による復元、全56接とG/H/実族の稠密次元、最高三次Pf非零・非三乗性を確認。有限jetによる存在推測ではない |
 | `verify_fourfold_quartic_nonzero.py` | 全56から21変数98式を再生成し、全evenの三変数ideal一致と五族Jacobi、単純根補題の全六消失次数、単純根切片のJ⊂R・R³⊂J・R²⊄J、全多重根二型の14×10行列と全例外値、残る六全fiberを検証。全H軌道の被覆・閉族の幾何と併せ、四次開の被約成分が正確八つであることを証明。巨大な全素分解・全境界の厚みは主張しない。保存JSONを入力にせず全式を再生成 |
 | `verify_fourfold_quadratic_classification.py` | 純二次全21方向の40式を共変量の半単純・冪零・零の三切片へ分け、幾何的素の交わりとのideal一致または根基五乗の包含をSingularで検証。全16一次・6定数方向の全パラメータ小行列式と全例外値、半単純最高項のfiber A4/A5とGaussian A8を認証。四共鳴点の全56接8・G軌道7・H軌道8・Pfaffianを検証し、既知一つと新三成分を分離。冪零・零の補正は次の二検証器が扱う |
 | `verify_fourfold_nilpotent_corrections.py` | 三正規化直線の全パラメータminorと全例外値、全16一次・6定数補正、唯一の交差fiberとその二枝の明示退化、四新成分の全Jacobi・接7・実族7・Pfaffian・分離不変量を検証。一般同型と安定化単位成分は群作用の証明を併用 |
 | `verify_fourfold_zero_covariant_corrections.py` | 零共変量全最高項の被覆、非Gaussian三代表の全fiber A4、Gaussian通常A5、半単純例外とC10への退化、冪零四型の全fiber idealを再構成。Θ7の全9変数11式、五絶対素との根基一致、冪零指数4をSingularで検証。三rank4枝を全成分数へ加算しない |
-| `verify_fourfold_zero_branch_membership.py` | R2/R3の全56接10、全G軌道7/8、固定重み、全46像方向の形式的消去と正重み有限グラフ、元の全128式への逆代入を検証。全法idealの一致からR2通常三重点・平方零長さ2、R3唯一全成分Z8・法長さ5を得る。R2三実曲線の既知成分帰属、Z8のμ3安定化を幾何証明と併用。R1一点の実三次曲線の全Jacobi、最高項のΘ0共役、Pfaffian、接・軌道も確認するがR1全帰属は未決 |
+| `verify_fourfold_zero_branch_membership.py` | R2/R3の全56接10、全G軌道7/8、固定重み、全46像方向の形式的消去と正重み有限グラフ、元の全128式への逆代入を検証。全法idealの一致からR2通常三重点・平方零長さ2、R3唯一全成分Z8・法長さ5を得る。R2三実曲線の既知成分帰属、Z8のμ3安定化を幾何証明と併用。R1一点の実三次曲線の全Jacobi、最高項のΘ0共役、Pfaffian、接・軌道も確認するがR1全帰属は別のR1検証器が扱う |
 | `verify_fourfold_affine_components.py` | 二つの次数一代表の全56 Jacobi接9・G軌道7・全二法障害m²、Pfaffian、反転固定、全modular四模型の18/13/12/12変数・14/9/8/9式を検証。全完成環・一般重複度3は実G作用の形式的積分解とNakayamaを併用。一般安定化Ga×μ2はmodularベクトルとPfaffian支持から証明 |
-| `verify_fourfold_affine_classification.py` | modular四全模型から、三単根15被約点とS3の七軌道、二重根九基底曲線と四つの異なる定数核跳躍、三重根五成分と全例外値、零modularの共通因子行列式模型を検証。根基・定数線形系の両包含と全小行列式をSingularで確認。群軌道・素性・非包含の幾何と合わせ、次数≤1のrank4被約台が正確23成分（8×2,7×21）と証明。全56空間の成分への帰属は別問題 |
+| `verify_fourfold_affine_classification.py` | modular四全模型から、三単根15被約点とS3の七軌道、二重根九基底曲線と四つの異なる定数核跳躍、三重根五成分と全例外値、零modularの共通因子行列式模型を検証。根基・定数線形系の両包含と全小行列式をSingularで確認。群軌道・素性・非包含の幾何と合わせ、次数≤1のrank4被約台が正確23成分（8×2,7×21）と証明。全56空間の成分への帰属はaffine_membershipとaffine_cube_membershipで別途検証 |
 | `verify_fourfold_rank_four_local.py` | 元の31変数・105全式を再生成し、定数4と正重み方向の分解、行列式1の二次座標変更、cだけを単元とする六pivot、全行操作行列と三次二方向の多項式左逆を検証。一次一・二次六・三次二の全消去から全22変数模型を得る。元の105式を全て保持するが、22変数idealの巨大展開・最小素分解は未実施 |
 | `verify_fourfold_residual.py` | 共通並進因子のL10、全接14・軌道7・実族込み11、全三法の五二次式と全三次生成、優越四族上の全kernel・二次障害恒等式を検証。一般重複度5を本文と併せ認証。全31偏差模型105式・次数≤8と全rank≤2の23変数164式・次数≤9を再生成し係数ハッシュを比較 |
 | `verify_fourfold_rank_two_degree.py` | 全213 Jacobi+Pfaffian二次式からquartic開の40像・15自由の有限消去とGaussian全minor一致、純cubic18 Segre minors、二SL2型×四層の全40法微分の同時三角化、純二次G3の二代表の全微分rank40を検証。次数収縮の幾何証明と合わせ、非Gaussian rank≤2の次数≤2を証明 |
@@ -84,6 +94,13 @@ Borel固定点定理から全成分捕捉へ進む論理、族次元と全接次
 
 ## 現行成果の検証と論理点検
 
+全被約33成分の統合定理は `thm:fourfold-full-reduced-classification`。全点を最高次数4・3・2・1以下で覆い、全rank≤2分類も併用する。相異性は各構成時の不変量と一般次数・階数・軌道次元で確認した。C11は一般最高次数二であり、次数別の成分数は8,5,16,4。独立した担当者も全被覆・例外・次数配分・七新成分の分離を点検した。
+
+Gaussian三次の全チャート・五例外、非Gaussian三次の全特殊値・B4境界、R1全族、アフィン全帰属には新しい五検証器を用い、五本とも証明書生成と通常の全再計算・照合がPASSした。非Gaussianの全パラメータ被覆では、Smith不変因子、階数例外とpivotだけの例外、局所化環上のideal一致、r=1/4と二次無理比率への特殊化、proper incidenceとB4全境界の包含を別担当も読解監査した。R1の全三法計算とcube全四族の通常照合は別担当も実行し、正確恒等式と全族包含の論理を点検した。A7,vertは別実装で全56方向・全128式・全正四法idealの一致を再構成し、乗算行列から極大idealの冪の次元11,10,6,1,0、Hilbert(1,4,5,1)を確認した。固定最高項の長さ、指定横断切片の長さ、全成分の一般重複度を区別する。形式証明器と外部査読は未実施である。
+
+既存affine_classificationとzero_branch_membershipの計算内容は変更せず、証明書の未帰属を示す説明を、別の全帰属検証器への参照へ更新した。これは算術部分の再計算と区別する。
+
+
 四次開の被約八成分、純三次の被約三成分と新E9、Θ7のR2/R3全局所環と新Z8、アフィンrank4の被約二十三成分について、新しい四検証器の通常全再計算がPASSした。証明書を持つ三検証器は生成と通常照合の双方を実行した。四次・アフィンは別担当も通常実行し、三次・零共変量の全局所環は親側でも通常実行した。全既存検証器の一括再実行ではない。
 
 四次の全被覆では、A≠0の正規化、Pの単純根がAの根でない全消失次数の補題、evenの五閉族、単純根の三根基ideal、P=u⁵/u³v²とLの全型を独立点検した。二つのtransvectantから別に組んだ14×10行列でも、全小行列式の根と正確階数を確認した。アフィン分類では、三単根S3、二重根の重複した跳躍点、三重根五成分、非退化定数項の直交補空間からの共通因子、型をまたぐ非包含を独立点検した。
@@ -94,7 +111,7 @@ Borel固定点定理から全成分捕捉へ進む論理、族次元と全接次
 
 一次二成分については、証明書生成と通常照合がPASSした。別担当が128独立Jacobi二次式を明示微分する密行列計算でも、全階数47・G軌道7・全法2・独立二次障害3を確認した。実G作用による形式的七変数積分解、全像消去後のNakayamaによるI=m²、Pfaffian支持による二成分の区別、modularベクトルのS3安定化からGa×μ2を得る論理も独立に点検した。全四次21模型は証明書JSONの読出しを使わず、毎回全98式・transvectant・純冪fiberを再生成し、作成担当と別担当の通常実行がPASSした。
 
-冪零・零共変量の新二検証器も `--write` による生成と通常照合がPASSした。零共変量にはSingular 4.4.1を用い、終了コードだけでなく成功標識とエラー出力不在も確認した。冪零型の四新7成分では、別担当が全56方向の接7・H軌道7を再計算した。G軌道はA/B/Dで7、Cで6である。最高二次部分のLie表示が一意であること、Aの最高階数4とB/C/Dの最高階数2、後三者の相異なるρ不変量による分離、Cの一般スカラー同型がλ=μとなる重み比較も独立に点検した。固定最高項fiberの分類は全rank4尽性を意味しない。Θ7のR2/R3の全成分帰属には別途全局所環の計算を用い、R1は未決である。
+冪零・零共変量の新二検証器も `--write` による生成と通常照合がPASSした。零共変量にはSingular 4.4.1を用い、終了コードだけでなく成功標識とエラー出力不在も確認した。冪零型の四新7成分では、別担当が全56方向の接7・H軌道7を再計算した。G軌道はA/B/Dで7、Cで6である。最高二次部分のLie表示が一意であること、Aの最高階数4とB/C/Dの最高階数2、後三者の相異なるρ不変量による分離、Cの一般スカラー同型がλ=μとなる重み比較も独立に点検した。固定最高項fiberの分類は全rank4尽性を意味しない。Θ7のR2/R3の全成分帰属には別途全局所環の計算を用い、R1全族のC3_9への包含はR1検証器と本文で決定した。
 
 冪零fiberの全被覆・全残余ideal・交差二枝の全パラメータ退化を公表節とコードで独立点検し、一般最高共変量が非零冪零であるrank4全成分が正確四つという帰結も確認した。零共変量では、全Grassmannian/Borelチャートの被覆、単位minorとSchur補、Gaussian基点の正則性と正重み収縮、Θ7の五幾何的素と冪零指数4、Θ16の指数3、Θ22の全idealとC10退化を別担当も点検した。新四次成分Q7についても、別担当が全56 Jacobi階数49・G/H軌道7・安定化Lieと非零Pfaffianを独立に再計算した。さらに元の全128 Jacobi式へ直接代入し、異なる単項式順序lexでA=0の半単純・冪零二fiberのideal一致を再確認した。L=0点の既知成分への退化恒等式、非零二点の同一G軌道への帰属、有限成分も含めた全安定化群Gaと全非零スカラー倍のG同型、A=0層の尽性の論理も独立に点検した。
 
@@ -353,7 +370,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-07のv0.21統合版をLuaLaTeX・latexmkで304ページへ組版した。最終ログに未解決参照・引用・Overfull/Underfull・LaTeX/Package警告はない。全304ページの370397字形の境界を機械検査し、用紙外の字形はなかった。追加部分の定理・証明・数式を含む代表十ページ（63、65、66、69、70、89、90、94、96、98ページ）を画像でも確認し、欠け・重なり・文字化けは見られなかった。最終組版後もこの十ページの画像が同一であることを確認した。これは全ページの目視点検ではない。到達可能なTeX 75ファイル、631個のラベル、717参照箇所を検査し、未定義・重複と入力ファイルの欠落はなかった。ローカルMarkdownリンクの参照先も確認した。六様体の既存33成分と延長結果の本文・証明資産は保持する。PDFとSyncTeXはbuildへ出力され、Gitでは追跡しない。環境固有の修復パスはリポジトリに収録しない。VS Code UIでの操作は未確認。
+2026-12-07のv0.22統合版をLuaLaTeX・latexmkで329ページへ組版した。最終ログに未解決参照・引用・Overfull/Underfull・LaTeX/Package警告はない。全329ページの399279字形の境界を機械検査し、用紙外の字形はなかった。追加部分の定理・証明・数式・分類表を含む代表十ページ（69、74、77、105、117、118、119、120、149、150ページ）を画像でも確認し、欠け・重なり・文字化けは見られなかった。これは全ページの目視点検ではない。到達可能なTeX 81ファイル、672個のラベル、774参照箇所を検査し、未定義・重複と入力ファイルの欠落はなかった。ローカルMarkdownリンクの参照先も確認した。六様体の既存33成分と延長結果の本文・証明資産は保持する。PDFとSyncTeXはbuildへ出力され、Gitでは追跡しない。環境固有の修復パスはリポジトリに収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

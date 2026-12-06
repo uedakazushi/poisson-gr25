@@ -1,6 +1,6 @@
 # poisson-gr25
 
-2026-12-07 / v0.21
+2026-12-07 / v0.22
 
 ## 最優先目標
 
@@ -12,7 +12,7 @@ Euler同型による全bivector空間に、制限後のJacobi条件を直接課�
 
 | 対象 | 全変数 | 今回までに認証した成分と全捕捉 | 再開先 |
 | --- | ---: | --- | --- |
-| 四様体 Y4 | 56 | **全成分下界26（16,11,10,9×2,8×12,7×9）**。一般rank2全成分は正確四つ。四次開は正確8成分、純三次は正確3成分、次数一以下のrank4部分は正確23成分。全56方向で新9成分E9と一般重複度5の新8成分Z8を認証 | [内在的分類](notes/intrinsic_classification.md)・[四次尽性](notes/fourfold_quartic_nonzero.md)・[三次層](notes/fourfold_cubic_classification.md)・[零共変量の全局所環](notes/fourfold_zero_branch_membership.md) |
+| 四様体 Y4 | 56 | **全被約成分は正確33個（16,11,10,9×3,8×14,7×13）**。一般rank2は4成分、rank4は29成分。全三次最高項の43補正方向、全二次補正、アフィン23部分の全帰属を含めて尽くす | [全33成分の入口](notes/fourfold_full_classification.md)・[三次全fiber](notes/fourfold_gaussian_cubic_fibers.md)・[非Gaussian三次](notes/fourfold_cubic_boundary.md)・[アフィン全帰属](notes/fourfold_affine_membership.md) |
 | 五様体 Y5 | 126 | 認証済み21/16/16成分。全定数A10捕捉、半単純水平定数の全同型、一般A3/S2と全接38/39。全28局所模型を高々127式へ縮約 | [定数軌道と局所縮約](notes/fivefold_constant_strata.md)・[全局所模型](notes/fivefold_full_local.md)・[全固定scheme](notes/fivefold_radical_fixed.md) |
 | 六様体 Gr(2,5) | 252 | 認証済み33成分。純被約尽性と混合全捕捉。q30の全五次初期idealを決定、局所次元26/27は未決 | [六様体の全捕捉](notes/mixed_fixed_atlas.md)・[全五次局所計算](notes/sixfold_q30_completion.md) |
 
@@ -22,17 +22,17 @@ Euler同型による全bivector空間に、制限後のJacobi条件を直接課�
 
 一般rank4では [10次元成分](notes/fourfold_quartic_ten_component.md) を六次元線形Poisson空間のG飽和として構成した。一般正規形は λq_s、q_s=Θ1+Θ0+Θ11+sΘ7 で、s≠1。一般同型はsの一致とλ~−λで決まり、G安定化群は自明。Pf(q_s)=(1−s)(ac−b²)^3 で、s=1はGaussian境界となる。一般全接12、一般横断Hilbert関数(1,2,1)・長さ4を全56方向から認証した。さらに [純二次分類と低次補正](notes/fourfold_quadratic_classification.md) から、一般に被約・滑らかな8次元全成分を三つ得た。これらの一般G軌道は7次元である。
 
-全21方向の純二次Poissonスキームの被約台は、次元7・4が四つ・3の正確六成分に分類した。半単純非零に加えて [冪零](notes/fourfold_nilpotent_corrections.md)・[零共変量](notes/fourfold_zero_covariant_corrections.md) の最高項についても、全一次16・定数6方向の補正fiberを決定した。冪零型では通常A4、共鳴点のA5、Gaussian A8に加え、二つのA5がA4で交わるfiberが現れる。この解析から新しい滑らかな7次元・rank4全成分を四つ得て、一般最高共変量が非零冪零である全成分はこの四つで尽くした。零共変量のGaussian型には非被約fiberもある。Θ7の三rank4枝のうち、R2の稠密軌道を通る全成分は既知の三つと決定し、R3から新しい8次元全成分Z8を認証した。R1の全成分帰属は残る。固定最高項fiberの分類と、全成分の尽性を区別する。
+全21方向の純二次Poissonスキームの被約台は、次元7・4が四つ・3の正確六成分に分類した。半単純非零に加えて [冪零](notes/fourfold_nilpotent_corrections.md)・[零共変量](notes/fourfold_zero_covariant_corrections.md) の最高項についても、全一次16・定数6方向の補正fiberを決定した。冪零型では通常A4、共鳴点のA5、Gaussian A8に加え、二つのA5がA4で交わるfiberが現れる。この解析から新しい滑らかな7次元・rank4全成分を四つ得て、一般最高共変量が非零冪零である全成分はこの四つで尽くした。零共変量のGaussian型には非被約fiberもある。Θ7の三rank4枝のうち、R2の稠密軌道を通る全成分は既知の三つと決定し、R3から新しい8次元全成分Z8を認証した。[R1全族](notes/fourfold_R1_membership.md) は全パラメータの実変形によって新しい三次九次元全成分C3_9に含まれる。固定最高項fiberの分類に、各枝の全成分への包含を組み合わせる。
 
-[次数一以下の層](notes/fourfold_affine_components.md) にある二つの7次元・rank4全成分では、各代表の全完成局所環が `C[[t1,…,t7,x,y]]/(x²,xy,y²)`、一般重複度3である。各成分は稠密G軌道を持ち、一般安定化群は `Ga×μ2`。さらに [全アフィンrank4分類](notes/fourfold_affine_classification.md) により、次数一以下という閉部分内のrank4被約台は正確23成分、次元は8が二つ、7が二十一個と決定した。modularベクトル場の三単根・二重根・三重根・零の四型から、それぞれ6・12・4・1成分を得る。この23を全56変数の成分数へ加算しない。各部分の全Poisson成分への帰属が次の問題である。
+[次数一以下の層](notes/fourfold_affine_components.md) にある二つの7次元・rank4全成分では、各代表の全完成局所環が `C[[t1,…,t7,x,y]]/(x²,xy,y²)`、一般重複度3である。各成分は稠密G軌道を持ち、一般安定化群は `Ga×μ2`。さらに [全アフィンrank4分類](notes/fourfold_affine_classification.md) により、次数一以下という閉部分内のrank4被約台は正確23成分、次元は8が二つ、7が二十一個と決定した。modularベクトル場の三単根・二重根・三重根・零の四型から、それぞれ6・12・4・1成分を得る。この23を全56変数の成分数へ加算しない。[全23部分の帰属](notes/fourfold_affine_membership.md) と [三重根四族](notes/fourfold_affine_cube_membership.md) は全て決定した。追加の一次全成分A7,mod2とA7,vertはいずれも七次元で、一般重複度は3と11。後者の全法環はHilbert関数(1,4,5,1)を持つ。
 
-[四次最高項の全開部分](notes/fourfold_quartic_classification.md) は `Gm × A4 × X21`、X21は21変数・98全式であり、最上位14式を二つのtransvectant恒等式へ移す。[全四次開の被約尽性](notes/fourfold_quartic_nonzero.md) により、正確8成分（Gaussian16、C10、D_CとE9の9次元二つ、C4・D_A・D_Bの8次元三つ、Q7）で尽くされる。二元五次残余Pの単純根と多重根を分け、単純根が六次残余Aの根にならない補題、飽和ideal、残る六つの全fiberを使って全点を覆う。最高次数四の一般rank4全成分は正確七つであり、未知の全成分は次数三以下に限られる。
+[四次最高項の全開部分](notes/fourfold_quartic_classification.md) は `Gm × A4 × X21`、X21は21変数・98全式であり、最上位14式を二つのtransvectant恒等式へ移す。[全四次開の被約尽性](notes/fourfold_quartic_nonzero.md) により、正確8成分（Gaussian16、C10、D_CとE9の9次元二つ、C4・D_A・D_Bの8次元三つ、Q7）で尽くされる。二元五次残余Pの単純根と多重根を分け、単純根が六次残余Aの根にならない補題、飽和ideal、残る六つの全fiberを使って全点を覆う。最高次数四の一般rank4全成分は正確七つであり、残る次数三以下も下記の全補正・帰属を用いて尽くされる。
 
 [純三次部分](notes/fourfold_cubic_classification.md) は正確三成分、次元6・5・4である。`q=Θ2−Θ6+Θ12−Θ28` と `β=Θ1+q` から新9次元全成分 `E9=closure((G×Gm)β)` を得た。全56接9と実族9が一致し、一般に滑らか。一般安定化群はμ3、一般同型はλ~−λとなる。B4の稠密最高項の全低次fiberはA4、B5の幾何的一般最高項ではA4×双数環である。純三次三成分を全成分数へ別途加算しない。
 
 [零共変量の全局所環](notes/fourfold_zero_branch_membership.md) から得たZ8は稠密G軌道を持ち、一般安定化群μ3、一般重複度5である。代表での全完成環は `C[[t1,…,t8,u,v]]/(uv,u³,v³)`、法Hilbert関数は(1,2,2)。R2の代表では全完成環の被約法部分が通常三重点となり、通過する全成分はC4、C^(2)_(8,0)、C^(2)_(8,2)の正確三つである。法nilradicalは平方零・長さ2。いずれも全56方向の有限消去から得る全局所環であり、有限jetのみの結論ではない。
 
-**次は次数三以下に残るrank4の全尽性**を調べる。既知のrank4全成分は22個（10、9×2、8×12、7×7）で、全体の26は下界である。優先するのはGaussian三次最高項の接跳躍層、B5の特殊値・B4の境界、Θ7のR1、アフィン23成分の全成分帰属である。R1から三次へ出る実曲線は最高項がΘ0とLevi共役になるため、Gaussianの特異三次層を先に調べる。全31模型の原点Pfaffian c≠0の開を与える [全22変数模型](notes/fourfold_rank_four_local.md) も併用する。cの冪だけを分母とする九消去で全105式を保持する模型であり、全最小素分解は未実施。特殊定数層を一般標本だけで除外しない。
+**四様体の全被約尽性は完了した。** [全33成分](notes/fourfold_full_classification.md) の証明は最高次数4・3・2・1以下の全点被覆による。三次最高項からはC3_9、C3_8,a、C3_8,b、C3_7,G、C3_7,ngの五全成分を得る。二つの八次元成分と非Gaussian七次元成分は一般に滑らかであり、Gaussian最高項の七次元成分は全完成環 `C[[7,x]]/(x²)`・一般重複度2を持つ。C3_9の指定横断閉切片は長さ10・Hilbert(1,3,3,3)だが、これを一般重複度とは同一視しない。次はC3_9の一般全局所構造・全安定化と商、33成分の交叉スキーム・全特殊軌道を決める。既存の [全22変数模型](notes/fourfold_rank_four_local.md) は厚みと交叉の解析に保持する。Y5・Y6の全成分尽性は引き続き未解決である。
 
 五様体の一般的な定数構造は三パラメータQ(α,β,γ)で表せ、同型条件はαとβの交換だけである。全接空間はα=β=1で39、それ以外で38。Q000の全28法模型ではBianchi恒等式により362係数式を高々127式へ縮約した。生成本数の上限であり、全展開・最小素分解や特殊定数層の解決ではない。
 

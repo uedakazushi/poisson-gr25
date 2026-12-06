@@ -1,0 +1,614 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.22
+\section{非Gaussian三次最高項の全補正と三つの全成分}
+\label{sec:fourfold-cubic-boundary}
+
+本節では、最高三次項が
+$\mathcal B^{(3)}_5\cup\mathcal B^{(3)}_4$ の非Gaussian部分にある
+全Poisson構造を分類する。
+二次二十一・一次十六・定数六の全四十三方向を残し、
+一般ファイバーだけでなく全特殊値と境界を扱う。
+Gaussian三次最高項の補正は別の問題として区別する。
+
+\subsection{最高三次項の全被覆}
+
+$Q_0=ac-b^2$ と置く。
+前節の $L^{(3)}_4$ の元を
+\[
+                 B\Theta_0+C\Theta_2+D\Theta_6+E\Theta_{11}
+\]
+と書く。この元のPfaffianは
+\[
+                         (BE+CD)Q_0^3
+\]
+であり、非Gaussian条件は $BE+CD\ne0$ である。
+
+\begin{lemma}\label{lem:fourfold-cubic-b5-cover}
+$\mathcal B^{(3)}_5\setminus\mathcal G^{(3)}_6$ の全点は、
+Levi作用によって次のいずれかに移る。
+\begin{align*}
+ q_t&=\Theta_0+t(\Theta_2+\Theta_6)+\Theta_{11},
+                       &&1+t^2\ne0,\\
+ q_E&=\Theta_2+\Theta_6+\Theta_{11},\\
+ q_r&=\Theta_2+r\Theta_6,&&r\ne0,1,\\
+ q_B&=\Theta_0+\Theta_2+\Theta_6,\\
+ q_S&=\Theta_2+\Theta_6.
+\end{align*}
+これは代表の重複を許す全被覆である。
+\end{lemma}
+
+\begin{proof}
+$L^{(3)}_4$ は $f$ と対角群で保たれる。
+従って $\mathrm{SL}_2$ のBorel部分群 $B_f$ に不変である。
+$\mathrm{SL}_2/B_f\simeq\mathbb P^1$ 上のincidence
+\[
+ \{(gB_f,x)\mid x\in gL^{(3)}_4\}\subset
+             \mathbb P^1\times W_3
+\]
+は閉じており、第二射影はproperである。
+よって $\mathrm{SL}_2L^{(3)}_4$ 自体が閉じ、
+$\mathcal B^{(3)}_5$ の全点を覆う。
+
+$f$ の指数作用は
+\[
+ (B,C,D,E)\longmapsto
+ (B+s(C-D)+s^2E,\ C+sE,\ D-sE,\ E).
+\]
+$E\ne0$ なら $C=D$ とでき、そのとき
+$B'=B-(C-D)^2/(4E)$ である。
+$B'E\ne0$ では中心と対角群によって $B'=E=1$ とする。
+$B'=0$ なら非Gaussian条件から $C=D\ne0$ なので、
+$C=D=E=1$ とできる。
+
+$E=0$ では $CD\ne0$。
+$C\ne D$ なら $f$ で $B$ を消し、$C=1$ とする。
+$C=D$ なら、$B$ の零・非零に従って $q_S,q_B$ を得る。
+ここでは $h$ の重みが $5,3,3,1$、
+中心の重みが四方向で等しいことを用いた。
+\end{proof}
+
+同じ計算で、$BE+CD=0$ の部分は
+\[
+ -\Theta_0+\Theta_2+\Theta_6+\Theta_{11},\quad
+ \Theta_{11},\quad\Theta_2,\quad\Theta_6,\quad\Theta_0,\quad0
+\]
+の有限代表で覆える。以下ではこれらを非Gaussianの一般計算へ含めない。
+
+\subsection{全四十三方向の消去と一変数族}
+
+固定した純三次項を $q$ とし、
+$q+\pi_2+\pi_1+\pi_0$ に全Jacobi条件を課す。
+純三次条件のほかに残る式は
+\begin{align}
+ [q,\pi_2]&=0,\notag\\
+ 2[q,\pi_1]+[\pi_2,\pi_2]&=0,\notag\\
+ [q,\pi_0]+[\pi_2,\pi_1]&=0,\label{eq:fourfold-cubic-lower-all}\\
+ 2[\pi_2,\pi_0]+[\pi_1,\pi_1]&=0,\notag\\
+ [\pi_1,\pi_0]&=0.\notag
+\end{align}
+最初の核のうち、独立な実際の並進微分を選び、
+その補空間を二次法方向とする。
+選んだ並進部分群の作用と逆作用は有限多項式なので、
+この操作はアフィン空間因子を取り出すスキーム同型である。
+残る一次・定数項は、各Jacobi写像の独立な列と行を選んで消去する。
+核が残る場合には、その全座標も自由変数として保持する。
+最後の二式と各余核成分を捨てない。
+
+\begin{proposition}\label{prop:fourfold-cubic-qt-uniform}
+$t\ne0$, $1+t^2\ne0$ の全ての $q_t$ において、
+固定最高項ファイバーは
+\[
+                 \mathbb A^4\times
+                 \operatorname{Spec}\mathbb C[\epsilon]/(\epsilon^2)
+\]
+である。$t=0$ では
+\[
+                 \mathbb A^3\times
+                 \operatorname{Spec}\mathbb C[a,\epsilon]/(\epsilon^3)
+\]
+となる。後者の被約正規形は $q_0+a\Theta_7$ である。
+両場合の全被約部分は $\mathcal C_{10,4}$ に属する。
+\end{proposition}
+
+\begin{proof}
+$\mathbb Q[t]$ 上で全Jacobi行列のSmith標準形を取る。
+次数零の写像は階数六で、非単元の不変因子を持たない。
+次数一・二の写像はいずれも階数十六で、
+非単元の不変因子は $1+t^2,1+t^2$ の二つである。
+並進行列は階数四で、唯一の非単元因子は $t$。
+従って表示した開集合の全点で、前節の
+\[
+ N_t=-t\Theta_5+t\Theta_8+3\Theta_9-\Theta_{14}-\Theta_{15}
+                                      +3t\Theta_{16}
+\]
+と並進四方向が二次核を張る。
+実際、この五列の唯一の非単元Smith因子も $t$ である。
+
+一次Jacobi行列に $[N_t,N_t]$ の列を加えた行列は階数十七で、
+非単元因子は $1+t^2,1+t^2,t(1+t^2)$。
+従って全ての指定した $t$ で $\epsilon^2=0$ が必要となり、
+一次・定数写像の単射性から残る補正は零となる。
+逆の代入も全Jacobi条件を満たす。
+
+$t=0$ では並進像は三次元である。
+二次法方向を
+$a\Theta_7+\epsilon(-3\Theta_9+\Theta_{14}+\Theta_{15})$
+と取ると、一次・定数の消去後の全イデアルは正確に
+$(\epsilon^3)$ になる。
+被約部分の表示と $L_6$ の包含から帰属が従う。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-cubic-qr-uniform}
+\[
+ A_r=-\tfrac13\Theta_5+\tfrac r3\Theta_8+\Theta_{16},
+ \qquad B_r=-r\Theta_{14}+\Theta_{31}
+\]
+と置く。次の六値を除く全ての非Gaussian $q_r$ において、
+\[
+                   r\notin\{-2,-1,1,2,3/8,4/7\},
+\]
+全固定最高項ファイバーは、並進 $\mathbb A^4$ と
+\begin{equation}\label{eq:fourfold-cubic-qr-ring}
+ \operatorname{Spec}
+ \frac{\mathbb C[u,v]}
+ {(u^3,u^2v,(r^2+7r-4)uv,(4r-1)v^2)}
+\end{equation}
+の積である。$u,v$ は二次補正 $uA_r+vB_r$ の座標である。
+\end{proposition}
+
+\begin{proof}
+次数零、一、二のJacobi写像の一般階数は $6,16,15$。
+定数倍を除いた非単元Smith因子は、それぞれ
+\[
+ r+2;\qquad
+ r,\ r(r-2)(r+1)(8r-3);\qquad
+ r-1,\ r(r-1)(7r-4)
+\]
+である。並進四列の非単元因子は $r+1$。
+並進と $A_r,B_r$ の六列も、同じ非単元因子 $r+1$ を持つ。
+これが二次核の全被覆と、除いた階数例外の尽性を与える。
+
+全四十三方向の消去を一度 $\mathbb Q(r)$ 上で行う。
+一次・定数の選択小行列式は、非零定数倍を除き
+\begin{align*}
+ &r^8(r-2)(r+1)(r+2)(3r-1)(8r-3),\\
+ &r^3(r-1)(r+2)(29r-12)
+\end{align*}
+である。従って、上の六値のほかに
+$r=1/3,12/29$ を除けば同じ消去が全点で有効である。
+
+消去後の各残余式は $u^iv^j$ と $r$ の有理式の積である。
+分母は上の開条件の単元だけである。
+同じ単項式ごとに係数イデアルの最大公約式を取ると、
+必要な最小生成元は
+\[
+ u^3,\quad u^2v,\quad uv^2,\quad
+ (r^2+7r-4)uv,\quad(r-1)(4r-1)v^2.
+\]
+これは一般点での根基比較ではなく、係数環を局所化した全イデアルの等式である。
+$r-1$ は単元であり、
+$r^2+7r-4$ と $4r-1$ は互いに素なので $uv^2$ は冗長である。
+これで式\eqref{eq:fourfold-cubic-qr-ring}を得る。
+小行列式だけの余分な根 $1/3,12/29$ では、全四十三方向を別に消去し、
+両方で正確に $(u^3,uv,v^2)$ を得る。
+これは表示した式の特殊化に一致する。
+\end{proof}
+
+この命題にはJacobi階数だけでは見えない特殊化が含まれる。
+一般の残余環は $(u^3,uv,v^2)$ による長さ四の環であるが、
+$r^2+7r-4=0$ では $(u^3,u^2v,v^2)$ による長さ五になる。
+被約台は変わらない。
+一方、$r=1/4$ では $(u^3,uv)$ となり、被約 $v$ 直線が現れる。
+その全被約正規形は
+\begin{equation}\label{eq:fourfold-cubic-quarter-family}
+ p_b(v)=\Theta_2+\tfrac14\Theta_6
+       +v(-\tfrac14\Theta_{14}+\Theta_{31})
+       -v^2(\tfrac12\Theta_{51}+2\Theta_{52}).
+\end{equation}
+
+\subsection{残る全ファイバー}
+
+\begin{proposition}\label{prop:fourfold-cubic-special-fibers}
+残る全非Gaussian最高項の固定ファイバーは、
+以下の残余環と、表示した実際の並進因子との積である。
+\begin{enumerate}
+ \item $q_E$ では並進因子は $\mathbb A^4$、残余環は
+ $\mathbb C[u]/(u^2)$。
+ \item $q_B$ では並進因子は $\mathbb A^4$、残余環は
+ $\mathbb C[u,v]/I_B$、ただし
+ \begin{align*}
+ I_B=(&32u^3-21u^2v-1056uv^2+725v^3,\\
+     &995u^2v^2-3107v^4,\quad995uv^3-1549v^4,\quad v^5).
+ \end{align*}
+ これは長さ十のArtin環である。
+ \item $q_{-1}$ では並進因子は $\mathbb A^3$、残余環は
+ \[
+       \mathbb C[a,u,v,b]/(u^3,av,uv,v^2,bu).
+ \]
+ 被約正規形は
+ \[
+                   q_++a\Theta_7+b(\Theta_{17}+\Theta_{41}).
+ \]
+ \item $q_2$ では並進因子は $\mathbb A^4$、残余環は
+ \[
+ \mathbb C[u,v,w]/(uv,v^2,wu,u^3+\tfrac{1053}{256}wv).
+ \]
+ 被約正規形は
+ \[
+       q_2+w(-\tfrac12\Theta_{17}+\tfrac34\Theta_{25}+\Theta_{41}).
+ \]
+ \item $q_{3/8}$ では並進因子は $\mathbb A^4$、残余環は
+ $\mathbb C[u,v,w]/(u,v,w)^2$。
+ \item $q_{4/7}$ では並進因子は $\mathbb A^4$、残余環は
+ \[
+       \mathbb C[u,v,w]/(u^3,uv,v^2,uw,vw,w^2).
+ \]
+ \item $q_{-2}$ では並進因子は $\mathbb A^4$、残余環は
+ \[
+       \mathbb C[u,v,w]/(u^3,uv,v^2,wv).
+ \]
+ 被約正規形は $q_{-2}+w\Theta_{42}$。
+ \item $q_S$ では並進因子は $\mathbb A^4$、残余環は
+ \begin{equation}\label{eq:fourfold-cubic-symmetric-ring}
+ \frac{\mathbb C[u,v,w,\eta]}
+ {((u-11v)(u-2v)(4u+v)(4u+37v),
+                (u-2v)w,u\eta,v\eta,w\eta,\eta^2)}.
+ \end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+各点で式\eqref{eq:fourfold-cubic-lower-all}を全て用いる。
+二次核から並進を除いた方向を、Euler添字の順に補完する。
+例えば $q_{-1}$ では
+\[
+ \Theta_7,\quad
+ -\tfrac13\Theta_5-\tfrac13\Theta_8+\Theta_{16},\quad
+ \Theta_{14}+\Theta_{31}
+\]
+を取り、一次核の一座標も保持する。
+$q_S$ では
+\[
+ A_1,\quad
+ -\tfrac13\Theta_5-\tfrac23\Theta_8+\Theta_{24},\quad
+ -\Theta_{14}+\Theta_{31},\quad
+ \tfrac43\Theta_{18}+\tfrac13\Theta_{30}+\tfrac13\Theta_{37}+\Theta_{47}
+\]
+が二次法方向になる。
+各場合で、独立な一次・定数Jacobi列の係数は有理数の非零定数である。
+従ってグラフ関係の消去は、原点近傍だけでなく全アフィン空間で有効である。
+
+得られた残余多項式と表示したイデアルを有理数上で両方向に除算すると、
+いずれも剰余は零である。
+さらに全係数のグラフを元の五十六方向の全百二十八式へ再代入し、
+同じイデアルを得ることを確認する。
+従ってこれは上位次数だけの必要条件ではなく、
+全固定ファイバーのスキーム同型である。
+標準単項式から第二の場合の長さ十も従う。
+\end{proof}
+
+式\eqref{eq:fourfold-cubic-symmetric-ring}の被約台は
+平面 $u=2v,\eta=0$ と、$w=\eta=0$ にある三直線
+$u/v=11,-1/4,-37/4$ の和である。
+実際、$\eta$ を除いたイデアルは
+\[
+ (u-2v)\cap
+ (w,(u-11v)(4u+v)(4u+37v))
+\]
+であり、両者の交わりも被約である。
+$\eta$ は原点支持の平方零方向を与える。
+
+\subsection{四次元純成分の全境界}
+
+\begin{proposition}\label{prop:fourfold-cubic-b4-boundary}
+$\mathcal B^{(3)}_4$ の稠密Levi軌道の外は
+$\mathcal B^{(3)}_5$ に含まれる。
+非Gaussian境界は $q_{-1},q_{-1/2}$ の二つのLevi軌道で尽くされ、
+Gaussian境界は $\Theta_0$ のLevi軌道と零だけである。
+\end{proposition}
+
+\begin{proof}
+前節で構成した素イデアル $J_4,J_5$ を用いる。
+十二の三次座標におけるLevi作用の十二行四列行列を $M$ とする。
+$J_4$ に $M$ の全四次小行列式を加えたイデアル $J_\partial$ は
+次元三であり、次数逆辞書式順序の標準基底は七十九本となる。
+$J_5$ を $J_\partial$ で割った四十個の非零剰余は、
+いずれも平方が $J_\partial$ に属する。
+従って $J_5\subset\sqrt{J_\partial}$。
+軌道次元四の点は、既約四次元多様体
+$\mathcal B^{(3)}_4$ の唯一の開軌道に属するので、
+これは境界全体の所要の包含を与える。
+
+$L^{(3)}_4$ へ $J_4$ を制限した全イデアルは
+\[
+                         (E,(C+D)(C+2D))
+\]
+に一致する。非Gaussianなら $CD\ne0$ であり、
+$f$ で $B$ を消して $C=1$ とすれば $r=-1,-1/2$ になる。
+$Q_0^3$ の支持から最高因子 $Q_0$ の直線が復元され、
+そのLevi安定化は $B_f$ なので、この二比は相互に同型でない。
+Gaussianの場合は $C=D=E=0$ となり、残る元は $B\Theta_0$ である。
+\end{proof}
+
+\subsection{三つの新しい全成分}
+
+次の三点を定める。
+\begin{align*}
+ p_a={}&\Theta_2+2\Theta_6-\tfrac12\Theta_{17}
+                          +\tfrac34\Theta_{25}+\Theta_{41},\\
+ p_b={}&\Theta_2+\tfrac14\Theta_6-\tfrac14\Theta_{14}
+                          +\Theta_{31}-\tfrac12\Theta_{51}-2\Theta_{52},\\
+ p_c={}&\Theta_2+\Theta_6-4\Theta_5+3\Theta_8+11\Theta_{16}+\Theta_{24}\\
+       &\hspace{7mm}-6\Theta_{20}-9\Theta_{32}+\Theta_{39}
+                  +8\Theta_{40}-5\Theta_{44}+\Theta_{54}.
+\end{align*}
+最後の点は式\eqref{eq:fourfold-cubic-symmetric-ring}の
+$(u,v,w,\eta)=(11,1,0,0)$ に対応する。
+
+\begin{theorem}\label{thm:fourfold-three-cubic-components}
+\[
+ \mathcal C^{(3)}_{8,a}=\overline{Gp_a},\qquad
+ \mathcal C^{(3)}_{8,b}=\overline{Hp_b},\qquad
+ \mathcal C^{(3)}_{7,\mathrm{ng}}=\overline{Gp_c}
+\]
+は相異なる全Poisson成分である。
+それぞれ一般階数四、次元八・八・七であり、
+表示した点で全Poissonスキームは正則である。
+一般最高次数は三で、その最高三次項は非Gaussianである。
+\end{theorem}
+
+\begin{proof}
+全五十六方向のJacobi微分と群作用を計算すると
+\[
+ \begin{array}{c|ccc}
+       &\dim T\Pois&\dim Gp&\dim Hp\\ \hline
+ p_a&8&8&8\\
+ p_b&8&7&8\\
+ p_c&7&7&7
+ \end{array}
+\]
+を得る。三点は全Jacobi条件を満たし、
+最高Pfaffian係数 $CD$ が非零なのでPoisson階数四である。
+実際の群軌道による次元下界が全接空間の上界と一致するため、
+表示した軌道閉包は全成分であり、基点の全局所環は正則である。
+
+二つの八次元成分は一般 $G$ 軌道次元で異なる。
+一般最高次数が四または二以下である既知全成分とは、
+次数条件が全群で保たれる閉条件であることから区別できる。
+Gaussian三次最高項を持つ成分とは、
+最高三次項が非Gaussianとなる開条件で区別する。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-three-cubic-isomorphisms}
+三成分の全一般 $G$ 安定化群は、順に
+$\mu_3,\mathbb G_m,\mathbb G_a$ である。
+$p_a,p_c$ の全非零スカラー倍は、それぞれ同じ $G$ 軌道に入る。
+一方、
+\[
+             \lambda p_b\simeq_G\mu p_b
+             \quad\Longleftrightarrow\quad \lambda=\mu
+             \qquad(\lambda\mu\ne0).
+\]
+\end{proposition}
+
+\begin{proof}
+非零最高Pfaffian $CDQ_0^3$ から $Q_0$ の直線が復元される。
+従って最高項を保つLevi作用は $B_f$ に属する。
+Leviを $\delta\operatorname{Sym}^3(g)$、
+対角元を $g=\operatorname{diag}(s,s^{-1})$ と書く。
+三次最高項 $q_r$ は $\delta s^3$ 倍される。
+$r\ne1$ では $f$ による $\Theta_0$ 係数の変化が非零なので、
+安定化群の $f$ パラメータは零である。
+また並進の二次微分は四列独立であり、
+所要の二次項を保つ並進は一意である。
+
+$p_a$ では二次項が零なので並進も零。
+一次補正の倍率は $\delta^{-1}s^3$ である。
+固定条件は $\delta s^3=\delta^{-1}s^3=1$、すなわち
+$\delta=s^{-3}$、$s^6=1$ になる。
+$(\delta,g)$ と $(-\delta,-g)$ は同じ忠実chart作用なので、
+全安定化群は $\mu_3$。
+スカラー倍を許すと両倍率を任意の同じ非零数にできるので、
+全非零スカラーも同じ軌道である。
+
+$p_b(v)$ の二次法方向は対角・中心作用で固定される。
+従って $p_b(v)\simeq_Gp_b(w)$ なら $v=w$。
+最高項を保つ $\delta=s^{-3}$ の全対角群は、
+一次補正の倍率 $\delta^{-1}s^{-3}=1$ も保つため、
+全安定化群は $\mathbb G_m$ である。
+同様に $\lambda p_b(v)\simeq_G\mu p_b(w)$ の必要十分条件は
+$\lambda v=\mu w$ であり、表示した結論を得る。
+
+$p_c$ では $q_S$ のBorel安定化を使う。
+二次法座標の非零値から $s^2=1$ が必要であり、
+この二符号は忠実Levi作用で同じになる。
+並進は再び二次項から一意に決まる。
+残る全群は $f$ の加法群へ単射し、
+実際に
+\[
+                         \mathcal L_{f+2\partial_c}p_c=0
+\]
+なので、その全体は $\mathbb G_a$ である。
+最後に $p_c$ の非零Euler係数では $h$ 重みが多項式次数に等しく、
+中心倍率が $\delta^{d-2}$ である。
+$\delta=s^{-1}$ とすれば全項が $s^2$ 倍され、
+全非零スカラーの同型も従う。
+\end{proof}
+
+\subsection{残る枝の全成分への帰属}
+
+\begin{proposition}\label{prop:fourfold-cubic-boundary-membership}
+上記の全被約ファイバーのうち、新三成分へ入るもの以外は
+$\mathcal C_{10,4},\mathcal E_{9,4},D_A,D_B,D_C$ に属する。
+具体的には、$q_{-1},q_{-2}$ の追加被約族は $\mathcal E_{9,4}$、
+$q_S$ の平面は $D_C$、比 $-1/4,-37/4$ の二直線は $D_A,D_B$ に属する。
+残る被約点・並進族は $\mathcal C_{10,4}$ に入る。
+\end{proposition}
+
+\begin{proof}
+純 $L^{(3)}_4$ と $q_0+a\Theta_7$ は $L_6$ に属するため、
+最後の帰属は直ちに従う。
+$q_{-1}$ の被約平面の点
+$p=q_++\Theta_{17}+\Theta_{41}$ から
+\[
+ p+n(\Theta_{14}+\Theta_{31})
+       -\frac{n^2}{4}(q_-+\Theta_{51}-\Theta_{52})
+\]
+という実Poisson曲線が得られる。
+$n\ne0$ の最高項は $q_++s q_-$、$s=-n^2/4\ne0$ なので、
+前節の全ファイバー分類によって $\mathcal E_{9,4}$ に属する。
+$p$ の全接次元は九であり、既知九次元成分が通るので正則な唯一成分点である。
+被約平面は既約であるから、その全体が同成分に入る。
+
+$q_S$ の比 $-1/4,-37/4$ の点では、
+全群軌道七方向を除いた全法模型は一変数多項式環になる。
+平面の $(u,v,w)=(2,1,0)$ の点では、
+全法模型は二変数多項式環になる。
+これは全百二十八式を、正の安定化重みの順に像方向を消去して得る
+正確な多項式模型である。
+非正の像方向には、形式的陰関数の一意性と重みから補正は現れない。
+全法方向を保持する理由は
+補題\ref{lem:fourfold-zero-positive-normal}と同じである。
+
+各模型は最高四次係数非零の実点を持つ。
+四次の一意な並進正規化を行うと、順に
+\[
+ \begin{array}{c|c|c}
+ &A&T\\ \hline
+ -1/4&-(2u^2-3v^2)^3/8&2(2u^2-3v^2)/5\\
+ -37/4&-(2u^2+9v^2)^3/8&14(2u^2+9v^2)/5\\
+ \text{平面}&-u^2(2u^2-9v^2)^2/4&-(2u^2+3v^2)/5
+ \end{array}
+\]
+を得て、いずれも $P=L=0$ である。
+命題\ref{prop:fourfold-quartic-even-exhaustion}の同変表示から
+それぞれ $D_A,D_B,D_C$ と同定できる。
+全法模型の原点では全接次元が実族の次元八・八・九と一致するので、
+これらは唯一成分点である。
+各被約直線・平面の既約性によって全族の包含が従う。
+
+$q_{-2}+\Theta_{42}$ の全局所模型は次の命題で示す。
+そこにある被約曲線の四次非零点を正規化すると
+\begin{align*}
+ A&=2u^6+3u^4v^2+12u^2v^4-v^6,\\
+ T&=-\tfrac45(u^2-v^2),\qquad
+ P=v(u-v)(u+v)(3u^2+v^2),\qquad L=0
+\end{align*}
+となる。
+$P$ は単純根を持ち、$T\ne0$ だから、
+命題\ref{prop:fourfold-quartic-simple-root-chart}と
+命題\ref{prop:fourfold-quartic-pure-sextic-fiber}により
+$\mathcal E_{9,4}$ に属する。
+非零 $w$ の全点 $q_{-2}+w\Theta_{42}$ は対角・中心作用の同じ軌道であり、
+$w=0$ も閉包に入る。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-cubic-e9-embedded-boundary}
+$p_{-2}=q_{-2}+\Theta_{42}$ の全完成局所環は
+\[
+ \frac{\mathbb C[[t_1,\ldots,t_8,x,y]]}
+ {(hk,xyh,y^2h)},\qquad
+ h=x^2-\frac9{16}y,\quad k=x^2+\frac{3393}{656}y
+\]
+である。被約台は滑らかな九次元で、
+唯一の全成分は $\mathcal E_{9,4}$。
+nilradicalは $(h)$ であり、
+法方向での長さは三、$h^2\ne0$、$h^3=0$ である。
+\end{proposition}
+
+\begin{proof}
+全Jacobi階数は四十六、$G$ 軌道次元は八。
+全二法方向は
+\[
+ -\tfrac13\Theta_5-\tfrac23\Theta_8+\Theta_{16},\qquad
+ \Theta_1+\tfrac2{19}\Theta_{20}-\tfrac{77}{76}\Theta_{32}
+                         -\tfrac{37}{38}\Theta_{39}+\Theta_{40}
+\]
+と取れる。
+$50\,\mathrm{scal}-15h-z$ は基点を固定し、
+正規化した法重みは $1,2$ である。
+全正重み像方向の多項式消去と全百二十八式への再代入は、
+正確に次の三式を与える。
+\[
+ x^4+\frac{189}{41}x^2y-\frac{30537}{10496}y^2,\qquad
+ x^3y-\frac9{16}xy^2,\qquad
+ x^2y^2-\frac9{16}y^3.
+\]
+これらは $hk,xyh,y^2h$ に等しい。
+非正の像方向の形式的一意性と実際の群軌道積から、
+表示した全完成局所環を得る。
+
+根基は $(h)$ である。
+被約曲線 $y=16x^2/9$ 上の $x\ne0$ では四次係数 $y$ が非零となり、
+前命題の正規化によって $\mathcal E_{9,4}$ に属する。
+他の素枝は存在しない。
+また乗法 $h$ によりnilradicalは
+\[
+ \mathbb C[[x,y]]/(k,xy,y^2)\simeq\mathbb C[[x]]/(x^3)
+\]
+と加群同型になる。
+この商で $h$ は $x^2$ の非零定数倍なので、最後の主張も従う。
+この厚みは八次元境界に支持され、
+$\mathcal E_{9,4}$ の一般重複度とは異なる。
+\end{proof}
+
+\begin{theorem}\label{thm:fourfold-nongaussian-cubic-exhaustion}
+最高三次項が非Gaussianである全Poisson構造は
+\[
+ \mathcal C_{10,4}\cup\mathcal E_{9,4}\cup D_A\cup D_B\cup D_C
+ \cup\mathcal C^{(3)}_{8,a}\cup\mathcal C^{(3)}_{8,b}
+ \cup\mathcal C^{(3)}_{7,\mathrm{ng}}
+\]
+に属する。
+一般最高次数が三かつ最高三次項が非Gaussianである全Poisson成分は、
+正確に最後の三つである。
+\end{theorem}
+
+\begin{proof}
+純三次の被約分類により、非Gaussian最高項はB5またはB4に属する。
+B4の稠密軌道は前節で解決し、全境界は
+命題\ref{prop:fourfold-cubic-b4-boundary}によりB5へ帰着する。
+B5の全被覆、全一変数特殊化、残る全固定ファイバーとその帰属を
+順に適用すれば、表示した有限個の閉集合による全点の被覆を得る。
+最後の三つは全成分と認証済みであり、
+他の五つは一般最高次数四の全成分なので、
+この三次最高項条件に新たな全成分が残ることはない。
+\end{proof}
+
+\begin{corollary}\label{cor:fourfold-cubic-eight-orbit-recognition}
+最高次数三、最高三次項非Gaussianの点 $p$ に対し、次が成り立つ。
+\begin{enumerate}
+\item $\dim T_p\Pois(Y_4)=\dim Gp=8$ なら、
+$p\in\mathcal C^{(3)}_{8,a}$。
+\item $(\dim T_p\Pois(Y_4),\dim Gp,\dim Hp)=(8,7,8)$ なら、
+$p\in\mathcal C^{(3)}_{8,b}$。
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+前定理の有限被覆を使う。
+次元九以上の成分は全接次元八の点を通れず、
+七次元成分は八次元群軌道を含めない。
+$D_A,D_B$ に八次元の $G$ 軌道があればその閉包は全成分となるが、
+次数三以下の閉条件に含まれるため、両者の一般最高次数四と矛盾する。
+$\mathcal C^{(3)}_{8,b}$ の一般 $G$ 軌道は七次元なので、
+軌道次元の半連続性から全点で七次元以下である。
+従って残る可能性は $\mathcal C^{(3)}_{8,a}$ だけである。
+
+第二項でも次元九以上は全接次元八により除かれ、
+七次元成分は八次元の $H$ 軌道を含めない。
+$D_A,D_B$ では、八次元の $H$ 軌道が開となることと
+次数三以下の閉条件が矛盾する。
+さらに $\mathcal C^{(3)}_{8,a}$ の稠密開軌道は
+$Hp_a=Gp_a$ である。
+同じ既約成分内に別の八次元 $H$ 軌道は存在しないので、
+この成分上の八次元 $H$ 軌道は $G$ 軌道も八次元である。
+従って第二項で残る可能性は $\mathcal C^{(3)}_{8,b}$ だけである。
+\end{proof}
+
+再現コードは \path{scripts/verify_fourfold_cubic_boundary.py}、
+証明書は \path{certificates/fourfold_cubic_boundary.json} である。
+通常実行でも全Euler方程式、Smith標準形、全ファイバーのイデアル一致、
+B4境界の根基包含、全局所正重み模型、四次への接続を再構成する。
+固定最高項の厚みを全成分の一般重複度と混同せず、
+Gaussian最高項の補正や全特殊軌道の分類を本節だけで結論しない。

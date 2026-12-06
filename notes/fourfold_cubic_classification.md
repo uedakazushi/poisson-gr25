@@ -1,6 +1,6 @@
 # 四様体の純三次分類と九次元全成分
 
-2026-12-07 / v0.21。証明の正本は [公表節](../papers/sections/fourfold-cubic-classification.tex)、節 `sec:fourfold-cubic-classification`。
+2026-12-07 / v0.22。証明の正本は [公表節](../papers/sections/fourfold-cubic-classification.tex)、節 `sec:fourfold-cubic-classification`。
 
 ## 確定した内容
 
@@ -52,7 +52,7 @@ N_t = -t Theta5+t Theta8+3 Theta9-Theta14-Theta15+3t Theta16
 
 全パラメータで[q_t,N_t]=0。t=2でLevi四方向+dtの階数5、二次核が並進四方向+N_tの五方向となること、一次・定数Jacobi写像が単射であること、一次Jacobi像に[N_t,N_t]を加えた階数17を確認する。従ってQ(t)上でも同じ階数を持ち、二次補正をuN_tへ正規化した全方程式はu²=0、一次・定数補正零に等しい。一般点の全fiberの結論であり、有限jetからの推論ではない。被約補正はC10内。
 
-B4の全境界、B5の特殊値・境界、Gaussian G6の全補正は未決。三次最高項の全分類と低次補正の尽性を区別する。純Gaussianの一般点では全Poisson接16なので唯一Gaussian成分が通る。非Gaussian補正を探すなら全接が跳躍する特殊最高項を優先する。
+B4の全境界・B5の全特殊値の低次補正は [全非Gaussian三次分類](fourfold_cubic_boundary.md)、Gaussian G6の全チャート・五例外の補正は [全Gaussian三次fiber](fourfold_gaussian_cubic_fibers.md) で決定した。純三次分類にこれらの全43補正方向の結果を組み合わせ、最高次数三の全点の帰属を得る。一般最高次数三の全成分は9,8,8,7,7の正確五つである。
 
 B5ではPfaffian=(BE+CD)Q0³、純元をBΘ0+CΘ2+DΘ6+EΘ11と表す。f作用でC−Dを調整し、E≠0ではBをB−(C−D)²/(4E)へ移す。C+Dはこの作用で不変であり、その零・非零を分ける。Θ0+Θ11では並進像が3次元、一般のC+D≠0では4次元となるので、一般fiberをこの点だけで代用しない。Θ0+Θ11の二次補正核は5次元、一次・定数補正核は零。これらは全fiberの分解を与えるものではない。
 

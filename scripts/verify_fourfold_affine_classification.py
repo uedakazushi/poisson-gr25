@@ -289,7 +289,7 @@ def compute(singular):
             'affine_rank_four_reduced_component_count':23,
             'affine_rank_four_component_dimensions':[8,8]+[7]*21,
             'new_full_Poisson_components_claimed_by_this_verifier':0,
-            'full_component_membership_not_completed':True}
+            'full_component_membership_verified_separately':True}
 
 
 if __name__=='__main__':

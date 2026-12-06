@@ -1,4 +1,4 @@
-% 2026-12-07 / v0.21
+% 2026-12-07 / v0.22
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -44,9 +44,9 @@
 \DeclareMathOperator{\Ext}{Ext}
 \DeclareMathOperator{\im}{im}
 \DeclareMathOperator{\Stab}{Stab}
-\title{次数5 del Pezzo多様体のPoisson構造：\\四・五・六次元の成分と分類への還元}
+\title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月7日\quad v0.21}
+\date{2026年12月7日\quad v0.22}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -62,12 +62,14 @@ Euler同型により全双ベクトル空間をそれぞれ252、126、56次元�
 Gaussian偏差座標で通常次数を8以下に下げる。
 一般階数4の全成分を捕捉するPfaffian非零開は、追加の開条件なしで
 定数4・一次12・二次6の全22変数模型へ縮約できる。
-四様体では相異なる二十六個の全成分を認証する。
-一般階数4では10次元が一つ、9次元が二つ、8次元が十二個、7次元が七個である。
-七次元成分のうち五つは一般に滑らかであり、二つは一般重複度3を持つ。
-後二者の各代表での全完成局所環は
-$\C[[t_1,\ldots,t_7,x,y]]/(x^2,xy,y^2)$であり、
-各成分の一般元は一つの自己同型群軌道をなし、安定化群は$\mathbb G_a\times\mu_2$である。
+四様体の全Poisson空間の被約台を、正確三十三個の既約成分に分解する。
+その次元は16、11、10、9が三個、8が十四個、7が十三個である。
+一般階数2の成分は正確四つ、一般階数4の成分は正確二十九個である。
+後者の七次元成分十一個のうち六つは一般に滑らかであり、
+残る五つの一般重複度は2、3、3、3、11である。
+三次最高項の二重成分では全完成局所環が
+$\C[[t_1,\ldots,t_7,x]]/(x^2)$ となり、
+一次の新しい垂直成分では全法環のHilbert関数が $(1,4,5,1)$ となる。
 10次元成分は六次元線形Poisson空間の飽和であり、
 一般全接次元12、一般横断Hilbert関数$(1,2,1)$、一般重複度4を持つ。
 その一般同型を二つの有理不変量で記述し、一般安定化群が自明であることを示す。
@@ -82,9 +84,9 @@ $\C[[t_1,\ldots,t_7,x,y]]/(x^2,xy,y^2)$であり、
 11次元成分の一般同型を四つの有理不変量で分類する。
 全トーラス固定スキームは共通$\A^1$で交わる5個の$\A^2$の被約和であり、
 Weyl群の四軌道が四つの8次元成分を与える。
-構成した九つの階数4成分は自己同型群とスカラー倍による開軌道を持ち、
+四次・二次由来の九つの階数4成分は自己同型群とスカラー倍による開軌道を持ち、
 一般同型類を$\C^*/\{\pm1\}$で記述する。
-二つの9次元成分の一般安定化群はそれぞれ$\mu_6$、$\mu_3$である。
+最高次数四の二つの9次元成分の一般安定化群はそれぞれ$\mu_6$、$\mu_3$である。
 純二次全21方向の被約台を正確六成分に分類し、半単純非零の最高共変量の
 全低次補正を通常$\A^4$、四共鳴点の$\A^5$、Gaussian一点の$\A^8$と決定する。
 特殊比率に現れる定数補正を使い、
@@ -99,7 +101,11 @@ Weyl群の四軌道が四つの8次元成分を与える。
 二次最高項の特殊枝からは、一般重複度5の新しい8次元全成分を得る。
 その代表での全完成環は$\C[[t_1,\ldots,t_8,u,v]]/(uv,u^3,v^3)$である。
 また次数一以下の階数4被約部分を、正確二十三成分、次元8が二つと7が二十一個に分類する。
-この閉部分内の成分数を全Poisson成分数へ加算せず、未知の全成分の問題を次数三以下へ絞る。
+この二十三部分の全成分への包含を、全パラメータの明示変形と稠密軌道で決定する。
+Gaussian三次最高項の全チャートと五例外軌道、非Gaussian三次最高項の
+全特殊値・境界について、全四十三低次補正方向を解く。
+ここから五つの全成分が得られ、最高次数別の全成分数は4次八、3次五、2次十六、1次四となる。
+全点がこれらの有限個の閉全成分に含まれることにより、被約尽性を証明する。
 五様体ではGaussianの21次元成分に加え、相異なる16次元成分を二つ構成する。
 その全トーラス固定スキームは、共通の$\A^3$に沿って交わる8個の$\A^4$の被約和であり、
 Weyl群の二軌道と全方向の接空間計算により二つの全成分を分離する。
@@ -126,7 +132,8 @@ Bianchi恒等式により生成式を正重み次数5以下の高々127本へ縮
 四・五様体の零延長ファイバーと五様体のCartan族の全ファイバーを記述し、
 $V_5$の原点の非被約性および被約和上でも同変な局所sectionが存在しないことを示す。
 これらの延長結果は内在的分類を支える道具であり、全延長可能性を分類の前提とはしない。
-全ての次元で全成分尽性と特殊軌道の完全分類は未完成である。
+四様体の被約全成分尽性は完了するが、その全スキーム構造と全特殊軌道、
+五・六様体の全成分尽性は未完成である。
 本文の証明と、全方向を保持した正確な有理数計算・再現可能な証明書を区別して提示する。
 \end{abstract}
 \tableofcontents
@@ -165,7 +172,12 @@ $Y_n=X\cap\PP^{n+3}$、$n=4,5$である。
 この四様体はcatalecticant variety $\operatorname{S}_2\Gr(2,5)$でもあり、
 Hankel開軌道と、後述の$q_A$に対応するスカラー倍を許した同変Poisson構造は
 \cite[Lemma~3.3, Corollary~3.5]{Kuz26Catalecticant}の$n=2$の場合に含まれる。
-本稿ではこの既知の構造を基点の一つとして、全方向の変形と成分を調べる。
+本稿ではこの既知の構造を基点の一つとし、対称性を仮定しない全方向の変形と成分を調べる。
+主結果である定理\ref{thm:fourfold-full-reduced-classification}は、
+$\Pois(Y_4)_{\mathrm{red}}$ を正確三十三個の既約成分で尽くす。
+これは一般階数二・四の双方と全境界を含む被約分類であり、
+既知の同変Poisson直線や特定の固定部分の分類からそのまま従うものではない。
+全非被約構造と全特殊軌道は、この成分定理と区別する。
 全成分を捕捉する射影固定点は階数4、2の二点であり、全接次元は24、33となる。
 Gaussian錐$\operatorname{Cone}\Gr(3,8)$の一般点で全接次元16を確認して、
 これが全スキームの一成分であることを証明する。
@@ -210,7 +222,7 @@ Gaussian成分とは異なる11次元の階数2全成分を得る。
 冪零共変量を持つ二次最高項の全低次補正からは、
 一般に滑らかな七次元・階数四の全成分を四つ得る
 （第\ref{sec:fourfold-nilpotent-corrections}節）。
-最高次数が一の層には別の七次元・階数四成分が二つあり、
+最高次数が一の層には、まず二つの七次元・階数四成分があり、
 各代表の全完成局所環は七変数正則環上の二変数平方零拡大、一般重複度は三である。
 各成分には一つの稠密な$G_Y$軌道があり、一般安定化群は$\mathbb G_a\times\mu_2$となる
 （第\ref{sec:fourfold-affine-components}節）。
@@ -238,9 +250,13 @@ $R_3$の全群飽和閉包は新しい八次元全成分$\mathcal Z_8$であり�
 従って一般重複度は五であり、稠密$G_Y$軌道と一般安定化群$\mu_3$を持つ。
 $R_2$の稠密軌道を通る全成分は既知の三つと決まり、
 全完成環の被約法部分は通常三重点、法nilradicalは平方零・長さ二である。
-$R_1$の全成分帰属は残る
-（第\ref{sec:fourfold-zero-covariant-corrections}、\ref{sec:fourfold-zero-branch-membership}節）。
-以上で全成分の下界は二十六となる。
+$R_1$全族は、全パラメータの明示Poisson変形により
+新しい三次九次元全成分 $\mathcal C^{(3)}_9$ に含まれる
+（第\ref{sec:fourfold-R1-membership}節）。
+同成分の成分性は、実際の九族方向を除いた全三法の閉切片で
+$\mathfrak m^4\subset I+\mathfrak m^5$ を証明し、Nakayamaにより
+全局所次元九を得ることで認証する。
+この指定切片の長さ十を一般重複度とは扱わない。
 全四次開部分は、最高係数と四平行移動を除いて二十一変数・九十八全式で記述できる。
 最上位十四式を$\operatorname{Sym}^5\oplus\operatorname{Sym}^1$と
 $\operatorname{Sym}^6\oplus\operatorname{Sym}^2$のtransvectant恒等式へ移し、
@@ -255,7 +271,14 @@ Gaussianを除く一般階数四の全成分は、この開部分では正確七
 三単根・二重根・三重根・零の寄与は六・十二・四・一であり、
 次元八が二つ、七が二十一個である
 （定理\ref{thm:fourfold-affine-rank-four-exhaustion}）。
-固定最高項や固定残余のfiberの分類を、全成分の尽性とは区別する。
+全二十三アフィン部分の帰属も決定し、七次元の新しい全成分
+$\mathcal A_{7,\mathrm{mod2}}$、$\mathcal A_{7,\mathrm{vert}}$ を得る。
+一般重複度は三・十一であり、後者の全法環のHilbert関数は $(1,4,5,1)$ である
+（第\ref{sec:fourfold-affine-membership}、\ref{sec:fourfold-affine-cube-membership}節）。
+全Gaussian三次最高項と非Gaussian三次最高項の補正を特殊値・境界まで解くと、
+新しい三次全成分は $\mathcal C^{(3)}_9$ と、八次元二つ・七次元二つの計五つとなる
+（第\ref{sec:fourfold-gaussian-cubic-fibers}、\ref{sec:fourfold-cubic-boundary}節）。
+固定最高項や閉部分の成分性に加えて、全点の全成分への包含を証明することが尽性の鍵となる。
 全成分は階数2の一点$q_B$を含み、$z_{55}\ne0$の開部分は
 $\mathbb G_m\times\A^1$と、全31変数・105式・通常次数9以下のスキームの積となる。
 その最小素idealと大域全成分は一対一に対応し、Gaussian成分は
@@ -290,10 +313,13 @@ $\mathcal C_{11}$の一般同型には四つの有理不変量による一意な
 新しい七次元二つの正確四成分で尽くされる。
 新しい一方の一般同型は一パラメータ$\rho$で決まり、
 他方は自己同型群の稠密開軌道を持つ。
-未発見の全成分は一般階数四かつ次数三以下に限られ、二十二個の既知階数四成分が尽くすかは未決である。
-三次最高項の特殊層、$R_1$、アフィン二十三部分の全成分帰属と、
-定数の特殊層も保持する全22変数模型が次の入口となる。
-階数二の全非被約構造・境界軌道の分類は別に残る。
+全三次最高項と全二次補正、次数一以下の全帰属を合わせることで、
+一般階数四の全成分は正確二十九個となり、四様体全体では正確三十三個で尽くされる。
+一般最高次数ごとの数は八・五・十六・四である。
+特に $\mathcal C_{11}$ の一般最高次数は二であり、アフィン閉部分の成分には数えない。
+残る課題は、$\mathcal C^{(3)}_9$ の一般横断環・全安定化群・一般商、
+全成分間の交叉スキームと全特殊自己同型軌道である。
+全二十二変数模型と全階数二模型は、これらの厚み・境界の解析に保持する。
 次数二以下の構造はHankel座標のコンパクト化により $\mathbb P^4$ へ正則延長する
 （補題\ref{lem:fourfold-quadratic-projectivization}）。
 従って \cite[Theorem~A, Theorem~2.6]{CM26Degree2} の
@@ -1202,13 +1228,18 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fourfold-quartic-ten-component}
 \input{sections/fourfold-quartic-classification}
 \input{sections/fourfold-cubic-classification}
+\input{sections/fourfold-gaussian-cubic-fibers}
+\input{sections/fourfold-cubic-boundary}
 \input{sections/fourfold-quartic-nonzero}
 \input{sections/fourfold-quadratic-classification}
 \input{sections/fourfold-nilpotent-corrections}
 \input{sections/fourfold-zero-covariant-corrections}
 \input{sections/fourfold-zero-branch-membership}
+\input{sections/fourfold-R1-membership}
 \input{sections/fourfold-affine-components}
 \input{sections/fourfold-affine-classification}
+\input{sections/fourfold-affine-membership}
+\input{sections/fourfold-affine-cube-membership}
 \input{sections/fourfold-rank-two-local}
 \input{sections/fourfold-residual}
 \input{sections/fourfold-rank-four-local}
@@ -1219,6 +1250,7 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fourfold-lt-corrections}
 \input{sections/fourfold-affine-rank-two}
 \input{sections/fourfold-rank-two-classification}
+\input{sections/fourfold-full-classification}
 \input{sections/intrinsic-fivefold}
 \input{sections/fivefold-radical-fixed}
 \input{sections/fivefold-full-local}
@@ -1608,17 +1640,15 @@ $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含�
 全体の成分数に加算しない。
 全Poisson構造の完全分類を最優先目標とし、次の課題を残す。
 \begin{enumerate}
-\item 四様体の一般階数4成分の尽性を決定する。
-階数2以下の被約台は正確六成分、全Poisson空間の一般階数2成分は
-16、11、7、7次元の正確四つで尽くされる。
-階数4では10次元が一つ、9次元が二つ、8次元が十二個、7次元が七個の全成分を認証したが、尽性は未決である。
-四次開は正確八成分、純三次は正確三成分、次数一以下の階数四部分は正確二十三成分と決定した。
-全非零二次最高項の低次補正fiberも決定した。
-残るGaussian三次最高項の接跳躍、五次元三次成分の特殊値、四次元三次成分の境界、
-零共変量の特殊fiberの第一枝、アフィン二十三部分の全成分帰属を調べる。
-同時に、原点Pfaffianを可逆にした全22変数模型で、
-一般の定数層と特殊な定数層を共に保持して追加成分を調べる。
-階数2境界の全非被約構造と特殊軌道も未決である。
+\item 四様体の被約全成分は正確三十三個と決定した。
+一般階数二は16、11、7、7次元の四成分、一般階数四は
+10次元一つ、9次元三つ、8次元十四個、7次元十一個である。
+次は三次九成分の一般パラメータにおける全三法模型、
+一般安定化群の有限部分と一般二次元商を決定する。
+指定閉切片の長さ十を一般重複度とは同一視しない。
+一次新二成分の全有限安定化・スカラー同型、
+三次八成分二つの共通七次元アフィン境界の交叉スキームを調べる。
+全階数二部分の非被約構造と全境界特殊軌道も未決である。
 五様体では定数空間全体の軌道・特別層を保って全局所成分を調べる。
 明示定数点の全28変数模型の重み2の八式から消去を始め、
 Gaussian成分・二つの16次元成分と新しい枝との対応を決定する。

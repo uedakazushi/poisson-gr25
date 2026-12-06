@@ -6,7 +6,7 @@ one-parameter stabilizer makes the positive normal variables homogeneous;
 all Jacobi-image variables are eliminated polynomially by weight.  The
 formal implicit-function argument for nonpositive image variables and the
 actual group-orbit product are proved in the companion paper.
-An exact cubic transition from one point of the remaining R1 stratum is
+An exact cubic transition from one point of the R1 stratum is
 also retained; this curve does not determine its full component membership.
 """
 from argparse import ArgumentParser
@@ -283,7 +283,7 @@ def R1_cubic_transition(basis,span,fields,actions,original):
             'nonzero_curve_is_one_H_orbit':True,'nonzero_curve_Poisson_rank':4,
             'Pfaffian_at_t_1':str(S.factor(expression)),
             'Pfaffian_total_degree_at_t_1':4,'nonzero_curve_outside_C10':True,
-            'full_component_membership':'unresolved; this is one R1 point, not the entire stratum'}
+            'full_component_membership':'whole R1 containment is certified separately by verify_fourfold_R1_membership.py'}
 
 
 def compute():

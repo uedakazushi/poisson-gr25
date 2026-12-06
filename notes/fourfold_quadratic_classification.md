@@ -49,7 +49,7 @@
 
 ## 未完の範囲
 
-**次数二以下に一般点を持つ全Poisson成分の尽性は未完**。[冪零最高項](fourfold_nilpotent_corrections.md) と [零共変量](fourfold_zero_covariant_corrections.md) の全低次fiberは決定した。冪零型は四つの7次元全成分で尽くされる。Θ7のR2には既知三成分が通り、R3は新しい8次元全成分Z8、R1の帰属は未決である（[全局所解析](fourfold_zero_branch_membership.md)）。[次数一以下のrank4被約台](fourfold_affine_classification.md) は正確23成分と決定したが、それらの全56変数における帰属は残る。最高項fiber・閉部分内の成分と、全Poisson成分の尽性を区別する。
+**一般最高次数二の全Poisson成分は正確16個と決定した**。[冪零最高項](fourfold_nilpotent_corrections.md) と [零共変量](fourfold_zero_covariant_corrections.md) の全低次fiber、Θ7の [R1全族のC3_9への包含](fourfold_R1_membership.md)、[R2/R3全局所解析](fourfold_zero_branch_membership.md) を併用する。さらに [アフィン全帰属](fourfold_affine_membership.md) で次数一以下の部分も処理し、[全33成分](fourfold_full_classification.md) の尽性へ統合する。最高項fiber・閉部分内の成分と、全Poisson成分は引き続き区別する。
 
 参考として `e wedge h+s qA` は次数二以下・rank4の実族で、既知四次開軌道成分 `C4^oo` の二次錐模型の境界に入る。従って次数二以下の全点の包含先を、最高次数二の全成分だけへ先に限定することも避ける。この補助族は新しい全成分として加算しない。
 

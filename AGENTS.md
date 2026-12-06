@@ -1,6 +1,6 @@
 # poisson-gr25 の研究・保存指示
 
-2026-12-07 / v0.21
+2026-12-07 / v0.22
 
 ## 入口と正本
 
@@ -8,11 +8,11 @@
 
 ## 研究上の注意
 
-- 現在の第一着手先は `notes/intrinsic_classification.md`。四・五・六様体を全56/126/252方向で独立に分類し、Euler liftのambient Jacobiを内在的条件にしない。認証済み全成分数は4/5/6次元で少なくとも26/3/33。四様体のrank≤2被約台は正確六成分、一般rank2全成分は正確四つ。全成分尽性はrank4側に残る。
-- 四様体のrank≤2被約尽性は完了（`notes/fourfold_rank_two_classification.md`）。正確六成分はGaussian16、C11、D7、B7、C7,Lie、C7,aff、後四つはdim7。全Poissonの一般rank2成分は正確四つ（16,11,7,7）で、D7/B7は既知rank4成分内の境界。七次元二成分は全56Jacobi接7と実族次元7で認証し、一般に被約・滑らか。C7,Lie一般同型はρ一致・安定化Ga×Gm、C7,affは稠密G軌道・安定化Ga。非Gaussian次数≤2、G3排除、G7/L3/T3全低次fiber、最高二次部零の全分類を組み合わせる。固定最高項fiberの被約性を全rank≤2schemeの被約性へ読み替えない。全rank2の厚み・特殊軌道は未決。
-- rank4では既知22全成分（10,9×2,8×12,7×7）、全成分下界26を保持する。`notes/fourfold_cubic_classification.md` の新E9は全接9と実族9、一般安定化μ3、一般同型λ~−λ。`notes/fourfold_zero_branch_membership.md` の新Z8は全完成環C[[8,u,v]]/(uv,u³,v³)、一般重複度5、稠密G軌道・安定化μ3。従来の7成分七つ、C10一般重複度4を保持する。全rank4の22変数模型はcの冪だけで局所化する全スキーム同型で、追加開条件・Taylor切断はない。特殊定数層だけの成分を一般標本で排除しない。
-- 純二次21方向の被約台は正確六成分（7,4×4,3）。全非零二次最高項の低次fiberは決定済み。Θ7のR2の稠密軌道上の点を通る全成分は正確三つで、R3の全群飽和閉包はZ8。R1の全帰属は未決。`notes/fourfold_affine_classification.md` の次数一以下rank4の被約台は正確23成分（8×2,7×21）であり、全56変数の成分数に加算しない。各部分の全成分への帰属を調べる。
-- 四次開の被約全尽性は `notes/fourfold_quartic_nonzero.md` により正確8成分（Gaussian16,C10,D_C,E9,C4,D_A,D_B,Q7）、一般rank4は正確7成分で完了。全21変数98式・根の型の被覆・飽和idealを使い、上位14式だけで尽性を主張しない。未知の全成分は次数三以下に限られる。純三次の被約台はG6/B5/B4の正確三成分、B4の稠密fiberはA4、B5の幾何的一般fiberはA4×双数環。Gaussian三次接跳躍、B5特殊値・B4境界、Θ7のR1、アフィン23部分の全成分帰属を次に扱う。R1からの三次曲線は最高項がΘ0と共役である。
+- 現在の第一着手先は `notes/intrinsic_classification.md` と `notes/fourfold_full_classification.md`。四・五・六様体を全56/126/252方向で独立に分類し、Euler liftのambient Jacobiを内在的条件にしない。四様体Y4の全被約成分は**正確33個**（16,11,10,9×3,8×14,7×13）。五・六様体の認証済み全成分は少なくとも3/33で、全尽性は未決。Y4 exact33とY6 lower33を区別する。
+- Y4の一般rank2全成分は正確4（16,11,7,7）、一般rank4は正確29（10,9×3,8×14,7×11）。最高次数別は4次8、3次5、2次16、1次4であり、C11は一般最高次数二。全被約台の有限閉被覆を `thm:fourfold-full-reduced-classification` に統合した。被約尽性と全schemeの厚み・全特殊軌道の分類を区別する。
+- 全三次最高項は `notes/fourfold_gaussian_cubic_fibers.md` と `notes/fourfold_cubic_boundary.md`。Gaussianの全チャート・五例外、B5の全特殊値とB4全境界を含め、全43低次方向を保持する。新三次五成分は9,8,8,7,7次元。C3_7,Gは一般重複度2。C3_9指定点の横断閉切片は長さ10だが一般重複度・唯一成分性は未同定。
+- Θ7のR1全族は `notes/fourfold_R1_membership.md` の全パラメータ変形でC3_9に含まれる。R2の稠密軌道を通る正確三成分、R3のZ8・一般重複度5を保持する。アフィンrank4閉部分の正確23成分は `notes/fourfold_affine_membership.md` と `notes/fourfold_affine_cube_membership.md` で全て帰属済み。23を全成分数に加えない。一次新A7,mod2・A7,vertの一般重複度は3・11で、後者の全法Hilbert関数は(1,4,5,1)。
+- 四次全八成分、純二次全六成分、半単純・冪零・零共変量の全低次fiber、rank≤2被約六成分を保持する。固定fiberの冪零長さ・全接次元・有限jetを全成分の一般重複度と混同しない。次はC3_9一般パラメータの全法三変数模型・全有限安定化と商、一次新二成分の一般同型、成分交叉の全schemeと特殊軌道へ進む。全22変数Pfaffian開模型はこれらの解析に使い、特殊定数層を除外しない。
 - 五様体は全定数A10捕捉、半単純水平定数の全G同型と一般A3/S2、全接38/39の跳躍直線α=β=1を使う（`notes/fivefold_constant_strata.md`）。Q000の全28法模型はBianchiで高々127式・正重み≤5へ縮約済みだが、全展開・最小素分解は未実施。跳躍直線の29法、水平成分が冪零・零の特殊層、Ga4固定全schemeと全接35点の局所上界24を保持する。全28模型を跳躍点へ一様に流用しない。一標本への全成分捕捉も主張しない。
 - 制限・延長の既存成果は `notes/linear_sections.md` に保持する。全bivectorのEuler線形分裂、曲面の全Poisson section、V5の全幾何点延長を保持する。四・五様体の全Poisson延長可能性は未決で、全核15/35方向を扱う。五様体の零fiberはVeronese錐、Cartan族の全非零fiberは九例外点込みで決定。四様体の零fiberの被約二成分はdim6/4、Koszul五座標idealは平方零、全nilradicalの四乗は零。四次元成分の開軌道上の完成環はC[[u1,…,u4,z1,z2,z3]]/(zi zj)、一般重複度4。V5の二次冪零元は正確7次元、長さ4の交叉上で自然な二sectionは一致せず、被約和にもSL2同変な局所sectionは存在しない。非同変sectionの不存在は未証明。零fiberでの非平坦性・指定した一次延長の障害と、内在的構造の延長不能性を混同しない。fiberの成分をambientの33成分へ加算しない。詳細・証明は `linear-section-*.tex` と対応ノートへ置く。
 - **全Poisson構造の完全分類を最優先する。** 全構造の尽性、正確な既約成分、特殊化と各自己同型群による同型の条件へ研究を向ける。部分分類・成分数下界は中間成果として保持し、部分成果の公表用編集だけで尽性の研究を置き換えない。

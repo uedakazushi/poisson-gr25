@@ -1,6 +1,6 @@
 # 四様体の階数二以下：被約全尽性
 
-2026-12-07 / v0.21
+2026-12-07 / v0.22
 
 ## 達成した分類
 
@@ -20,8 +20,7 @@
 六つは相異なり、これ以外のrank≤2被約成分はない。
 従って**全Poisson空間で一般階数2の成分は正確に四つ**、
 次元は16,11,7,7である。
-既に認証した一般rank4の22成分（10次元一つ、9次元二つ、8次元12個、7次元7個）と合わせ、
-全Poisson成分の下界は26となる。四次開の被約尽性は完了したが、次数三以下のrank4の尽性は未決であり、総数26とは主張しない。
+一般rank4の正確29成分と合わせ、[全被約Poisson空間](fourfold_full_classification.md) は正確33成分で尽くされる。本ノートはrank≤2被約台と一般rank2全成分に焦点を置く。
 
 ## 尽性を支える全補正
 
@@ -68,10 +67,7 @@ Corrêa–Muniz v6 §2.3/Theorem 2.6のALie(4,1,2;4)、ALie(5,2;4)へ属する�
 
 ## 再開先
 
-四様体の未発見の**全成分**は一般rank4に限られる。
-第一優先は [全22変数模型のPfaffian非零開](fourfold_rank_four_local.md) における
-20既知rank4成分以外の極小素の有無。
-階数2の特殊軌道・境界・冪零構造も残るが、一般rank2成分の探索を反復する必要はない。
+四様体の全被約33成分は決定済みである。rank≤2部分では特殊軌道・境界・冪零構造を調べ、一般rank2成分の探索は反復しない。全rank4の [22変数模型](fourfold_rank_four_local.md) とrank≤2の23変数模型を、成分交叉の全schemeの解析に用いる。
 
     python scripts/verify_fourfold_affine_rank_two.py
     python scripts/verify_fourfold_g7_corrections.py

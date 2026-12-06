@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-07 / v0.21
+% 2026-12-07 / v0.22
 \section{四様体の純三次分類と新しい九次元全成分}
 \label{sec:fourfold-cubic-classification}
 
@@ -280,13 +280,11 @@ $t=2$ において、次数 $0,1,2$ の $[q_t,-]$ の階数は $6,16,16$ であ�
 Jacobi 写像の階数の上界は全パラメータの五つの核恒等式で与えている。
 \end{proof}
 
-全三次最高項の低次補正を閉じるには、
-$\mathcal G^{(3)}_6$ および
-$\mathcal B^{(3)}_5,\mathcal B^{(3)}_4$ の残る特殊層における
-全ファイバーを調べる必要がある。
-一般の Gaussian 三次点は全 Poisson スキームで接次元十六を持つため、
-新たな全成分の捕捉にはその接跳躍層が重要となる。
-本節の純三次分類だけから全三次層の尽性を結論しない。
+全Gaussian三次最高項の低次補正は第\ref{sec:fourfold-gaussian-cubic-fibers}節、
+$\mathcal B^{(3)}_5,\mathcal B^{(3)}_4$ の全特殊値・境界は
+第\ref{sec:fourfold-cubic-boundary}節で決定する。
+本節の純三次分類にそれらの全四十三補正方向の結果を組み合わせて、
+全三次層の被約点の帰属を得る。
 
 再現コードは \path{scripts/verify_fourfold_cubic_classification.py} である。
 \par

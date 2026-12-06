@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-07 / v0.21
+% 2026-12-07 / v0.22
 \section{四様体の二次共変量零における全低次補正}
 \label{sec:fourfold-zero-covariant-corrections}
 
@@ -236,7 +236,7 @@ $K=H+2E^2$ と略記すると、その根基は次の五つの幾何的素イデ
 \text{枝}&0&1&2&3&4\\\hline
 \text{次元}&7&6&5&5&6\\
 \text{一般階数}&2&4&2&4&4\\
-\text{帰属}&\mathcal C_{11}&\text{未決}&\text{Gaussian}&\text{三成分の交叉}&\mathcal Z_8
+\text{帰属}&\mathcal C_{11}&\mathcal C^{(3)}_9&\text{Gaussian}&\text{三成分の交叉}&\mathcal Z_8
 \end{array}
 \]
 となる。
@@ -279,7 +279,7 @@ $\mathcal C_{10,4}$ 上の Pfaffian は一つの多項式の三乗の錐に属�
 第\ref{sec:fourfold-zero-branch-membership}節では全五十六方向の完成局所環を決定し、
 枝四の全群飽和閉包を新しい八次元成分$\mathcal Z_8$へ同定する。
 枝三の稠密軌道を通る全成分も、正確に三つの既知成分であると決定する。
-枝一の全成分帰属は未決である。
+枝一の全族は、命題\ref{prop:fourfold-R1-full-transition}により $\mathcal C^{(3)}_9$ に含まれる。
 
 再現コードは \path{scripts/verify_fourfold_zero_covariant_corrections.py} である。
 \par

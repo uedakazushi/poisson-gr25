@@ -1387,6 +1387,6 @@
     "Pfaffian_at_t_1": "(64*a - 48*b + 12*c - d - 192)**2*(144*a*c - 36*a*d - 4096*a - 144*b**2 + 36*b*c + 9*b*d + 7680*b - 9*c**2 - 3504*c + 460*d - 24576)/8388608",
     "Pfaffian_total_degree_at_t_1": 4,
     "nonzero_curve_outside_C10": true,
-    "full_component_membership": "unresolved; this is one R1 point, not the entire stratum"
+    "full_component_membership": "whole R1 containment is certified separately by verify_fourfold_R1_membership.py"
   }
 }
