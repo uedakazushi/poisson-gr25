@@ -1,6 +1,6 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-06 / v0.7。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-06 / v0.8。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 1. 全分類の位置づけ
 
@@ -332,7 +332,7 @@ M. Kaneko and M. Kuwata, *Bianchi’s elliptic quintic curves and several modula
 - 本稿の追加的な主張は30成分の成分性と区別、全T固定・全Heisenberg固定スキーム、純二表現の被約成分の尽性、CG/FOとの同定、一般安定化群と特定の同型条件、および残る全尽性の94変数問題への還元である。純19変数二次障害idealそのものの分解と、D20点の18変数二次障害の根基七分解は異なる計算である。
 - 混合94変数の最高二次数の13変数閉部分については、四線形枝への被約分解と制限スキームの位数3冪零元を得た。この結果だけから全Poissonスキームの非被約性は結論しない。全方向の局所計算とNakayamaにより別に証明したのが、C_23,nrに沿う横断長さ8である。
 - 確認済みのBD、GSSV、Yakimov、Lu–Matviichuk、Liu–Voloshyn、Hua–Polishchuk、foliation文献には、今回の純尽性、追加した25次元成分、第二の27次元成分、一般横断長さ8を持つ23次元成分と同等の定理を見いだしていない。一般非被約成分についてもGr(2,5)・Poissonパラメータスキームを対象とする検索を行った。**検索で見つからないことは新規性の証明ではなく、包括的な先行性の最終確認は未了**である。
-- 一般重複度と横断長さの比較には、[Stacks Project, Lemma 43.15.3, Tag 0AZX](https://stacks.math.columbia.edu/tag/0AZX) のHilbert–Samuel重複度の加法公式を使う。2026-12-06に一次本文を確認した。q_nrで被約台が滑らかで唯一の成分なので、一般点の局所環の長さは完成局所環の重複度8に一致する。
+- 一般重複度と横断長さの比較には、[Stacks Project, Lemma 43.15.3, Tag 0AZX](https://stacks.math.columbia.edu/tag/0AZX) のHilbert–Samuel重複度の加法公式を使う。2026-12-06に一次本文を確認した。q_nrおよびq6で被約台が滑らかで唯一の成分なので、一般点の局所環の長さはそれぞれ完成局所環の重複度8、4に一致する。q6の形式環C[[u1,…,u25,d]]/(d⁴)は本稿の全パラメータ三次jetと四次障害から導いたものであり、この一般可換環論の補題だけによる結論ではない。
 - Gaussian構成の制限同型は[BFM23, Lemma3.5]、rational foliation構成は[CPV09]、楕円Grassmannian Poisson構成は[HP25]、束とcoherent systemは[Atiyah57,LN05]、theta groupは[Mumford66]、非可換変形は[Rains22]に先行する。既知の入力を適切に引用する。
 - 混合94変数の全成分に対し、12次元最高点軌道に沿う射影法錐が一点と三つのP¹からなる固定方向集合に交わることを証明した。これは既知のBorel固定点定理を入力とし、具体的な94次元法表現の7次元U_+不変空間と四指標の計算を本研究で行う。最低次数7変数の閉切片の根基は単一のrank4二次式Deltaであり、Deltaの冪零位数は3。ただし全94変数の局所枝の分類とは異なる。
 - 未解決なのは混合94変数の最小素分解による全成分の尽性、全境界と特殊軌道の同型条件、低階数に支持する冪零構造、固定楕円曲線のFOパラメータの明示対応、非可換変形との具体的比較である。純部分の被約尽性を、特殊軌道や非被約構造まで含む完全分類と読み替えない。
@@ -341,4 +341,6 @@ M. Kaneko and M. Kuwata, *Bianchi’s elliptic quintic curves and several modula
 
 J. S. Milne, *Algebraic Geometry*, version 5.10 (2008), Theorem 10.8, p.154。一次資料 [AG510.pdf](https://www.jmilne.org/math/CourseNotes/AG510.pdf) の定理と仮定を2026-12-06に確認した。連結可解代数群が非空な完備代数多様体に作用すれば固定点を持つというBorel固定点定理を用いる。
 
-本研究ではH=PGL5×Gmの12次元軌道Oと、その点の連結可解安定化群Kを具体的に同定する。各混合成分Dの射影法錐P((C_O D)_q)に定理を適用し、全成分を一点と三つの射影直線のいずれかへ捕捉する（主原稿 `thm:mixed-fixed-direction-exhaustion`）。固定点定理自体は既知であり、本研究の主張はこの法表現と固定方向族の計算、および混合全成分への適用である。四固定方向族の数を既約成分数と同一視せず、その近傍の全idealの厳密変換と飽和を残る尽性問題とする。
+本研究ではH=PGL5×Gmの12次元軌道Oと、その点の連結可解安定化群Kを具体的に同定する。各混合成分Dの射影法錐P((C_O D)_q)に定理を適用し、全成分を一点と三つの射影直線のいずれかへ捕捉する（主原稿 `thm:mixed-fixed-direction-exhaustion`）。固定点定理自体は既知であり、本研究の主張はこの法表現と固定方向族の計算、および混合全成分への適用である。
+
+`thm:mixed-actual-fixed-atlas` ではさらに全240変数に非負で作用する四cocharacterを構成し、実際の線形Poisson族への正則縮約を得る。群作用の代表選択により、五A1族と八点で全混合成分を捕捉する。二次元固定族の全G軌道分離には二つの二次形式の行列式比と安定化群から復元する旗を用いる。この具体的な軌道分離、他二族の代表被覆、全Jacobi接空間の層別は本文で証明する。一般比率の14次元飽和閉包を含む成分については、70次元相対法表現の12射影固定点に再びBorel固定点定理を適用する。各代表における全高次局所成分の尽性は残り、これらの還元の新規性の包括的な最終確認も未了である。

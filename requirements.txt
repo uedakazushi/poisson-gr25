@@ -1,2 +1,4 @@
-# Only scripts/verify_torus.py needs an external Python package.
+# Exact representation and torus calculations.
 sympy==1.14.0
+# Exact rational-function arithmetic for the C_25,6 formal local structure.
+python-flint==0.9.0

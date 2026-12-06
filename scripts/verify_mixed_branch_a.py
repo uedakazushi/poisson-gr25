@@ -310,8 +310,7 @@ def compute():
         'generic_stabilizer_identity_component': 'Ga^2',
         'generic_affine_quotient_dimension': 3,
         'generic_projective_quotient_dimension': 2,
-        'unique_component_through_base_claimed': False,
-        'generic_scheme_multiplicity_determined': False,
+        'full_formal_structure_verifier': 'verify_mixed_rank_six_thickness.py',
         'full_mixed_exhaustion_claimed': False,
     }
     return json.loads(json.dumps(result))

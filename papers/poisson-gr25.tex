@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.7
+% 2026-12-06 / v0.8
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\純部分の尽性と三十の既約成分}
 \author{}
-\date{2026年12月6日\quad v0.7}
+\date{2026年12月6日\quad v0.8}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -86,9 +86,17 @@
 その最高二次数の13変数閉部分は四つの線形空間へ被約分解され、
 四枝全てについて既知の大域成分への包含を決定する。
 特に二つの三次元枝から、一般階数6の27次元と25次元の新成分を構成する。
+後者の基点における完成局所環は
+$\C[[u_1,\ldots,u_{25},d]]/(d^4)$であり、一般重複度は4となる。
 さらに、全ての混合成分の軌道に沿う射影法錐が、
 一点と三つの射影直線からなる安定化群固定点集合に必ず交わることを証明する。
-この四方向族は、全成分の尽性を調べるための共通の入口を与える。
+さらに全240変数スライスの非負一径数群作用を用い、
+任意の混合成分が、次元1、3、2、3の四つの実際の線形Poisson族の
+指定非零開部分の少なくとも一つと交わることを証明する。
+群作用による代表を整理すると、五つのアフィン一次元族と八点で
+全混合成分を捕捉できる。二次元固定族の全軌道は比率の射影直線で分類され、
+五族の全Jacobi接空間層も厳密計算で決定する。
+27次元の新成分の一般安定化群の単位成分は$\mathbb G_a$である。
 全成分の尽性、特殊化と同型の完全な分類は未解決であり、これを最優先課題とする。
 \end{abstract}
 \tableofcontents
@@ -160,8 +168,11 @@ $\Crat$の一般階数は2、残る三成分の一般階数は6である。
 その横断Artin環のHilbert関数は$(1,5,2)$である。
 \item 四パラメータ有理族と$H=G\times\mathbb G_m$作用から得る27次元成分$C_{27,6}$。
 一般階数6で、軌道次元22の滑らかな点を持ち、標準27次元成分と異なる。
+一般安定化群の単位成分は$\mathbb G_a$、一般$G$軌道次元は23である。
 \item 三パラメータ有理族と$H$作用から得る25次元成分$C_{25,6}$。
 一般階数6で、軌道次元22の点を持つ。四次障害による局所上界と有理族の次元下界が一致する。
+基点での完成局所環は$\C[[u_1,\ldots,u_{25},d]]/(d^4)$であり、
+全Poissonスキームはこの成分に沿って一般重複度4を持つ。
 \end{enumerate}
 $\Crat$と$R(\Crat)$は$\operatorname{Cone}\Gr(5,10)$に線形同型である。
 $\mathcal C_\pm$は二つの126次元既約表現内に含まれ、
@@ -204,7 +215,16 @@ $\A^5\cup\A^3\cup\A^3\cup\A^1$へ被約分解する。
 二つの三次元枝はそれぞれ$C_{25,6}$と$C_{27,6}$に含まれる。
 定理\ref{thm:mixed-fixed-direction-exhaustion}は、最高点の12次元軌道に沿う法錐を用い、
 全ての混合成分を一点と三つの$\PP^1$における方向から捕捉する。
-この方向の尽性と、各近傍での全ての局所枝の決定とは区別する。
+定理\ref{thm:mixed-actual-fixed-atlas}は、全240座標に非負で作用する一径数群による
+縮約を加え、全混合成分を四つの実際の線形Poisson族で捕捉する。
+系\ref{cor:mixed-five-pencils}はこれを五つの$\A^1$族と八点に絞る。
+二次元固定族の全$G/H$軌道は$\mathbb P^1$の比率で分離され、
+他の二つの三次元固定族には各二つの一次元族と三点による代表を与える。
+全接空間層には有理数だけでなく二次の例外値も現れる。
+一般比率族の飽和閉包を含む成分については、70次元相対法表現の
+12個の射影固定方向へさらに還元できる。
+孤立族は標準成分に属する$q+B_2$の84変数局所問題へ還元できる。
+この捕捉の尽性と、各点での全ての局所枝の決定とは区別する。
 まず、その構成の基本となる四つの例を述べる。
 
 \begin{theorem}[基本となる四成分]\label{thm:components-intro}
@@ -1118,6 +1138,9 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/nonlinear-rank-four}
 \input{sections/classification-reduction}
 \input{sections/mixed-fixed-directions}
+\input{sections/mixed-fixed-atlas}
+\input{sections/mixed-center-b}
+\input{sections/mixed-fixed-pencils}
 \input{sections/mixed-finite-stabilizer}
 \input{sections/mixed-high-weights}
 \input{sections/nonreduced-component}
@@ -1148,9 +1171,10 @@ $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含�
 \item 第\ref{sec:classification-reduction}節の混合94変数問題の最小素成分を決定する。
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
-\item 定理\ref{thm:mixed-fixed-direction-exhaustion}の一点と三つの$\PP^1$の近傍で、
-軌道に沿うblow-upの厳密変換を調べ、全局所枝を既知の混合28成分または新しい族へ対応させる。
-例外変数での飽和と、各$\PP^1$の特殊パラメータも必要である。
+\item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、
+$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合28成分または新しい族へ対応させる。
+孤立族の代表$q+B_2$は84変数・通常次数上限10の問題へ還元される。
+法錐の固定点法の反復、または必要なblow-upと例外変数での飽和を補助的に用いる。
 13変数閉部分の四枝の帰属は全て決定したが、これだけで全94変数の尽性は結論しない。
 命題\ref{prop:mixed-low-restriction}の七変数閉部分も、四中心の近傍全体とは異なる。
 \item 階数2全体を$\Crat$と同一視せず、非代数可積分な葉、
@@ -1227,6 +1251,11 @@ python3 scripts/verify_mixed_fixed_directions.py
 python3 scripts/verify_mixed_low_weights.py
 python3 scripts/verify_mixed_branch_a.py
 python3 scripts/verify_mixed_branch_b.py
+python3 scripts/verify_mixed_fixed_atlas.py
+python3 scripts/verify_mixed_isolated_point.py
+python3 scripts/verify_mixed_center_b.py
+python3 scripts/verify_mixed_fixed_pencils.py
+python3 scripts/verify_mixed_rank_six_thickness.py
 latexmk
 \end{verbatim}
 最初の検証はSymPy 1.14.0を用いて有理数上で

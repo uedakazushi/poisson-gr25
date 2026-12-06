@@ -1,0 +1,255 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.8
+\section{二つの三次元固定切片の一変数代表族}\label{sec:mixed-fixed-pencils}
+
+本節では$q=\pi_{\mathrm m}=B_{45}+B_{69}$と置き、
+二つの固定線形族
+\begin{align}
+ \Sigma_I(x,y,z)&=q+xB_{23}+yB_{28}+zB_{26},\label{eq:fixed-slice-I}\\
+ \Sigma_J(x,y,z)&=q+xB_{53}+yB_{72}+zB_{185}\label{eq:fixed-slice-J}
+\end{align}
+を調べる。第一の族は可換Lie代数
+$\operatorname{Hom}(\langle e_3,e_4,e_5\rangle,\langle e_1,e_2\rangle)$、
+第二の族は
+$\operatorname{Hom}(\langle e_4,e_5\rangle,\langle e_1,e_2,e_3\rangle)$
+の外積に含まれるので、いずれも全パラメータでPoissonである。
+以下の添字は行列単位については1始まり、$B_i$については既出の0始まりとする。
+
+\subsection{双線形形式と非零ベクトルの模型}
+
+$2\times2$行列$M$と列ベクトル$\ell\ne0$に対し、
+\begin{align*}
+ \Phi_I(M,\ell)={}&-\ell_1B_{23}+\ell_2B_{45}
+       +M_{11}B_{26}+M_{12}B_{28}+M_{21}B_{67}+M_{22}B_{69},\\
+ \Phi_J(M,\ell)={}&M_{11}B_{45}+M_{12}B_{53}-M_{21}B_{72}+M_{22}B_{185}
+       +\ell_1B_{69}-\ell_2B_{143}
+\end{align*}
+と定める。ここで$B_{67}=E_{15}\wedge E_{23}$、
+$B_{143}=E_{25}\wedge E_{35}$である。
+六つの係数方向はそれぞれ線形独立である。
+二つの固定族は
+\begin{equation}\label{eq:two-marked-matrix-models}
+ \begin{array}{c|c|c}
+ &M&\ell\\ \hline
+ \Sigma_I(x,y,z)&\begin{pmatrix}z&y\\0&1\end{pmatrix}
+     &\binom{-x}{1}\\[2mm]
+ \Sigma_J(x,y,z)&\begin{pmatrix}1&x\\-y&z\end{pmatrix}
+     &\binom10
+ \end{array}
+\end{equation}
+で表される。
+
+\begin{lemma}\label{lem:marked-matrix-action}
+両模型について、任意の$A\in\operatorname{GL}_2$、
+$\alpha,\beta\in\C^*$による変換
+\begin{equation}\label{eq:marked-matrix-action}
+ (M,\ell)\longmapsto(\alpha AMA^t,\beta A\ell)
+\end{equation}
+は$G=\operatorname{PGL}_5$の作用で実現する。
+特に
+\[
+ \kappa=\ell^t\operatorname{adj}(M)\ell
+\]
+の零性は保存される。
+\end{lemma}
+
+\begin{proof}
+模型$I$では、$\langle e_3,e_5\rangle$に$A^{-t}$、
+$e_1,e_2,e_4$にそれぞれ$1,\alpha,\beta^{-1}$を作用させる。
+$E_{14}$とその外積相手には係数$\beta$、
+二つの行にまたがる外積には係数$\alpha$が現れるので、
+\eqref{eq:marked-matrix-action}を得る。
+模型$J$では$\langle e_1,e_3\rangle$に$A$、
+$e_2,e_4,e_5$にそれぞれ$\beta,\alpha^{-1},1$を作用させればよい。
+いずれも可逆な$5\times5$行列の射影類である。
+最後に
+\[
+ (\beta A\ell)^t\operatorname{adj}(\alpha AMA^t)(\beta A\ell)
+   =\alpha\beta^2\det(A)^2\kappa
+\]
+を用いる。
+\end{proof}
+
+\subsection{四つのアフィン直線と六つの点による被覆}
+
+次の四つの正則一変数族を取る。
+\begin{align}
+ P_I(u)&=B_{45}+B_{26}+B_{28}+uB_{69},\label{eq:pencil-PI}\\
+ R_I(s)&=B_{45}+sB_{28}+(1-s)B_{67},\label{eq:pencil-RI}\\
+ P_J(u)&=uB_{45}+B_{69}+B_{72}+B_{185},\label{eq:pencil-PJ}\\
+ R_J(s)&=B_{69}+sB_{53}+(s-1)B_{72}.\label{eq:pencil-RJ}
+\end{align}
+ここでは$u,s$はそれぞれ$\C$全体を動く。
+また、六つの点を
+\begin{equation}\label{eq:fixed-pencil-six-points}
+\begin{array}{lll}
+ S_{I,1}=q+B_{26},&S_{I,0}=B_{45}+B_{26},&T_I=q+B_{28}-B_{67},\\
+ S_{J,1}=q+B_{185},&S_{J,0}=B_{69}+B_{185},&T_J=q+B_{53}+B_{72}
+\end{array}
+\end{equation}
+で定める。
+
+\begin{theorem}\label{thm:mixed-two-pencil-representatives}
+$\Sigma_I(\A^3)\setminus\{q\}$の全ての点は、
+$P_I(\A^1)$、$R_I(\A^1)$、$S_{I,1},S_{I,0},T_I$のいずれかの点と$G$共役である。
+同様に$\Sigma_J(\A^3)\setminus\{q\}$は、
+$P_J(\A^1)$、$R_J(\A^1)$、$S_{J,1},S_{J,0},T_J$で捕捉される。
+これは代表による被覆であり、表示した代表間の全$G$同型条件を主張するものではない。
+\end{theorem}
+
+\begin{proof}
+まず一般の模型で$\ell=e_2$とし、
+$M=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)$と書く。
+$\kappa=A$である。
+$A\ne0$ならば
+\[
+ \begin{pmatrix}1&0\\-C/A&1\end{pmatrix}
+ M
+ \begin{pmatrix}1&-C/A\\0&1\end{pmatrix}
+ =\begin{pmatrix}A&B-C\\0&\det(M)/A\end{pmatrix}.
+\]
+$B-C\ne0$のとき、対角変換と独立な二つのスカラーにより
+\begin{equation}\label{eq:marked-nonisotropic-normal-form}
+ \left(\begin{pmatrix}1&1\\0&u\end{pmatrix},e_2\right),
+ \qquad u=\frac{\det M}{(B-C)^2}
+\end{equation}
+へ移る。ここで$u=0$も許される。
+$B-C=0$ならば対角形となり、$\det M\ne0$と$\det M=0$に応じて
+$(\operatorname{diag}(1,1),e_2)$または
+$(\operatorname{diag}(1,0),e_2)$へ移る。
+非零係数を1にする平方根は$\C$上で取る。
+
+次に$A=0$とする。$B+C\ne0$ならば
+\[
+ \begin{pmatrix}1&0\\-D/(B+C)&1\end{pmatrix}
+ \begin{pmatrix}0&B\\C&D\end{pmatrix}
+ \begin{pmatrix}1&-D/(B+C)\\0&1\end{pmatrix}
+ =\begin{pmatrix}0&B\\C&0\end{pmatrix}.
+\]
+さらに$B+C=1$と正規化でき、
+\begin{equation}\label{eq:marked-isotropic-normal-form}
+ \left(\begin{pmatrix}0&s\\1-s&0\end{pmatrix},e_2\right),
+ \qquad s\in\A^1
+\end{equation}
+を得る。
+この正規化は$[B:C]\in\PP^1\setminus\{[1:-1]\}$全体を覆い、
+$B=0$または$C=0$を落とさない。
+$B+C=0$、$B\ne0$、$D\ne0$の場合は
+$(\left(\begin{smallmatrix}0&1\\-1&1\end{smallmatrix}\right),e_2)$へ移る。
+$B=C=0$、$D\ne0$ならば
+$(\operatorname{diag}(0,1),e_2)$となる。
+
+模型$I$には、まず
+$A_0=\left(\begin{smallmatrix}1&x\\0&1\end{smallmatrix}\right)$を作用させる。
+すると
+\[
+ A_0\ell=e_2,\qquad
+ A_0MA_0^t=
+ \begin{pmatrix}z+x(x+y)&x+y\\x&1\end{pmatrix}.
+\]
+従って非等方条件は$z+x(x+y)\ne0$であり、
+上記の全場合分けを適用できる。
+等方の場合も$D=1$であるから、
+純交代形式の例外$B+C=D=0$は現れない。
+最後の$B=C=0$の場合は$x=y=z=0$、すなわち基点$q$だけである。
+残りの標準形を$\Phi_I$へ代入すると、
+$P_I,R_I,S_{I,1},S_{I,0},T_I$を得る。
+
+模型$J$では二つの基底を交換して$\ell=e_2$とすると
+$M=\left(\begin{smallmatrix}z&-y\\x&1\end{smallmatrix}\right)$になる。
+ここでも$D=1$であり、非等方条件は$z\ne0$である。
+同じ場合分けを適用し、
+$\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$で
+標準形を戻し、必要なら$M$と$\ell$を独立にスカラー倍する。
+その像が$P_J,R_J,S_{J,1},S_{J,0},T_J$である。
+等方族では$M=\left(\begin{smallmatrix}0&s\\1-s&0\end{smallmatrix}\right)$、
+$\ell=e_1$と取れるので、式\eqref{eq:pencil-RJ}に正確に一致する。
+\end{proof}
+
+\subsection{全パラメータにおける接空間と軌道}
+
+$d(\pi)=\dim T_\pi\Pois(X)$と書く。
+\begin{proposition}\label{prop:mixed-pencil-rank-strata}
+四族の全接空間次元は次表で尽くされる。
+表の一般値は、同じ行に記した例外を除く全ての複素パラメータで成り立つ。
+\begin{center}
+\begin{tabular}{ccl}
+\toprule
+族&一般値&例外での$d(\pi)$\\
+\midrule
+$P_I(u)$&76&$u=0$: 81;
+ $u=\frac14,\frac12,-\frac35$: 77\\
+$R_I(s)$&78&$s=0$: 85; $s=1$: 88;
+ $5s^2-9s+1=0$: 79\\
+$P_J(u)$&72&$u=0$: 74; $u=-2$: 73\\
+$R_J(s)$&74&$s=0$: 82; $s=\frac13$: 75;
+ $s=\frac12,1$: 77; $s=\frac23$: 80\\
+\bottomrule
+\end{tabular}
+\end{center}
+$P_I,P_J$では全パラメータで$G$軌道と$H$軌道の次元が15、
+$R_I,R_J$では全パラメータで14である。
+従って一般の法接空間次元は順に61、64、57、60となる。
+
+四族のPoisson階数は4以下である。
+階数2の点は正確に$P_I(0)$、$R_I(0),R_I(1)$、$R_J(0)$であり、
+それ以外の点は階数4である。
+六つの点\eqref{eq:fixed-pencil-six-points}の値は次の通りである。
+\begin{center}
+\begin{tabular}{c|rrrrrr}
+ & $S_{I,1}$&$S_{I,0}$&$T_I$&$S_{J,1}$&$S_{J,0}$&$T_J$\\ \hline
+$d(\pi)$&76&89&80&75&82&74\\
+$\dim G\pi=\dim H\pi$&15&13&14&15&13&14\\
+Poisson階数&4&2&4&4&4&4
+\end{tabular}
+\end{center}
+\end{proposition}
+
+\begin{proof}
+全276個の$B_i$から全252方向のJacobi微分を計算する。
+パラメータを不定元とした行列の係数は$\Q[t]$にあり、
+共通の二次元トーラスの指標で分割する。
+各ブロックの有理函数体上の核を、分母を払った多項式関係として記録する。
+自由列の係数は非零であり、他の自由列は現れないので、
+これらの関係は独立であって階数の上界を与える。
+次に複数の最大小行列式を$\Q[t]$上で正確に計算し、そのgcdを取る。
+gcdの零点以外では同じ階数が下界にもなる。
+零点では行列を$\Q$または二次体上で消去し、実際の階数を決定する。
+従って、有限個の標本の一致から一般値や例外の尽性を推測したものではない。
+
+計算に用いる等方族のチャートは
+$B_{45}+B_{28}+tB_{67}$と$B_{69}-tB_{53}+B_{72}$である。
+それぞれ$t=(1-s)/s$と$t=s/(1-s)$へ変換し、
+欠ける$s=0$、$s=1$の点を直接検証する。
+第一のチャートでは$t^2-7t-3=0$に真の階数低下があり、
+これが$5s^2-9s+1=0$の二点を与える。
+二次体は$\Q(\sqrt{61})$である。
+
+軌道微分にも同じ核と小行列式の方法を適用する。
+すべての代表は
+$\operatorname{diag}(1,r^{-1},1,r,1)$について重み$-1$を持つので、
+スカラー方向は常に$G$軌道に含まれる。
+最後に6次Pfaffianは全パラメータで零であり、
+全4次Pfaffianの大セル係数のgcdは
+$P_I,R_I,P_J,R_J$についてそれぞれ
+$u,s(s-1),1,s$となる。
+各代表は非零なので、これがPoisson階数の全層別を与える。
+
+以上の恒等式、核、小行列式、全例外点での階数と六標本は
+\path{scripts/verify_mixed_fixed_pencils.py}で再計算し、
+\path{certificates/mixed_fixed_pencils.json}と照合する。
+行列模型の群作用と標準化の恒等式も同じ検証に含める。
+\end{proof}
+
+四族のパラメータ2では、軌道方向に族の微分を加えた階数が
+順に16、15、16、15となる。
+各族の軌道次元は全パラメータで一定なので、これらは
+それぞれの$G$飽和の次元にも等しい。
+従って各族は有限個の$G$軌道では尽くせず、一変数を保持する必要がある。
+
+本節は固定切片を捕捉する代表と一次の変形空間を決定する。
+一般の族と軌道を除いた法接空間にも、順に60、63、56、59方向が残る。
+これらの二次以上の障害、各代表を通る全てのPoisson成分、
+別の族どうしの特殊な共役関係は未決である。
+ある成分が族の特殊値だけを通る可能性もあるので、
+一般パラメータの局所計算だけで全成分の尽性を結論しない。

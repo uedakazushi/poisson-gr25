@@ -1,10 +1,12 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.7
+2026-12-06 / v0.8
 
 ## 数学的計算
 
-Python 3.12.16、SymPy 1.14.0で実行。成分性のコードはPython標準ライブラリのみ。
+Python 3.12.16、SymPy 1.14.0で実行。既存の成分性のコードはPython標準ライブラリのみ。
+固定族の有理関数体上の全パラメータ計算にはSymPyを使う。
+C_25,6の全パラメータ三次jetにはpython-flint 0.9.0を使う。
 
 ```sh
 python3 -m pip install -r requirements.txt
@@ -33,6 +35,11 @@ python3 scripts/verify_mixed_fixed_directions.py
 python3 scripts/verify_mixed_low_weights.py
 python3 scripts/verify_mixed_branch_a.py
 python3 scripts/verify_mixed_branch_b.py
+python3 scripts/verify_mixed_fixed_atlas.py
+python3 scripts/verify_mixed_isolated_point.py
+python3 scripts/verify_mixed_center_b.py
+python3 scripts/verify_mixed_fixed_pencils.py
+python3 scripts/verify_mixed_rank_six_thickness.py
 ```
 
 `verify_torus.py` は有理数上で核関係、Jacobi idealの9生成元との一致、lex Gröbner基底、12枝、位数10の置換安定化群、Pfaffian因数分解、Casimir、cyclic Gaussian点の係数1/2、軌道次元20を検算する。実行済みでPASS。
@@ -124,9 +131,32 @@ Singularの `sat` と `sat_with_exp` の返り値を区別する。4.4.1では `
 | `verify_mixed_fixed_directions.py` | 全Jacobi階数146、H軌道12、94法基底、四単純正根の同時作用階数87、U_+不変空間7次元、T0指標の重複度1,2,2,2、各固定方向族の全Jacobi恒等式。全混合成分の射影法錐が四族に交わる結論は本文のBorel固定点定理の証明を併用 |
 | `verify_mixed_low_weights.py` | 元240変数5656式から低次数7変数閉部分を再生成。283式・6015項・次数4〜12、全式がDeltaで割れること、Delta³の5項所属恒等式、Delta²非所属をQ上で検証。探索時のSingularに依存しない |
 | `verify_mixed_branch_a.py` | 3パラメータ有理族の分母払い後の全Jacobi係数、接26/G・H軌道22/族微分25、二・三次障害零と四次d⁴の係数16875/32、rank6、一般安定化群の単位成分Ga²、A³a全体包含の共役・トーラス式。独立な補空間による四次障害と有理族全Jacobiの再検算も行った |
-| `verify_mixed_branch_b.py` | 全21変数ansatzのJacobi234係数行と26式の全行空間一致、4パラメータ有理族の分母払い後の26恒等式、接27/G22/H23/族微分27、Pf6=32、A³b全体包含。別標本のG/H軌道23/24を一般値としない |
+| `verify_mixed_branch_b.py` | 全21変数ansatzのJacobi234係数行と26式の全行空間一致、4パラメータ有理族の分母払い後の26恒等式、接27/G22/H23/族微分27、Pf6=32、A³b全体包含。v0.8では全族のE15不変性を全パラメータ係数で追加検証し、別標本のG/H軌道23/24と合わせて一般軌道23/24、一般安定化群の単位成分Gaを決定 |
 
-低次数閉部分の式は `python3 scripts/verify_mixed_low_weights.py --write-equations /tmp/gr25-low-weights.json` で再生成できる。一般の94変数idealの完全展開や最小素分解を実行済みとは扱わない。C_25,6で四次d⁴が現れることから、一般横断環の長さ4や唯一の成分は結論しない。全境界・特殊軌道の分類も未完成。
+低次数閉部分の式は `python3 scripts/verify_mixed_low_weights.py --write-equations /tmp/gr25-low-weights.json` で再生成できる。一般の94変数idealの完全展開や最小素分解を実行済みとは扱わない。C_25,6の一般重複度4には、四次障害に加えて以下の全パラメータ三次jetを用いる。全境界・特殊軌道の分類は未完成。
+
+## 実際の代表族による全混合成分の捕捉
+
+v0.8で次の4本と更新した `verify_mixed_branch_b.py` を通常照合モードで実行し、保存JSONとの完全一致を確認した。新しい捕捉定理と群作用の代表選択の論理も点検した。以前の全検証を繰り返したという意味ではない。
+
+| 検証コード | 正確な計算と証明への入力 |
+| --- | --- |
+| `verify_mixed_fixed_atlas.py` | 元240座標の四cocharacterに対する全非負重み、零重み方向、実際のLie微分との一致、四線形族の全自己・相互Jacobi。全成分との実際の交差は本文の法錐・縮約の証明と併用 |
+| `verify_mixed_isolated_point.py` | q+B2のJacobi階数155、接97、G/H軌道13、239横断方向の正次数、84法変数の次数別個数18/48/18、339二次障害。標準成分への包含と生成式次数上限10は本文の行列退化と標的ウェイトの証明と併用 |
+| `verify_mixed_center_b.py` | Q(τ)上の全Jacobi階数168と最大小行列式、τ=0,1,−1,∞の有理数上の厳密階数、安定化Lie代数・正規形の外積恒等式、Poisson階数、Q(c)上の相対法70次元と冪単作用階数58・12固定指標。全G軌道分離は内在的な旗と行列式比の証明と併用 |
+| `verify_mixed_fixed_pencils.py` | 四A1族と六点の全Jacobi、群作用の模型の一致、Q(t)上の核恒等式・最大小行列式とgcd、全有理例外点と5s²−9s+1の二次体での正確な階数、全G/H軌道次元とPoisson階数の層。代表の被覆性は二次形式とベクトルの正規形の証明と併用 |
+
+最初の2本はPython標準ライブラリのみ、後2本はSymPy 1.14.0を用いる。四pencilの六つの有理標本は独立な有限体計算とも一致したが、この標本照合を有理関数体上の上界や全パラメータの証明の代わりにはしない。
+
+系 `cor:mixed-five-pencils` は、五つの実際のA1族と八点で全混合成分を捕捉する。二次元固定族の有限比率と無限遠をP1の軌道パラメータにまとめる場合は、P1＋四A1＋七点となる。これらの代表での全高次局所成分は未分解であり、接空間が一定の開部分でも局所枝が一定とは結論しない。一般比率での12相対固定方向は、その14次元飽和閉包を含む成分だけに適用する。
+
+## C_25,6の全形式環と一般重複度4
+
+`verify_mixed_rank_six_thickness.py` を生成・通常照合の双方で実行しPASSした。Q(t,c)上の六線形系（大きさ24、3、35、7、36、14）を毎回解き、合計116個の有理係数の原点正則性、固定補空間への所属、d³までのa⁰・a¹・a²の全九Jacobi恒等式を確認する。新しい三次jetを、三つの被約パラメータまで全次数3に切り詰めるものと混同しない。
+
+演算にはpython-flint 0.9.0と `scripts/rational_functions.py` を使い、浮動小数点や有限体への特殊化を用いない。約5MBの再生成可能な係数式は追跡せず、`certificates/mixed_rank_six_thickness.json` に固定基底、係数ハッシュ、原点値と四次障害を保持する。通常実行でも全式を再生成して恒等式を検査し、ハッシュだけの照合にはしない。旧 `verify_mixed_branch_a.py` も通常照合を再実行した。
+
+別の検算でも全116係数の補空間所属・正則性と全九Jacobi恒等式を確認した。主原稿 `thm:mixed-rank-six-thickness` の法座標を保つグラフと形式解の一意性がI6⊂(d⁴)を与え、既存の非零四次係数16875/32が逆包含を与える。この論理を独立に点検した。従って完成局所環はC[[u1,…,u25,d]]/(d⁴)。一般重複度4には、被約台の正則性・唯一成分とHilbert–Samuel加法式を併用する。全境界での同じ厚みは主張しない。
 
 ## 組版
 
@@ -136,7 +166,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-06のv0.7統合版はLuaLaTeXで90ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、表紙、四固定中心と最低次数閉部分、二つの一般階数6成分の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
+2026-12-06のv0.8統合版はLuaLaTeXで103ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、五族・八点への捕捉、群作用の正規形、四次厚みの証明の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

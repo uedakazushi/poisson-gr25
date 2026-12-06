@@ -1,0 +1,245 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.8
+\section{四つの線形Poisson族による全混合成分の捕捉}
+\label{sec:mixed-fixed-atlas}
+
+射影法錐の四つの固定方向族から、実際のPoisson構造を含む四つの
+低次元線形族への還元を得る。これにより、blow-upの例外点だけを
+調べる代わりに、明示的なPoisson構造における全局所成分を調べられる。
+本節で証明するのは全成分がこれらの族と交わることであり、
+各点の局所成分の分解は残る課題である。
+
+第\ref{sec:classification-reduction}節の240次元アフィンスライスを
+\[
+ \mathcal S=q+\langle B_i\mid i\in I_{240}\rangle,
+ \qquad Z=\Pois(X)\cap\mathcal S,
+ \qquad q=\pi_{\mathrm m}=B_{45}+B_{69}
+\]
+と書く。添字は同節の\path{scripts/verify_borel_reduction.py}の
+\texttt{selected\_inputs}で固定する。行列単位は1始まりであり、
+本節で用いる外積は次の通りである。
+\[
+\begin{array}{lll}
+ B_2=E_{12}\wedge E_{15},&B_{23}=E_{13}\wedge E_{14},&
+ B_{26}=E_{13}\wedge E_{23},\\
+ B_{28}=E_{13}\wedge E_{25},&B_{48}=E_{14}\wedge E_{24},&
+ B_{53}=E_{14}\wedge E_{35},\\
+ B_{72}=E_{15}\wedge E_{34},&B_{123}=E_{24}\wedge E_{25},&
+ B_{185}=E_{34}\wedge E_{35}.
+\end{array}
+\]
+ここでも外積の$\rho_2$による像を同じ記号で表す。
+
+\subsection{非負の重みによる代数的縮約}
+
+式\eqref{eq:mixed-stabilizer-torus}の三トーラスのcocharacter
+$h=(a,b,c)\in\Z^3$に対して
+\begin{equation}\label{eq:mixed-atlas-cocharacter}
+ \lambda_h(s)=\left(
+ \operatorname{diag}(s^{a+b},s^a,s^c,s^b,1),\ s^{-2a-b}
+ \right)\in H
+\end{equation}
+と置く。いずれも$q$を固定する。
+
+\begin{proposition}\label{prop:mixed-four-retractions}
+次の四つのcocharacterは、$\mathcal S-q$の全240座標に非負の重みで作用する。
+零重み空間と対応する固定族は表の通りである。
+\begin{center}
+\begin{tabular}{ccl}
+\toprule
+$i$&$h_i$&$L_i=\mathcal S^{\lambda_{h_i}}$\\
+\midrule
+0&$(-1,-1,-1)$&$q+\A^1 B_2$\\
+1&$(-2,-1,0)$&$q+\A^1 B_{23}+\A^1 B_{28}+\A^1 B_{26}$\\
+2&$(-2,0,-1)$&$q+\A^1 B_{48}+\A^1 B_{123}$\\
+3&$(-2,-1,-3)$&$q+\A^1 B_{53}+\A^1 B_{72}+\A^1 B_{185}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+四族はいずれも線形Poisson族であり、$Z^{\lambda_{h_i}}=L_i$が
+スキームとして成り立つ。各作用は$\A^1\times Z\to Z$へ延長し、
+$s=0$で正重み座標を零にする代数的retraction
+$r_i:Z\to L_i$を与える。
+\end{proposition}
+
+\begin{proof}
+$B_j$の通常の対角ウェイトを$w=(w_1,\ldots,w_5)$とすると、
+式\eqref{eq:mixed-atlas-cocharacter}の正規化作用の重みは
+\[
+ \nu_h(B_j)=(a+b)w_1+aw_2+cw_3+bw_4-2a-b
+\]
+である。選択した240個の$B_j$にこの式を適用すると、
+四つの場合すべてで$\nu_h(B_j)\ge0$であり、零となる添字は
+それぞれ$\{2\}$、$\{23,26,28\}$、$\{48,123\}$、$\{53,72,185\}$である。
+この計算は94法座標への消去前の空間全体で行っている。
+従って
+\[
+ (s,q+\sum_jx_jB_j)\longmapsto q+\sum_js^{\nu_h(B_j)}x_jB_j
+\]
+は$\A^1\times\mathcal S\to\mathcal S$上の正則写像である。
+$s\ne0$で$H$作用としてJacobi零点スキームを保存するので、
+多項式恒等式により$s=0$を含めて$Z$を保存する。
+
+表の固定族では$q$と各方向の自己・相互Schouten括弧がすべて零である。
+$L_1,L_2,L_3$については、現れる行列単位が可換な放物冪零radicalに入る。
+$L_0$は
+\[
+ q+xB_2=E_{15}\wedge(E_{25}-E_{14}-xE_{12})
+\]
+と書け、右辺の二行列は可換である。
+従って固定アフィン空間へのJacobi idealの制限は零idealであり、
+固定部分スキームも表の線形族そのものである。
+重み零の座標は変えないので、$s=0$の写像はretractionとなる。
+
+全240重み、実際のLie微分による重みとの照合、
+および全ての括弧恒等式は\path{scripts/verify_mixed_fixed_atlas.py}で
+再生成し、\path{certificates/mixed_fixed_atlas.json}と照合する。
+\end{proof}
+
+\subsection{全成分が実際の族と交わること}
+
+四族の中で、次の開部分を取る。
+\begin{align*}
+ L_0^\circ&=\{q+xB_2:x\ne0\},\\
+ L_1^\circ&=\{q+xB_{23}+yB_{28}+zB_{26}:(x,y)\ne(0,0)\},\\
+ L_2^\circ&=\{q+xB_{48}+yB_{123}:(x,y)\ne(0,0)\},\\
+ L_3^\circ&=\{q+xB_{53}+yB_{72}+zB_{185}:(x,y)\ne(0,0)\}.
+\end{align*}
+
+\begin{theorem}\label{thm:mixed-actual-fixed-atlas}
+任意の混合既約成分$D\subset\Pois(X)$は、
+$L_0^\circ,L_1^\circ,L_2^\circ,L_3^\circ$の少なくとも一つと交わる。
+従って、これらの実際のPoisson構造における全局所成分を分類すれば、
+全混合成分の尽性を決定できる。
+また$L_0^\circ$は一つの$H$軌道に含まれるので、
+この場合は単一の点$q+B_2$における局所問題へ還元できる。
+\end{theorem}
+
+\begin{proof}
+混合開集合の代数的積分解
+\[
+ U\simeq(\C^*)^2\times\A^{10}\times Z
+\]
+のもとで、$O\cap U$は最初の12方向と$\{q\}\subset Z$の積となる。
+$H$の連結性により$D$は$H$不変であり、
+同じ分解で$D\cap U$は最初の12方向と$Z_D=D\cap\mathcal S$の積である。
+従って$D$の$O$に沿う法錐の$q$上のファイバーは、
+$Z_D$の$q$での通常の接錐と同一視できる。
+
+定理\ref{thm:mixed-fixed-direction-exhaustion}により、この接錐の射影化は
+四固定方向族のいずれか$F_i$と交わる。
+その交点で、$L_i^\circ$を定める一つまたは二つの低次数座標の
+少なくとも一つは非零である。その座標関数を$f$とする。
+もし$f$が$Z_D$上で恒等的に零なら、接錐上でもその一次初項は零であり、
+選んだ交点で非零であることに矛盾する。
+従って$f(p)\ne0$となる$p\in Z_D$を取れる。
+
+$\lambda_{h_i}(s)$は$H$の元であるから$s\ne0$で$p$を$D$内に動かす。
+$D$の閉性と命題\ref{prop:mixed-four-retractions}により、
+その$s=0$での極限$r_i(p)$も$D$に属する。
+$f$はこの作用の零重み座標なので$f(r_i(p))=f(p)\ne0$であり、
+$r_i(p)\in L_i^\circ$を得る。
+
+最後に$T_0$は$B_2$へ非自明なcharacter$a^{-1}b$で作用する。
+このcharacterは$\C^*$へ全射なので、$q+xB_2$の$x\ne0$の全点は
+$q+B_2$と$H$共役である。
+\end{proof}
+
+この定理は、法錐に方向$[v]$を持つことから指定した直線$q+\A^1v$の
+包含を無条件に推論するものではない。
+非負重みによる実際の縮約を追加したことにより、
+零重み部分全体$L_i$への交差を保証する。
+特に$L_1,L_3$には、それぞれ元の射影固定直線に無かった
+$B_{26},B_{185}$方向も必要である。
+それらを先に零と置いて、二変数の一次liftだけで尽性を判定してはならない。
+
+四族の一般点だけでなく、特殊パラメータでの局所枝も調べる必要がある。
+各族が既知成分に含まれることと、その点を通る全成分を尽くすことも区別する。
+
+\begin{corollary}\label{cor:mixed-five-pencils}
+全ての混合既約成分は、次の五つのアフィン一次元族の合併と交わるか、
+下に列挙する八点の少なくとも一つを含む。
+\[
+\begin{array}{c|l}
+\text{族}&\text{代表、パラメータは全て}\ \C\\ \hline
+Q(\tau)&q+B_{48}+\tau B_{123}\\
+P_{\mathrm I}(u)&B_{45}+B_{26}+B_{28}+uB_{69}\\
+R_{\mathrm I}(s)&B_{45}+sB_{28}+(1-s)B_{67}\\
+P_{\mathrm J}(u)&uB_{45}+B_{69}+B_{72}+B_{185}\\
+R_{\mathrm J}(s)&B_{69}+sB_{53}+(s-1)B_{72}
+\end{array}
+\]
+八点は
+\[
+\begin{gathered}
+ q+B_2,\qquad q+B_{123},\\
+ q+B_{26},\quad B_{45}+B_{26},\quad q+B_{28}-B_{67},\\
+ q+B_{185},\quad B_{69}+B_{185},\quad q+B_{53}+B_{72}
+\end{gathered}
+\]
+である。$Q(\tau)$と$q+B_{123}$を合わせれば、
+$\mathbb P^1$で添字づけた一つの\emph{軌道族}となる。
+従って軌道パラメータで数えれば、一つの$\mathbb P^1$、四つの$\A^1$、七点による捕捉である。
+\end{corollary}
+
+\begin{proof}
+定理\ref{thm:mixed-actual-fixed-atlas}の各交点を、
+定理\ref{thm:mixed-center-b-orbits}と
+定理\ref{thm:mixed-two-pencil-representatives}の群作用による代表へ移す。
+各成分は連結群$H$に不変なので、移した代表も同じ成分に属する。
+$L_0^\circ$には$q+B_2$を用いる。
+$L_2^\circ$は$s\ne0$のとき$Q(t/s)$へ、$s=0$のとき$q+B_{123}$へ移せる。
+$L_1^\circ,L_3^\circ$にはそれぞれ二つの一次元族と三点を用いればよい。
+\end{proof}
+
+これは$\mathbb P^1$からアフィンPoissonスキームへの非定数写像を
+与えるという主張ではない。実際のbivectorの代表を使うときは、表の
+アフィンチャートと八点を用いる。異なる族の間や同じ族の異なる値に
+共役が残る可能性も許す。全パラメータの接空間層は後二節で決めるが、
+その例外値だけを調べれば高次局所成分も尽くせるとは結論しない。
+
+\subsection{孤立族の代表点と局所問題}
+
+\begin{proposition}\label{prop:mixed-isolated-local-slice}
+$q_1=q+B_2$はPoisson階数2で、標準成分$\Cstd$に含まれる。
+この点で全Poisson接空間は97次元、$G$軌道と$H$軌道はともに13次元である。
+全局所問題は、正次数1、2、3の変数がそれぞれ18、48、18個ある
+84変数の多項式idealへ、滑らかな13方向を除いて還元できる。
+その生成式の通常次数は10以下であり、二次障害の線形包は339次元である。
+このidealの最小素分解はまだ決定していない。
+\end{proposition}
+
+\begin{proof}
+$J=-E_{12}-E_{14}+E_{25}$と置くと$J^2=-E_{15}$であり、
+$q_1=\rho(J)\wedge\rho(J^2)$となる。
+$A_t=J+t\operatorname{diag}(0,1,2,3,4)$は$t\ne0$で
+相異なる固有値を持つ上三角行列なので正則半単純である。
+$\rho(A_t)\wedge\rho(A_t^2)$はCartan外積の$G$飽和に属し、
+$t=0$で$q_1$となる。従って$q_1\in\Cstd$である。
+非零の分解可能なbivectorなので一般Poisson階数は2である。
+
+全Jacobi微分の有理階数155と、軌道方向の階数13を厳密に計算する。
+$h(s)=\operatorname{diag}(s,1,1,1,s^{-1})$に対して$q_1$は重み3を持つ。
+$q_1$を固定する正規化作用$s^3h(s^{-1})$により、
+軌道に横断する239次元アフィン線形空間をすべて正の重みで選べる。
+群の13方向とこの横断空間から全双ベクトル空間への作用写像は、
+$q_1$で微分が同型なので形式的な局所積表示を与える。
+
+横断空間のJacobi方程式では、一次項の階数155である。
+同じ正次数の線形方程式を選び、次数順に消去すると、
+18、48、18という次数別個数を持つ84法変数が残る。
+消去される座標の次数は正であり、非線形項の各因子の次数は真に小さいので、
+この消去は有限な多項式置換である。
+Jacobi標的の二つの最高ウェイト
+$(1,1,1,0,-3)$、$(2,1,0,-1,-2)$を用いると、
+$h$に関する標的ウェイトは$-4$から4の間にある。
+従って正規化した方程式の重みは$2\cdot3-4=2$から
+$2\cdot3+4=10$までであり、通常次数も10以下である。
+最後に全84法方向の二次括弧をJacobi一次像で割ると、
+独立な二次障害は339式となる。
+
+全基底、次数、軌道とJacobi階数、二次障害は
+\path{scripts/verify_mixed_isolated_point.py}で再生成し、
+\path{certificates/mixed_isolated_point.json}と照合する。
+標準成分への包含は示したが、他の成分も$q_1$を通る可能性は排除していない。
+\end{proof}

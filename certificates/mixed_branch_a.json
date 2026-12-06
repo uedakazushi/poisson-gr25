@@ -8168,7 +8168,6 @@
   "generic_stabilizer_identity_component": "Ga^2",
   "generic_affine_quotient_dimension": 3,
   "generic_projective_quotient_dimension": 2,
-  "unique_component_through_base_claimed": false,
-  "generic_scheme_multiplicity_determined": false,
+  "full_formal_structure_verifier": "verify_mixed_rank_six_thickness.py",
   "full_mixed_exhaustion_claimed": false
 }
