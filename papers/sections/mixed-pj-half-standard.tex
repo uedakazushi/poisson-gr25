@@ -1,0 +1,186 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.10
+\section{半方向の最大正重み枝と標準成分の因子}
+\label{sec:mixed-pj-half-standard}
+
+前節の七次元枝$P_0$を標準成分$\Cstd$へ同定する。
+本節では行列添字を通常の$1,\ldots,5$へ戻す。
+前節の多項式補正を含む双ベクトルを$F(x_0,\ldots,x_8)$とし、
+\begin{equation}\label{eq:pj-half-main-parameterization}
+ \Phi(a,b,c,d,e,f,z)=
+ 2F\left(a,b,-15c-30d,c,d,e,f,
+       \frac{-27c^2+99cd-72d^2}{5},z\right)
+\end{equation}
+と書く。係数2は指定標本の大セル係数を整数化するための規約であり、
+$H$飽和閉包には影響しない。これは$\A^7$上のPoisson族である。
+次の点と飽和閉包を取る。
+\[
+ q_{31}=\Phi(1,2,1,2,3,5,7),\qquad
+ D_{\mathrm{half}}=\overline{H\Phi(\A^7)}.
+\]
+
+\begin{theorem}\label{thm:pj-half-main-standard}
+$q_{31}$は$\Cstd$に属し、全Poissonスキームの滑らかな点である。
+その点を通る既約成分は$\Cstd$だけであり、
+\[
+ \widehat{\mathcal O}_{\Pois(X),q_{31}}
+ \simeq\C[[t_1,\ldots,t_{27}]].
+\]
+さらに$D_{\mathrm{half}}$は$\Cstd$内の26次元の既約因子である。
+その一般Poisson階数は6、一般$G$軌道次元は20、
+一般安定化群の単位成分は$\mathbb G_a^4$である。
+$D_{\mathrm{half}}$は$C_{\mathrm{nil}}$に含まれない。
+これらは全$\Pois(X)$の新たな既約成分を追加するものではない。
+\end{theorem}
+
+\subsection{標準成分への二次多項式退化}
+
+$H_i=E_{ii}-E_{55}$、$i=1,\ldots,4$と置き、
+$H_i\wedge H_j$は$\rho(H_i)\wedge\rho(H_j)$を表すものとする。
+順序$\omega=(1,2,4,3,5)$に対して
+\[
+ R=\sum_{a<b}\rho(E_{\omega_a\omega_b})
+                     \wedge\rho(E_{\omega_b\omega_a})
+\]
+と置く。これは標準双ベクトル$\Pstd$の置換共役である。
+次の二つのCartan項を用いる。
+\begin{align*}
+ C={}&\frac15\bigl(-H_1\wedge H_2-3H_1\wedge H_3+H_1\wedge H_4
+              +3H_2\wedge H_3-3H_2\wedge H_4-H_3\wedge H_4\bigr),\\
+ D={}&\frac1{2983500}\bigl(-18356H_1\wedge H_2-19898H_1\wedge H_3
+              +39334H_1\wedge H_4\\
+   &\hspace{30mm}+80163H_2\wedge H_3-115470H_2\wedge H_4
+              +43047H_3\wedge H_4\bigr).
+\end{align*}
+さらに
+\[
+ N=-20E_{24}+255E_{31}-20E_{34}+117E_{51},\qquad
+ g=\begin{pmatrix}
+ 1&0&0&0&0\\
+ -3/2&1&0&0&0\\
+ 3/4&-1/2&1&0&5/3\\
+ 3&0&0&1&0\\
+ 0&0&0&0&1
+ \end{pmatrix}
+\]
+とする。$N^2=0$、$\det g=1$である。
+$\mathcal D$を$N$による押し出し作用の微分と書く。
+コードのLie微分の規約では$\mathcal D=-\mathcal L_{\rho(N)}$である。
+全双ベクトル空間において次の恒等式が成立する。
+\begin{gather}
+ \mathcal D^2(R+C)=0,\qquad \mathcal D^3D=0,
+ \label{eq:pj-half-standard-nilpotence}\\
+ \mathcal D(R+C)+\frac12\mathcal D^2D=g\cdot q_{31}.
+ \label{eq:pj-half-standard-limit}
+\end{gather}
+従って$s\ne0$で定めた曲線
+\begin{equation}\label{eq:pj-half-standard-degeneration}
+ \Psi(s)=s\,(I+N/s)\cdot(R+C+sD)
+\end{equation}
+は実際には
+\[
+ \Psi(s)=g\cdot q_{31}
+          +s\bigl(R+C+\mathcal D D\bigr)+s^2D
+\]
+という二次多項式である。
+$R+C+sD$は標準族に属するから、$s\ne0$で$\Psi(s)\in\Cstd$である。
+$\Cstd$の閉性と$G$不変性により$q_{31}\in\Cstd$を得る。
+
+式\eqref{eq:pj-half-standard-nilpotence}--\eqref{eq:pj-half-standard-limit}は
+全大セル係数について有理数上で検証する。
+別に$[\Psi(s),\Psi(s)]$の五つの係数を全て計算し、恒等的な零であることも確認する。
+したがって、この曲線は有限次数jetだけではなく、全パラメータで定義されたPoisson曲線である。
+
+\subsection{滑らかさと全七変数族の包含}
+
+\begin{proof}[定理\ref{thm:pj-half-main-standard}の証明]
+標本$q_{31}$の全252双ベクトル方向に対するJacobi微分は階数225であり、
+全接空間は27次元である。
+一方、命題\ref{prop:std-component}によって$\dim\Cstd=27$であり、
+上の曲線から$q_{31}\in\Cstd$が分かった。
+従って局所次元と接空間次元が一致し、局所環は正則である。
+この点を通る成分は$\Cstd$だけなので、
+$\Pois(X)$のあるZariski開近傍は$\Cstd$に含まれる。
+その$\Phi$による逆像は$\A^7$の非空開部分である。
+既約性と閉性から$\Phi(\A^7)\subset\Cstd$、従って
+$D_{\mathrm{half}}\subset\Cstd$となる。
+
+全族\eqref{eq:pj-half-main-parameterization}は次の四行列に固定される。
+\begin{equation}\label{eq:pj-half-main-stabilizer}
+ E_{24}-3(c-d)E_{21},\qquad E_{31},\qquad E_{34},\qquad E_{51}.
+\end{equation}
+四行列の任意の積は零である。
+これらが張る部分空間は$I+3(c-d)E_{41}$によって
+\[
+ \mathfrak a_0=\langle E_{24},E_{31},E_{34},E_{51}\rangle
+\]
+に共役である。
+標本$q_{31}$で$\dim Gq_{31}=20$だから、
+一般点の全安定化Lie代数はこの四次元空間に一致する。
+対応する単位成分は$1+\mathfrak a_0\simeq\mathbb G_a^4$である。
+一方、$\Cstd$の一般安定化群の単位成分は四次元トーラスなので、
+$D_{\mathrm{half}}$は$\Cstd$全体とは一致しない。
+標本における$H$軌道と七パラメータ微分の階数は26であり、
+\[
+ 26\le\dim D_{\mathrm{half}}<27
+\]
+から次元26が従う。
+標本の全大セルPfaffianは非零なので、一般Poisson階数は6である。
+最後に、$q_{31}$を通る成分は$\Cstd$だけで、
+$C_{\mathrm{nil}}$はこれとは異なる成分である。
+従って$q_{31}\notin C_{\mathrm{nil}}$であり、
+$D_{\mathrm{half}}$も$C_{\mathrm{nil}}$には含まれない。
+\end{proof}
+
+\subsection{可換冪単安定化群の二つの行列型}
+
+抽象群$\mathbb G_a^4$だけでは、ここで現れた族と$C_{\mathrm{nil}}$を区別できない。
+両者の$G$内の埋め込みは異なる。
+任意の積が零である四次元行列空間$\mathfrak a$について、
+総像と共通核が同じ三次元空間$U$であるとする。
+このとき$\mathfrak a\subset\operatorname{Hom}(V/U,U)$であり、
+跡双対の二次元消滅空間
+\[
+ \mathfrak a^\perp\subset\operatorname{Hom}(U,V/U)
+\]
+を得る。その射影直線上の階数低下集合は共役不変である。
+
+$\mathfrak a_0$では$U=\langle e_2,e_3,e_5\rangle$、
+$V/U=\langle\bar e_1,\bar e_4\rangle$として、二つの空間は
+\[
+ \mathfrak a_0=
+ \left\{\begin{pmatrix}0&z_1\\z_2&z_3\\z_4&0\end{pmatrix}\right\},
+ \qquad
+ \mathfrak a_0^\perp=
+ \left\{\begin{pmatrix}s&0&0\\0&0&t\end{pmatrix}\right\}.
+\]
+階数1の射影点は正確に二つである。
+一方、式\eqref{eq:nilpotent-stabilizer}の一般安定化Lie代数では
+\[
+ \mathfrak a_{\mathrm{nil}}=
+ \left\{\begin{pmatrix}z_1&-z_2\\z_2&-z_3\\z_3&z_4\end{pmatrix}\right\},
+ \qquad
+ \mathfrak a_{\mathrm{nil}}^\perp=
+ \left\{\begin{pmatrix}0&s&t\\s&t&0\end{pmatrix}\right\}.
+\]
+後者の$2\times2$小行列式は$-s^2,-st,-t^2$なので、
+全ての非零$(s,t)$で階数2である。
+従って二つの埋め込みは共役でない。
+これは次元26・一般階数6・抽象的な一般安定化群$\mathbb G_a^4$の三条件が
+一致しても、同じ族と判断できない具体例である。
+
+\path{scripts/verify_mixed_pj_half_standard.py}は曲線、共役、全Jacobi恒等式、
+標本の全接空間と軌道階数を再生成し、
+\path{certificates/mixed_pj_half_standard.json}と照合する。
+標本と七変数族の一致および式\eqref{eq:pj-half-main-stabilizer}の全パラメータ恒等式は
+\path{scripts/verify_mixed_pj_half.py}で確認する。
+正則性からの包含は上の幾何的論証を併用する。
+
+この同定は、$P_0$の特殊点を通る他の成分を排除しない。
+行列式枝$P_4$は次節で新しい26次元成分へ同定する。
+残る三枝と各枝の特殊部分では、全局所成分の判定がなお必要である。
+
+なお、$\Cstd$の全ての点で$\dim G\pi\le20$、$\dim H\pi\le21$である。
+実際、稠密な$G\cdot L$上では安定化Lie代数がCartan部分代数を含み、
+軌道微分の階数が20以下である条件は行列式による閉条件である。
+従って$H$軌道次元22以上の別の局所解析点を、標準成分の特殊点と同定することはできない。

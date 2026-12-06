@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-06",
+  "version": "v0.10",
+  "base_additional_B_coefficients": {
+    "68": 1,
+    "72": 2,
+    "73": 75,
+    "45": -42,
+    "77": 125,
+    "24": 70,
+    "185": 175,
+    "52": -98
+  },
+  "full_tangent_dimension": 30,
+  "G_orbit_dimension": 21,
+  "H_orbit_dimension": 22,
+  "normal_dimension": 8,
+  "Jacobi_image_dimension": 222,
+  "normal_B_coefficients": [
+    {
+      "68": 1
+    },
+    {
+      "123": 1
+    },
+    {
+      "77": 25,
+      "24": 14
+    },
+    {
+      "142": 69750,
+      "2": 68600,
+      "6": 40525,
+      "45": 4648,
+      "57": -8475,
+      "32": -8475,
+      "83": -8475,
+      "23": -31150,
+      "84": 5650,
+      "85": -29225
+    },
+    {
+      "201": 8718750,
+      "6": -4656475,
+      "45": -646072,
+      "57": 7037025,
+      "32": 7037025,
+      "23": 4329850,
+      "2": -9535400,
+      "83": 2154525,
+      "84": -4691350,
+      "85": 5038775
+    },
+    {
+      "155": 732375,
+      "27": 136710,
+      "6": 1699985,
+      "2": 3249925,
+      "45": 220199,
+      "47": -820260,
+      "66": 976500,
+      "67": 12555,
+      "57": -621390,
+      "32": -621390,
+      "83": -1988490,
+      "23": 1053892,
+      "84": 869960,
+      "126": -1953,
+      "131": -1220625,
+      "85": 1065260
+    },
+    {
+      "189": 174375,
+      "31": 97650,
+      "6": 97300525,
+      "57": -20348475,
+      "32": -20348475,
+      "45": 11159848,
+      "63": 19530,
+      "1": -136710,
+      "62": -78120,
+      "64": 19530,
+      "2": 164708600,
+      "65": 19530,
+      "67": -13950,
+      "71": -244125,
+      "70": 174375,
+      "83": -20348475,
+      "23": -74791150,
+      "84": 13565650,
+      "126": 96255,
+      "85": -70169225
+    },
+    {
+      "206": 2034375,
+      "31": -1139250,
+      "53": -69750,
+      "70": 6103125,
+      "6": 1135276975,
+      "45": 286504876,
+      "1": -1594950,
+      "57": -237427275,
+      "32": -237311025,
+      "62": -2050650,
+      "2": 1921623200,
+      "63": 227850,
+      "64": 1367100,
+      "46": -813750,
+      "48": 259470,
+      "23": -872567290,
+      "109": -813750,
+      "52": -1860,
+      "65": 227850,
+      "67": 651000,
+      "71": -2848125,
+      "83": -237427275,
+      "84": 158253850,
+      "87": 581250,
+      "126": 2262225,
+      "138": 813750,
+      "140": 1453125,
+      "92": -1453125,
+      "136": -813750,
+      "141": 2034375,
+      "85": -818676275
+    }
+  ],
+  "stabilizer_Lie_matrices": [
+    [
+      [
+        [
+          0,
+          4
+        ],
+        1
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          4
+        ],
+        1
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          3
+        ],
+        14
+      ],
+      [
+        [
+          2,
+          4
+        ],
+        25
+      ]
+    ]
+  ],
+  "identity_stabilizer_is_Ga_cubed": true,
+  "exact_affine_three_normal_indices": [
+    0,
+    1,
+    2
+  ],
+  "orbit_affine_three_and_stabilizer_wedges_rank": 25,
+  "rank_six_witness": {
+    "point": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      11
+    ],
+    "rank_lower_bound": 6,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pfaffian": 2122974000
+  },
+  "stages": [
+    {
+      "degree": 2,
+      "image_correction_monomials": 29,
+      "initial_equation_counts": {
+        "2": 2
+      }
+    },
+    {
+      "degree": 3,
+      "image_correction_monomials": 100,
+      "initial_equation_counts": {
+        "2": 2,
+        "3": 18
+      }
+    },
+    {
+      "degree": 4,
+      "image_correction_monomials": 281,
+      "initial_equation_counts": {
+        "2": 2,
+        "3": 18,
+        "4": 77
+      }
+    }
+  ],
+  "all_normal_directions_retained": true,
+  "all_chart_Jacobi_coefficients_retained": true,
+  "raw_projected_row_count_through_four": 2241,
+  "initial_equation_counts": {
+    "2": 2,
+    "3": 18,
+    "4": 77
+  },
+  "initial_equations_canonical_sha256": "fa463ea639df3ac9811a77d0ca12ff86319a2d8058991d693b349ca785c90267",
+  "groebner_basis_size": 18,
+  "groebner_canonical_sha256": "b0286a4e68a436cf9d2401ae6c27c6e0c7483a16e21e94a80a4c5bb62f9dc945",
+  "radical_coordinate_indices": [
+    5,
+    6,
+    7
+  ],
+  "power_memberships": {
+    "x5": 6,
+    "x6": 3,
+    "x7": 3
+  },
+  "normal_tangent_cone_support_is_contained_in_A5": true,
+  "full_local_dimension_bounds": [
+    25,
+    27
+  ],
+  "a_27_dimensional_component_certified": false,
+  "all_local_components_classified": false,
+  "known_containing_component_identified": false
+}

@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.9
+2026-12-06 / v0.10
 
 ## 数学的計算
 
@@ -43,6 +43,12 @@ python3 scripts/verify_mixed_fixed_pencils.py
 python3 scripts/verify_mixed_pj_relative.py
 python3 scripts/verify_mixed_pj_cubic.py
 python3 scripts/verify_mixed_pj_integrated.py
+python3 scripts/verify_mixed_pj_half.py
+python3 scripts/verify_mixed_pj_half_standard.py
+python3 scripts/verify_mixed_pj_half_four.py
+python3 scripts/verify_mixed_pj_seventh_local.py
+python3 scripts/verify_mixed_pj_seventh_probe.py
+python3 scripts/verify_abelian_generic.py
 python3 scripts/verify_mixed_isolated_borel.py
 python3 scripts/verify_mixed_rank_six_thickness.py
 ```
@@ -170,9 +176,24 @@ v0.9の次の5本は、証明書生成・通常照合の双方でPASSを確認�
 | `verify_mixed_pj_integrated.py` | 二族の全Q[u,t] JacobiとPf6、t指標同次性、Q(u)でG/H=17とduの軌道表示、標本の全接41/44・階数4。全安定化Lie7、導来列・下中心列・中心2・導来代数の中心化子、compatible中心外積と微分18、追加標本のG17/H18・全接41/44を再計算。18次元H軌道閉包の同定は外積線の非自明指標と併用し、四21族の非包含はproper incidence像と本文のLie代数の証明を併用 |
 
 孤立代表の検証はPython標準ライブラリのみ、他はSymPy 1.14.0を使い、PJ三次jetの最大公約数にはpython-flint 0.9.0も用いる。
-四つの21次元族の全接60/61/65/64は指定標本での値であり、一般全接の値とはしていない。
+この5本における四つの21次元族の全接60/61/65/64は指定標本での値である。A2/A3については以下の追加検証と一様上界により一般値65/61も決定した。N24/N13については標本値のままである。
 中央閉切断の根基を全法錐の方向排除へ使えないことは、全Jacobiを満たす弧で確認した。
-各21次元族を通る全局所枝、中央方向の全高次枝、特殊比率だけを通る成分は未決である。通常三次jetの可能方向は三点と決定したが、ramifiedな法錐方向をそれらへ限定していない。二つの実際の族から17次元軌道閉包を得て、その一般全接空間は41/44と確定した。開軌道は四21族すべての外であり、17次元閉包自体は中心外積による18次元H軌道閉包に真に含まれるため全成分ではない。18次元閉包の成分性は未決である。Lie代数による四族との分離は独立の密行列計算でも監査した。
+各21次元族を通る全局所枝、中央方向の全高次枝、特殊比率だけを通る成分は未決である。通常三次jetの可能方向は三点と決定したが、ramifiedな法錐方向をそれらへ限定していない。二つの実際の族から17次元軌道閉包を得て、その一般全接空間は41/44と確定した。開軌道は四21族すべての外であり、17次元閉包自体は中心外積による18次元H軌道閉包に真に含まれるため全成分ではない。18次元閉包も後続の実際族に真に含まれるため全成分ではない。Lie代数による四族との分離は独立の密行列計算でも監査した。
+
+## 正重み切片・標準成分への同定と一般可換族
+
+v0.10の検証資産は次の通り。補助点の四次計算を除く5本は生成・通常照合の双方でPASSした。四次計算は生成PASS、通常照合を実行中である。通常照合でも入力から式を再生成し、保存した結論だけを読むものではない。
+
+| 検証コード | 正確な計算と証明への入力 |
+| --- | --- |
+| `verify_mixed_pj_half.py` | 半中央点の正規化・全安定化Lie代数・全23法表現と5不変方向。全正9法変数の像補正と全Jacobi、四生成式との両包含、五素idealの交わりとのidealそのものの一致。五枝の全接・軌道・族微分・階数。最大A7の全パラメータGa4固定恒等式、標準退化の標本との一致 |
+| `verify_mixed_pj_half_standard.py` | 指定Cartan項・平方零行列・共役による二次多項式退化の全係数恒等式、全Jacobi、標本の全接27・G軌道20・H軌道21。全A7の標準成分への包含は、局所環の正則性と既約性の本文証明を併用 |
+| `verify_mixed_pj_half_four.py` | P4標本の全4法方向を積分する有理族、分母払い全Jacobi恒等式、全族共通Ga3の18Lie恒等式・全行列積零、G21/H22・族微分26・Jacobi階数226・rank6。全局所環正則26と新成分の分離は本文の幾何的証明を併用 |
+| `verify_mixed_pj_seventh_local.py` | 第七中央点の全26法基底、7次元冪単安定化代数、全36二次障害、根基八枝の両包含を支える所属恒等式・素性・非包含。全高次局所枝の八成分分解ではない。実際の不変A4とA7の全相互Jacobi、軌道＋A7微分25、rank6標本 |
+| `verify_mixed_pj_seventh_probe.py` | 補助点q30の全8法変数・222像方向から四次までの初期式を再生成し、その根基を(x5,x6,x7)と決定。全局所次元上界27と実族による下界25を得る。三変数を高次消去した全形式idealの決定とは異なる |
+| `verify_abelian_generic.py` | A2/A3の全15次元線形族の相互Jacobi、三パラメータ正規形とcarrier Pfaffian、標本のG軌道18・族微分21、重み別Jacobi階数と重み1の一様標的上界16/20、軌道重み12/6、最高重み同士のbracket零 |
+
+全て有理数上の計算であり、SymPy 1.14.0とpython-flint 0.9.0を使う。通常照合にSingularは不要である。新26次元成分の全法有理積分・次元上下界・一般安定化群と既知成分との分離は独立にも点検した。弧の最大重み/消失次数による実点捕捉、étale横断と法錐の対応、正重み像変数の有限多項式消去は本文に証明し、独立の論理点検も行った。A2/A3の一般軌道のW(D3)判定・一般全接65/61・相対44/40変数と次数上限7も独立に点検した。全相対idealは未展開・未分解であり、除外した特殊パラメータの局所枝は別問題である。
 
 ## C_25,6の全形式環と一般重複度4
 
@@ -190,7 +211,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-06のv0.9統合版はLuaLaTeXで121ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、四つの21次元冪零族、孤立代表の飽和・中央閉切断、PJの三次小行列式・積分族・安定化Lie代数の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
+2026-12-06のv0.10統合版はLuaLaTeXで139ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、全正9変数idealと五素枝、新26次元成分の有理式・滑らかさの証明、安定化行列型の比較を画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.9
+% 2026-12-06 / v0.10
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -44,9 +44,9 @@
 \DeclareMathOperator{\Ext}{Ext}
 \DeclareMathOperator{\im}{im}
 \DeclareMathOperator{\Stab}{Stab}
-\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\純部分の尽性と三十の既約成分}
+\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\純部分の尽性と三十一の既約成分}
 \author{}
-\date{2026年12月6日\quad v0.9}
+\date{2026年12月6日\quad v0.10}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -54,12 +54,12 @@
 固定した最大トーラスに不変なPoissonスキームを、
 共通の6次元線形空間に沿って交わる12個の7次元線形空間の被約和として決定する。
 このスキームはCohen--Macaulayである。
-また、全Poissonスキームの中に、27次元の2成分、26次元の7成分、
-25次元の8成分、24次元の12成分、23次元の1成分、合計30個の相異なる既約成分を明示する。
-26次元の七成分は、Plücker線形系の錐、そのCauchy反転、
+また、全Poissonスキームの中に、27次元の2成分、26次元の8成分、
+25次元の8成分、24次元の12成分、23次元の1成分、合計31個の相異なる既約成分を明示する。
+26次元の八成分は、Plücker線形系の錐、そのCauchy反転、
 二つの純表現内のHeisenberg不変五次曲線、Bring曲線、
 可換冪零安定化Lie代数による変形、
-および一般階数4の六パラメータ多項式族から構成される。
+一般階数4の六パラメータ多項式族、および一般安定化群の単位成分が$\mathbb G_a^3$である四パラメータ有理族から構成される。
 さらに、一般階数4の五パラメータ二次族と五パラメータ有理族から、
 一般安定化群の単位成分が$\mathbb G_a^2$である二つの25次元成分を得る。
 別の次数6の一パラメータ多項式族は、一般階数4・有限安定化群を持つ25次元成分を与え、
@@ -103,7 +103,16 @@ $P_J$の一般族に沿う法錐は$\PP^1\sqcup\PP^1\sqcup\PP^4$で捕捉され�
 中央固定pencilの通常三次jetが存在する方向は、一般パラメータで正確に三点である。
 うち二方向を変形パラメータについて四次の実際のPoisson族へ延長し、四つの21次元族のいずれにも
 含まれない二つの17次元軌道閉包を得る。
-これらはさらに18次元以上の既約Poisson族へ変形し、全体の成分ではない。
+これらはさらに18次元の軌道閉包へ変形する。
+可換冪零二族の一般軌道を三パラメータと$W(D_3)$作用で分類し、
+全相対局所問題を44変数・40変数、通常次数7以下の有限idealへ帰着する。
+また、全横断空間に負重みがあっても弧の消失次数を用いて正重み部分へ実際に縮約する定理を与える。
+半中央方向では全成分を9変数の実際の正重みスライスへ捕捉し、
+その完全idealを四式で表示して被約な五枝へ分解する。
+最大枝の飽和は標準27次元成分内の26次元既約部分多様体であり、その指定点は全Poissonスキーム上で滑らかである。
+別の行列式枝からは全四法方向を有理積分し、一般安定化群の単位成分が$\mathbb G_a^3$である26次元成分を得る。
+第七中央方向の18次元軌道では、26法変数の全二次障害錐を八つの被約枝へ分解する。
+これは全高次局所枝の分解とは区別する。
 孤立代表についても二つの七次元固定族と一つの中央$\PP^1$へ還元し、
 中央閉切断だけから全法方向を排除できないことを明示的なPoisson弧で示す。
 27次元の新成分の一般安定化群の単位成分は$\mathbb G_a$である。
@@ -152,8 +161,8 @@ $\Pois(X)^T$は12個の7次元線形空間の被約和であり、
 である。
 \end{theorem}
 
-\begin{theorem}[三十の相異なる既約成分]\label{thm:main-count}
-$\Pois(\Gr(2,5))$には次の30個の相異なる既約成分がある。
+\begin{theorem}[三十一の相異なる既約成分]\label{thm:main-count}
+$\Pois(\Gr(2,5))$には次の31個の相異なる既約成分がある。
 \begin{enumerate}
 \item 表\ref{tab:bd}の17個の$r$型成分：27次元1個、25次元4個、24次元12個。
 \item $\Crat$、$\mathcal C_{\mathrm{ref}}=R(\Crat)$、$\mathcal C_+$、$\mathcal C_-$の四成分。
@@ -165,6 +174,9 @@ $\Crat$の一般階数は2、残る三成分の一般階数は6である。
 一般階数は6、一般軌道次元は20、安定化群の単位成分は$\mathbb G_a^4$である。
 \item 六パラメータ多項式族から得る26次元成分$C_4$。
 一般階数は4で、純20次元成分$\mathcal D_{20}$を$C_{\mathrm{nil}}$と共有する。
+\item 半中央正重み切片から得る26次元成分$C_{26,\mathbb G_a^3}$。
+一般階数は6、一般安定化群の単位成分は$\mathbb G_a^3$、一般$G/H$軌道次元は21/22である。
+四パラメータ有理族が指定点の全法方向を積分し、その完成局所環は$\C[[t_1,\ldots,t_{26}]]$となる。
 \item 五パラメータ二次族から得る25次元成分$C_{25,4}$。
 一般階数は4で、$\mathcal D_{20}$を含み、軌道次元22の点を持つ。
 \item 五パラメータ有理族から得る25次元成分$C_{25,4}^{\mathrm{nl}}$。
@@ -250,7 +262,23 @@ $[1:0],[2:1],[7:1]$の三点と決定する
 （定理\ref{thm:pj-integrated-two-orbits}）。
 これらの開軌道は四つの21次元冪零族の外にあり、
 中央方向をそれらの冪零族だけで尽くすことはできない。
-ただし17次元軌道閉包自体も18次元以上の実際の族に真に含まれ、全成分とはならない。
+ただし17次元軌道閉包自体も18次元の軌道閉包に真に含まれ、全成分とはならない。
+可換冪零二族の一般軌道は三つのパラメータを置換と偶数個の符号変更で割ったものとなり、
+全相対法空間は44次元・40次元、全方向の有限障害idealの次数上限は7である
+（命題\ref{prop:abelian-generic-orbits}、系\ref{cor:abelian-generic-finite-ideal}）。
+弧の座標重みと消失次数の比を用いる定理\ref{thm:positive-slice-capture}は、
+全空間に負重みがある場合にも正重み部分の実際の点で成分を捕捉する。
+半中央方向に対しては、全正重み9変数の完全idealを被約な五素枝へ分解する
+（定理\ref{thm:pj-half-positive-slice}、系\ref{cor:pj-half-positive-capture}）。
+その最大7次元枝の飽和は標準成分内の26次元既約部分多様体となり、
+明示的なCartan縮約と接空間次元27から、指定点での唯一成分と滑らかさまで得る
+（定理\ref{thm:pj-half-main-standard}）。
+行列式枝の指定点では全四法方向を有理積分し、全接26と族・軌道微分26を一致させる。
+その唯一成分$C_{26,\mathbb G_a^3}$は一般軌道次元21と一般階数6で既出の成分から区別され、
+全成分数の下界を31とする（定理\ref{thm:pj-half-four-component}）。
+第七中央方向では、全二次障害錐の根基を八素枝へ決定し、
+さらに18次元軌道閉包を真に含む次元25以上の実際の族を構成する
+（定理\ref{thm:pj-seventh-quadratic-eight}、命題\ref{prop:pj-seventh-linear-families}）。
 孤立代表$q+B_2$では84法変数から、二つの七次元固定族と中央の$\PP^1$へ帰着する
 （第\ref{sec:mixed-isolated-borel}節）。
 中央閉切断の根基を全法錐の方向排除に用いられないことも、同節で具体的に示す。
@@ -283,7 +311,7 @@ $G$飽和の閉包$\Cdis$は25次元で、一般の階数は4である。
 四成分はすべて、全Poissonスキームの滑らかな点を含む。
 \end{theorem}
 
-30個という下界は、全体の成分総数を決定するものではない。
+31個という下界は、全体の成分総数を決定するものではない。
 また定理\ref{thm:torus-intro}の12という数は、固定した$T$の不変部分における成分数である。
 $S_5$はこれらを推移的に置換し、その$G$飽和の閉包は一つの成分$\Cstd$となる。
 完全分類のためには、混合94変数の局所idealに追加の最小素成分がないかを決定し、
@@ -1179,11 +1207,17 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/classification-reduction}
 \input{sections/mixed-fixed-directions}
 \input{sections/mixed-fixed-atlas}
+\input{sections/mixed-positive-capture}
 \input{sections/mixed-center-b}
+\input{sections/abelian-generic}
 \input{sections/mixed-fixed-pencils}
 \input{sections/mixed-pj-relative}
 \input{sections/mixed-pj-cubic}
 \input{sections/mixed-pj-integrated}
+\input{sections/mixed-pj-half-positive}
+\input{sections/mixed-pj-half-standard}
+\input{sections/mixed-pj-half-four-smooth}
+\input{sections/mixed-pj-seventh-local}
 \input{sections/mixed-isolated-borel}
 \input{sections/mixed-finite-stabilizer}
 \input{sections/mixed-high-weights}
@@ -1206,7 +1240,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 本稿は全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-純二表現内の被約部分を完全に分類し、全Poissonスキームの30個の相異なる成分を明示した。
+純二表現内の被約部分を完全に分類し、全Poissonスキームの31個の相異なる成分を明示した。
 純部分の20次元成分$\mathcal D_{20}$は
 $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
@@ -1216,7 +1250,7 @@ $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含�
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
 \item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、
-$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合28成分または新しい族へ対応させる。
+$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合29成分または新しい族へ対応させる。
 孤立族の代表$q+B_2$は84変数・通常次数上限10の問題へ還元される。
 法錐の固定点法の反復、または必要なblow-upと例外変数での飽和を補助的に用いる。
 13変数閉部分の四枝の帰属は全て決定したが、これだけで全94変数の尽性は結論しない。
@@ -1303,6 +1337,12 @@ python3 scripts/verify_mixed_fixed_pencils.py
 python3 scripts/verify_mixed_pj_relative.py
 python3 scripts/verify_mixed_pj_cubic.py
 python3 scripts/verify_mixed_pj_integrated.py
+python3 scripts/verify_mixed_pj_half.py
+python3 scripts/verify_mixed_pj_half_standard.py
+python3 scripts/verify_mixed_pj_half_four.py
+python3 scripts/verify_mixed_pj_seventh_local.py
+python3 scripts/verify_mixed_pj_seventh_probe.py
+python3 scripts/verify_abelian_generic.py
 python3 scripts/verify_mixed_isolated_borel.py
 python3 scripts/verify_mixed_rank_six_thickness.py
 latexmk

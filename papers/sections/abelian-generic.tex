@@ -1,0 +1,177 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.10
+\section{可換冪零二族の一般軌道と有限相対障害問題}
+\label{sec:abelian-generic}
+
+命題\ref{prop:abelian-nilpotent-boundary-21}の
+$\mathcal A_2,\mathcal A_3$について、一般軌道を三つのパラメータで記述する。
+さらに、両族の一般点での全接空間次元を決定し、
+族に沿う全相対局所問題を、それぞれ44変数・40変数、通常次数7以下の
+有限な多項式idealへ帰着する。
+このidealの全生成式の展開や最小素分解は、本節では実行していない。
+
+\subsection{三つのパラメータによる一般軌道の正規形}
+
+$E=\C^3$、$F=\C^2$とし、基底$e_i,f_a$に対して
+$x_i=e_i\otimes f_1$、$y_i=e_i\otimes f_2$と置く。
+可換Lie代数$\mathfrak a_k=\operatorname{Hom}(V/U_k,U_k)$を
+$E\otimes F$と同一視する。
+$k=3$では$E=U_3,F=(V/U_3)^*$、
+$k=2$では$E=(V/U_2)^*,F=U_2$である。
+次の元を定める。
+\begin{align}
+ r(a,b,c)={}&-x_1\wedge y_1+x_2\wedge y_2+x_3\wedge y_3\notag\\
+ &+a(x_2\wedge x_3+y_2\wedge y_3)\notag\\
+ &+b(x_3\wedge x_1-y_3\wedge y_1)
+   +c(x_1\wedge y_2+y_1\wedge x_2).
+ \label{eq:abelian-three-normal-form}
+\end{align}
+$\pi_k(a,b,c)=\rho(r(a,b,c))$とする。
+全ての$\pi_k(a,b,c)$はPoissonである。
+
+\begin{proposition}\label{prop:abelian-generic-orbits}
+各$\mathcal A_k$の非空な$G$不変開部分は
+式\eqref{eq:abelian-three-normal-form}の正規形で覆われる。
+その一般パラメータの二点が$G$共役であるための必要十分条件は、
+パラメータが置換と偶数個の符号変更により移り合うことである。
+従って一般軌道の有限な曖昧さは
+\[
+ W(D_3)\simeq (\Z/2)^2\rtimes\mathfrak S_3
+\]
+であり、一般の粗軌道パラメータを
+\[
+ a^2+b^2+c^2,\qquad
+ a^2b^2+b^2c^2+c^2a^2,\qquad abc
+\]
+で与えられる。$G$共役と$H$共役はこの二族上で同じである。
+これは一般軌道の記述であり、二族の全特殊軌道の分類ではない。
+\end{proposition}
+
+\begin{proof}
+Cauchy分解により
+\[
+ \bigwedge^2(E\otimes F)
+ =\bigl(\bigwedge^2E\otimes\operatorname{Sym}^2F\bigr)
+  \oplus\bigl(\operatorname{Sym}^2E\otimes\bigwedge^2F\bigr).
+\]
+第二成分を$\beta$、第一成分を$\alpha$と書く。
+$\beta$が非退化である開部分では、$\operatorname{GL}(E)\times
+\operatorname{GL}(F)$作用により$\beta=\operatorname{diag}(-1,1,1)$にできる。
+この条件を保つ残余作用は、$\alpha$の行列上で二つの三次元特殊直交群の
+左右作用となる。
+実際、$B_0=\operatorname{diag}(-1,1,1)$に対し残余条件は
+$\det(D)AB_0A^{\mathsf t}=B_0$であり、$t^2=\det D$を選ぶと
+$h=tA\in\operatorname O(B_0)$、$k=D/t\in\operatorname{SL}(F)$となる。
+$\alpha$上の作用は$\bigwedge^2h\otimes\operatorname{Sym}^2k$である。
+具体的には$\bigwedge^2E$の基底
+$(e_2\wedge e_3,e_3\wedge e_1,e_1\wedge e_2)$の二次形式は
+$\operatorname{diag}(1,-1,-1)$である。
+$\operatorname{Sym}^2F$の行列式二次形式も、基底
+\[
+ f_1^2+f_2^2,\quad f_1^2-f_2^2,\quad 2f_1f_2
+\]
+で同じ行列を持つ。
+$\operatorname{Sym}^2(g)/\det(g)$は後者の特殊直交群を尽くす。
+前者では、直交行列$h$の外二乗は$\det(h)h$に対応し、やはり特殊直交群を尽くす。
+行列$\alpha$とその随伴の積が非零で相異なる三固有値を持つ開部分で、
+直交固有基底を取り、左右の特殊直交作用により$\alpha$を対角化できる。
+これが式\eqref{eq:abelian-three-normal-form}である。
+
+対角行列の二つの左右特殊直交軌道が一致する条件は、
+三つの二乗の集合と行列式が一致することである。
+従って許される操作は置換と偶数個の符号変更であり、表示した三不変量が一般軌道を分離する。
+
+最後に、このLevi群による判定が$G$全体での判定となることを確認する。
+全族は6次元の$\mathfrak a_k$に固定され、
+後述の標本では$G$軌道次元が18なので、一般点の全安定化Lie代数は正確に$\mathfrak a_k$である。
+この行列部分空間の総像と共通核はいずれも$U_k$である。
+従って一般点を共役にする$G$の元は$U_k$を保存し、その放物型部分群に属する。
+その冪単根基は$\mathfrak a_k$上で自明に作用し、残る作用は上記のLevi作用である。
+またLeviの中心は$\mathfrak a_k$を任意にスカラー倍するので、
+双ベクトルの非零スカラー倍も$G$作用で実現できる。
+\end{proof}
+
+六次元のcarrier $E\otimes F$上では
+\begin{equation}\label{eq:abelian-carrier-pfaffian}
+ \operatorname{Pf}(r(a,b,c))=a^2+b^2+c^2+2abc-1.
+\end{equation}
+$k=3$では$x_i,y_i$が大セル上の定数ベクトル場になるので、
+これはPoisson階数6の条件でもある。
+$k=2$の一般Poisson階数は4であり、carrierの階数と混同しない。
+
+\subsection{一般接空間と相対法表現}
+
+\begin{proposition}\label{prop:abelian-generic-tangent}
+$\mathcal A_2,\mathcal A_3$の一般点における全Poisson接空間の次元は、順に65、61である。
+21次元の族に対する相対法接空間は、順に44、40次元となる。
+各族を固定する一径数群を選ぶと、相対法接空間の全ての重みは1である。
+\end{proposition}
+
+\begin{proof}
+大セルの係数の通常多項式次数$d$による$W$の次元分布は
+\[
+ (\dim W_0,\ldots,\dim W_4)=(15,66,90,66,15)
+\]
+である。$\mathcal A_3$の固定旗での線形族は$W_0$、
+$\mathcal A_2$のそれは$W_4$である。
+基点を固定するスカラー作用を合わせると、相対重みをそれぞれ$d$、$4-d$にできる。
+全ての重みは非負となり、零重み部分は線形族全体である。
+
+各重みでのJacobi微分の一般階数は次の表となる。
+\[
+\begin{array}{c|rrrrr}
+\text{相対重み}&0&1&2&3&4\\\hline
+\dim W&15&66&90&66&15\\
+\operatorname{rank}d_{\pi_2}&0&16&90&66&15\\
+\operatorname{rank}d_{\pi_3}&0&20&90&66&15
+\end{array}
+\]
+重み1の標的部分の一様な次元上界は、それぞれ16、20である。
+これは線形族の全15基底と重み1の全66基底とのbracketの像を張ることにより確認する。
+他の重みでは、表の数は定義域の次元による上界である。
+正規形の標本$(a,b,c)=(2,3,5)$で、全ての上界を有理数上の非零小行列式により達成する。
+従って表は標本値だけでなく一般値である。
+
+同じ標本で$G$軌道次元は18、軌道と正規形の三パラメータ微分の階数は21である。
+軌道方向は零重みが12次元、重み1が6次元である。
+零重みの全15方向は族の接空間に含まれるので、相対法空間は
+\[
+ 66-16-6=44,\qquad66-20-6=40
+\]
+個の重み1方向だけからなる。
+\end{proof}
+
+\subsection{全相対局所問題の有限化}
+
+\begin{corollary}\label{cor:abelian-generic-finite-ideal}
+各正規形族の適切な非空開部分上で、21次元の族に沿う全相対Poisson局所問題は、
+$\Q(a,b,c)$上の44変数または40変数の多項式idealにより記述できる。
+生成式の通常次数は7以下に取れる。
+これは全相対法変数を保持する帰着であり、指定した少数変数の閉切断ではない。
+\end{corollary}
+
+\begin{proof}
+零重みの15方向を、軌道の12方向と正規形の三パラメータに分ける。
+重み1の6軌道方向も除き、残る全231座標の相対スライスを取る。
+作用写像の微分の行列式が非零となる開部分で、これは族に沿う\'{e}tale横断を与える。
+その全座標の重みは正である。
+命題\ref{prop:positive-slice-polynomial}の重み順の消去を
+$\Q(a,b,c)$上で行えば、重み1の44または40法変数だけが残る。
+係数の分母に現れる有限個の行列式を除けば、この構成は基底上で正則である。
+
+双ベクトルの最高相対重みは4なので、二次Jacobiの重みは高々8である。
+ただし重み8は二つの最高重み双ベクトルのbracketだけから来る。
+この最高部分は反対側の可換冪単根基の外二乗なので、そのbracketは常に零である。
+従って実際の標的重みは7以下である。
+全法変数の重みが1なので、消去後の通常次数も7以下となる。
+\end{proof}
+
+一般の二族の相対法表現上では、6次元冪単安定化群の作用は自明である。
+そのLie作用は重みを1下げ、結果は除去した零重みの族接方向に入るためである。
+従ってBorel固定点を取るだけでは44・40変数をさらに少数の方向へ絞れない。
+全次数7以下のidealの分解と、除外した特殊パラメータにおける局所枝は残る課題である。
+
+\path{scripts/verify_abelian_generic.py}は全線形族のJacobi、
+正規形のcarrier Pfaffian、標本の軌道と族の微分、重み別Jacobi階数、
+重み1の一様標的次元を再生成し、\path{certificates/abelian_generic.json}と照合する。
+直交対角化による軌道分類と次数上限は上の証明を併用する。
