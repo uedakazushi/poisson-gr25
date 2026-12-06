@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.8
+% 2026-12-06 / v0.9
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\純部分の尽性と三十の既約成分}
 \author{}
-\date{2026年12月6日\quad v0.8}
+\date{2026年12月6日\quad v0.9}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -96,6 +96,12 @@ $\C[[u_1,\ldots,u_{25},d]]/(d^4)$であり、一般重複度は4となる。
 群作用による代表を整理すると、五つのアフィン一次元族と八点で
 全混合成分を捕捉できる。二次元固定族の全軌道は比率の射影直線で分類され、
 五族の全Jacobi接空間層も厳密計算で決定する。
+一般比率族を含む成分は三つの実際の七次元固定族へさらに縮約し、
+それらと孤立代表から現れる四つの相異なる21次元冪零族を幾何的に記述する。
+$P_J$の一般族に沿う法錐は$\PP^1\sqcup\PP^1\sqcup\PP^4$で捕捉され、
+両端を二つの冪零族内の実際の点へ縮約する。
+孤立代表についても二つの七次元固定族と一つの中央$\PP^1$へ還元し、
+中央閉切断だけから全法方向を排除できないことを明示的なPoisson弧で示す。
 27次元の新成分の一般安定化群の単位成分は$\mathbb G_a$である。
 全成分の尽性、特殊化と同型の完全な分類は未解決であり、これを最優先課題とする。
 \end{abstract}
@@ -222,8 +228,18 @@ $\A^5\cup\A^3\cup\A^3\cup\A^1$へ被約分解する。
 他の二つの三次元固定族には各二つの一次元族と三点による代表を与える。
 全接空間層には有理数だけでなく二次の例外値も現れる。
 一般比率族の飽和閉包を含む成分については、70次元相対法表現の
-12個の射影固定方向へさらに還元できる。
-孤立族は標準成分に属する$q+B_2$の84変数局所問題へ還元できる。
+12個の射影固定方向から三つの実際の七次元線形Poisson族へ縮約できる
+（命題\ref{prop:mixed-center-b-three-retractions}）。
+これらの飽和は、可換radicalの外積と二段冪零radicalの中心との外積から得る
+21次元族$\mathcal A_2,\mathcal A_3,\mathcal N_{2,4}$である。
+転置側の$\mathcal N_{1,3}$も含めた四族の次元、一般階数、一般軌道、
+相違を命題\ref{prop:abelian-nilpotent-boundary-21}で証明する。
+$P_J$の一般族を含む成分の相対法錐は三つの射影固定族で捕捉され、
+両端から$\mathcal A_3,\mathcal N_{2,4}$への実際の交差を得る
+（第\ref{sec:mixed-pj-relative}節）。
+孤立代表$q+B_2$では84法変数から、二つの七次元固定族と中央の$\PP^1$へ帰着する
+（第\ref{sec:mixed-isolated-borel}節）。
+中央閉切断の根基を全法錐の方向排除に用いられないことも、同節で具体的に示す。
 この捕捉の尽性と、各点での全ての局所枝の決定とは区別する。
 まず、その構成の基本となる四つの例を述べる。
 
@@ -315,6 +331,16 @@ $X$上の全Poisson構造の分類ではない。
 近年の行列空間上の変形論 \cite{LM26,LV26}についても、
 指定されたトーラス作用・log-canonical部分・admissibilityの条件と、
 射影Grassmannian上の全大域構造の問題を区別する。
+
+可換Lie代数や二段冪零Lie代数からtriangular $r$行列を作ることも、
+本稿の新規な構成原理としては扱わない。
+Hodges--Yakimov \cite[Section 2, Theorem 1.1]{HY04}は、
+triangular $r$行列とquasi-Frobenius Lie代数の関係を用い、
+対応するLie群上のPoisson構造のsymplectic葉を記述する。
+本稿の四つの21次元冪零族について主張するのは、
+$X$上の具体的な飽和の次元と一般安定化群による区別、および
+全局所成分を調べるための非負縮約との関係である。
+これらの族の存在だけを全Poisson成分の分類とは読み替えない。
 
 以下の具体的な成分性と$T$固定スキームの計算については、
 本稿に証明と再現資産を与える。ただし、個々の結論の先行性に関する最終的な確認は未了である。
@@ -1141,6 +1167,8 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/mixed-fixed-atlas}
 \input{sections/mixed-center-b}
 \input{sections/mixed-fixed-pencils}
+\input{sections/mixed-pj-relative}
+\input{sections/mixed-isolated-borel}
 \input{sections/mixed-finite-stabilizer}
 \input{sections/mixed-high-weights}
 \input{sections/nonreduced-component}
@@ -1254,7 +1282,10 @@ python3 scripts/verify_mixed_branch_b.py
 python3 scripts/verify_mixed_fixed_atlas.py
 python3 scripts/verify_mixed_isolated_point.py
 python3 scripts/verify_mixed_center_b.py
+python3 scripts/verify_mixed_center_b_retractions.py
 python3 scripts/verify_mixed_fixed_pencils.py
+python3 scripts/verify_mixed_pj_relative.py
+python3 scripts/verify_mixed_isolated_borel.py
 python3 scripts/verify_mixed_rank_six_thickness.py
 latexmk
 \end{verbatim}

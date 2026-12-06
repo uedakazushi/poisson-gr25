@@ -1,0 +1,236 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.9
+\section{\texorpdfstring{$P_J$}{PJ}の一般パラメータに沿う三つの法方向族}
+\label{sec:mixed-pj-relative}
+
+式\eqref{eq:pencil-PJ}の
+\[
+ p(u)=P_J(u)=uB_{45}+B_{69}+B_{72}+B_{185},\qquad
+ Y=\overline{H\{p(u):u\in\A^1\}}
+\]
+を考える。前節の計算により$\dim Y=16$である。
+本節で対象とするのは、$Y$を含む全Poisson成分である。
+これは$P_J$の一般パラメータを含む成分に相当する。
+特殊な有限個のパラメータでだけ$P_J$と交わる成分は、別に調べる必要がある。
+以下の法表現は$\Q(u)$上で計算し、法錐の記述は幾何学的一般パラメータで解釈する。
+
+\subsection{連結安定化群と相対法表現}
+
+二つのcocharacter
+\[
+ h_A=(0,-1,0,1,0),\qquad h_B=(-2,1,-2,0,3)
+\]
+から、$p(u)$を固定する二トーラス
+\begin{equation}\label{eq:pj-stabilizer-torus}
+ T_J=\left\{
+ \left(\operatorname{diag}(b^{-2},a^{-1}b,b^{-2},a,b^3),ab^7\right)
+ :a,b\in\C^*\right\}\subset H
+\end{equation}
+を得る。冪零Lie代数
+\begin{equation}\label{eq:pj-stabilizer-nilpotent}
+ \mathfrak n_J=\langle
+ E_{12},E_{14},E_{15},E_{24},E_{25},E_{34},E_{35},E_{45}+E_{32}
+ \rangle
+\end{equation}
+を取り、$N_J=\exp(\mathfrak n_J)$とする。
+このLie代数は基底の順序$(e_1,e_3,e_2,e_4,e_5)$で真に上三角となる。
+
+\begin{proposition}\label{prop:pj-relative-normal-fixed}
+$p(u)$の$H$安定化群の単位成分は、一般$u$で
+$K_J=N_J\rtimes T_J$である。
+相対法接空間
+\[
+ \mathcal N_u=T_{p(u)}\Pois(X)/T_{p(u)}Y
+\]
+は56次元であり、その$N_J$不変部分は9次元である。
+表の二つの整数は\eqref{eq:pj-stabilizer-torus}の$a,b$についての指標を表す。
+\begin{center}
+\begin{tabular}{c|l}
+指標&不変部分の基底\\ \hline
+$(-1,3)$&$B_{49},B_{52}$\\
+$(1,2)$&$A_J,C_J(u)$\\
+$(2,-1)$&$B_2,B_{10},B_{71},B_{77},B_{201}$
+\end{tabular}
+\end{center}
+ここで
+\begin{align*}
+ A_J={}&B_{84}-2B_{32}+4B_{24}-4B_1-2B_{51}+B_9-B_{83}-B_6,\\
+ C_J(u)={}&B_{207}+B_{206}+5B_{70}+3B_{141}+2B_{158}+2B_{147}
+ -(u+8)B_{24}-(4u+2)B_{57}\\
+ &+(5u+8)B_1+4B_{51}-2uB_6-2B_9+(2u-1)B_{85}+(2-2u)B_{32}.
+\end{align*}
+従って$\PP(\mathcal N_u)$の被約な$K_J$固定点集合は
+\begin{equation}\label{eq:pj-three-fixed-normal-loci}
+ F_{J,L}\sqcup F_{J,C}\sqcup F_{J,R}
+ =\PP\langle B_{49},B_{52}\rangle
+ \sqcup\PP\langle A_J,C_J(u)\rangle
+ \sqcup\PP\langle B_2,B_{10},B_{71},B_{77},B_{201}\rangle
+\end{equation}
+であり、$\PP^1\sqcup\PP^1\sqcup\PP^4$に同型である。
+固定点部分スキームの被約性は主張しない。
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:pj-stabilizer-nilpotent}の八行列は、$p(u)$を全$u$で固定する。
+括弧に閉じ、$T_J$で正規化されることも直接確認できる。
+従って$K_J$は連結可解な10次元部分群である。
+$H$軌道次元は15なので安定化群の次元は$25-15=10$であり、単位成分との一致が従う。
+
+全Jacobi微分の階数は$\Q(u)$上で180、接空間は72次元である。
+軌道の15方向にパラメータ微分$B_{45}$を加えた階数は16である。
+これらを先に除き、$T_J$の指標ごとに法基底を選ぶと56基底を得る。
+八つの冪零作用を縦に並べた写像
+$\mathcal N_u\to\mathcal N_u^{\oplus8}$の階数は47であり、
+その核は表の九方向と正確に一致する。
+法を取る操作を不変部分の計算より先に行うのは、冪単群の不変部分を取る関手が
+一般に完全ではないためである。
+九方向は表の三つのトーラス指標を持つので、射影固定点集合の記述を得る。
+
+全法空間の指標の重複度も次の通りである。
+\[
+\begin{array}{c|rrrrrrrrr}
+\text{指標}&(-2,6)&(-1,3)&(-1,8)&(0,5)&(1,2)&(1,7)&(2,-1)&(2,4)&(3,1)\\ \hline
+\text{重複度}&3&2&7&15&13&1&5&8&2
+\end{array}
+\]
+\path{scripts/verify_mixed_pj_relative.py}は、全法基底、八作用行列、
+階数、九不変方向と指標を$\Q(u)$上で再計算し、
+\path{certificates/mixed_pj_relative.json}と照合する。
+特殊パラメータで同じ法表現が保たれるという主張ではない。
+\end{proof}
+
+\subsection{一般族を含む全成分の法錐}
+
+\begin{theorem}\label{thm:pj-relative-three-centres}
+$D$を$Y$を含む全Poissonスキームの既約成分とする。
+一般の$u$について、$Y$に沿う法錐の射影ファイバーは
+\[
+ \PP\bigl((C_YD)_{p(u)}\bigr)
+ \cap(F_{J,L}\cup F_{J,C}\cup F_{J,R})\ne\varnothing
+\]
+を満たす。
+\end{theorem}
+
+\begin{proof}
+$Y$の滑らかな開部分を取り、その上で法錐を考える。
+群作用により、その$p(u)$上のファイバーは$K_J$不変であり、
+Jacobiの一次関係から$\mathcal N_u$へ閉じて埋め込まれる。
+
+$Y$は命題\ref{prop:abelian-nilpotent-boundary-21}の21次元冪零族
+$\mathcal A_3$に含まれる。
+実際、$p(u)$は
+$\bigwedge^2\operatorname{Hom}(\langle e_4,e_5\rangle,
+\langle e_1,e_2,e_3\rangle)$に入る。
+従って16次元の$Y$自身は全体の成分ではなく、$\dim D>16$である。
+一般ファイバーの次元は$\dim D-16>0$なので、その射影化は非空である。
+連結可解群$K_J$に対するBorel固定点定理\cite[Theorem~10.8]{MilneAG2008}を適用し、
+命題\ref{prop:pj-relative-normal-fixed}を用いる。
+\end{proof}
+
+\subsection{両端から実際の冪零族への縮約}
+
+$T_J$のcocharacterを$(a,b)$で表す。
+相対法空間の全重みを非負にする条件は
+\begin{equation}\label{eq:pj-nonnegative-cone}
+ -a+3b\ge0,\qquad 2a-b\ge0
+\end{equation}
+であり、錐の両端は$(3,1)$と$(1,2)$である。
+他の全指標は$(-1,3)$と$(2,-1)$の非負有理結合だからである。
+両端で零重みとなる相対法空間は、いずれも5次元である。
+
+$(3,1)$に対応する$\operatorname{GL}_5$重みとスカラー補正は
+\[
+ (-2,-2,-2,3,3),\qquad 10
+\]
+である。全双ベクトル空間$W$の正規化重みは非負であり、零部分は
+\begin{equation}\label{eq:pj-left-fixed-space}
+ L_L=\langle B_{45},B_{48},B_{49},B_{52},B_{53},B_{68},B_{69},
+ B_{72},B_{73},B_{123},B_{126},B_{127},B_{142},B_{143},B_{185}\rangle.
+\end{equation}
+これは15次元の可換radical外積であり、全体がPoissonである。
+
+$(1,2)$では対応する重みと補正は
+\[
+ (-4,1,-4,1,6),\qquad 15.
+\]
+負重み空間はただ一つ$\C B_{73}$で、その重みは$-5$である。
+零部分は12次元の線形Poisson空間
+\begin{equation}\label{eq:pj-right-fixed-space}
+ L_R=\langle B_2,B_{10},B_{45},B_{53},B_{69},B_{71},B_{72},B_{77},
+ B_{143},B_{172},B_{185},B_{201}\rangle
+\end{equation}
+である。
+$L_R+\C B_{73}$は、旗
+$\langle e_1,e_3\rangle\subset\langle e_1,e_2,e_3,e_4\rangle$と
+$Z=\langle E_{15},E_{35}\rangle$から得る$\rho_2(Z\wedge\operatorname{rad}\mathfrak p_{2,2,1})$であり、
+その$G$飽和閉包は前節の冪零族$\mathcal N_{2,4}$である。
+これらの冪零族の次元・一般階数は
+命題\ref{prop:abelian-nilpotent-boundary-21}にまとめた。
+
+\begin{proposition}\label{prop:pj-edge-actual-capture}
+定理\ref{thm:pj-relative-three-centres}の成分$D$について、
+法錐の交点を$F_{J,L}$に取れるなら
+$D\cap(L_L\setminus Y)\ne\varnothing$である。
+$F_{J,R}$に取れるなら$D\cap(L_R\setminus Y)\ne\varnothing$である。
+従って両端は、それぞれ$\mathcal A_3\setminus Y$、
+$\mathcal N_{2,4}\setminus Y$内の実際のPoisson構造へ帰着する。
+\end{proposition}
+
+\begin{proof}
+左端では、全$W$に非負に作用するcocharacterが
+$W\to L_L$の代数的retractionを与える。
+選んだ非零法方向はこの作用の重み零に属する。
+$Y$が$p(u)$で滑らかなことから、その方向で一次項が非零となる
+$Y$の定義idealの関数$f$を選べる。
+$Y$はトーラス不変なので$f$の重み零成分も定義idealに属し、
+必要な一次項を保つ。以下ではこの重み零成分を$f$とする。
+$df_{p(u)}$は選んだ法方向で非零なので、$f$はその方向を検出する局所法座標として使える。
+法錐上で$f$の一次項が非零である以上、$f$は$D$上で恒等的に零ではない。
+従って$f(p)\ne0$となる$p\in D$を選び、retractionを施せる。
+$f$は重み零なので値を保ち、極限は$D\cap L_L$に属して$Y$には属さない。
+
+右端では負方向を先に除く必要がある。
+正規化重みの非負部分を$S=W_{\ge0}$とすると、$S$は$B_{73}$に横断する
+251次元アフィン線形空間であり、$p(u)\in S$である。
+実際の$\exp(tE_{45})$作用の$p(u)$での微分は$-B_{73}$なので、
+作用写像
+\[
+ \mathbb G_a\times S\longrightarrow W,\qquad(t,p)\longmapsto\exp(tE_{45})p
+\]
+は$(0,p(u))$で\'etaleである。
+$D$と$Y$はこの群で保存されるため、その逆像はそれぞれ
+$\mathbb G_a\times(D\cap S)$、$\mathbb G_a\times(Y\cap S)$となる。
+従って相対法錐と選んだ零重み方向を、$S$内の横断問題へ移せる。
+この同一視はcocharacterと両立する。
+
+今度は$Y\cap S$の定義idealから、選んだ方向に非零の一次項を持つ
+重み零関数$f$を取る。これは$S$内の局所法座標であり、
+その一次項が選んだ固定法方向で非零であることを保っている。
+$S$には非負重みしか残らないので、$S\to L_R$への縮約を用いて
+左端と同じ議論を適用できる。
+これが$D\cap(L_R\setminus Y)\ne\varnothing$を与える。
+\end{proof}
+
+\subsection{中央の射影直線に残る障害}
+
+中央の指標は
+\[
+ (1,2)=(-1,3)+(2,-1)
+\]
+なので、\eqref{eq:pj-nonnegative-cone}の非零cocharacterは
+この指標に真に正に作用する。
+従って相対法表現全体に非負で作用し、中央方向を重み零に残す
+cocharacterは存在しない。
+両端で用いた縮約を中央へそのまま適用することはできない。
+
+一方、$A_J,C_J(u)$の全自己・相互二次障害は、
+全Jacobi微分の像を法として零である。
+これは中央方向の排除も積分可能性も意味しない。
+指標$2(1,2)$には相対法方向がさらに8個あり、
+中央方向から始まる弧でそれらが二次に現れる可能性がある。
+中央二変数だけを残す閉制限の高次障害を、全成分の法錐の排除へ読み替えてはならない。
+
+本節の計算と議論が与えるのは、$P_J$を支配する成分についての
+三つの法方向族と、両端から前節の二つの冪零族への実際の捕捉である。
+中央方向の高次局所枝、冪零族内の各点を通る全成分、
+および$P_J$の特殊値だけを通る成分の分類は残る。

@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.8
+2026-12-06 / v0.9
 
 ## 数学的計算
 
@@ -38,7 +38,10 @@ python3 scripts/verify_mixed_branch_b.py
 python3 scripts/verify_mixed_fixed_atlas.py
 python3 scripts/verify_mixed_isolated_point.py
 python3 scripts/verify_mixed_center_b.py
+python3 scripts/verify_mixed_center_b_retractions.py
 python3 scripts/verify_mixed_fixed_pencils.py
+python3 scripts/verify_mixed_pj_relative.py
+python3 scripts/verify_mixed_isolated_borel.py
 python3 scripts/verify_mixed_rank_six_thickness.py
 ```
 
@@ -137,7 +140,7 @@ Singularの `sat` と `sat_with_exp` の返り値を区別する。4.4.1では `
 
 ## 実際の代表族による全混合成分の捕捉
 
-v0.8で次の4本と更新した `verify_mixed_branch_b.py` を通常照合モードで実行し、保存JSONとの完全一致を確認した。新しい捕捉定理と群作用の代表選択の論理も点検した。以前の全検証を繰り返したという意味ではない。
+次の4本と `verify_mixed_branch_b.py` は、保存JSONとの通常照合を実行確認した既存資産である。捕捉定理と群作用の代表選択の論理も点検済み。以下に記す追加計算の検証時に、以前の全検証を再実行したという意味ではない。
 
 | 検証コード | 正確な計算と証明への入力 |
 | --- | --- |
@@ -148,7 +151,24 @@ v0.8で次の4本と更新した `verify_mixed_branch_b.py` を通常照合モ�
 
 最初の2本はPython標準ライブラリのみ、後2本はSymPy 1.14.0を用いる。四pencilの六つの有理標本は独立な有限体計算とも一致したが、この標本照合を有理関数体上の上界や全パラメータの証明の代わりにはしない。
 
-系 `cor:mixed-five-pencils` は、五つの実際のA1族と八点で全混合成分を捕捉する。二次元固定族の有限比率と無限遠をP1の軌道パラメータにまとめる場合は、P1＋四A1＋七点となる。これらの代表での全高次局所成分は未分解であり、接空間が一定の開部分でも局所枝が一定とは結論しない。一般比率での12相対固定方向は、その14次元飽和閉包を含む成分だけに適用する。
+系 `cor:mixed-five-pencils` は、五つの実際のA1族と八点で全混合成分を捕捉する。二次元固定族の有限比率と無限遠をP1の軌道パラメータにまとめる場合は、P1＋四A1＋七点となる。これらの代表での全高次局所成分は未分解であり、接空間が一定の開部分でも局所枝が一定とは結論しない。一般比率での12相対固定方向と三つの実際のA7への縮約は、その14次元飽和閉包を含む成分だけに適用する。
+
+## 共通21次元冪零族への縮約と中央方向
+
+v0.9の次の3本は、証明書生成・通常照合の双方でPASSを確認した。
+本文のétale作用写像、法錐上の非零関数と縮約後の非消滅、次元の上下界、
+二つの冪零族の相違の証明も点検した。qJ節と反例弧は独立の監査でも確認した。
+
+| 検証コード | 正確な計算と証明への入力 |
+| --- | --- |
+| `verify_mixed_center_b_retractions.py` | Q(c)上の252次minor、相対238座標での三cocharacterの全非負重み・各零7座標、全Jacobi零、正次数分布。四21次元族の標本の全接・G/H軌道・族微分、Poisson階数、二つのN族の全安定化Lie代数と交換子、総像・共通核を厳密計算。次元上界と一般値・相違は本文の旗の議論と併用 |
+| `verify_mixed_pj_relative.py` | Q(u)上の全法56基底、冪単8作用、同時階数47、9不変方向と三指標。両端の全非負重みまたは唯一の負軌道方向、15/12次元固定空間の全Jacobi恒等式。一般族を含む成分だけに適用 |
+| `verify_mixed_isolated_borel.py` | qJの全84法方向、8冪単作用と10不変方向、全239スライスの二cocharacter、二A7の全Jacobi。中央二変数の全次数12までの計算からideal=x(x−2y)(x,y)^2を両包含で検証。具体的Poisson弧の一次中央方向と、二次に現れる7追加法座標の2χ指標も確認 |
+
+最初の2本はSymPy 1.14.0、最後はPython標準ライブラリのみを使う。
+四つの21次元族の全接60/61/65/64は指定標本での値であり、一般全接の値とはしていない。
+中央閉切断の根基を全法錐の方向排除へ使えないことは、全Jacobiを満たす弧で確認した。
+各21次元族を通る全局所枝、中央方向の高次枝、特殊比率だけを通る成分は未決である。
 
 ## C_25,6の全形式環と一般重複度4
 
@@ -166,7 +186,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-06のv0.8統合版はLuaLaTeXで103ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、五族・八点への捕捉、群作用の正規形、四次厚みの証明の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
+2026-12-06のv0.9統合版はLuaLaTeXで114ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、四つの21次元冪零族、孤立代表の飽和・中央閉切断の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

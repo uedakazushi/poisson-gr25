@@ -1,6 +1,6 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-06 / v0.8。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-06 / v0.9。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 1. 全分類の位置づけ
 
@@ -344,3 +344,11 @@ J. S. Milne, *Algebraic Geometry*, version 5.10 (2008), Theorem 10.8, p.154。�
 本研究ではH=PGL5×Gmの12次元軌道Oと、その点の連結可解安定化群Kを具体的に同定する。各混合成分Dの射影法錐P((C_O D)_q)に定理を適用し、全成分を一点と三つの射影直線のいずれかへ捕捉する（主原稿 `thm:mixed-fixed-direction-exhaustion`）。固定点定理自体は既知であり、本研究の主張はこの法表現と固定方向族の計算、および混合全成分への適用である。
 
 `thm:mixed-actual-fixed-atlas` ではさらに全240変数に非負で作用する四cocharacterを構成し、実際の線形Poisson族への正則縮約を得る。群作用の代表選択により、五A1族と八点で全混合成分を捕捉する。二次元固定族の全G軌道分離には二つの二次形式の行列式比と安定化群から復元する旗を用いる。この具体的な軌道分離、他二族の代表被覆、全Jacobi接空間の層別は本文で証明する。一般比率の14次元飽和閉包を含む成分については、70次元相対法表現の12射影固定点に再びBorel固定点定理を適用する。各代表における全高次局所成分の尽性は残り、これらの還元の新規性の包括的な最終確認も未了である。
+
+## 17. 四つの冪零族とtriangular r行列の既知の枠組み
+
+T. J. Hodges and M. Yakimov, *Triangular Poisson structures on Lie groups and symplectic reduction*, arXiv:math/0412082v1 (2004-12-03)。一次本文 [PDF](https://arxiv.org/pdf/math/0412082) の§2とTheorem 1.1を2026-12-06に確認した。§2はtriangular r行列とquasi-Frobenius Lie代数の関係、Theorem 1.1は指定されたtriangular Poisson Lie群の葉を扱う。Grassmannian上の全Poissonパラメータスキームの既約成分を分類する定理ではない。刊行書誌を未確認のまま補わず、現行BibTeXは確認済みのarXiv版を引用する。
+
+GSSV12のTheorem 1.1（§4のTheorem 4.3）も[一次PDF](https://arxiv.org/pdf/0909.0361)で再確認した。その尽性は固定cluster構造とのcompatible条件を仮定する。triangularな冪零族の飽和や、それを通る全Jacobi変形の尽性を与えるものとはしない。
+
+本稿のA_2,A_3は6次元可換radicalの外積、N_{2,4},N_{1,3}は2次元中心Zを持つ二段冪零radical nに対するZ∧nから作る。これらがCYBEを満たすことは既知のLie代数構成に属し、直接にも[Z,n]=0、[n,n]⊂Z、dim Z=2から従う。本稿の具体的な成果は、各G飽和の次元21・一般Poisson階数・一般軌道次元、安定化Lie代数の交換子からの二つの旗型の区別、そして法錐の固定方向から実際の線形Poisson族への縮約である。四族の存在そのものの新規性は主張せず、これらと同等の具体的な尽性還元の先行性についても最終確認は未了。
