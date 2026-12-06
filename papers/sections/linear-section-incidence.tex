@@ -1,0 +1,119 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.12
+\section{Poisson延長の全ファイバーと相対分類}
+\label{sec:linear-section-incidence}
+
+滑らかな線形切断への制限問題を、前節までに決定した全線形空間の上で定式化する。
+この定式化は、特定の可分解族への制限や有限次数の変形近似を含まない。
+固定した$Y=Y_L$に対し
+\[
+ K_Y=H^0(X,\wedge^2T_X\otimes\mathcal I_Y),\qquad
+ K_Y^{(3)}=H^0(X,\wedge^3T_X\otimes\mathcal I_Y)
+\]
+とし、系\ref{cor:linear-section-all-euler-splitting}の線形sectionを
+$s_L=e_L\gamma_L^{-1}$と書く。
+ここで$K_Y$は制限の核であり、正準束は$\omega_Y$と書いて区別する。
+
+\begin{theorem}[全延長ファイバーの二次方程式]
+\label{thm:linear-section-extension-fiber}
+$\beta\in\Pois(Y)(\C)$を任意に固定する。
+制限写像$r_Y:\Pois(X;Y)\to\Pois(Y)$の$\beta$上のスキーム論的ファイバーは、
+$K_Y$の閉部分スキーム
+\begin{equation}\label{eq:linear-section-full-fiber}
+ \mathcal E_Y(\beta)=
+ \{k\in K_Y:\ [s_L\beta,s_L\beta]
+       +2[s_L\beta,k]+[k,k]=0\}
+\end{equation}
+と同型である。方程式の左辺は$K_Y^{(3)}$に値を取る。
+変数の数と方程式の標的の次元は次の通りである。
+\begin{center}
+\begin{tabular}{c|r|r|r|r}
+\toprule
+$c$&$\dim Y$&$h^0(Y,\wedge^2T_Y)$&$\dim K_Y$&$\dim K_Y^{(3)}$\\
+\midrule
+1&5&126&15&210\\
+2&4&56&35&420\\
+3&3&21&60&625\\
+4&2&6&90&820\\
+\bottomrule
+\end{tabular}
+\end{center}
+最後の列は独立な最小生成方程式の個数を主張するものではない。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:linear-section-bivector-extension}とEuler分裂により、
+$\beta$を制限に持つ全双ベクトルのアフィン空間は正確に$s_L\beta+K_Y$である。
+多重ベクトルの接性は、適合する局所座標で法方向を含む係数が
+$\mathcal I_Y$に属することとして記述できる。
+この条件はSchouten括弧で保たれ、接する多重ベクトルの制限は括弧と両立する。
+従って$[s_L\beta,s_L\beta]|_Y=[\beta,\beta]=0$であり、
+$[s_L\beta,k]|_Y=[k,k]|_Y=0$でもある。
+よって左辺は$K_Y^{(3)}$に属する。
+
+二重ベクトルのSchouten括弧は対称双線形なので、
+$[s_L\beta+k,s_L\beta+k]$を展開すれば
+式\eqref{eq:linear-section-full-fiber}を得る。
+これは全Jacobi写像のアフィン部分空間への代入そのものであり、
+任意の$\C$代数上でも同じ等式が成り立つ。
+従って零点集合だけでなく、ファイバーの全スキーム構造を記述する。
+次元は系\ref{cor:linear-section-all-euler-splitting}、
+定理\ref{thm:linear-section-bivector-extension}、
+命題\ref{prop:linear-section-jacobi-target}による。
+\end{proof}
+
+\subsection{延長可能性と延長の分類を分ける}
+
+曲面の場合は系\ref{cor:linear-section-surface}により$s_L$自体がPoisson sectionであり、
+式\eqref{eq:linear-section-full-fiber}の定数項は全ての$\beta$で零である。
+$V_5$の場合は定理\ref{thm:v5-all-poisson-extend}により全ファイバーが幾何点を持つが、
+各ファイバーの次元・成分・非被約構造を分類したわけではない。
+四・五様体では、命題\ref{prop:linear-section-euler-not-poisson}により
+定数項が非零となる実例があり、核方向での補正が必要である。
+その実例には別のPoisson延長が存在するため、延長不能性の反例ではない。
+
+従って四・五様体について残る最初の問題は、
+任意の$\beta\in\Pois(Y)(\C)$に対して
+$\mathcal E_Y(\beta)$が空でないか、という全二次系の可解性である。
+一つのEuler延長のJacobiが非零であることや、
+核の一部だけに制限した方程式に解がないことから、延長不能とは結論できない。
+余次元2では核35方向のうち5方向はKoszulの$H^1$項に由来し、
+二つの方程式に最小twistの15方向を掛ける操作だけでは全核を尽くさない。
+
+\subsection{切断を動かす相対問題}
+
+$U_c\subset\Gr(c,A)$を滑らかな余次元$c$の切断を定める開集合とし、
+$\mathcal L$をその上の普遍$c$次元部分束とする。
+各$L$での全双ベクトルは、Euler同型によってベクトル束
+\[
+ \mathcal B_c=\det\mathcal L\otimes
+       \wedge^{5-c}\bigl((A\otimes\OO_{U_c})/\mathcal L\bigr)
+\]
+のファイバーとして表せる。
+普遍切断のKoszul分解と既に証明した高次消滅から、
+$K_Y$と$K_Y^{(3)}$も、それぞれ階数
+$15c+5\binom c2$、$210c-5\binom c3$のベクトル束
+$\mathcal K_c$、$\mathcal K_c^{(3)}$をなす。
+これらの同定はbase changeと両立する。
+Euler写像は全接双ベクトル束を
+$\mathcal W_c\simeq\mathcal B_c\oplus\mathcal K_c$と分裂させる。
+
+この上で相対Poisson incidenceを
+\[
+ \mathcal P_c=
+ \{(L,\pi):L\in U_c,\ \pi\in\Pois(X),\ Y_L\text{ がPoisson部分多様体}\}
+ \subset\operatorname{Tot}(\mathcal W_c)
+\]
+と置く。全Jacobi写像の零点として閉スキームを取る。
+制限は内在的な相対Poisson空間への射を与え、
+その各ファイバーは定理\ref{thm:linear-section-extension-fiber}の二次系である。
+命題\ref{prop:linear-section-flag}のflag構成は、このincidence内の明示した部分族となる。
+
+ambient Poissonスキームの成分を知ることは、このincidenceを調べる入力になる。
+ただし各構造がどの線形切断に接するか、制限像が何か、同じ制限を持つ延長が
+どう変化するかは追加の情報である。
+また、固定された$Y$の内在的な同型分類では$\operatorname{Aut}(Y)$を用い、
+埋込み付きの対$(Y,\pi)$の$G$軌道とは区別する。
+従って線形切断上の分類をambientの成分表から直ちに読み取ることはできない。
+他方、既知成分の明示模型をこの全ファイバー方程式と組み合わせることで、
+延長可能な構造の分類とambientの境界・交叉の研究を相互に進められる。

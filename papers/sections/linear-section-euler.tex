@@ -1,0 +1,253 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.12
+\section{線形切断に沿うEuler族の延長}
+\label{sec:linear-section-euler}
+
+$X=\Gr(2,5)$、$A=H^0(X,\OO_X(1))$とし、
+$L\subset A$を$c$次元部分空間とする。
+以下では$1\le c\le4$であり、共通零点
+\[
+ Y=Y_L=\{l=0\mid l\in L\}\subset X
+\]
+は滑らかで余次元$c$を持つと仮定する。
+本節では、可分解なEuler族の延長を、切断の方程式の持上げに依存しない形で構成する。
+これは全Poisson構造の延長を主張する定理ではない。
+
+\subsection{随伴の定数直線と制限写像}
+
+$B=A/L$、$k=5-c$と置く。
+Koszul分解とKodaira消滅から
+\begin{equation}\label{eq:linear-section-sections}
+ B\xrightarrow{\sim}H^0(Y,\OO_Y(1)),\qquad \dim B=10-c
+\end{equation}
+を得る。実際、$\OO_X(1-j)$、$1\le j\le c$の高次コホモロジーは零であり、
+負次数の大域切断も零である。
+同様に$H^0(Y,\OO_Y)=\C$なので、$Y$は連結かつ既約である。
+
+切断の方程式の基底を固定しない随伴公式は
+\begin{align}
+ \mathcal I_Y/\mathcal I_Y^2&\simeq L\otimes\OO_Y(-1),\notag\\
+ \omega_Y&\simeq\OO_Y(c-5)\otimes(\det L)^\vee,\label{eq:linear-section-adjunction}\\
+ \wedge^2T_Y&\simeq\Omega_Y^{4-c}(5-c)\otimes\det L.\notag
+\end{align}
+ここでは命題\ref{prop:phi-isom}と同じ$K_X\simeq\OO_X(-5)$の規約を使う。
+従ってEuler contractionは線形写像
+\[
+ \gamma_L:\det L\otimes\wedge^kB
+ \longrightarrow H^0(Y,\wedge^2T_Y)
+\]
+を与える。局所自明化で$\lambda=l_1\wedge\cdots\wedge l_c$と書けば、
+$\gamma_L(\lambda\otimes\bar f_1\wedge\cdots\wedge\bar f_k)$は
+\begin{equation}\label{eq:linear-section-intrinsic-euler}
+ \lambda\otimes
+ \sum_{i=1}^k(-1)^{i-1}\bar f_i\,
+ d\bar f_1\wedge\cdots\wedge\widehat{d\bar f_i}
+ \wedge\cdots\wedge d\bar f_k
+\end{equation}
+を式\eqref{eq:linear-section-adjunction}で双ベクトルへ移したものである。
+$k=1$では微分の空外積を1とする。
+
+$Y$に接する大域双ベクトルの線形空間を
+\[
+ W_Y=\{\pi\in H^0(X,\wedge^2T_X):\pi|_Y\in H^0(Y,\wedge^2T_Y)\}
+\]
+と書く。接性は$\{\mathcal I_Y,\OO_X\}_\pi\subset\mathcal I_Y$と同値である。
+制限はSchouten括弧と両立するため、閉部分スキーム
+\[
+ \Pois(X;Y)=\Pois(X)\cap W_Y
+\]
+から$\Pois(Y)$への射$r_Y$を得る。
+
+\subsection{可分解錐の正則な延長}
+
+外積から、持上げの選択に依存しない単射
+\begin{equation}\label{eq:linear-section-wedge-injection}
+\begin{aligned}
+ j_L:\det L\otimes\wedge^kB&\longrightarrow\wedge^5A,\\
+ (l_1\wedge\cdots\wedge l_c)\otimes
+ (\bar f_1\wedge\cdots\wedge\bar f_k)
+ &\longmapsto l_1\wedge\cdots\wedge l_c
+              \wedge f_1\wedge\cdots\wedge f_k
+\end{aligned}
+\end{equation}
+がある。$f_i$を$L$の元だけ変えても右辺は変わらない。
+$A$の任意の補空間を使えば単射性も分かる。
+その像を$E_L\subset\wedge^5A$と書く。
+
+\begin{theorem}\label{thm:linear-section-euler}
+法座標を先に置く随伴の規約の下で、
+\[
+ e_L=(-1)^c\Phi\circ j_L:
+ \det L\otimes\wedge^kB\longrightarrow W_Y
+\]
+は単射であり、$r_Y\circ e_L=\gamma_L$を満たす。
+特に全線形空間の像が$Y$に接する。
+
+可分解錐
+\[
+ D_L=\{\lambda\otimes\alpha:
+       \alpha\in\wedge^kB\text{ は可分解}\}
+ \subset\det L\otimes\wedge^kB
+\]
+をスキームとして取ると、$e_L|_{D_L}$は$\Pois(X;Y)$への閉埋込みである。
+非零像の一般Poisson階数は2である。
+従って$\gamma_L(D_L)$の全構造には、$D_L$による代数的な族として
+Grassmannian上のPoisson延長が与えられる。
+\end{theorem}
+
+\begin{proof}
+単射性は$j_L$の単射性と命題\ref{prop:phi-isom}による。
+接性と制限を局所的に確かめる。
+$\OO_X(1)$を自明化し、滑らかさにより$l_1,\ldots,l_c$を
+$Y$の法座標に取る。
+双対化前のEuler 4形式を$\Gamma_X$と書く。
+そのうち$l_i$を係数に持つ項は$Y$上で零となるので、
+$\Omega_X^4(5)|_Y$の切断として
+\begin{equation}\label{eq:linear-section-local-identity}
+ \Gamma_X(l_1,\ldots,l_c,f_1,\ldots,f_k)|_Y
+ =(-1)^c\,dl_1\wedge\cdots\wedge dl_c
+       \wedge\Gamma_Y(\bar f_1,\ldots,\bar f_k)
+\end{equation}
+となる。$\Gamma_Y$は式\eqref{eq:linear-section-intrinsic-euler}の微分形式の因子である。
+右辺の最後の因子は、$\Omega_X|_Y$へのどの持上げを使ってもよい。
+持上げの差は余法線に属し、先頭の全余法線外積との積で零になる。
+
+全ての余法線を外積因子に持つ4形式は、体積形式との双対化により
+$\wedge^2T_Y\subset\wedge^2T_X|_Y$へ移る。
+法座標を先に置く随伴の規約では、二重ベクトルを法座標$c$個の後へ動かす符号は
+$(-1)^{2c}=1$である。
+従って$(-1)^c$を掛けた$e_L$は$Y$に接し、制限は$\gamma_L$と一致する。
+可分解元で確かめた線形恒等式なので、全外積空間でも成立する。
+
+可分解な非零$\alpha$について$j_L(\lambda\otimes\alpha)$も非零可分解である。
+命題\ref{prop:rational-poisson}より、その$\Phi$像は一般階数2のPoisson構造である。
+$D_L$はGrassmannianの被約なアフィン錐なので、このJacobi恒等式は
+零点だけでなく座標環上でも成立する。
+線形単射$e_L$は閉埋込みであり、以上より$D_L$の全像が$\Pois(X;Y)$へ因子化する。
+\end{proof}
+
+この定理は、$\gamma_L(\eta)$がPoissonとなる任意の非可分解元$\eta$について、
+$e_L(\eta)$もPoissonとなるとは述べない。
+線形な延長とJacobiを満たす延長は、別の条件である。
+
+\begin{corollary}\label{cor:linear-section-surface}
+$c=4$、すなわち$Y$が滑らかな5次del Pezzo曲面の場合、
+\[
+ \Pois(Y)=H^0(Y,\omega_Y^{-1})=\det L\otimes B\simeq\A^6
+\]
+である。$r_Y:\Pois(X;Y)\to\Pois(Y)$は線形なsectionを持つ。
+その像は$\Crat$内の6次元線形部分空間であり、非零元は一般階数2を持つ。
+これはスキームとしての分裂全射である。
+\end{corollary}
+
+\begin{proof}
+曲面では$\wedge^3T_Y=0$なのでJacobi条件は恒等的に零である。
+式\eqref{eq:linear-section-adjunction}により$\omega_Y^{-1}=\OO_Y(1)\otimes\det L$であり、
+$\gamma_L$はこの同一視の下で恒等写像となる。
+$k=1$なので外積空間の全元が可分解である。
+従って定理\ref{thm:linear-section-euler}の$e_L$が所要のsectionを与える。
+\end{proof}
+
+\begin{corollary}\label{cor:linear-section-rational-threefold}
+$c=3$、すなわち$Y\simeq V_5$の場合、$\gamma_L$は21次元線形空間の同型である。
+$V_5$のrational成分の被約錐
+\[
+ \mathcal R_Y\simeq\operatorname{Cone}(\Gr(2,7))
+\]
+には、$r_Y$の閉埋込みsectionが存在する。
+その像は$\Crat$内で$L\subset U\subset A$、$\dim U=5$に対応する
+11次元のSchubert錐である。
+\end{corollary}
+
+\begin{proof}
+Mayanskiy \cite[Lemma 6]{May15}によれば、$H^0(V_5,\Omega_{V_5}^1(2))$は
+$Z_i\,dZ_j-Z_j\,dZ_i$を基底に持つ21次元空間である。
+これは$\wedge^2B$からのEuler写像であり、定数直線$\det L$を戻せば$\gamma_L$の同型性を得る。
+同論文のTheorem 3で記述されるGrassmannian成分は、その可分解錐の像である。
+定理\ref{thm:linear-section-euler}を適用すれば、制限はこの錐とそのambient像を同一視する。
+ここでは第二のconic成分や、二成分を合わせた全Poissonスキームへのsectionは主張しない。
+\end{proof}
+
+\subsection{旗多様体と相対的な両立性}
+
+\begin{proposition}\label{prop:linear-section-flag}
+$B_c^{\mathrm{sm}}\subset\Gr(c,A)$を、滑らかな期待余次元の切断を定める開集合とする。
+$L\subset U\subset A$、$\dim L=c$、$\dim U=5$という旗の空間を
+$B_c^{\mathrm{sm}}$へ制限し、その上の直線束$\det U$の全空間を取る。
+この全空間から、$Y_L$をPoisson部分多様体とする構造と切断の組の空間への
+自然な射が存在する。その構成は任意の基底変換と両立する。
+
+固定した非零$\xi\in\wedge^5U$に対応するGaussian構造について、
+この構成による余次元$c$のPoisson線形切断は
+$\Gr(c,U)$の滑らかさで定まる開部分をなす。
+$U$が一般ならこの開部分は非空で、次元は$c(5-c)$である。
+\end{proposition}
+
+\begin{proof}
+基底$B_c^{\mathrm{sm}}$上のtautological部分束を$\mathcal L$、
+商束を$\mathcal Q=(A\otimes\OO)/\mathcal L$と書く。
+外積写像は束の単射
+\[
+ \det\mathcal L\otimes\wedge^{5-c}\mathcal Q
+ \longrightarrow\wedge^5A\otimes\OO
+\]
+となる。旗の上では$\det U=\det\mathcal L\otimes\det(U/\mathcal L)$であり、
+その全空間を$\Phi$で写す。
+相対随伴公式は
+\[
+ K_{\mathcal Y/B_c^{\mathrm{sm}}}
+ \simeq\OO_{\mathcal Y}(c-5)\otimes(\det\mathcal L)^\vee
+\]
+なので、定理\ref{thm:linear-section-euler}の局所恒等式が相対的にも成立する。
+Jacobiと接性はこの族の正則な恒等式であり、任意の基底変換後にも保たれる。
+
+非零可分解元$\xi$から$U$は一意に復元される。
+したがって、この構成の中での切断の選択はちょうど$c$次元部分空間$L\subset U$である。
+一般の旗についてBertiniにより$Y_L$は滑らかであり、滑らかさは開条件である。
+Grassmannianの次元公式から$c(5-c)$を得る。
+\end{proof}
+
+固定した$L$のambient延長錐は、定数直線の自明化を除けば次の通りである。
+\begin{center}
+\begin{tabular}{cclc}
+\toprule
+$c$&$\dim Y$&ambient延長錐&次元\\\midrule
+1&5&$\operatorname{Cone}(\Gr(4,9))$&21\\
+2&4&$\operatorname{Cone}(\Gr(3,8))$&16\\
+3&3&$\operatorname{Cone}(\Gr(2,7))$&11\\
+4&2&$\A^6$&6\\\bottomrule
+\end{tabular}
+\end{center}
+この表は$D_L$とそのambient像の次元を述べる。
+$c=1,2$でも命題\ref{prop:linear-section-euler-splitting}により$\gamma_L$は同型なので、
+切断上の対応するEuler族も同じ錐と同一視できる。
+これらのEuler族による全Poisson構造の尽性は、
+定理\ref{thm:linear-section-euler}や線形分裂だけからは従わない。
+また命題\ref{prop:linear-section-flag}は、固定したGaussian構造の
+全てのPoisson線形切断をこの旗の族が尽くすという主張ではない。
+
+\subsection{全延長空間の非一意性}
+
+\begin{proposition}\label{prop:linear-section-zero-fiber}
+任意の非零$v\in V$に対し、$r_Y^{-1}(0)$は$c$次元の線形Poisson族
+\[
+ \{\mu(v^2,l):l\in L\}\simeq\A^c
+\]
+を含む。従って、Euler部分空間における一意性が成立する場合でも、
+全ambient Poisson延長の一意性は成立しない。
+\end{proposition}
+
+\begin{proof}
+定理\ref{thm:factorized-minimal-twist}の構成では、
+$v^2\in H^0(X,\operatorname{Sym}^2Q)$から
+非零の$\tau_v\in H^0(X,\wedge^2T_X(-1))$を得て、
+$\mu(v^2,l)=l\tau_v$となる。
+同定理により、任意の$l\in A$についてこの双ベクトルはPoissonである。
+$l\in L$なら$Y$上で零となるので、$Y$に接し、制限も零である。
+$X$は整であり$\tau_v$は非零なので、$l\mapsto l\tau_v$は単射である。
+\end{proof}
+
+この命題は零ファイバーの非一意性を示す。
+非零の任意の構造の全延長ファイバーが正次元であるとは主張しない。
+また、線形切断上の同型は$\operatorname{Aut}(Y)$で取る必要があり、
+ambientの$G$軌道分類だけからその同型条件が自動的に決まるわけではない。

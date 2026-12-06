@@ -1,0 +1,292 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.12
+\section{\texorpdfstring{$V_5$}{V5}の全Poisson構造の延長と非被約性}
+\label{sec:linear-section-v5}
+
+$Y\subset X=\Gr(2,V)$を滑らかな余次元3の線形切断とする。
+この節では、既知の$Y$上のPoisson構造の分類を用いて、
+$r_Y\colon\Pois(X;Y)\to\Pois(Y)$の幾何点上の全射性を証明する。
+さらに、既知の明示式から、自然なアフィンPoissonスキーム$\Pois(Y)$は
+原点で非被約であることを導く。
+被約な二成分の記述と、Jacobi方程式が定める全スキーム構造を区別する。
+
+\subsection{既知の二成分と同変模型}
+
+$H=H^0(Y,\OO_Y(1))$と置くと$\dim H=7$である。
+切断の方程式が張る$L$について$\det L$の非零元を一つ固定する。
+$\omega_Y^{-1}\simeq\OO_Y(2)$という随伴公式により、
+$H^0(Y,\wedge^2T_Y)\simeq H^0(Y,\Omega_Y^1(2))$である。
+MayanskiyのLemma~6はGaussian写像
+\[
+ \Gamma_Y\colon\wedge^2H\xrightarrow{\ \sim\ }
+ H^0(Y,\Omega_Y^1(2)),\qquad
+ s\wedge t\longmapsto s\,dt-t\,ds
+\]
+が同型であることを明示する\cite[Lemma~6]{May15}。
+従って、この空間の次元は21である。
+
+Loray--Pereira--Touzetの分類とMayanskiyによる座標表示
+\cite[Theorems~7.1 and~9.1]{LPT13}\cite[Theorem~3]{May15}から、
+被約スキームとして
+\begin{equation}
+ \Pois(Y)_{\mathrm{red}}
+ =C_{\mathrm{Rat}}(Y)\cup C_{\mathrm{Aff}}(Y)
+ \label{eq:v5-reduced-components}
+\end{equation}
+である。ここで$C_{\mathrm{Rat}}(Y)$は$\Gamma_Y$によるPl\"ucker錐
+$\operatorname{Cone}\Gr(2,H)$の像であり、次元11を持つ。
+$C_{\mathrm{Aff}}(Y)$は3次元線形空間内の滑らかな射影二次曲線の錐であり、
+次元2を持つ。両錐の集合論的交叉は原点だけである。
+さらに、二次曲線を張る射影平面も$\Gr(2,H)$と交わらない。
+$\mathrm{Aff}$の名は$\mathfrak{sl}_2$内の二次元可解Lie部分代数による
+葉層に由来する\cite[proof of Theorem~7.1]{LPT13}。
+
+\begin{lemma}[同変な埋込み模型]
+\label{lem:v5-equivariant-model}
+$U=\C^2$とする。任意の滑らかな余次元3の線形切断$Y\subset\Gr(2,V)$は、
+$\PGL(V)$による座標変換の後、
+\[
+ V=\operatorname{Sym}^4U,\qquad
+ Y=\Gr(2,\operatorname{Sym}^4U)\cap
+ \PP(\operatorname{Sym}^6U)
+\]
+と書ける。ここで
+$\wedge^2\operatorname{Sym}^4U
+ =\operatorname{Sym}^6U\oplus\operatorname{Sym}^2U$
+を用いる。この$\PGL_2$作用は$X$からの作用の制限であり、
+$\operatorname{Aut}(Y)=\PGL_2$を与える。
+\end{lemma}
+
+\begin{proof}
+$V=\operatorname{Sym}^4U$上の非退化$\SL_2$不変対称双線形形式を$B$とする。
+$a\in\mathfrak{sl}_2$に対して
+$\omega_a(v,w)=B(av,w)$と置くと、$B$の不変性により$\omega_a$は交代形式である。
+この写像の像$L\subset\wedge^2V^\vee$は3次元既約表現$\operatorname{Sym}^2U$である。
+非零$a$が半単純なら$V$上の固有値は非零スカラー倍を除いて
+$4,2,0,-2,-4$であり、冪零なら$V$上で長さ5のJordan鎖を持つ。
+従って、いずれの場合も$\rank\omega_a=4$である。
+
+交代形式$\omega$が定めるPl\"ucker超平面が$X$の点$P\in\Gr(2,V)$で
+接する条件は$P\subset\ker\omega$である。
+従って$L$の非零元がすべて階数4であることから、
+$Y_L=X\cap\PP(L^\perp)$は滑らかな余次元3の切断となる。
+Clebsch--Gordan分解から$L^\perp=\operatorname{Sym}^6U$を得る。
+
+逆に、ある非零$\omega\in L$の階数が2なら、
+$\Gr(2,\ker\omega)\simeq\PP^2$上で残り二つの線形方程式が共通零点を持つ。
+その点では切断の三つの微分が従属するため、$Y_L$は滑らかではない。
+よって滑らかな切断はすべて階数4の五元交代形式のnetに対応する。
+これらのnetと非退化三元対称形式の対応
+\cite[Theorem~3.3 and Remark~3.5]{IKTT25}により、
+$\C$上では全ての滑らかな埋込みは$\PGL(V)$で共役である。
+ここでは抽象多様体の同型だけでなく、netの同値を用いている。
+
+自己同型群の記述は\cite[Proposition~4.1]{IKTT25}による。
+$Y_L$は$\PP(\operatorname{Sym}^6U)$を張るため、
+構成した$\PGL_2$作用は忠実であり、自己同型群全体の作用に一致する。
+また、$Y$は$\PGL_2$の有限安定化群を持つ稠密開軌道を持つ
+\cite[Section~7]{LPT13}。
+これは以下でLie代数作用の三次外積が非零であることに用いる。
+\end{proof}
+
+\subsection{二次曲線錐の延長と全射性}
+
+同変模型を一つ固定し、
+$\rho_X\colon\mathfrak{sl}_2\to H^0(X,T_X)$、
+$\rho_Y\colon\mathfrak{sl}_2\to H^0(Y,T_Y)$を
+Lie代数準同型となる符号規約で取る。
+標準基底を
+\[
+ [h,e]=2e,\qquad [h,f]=-2f,\qquad [e,f]=h
+\]
+とし、
+\[
+ Q_{\mathrm{Aff}}=
+ \{a\,h\wedge e+b\,h\wedge f+c\,e\wedge f:
+ c^2-4ab=0\}\subset\wedge^2\mathfrak{sl}_2
+\]
+を被約な二次曲面錐とする。
+
+\begin{proposition}[Affine成分の線形な延長]
+\label{prop:v5-affine-lift}
+$\rho_Y^{\wedge2}$は$\wedge^2\mathfrak{sl}_2$から
+$H^0(Y,\wedge^2T_Y)$への線形単射であり、
+$Q_{\mathrm{Aff}}$を$C_{\mathrm{Aff}}(Y)$へ同型に写す。
+線形写像$\rho_X^{\wedge2}$の制限は閉埋込み
+\[
+ s_{\mathrm{Aff}}\colon C_{\mathrm{Aff}}(Y)\hookrightarrow\Pois(X;Y),
+ \qquad
+ s_{\mathrm{Aff}}\bigl(\rho_Y^{\wedge2}(r)\bigr)
+ =\rho_X^{\wedge2}(r)
+\]
+を定め、$r_Y\circ s_{\mathrm{Aff}}=\mathrm{id}$を満たす。
+\end{proposition}
+
+\begin{proof}
+$r=a\,h\wedge e+b\,h\wedge f+c\,e\wedge f$に対し、
+Lie代数のSchouten括弧を計算すると
+\begin{equation}
+ [r,r]=2(c^2-4ab)\,h\wedge e\wedge f
+ \label{eq:v5-sl2-jacobi}
+\end{equation}
+となる。$Y$上に三次元の開軌道が存在するので、
+$\rho_Y(h)\wedge\rho_Y(e)\wedge\rho_Y(f)\ne0$である。
+特に開軌道の一点で評価すれば、
+$\rho_Y^{\wedge2}$は単射であることも分かる。
+従って、この3次元線形空間上のPoisson条件は、
+スキームとしても正確に$c^2-4ab=0$である。
+
+括弧写像$\wedge^2\mathfrak{sl}_2\simeq\mathfrak{sl}_2$は$r$を
+$2ae-2bf+ch$へ写す。その行列式は$4ab-c^2$だから、
+$Q_{\mathrm{Aff}}\setminus\{0\}$は非零冪零軌道に対応する。
+その射影化はBorel部分代数の軌道であり、
+$h\wedge e$による葉層は既知の$\mathrm{Aff}$成分を与える。
+従って$\rho_Y^{\wedge2}(Q_{\mathrm{Aff}})=C_{\mathrm{Aff}}(Y)$である。
+
+$\rho_X(\mathfrak{sl}_2)$の各ベクトル場は$Y$に接し、
+制限すると$\rho_Y$となる。
+また、Lie代数作用はSchouten括弧と両立するので、
+\eqref{eq:v5-sl2-jacobi}は$Q_{\mathrm{Aff}}$上で
+$[\rho_X^{\wedge2}(r),\rho_X^{\wedge2}(r)]=0$を与える。
+これらは座標環$\C[a,b,c]/(c^2-4ab)$上の恒等式であり、
+一般元だけの延長ではない。
+制限との合成が線形単射$\rho_Y^{\wedge2}$になるため、
+$\rho_X^{\wedge2}$も単射であり、主張する閉埋込みとsectionを得る。
+\end{proof}
+
+\begin{theorem}[$V_5$上の全Poisson構造の延長]
+\label{thm:v5-all-poisson-extend}
+任意の滑らかな余次元3の線形切断
+$Y\subset\Gr(2,5)$と任意の正則Poisson bivector $\pi_Y$に対し、
+$Y$をPoisson部分多様体とし、$\pi_X|_Y=\pi_Y$を満たす
+正則Poisson bivector $\pi_X$が$\Gr(2,5)$上に存在する。
+すなわち$r_Y\colon\Pois(X;Y)\to\Pois(Y)$は幾何点上全射である。
+さらに、被約な各成分への制限は、それぞれ閉埋込みsectionを持つ。
+\end{theorem}
+
+\begin{proof}
+既知の分類\eqref{eq:v5-reduced-components}から、任意の幾何点は
+$C_{\mathrm{Rat}}(Y)$または$C_{\mathrm{Aff}}(Y)$に属する。
+前者は系\ref{cor:linear-section-rational-threefold}のEuler延長、
+後者は命題\ref{prop:v5-affine-lift}によって持ち上がる。
+原点はいずれの構成でも零bivectorへ写る。
+補題\ref{lem:v5-equivariant-model}により、
+同変模型での構成を任意の固定された滑らかな埋込みへ移せる。
+\end{proof}
+
+\begin{remark}
+二成分の分類は先行研究の結果であり、本節の延長はその分類と
+Euler構成および$\mathfrak{sl}_2$作用を組み合わせた帰結である。
+この延長結果自体の先行性は未確認である。
+定理は各幾何点と、各被約成分上の族についての持上げを与える。
+全Poissonスキームへの一つのsection、Artin基底上の任意の族の持上げ、
+平坦性や滑らかさは、この定理からは従わない。
+以下の計算は、非被約構造を別に扱う必要が実際にあることを示す。
+\end{remark}
+
+\subsection{自然なPoissonスキームの原点における非被約性}
+
+$W'=H^0(Y,\wedge^2T_Y)$とし、
+$S=\operatorname{Sym}((W')^\vee)$を通常次数で次数付けする。
+Jacobi写像$W'\to H^0(Y,\wedge^3T_Y)$の成分で生成される
+二次斉次idealを$J$とする。従って$\Pois(Y)=\Spec(S/J)$である。
+$\wedge^3T_Y=\OO_Y(2)$かつ$h^0(Y,\OO_Y(2))=23$
+\cite[Lemmas~4 and~7]{May15}だから、
+\begin{equation}
+ \dim_\C J_2\le23.
+ \label{eq:v5-jacobi-quad-bound}
+\end{equation}
+
+\begin{proposition}[二次の冪零元]
+\label{prop:v5-nonreduced-origin}
+$\dim_\C(\sqrt J)_2=30$であり、
+\[
+ \dim_\C(\sqrt J/J)_2\ge7.
+\]
+この少なくとも7次元の二次冪零元の空間は、
+原点の局所環へ写しても$\C$上線形独立である。
+従って$\Pois(Y)$は原点で非被約である。
+
+また、二つの被約成分のスキーム論的交叉は
+\[
+ C_{\mathrm{Rat}}(Y)\cap C_{\mathrm{Aff}}(Y)
+ \simeq \Spec\bigl(\C[x,y,z]/(x,y,z)^2\bigr)
+\]
+であり、長さ4を持つ。
+\end{proposition}
+
+\begin{proof}
+Mayanskiyの座標
+$\omega=\sum_{i<j}a_{ij}\epsilon_{ij}$を用いる。
+添字集合は$\{0,1,2,3,4,5,8\}$であり、
+Pl\"ucker錐のideal $I_{\mathrm{Rat}}$は35個の二次式
+\[
+ \alpha_{ijkl}=a_{ij}a_{kl}-a_{ik}a_{jl}+a_{il}a_{jk}
+ \qquad(i<j<k<l)
+\]
+で生成される。これらは線形独立である。
+
+$C_{\mathrm{Aff}}(Y)$を張る3次元線形空間を$\Pi$とする。
+\cite[Section~3.3, proof of Theorem~3]{May15}では、
+$x=a_{23},y=a_{28},z=a_{35}$と置くと、
+そのほかの非零となり得る座標は
+\[
+ a_{01}=\frac52x,\quad a_{58}=\frac92x,\quad
+ a_{12}=\frac53z,\quad a_{04}=5z,\quad
+ a_{03}=\frac53y,\quad a_{14}=-5y
+\]
+であり、残りは零である。
+$C_{\mathrm{Aff}}(Y)\subset\Pi$の方程式は$q=x^2-\frac89yz=0$である。
+六つのPl\"ucker二次式を$\Pi$へ制限すると
+\begin{align*}
+ \alpha_{0123}|_\Pi&=\frac52x^2+\frac{25}{9}yz,&
+ \alpha_{2358}|_\Pi&=\frac92x^2+yz,\\
+ \alpha_{0345}|_\Pi&=-5z^2,&
+ \alpha_{0134}|_\Pi&=\frac{25}{3}y^2,\\
+ \alpha_{0128}|_\Pi&=\frac52xy,&
+ \alpha_{0135}|_\Pi&=\frac52xz.
+\end{align*}
+最初の二式の$x^2,yz$に関する係数行列の行列式は$-10$である。
+よって制限
+\[
+ (I_{\mathrm{Rat}})_2\longrightarrow\C[x,y,z]_2
+\]
+は階数6の全射である。
+
+被約和のidealは
+$\sqrt J=I_{\mathrm{Rat}}\cap I_{\mathrm{Aff}}$であり、
+その二次部分は上の制限で$\C q$へ写る元全体である。
+従って
+$\dim(\sqrt J)_2=35-6+1=30$を得る。
+\eqref{eq:v5-jacobi-quad-bound}と合わせると
+$\dim(\sqrt J/J)_2\ge7$となる。
+
+原点の斉次極大idealを$\mathfrak m$とする。
+$F\in(\sqrt J)_2$の像が$(S/J)_{\mathfrak m}$で零なら、
+定数項が非零の$u\in S$で$uF\in J$となるものが存在する。
+次数2の斉次部分を取ると$u(0)F\in J_2$なので$F\in J_2$である。
+この議論は任意の$\C$線形結合にも適用でき、
+二次冪零元の上の空間が局所化で消えないことを示す。
+
+最後に、$I_{\mathrm{Rat}}$は上の二次式で生成され、
+その$\Pi$への像は全二次式を張る。
+従って$\Pi$上でのidealは正確に$(x,y,z)^2$である。
+$q$もこのidealに含まれるため、
+$S/(I_{\mathrm{Rat}}+I_{\mathrm{Aff}})
+ =\C[x,y,z]/(x,y,z)^2$を得る。
+\end{proof}
+
+\begin{remark}
+命題\ref{prop:v5-nonreduced-origin}は、既知の分類と座標式からの本稿での帰結であり、
+その先行性は未確認である。全nilradical、その冪零指数、
+原点以外の非被約性や埋込成分の位置は決定していない。
+また、二成分の交叉は被約な原点ではないため、
+二つのsectionが原点を同じ零bivectorへ写すことだけでは、
+被約和全体のsectionへ貼り合わせられるとは限らない。
+
+\texttt{scripts/verify\_v5\_reduced\_union.py}は、
+35個のPl\"ucker二次式の独立性、$\Pi$上の制限階数6、
+上の六式の非零小行列式、および次元差の有限計算を$\Q$上で再構成する。
+証明書は\texttt{certificates/v5\_reduced\_union.json}である。
+この検証は、全Jacobi idealの分解や全nilradicalの計算の代用ではない。
+\end{remark}

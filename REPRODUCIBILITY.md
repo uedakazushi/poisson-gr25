@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.11
+2026-12-06 / v0.12
 
 ## 数学的計算
 
@@ -57,6 +57,8 @@ python3 scripts/verify_ga3_seventh_degeneration.py
 python3 scripts/verify_abelian_generic.py
 python3 scripts/verify_mixed_isolated_borel.py
 python3 scripts/verify_mixed_rank_six_thickness.py
+python3 scripts/verify_linear_section_restriction.py
+python3 scripts/verify_v5_reduced_union.py
 ```
 
 `verify_torus.py` は有理数上で核関係、Jacobi idealの9生成元との一致、lex Gröbner基底、12枝、位数10の置換安定化群、Pfaffian因数分解、Casimir、cyclic Gaussian点の係数1/2、軌道次元20を検算する。実行済みでPASS。
@@ -215,6 +217,14 @@ v0.9の次の5本は、証明書生成・通常照合の双方でPASSを確認�
 
 別の検算でも全116係数の補空間所属・正則性と全九Jacobi恒等式を確認した。主原稿 `thm:mixed-rank-six-thickness` の法座標を保つグラフと形式解の一意性がI6⊂(d⁴)を与え、既存の非零四次係数16875/32が逆包含を与える。この論理を独立に点検した。従って完成局所環はC[[u1,…,u25,d]]/(d⁴)。一般重複度4には、被約台の正則性・唯一成分とHilbert–Samuel加法式を併用する。全境界での同じ厚みは主張しない。
 
+## 線形切断の全延長とV5の非被約性
+
+`verify_linear_section_restriction.py` は全252方向から標準五様体・四様体の接性条件をQ上で構成し、接空間141/91、制限核15/35、Euler制限階数126/56を検証する。Bottの全重み・Weyl次元、核とJacobi標的の公式も再生成する。全核の基底を保持し、Euler延長の非零Jacobiと、別のPoisson延長への核補正を全多項式恒等式として確認する。五様体の零fiberでは全15核方向のJacobi二次式と対称5×5行列の2×2 minorsが同じ50次元空間を張ることを双方向のQ上の包含で確認する。これは零fiberの全schemeのideal一致である。固定超平面の群による三軌道分類は、rank4交代形式の固定群の推移性を使う本文の幾何的証明による。
+
+`verify_v5_reduced_union.py` はPython標準ライブラリだけで、35 Plücker二次式の独立性、MayanskiyのAff平面への制限階数6、六式の非零小行列式、根基の二次部分30次元を確認する。Jacobi標的23次元は一次文献を用いるため、これと本文の局所化論証を合わせて少なくとも7次元の二次冪零元と原点非被約性を得る。全Jacobi idealの分解・全nilradical・原点以外の非被約性を計算したものではない。
+
+両方とも証明書生成と通常照合を実行してPASS。Euler・Bott–Koszul・V5の証明を点検し、四様体の反例は別のSymPy行列式実装でも接性・同一制限・非零Jacobiを確認した。形式証明器は使っていない。通常実行は同名の `certificates/*.json` との照合であり、再生成時だけ `--write-certificate` を付ける。
+
 ## 組版
 
 ```sh
@@ -223,7 +233,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-06のv0.11統合版はLuaLaTeXで161ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認した。全正9変数idealと五素枝、型(3,3)成分の有理式・滑らかさ、安定化行列型の比較、Jordan層の分類、二つの特異点からの全成分捕捉、第七軌道閉包の二変数退化に加え、型(2,3)第二点の全二重局所環、第一族の有理表示、proper incidenceによる二成分の分離を画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
+2026-12-06のv0.12統合版をLuaLaTeX・BibTeX・latexmkで175ページへ組版した。最終ログに未解決参照・引用・Overfull/Underfull警告がなく、全ページのテキスト領域が用紙内に収まることを確認した。線形延長のBott–Koszul証明、全fiberの次元表、V5の全幾何点延長と原点非被約性、および超平面零fiberの三軌道分類の主要表示を画像でも確認した。旧33成分の本文・証明資産は保持し、今回既存全検証器を再実行したという意味ではない。環境固有の修復パスはリポジトリに収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

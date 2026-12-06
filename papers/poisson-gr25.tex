@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.11
+% 2026-12-06 / v0.12
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -44,9 +44,9 @@
 \DeclareMathOperator{\Ext}{Ext}
 \DeclareMathOperator{\im}{im}
 \DeclareMathOperator{\Stab}{Stab}
-\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\純部分の尽性と三十三の既約成分}
+\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\三十三成分と線形切断への延長}
 \author{}
-\date{2026年12月6日\quad v0.11}
+\date{2026年12月6日\quad v0.12}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -123,7 +123,16 @@ $P_J$の一般族に沿う法錐は$\PP^1\sqcup\PP^1\sqcup\PP^4$で捕捉され�
 孤立代表についても二つの七次元固定族と一つの中央$\PP^1$へ還元し、
 中央閉切断だけから全法方向を排除できないことを明示的なPoisson弧で示す。
 27次元の新成分の一般安定化群の単位成分は$\mathbb G_a$である。
-全成分の尽性、特殊化と同型の完全な分類は未解決であり、これを最優先課題とする。
+さらに滑らかな余次元$c\le4$の線形切断$Y\subset X$について、全双ベクトルの線形延長を証明し、
+制限核の次元を$15c+5\binom c2$と決定する。
+Euler写像は自然な線形分裂を与え、曲面上の全PoissonスキームにはPoisson sectionを与える。
+$V_5$では既知の分類と$\mathfrak{sl}_2$作用を用いて全幾何点のPoisson延長を得る。
+一方、四・五様体ではEuler延長がPoisson性を保たない明示例を構成し、
+全延長を15・35変数の二次方程式として記述する。
+五様体の零制限ファイバーは、スキームとして階数1以下の対称$5\times5$行列錐に一致する。
+また$V_5$の自然なPoissonスキームは原点で非被約であり、
+被約二成分の交叉は長さ4であることを既知の式から導く。
+全成分の尽性、特殊化と同型の完全な分類、および四・五様体の全Poisson延長可能性は未解決である。
 \end{abstract}
 \tableofcontents
 
@@ -145,7 +154,48 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 を二次方程式で定義されたアフィンスキームとして扱う。
 スカラー倍は同一視しない。自己同型による同型は$G$作用による軌道の同値である。
 
-\subsection{主結果}
+\subsection{線形切断への制限と延長}
+
+$A=H^0(X,\OO_X(1))$とし、$L\subset A$の共通零点$Y$が滑らかな余次元$c\le4$の切断であるとする。
+$Y$に接する全双ベクトルを$W_Y$、零制限の核を$K_Y$と書く。
+定理\ref{thm:linear-section-bivector-extension}は
+\[
+ 0\longrightarrow K_Y\longrightarrow W_Y
+ \longrightarrow H^0(Y,\wedge^2T_Y)\longrightarrow0,
+ \qquad \dim K_Y=15c+5\binom c2
+\]
+を与える。証明はBorel--Weil--Bott計算とKoszul分解による。
+随伴の$\det L$因子を保ったEuler写像は、この完全列を自然に分裂させる
+（定理\ref{thm:linear-section-euler}、命題\ref{prop:linear-section-euler-splitting}）。
+内在的な全双ベクトルの次元は、$c=1,2,3,4$の順に$126,56,21,6$である。
+
+線形全射性とPoisson延長可能性は異なる。
+曲面では全空間$H^0(Y,\omega_Y^{-1})\simeq\A^6$にPoisson sectionがある。
+$V_5$では、Loray--Pereira--TouzetとMayanskiyによる既知の被約二成分分類
+\cite[Theorems~7.1 and~9.1]{LPT13}\cite[Theorem~3]{May15}を用い、
+有理成分をEuler写像、Affine成分をambientの$\mathfrak{sl}_2$作用で持ち上げる。
+従って任意の固定された滑らかな埋込みについて全幾何点が延長する
+（定理\ref{thm:v5-all-poisson-extend}）。
+これは既知分類に基づく延長定理であり、その先行性は未確認である。
+
+四・五様体ではcanonical Euler延長がJacobi恒等式を破る具体例があるが、
+その例には別のPoisson延長が存在する。
+全延長可能性は、核の全15・35方向における二次方程式の可解性として残る
+（定理\ref{thm:linear-section-extension-fiber}）。
+五様体の零構造の全延長ファイバーは被約なVeronese錐$\A^5/\{\pm1\}$と決定する
+（定理\ref{thm:linear-section-hyperplane-zero-fiber}）。
+また$V_5$では、自然なJacobi idealと被約和の二次部分の次元差から原点の非被約性を導き、
+被約成分の交叉が長さ4であることも示す（命題\ref{prop:v5-nonreduced-origin}）。
+幾何点の持上げと、非被約基底上の族の持上げを区別する必要がある。
+
+これらの結果は、線形切断の分類をambientの成分表だけから読むことを可能にするものではない。
+制限像、全延長ファイバー、接する切断を同時に扱う相対incidenceを用いて、
+ambientの分類と線形切断の分類を結び付ける。
+四・五様体の埋込みの一意性には\cite[Sections~3.1.2--3.1.3]{DKM24}、
+$V_5$の同変埋込みへの移行には\cite[Theorem~3.3 and Remark~3.5]{IKTT25}を使う。
+これらは埋込みと群作用の結果であり、四・五様体上の全Poisson構造の分類として引用しない。
+
+\subsection{ambientの成分に関する主結果}
 
 対角最大トーラス$T\subset G$のLie環を$\h$とする。
 $E_{ij}$は行列単位、$\rho$は無限小作用およびその外冪を表す。
@@ -924,6 +974,11 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 一般の葉のZariski閉包は2次元である。
 両者は同じ階数でも幾何が異なる。
 
+\input{sections/linear-section-euler}
+\input{sections/linear-section-restriction}
+\input{sections/linear-section-v5}
+\input{sections/linear-section-incidence}
+
 \section{二つの25次元成分}\label{sec:arrows}
 
 $T_{ij}=\rho(H_i)\wedge\rho(H_j)$とおき、
@@ -1299,6 +1354,11 @@ $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含�
 全体の成分数に加算しない。
 全Poisson構造の完全分類を最優先目標とし、次の課題を残す。
 \begin{enumerate}
+\item 線形切断への制限と延長を、全ファイバーの二次系
+\eqref{eq:linear-section-full-fiber}で調べる。
+四・五様体の全Poisson構造の延長可能性、非零構造の延長ファイバー、
+余次元2の零ファイバー、および$V_5$の非被約基底上の族の持上げが残る。
+これはambientの全成分の尽性とは別の課題であり、相対incidenceを通して併行して進める。
 \item 第\ref{sec:classification-reduction}節の混合94変数問題の最小素成分を決定する。
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。

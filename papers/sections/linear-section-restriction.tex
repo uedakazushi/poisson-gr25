@@ -1,0 +1,375 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.12
+\section{滑らかな線形切断への全双ベクトルの延長}
+\label{sec:linear-section-restriction}
+
+$X=\Gr(2,V)$、$\dim V=5$、$A=H^0(X,\OO_X(1))$と置く。
+$c$次元部分空間$L\subset A$の共通零点$Y=Z(L)$が、
+滑らかな余次元$c$の線形切断であるとする。
+本節では$1\le c\le4$を扱う。
+$E=\wedge^2T_X$、$W=H^0(X,E)$と書き、
+\[
+ W_Y=\{\pi\in W\mid
+       \pi|_Y\in H^0(Y,\wedge^2T_Y)\},\qquad
+ K_Y=H^0(X,E\otimes\mathcal I_Y)
+\]
+と定める。$W_Y$の定義にはJacobi恒等式を課していない。
+
+\subsection{線形延長の全射性と核の一様公式}
+
+\begin{theorem}\label{thm:linear-section-bivector-extension}
+任意の滑らかな余次元$c\le4$の線形切断$Y\subset X$に対し、
+双ベクトルの制限は完全列
+\begin{equation}\label{eq:linear-section-bivector-sequence}
+ 0\longrightarrow K_Y\longrightarrow W_Y
+ \xrightarrow{\ r_Y\ }H^0(Y,\wedge^2T_Y)\longrightarrow0
+\end{equation}
+を与える。核の次元は
+\[
+ \dim K_Y=15c+5\binom c2
+\]
+であり、$c=1,2,3,4$に対し順に$15,35,60,90$となる。
+より強く、$H^i(X,E\otimes\mathcal I_Y)=0$が全ての$i>0$で成り立つ。
+\end{theorem}
+
+\begin{proof}
+普遍列$0\to\mathcal S\to V\otimes\OO_X\to\mathcal Q\to0$を使うと、
+Cauchy分解から
+\[
+ E=\operatorname{Sym}^2\mathcal S^*\otimes\wedge^2\mathcal Q
+ \ \oplus\ \det(\mathcal S^*)\otimes\operatorname{Sym}^2\mathcal Q
+\]
+である。Borel--Weil--Bottの規則\cite[Theorem~9]{BS23}を用いる。
+$E(-k)$の二つのLevi重みを
+\[
+ \lambda_k=(2-k,-k,0,-1,-1),\qquad
+ \mu_k=(1-k,1-k,0,0,-2)
+\]
+と書き、$\rho=(4,3,2,1,0)$を加えて整列する。
+必要な計算は次の表で尽くされる。
+
+\begin{center}
+\begin{tabular}{cc}
+\toprule
+$k$&非零コホモロジー\\
+\midrule
+$1$&$h^0(E(-1))=15$\\
+$2$&$h^1(E(-2))=5$\\
+$3,4$&なし\\
+\bottomrule
+\end{tabular}
+\end{center}
+ここに書かれていない次数のコホモロジーは全て零である。
+$k=1$では$\lambda_1+\rho=(5,2,2,0,-1)$が特異で、$\mu_1$は優越である。
+$k=2$では$\lambda_2+\rho=(4,1,2,0,-1)$が一回の交換で整列し、
+$\mu_2+\rho$は特異である。$k=3,4$では両方の重みが特異となる。
+$k=2$の整列後の重みは$(0,-1,-1,-1,-1)$で、対応する表現の次元は5である。
+表の重み、交換回数、Weyl次元公式は付属検証器でも再生成する。
+
+$L$の定義する切断は正則列なので、$E\otimes\mathcal I_Y$のKoszul分解は
+\[
+ 0\longrightarrow\wedge^cL\otimes E(-c)\longrightarrow\cdots
+ \longrightarrow\wedge^2L\otimes E(-2)
+ \longrightarrow L\otimes E(-1)
+ \longrightarrow E\otimes\mathcal I_Y\longrightarrow0
+\]
+である。その超コホモロジースペクトル系列を
+\[
+ E_1^{1-j,q}=\wedge^jL\otimes H^q(X,E(-j))
+ \ \Longrightarrow\ H^{1-j+q}(X,E\otimes\mathcal I_Y)
+\]
+と書く。非零項は$(1-j,q)=(0,0),(-1,1)$だけであり、
+両者とも総次数0を持つ。従って高次コホモロジーは消え、次元公式も従う。
+実際、核には自然な完全列
+\[
+ 0\longrightarrow L\otimes H^0(X,E(-1))
+ \longrightarrow K_Y
+ \longrightarrow\wedge^2L\otimes H^1(X,E(-2))\longrightarrow0
+\]
+がある。特に$c\ge2$の核を、各定義式に$15$次元空間を掛けた部分だけで
+置き換えてはならない。
+
+$H^1(X,E\otimes\mathcal I_Y)=0$により、
+$H^0(X,E)\to H^0(Y,E|_Y)$は全射である。
+任意の$\beta\in H^0(Y,\wedge^2T_Y)$を後者の切断と見て持ち上げれば、
+その持ち上げは定義から$W_Y$に属する。
+核はちょうど$K_Y$なので、完全列
+\eqref{eq:linear-section-bivector-sequence}が得られる。
+\end{proof}
+
+この定理は全ての双ベクトルの線形延長を与える。
+Poisson構造の延長では、同じファイバー$\pi_0+K_Y$の中で
+$[\pi_0+k,\pi_0+k]=0$を解く必要がある。
+線形全射性だけで、この二次方程式の可解性は結論しない。
+
+\begin{proposition}\label{prop:linear-section-jacobi-target}
+$F=\wedge^3T_X$と置くと、任意の滑らかな余次元$c\le4$の線形切断について
+\[
+ h^0(X,F\otimes\mathcal I_Y)=210c-5\binom c3,
+ \qquad H^i(X,F\otimes\mathcal I_Y)=0\quad(i>0)
+\]
+である。従ってJacobi障害の標的の次元は$c=1,2,3,4$で
+順に$210,420,625,820$となる。
+\end{proposition}
+
+\begin{proof}
+$F(-k)$のCauchy分解のLevi重みは
+\[
+ (3-k,-k,-1,-1,-1),\qquad(2-k,1-k,0,-1,-2)
+\]
+である。Bott計算で、$F(-1)$は$H^0$だけを持ち、その次元は$35+175=210$、
+$F(-3)$は$H^1$だけを持ち、その次元は5となる。
+$F(-2),F(-4)$は全てのコホモロジーが零である。
+特に$k=3$の第二重みに$\rho$を加えた$(3,1,2,0,-2)$は一回の交換で整列する。
+
+Koszul分解の非零項の二重次数は$(0,0),(-2,1)$だけであり、
+第二項の総次数は$-1$である。
+$F\otimes\mathcal I_Y$は次数0の層なので負の超コホモロジーは零であり、
+唯一可能な微分$d_2$は単射となる。従って自然な完全列
+\[
+ 0\longrightarrow\wedge^3L\otimes H^1(X,F(-3))
+ \longrightarrow L\otimes H^0(X,F(-1))
+ \longrightarrow H^0(X,F\otimes\mathcal I_Y)\longrightarrow0
+\]
+を得る。高次コホモロジーの消滅と次元公式が従う。
+\end{proof}
+
+\subsection{四・五様体の全線形空間とEuler分裂}
+
+行列・Pl\"ucker添字を本節の具体計算では$0,\ldots,4$とする。
+\[
+ \ell_0=p_{03}+p_{14},\qquad \ell_1=p_{13}+p_{24}
+\]
+と置き、$Y_1=Z(\ell_0)$、$Y_2=Z(\ell_0,\ell_1)$を使う。
+$V=\langle e_0,e_1,e_2\rangle\oplus\langle e_3,e_4\rangle$に関して、
+$s\ell_0+t\ell_1$の交差ブロックは
+\[
+ \begin{pmatrix}s&0\\t&s\\0&t\end{pmatrix}
+\]
+であり、最大小行列式は$s^2,st,t^2$である。
+従って全ての非零$(s,t)$で交代形式の階数は4である。
+超平面$Z(\omega)$が$X$上の点$P\in\Gr(2,V)$で特異になるのは
+$P\subset\ker\omega$の場合に限る。
+階数4では核が一次元なので、そのような点はない。
+$Y_2$で微分が従属なら、ある非零$s\ell_0+t\ell_1$がその点で接超平面を与えるため、
+同じ議論が$Y_2$の滑らかさを示す。
+
+\begin{proposition}\label{prop:linear-section-euler-splitting}
+滑らかな余次元$c=1,2$の線形切断について
+\[
+\begin{array}{c|ccc}
+ c&\dim W_Y&\dim K_Y&h^0(Y,\wedge^2T_Y)\\\hline
+ 1&141&15&126\\
+ 2&91&35&56
+\end{array}
+\]
+となる。さらに、命題\ref{prop:phi-isom}の同型$\Phi:\wedge^5A\simeq W$による部分空間
+\[
+ \mathcal E_L=
+ \Phi\bigl(\det L\wedge\wedge^{5-c}(A/L)\bigr)\subset W_Y
+\]
+は$K_Y$の補空間であり、制限によって
+\[
+ \mathcal E_L\xrightarrow{\ \sim\ }H^0(Y,\wedge^2T_Y)
+\]
+となる。従って全双ベクトルに対するEuler延長は、
+制限の標準的な線形分裂を与える。
+\end{proposition}
+
+\begin{proof}
+$\det L\wedge\wedge^{5-c}(A/L)\to\wedge^5A$は
+$A/L$の元の持ち上げに依存しない自然な単射である。
+局所的にEuler式を$Y$へ制限すると、全ての項は
+$d\ell_0\wedge\cdots\wedge d\ell_{c-1}$を因子に持つ。
+体積形式との双対により、対応する双ベクトルは$Y$へ接する。
+
+標準切断で全ての線形条件を有理数上で直接計算する。
+大セル$p_{01}\ne0$では
+\[
+ \ell_0=x_3-x_4,\qquad
+ \ell_1=-x_2+x_0x_5-x_1x_4
+\]
+なので、それぞれ$x_3=x_4$、さらに$x_2=x_0x_5-x_1x_4$を代入すればよい。
+全252次元の$W$基底に対し
+\[
+ \left.\pi^\sharp(d\ell_i)\right|_Y=0
+\]
+の全係数を並べると、条件行列の階数は$c=1,2$で$111,161$となる。
+従って$W_Y$の次元は$141,91$である。
+全双ベクトル係数の制限の核も直接計算し、その次元$15,35$が
+定理\ref{thm:linear-section-bivector-extension}と一致することを確認する。
+$Y$は滑らかで連結な完全交叉であり、非空大セルは稠密なので、
+大セル上の消滅は大域的な接性・消滅と同値である。
+
+$A/L$の基底を、$c=1$では$p_{03}$、$c=2$では$p_{03},p_{13}$を除いた
+Pl\"ucker一次式で取る。それらの$5-c$個の外積と$\ell_0,\ldots,\ell_{c-1}$から
+Euler式を作ると、$\binom9{4}=126$個、$\binom8{3}=56$個の制限が
+それぞれ全て独立である。これも全係数行列の有理数上の階数計算である。
+上の次元と線形全射定理を合わせて、所期の分裂が従う。
+
+滑らかな超平面切断および余次元2切断は、それぞれambient $\PGL_5$の単一軌道をなす。
+後者は全非零元が階数4の交代形式pencilの単一軌道性である
+\cite[\S3.1.2--3.1.3]{DKM24}。
+$\Phi$と制限は同変なので、標準切断の結論は任意の滑らかな切断へ移る。
+\end{proof}
+
+\subsection{Euler分裂に核補正が必要になる具体例}
+
+上の線形分裂は、一般にはPoisson構造を保たない。
+そのことを、実際にPoisson延長を持つ点で示す。
+
+\begin{proposition}\label{prop:linear-section-euler-not-poisson}
+$Y_2=Z(\ell_0,\ell_1)$に対し
+\[
+ u=E_{13}+E_{04},\qquad D=\operatorname{diag}(-2,1,4,0,-3),
+ \qquad\pi=\rho(u)\wedge\rho(D)
+\]
+と置く。$\pi$は$Y_2$へ接する大域Poisson構造である。
+しかし$\beta=\pi|_{Y_2}$のEuler延長$\Theta\in\mathcal E_L$はPoissonではない。
+従って、線形分裂が与える延長をPoisson延長とするための核補正は、実際に必要となる。
+\end{proposition}
+
+\begin{proof}
+$[D,u]=u$なので$\pi$はPoissonである。
+$u$は$\ell_0,\ell_1$を固定し、$D$はそれぞれを固有ベクトルとして保つため、
+両ベクトル場は$Y_2$へ接する。
+$A$の元の外積を省略せずに書くと、対応するEuler延長は
+\[
+ \Theta=\Phi(\ell_0\wedge\ell_1\wedge\alpha),
+\]
+ただし
+\begin{align*}
+ \alpha={}&p_{01}\wedge p_{23}\wedge p_{34}
+       +4p_{02}\wedge p_{24}\wedge p_{34}\\
+       &+3p_{04}\wedge p_{23}\wedge p_{24}
+       +2p_{12}\wedge p_{14}\wedge p_{34}
+\end{align*}
+である。
+大セルの全双ベクトル係数を代入すると
+$\Theta|_{Y_2}=\pi|_{Y_2}\ne0$となる。
+一方、座標Jacobi式の二倍という検証器の規約で、
+$[\Theta,\Theta]$の$\partial_{x_0}\wedge\partial_{x_1}\wedge\partial_{x_2}$成分における
+$x_1x_2^3$の係数は$-8$である。従って$[\Theta,\Theta]\ne0$である。
+差$k=\pi-\Theta$は$K_{Y_2}$に属し、
+$\Theta+k=\pi$が実際のPoisson延長を与える。
+\end{proof}
+
+この例はPoisson延長不能の反例ではない。
+標準的な線形延長にJacobi恒等式が自動的に持ち上がらないことを示す。
+五様体$Y_1$でも、同じ$u$と$D=\operatorname{diag}(0,4,0,0,-4)$により同様の例を得る。
+そのEuler式と核補正は証明書に保存する。
+
+\begin{corollary}\label{cor:linear-section-all-euler-splitting}
+任意の滑らかな余次元$1\le c\le4$の線形切断について、
+\[
+ \gamma_L:\det L\otimes\wedge^{5-c}(A/L)
+ \xrightarrow{\ \sim\ }H^0(Y,\wedge^2T_Y)
+\]
+は同型である。従って$s_L=e_L\gamma_L^{-1}$は全双ベクトルの制限の線形sectionを与え、
+$W_Y=s_LH^0(Y,\wedge^2T_Y)\oplus K_Y$となる。
+\end{corollary}
+
+\begin{proof}
+$c=1,2$は命題\ref{prop:linear-section-euler-splitting}、
+$c=3$は系\ref{cor:linear-section-rational-threefold}、
+$c=4$は系\ref{cor:linear-section-surface}による。
+分裂は$r_Ye_L=\gamma_L$と制限核の定義から従う。
+\end{proof}
+
+\subsection{超平面上で零となる全Poisson構造}
+
+線形延長の核に含まれるPoisson構造、すなわち零構造の延長ファイバーは、
+超平面の場合には完全に決定できる。
+集合論的な分類は定理\ref{thm:factorized-minimal-twist}から従う。
+次の定理では、全Jacobi idealを決定してスキームとしての一致へ強める。
+
+\begin{theorem}\label{thm:linear-section-hyperplane-zero-fiber}
+$Y\subset X$を滑らかな超平面切断とする。
+線形空間$K_Y$を対称$5\times5$行列の空間と同一視すると、スキームとして
+\[
+ \Pois(X)\cap K_Y
+ \simeq\{Q=Q^{\mathsf T}\mid\operatorname{rank}Q\le1\}
+ \simeq\operatorname{Spec}\C[v_0,\ldots,v_4]^{\{\pm1\}}
+\]
+となる。これは被約既約な5次元スキームであり、
+全ての非零点が一般Poisson階数2を持つ。
+\end{theorem}
+
+\begin{proof}
+$Y=Z(\ell)$に対し
+$K_Y=\ell H^0(X,E(-1))\simeq\operatorname{Sym}^2V$であり、
+この写像は式\eqref{eq:factorized-tensor-map}の$Q\mapsto\mu(Q,\ell)$である。
+滑らかさから$\rank\ell=4$、従って$\dim\ker\ell=1$である。
+定理\ref{thm:factorized-minimal-twist}の第二条件は
+$\im Q\subset\ker\ell$かつ$\rank Q\in\{2,3\}$を要求するため不可能である。
+従って集合としては$\rank Q\le1$だけが残り、非零点の一般Poisson階数は2となる。
+
+スキーム構造を決めるため、ambient群作用の推移性を使って$Y=Y_1$で計算する。
+対称行列$Q$の全15座標に対応する大域双ベクトルを作り、
+固定された有理係数を証明書に明示する。
+その15本の独立性と$Y_1$上での消滅も直接確認する。
+
+対称行列の座標を$q_{ij}=q_{ji}$とする。
+上の15基底に全Jacobi式を制限し、その二次係数の線形包を計算すると次元は50である。
+対称行列$Q$の全$2\times2$小行列式の線形包も50次元であり、
+両者の線形包の包含を有理数上で双方向に検証した。
+従って、全Jacobi idealはこれらの小行列式のidealそのものに等しい。
+
+最後のidealが素であることも直接説明できる。
+$q_{ij}\mapsto v_iv_j$の下で、同じ像を持つ二つの単項式は、
+同じ添字の多重集合を異なる対に組み分けたものである。
+対の組み替え
+$(a,b),(c,d)\leftrightarrow(a,c),(b,d)$は$2\times2$小行列式の関係で実現できるので、
+これらが写像の核idealを生成する。
+従って商は偶数次数のVeronese部分環
+$\C[v_0,\ldots,v_4]^{\{\pm1\}}$であり、整域で次元5である。
+\end{proof}
+
+\begin{corollary}[超平面の零ファイバーの全軌道]
+\label{cor:linear-section-zero-fiber-orbits}
+$Y=Z(\ell)$を固定し、$G_Y\subset\PGL(V)$を$Y$の安定化群とする。
+$G_Y$による$r_Y^{-1}(0)$の軌道は正確に次の三つである。
+\[
+ \{0\},\qquad
+ \{\mu(v^2,\ell):v\in\ker\ell\setminus\{0\}\},\qquad
+ \{\mu(v^2,\ell):v\notin\ker\ell\}.
+\]
+次元は順に$0,1,5$であり、閉包はこの順で包含する。
+特に非零スカラー倍による追加の軌道パラメータはない。
+\end{corollary}
+
+\begin{proof}
+$R=\ker\ell$とし、$V=R\oplus S$を選ぶ。
+$\ell|_S$は非退化なので、$\ell$を固定する一般線形群の部分群は
+\[
+ H=\left\{
+ \begin{pmatrix}a&b\\0&M\end{pmatrix}:
+ a\in\C^*,\ b\in\Hom(S,R),\ M\in\operatorname{Sp}(S,\ell|_S)
+ \right\}
+\]
+である。$H$は$R\setminus\{0\}$と$V\setminus R$の各々に推移的に作用する。
+$\mu$は$\operatorname{Sym}^2V\otimes\wedge^2V^*$上で一般線形群同変であり、
+固定した$\ell$で$Q\mapsto\mu(Q,\ell)$は単射である。
+従ってこの二つの非零軌道は零ファイバー内でも相異なる。
+
+$G_Y$の代表$g$が$g\ell=c\ell$を満たすとき、
+$\sqrt c\,g$は$H$に属し、同じ射影変換を与える。
+また$\mu$の中心の重みは$2-2=0$なので、$H$の作用は$G_Y$の作用と一致する。
+閉包は、Veronese錐の中の$\mu(\operatorname{Sym}^2R,\ell)$が直線であることから従う。
+\end{proof}
+
+\subsection{検証資産と未解決の非線形問題}
+
+\path{scripts/verify_linear_section_restriction.py}は、Bott重み、
+全252基底の接性条件・制限の核、Euler部分の独立性と補空間性、
+上の二つの核補正例を有理数上で再生成する。
+証明書\path{certificates/linear_section_restriction.json}には、
+$15/35$本の全核基底を固定した$B_i$座標で収める。
+またJacobi標的のBott計算と、超平面の零ファイバーにおける
+全Jacobi二次式・対称行列小行列式の線形包の両包含を検証する。
+線形階数の上界を有限体の計算から推論する手順は使わない。
+
+四・五様体の全Poisson延長の可否は未決である。
+本節により線形な余核は消え、固定した$\beta$ごとの問題は
+$15$または$35$個の核変数の二次Jacobi方程式へ限定される。
+これらの方程式の全可解性や、切断上のPoisson成分の尽性はまだ主張しない。
