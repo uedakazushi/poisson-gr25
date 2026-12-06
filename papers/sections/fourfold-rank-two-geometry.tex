@@ -1,0 +1,256 @@
+% !TeX root = ../poisson-gr25.tex
+\section{四様体の定数因子を持つ全構造と一般同型}
+\label{sec:fourfold-rank-two-geometry}
+
+$\mathfrak u=\langle\partial_a,\partial_b,\partial_c,\partial_d\rangle$
+を開加法軌道の並進 Lie 環とする。
+$0\ne v\in\mathfrak u$ が $v\wedge\beta=0$ を満たすとき、
+$v$ を $\beta$ の定数因子と呼ぶ。
+本節ではこの性質を持つ Poisson 構造の被約台を全て決定し、
+$\mathcal C_{11}$ の一般 $G$ 同型を四つの有理不変量で判定する。
+定数因子を持たない階数二構造も存在するため、全階数二分類とは区別する。
+
+\subsection{定数因子の三型と被約台}
+
+\begin{proposition}\label{prop:fourfold-constant-factor-fibers}
+定数因子 $v$ を持つ大域 Poisson 構造は、必ず $[v,\beta]=0$ を満たす。
+この主張は複素幾何点についてのものであり、非被約な族については主張しない。
+
+$\mathfrak u\simeq\operatorname{Sym}^3\C^2$ における $[v]$ の三型ごとに、
+全 Poisson 被約 fiber は次の線形空間である。
+\[
+\begin{array}{c|c|c|c}
+v&\dim\{v\wedge\beta=0\}&\text{全 Poisson 被約 fiber}&\dim\\\hline
+\partial_a&15&L=\langle\Theta_{46},\ldots,\Theta_{55}\rangle&10\\
+\partial_b&11&L_{\mathrm d}=\langle\Theta_{43},\Theta_{44},\Theta_{45},U,\Theta_{55}\rangle&5\\
+\partial_a+\partial_d&8&L_{\mathrm s}&4
+\end{array}
+\]
+ここで
+\[
+ U=\Theta_{48}+2\Theta_{35}+\tfrac12\Theta_{19},\qquad
+ L_{\mathrm s}=\langle\Theta_{52}-\Theta_{41},\Theta_{53}-\Theta_{42},
+                         \Theta_{54},\Theta_{55}+\Theta_{45}\rangle.
+\]
+$L_{\mathrm s}$ は全て Gaussian 成分に含まれる。
+\end{proposition}
+
+\begin{proof}
+二進三次式の根の重複度は、純立方、二重根と単根、三単根の三型で尽くされる。
+表示の三代表に対し、全五十六方向の線形写像
+$\beta\mapsto v\wedge\beta$ を解くと、それぞれ十五、十一、八次元を得る。
+さらに $[v,\beta]=0$ を加えた kernel が、表示の $L,L_{\mathrm d},L_{\mathrm s}$ である。
+これらの全点は $v\wedge V$、$[v,V]=0$ の形なので Poisson である。
+
+逆の包含を示すため、最初の kernel の全基底を用いて Jacobi 全係数を計算する。
+独立二次式の数は順に $46,35,19$ である。
+証明書の基底座標を零から番号付けすると、根基を得る消去順序は
+\[
+ (0,1,2,3,4),\qquad (0,1,3,7,2,9),\qquad (0,1,2,3)
+\]
+である。各段階で、次の座標の平方が元の全二次式と既に零とした座標で
+生成されるイデアルに属することを有理数線形代数で確認する。
+最後に残る自由座標の線形空間は、上の並進不変 kernel と一致する。
+従って各 fiber の根基そのものが表示の線形空間の素イデアルである。
+固定部分だけを調べた計算ではない。
+
+最後に Euler 三ベクトル表示で
+\[
+ L_{\mathrm s}=\bigwedge\nolimits^3
+        \langle e_4,e_2+e_5,e_6,e_7\rangle.
+\]
+四次元空間の全三ベクトルは分解可能なので、全点が Gaussian である。
+\end{proof}
+
+\begin{theorem}\label{thm:fourfold-constant-factor-locus}
+定数因子を持つ全 Poisson 構造の被約閉集合は、正確に三つの既約成分
+\[
+ \mathcal C_{11}\ \cup\ \mathcal D_7\ \cup\ \mathcal E_7
+\]
+を持つ。ここで
+\[
+ \mathcal D_7=\overline{G\cdot L_{\mathrm d}},\qquad
+ \mathcal E_7=\{v\wedge(cz+t):0\ne v\in\mathfrak u, c\in\C,\ t\in\mathfrak u\}
+\]
+であり、下添字は次元を表す。$\mathcal E_7$ は Gaussian 成分に含まれる。
+$\mathcal D_7$ は、既存の T 固定五平面の第零枝と第四枝の飽和から得る
+二つの八次元全成分の、共通の境界因子である。
+
+従って、一般点が定数因子を持つ全 Poisson 成分は
+$\mathcal C_{11}$ だけである。
+\end{theorem}
+
+\begin{proof}
+条件 $v\wedge\beta=0$ の incidence は
+$\mathbb P(\mathfrak u)\times\mathcal P_4$ 内で閉である。
+第一因子が射影的なので、その像、すなわち定数因子を持つ locus は閉である。
+前命題の三型から、表示の三つの閉包で尽くされる。
+三単根型では $L_{\mathrm s}=v\wedge(\C z+\mathfrak u)$ であり、
+この四次元空間は $[v]\in\mathbb P^3$ 全体の上で階数四のベクトル束をなす。
+その proper 像が $\mathcal E_7$ である。
+一般点から定数因子直線が一意に復元できるので次元は七であり、
+三単根型での Gaussian 包含は閉包全体へ延びる。
+
+二重根型の直線の軌道は二次元で、fiber は五次元である。
+係数 $(1,2,3,4,5)$ の標本では族と $G$ 軌道の微分が七次元を張り、
+共通定数因子は正確に $\C\partial_b$ である。
+また Euler 三ベクトルの support 次元は八であり、Gaussian ではない。
+従って $\mathcal D_7$ は $\mathcal C_{11}$ にも $\mathcal E_7$ にも含まれない。
+一方、$\mathcal E_7$ の一般因子は三単根型なので、因子の discriminant が零となる
+他の二閉集合には含まれない。三つは従って相異なる既約成分である。
+
+境界への包含は次の実際の退化で示せる。
+T 固定五平面の共通 Cartan 方向を $C$、第零・第四枝の追加方向を
+$R_0=\Theta_{23},R_4=\Theta_{38}$ とする。
+$D=[\partial_b,-]$ とおくと
+\[
+ DC=2\Theta_{43}+2U,\quad DR_0=DR_4=-\Theta_{43},\quad
+ D^2C=D^2R_0=D^2R_4=0.
+\]
+従って $\alpha=sC+tR_i$ に対し
+\[
+ \varepsilon\exp(D/\varepsilon)\alpha
+       =\varepsilon\alpha+D\alpha
+\]
+は $\varepsilon=0$ まで延びる Poisson 族であり、その極限は
+$\langle\Theta_{43},U\rangle$ 全体を張る。
+この二次元族への $\partial_a,\partial_c,\partial_d$ の並進を加えると
+$L_{\mathrm d}$ に稠密となる。
+従って $\mathcal D_7$ は両八次元成分に含まれ、その次元から共通境界因子となる。
+前節の $\mathcal C_{11}$ は全成分であり、他の二集合はより大きい既知全成分に含まれる。
+最後の主張が従う。
+\end{proof}
+
+二重根型の一般同型も一変数で表せる。
+\[
+ \partial_b\wedge h=\tfrac13\Theta_{43}+\tfrac43U,
+ \qquad \partial_b\wedge z=-5\Theta_{43}
+\]
+なので、一般元は並進とトーラス作用により
+\[
+ \partial_b\wedge(h+\rho z)
+\]
+へ移る。$\rho\notin\{-3/5,1/5,3/5\}$ では、
+$\mathfrak u/\C\partial_b$ 上の三固有値が非零なので全定数項を並進で消せる。
+共通定数因子を復元すると、残る同型はその直線の安定化群
+$\mathbb G_a^4\rtimes T$ に限られ、Cartan 部分の比率は変化しない。
+従ってこの開部分では二つの代表が $G$ 同型であることと $\rho=\rho'$ は同値である。
+除外した値の全特殊軌道は、ここでは分類していない。
+
+\subsection{\texorpdfstring{$\mathcal C_{11}$}{C11} の四つの一般不変量}
+
+$L$ 上の座標を
+\[
+ (A,B,D,C,E,F,G_0,H,I,J)
+ =(z_{46},z_{47},z_{48},z_{49},z_{50},z_{51},z_{52},z_{53},z_{54},z_{55})
+\]
+とする。群 $G$ と混同しないため、$z_{52}$ は $G_0$ と書く。
+\[
+ \Delta=BC-A^2,\qquad \Xi=BE-AF-CD
+\]
+とおく。
+
+\begin{theorem}\label{thm:fourfold-C11-generic-orbits}
+$B\Delta\Xi\ne0$ の $G$ 飽和は $\mathcal C_{11}$ の稠密開部分である。
+この開部分の全構造は、正確に一つの
+\begin{equation}\label{eq:fourfold-C11-normal-form}
+ \Theta_{47}+\kappa\Theta_{49}+\Theta_{50}
+       +\eta_H\Theta_{53}+\eta_I\Theta_{54}+\eta_J\Theta_{55},
+ \qquad \kappa\ne0
+\end{equation}
+と $G$ 同型である。
+従って二構造の一般同型条件は、四パラメータ
+$(\kappa,\eta_H,\eta_I,\eta_J)$ の一致である。
+これらは元の係数の有理関数として計算できる。
+\end{theorem}
+
+\begin{proof}
+共通定数因子を $\C\partial_a$ に移した後、その安定化群 $P$ だけを考えればよい。
+$\partial_a$ の並進は $L$ に自明に作用する。
+有効な作用は、$\partial_b,\partial_c,\partial_d$ の三並進、
+$e$ のユニポテント作用、二次元トーラスからなる。
+
+$s=A/B$ とし、$\exp(se)$ を作用させる。
+変換後の係数を添字 $1$ で表すと
+\begin{align*}
+ A_1&=0,&B_1&=B,&C_1&=\Delta/B,&D_1&=D,\\
+ E_1&=E-sF-s^2D,&F_1&=F+2sD,&G_1&=G_0,\\
+ H_1&=H-sI,&I_1&=I,&J_1&=J-2sH+s^2I.
+\end{align*}
+次に三並進のパラメータを
+\[
+ r_b=\frac{F_1-G_0}{2B},\qquad
+ r_c=-\frac DB,\qquad
+ r_d=-\frac{F_1+G_0}{2C_1}
+\]
+とすると、$D_2=F_2=G_2=0$ となる。
+残る一次係数と定数係数は
+\begin{align*}
+ E_2&=\Xi/B,\\
+ H_2&=H_1-\frac{DG_0}{B}+r_dE_2,\\
+ I_2&=I-\frac{D^2}{B}-\frac{(F_1+G_0)^2}{4C_1},\\
+ J_2&=J_1-\frac{(F_1-G_0)^2}{4B}
+                   -\frac{2DE_1}{B}+\frac{C_1D^2}{B^2}.
+\end{align*}
+全式は大域 Lie 作用の指数行列で恒等的に検証する。
+
+$h$ のトーラス・パラメータを $t$、chart の一様拡大を $x\mapsto r x$ とする。
+両トーラスによる係数のウェイトは次の通りである。
+\[
+ \begin{array}{c|rrrrrr}
+   &B&C_1&E_2&H_2&I_2&J_2\\\hline
+ t&-2&-6&-5&-2&0&-4\\
+ r&0&0&-1&-2&-2&-2
+ \end{array}
+\]
+従って $t^2=B$、$r=t^{-5}E_2$ とすれば $B=E_2=1$ に正規化でき、
+\begin{equation}\label{eq:fourfold-C11-invariants}
+ \kappa=\frac{\Delta}{B^4},\qquad
+ \eta_H=\frac{B^4H_2}{E_2^2},\qquad
+ \eta_I=\frac{B^5I_2}{E_2^2},\qquad
+ \eta_J=\frac{B^3J_2}{E_2^2}
+\end{equation}
+を得る。これらは平方根を含まない有理関数である。
+正規化するトーラスの作用自体も、有効な chart 座標では
+\[
+ (a,b,c,d)\longmapsto
+ \left(\frac{E_2}{B}a,\frac{E_2}{B^2}b,
+       \frac{E_2}{B^3}c,\frac{E_2}{B^4}d\right)
+\]
+と有理的に書ける。
+
+一意性も同じ操作から従う。
+正規形の間の同型は共通定数因子直線を保つ。
+二次係数から $e$ のパラメータは零であり、三一次係数から三並進も零となる。
+残るトーラスは $t^2=1$、$r=t^{-5}$ を満たす。
+$t=r=-1$ は chart の作用では恒等変換であるから、有効トーラスに残余はない。
+従って四定数はそのまま一致しなければならない。
+
+正規形の二次係数を $(b,c,d)=(1,0,0),(0,0,1)$ で評価すると、
+独立な $\partial_a\wedge\partial_b$ と $\partial_a\wedge\partial_d$ を得る。
+従って $\kappa\ne0$ で共通定数因子は一意である。
+また Gaussian の Pl\"ucker 関係
+$z_{46}z_{51}-z_{47}z_{50}+z_{48}z_{49}$ は $-1$ なので、正規形は Gaussian 外である。
+\end{proof}
+
+追加のスカラー作用 $\beta\mapsto\lambda\beta$ を許す場合、四不変量は
+\[
+ (\kappa,\eta_H,\eta_I,\eta_J)
+ \longmapsto
+ (\lambda^{-2}\kappa,\lambda^3\eta_H,\lambda^4\eta_I,\lambda^2\eta_J)
+\]
+と変換する。この式は $G$ 同型と $G\times\mathbb G_m$ 同型を区別するためにも使える。
+
+\subsection{定数因子法の範囲}
+
+Gaussian でない全階数二構造が定数因子を持つ、という主張は成立しない。
+例えば $h\wedge z$ は可換ベクトル場の外積なので Poisson かつ階数二であるが、
+その共通定数因子空間は零、Euler 三ベクトルの support 次元は八である。
+これは既存 T 固定成分の Cartan 境界にある。
+従って前定理は定数因子 locus の全分類であり、全階数二スキームの尽性ではない。
+未知の全成分の一般点については、定数因子を持たない場合が残る。
+
+再現コードは \path{scripts/verify_fourfold_rank_two_geometry.py}、
+証明書は \path{certificates/fourfold_rank_two_geometry.json} である。
+全 fiber の根基、境界退化、正規化式、および四不変量の全六 Lie 方向に対する
+二十四個の恒等式を有理数上で検証する。

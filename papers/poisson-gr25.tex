@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.16
+% 2026-12-06 / v0.17
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四・五・六次元の成分と分類への還元}
 \author{}
-\date{2026年12月6日\quad v0.16}
+\date{2026年12月6日\quad v0.17}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -64,6 +64,10 @@ Gaussian偏差座標で通常次数を8以下に下げる。
 相異なる八つの8次元成分と一つの9次元成分を一般階数4で構成し、
 さらに一般階数2の11次元成分を構成して、その一般重複度を5と決定する。
 従って認証した全成分は少なくとも11個である。
+さらにGaussianでない全階数2構造の係数次数を二以下へ限定し、
+純二次部分の被約四成分と、原点に支持を持つ長さ99の平方零nilradicalを決定する。
+定数因子を持つ全構造の被約台は11・7・7次元の三成分で尽くされ、
+11次元成分の一般同型を四つの有理不変量で分類する。
 全トーラス固定スキームは共通$\A^1$で交わる5個の$\A^2$の被約和であり、
 Weyl群の四軌道が四つの8次元成分を与える。
 他の五つの階数4成分は自己同型群とスカラー倍による開軌道を持ち、
@@ -75,7 +79,10 @@ Weyl群の二軌道と全方向の接空間計算により二つの全成分を�
 さらに加法群固定スキーム全体を決定し、Lagrangian二平面上の三次式による正規被約台と、
 純三乗Veronese錐のcanonical moduleに一致する平方零nilradicalを記述する。
 全成分が定数双ベクトルへ退化することを示し、
-階数4の指定定数点の全28法変数・正重み次数7以下の有限局所模型を与える。
+階数4の指定定数点の全28法変数の有限局所模型を与え、
+Bianchi恒等式により生成式を正重み次数5以下の高々127本へ縮約する。
+定数空間の半単純水平成分の全同型条件と、その一般三パラメータ族の
+全接次元38から39への跳躍直線も決定する。
 
 六様体では27次元2個、26次元10個、25次元8個、24次元12個、23次元1個の
 計33個の相異なる全既約成分を明示し、純二表現内の被約Poissonスキームを完全に決定する。
@@ -85,6 +92,7 @@ Weyl群の二軌道と全方向の接空間計算により二つの全成分を�
 二つの境界点の全完成環を$\C[[v_1,\ldots,v_{25},u,d,z]]/(uz,zd^2)$と同定する。
 未解決の混合成分の尽性には、全成分の実際の固定族への縮約と、
 全相対形式問題を有限次数の多項式idealへ移す還元を与える。
+補助点の全五次初期idealも決定するが、局所次元26と27の区別は残る。
 
 滑らかな余次元4以下の線形切断については、全双ベクトルの線形延長、Euler分裂、
 曲面の全Poisson sectionと三様体$V_5$の全幾何点のPoisson延長を証明する。
@@ -157,6 +165,25 @@ Gaussianグラフからの偏差座標では全式の通常次数は8以下と�
 さらに階数2以下の全問題を23変数へ有限化し、
 一般階数4の全成分を原点Pfaffianの非零開部分で捕捉する
 （命題\ref{prop:fourfold-residual-models}）。
+ここから全階数二構造を次数で分けると、最高次数が三または四の部分は
+Gaussianとスキームとして一致し、滑らかな十六次元となる。
+従って非Gaussian構造は次数二以下に限られる
+（定理\ref{thm:fourfold-rank-two-degree-bound}）。
+純二次部分の被約台は、二つのGaussian型と二つのLie型の計四成分であり、
+非被約部分は原点に支持を持つ長さ99の平方零拡大である。
+（定理\ref{thm:fourfold-quadratic-rank-two-components}、\ref{thm:fourfold-quadratic-rank-two-nilradical}）。
+この四型のうちGaussianの線形三次元型は、非Gaussian構造の最高二次項から除外できる。
+また定数因子を持つ全構造の被約台は$\mathcal C_{11}$、$\mathcal D_7$、$\mathcal E_7$で尽くされ、
+後二者は既知の階数四成分の境界とGaussian成分へそれぞれ含まれる。
+$\mathcal C_{11}$の一般同型には四つの有理不変量による一意な正規形を与える
+（定理\ref{thm:fourfold-constant-factor-locus}、\ref{thm:fourfold-C11-generic-orbits}）。
+次数二以下で定数因子を持たない残余と、階数四の尽性が次の問題である。
+次数二以下の構造はHankel座標のコンパクト化により $\mathbb P^4$ へ正則延長する
+（補題\ref{lem:fourfold-quadratic-projectivization}）。
+従って \cite[Theorem~A, Theorem~2.6]{CM26Degree2} の
+$\operatorname{Fol}(2,2,4)$ の八成分分類と比較できる。
+本稿の四十三次元線形部分との交わり、因子的零点、$Y_4$ の同型条件は別に必要である。
+
 
 五様体では全126方向におけるJacobi二次式の線形包は450次元であり、
 射影Borel固定点は二点、全接次元は79、68である。
@@ -179,6 +206,13 @@ Gaussian錐$\operatorname{Cone}\Gr(4,9)$も全21次元成分である
 また全接35の加法群固定標本の全局所次元は24以下である
 （第\ref{sec:fivefold-full-local}節）。
 一つの定数点だけですべての成分を捕捉できるという主張ではない。
+水平成分が半単純な定数構造の全同型条件は五変数へのトーラスと対合作用で記述でき、
+その稠密開部分は三変数$(\alpha,\beta,\gamma)$と
+$(\alpha,\beta,\gamma)\sim(\beta,\alpha,\gamma)$で分類される。
+全接次元は$\alpha=\beta=1$の直線上で39、それ以外で38である。
+明示基点の全局所模型はBianchi恒等式で高々127式へ縮約できるが、
+その全展開と既約分解、特殊な定数層の全局所問題は残る
+（第\ref{sec:fivefold-constant-strata}節）。
 
 全成分の捕捉には標準的なBorel固定点定理を用いる。
 その具体的な二固定点・Jacobi式・成分認証には本稿で証明と計算を与えるが、
@@ -1049,9 +1083,13 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fourfold-quartic-components}
 \input{sections/fourfold-rank-two-local}
 \input{sections/fourfold-residual}
+\input{sections/fourfold-rank-two-degree}
+\input{sections/fourfold-quadratic-rank-two}
+\input{sections/fourfold-rank-two-geometry}
 \input{sections/intrinsic-fivefold}
 \input{sections/fivefold-radical-fixed}
 \input{sections/fivefold-full-local}
+\input{sections/fivefold-constant-strata}
 \input{sections/linear-section-codim2-zero}
 \input{sections/linear-section-nonzero-fiber}
 \input{sections/linear-section-v5}
@@ -1408,6 +1446,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-local-completion}
 \input{sections/sixfold-boundary-completion}
 \input{sections/sixfold-intrinsic-step}
+\input{sections/sixfold-q30-completion}
 \input{sections/mixed-isolated-borel}
 \input{sections/mixed-finite-stabilizer}
 \input{sections/mixed-high-weights}

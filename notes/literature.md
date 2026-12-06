@@ -1,12 +1,31 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-06 / v0.14。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-06 / v0.17。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 線形切断に関する一次資料
 
 [線形切断の文献比較](linear_section_literature.md) に、MayanskiyのV5分類・Gaussian同型・21/23次元、Loray–Pereira–TouzetのRat/Aff分類、Ito–Kanemitsu–Takamatsu–TanakaのnetとV5埋込み、Dubouloz–Kishimoto–Monteroの四・五様体のambient共役について、一次本文の定理・節・書誌を記す。V5の全幾何点延長・二次冪零元の正確7次元・長さ4交叉・同変section不存在は、既知分類と本稿の計算からの帰結であり先行性未確認。四・五様体の零fiberとCartan族等の全非零fiberの具体的分類も、本稿で得た結果として文献の主張と区別する。四・五様体の全Poisson分類はこれらの文献からは得られない。
 
 四・五様体の内在的全Jacobi・二Borel点・Gaussian全成分・四様体の四つの8次元成分・五様体の二つの16次元成分は、本稿の `intrinsic-classification.tex`、`intrinsic-fourfold.tex`、`intrinsic-fivefold.tex` に証明を置く。DKM24のvector group compactificationや埋込みの一意性から、Poisson分類そのものが従うとは扱わない。具体結果の先行性は未確認。2026-12-06にはDKM24刊行版Theorem 1.1、§3、Proposition 3.11、§4を改めて確認し、標準射影に沿う極の例も直接計算した。
+
+## 次数二還元と射影空間の葉層
+
+Maurício Corrêa and Alan Muniz, *Holomorphic foliations of degree two and arbitrary dimension*, arXiv:2207.12880v6, 2026-12-03。一次本文：[version 6 PDF](https://arxiv.org/pdf/2207.12880v6)、[書誌・版情報](https://arxiv.org/abs/2207.12880v6)。2026-12-06にTheorem A（p.1）、§2の定義とTheorem 2.6（p.6）、§6の主定理の証明構成（p.18）を確認した。安定接層を処理するLemmas 4.1–4.2を含めた全証明の独立監査は未実施である。
+
+Theorem AはP^n上の**次元2・次数2の葉層空間** Fol(2,2,n) の既約成分を尽くす。葉層は飽和接層を持ち、定義するtwisted formの零点は余次元2以上という条件を含む。代数的可積分性の否定やnormal crossingを仮定する主定理ではない。n=4では、Theorem 2.6のpartition除外条件と合わせて次の八成分となる。
+
+| 型 | P4上の成分 |
+| --- | --- |
+| 対数型・有理型 | Log(1,2,2;2,4)、Log(1,1,3;2,4) |
+| 対数型 | Log(1,1,1,2;2,4)、Log(1,1,1,1,1;2,4) |
+| 線形引戻し型 | LPB(2,2,4) |
+| Affine-Lie型 | ALie(5,2;4)、ALie(4,1,2;4)、ALie(3,2,2;4) |
+
+最初の二つの対数型は有理葉層の成分でもある（§2, Example 2.2とRemark 2.1）。Affine-Lie型のpartitionはそれぞれ(5)、(4,1)、(3,2)であり、(3,1,1)、(2,2,1)、(2,1,1,1)、(1,1,1,1,1)はTheorem 2.6の除外に該当する。null-correlation成分はn≥7にのみ現れ、P4には加わらない。ここでの八成分という結論は、同論文の主定理をn=4へ適用したものであり、本研究による新規な分類結果ではない。
+
+本研究での具体的接続は `lem:fourfold-quadratic-projectivization`。Hankel A4上の係数次数≤2の双ベクトルは、係数の二次斉次化とEuler列でP4へ正則延長する。非零rank2の延長をπ、飽和像葉層をFとし、πをdet(TF)の切断と見た零因子をDとすると、det(TF)=O(D)、deg F=2−deg D∈{0,1,2}である。これは本文の直接証明である。このP4はHankel座標[1:a:b:c:d]のコンパクト化であり、極の反例を与えた標準平面射影とは区別する。既存の極の反例は有効である。
+
+次の具体的な課題は、非Gaussian rank2の次数上界で残った43次元線形空間と、上記八葉層成分の条件との交わりを調べることである。ただし八成分が直接扱うのはD=0の次数2葉層の場合であり、D≠0では次数0・1の葉層と零因子Dを別に扱う必要がある（同論文§2.2とTheorem 2.4は次数0・1の既知分類を整理する）。さらに、葉層空間の既約成分の全リストは、P4上の因子的零点も許した全rank≤2 Poissonスキームの厚みや、Y4上の全スキームの分解を決定するものではない。線形条件との交わりも可約になり得るため、Y4の成分数を八と数えない。本研究の全方向の次数上界・純二次四素分解・G3最高項の排除は、この外部分類に依存しない直接計算と幾何的証明として保持する。
 
 ## 1. 全分類の位置づけ
 

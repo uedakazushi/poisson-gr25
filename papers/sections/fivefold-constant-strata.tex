@@ -1,0 +1,209 @@
+% !TeX root = ../poisson-gr25.tex
+\section{五様体の定数軌道、接空間層、Bianchi 縮約}
+\label{sec:fivefold-constant-strata}
+
+前節の定数捕捉を、定数空間の軌道分類と全接空間の層別へ進める。
+さらに Jacobi 恒等式が与える関係を使い、明示定数点の全局所模型の
+係数方程式数を $362$ から高々 $127$ へ減らす。
+全定数空間の特殊軌道と全局所イデアルの既約分解は残る。
+
+\subsection{水平成分が半単純な定数双ベクトルの全同型条件}
+
+$p_{34}\ne0$ の座標を前節と同じ $(a,b,c,d,e)$ とし、
+$e_a=\partial_a,\ldots,e_e=\partial_e$ と略記する。
+並進群 $U\simeq\mathbb G_a^5$ の Lie 代数は
+\[
+ V=\operatorname{Sym}^2\C^2\oplus\C^2
+       =\langle e_a,e_b,e_c\rangle\oplus\langle e_d,e_e\rangle
+\]
+である。定数双ベクトルの第一成分
+$A\in\wedge^2\operatorname{Sym}^2\C^2$ を水平成分と呼ぶ。
+$\wedge^2\operatorname{Sym}^2\C^2\simeq
+\operatorname{Sym}^2\C^2\otimes\det\C^2$ に対応する二次形式の判別式が非零のとき、
+$A$ を半単純と呼ぶ。
+
+\begin{theorem}\label{thm:fivefold-constant-semisimple-orbits}
+水平成分が半単純な各定数双ベクトルは、$G_{Y_5}$ により
+\begin{equation}\label{eq:fivefold-five-constant-normal}
+ q(x,y,z,w,h)=e_a\wedge e_c+x e_a\wedge e_d
+      +y e_b\wedge e_d+z e_b\wedge e_e+w e_c\wedge e_e+h e_d\wedge e_e
+\end{equation}
+へ移る。この表示の二点が $G_{Y_5}$ 共役であるための必要十分条件は、
+次のトーラス作用と対合が生成する同じ軌道に属することである。
+\begin{align*}
+ (t,\lambda)\cdot(x,y,z,w,h)
+   &=(\lambda t^3x,\lambda ty,\lambda t^{-1}z,\lambda t^{-3}w,\lambda^2h),\\
+ (x,y,z,w,h)&\longmapsto(w,z,y,x,h).
+\end{align*}
+この族の階数は、$(y,z,h-xw)\ne(0,0,0)$ なら $4$、それ以外は $2$ である。
+
+特に $yz\ne0$ の開部分では
+\begin{equation}\label{eq:fivefold-three-constant-normal}
+ Q_{\alpha,\beta,\gamma}
+   =e_a\wedge e_c+\alpha e_a\wedge e_d+e_b\wedge e_d
+            +e_b\wedge e_e+\beta e_c\wedge e_e+\gamma e_d\wedge e_e
+\end{equation}
+という三パラメータ正規形があり、全 $G_{Y_5}$ 共役条件は正確に
+\[
+ (\alpha,\beta,\gamma)\sim(\beta,\alpha,\gamma)
+\]
+である。全パラメータで Poisson 階数は $4$、軌道次元は $10$、
+安定化群の単位成分は $U$ である。
+\end{theorem}
+
+\begin{proof}
+自己同型群の行列表示は \cite[Corollary~3.10]{DKM24} による。
+$U$ の共通核かつ総像は $K=\langle e_0,e_1,e_2\rangle\subset\C^5$ であるから、
+$N_{G_{Y_5}}(U)$ は $K$ を保つ群に含まれる。
+逆の包含も行列から直接分かり、$U$ を法とした線形作用は
+\[
+ S\longmapsto A S A^{\mathsf T},\qquad
+ r\longmapsto\lambda r A^{\mathsf T}+v S A^{\mathsf T},
+ \quad S=\begin{pmatrix}a&b\\b&c\end{pmatrix},\quad r=(d,e)
+\]
+である。ここで $A\in GL_2,\lambda\ne0,v\in\C^2$ であり、有限核は作用の記述に影響しない。
+半単純水平成分は $GL_2$ 作用で $e_a\wedge e_c$ にできる。
+混合部分を
+$B=\left(\begin{smallmatrix}x&s\\y&z\\t&w\end{smallmatrix}\right)$ と書く。
+$v=(t,-s)$ の作用は $s,t$ を零にし、最後の係数を
+$h\mapsto h+st-sz-ty$ とする。従って \eqref{eq:fivefold-five-constant-normal} を得る。
+水平成分を保つ残余作用は、表示の二次元トーラスと対合で尽くされる。
+対合は、$V$ 上の行列
+\[
+ \begin{pmatrix}
+ 0&0&i&0&0\\0&i&0&0&0\\i&0&0&0&0\\
+ 0&0&0&0&-i\\0&0&0&-i&0
+ \end{pmatrix}
+\]
+で実現できる。
+
+この残余作用が全 $G_{Y_5}$ 共役を捉えることを確認する。
+全 Lie 代数は、並進五方向、次数零の七方向、次数一の軌道を生む三方向に分かれる。
+最後の三方向の水平成分への作用は $e_a\wedge e_c$ において単射である。
+例えば対称行列 $\left(\begin{smallmatrix}r&s\\s&t\end{smallmatrix}\right)$ に対する
+水平成分の係数は、符号を除いて
+\[
+ (sa+tb)\,e_a\wedge e_b+
+ (2ra+4sb+2tc)\,e_a\wedge e_c+
+ (rb+sc)\,e_b\wedge e_c
+\]
+となる。混合成分と垂直成分の作用はこの水平式に寄与しない。
+次数零の安定化群の単位成分は、上の正規形では二次元トーラスの部分群である。
+よって全安定化群の単位成分のユニポテント根基は常に $U$ である。
+二つの正規形を共役する元はこの根基を正規化し、上で求めた $N(U)$ に属する。
+これで全群による必要性も従う。
+
+階数条件は五つの $4\times4$ Pfaffian から得る。
+$yz\ne0$ ならトーラスで $y=z=1$ とでき、残る値は
+\[
+ \alpha=\frac{xz}{y^2},\qquad \beta=\frac{yw}{z^2},\qquad
+ \gamma=\frac{h}{yz}.
+\]
+トーラスの残る有限核はこれらに自明に作用し、対合は $\alpha,\beta$ を交換する。
+$y=z=1$ では次数零の安定化 Lie 代数も零なので、全安定化単位成分は $U$ である。
+\end{proof}
+
+この定理は水平成分が半単純な定数点どうしの全同型条件である。
+水平成分が非零冪零または零の場合は未分類であり、
+定数捕捉命題をこの三パラメータ族だけへ置き換えることはできない。
+
+\subsection{三パラメータ族の全接空間層}
+
+\begin{theorem}\label{thm:fivefold-constant-tangent-strata}
+\eqref{eq:fivefold-three-constant-normal} の全パラメータについて、
+全 $126$ 方向の Poisson 接空間は
+\[
+ \dim T_{Q_{\alpha,\beta,\gamma}}\mathcal P_5
+ =\begin{cases}
+ 39,&\alpha=\beta=1,\\
+ 38,&(\alpha,\beta)\ne(1,1)
+ \end{cases}
+\]
+である。次数別の接次元は、順に $(10,25,4,0,0)$ と $(10,25,3,0,0)$ である。
+従って軌道を除いた全法接次元は、この直線上で $29$、その外で $28$ である。
+\end{theorem}
+
+\begin{proof}
+環 $R=\Q[\alpha,\beta,\gamma]$ 上で全 Jacobi 微分を構成する。
+次数 $1,3,4$ の行列は、$R$ 上の単位行列操作によって、
+階数 $10,31,5$ の単位ブロックと零行列へそれぞれ変形できる。
+次数 $2$ の $50\times45$ 行列は、同じ操作で
+\[
+ I_{40}\oplus M
+\]
+へ変形される。零行を除いた $M$ は $7\times5$ 行列である。
+その三次小行列式は恒等的に零、二次小行列式の生成イデアルと
+全成分の生成イデアルは、それぞれ厳密に
+\[
+ I_2(M)=(\alpha-1,\beta-1),\qquad I_1(M)=(1)
+\]
+である。これらは有理数体上の Gröbner 基底で確認する。
+従って次数 $2$ の微分の階数は表示の直線上で $41$、その外で $42$ である。
+全 $W_j$ の次元から引けば結論を得る。
+この計算ではパラメータを含む元を逆にしていないため、特殊値も失われない。
+\end{proof}
+
+\subsection{全局所模型の127式への縮約}
+
+ここでは $q=Q_{0,0,0}$ を固定する。
+次数零の横断三変数を、上の $\alpha,\beta,\gamma$ そのものに選べる。
+全接空間と群軌道を分離し、像 $88$ 方向を消去する前節の方法は、この点にも適用できる。
+法変数の重みは $0^3\oplus1^{22}\oplus2^3$ である。
+
+\begin{proposition}\label{prop:fivefold-bianchi-reduction}
+$q$ の全形式局所環は平滑な軌道十因子と、全 $28$ 法変数による有限模型の積である。
+その有限模型のイデアルは、正の重み $2,3,4,5$ の順に
+高々 $3,49,64,11$ 本、合計高々 $127$ 本で生成できる。
+係数は次数零の三変数の有理関数であり、分母は原点で可逆である。
+次数零変数も含めて全形式局所環を保持する。
+
+次数零変数を零にした重み $2$ の最初の障害空間は、
+元の八係数から独立な三つの二次式へ減る。
+その三式と全基底は証明書に保存する。
+\end{proposition}
+
+\begin{proof}
+$D=[q,-]$ とし、前節の $\mathcal T_s$ 上の次の微分を $d=[q,-]$ と書く。
+$D$ の像が $d$ の核に入ることを、全 $126$ 基底上で検証する。
+三つの多重度は次の通りである。
+\[
+\begin{array}{c|rrrrrrr}
+ s&1&2&3&4&5&6&7\\\hline
+ \dim\mathcal T_s&10&50&104&139&105&39&3\\
+ \dim D(W_s)&10&42&31&5&0&0&0\\
+ \operatorname{rank}(d|_{\mathcal T_s})&0&5&24&70&94&39&3\\
+ \dim\ker d/\operatorname{im}D&0&3&49&64&11&0&0
+\end{array}
+\]
+最終行の全和は $127$ である。以下、この線形計算が全高次の生成系を減らす理由を示す。
+
+前節の有限消去後の残余を $F_s\in Z_s=\ker\rho_s$ とする。
+$Z_s=H_s^{\mathrm{obs}}\oplus K_s$ を、
+$H_s^{\mathrm{obs}}=Z_s\cap\ker d$ となるように選ぶ。
+表の最終行が $\dim H_s^{\mathrm{obs}}$ である。
+$d|_{K_s}$ の左逆射影を選ぶと、$q(z)=Q_{\alpha,\beta,\gamma}$ に対する
+$d_{q(z)}|_{K_s}$ の対応する正方ブロックは原点で単位行列となる。
+従って原点を含む開部分で可逆である。
+
+実際の双ベクトル $\pi=q(z)+\sum_{i=1}^4b_i$ に対する Schouten の Jacobi 恒等式は
+\[
+ [q(z),F_s]=-\sum_{i=1}^4[b_i,F_{s-i}]
+\]
+を与える。ただし非正の添字の残余は零とする。
+右辺は低い重みの残余の係数が生成するイデアルに属する。
+$F_s$ の $K_s$ 成分は、可逆ブロックを使うことで、$H_s^{\mathrm{obs}}$ 成分と低い重みの残余の
+係数から表せる。重み順の帰納法により、全イデアルは $H_s^{\mathrm{obs}}$ 成分だけで生成される。
+$H_6^{\mathrm{obs}}=H_7^{\mathrm{obs}}=0$ であるから重み $5$ で終了する。
+これは Jacobi 恒等式による全次数のイデアル等式であり、二次近似だけの推論ではない。
+最後に、重み一の全二十二法方向の全二次括弧を像で割ると、
+独立な三式を得ることを直接計算する。
+\end{proof}
+
+$127$ はこの構成による生成本数の上限であり、最小生成本数とは主張しない。
+高次生成式は有限再帰による表示のままで、全単項式展開や既約分解は未実施である。
+また接空間が跳ぶ直線 $\alpha=\beta=1$ へ、この原点の模型を一様に適用しない。
+
+再現資産は \path{scripts/verify_fivefold_constant_strata.py}、
+\path{certificates/fivefold_constant_strata.json} である。
+新しい開座標上の Euler 写像を全 $126$ 基底で直接構成し、
+全パラメータの行列操作、階数跳躍イデアル、全括弧像 $450$ と次の微分を厳密に検証する。

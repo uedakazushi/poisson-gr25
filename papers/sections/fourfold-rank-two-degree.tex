@@ -1,0 +1,219 @@
+% !TeX root = ../poisson-gr25.tex
+\section{四様体の非Gaussian階数二構造の次数上界}
+\label{sec:fourfold-rank-two-degree}
+
+開加法軌道の座標を $(a,b,c,d)$ とし、Euler 表示の切断を
+\[
+ (B_0,\ldots,B_7)=(ac-b^2,ad-bc,a,bd-c^2,b,-d,c,1)
+\]
+とする。$\Theta_0,\ldots,\Theta_{55}$ はこの順序の辞書式三外積の像である。
+双ベクトルの係数の通常次数によって
+\[
+ W=W_0\oplus W_1\oplus W_2\oplus W_3\oplus W_4,
+ \qquad (\dim W_0,\ldots,\dim W_4)=(6,16,21,12,1)
+\]
+と分解する。$\mathcal R_4\subset W$ を、全 Jacobi 方程式と
+$\beta\wedge\beta=0$ による階数二以下のスキームとする。
+Gaussian 錐を $\mathcal G_4=\operatorname{Cone}\Gr(3,8)$ と書く。
+
+\begin{theorem}\label{thm:fourfold-rank-two-degree-bound}
+四様体の Gaussian でない階数二以下の全 Poisson 構造は、
+開加法軌道上の係数の次数が二以下である。
+より強く、スキームとして
+\[
+ \mathcal R_4\setminus(W_0\oplus W_1\oplus W_2)
+ =\mathcal G_4\setminus(W_0\oplus W_1\oplus W_2)
+\]
+であり、この開部分は滑らかな十六次元スキームである。
+\end{theorem}
+
+以下の二つの全方向の計算と、次数を用いた収縮から証明する。
+次数二以下の閉部分の被約性や尽性は、この定理には含めない。
+
+\begin{proposition}\label{prop:fourfold-quartic-rank-two}
+$W_4=\C\Theta_1$ である。$z_1\ne0$ における
+$\mathcal R_4$ は、Gaussian 錐の同じ開部分と一致し、
+$\mathbb G_m\times\A^{15}$ と同型である。
+\end{proposition}
+
+\begin{proof}
+スカラー倍で $z_1=1$ と正規化する。
+全 Jacobi $128$ 次元と全 Pfaffian $85$ 次元の二次式空間の和は、
+$213$ 次元である。正規化後の全五十五方向の線形部分の階数は四十である。
+残る自由 Euler 座標は
+\[
+ 0,2,3,4,5,6,11,12,13,14,21,26,27,28,29
+\]
+の十五個であり、重み $4-\deg\Theta_i$ は $1^{12}\oplus2^3$ である。
+像四十座標の線形係数を単位行列にし、正重み順に消去する。
+各像座標の非線形項は厳密に小さい重みの座標だけを含むので、
+この消去は有限多項式演算であり、形式的な切断ではない。
+
+得られた全五十六座標は、列 $0,1,3$ が単位行列となる $3\times8$ 行列の
+$3\times3$ 小行列式に一致する。
+残る全 Jacobi・Pfaffian 方程式は恒等的に零となる。
+この二点は、有理数係数で全式を構成する検証器により直接確認する。
+従って解スキームそのものが Gaussian の大セルであり、冪零な厚みも残らない。
+スカラー座標を戻せば主張を得る。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-pure-cubic-rank-two}
+$Q=\langle B_0,B_1,B_3\rangle$、$L=\langle B_2,B_4,B_5,B_6\rangle$ とおく。
+$W_3=\wedge^2Q\otimes L$ に制限した $\mathcal R_4$ のイデアルは、
+$3\times4$ 行列の階数一条件の十八個の小行列式そのものに一致する。
+従って非零の純三次構造は全て Gaussian である。
+さらに、その全ての点で、全五十六方向を含む $\mathcal R_4$ は滑らかな十六次元である。
+\end{proposition}
+
+\begin{proof}
+三次 Euler 座標は
+\[
+ 0,2,3,4,6,11,12,13,21,26,27,28
+\]
+である。三つの $\wedge^2Q$ 基底と四つの $L$ 基底による符号付き行列を作ると、
+全 Jacobi・Pfaffian 式の線形包は、その十八個の二次小行列式の線形包と一致する。
+いずれも二次生成なので、これは根基だけでなくイデアルの等式である。
+非零解は $A\otimes\ell$、$0\ne A\in\wedge^2Q$、$0\ne\ell\in L$ と書ける。
+三次元空間の全二ベクトルは分解可能なので、その Euler 三ベクトルも分解可能である。
+
+全方向での滑らかさには、純三次閉部分の計算だけでは足りない。
+$Q\simeq\operatorname{Sym}^2\C^2$、$L\simeq\operatorname{Sym}^3\C^2$ として、
+$\mathbb P(\wedge^2Q)$ の $\SL_2$ 軌道は二つであり、
+$A=B_0\wedge B_1$ と $A=B_0\wedge B_3$ を代表にできる。
+各代表について、$\ell$ を次の四つの局所閉層へ分ける。
+\[
+\begin{array}{c|c|c}
+\text{正規化する係数}&\text{零とする係数}&\text{自由な係数}\\\hline
+ B_2&\text{なし}&B_4,B_5,B_6\\
+ B_5&B_2&B_4,B_6\\
+ B_4&B_2,B_5&B_6\\
+ B_6&B_2,B_4,B_5&\text{なし}
+\end{array}
+\]
+この八層で全ての非零純三次点を覆う。
+
+各層の基点を表す Euler 三添字集合を $S$ とし、
+$|I\cap S|\le1$ となる四十個の $\Theta_I$ を法方向に取る。
+全微分
+\[
+ D_\beta:W\longrightarrow
+ H^0(\wedge^3T_{Y_4})\oplus H^0(\wedge^4T_{Y_4}),
+ \qquad b\longmapsto([\beta,b],\beta\wedge b)
+\]
+を、これら四十方向で計算する。
+基点では単射である。基点の像上の左逆を線形射影 $\rho$ に延長すると、
+層の自由パラメータ $t_j$ に対して
+\[
+ \rho D_\beta=I_{40}+\sum_j t_jN_j
+\]
+となる。証明書には八層それぞれの全 $N_j$ と添字順序を保存する。
+その順序では全 $N_j$ が同時に厳密三角行列なので、行列式は恒等的に一である。
+従って全層で $D_\beta$ の階数は四十以上である。
+一方、滑らかな十六次元 Gaussian 錐の接空間が核に入るので、階数は正確に四十となる。
+局所次元は十六以上、埋込み次元は十六であるから、
+$\mathcal R_4$ 自体がそこで正則であり、Gaussian 成分だけが通る。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fourfold-rank-two-degree-bound}の証明]
+自己同型群の単位成分とスカラー倍の積は連結なので、
+$\mathcal R_4$ の各既約成分を個別に保つ。
+Gaussian 以外の成分 $C$ は、命題\ref{prop:fourfold-quartic-rank-two}により
+$z_1=0$ に含まれる。
+もし $C$ に最高次数三の点 $\beta=\beta_0+\beta_1+\beta_2+\beta_3$ があれば、
+一様な座標拡大とスカラー倍を組み合わせると、
+\[
+ \beta(t)=t^3\beta_0+t^2\beta_1+t\beta_2+\beta_3\quad(t\ne0)
+\]
+は同じ成分内にある。全方程式が閉条件なので、
+極限 $\beta_3\ne0$ も $C$ に属する。
+しかし命題\ref{prop:fourfold-pure-cubic-rank-two}によれば、
+その点を通る成分は Gaussian だけである。これは矛盾である。
+従って Gaussian でない全点は次数二以下に限られる。
+
+次数三の任意の点に対しても、上の収縮の極限は滑らかである。
+滑らかな部分は開であり、$t\ne0$ の点は互いに群作用で移るので、元の点も滑らかである。
+次数四の開部分のスキーム等式と合わせれば、
+次数二以下の部分を除いた全開部分で、Gaussian の閉埋込みはスキーム同型となる。
+\end{proof}
+
+\begin{corollary}\label{cor:fourfold-quadratic-leading-three-types}
+定理\ref{thm:fourfold-quadratic-rank-two-components}の純二次 Gaussian 部分
+$G_3=\wedge^2Q\wedge1$ の非零点では、全階数二以下スキーム
+$\mathcal R_4$ は滑らかな十六次元である。
+従って非 Gaussian 構造の非零最高二次項は $G_3$ に属さず、
+同定理の残り三型 $G_7,L_3,T_3$ のいずれかに属する。
+\end{corollary}
+
+\begin{proof}
+$\wedge^2Q\simeq\operatorname{Sym}^2\C^2$ なので、
+$G_3\setminus\{0\}$ の $\SL_2$ とスカラー倍による軌道は二つであり、
+$\Theta_5=B_0\wedge B_1\wedge1$ と
+$\Theta_{14}=B_0\wedge B_3\wedge1$ を代表に取れる。
+両代表について全五十六方向の Jacobi・Pfaffian 微分を計算すると、階数は正確に四十である。
+従って接空間は十六次元であり、非零 Gaussian 錐の次元と一致する。
+局所環は正則で、この点を通る成分は Gaussian だけである。
+
+非 Gaussian 点 $\beta=\beta_0+\beta_1+\beta_2$ で $\beta_2\ne0$ とし、
+その点を含む Gaussian 以外の既約成分を $C$ とする。
+次数収縮 $t^2\beta_0+t\beta_1+\beta_2$ の極限も $C$ に属するので、
+上の滑らかさから $\beta_2\notin G_3$ である。
+一方、最高項も純二次の Jacobi・Pfaffian 条件を満たす。
+定理\ref{thm:fourfold-quadratic-rank-two-components}の四型分類を適用すれば結論を得る。
+\end{proof}
+
+\begin{lemma}\label{lem:fourfold-quadratic-projectivization}
+Hankel 開軌道を $[1:a:b:c:d]$ により $\mathbb P^4$ にコンパクト化する。
+次数二以下の多項式双ベクトルは、この $\mathbb P^4$ へ一意に正則延長する。
+Poisson 条件と階数二以下の条件はこの延長で保たれる。
+従って四様体の非 Gaussian 階数二構造は、このコンパクト化では
+$\mathbb P^4$ 上の階数二 Poisson 構造を与える。
+非零の階数二構造から得る飽和葉層を $\mathcal F$ とし、
+$\pi$ を $\det T\mathcal F$ の切断と見たときの零因子を $D$ とする。
+このとき $\delta=\deg D\in\{0,1,2\}$ で、葉層次数は $2-\delta$ である。
+\end{lemma}
+
+\begin{proof}
+$x=(a,b,c,d)$、$\pi=\sum_{1\le i<j\le4}f_{ij}(x)\partial_{x_i}\wedge\partial_{x_j}$ とする。
+$F_{ij}(X)=X_0^2f_{ij}(X_1/X_0,\ldots,X_4/X_0)$ は二次斉次多項式である。
+Euler 列からの全射
+\[
+ \mathcal O_{\mathbb P^4}(2)\otimes\wedge^2\C^5
+       \longrightarrow\wedge^2T_{\mathbb P^4}
+\]
+で $\sum F_{ij}e_i\wedge e_j$ を送れば、$X_0\ne0$ 上で元の $\pi$ に一致する。
+二つの延長の差、Jacobi、および $\pi\wedge\pi$ はいずれもベクトル束の切断なので、
+稠密開集合上の消滅から全体で消える。これで延長の一意性と二条件の保存を得る。
+
+飽和葉層では余次元一で $T\mathcal F$ が接束の部分直和因子なので、
+$\pi$ は $\det T\mathcal F$ の非零正則切断となる。
+従って $\det T\mathcal F\simeq\mathcal O(D)$、$\delta\ge0$ である。
+一方、Euler 列の外積から
+\[
+ 0\longrightarrow T_{\mathbb P^4}(-\delta)
+ \longrightarrow \wedge^2\C^5\otimes\mathcal O(2-\delta)
+ \longrightarrow\wedge^2T_{\mathbb P^4}(-\delta)\longrightarrow0
+\]
+を得る。射影四空間の線束の中間コホモロジー消滅と Euler 列により、
+$H^1(T_{\mathbb P^4}(-\delta))=0$ である。
+従って $\delta\ge3$ なら $H^0(\wedge^2T_{\mathbb P^4}(-\delta))=0$ となり、
+葉層の行列式からの非零写像と矛盾する。
+二次元葉層の次数の定義 $c_1(T\mathcal F)=2-\deg\mathcal F$ から最後の主張が従う。
+\end{proof}
+
+この補題は、命題\ref{prop:intrinsic-fourfold-projection-pole}の標準平面からの射影ではなく、
+Hankel 開軌道の座標をそのまま用いるコンパクト化についての主張である。
+$\mathbb P^4$ 上の階数二 Poisson 構造から得る飽和葉層の次数は高々二である。
+次数二の葉層空間 $\operatorname{Fol}(2,2,4)$ は
+\cite[Theorem~A, Theorem~2.6]{CM26Degree2} により正確に八つの既約成分で尽くされる。
+四つの logarithmic 型、一つの linear pullback 型、
+分割 $(5),(4,1),(3,2)$ に対応する三つの Affine--Lie 型である。
+これは因子的零点を除いた次数二葉層の成分分類であり、
+因子的零点を持つ Poisson 構造の全スキームや、$Y_4$ 上の全成分の分類とは異なる。
+残る具体的課題は、これら既知族と $Y_4$ からの四十三次元線形部分の交わり、
+葉層次数零・一の場合の因子、および $\operatorname{Aut}(Y_4)$ による同型を決めることである。
+本文の次数上界と純二次分類の証明は、この外部分類に依存しない。
+
+再現資産は \path{scripts/verify_fourfold_rank_two_degree.py} と
+\path{certificates/fourfold_rank_two_degree.json} である。
+全計算は有理数上で行い、層上の単位行列式を有限個の標本から推測しない。
+次に必要なのは、残る最高二次三型の一次・定数補正と、次数一以下の全構造の分類である。

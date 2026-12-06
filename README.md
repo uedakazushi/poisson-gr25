@@ -1,6 +1,6 @@
 # poisson-gr25
 
-2026-12-06 / v0.16
+2026-12-06 / v0.17
 
 ## 最優先目標
 
@@ -12,9 +12,13 @@ Euler同型による全bivector空間に、制限後のJacobi条件を直接課�
 
 | 対象 | 全変数 | 今回までに認証した成分と全捕捉 | 再開先 |
 | --- | ---: | --- | --- |
-| 四様体 Y4 | 56 | 相異なる11成分：16、11、9、8次元八つ。11次元成分は非Gaussian rank2・一般重複度5。全成分q_B一点捕捉、全31模型、rank≤2全23模型。全尽性は未決 | [残余分類](notes/fourfold_residual.md)・[四次三成分](notes/fourfold_quartic_components.md)・[全有限模型](notes/fourfold_rank_two_local.md) |
-| 五様体 Y5 | 126 | 全21/16/16成分。全Ga4固定schemeを決定。全成分を定数A10へ捕捉し、明示rank4定数点の全28変数・362式を有限再帰で記述。全接35点の局所上界24 | [全局所模型](notes/fivefold_full_local.md)・[全固定scheme](notes/fivefold_radical_fixed.md) |
-| 六様体 Gr(2,5) | 252 | 相異なる33成分。純二表現の被約尽性、全混合成分の実点捕捉。混合94変数の尽性は未決 | [六様体の全捕捉](notes/mixed_fixed_atlas.md) |
+| 四様体 Y4 | 56 | 認証済み11成分。非Gaussian rank≤2は次数≤2、純二次は四型。定数因子全locus=C11∪D7∪E7、C11の一般同型は有理4変数 | [次数上界](notes/fourfold_rank_two_degree.md)・[純二次四型](notes/fourfold_quadratic_rank_two.md)・[定数因子と同型](notes/fourfold_rank_two_geometry.md) |
+| 五様体 Y5 | 126 | 認証済み21/16/16成分。全定数A10捕捉、半単純水平定数の全同型、一般A3/S2と全接38/39。全28局所模型を高々127式へ縮約 | [定数軌道と局所縮約](notes/fivefold_constant_strata.md)・[全局所模型](notes/fivefold_full_local.md)・[全固定scheme](notes/fivefold_radical_fixed.md) |
+| 六様体 Gr(2,5) | 252 | 認証済み33成分。純被約尽性と混合全捕捉。q30の全五次初期idealを決定、局所次元26/27は未決 | [六様体の全捕捉](notes/mixed_fixed_atlas.md)・[全五次局所計算](notes/sixfold_q30_completion.md) |
+
+四様体では、係数次数3・4の全rank≤2スキームがGaussianと一致し滑らか16次元であることから、非Gaussian全構造を次数≤2へ限定した。純二次部分はGaussian二型とLie二型の四素成分、nilradicalは原点支持・平方零・長さ99である。さらにGaussianの線形G3型は非Gaussian構造の最高次項に現れない。次は残るG7・L3・T3の三型の一次・定数補正を解く。定数因子を持つ全構造はC11∪D7∪E7で尽くされ、D7は既知二つのrank4成分の共通境界因子、E7はGaussian内に入る。C11の一般同型は四つの有理不変量で判定できる。これらの部分分類を新しい全成分として加算しない。
+
+五様体の一般的な定数構造は三パラメータQ(α,β,γ)で表せ、同型条件はαとβの交換だけである。全接空間はα=β=1で39、それ以外で38。Q000の全28法模型ではBianchi恒等式により362係数式を高々127式へ縮約した。生成本数の上限であり、全展開・最小素分解や特殊定数層の解決ではない。
 
 四様体の全T固定スキームは共通A1で交わる5 A2の被約和で、一般安定化群の単位成分TとWeyl作用から四つの全8次元成分へ分かれる。rank4 Borel点では、全接24方向の二次障害から全局所次元≤18を得た。これは全高次枝の分類ではない。四つの8次元成分の一般同型条件はW(A1)作用で決まり、一般商は2次元。五様体の8 A4は固定部分の成分であり、全Poisson空間ではWeyl作用と全接16により二つの16次元成分を与え、一般同型条件はW(C2)作用、一般商は4次元となる。四・五様体の各Gaussian成分は全接次元16/21と族次元の一致で認証する。
 
@@ -94,7 +98,7 @@ P_Jの中央固定二次元pencilでは、一般uにおける**通常の非零�
 
 **型(2,3)にはもう一つの成分がある。** s1でも四法方向を原点正則な有理族へ積分し、26次元成分C_{26,Ga³,1}^{(2,3)}を得た。両者は一般階数・軌道次元・安定化群の埋込み型まで共通するが、同じ成分ではない。第二族が入る正規化群不変の25次元線形空間L2と旗多様体上のproper incidenceを使い、第一基点の非所属で分離した。これにより下界33が得られる。両基点で全接27、局所次元26。第一側にも次数34の第五接方向を全四族上に構成し、全Jacobi恒等式と横断rank27から全完成環C[[u1,…,u26,d]]/(d²)、唯一成分・一般重複度2を決定した。r1を通る全成分もC_stと第一成分の正確二つである（[第一族と成分の分離](notes/mixed_pj_half_one_component.md)、[第一点の全二重構造](notes/sixfold_local_completion.md)）。
 
-**型(3,3)成分の一般模型と第七中央方向。** この成分の一般点は、一定のGa³に固定された24次元空間の14二次式を解く有理A14模型とG作用で与えられる（[固定有理模型](notes/ga3_geometry.md)）。この模型から二変数有理族を構成し、E_(1/7)全体を新成分へ含めた（[実際の退化](notes/ga3_seventh_degeneration.md)）。元の第七中央点では全26法変数の36二次障害の根基が、次元16,16,15,15,13,12,12,11の八素枝となり、全局所次元は26〜34である。補助点q30は全8法変数の四次初期idealと成分帰属から局所次元26〜27となる。四次までの全単項式倍も含めた初期idealと法Hilbert関数(1,8,34,96,214)を決定したが、上界27は変わらない。次は五次以上が必要である。これらは全高次枝の分解・唯一性を与えない（[第七中央の局所問題](notes/mixed_pj_seventh_local.md)、[全四次jetと再開入力](notes/sixfold_intrinsic_step.md)）。
+**型(3,3)成分の一般模型と第七中央方向。** この成分の一般点は、一定のGa³に固定された24次元空間の14二次式を解く有理A14模型とG作用で与えられる（[固定有理模型](notes/ga3_geometry.md)）。この模型から二変数有理族を構成し、E_(1/7)全体を新成分へ含めた（[実際の退化](notes/ga3_seventh_degeneration.md)）。元の第七中央点では全26法変数の36二次障害の根基が、次元16,16,15,15,13,12,12,11の八素枝となり、全局所次元は26〜34である。補助点q30では全8法変数の五次初期idealまで決定した。新しい五次条件は六単項式、法Hilbert関数は(1,8,34,96,214,404)であるが、根基は(x5,x6,x7)のままで局所次元26〜27は改善されない。六次以上または全族の幾何による判定が残る。これらは全高次枝の分解・唯一性を与えない（[第七中央の局所問題](notes/mixed_pj_seventh_local.md)、[全五次局所計算](notes/sixfold_q30_completion.md)）。
 
 **可換冪零二族の軌道分類。** A2/A3の一般G/H軌道は三パラメータ(a,b,c)をW(D3)（置換と偶数個の符号変更）で割って記述できる。最大階数部分では旗を内在的に復元し、第二Cauchy成分が非退化・第一成分行列Aが可逆な部分の全軌道をK=AJAᵀJのJordan型とδ=det Aで分類した。固有値が重なる場合も含む。β非退化部分のPoisson階数条件も全Aで決定した。一般全接65/61、相対法44/40、全相対idealの通常次数上限7を得たが、idealの分解・除外した特殊層は残る（[軌道と相対問題](notes/abelian_generic.md)）。
 
@@ -206,10 +210,19 @@ python3 scripts/verify_intrinsic_reduction.py
 python3 scripts/verify_intrinsic_fourfold.py --singular Singular
 python3 scripts/verify_fourfold_rank_two_local.py
 python3 scripts/verify_fourfold_open_orbits.py
+python3 scripts/verify_fourfold_quartic_components.py
+python3 scripts/verify_fourfold_residual.py
+python3 scripts/verify_fourfold_rank_two_degree.py
+python3 scripts/verify_fourfold_quadratic_rank_two.py --singular Singular
+python3 scripts/verify_fourfold_rank_two_geometry.py
 python3 scripts/verify_intrinsic_fivefold.py
 python3 scripts/verify_fivefold_radical_fixed.py --singular Singular
+python3 scripts/verify_fivefold_full_local.py --singular Singular
+python3 scripts/verify_fivefold_constant_strata.py
 python3 scripts/verify_sixfold_intrinsic_step.py
 python3 scripts/verify_sixfold_local_completion.py
+python3 scripts/verify_sixfold_boundary_completion.py
+python3 scripts/verify_sixfold_q30_completion.py
 python3 scripts/verify_torus.py
 python3 scripts/verify_components.py
 python3 scripts/verify_bd_components.py

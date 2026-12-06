@@ -1,0 +1,152 @@
+% !TeX root = ../poisson-gr25.tex
+\section{四様体の純二次・階数二以下の全スキーム}
+\label{sec:fourfold-quadratic-rank-two}
+
+開 $\mathbb A^4$ の Hankel 座標 $(a,b,c,d)$ に関して係数が二次斉次である
+全双ベクトル空間を $W_2$ とする。これは $21$ 次元である。
+本節では $W_2$ 上の Jacobi 方程式と全 Pfaffian 方程式を合わせた
+スキームを、被約部分と冪零部分を含めて決定する。
+これは全 $56$ 次元空間の閉部分の分類であり、以下の四成分を
+全 Poisson スキームの四成分へ自動的に数え上げない。
+
+\subsection{四つの幾何的成分}
+
+Euler 表示の線形切断の切断空間を、係数次数により
+\[
+ H^0(Y_4,\mathcal O(1))=Q\oplus L\oplus\C\cdot1,
+ \qquad \dim Q=3,\quad\dim L=4
+\]
+と書く。$Q$ は三つの二次式 $ac-b^2,ad-bc,bd-c^2$、
+$L$ は四つの一次式である。Euler 同型を用いると
+\[
+ W_2=(\wedge^2Q\wedge1)\oplus(Q\wedge\wedge^2L).
+\]
+また一次ベクトル場が与える Lie 代数を
+$\mathfrak l=\mathfrak{sl}_2\oplus\C z$ と書き、
+その基底を従来の $e,f,h,z$ とする。
+
+\begin{theorem}\label{thm:fourfold-quadratic-rank-two-components}
+$W_2$ 上の Jacobi・Pfaffian 全イデアルを $J$ とする。
+これは独立な $62$ 二次式で生成され、その根基は相異なる四つの幾何的素イデアルの交わりである。
+対応する複素既約成分は、正確に次の四つである。
+\begin{enumerate}
+ \item $G_3=\wedge^2Q\wedge1\simeq\mathbb A^3$。
+ \item $G_7=\operatorname{Cone}(\mathbb P(Q)\times\operatorname{Gr}(2,L))$。
+  埋込みは $\mathcal O(1)\boxtimes\mathcal O_{\operatorname{Gr}}(1)$ によるもので、次元は $7$、次数は $30$。
+ \item $L_3=\{v\wedge z:v\in\mathfrak{sl}_2\}\simeq\mathbb A^3$。
+ \item $T_3=\operatorname{Cone}(\mathbb P^1\times\mathbb P^1,\mathcal O(2,1))$。
+  これは次の双ベクトルの集合の閉包で、次元は $3$、次数は $4$ である。
+ \[
+  \lambda(-2pq\,e\wedge f+p^2e\wedge h+q^2f\wedge h)
+       +\mu(p^2e-q^2f+pq\,h)\wedge z.
+ \]
+\end{enumerate}
+最初の二成分は Gaussian 錐の純二次部分を尽くす。
+後の二成分は $\wedge^2\mathfrak l$ 内の Poisson・階数二以下の構造を尽くす。
+\end{theorem}
+
+\begin{proof}
+Gaussian 錐の点は三次元切断部分空間の Pl\"ucker 座標である。
+純二次条件はその外積が次数 $4$ の固有ベクトルであることに等しいので、
+対応する三次元部分空間は次数分解で保たれる。
+二次・一次・定数部分の次元を $(r,s,t)$ とすると
+$r+s+t=3,\ 2r+s=4$ であり、可能性は $(2,0,1),(1,2,0)$ の二つである。
+これが $G_3,G_7$ を与える。
+
+$G_7$ の具体的素イデアルも明示できる。
+$Q\otimes\wedge^2L$ の座標を $3\times6$ 行列 $Y$ とすると、
+その $2\times2$ 小行列式と、$Y$ の三行に対する Pl\"ucker 二次式の全六偏極式を取る。
+この商環は
+\[
+ \operatorname{Sym}(Q^*)\mathbin{\#}
+ \bigl(\operatorname{Sym}((\wedge^2L)^*)/(\operatorname{Pf})\bigr)
+\]
+という Segre 積である。後者の Pfaffian は非退化二次形式なので、複素数体上でも整域である。
+従って $G_7$ のイデアルは幾何的に素である。
+表示の生成式が全核を与えることは、階数一行列の標準関係を取った後、
+各次数で $\operatorname{Sym}^2Q^*\otimes\operatorname{Pf}$ の積が
+$\operatorname{Sym}^kQ^*\otimes(\operatorname{Pf})_{k}$ を張ることから分かる。
+
+Lie 部分では、一般の二元三次形式における $e,f,h,z$ は独立である。
+例えば $(a,b,c,d)=(1,0,0,1)$ で独立であるから、
+Lie 代数の外積の恒等式をベクトル場への写像が失わない。
+$\pi=r+v\wedge z$ とすると、Jacobi 条件は
+$[r,r]=0,[r,v]=0$、Pfaffian 条件は $r\wedge v=0$ である。
+括弧による同型 $\wedge^2\mathfrak{sl}_2\simeq\mathfrak{sl}_2$ の下で、
+$r\ne0$ の三角条件は対応する元が非零冪零であることに等しい。
+その中心化 Lie 代数は一次元なので $v$ はこの元に比例し、
+Pfaffian 条件も従う。$r=0$ では $v$ は任意である。
+これで $L_3,T_3$ の表示を得る。
+
+最後の成分の六座標を
+$(u_0,u_1,u_2;v_0,v_1,v_2)
+=(\lambda p^2,\lambda pq,\lambda q^2;\mu p^2,\mu pq,\mu q^2)$ とすると、
+その素イデアルは
+\[
+ I_2\begin{pmatrix}u_0&u_1&v_0&v_1\\u_1&u_2&v_1&v_2\end{pmatrix}
+\]
+である。六つの小行列式の商の Hilbert 級数は
+$(1+3t)/(1-t)^3$ である。
+単項式パラメータ表示の次数 $k$ 部分は $(2k+1)(k+1)$ 次元であるから、
+同じ Hilbert 級数を持ち、このイデアルがパラメータ写像の全核に等しい。
+したがって複素数体上でも素である。$G_3,L_3$ の素性は線形性から従う。
+
+四つの明示イデアルを $P_{G_3},P_{G_7},P_{L_3},P_{T_3}$、その交わりを $R$ とする。
+検証器は全 $21$ 方向から $J$ を再生成し、有理数体上の厳密な剰余計算で
+\[
+ J\subset R,\qquad R^2\subset J
+\]
+を確認する。四つの素は互いに包含されないことも確認する。
+従って $\sqrt J=R$ であり、複素数体への拡大後も表示の四成分で尽くされる。
+この証明は、有理数体上の最小素分解だけから複素素性を推定していない。
+\end{proof}
+
+\subsection{原点だけに支持された長さ九十九の平方零冪零部分}
+
+純二次 Euler 基底を $\Theta_{i_0},\ldots,\Theta_{i_{20}}$ と並べ、
+その係数を $x_0,\ldots,x_{20}$ とする。添字の順序は
+\[
+ (i_0,\ldots,i_{20})=
+ (5,7,8,9,14,15,16,18,22,23,24,29,30,31,33,36,37,38,46,47,49)
+\]
+である。
+\begin{theorem}\label{thm:fourfold-quadratic-rank-two-nilradical}
+$S=\C[x_0,\ldots,x_{20}]$、$\mathfrak m=(x_0,\ldots,x_{20})$ とおく。
+$S/J$ は非被約であり、その全冪零イデアル $N=R/J$ は平方零で、
+Hilbert 級数は
+\[
+ H_N(t)=27t^2+71t^3+t^4
+\]
+である。従って $N$ は原点に支持された長さ $99$ の加群で、
+次数二の最小生成元を $27$ 個持ち、$\mathfrak m^3N=0$ である。
+原点を除いたスキームは被約な四成分の和である。
+さらに、全イデアルの primary 分解として
+\[
+ J=P_{G_3}\cap P_{G_7}\cap P_{L_3}\cap P_{T_3}
+                \cap(J+\mathfrak m^5)
+\]
+が成り立つ。最後の項は原点に対応する埋込 primary 成分である。
+\end{theorem}
+
+\begin{proof}
+上の $R^2\subset J$ が平方零性を与える。
+一方 $x_0x_{20}\in R\setminus J$ を厳密剰余計算で確認するので、非被約である。
+$R$ は独立な $89$ 二次式で生成される。
+二つの Gröbner 基底から得る Hilbert 級数の差は、正確に
+$H_{S/J}-H_{S/R}=27t^2+71t^3+t^4$ である。
+これより支持、長さ、生成元数と $\mathfrak m^3N=0$ が従う。
+特に $R$ と $J$ の次数五以上の部分は一致するので
+$R\cap\mathfrak m^5\subset J$ であり、
+$R\cap(J+\mathfrak m^5)=J$ となる。
+$J+\mathfrak m^5$ は $\mathfrak m$-primary である。
+$R\ne J$ なので最後の項は除けず、四つの最小素の非包含性と合わせて表示の分解を得る。
+\end{proof}
+
+再現コードは \path{scripts/verify_fourfold_quadratic_rank_two.py}、
+証明書は \path{certificates/fourfold_quadratic_rank_two.json} である。
+四つの幾何的素を Euler 座標と Lie 外積から直接生成し、巨大な Gröbner 出力や
+外部の最小素分解結果を保存入力にしない。
+
+定理\ref{thm:fourfold-rank-two-degree-bound}により、Gaussian でない全階数二構造の
+係数次数は二以下である。その非零最高二次項は本節の被約四型のいずれかに属する。
+各型に対する一次・定数補正の分類は、純二次問題とは別に残る。
