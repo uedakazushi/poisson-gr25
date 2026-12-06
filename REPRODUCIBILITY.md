@@ -41,6 +41,8 @@ python3 scripts/verify_mixed_center_b.py
 python3 scripts/verify_mixed_center_b_retractions.py
 python3 scripts/verify_mixed_fixed_pencils.py
 python3 scripts/verify_mixed_pj_relative.py
+python3 scripts/verify_mixed_pj_cubic.py
+python3 scripts/verify_mixed_pj_integrated.py
 python3 scripts/verify_mixed_isolated_borel.py
 python3 scripts/verify_mixed_rank_six_thickness.py
 ```
@@ -155,20 +157,22 @@ Singularの `sat` と `sat_with_exp` の返り値を区別する。4.4.1では `
 
 ## 共通21次元冪零族への縮約と中央方向
 
-v0.9の次の3本は、証明書生成・通常照合の双方でPASSを確認した。
+v0.9の次の5本は、証明書生成・通常照合の双方でPASSを確認した。
 本文のétale作用写像、法錐上の非零関数と縮約後の非消滅、次元の上下界、
-二つの冪零族の相違の証明も点検した。qJ節と反例弧は独立の監査でも確認した。
+二つの冪零族の相違の証明も点検した。qJ節と反例弧、PJの通常三次jetの必要十分性、二つの17次元軌道閉包と18次元への拡大は独立の監査でも確認した。
 
 | 検証コード | 正確な計算と証明への入力 |
 | --- | --- |
 | `verify_mixed_center_b_retractions.py` | Q(c)上の252次minor、相対238座標での三cocharacterの全非負重み・各零7座標、全Jacobi零、正次数分布。四21次元族の標本の全接・G/H軌道・族微分、Poisson階数、二つのN族の全安定化Lie代数と交換子、総像・共通核を厳密計算。次元上界と一般値・相違は本文の旗の議論と併用 |
 | `verify_mixed_pj_relative.py` | Q(u)上の全法56基底、冪単8作用、同時階数47、9不変方向と三指標。両端の全非負重みまたは唯一の負軌道方向、15/12次元固定空間の全Jacobi恒等式。一般族を含む成分だけに適用 |
 | `verify_mixed_isolated_borel.py` | qJの全84法方向、8冪単作用と10不変方向、全239スライスの二cocharacter、二A7の全Jacobi。中央二変数の全次数12までの計算からideal=x(x−2y)(x,y)^2を両包含で検証。具体的Poisson弧の一次中央方向と、二次に現れる7追加法座標の2χ指標も確認 |
+| `verify_mixed_pj_cubic.py` | 全2χ核8・3χ核0、91三次残差・1462項、Q(u,v)上の係数8/拡大9、30個の9次minorのgcd、三候補と無限遠のQ(u)線形系。候補三方向の全Jacobiをt³まで復元。全91式の係数辞書roundtripも検証。通常三次jetを分岐弧の法錐排除と混同しない |
+| `verify_mixed_pj_integrated.py` | 二族の全Q[u,t] JacobiとPf6、t指標同次性、Q(u)でG/H=17とduの軌道表示、標本の全接41/44・階数4。全安定化Lie7、導来列・下中心列・中心2・導来代数の中心化子、compatible中心外積と微分18、追加標本のG17/H18・全接41/44を再計算。18次元H軌道閉包の同定は外積線の非自明指標と併用し、四21族の非包含はproper incidence像と本文のLie代数の証明を併用 |
 
-最初の2本はSymPy 1.14.0、最後はPython標準ライブラリのみを使う。
+孤立代表の検証はPython標準ライブラリのみ、他はSymPy 1.14.0を使い、PJ三次jetの最大公約数にはpython-flint 0.9.0も用いる。
 四つの21次元族の全接60/61/65/64は指定標本での値であり、一般全接の値とはしていない。
 中央閉切断の根基を全法錐の方向排除へ使えないことは、全Jacobiを満たす弧で確認した。
-各21次元族を通る全局所枝、中央方向の高次枝、特殊比率だけを通る成分は未決である。
+各21次元族を通る全局所枝、中央方向の全高次枝、特殊比率だけを通る成分は未決である。通常三次jetの可能方向は三点と決定したが、ramifiedな法錐方向をそれらへ限定していない。二つの実際の族から17次元軌道閉包を得て、その一般全接空間は41/44と確定した。開軌道は四21族すべての外であり、17次元閉包自体は中心外積による18次元H軌道閉包に真に含まれるため全成分ではない。18次元閉包の成分性は未決である。Lie代数による四族との分離は独立の密行列計算でも監査した。
 
 ## C_25,6の全形式環と一般重複度4
 
@@ -186,7 +190,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-06のv0.9統合版はLuaLaTeXで114ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、四つの21次元冪零族、孤立代表の飽和・中央閉切断の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
+2026-12-06のv0.9統合版はLuaLaTeXで121ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、四つの21次元冪零族、孤立代表の飽和・中央閉切断、PJの三次小行列式・積分族・安定化Lie代数の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

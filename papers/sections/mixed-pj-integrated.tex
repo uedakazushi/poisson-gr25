@@ -1,0 +1,241 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.9
+\section{中央法方向の積分と二つの十七次元軌道閉包}
+\label{sec:mixed-pj-integrated}
+
+定理\ref{thm:pj-central-ordinary-cubic}の三方向のうち、
+$[2:1]$と$[7:1]$は全パラメータ$u$で実際の多項式Poisson弧に積分できる。
+その飽和は、相異なる17次元の軌道閉包となる。
+さらに安定化Lie代数の中心を用いると、各々を真に含む18次元の軌道閉包が得られる。
+これらは四つの21次元冪零族とは異なる局所解析の中心を与えるが、
+中央方向を持つ全成分を捕捉したという主張ではない。
+
+\subsection{二つの多項式積分}
+
+第\ref{sec:mixed-pj-relative}節の$p(u),A_J,C_J(u)$を用い、
+$\nu=1/2,1/7$について
+\begin{equation}\label{eq:pj-integrated-polynomial}
+ P_\nu(u,t)=p(u)+t\bigl(A_J+\nu C_J(u)\bigr)
+                  +\sum_{k=2}^4t^kR_{\nu,k}(u)
+\end{equation}
+と定める。補正の全係数は次の表に示す。
+表に現れない$B_i$の係数は零とする。
+\begin{longtable}{crrr}
+\toprule
+$k$&$i$&$[B_i](4R_{1/2,k})$&$[B_i](7^kR_{1/7,k})$\\
+\midrule
+\endfirsthead
+\toprule
+$k$&$i$&$[B_i](4R_{1/2,k})$&$[B_i](7^kR_{1/7,k})$\\
+\midrule
+\endhead
+$2$&$0$&$-5u$&$-5u+120$\\
+$2$&$7$&$0$&$10$\\
+$2$&$19$&$10u$&$10u-55$\\
+$2$&$20$&$0$&$60$\\
+$2$&$21$&$0$&$-45$\\
+$2$&$22$&$-10u$&$-10u+55$\\
+$2$&$30$&$0$&$85$\\
+$2$&$36$&$2u$&$2u-50$\\
+$2$&$55$&$10u$&$10u-25$\\
+$2$&$74$&$8u$&$8u$\\
+$2$&$76$&$-2u+4$&$-2u+49$\\
+$2$&$145$&$4u-2$&$4u-12$\\
+$2$&$162$&$6$&$6$\\
+$2$&$181$&$0$&$15$\\
+$2$&$182$&$0$&$-5$\\
+$2$&$183$&$0$&$20$\\
+$2$&$184$&$0$&$-25$\\
+$2$&$187$&$0$&$10$\\
+$2$&$198$&$-2$&$-2$\\
+$2$&$200$&$4u-6$&$4u-26$\\
+$2$&$244$&$4u+5$&$4u+5$\\
+$2$&$245$&$5$&$15$\\
+$2$&$246$&$-7$&$-17$\\
+\midrule
+$3$&$11$&$-10u$&$-20u+140$\\
+$3$&$13$&$5u$&$10u-295$\\
+$3$&$16$&$0$&$125$\\
+$3$&$34$&$-5u$&$-10u+300$\\
+$3$&$160$&$0$&$20$\\
+$3$&$173$&$0$&$-40$\\
+$3$&$175$&$0$&$195$\\
+$3$&$212$&$4u+3$&$8u+6$\\
+$3$&$227$&$-10u$&$-20u+75$\\
+$3$&$228$&$0$&$-125$\\
+$3$&$229$&$0$&$110$\\
+$3$&$230$&$10u$&$20u-85$\\
+$3$&$231$&$-2u+6$&$-4u+122$\\
+\midrule
+$4$&$210$&$-10u$&$-40u+220$\\
+$4$&$221$&$-5u$&$-20u+735$\\
+$4$&$224$&$0$&$-250$\\
+\bottomrule
+\end{longtable}
+
+$p_\nu=P_\nu(2,1)$とし、
+\[
+ \mathcal V_\nu=\overline{H\{P_\nu(u,t):(u,t)\in\A^2\}}
+\]
+と置く。
+
+\begin{theorem}\label{thm:pj-integrated-two-orbits}
+上の全$P_\nu(u,t)$はPoisson構造であり、Poisson階数は4以下である。
+二つの$\mathcal V_\nu$は相異なる17次元の既約部分多様体で、
+\[
+ \mathcal V_\nu=\overline{Hp_\nu}=\overline{Gp_\nu},\qquad
+ Y=\overline{HP_J(\A^1)}\subsetneq\mathcal V_\nu
+\]
+となる。表示された軌道は稠密開で、その全Poisson接空間と軌道の次元は
+\[
+\begin{array}{c|ccc|c}
+ \nu&\dim T_{p_\nu}\Pois(X)&\dim Gp_\nu&\dim Hp_\nu
+ &\text{Poisson階数}\\ \hline
+ 1/2&41&17&17&4\\
+ 1/7&44&17&17&4
+\end{array}
+\]
+である。
+
+さらに$\mathfrak l_\nu=\operatorname{Lie}\Stab_G(p_\nu)$の中心は2次元である。
+その基底$Z_1,Z_2$の外積の非零スカラー倍
+$\eta_\nu=\rho(Z_1)\wedge\rho(Z_2)$を適切に正規化すると、
+\[
+ \mathcal E_\nu=\overline{H\{p_\nu+s \eta_\nu:s\in\A^1\}}
+              =\overline{H(p_\nu+\eta_\nu)}
+\]
+は18次元で、$\mathcal V_\nu\subsetneq\mathcal E_\nu$となる。
+従って二つの$\mathcal V_\nu$は全Poissonスキームの既約成分ではない。
+$\mathcal E_\nu$の稠密開軌道は、順に全接空間次元41、44、
+$G$軌道次元17、$H$軌道次元18、Poisson階数4を持つ。
+従って二つの$\mathcal E_\nu$も相異なる。
+$\mathcal E_\nu$の成分性は主張しない。
+\end{theorem}
+
+\begin{proof}
+式\eqref{eq:pj-integrated-polynomial}を全大セルの式に代入し、
+$\Q[u,t]$上で$[P_\nu,P_\nu]=0$と全6次Pfaffianの零を直接確認する。
+従って計算は有限次数のjetで止まらず、全パラメータでの多項式恒等式である。
+$u=2,t=1$では非零の4次Pfaffianがあるので一般階数は4となる。
+
+$t^k$の係数の指標は全て$k\chi$、$\chi=(1,2)$である。
+従って式\eqref{eq:pj-stabilizer-torus}の$a$方向により、
+$t\ne0$の点は同じ$u$で$t=1$の点へ移せる。
+$\Q(u)$上で$P_\nu(u,1)$の全$G$軌道微分、スカラー方向、
+$u$微分を順に加えた階数は、いずれも17である。
+よって$\mathcal V_\nu$の次元は17である。
+標本$p_\nu$の$G/H$軌道も厳密に17次元なので、
+これらは$\mathcal V_\nu$の稠密開軌道であり、$Gp_\nu=Hp_\nu$となる。
+$t=0$で$P_\nu(u,0)=p(u)$なので$Y\subset\mathcal V_\nu$であり、
+$\dim Y=16$より真包含である。
+全Jacobi微分の階数は二標本で211、208となり、接空間の表を得る。
+これらの異なる値だけでも二つの17次元閉包は区別される。
+
+次に、全$G$安定化Lie代数の核を求め、その中心の2基底を取る。
+$Z_i$は互いに可換で$p_\nu$を固定するため
+\[
+ [\eta_\nu,\eta_\nu]=[p_\nu,\eta_\nu]=0.
+\]
+この外積方向を$H$軌道の微分に加えた階数は18である。
+従って$H\times\A^1\to\Pois(X)$の像の閉包は既約で、
+$\mathcal V_\nu$を含み、その次元は18以上となる。
+
+正確な次元と開軌道は次のように決まる。
+中心の基底から得た$\eta_\nu$を、大セルの整数係数の最大公約数で割って原始的に取る。
+標本$p_\nu+\eta_\nu$における全接空間、$G/H$軌道、
+軌道と$s$微分の階数は、それぞれ
+\[
+ (41,17,18,18),\qquad(44,17,18,18)
+\]
+であり、全6次Pfaffianは零、4次Pfaffianは非零である。
+$K_\nu=\Stab_H(p_\nu)^0$は8次元で、$G$が$H$の正規部分群であることから
+$\mathfrak l_\nu$の中心、およびその外積線$\C \eta_\nu$を保存する。
+もしこの線への指標が自明なら$K_\nu$は$p_\nu+\eta_\nu$も固定し、
+その$H$軌道次元が18であることに矛盾する。
+従って指標は非自明であり、$K_\nu$は非零の$s \eta_\nu$上に推移的に作用する。
+これより全$s\ne0$が同じ$H$軌道を与え、$\dim\mathcal E_\nu=18$となる。
+\end{proof}
+
+\subsection{四つの二十一次元冪零族からの分離}
+
+\begin{proposition}\label{prop:pj-integrated-nilpotent-separation}
+$p_{1/2},p_{1/7}$と$p_{1/2}+\eta_{1/2},p_{1/7}+\eta_{1/7}$は、いずれも
+\[
+ \mathcal A_2\cup\mathcal A_3\cup\mathcal N_{2,4}\cup\mathcal N_{1,3}
+\]
+の外にある。従って二つの17次元閉包および二つの18次元閉包の一般点も、
+この閉部分集合の外にある。
+\end{proposition}
+
+\begin{proof}
+まず四つの族の定義にある閉包を、安定化群の議論で誤用しないよう確認する。
+対応するGrassmann多様体または旗多様体$F$の上で、
+$\rho(\bigwedge^2\mathfrak a)$または$\rho(\mathfrak z\wedge\mathfrak n)$は
+一定階数の$G$同変部分束を定める。その全空間を
+$F\times H^0(X,\bigwedge^2T_X)$内の閉incidenceとして見る。
+$F$は射影的なので、このincidenceの双ベクトル空間への射影はproperであり、像は閉である。
+従って四族の閉包内の任意の点も、少なくとも一つの部分空間または旗により表される。
+ベクトル束の全空間自体がproperであると主張しているわけではない。
+
+$\mathfrak l_\nu$の厳密計算は次の表を与える。
+導来列は$\mathfrak l,[\mathfrak l,\mathfrak l],\ldots$、
+下中心列は$\mathfrak l,[\mathfrak l,\mathfrak l],
+[\mathfrak l,[\mathfrak l,\mathfrak l]],\ldots$とする。
+\[
+\begin{array}{c|ccccc}
+\nu&\dim\mathfrak l_\nu&\text{導来列}&\text{下中心列}
+&\dim C_{\mathfrak l_\nu}([\mathfrak l_\nu,\mathfrak l_\nu])
+&\rank\tr(AB)\\ \hline
+1/2&7&7,5,5&7,5,5&2&3\\
+1/7&7&7,4,0&7,4,2,0&5&0
+\end{array}
+\]
+両者の中心の次元は2である。
+従って第一は非可解であり、第二は冪零性の段数が正確に3である。
+また、$\mathfrak l_\nu$は$\eta_\nu$も固定し、
+$p_\nu+\eta_\nu$の$G$安定化Lie代数は7次元なので、同じ$\mathfrak l_\nu$に等しい。
+
+$\mathcal N_{2,4},\mathcal N_{1,3}$の任意の点では、
+8次元の二段冪零Lie代数$\mathfrak n$の作用が
+$\rho(\bigwedge^2\mathfrak z)$という高々1次元の空間に値を取る。
+従ってその核は7次元以上の二段冪零安定化部分代数である。
+全安定化Lie代数が7次元ならこの核と一致するので、
+表のどちらのLie代数も生じ得ない。
+
+$\mathcal A_2,\mathcal A_3$の任意の点は6次元可換Lie代数
+$\operatorname{Hom}(V/U,U)$に固定される。
+余次元1の可換部分代数を持つLie代数は可解である。
+実際、$L=A\oplus\C x$、$[x,a]=f(a)x+D(a)$と書くと、Jacobi恒等式より
+$f(a)D(b)=f(b)D(a)$となる。
+$f=0$なら$[L,L]\subset A$であり、$f\ne0$なら$D(a)=f(a)v$となって
+導来代数は高々1次元である。これにより非可解な$\mathfrak l_{1/2}$を排除できる。
+
+冪零Lie代数$\mathfrak l_{1/7}$では、余次元1部分代数$A$はidealである。
+実際、$\operatorname{ad}_a$の1次元商$\mathfrak l_{1/7}/A$への作用は冪零であり、零となる。
+もし$A$が6次元可換なら
+\[
+ [\mathfrak l_{1/7},\mathfrak l_{1/7}]
+ \subset A\subset C_{\mathfrak l_{1/7}}
+                    ([\mathfrak l_{1/7},\mathfrak l_{1/7}])
+\]
+となるが、右辺は5次元である。これが矛盾である。
+\end{proof}
+
+\subsection{尽性問題に残る区別}
+
+二方向が実際に積分できることと、その方向を持つ全成分が
+$\mathcal V_\nu$または$\mathcal E_\nu$を含むことは異なる主張である。
+本節は後者を証明していない。同じ一次法方向を持つ別の高次枝は残り得る。
+新しい標本$p_\nu+\eta_\nu$で$H$軌道を除いた法接空間は、順に23次元、26次元である。
+この小さい局所問題の全高次枝を求めることは次の課題となるが、
+正次数による有限消去の上限や、元の中央方向を持つ全成分の捕捉は未証明である。
+また、三次で許される$[1:0]$の一般パラメータにおける全高次積分可能性も未決である。
+二つの17次元閉包は上で非成分性を証明したが、二つの18次元閉包の成分性は未判定であり、
+いずれも既知の30成分の個数に加算しない。
+
+全多項式Jacobi恒等式、Pfaffian、$\Q(u)$上の軌道とパラメータ微分、
+厳密な接空間、安定化Lie代数、中心外積の実際の変形は
+\path{scripts/verify_mixed_pj_integrated.py}で再生成し、
+\path{certificates/mixed_pj_integrated.json}と照合する。
+係数は整数および有理数の単項式辞書として保存し、変換の往復一致も検査する。
+形式証明器による検証ではない。

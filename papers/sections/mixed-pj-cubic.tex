@@ -1,0 +1,170 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.9
+\section{\texorpdfstring{$P_J$}{PJ}中央固定方向の通常三次jet}
+\label{sec:mixed-pj-cubic}
+
+本節では一般の$u$における
+\[
+ p=P_J(u)=uB_{45}+B_{69}+B_{72}+B_{185}
+\]
+を固定する。命題\ref{prop:pj-relative-normal-fixed}の中央固定pencil
+$\PP\langle A_J,C_J(u)\rangle$について、非零の一次法項を持つ
+通常の三次jetが存在する方向を完全に決定する。
+これは無限jetの分類でも、分岐した弧を許した法錐の方向の排除でもない。
+
+$\chi=(1,2)$と書く。中央の$N_J$不変部分は2次元であるが、
+指標$\chi$の相対法空間全体は13次元である。
+以下の定理は、この13次元空間全体ではなく、指定された2次元固定部分を対象とする。
+
+\begin{theorem}\label{thm:pj-central-ordinary-cubic}
+一般の$u$と$[x:y]\in\PP^1$に対し、
+\[
+ \pi(t)=p+t\pi_1+t^2\pi_2+t^3\pi_3\pmod {t^4},
+ \qquad \tfrac12[\pi(t),\pi(t)]=0\pmod {t^4}
+\]
+で、$\pi_1$の$Y=\overline{H P_J(\A^1)}$に対する相対法類が
+$xA_J+yC_J(u)\ne0$となるものが存在するための必要十分条件は
+\begin{equation}\label{eq:pj-three-cubic-directions}
+ [x:y]\in\{[1:0],[2:1],[7:1]\}
+\end{equation}
+である。必要性では、$\pi_2$の他の全指標の法成分、および
+一次での軌道方向・比率パラメータ方向の変化を許している。
+結論は一般パラメータについてのものであり、特殊な$u$への一様な適用は主張しない。
+\end{theorem}
+
+\subsection{二次項を八方向で尽くせる理由}
+
+$d=[p,-]$とし、$T_J$の指標空間を添字で表す。
+全252次元双ベクトル空間を使った$\Q(u)$上の計算は
+\begin{equation}\label{eq:pj-full-character-kernels}
+\begin{array}{c|ccc}
+ \text{指標}&\dim W_{\text{指標}}&\operatorname{rank}d_{\text{指標}}
+ &\dim\ker d_{\text{指標}}\\ \hline
+ 2\chi=(2,4)&24&16&8\\
+ 3\chi=(3,6)&14&14&0
+\end{array}
+\end{equation}
+を与える。$\chi$では全核の次元は16、軌道部分は3次元であり、
+相対法部分の次元は13となる。
+軌道の指標は$\mathfrak{sl}_5$の根の指標から来るが、
+$2\chi,3\chi$は根の指標ではない。
+比率パラメータ$u$の指標は零である。
+
+まず軌道の一次項を形式的な$H$作用で除き、
+\[
+ \pi_1=aB_{45}+\alpha,\qquad \alpha=xA_J+yC_J(u)
+\]
+とする。二次Jacobi条件の$2\chi$成分は
+\[
+ d(\pi_2)_{2\chi}+\tfrac12[\alpha,\alpha]=0
+\]
+である。右辺は常に$d_{2\chi}$の像に属するので、固定した像補空間内の解
+$Q_2(x,y)$と核の基底$N_0,\ldots,N_7$を用いて、全ての解は
+\begin{equation}\label{eq:pj-complete-second-term}
+ (\pi_2)_{2\chi}=Q_2(x,y)+\sum_{j=0}^7 z_jN_j
+\end{equation}
+と書ける。ここで$z_j$は任意の二次項であり、二次補正を零に固定してはいない。
+
+二次条件の$3\chi$成分では、一次項の指標が$0,\chi$だけなので
+$d(\pi_2)_{3\chi}=0$となる。
+式\eqref{eq:pj-full-character-kernels}より$(\pi_2)_{3\chi}=0$である。
+従って三次条件の$3\chi$成分は正確に
+\begin{equation}\label{eq:pj-complete-third-condition}
+ d(\pi_3)_{3\chi}
+  +\left[\alpha,Q_2(x,y)+\sum_{j=0}^7z_jN_j\right]=0
+\end{equation}
+となる。他の指標の二次法項は、この指標成分へ寄与しない。
+一次の比率方向$aB_{45}$も、対応する二次$3\chi$項が零なので寄与しない。
+これが、次の有限な線形計算が全方向の三次必要条件を与える理由である。
+
+\subsection{三次線形系と三つの可能方向}
+
+式\eqref{eq:pj-complete-third-condition}を$d_{3\chi}$の像で割ると、
+91個、計1462項の方程式が得られる。
+これらは$x,y$の三次式と、$x,y$および$z_j$の双一次式の和である。
+$x=1,y=v$とすると
+\begin{equation}\label{eq:pj-affine-cubic-system}
+ M(u,v)z+b(u,v)=0
+\end{equation}
+という91行8列のアフィン線形系になる。
+$\Q(u,v)$上では係数階数8、拡大階数9である。
+
+係数行列の独立な8行として、実装の0始まりの行番号
+\[
+ (0,1,2,3,4,7,14,15)
+\]
+を選べる。この8行と別の1行を並べて得られる拡大行列の非零9次小行列式は30個で、
+分子の最大公約数は
+\begin{equation}\label{eq:pj-cubic-minor-gcd}
+ 375(u-1)v(2v-1)^3(7v-1)^3
+\end{equation}
+である。これは$\Q(u)[v]$では定数倍を除いて
+$v(2v-1)^3(7v-1)^3$となる。
+従って可解性の必要条件は$v=0,1/2,1/7$である。
+
+この推論では、8次小行列式で割った残差だけを特殊化しているのではない。
+8次小行列式を掛け戻した実際の9次小行列式を用い、
+$v$に関する分母が消えていることを検証している。
+従って選んだ8次小行列式が零になる候補方向も除外していない。
+
+候補と無限遠を$\Q(u)$上で別に計算すると、
+\[
+\begin{array}{c|ccc}
+ [x:y]&\operatorname{rank}M&\operatorname{rank}(M\mid b)
+ &\text{$2\chi$二次項の解の自由度}\\ \hline
+ {[1:0]}&8&8&0\\
+ {[2:1]}&8&8&0\\
+ {[7:1]}&7&7&1\\
+ {[0:1]}&8&9&\text{解なし}
+\end{array}
+\]
+を得る。表の自由度は8変数$z$についてのものであり、全三次jet空間の次元ではない。
+
+各可解な方向では、得られた$z$を代入し、
+$W_1=\alpha$、$W_2=Q_2+\sum z_jN_j$と、像補空間内の$W_3$を取ることで、
+\[
+ [p,W_1]=0,\qquad
+ [p,W_2]+\tfrac12[W_1,W_1]=0,\qquad
+ [p,W_3]+[W_1,W_2]=0
+\]
+を全大セル係数で確認する。
+よって$p+tW_1+t^2W_2+t^3W_3$は実際の通常三次jetである。
+これで定理\ref{thm:pj-central-ordinary-cubic}の十分性も従う。
+
+\subsection{分岐した弧と法錐の方向には別の問題が残る}
+
+定理\ref{thm:pj-central-ordinary-cubic}は、相対法項の最初の非零次数が1であるjetの結果である。
+最初の相対法項が$t^m\alpha$、$m>1$である弧では、
+$m$と$2m$の間の次数に他の指標の法成分が現れ得る。
+それらの積は$t^{3m}$の$3\chi$成分へ寄与するため、
+通常の三次計算をそのまま適用できない。
+
+この相違は簡単な模型で明らかになる。
+\begin{example}\label{ex:pj-cubic-ramified-warning}
+曲面$X^3+YZ=0$の原点を考える。
+$X=t+O(t^2)$、$Y,Z=O(t^2)$という一次方向には三次jetが存在しない。
+しかし
+\[
+ (X,Y,Z)=(t^2,t^3,-t^3)
+\]
+は実際の弧であり、その最初の方向は同じ$X$軸である。
+重みを$\operatorname{wt}(X)=\chi=(1,2)$、
+$\operatorname{wt}(Y)=(0,5)$、$\operatorname{wt}(Z)=(3,1)$とすれば、
+方程式全体の重みは$3\chi$である。
+\end{example}
+
+この例は$P_J$上の実際の弧を構成したものではなく、推論上の障害を示す模型である。
+ただし$P_J$の相対法表現にも$(0,5)$と$(3,1)$が存在し、
+さらに$(2,-1)+(1,7)=3\chi$という別の組もある。
+従って三次可解な三方向だけを残して中央の法錐全体を分類したとは主張しない。
+三候補の無限jetへの延長と、他の方向を持つ分岐弧・高次局所枝は別に調べる必要がある。
+
+\subsection{再現資産と検証範囲}
+
+\path{scripts/verify_mixed_pj_cubic.py}は、$\chi,2\chi,3\chi$の全空間とJacobi像、
+$W_1,W_2$、91個の三次残差、30個の小行列式とその最大公約数、
+候補三方向と無限遠の線形系を直接再生成する。
+\path{certificates/mixed_pj_cubic.json}には、基底、厳密階数、候補の有理解、
+残差の正規化ハッシュなどを保存する。
+四次以上の閉制限モデルや外部の探索ファイルは入力にしない。
+有理関数は分子・分母の係数辞書で保存し、全残差の保存・復元の一致を検証する。
