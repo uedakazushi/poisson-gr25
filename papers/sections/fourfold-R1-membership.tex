@@ -1,0 +1,223 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.22
+\section{三次九次元全成分と\texorpdfstring{$\Theta_7$}{Theta7}の残る枝}
+\label{sec:fourfold-R1-membership}
+
+本節では、固定二次最高項 $\Theta_7$ の第一階数四枝 $R_1$ の
+全パラメータを扱う。この枝の各点から一つの三次族へ出る多項式曲線を構成し、
+その三次族が新しい九次元全成分を与えることを全五十六方向で証明する。
+成分性には四次までの計算を使うが、その役割は
+完成局所環の極大イデアルの四乗零を導くことであり、
+有限 jet から全局所次元を推測するものではない。
+
+\subsection{第一枝の全パラメータと群軌道}
+
+二つの並進を除いた $R_1$ の全代表は
+\begin{equation}\label{eq:fourfold-R1-family}
+ p(B,E,F,G)=\Theta_7+B\Theta_{25}+E\Theta_{41}+F\Theta_{42}
+             -BE\Theta_{44}+G\Theta_{45}-2E^2\Theta_{54}
+\end{equation}
+である。Hankel chart 上では
+\begin{align*}
+ p={}&(a-E)(a+2E)\partial_a\wedge\partial_d
+       -B(a-E)\partial_b\wedge\partial_c\\
+ &+\bigl((a-B+E)b-G\bigr)\partial_b\wedge\partial_d
+       +\bigl(b^2+(B+E)c+F\bigr)\partial_c\wedge\partial_d.
+\end{align*}
+従って $\Pf(p)=-B(a-E)^2(a+2E)$ であり、階数四の条件は正確に $B\ne0$ である。
+
+\begin{proposition}\label{prop:fourfold-R1-orbits}
+$B\ne0$ とし $r=E/B$ と置く。
+$G=\operatorname{Aut}(Y_4)$ に関する $R_1$ 内の同型類は、次の代表で尽くされる。
+\[
+\begin{array}{c|c|c}
+ r&\text{代表}&\text{残る同値}\\\hline
+ r\notin\{-1,1/2,2\}&p(1,r,0,0)&r\text{ の一致}\\
+ r=-1&p(1,-1,h,0)&h\sim\zeta h,\quad\zeta^3=1\\
+ r=1/2,2&p(1,r,0,h)&h\sim\zeta h,\quad\zeta^3=1
+\end{array}
+\]
+$H=G\times\mathbb G_m$ でスカラー倍も許す場合、
+各例外比率での $h$ は零と非零の二型になる。
+非例外比率の代表の全 $G$ 安定化群は $\mathbb G_a\times\mu_3$ である。
+\end{proposition}
+
+\begin{proof}
+$K=(B-2E)(2B-E)$ とする。
+実際のアフィンベクトル場 $f-2B\partial_b$ と $\partial_c$ の作用は
+\begin{align*}
+ (F,G)&\longmapsto(F+2G\eta-K\eta^2,\ G-K\eta),\\
+ F&\longmapsto F+(B+E)\tau
+\end{align*}
+である。$K(B+E)\ne0$ なら、第一式で $G=0$、第二式で $F=0$ にできる。
+$B+E=0$ のときは $K=9B^2\ne0$ であり、
+残る値は $F+G^2/K$ となる。
+$K=0$ のときは $B+E\ne0$ なので $F$ を消し、$G$ を残す。
+
+最高項 $\Theta_7$ は $\operatorname{Sym}^6$ の最高純冪であり、
+その射影 Levi 安定化群は $f$ と対角群からなる Borel 群である。
+規格化した一次項の $\Theta_{17},\Theta_{10}$ 係数から
+$a,b$ の並進が一意に決まり、残るユニポテント作用は上の二式と
+自明に作用する $\partial_d$ で尽くされる。
+中心の一様拡大を $\delta$、$h$ の対角パラメータを $s$ とする。
+$G$ 作用では最高項を保つため $s^6=1$ であり、
+\[
+ (B,E,F,G)\longmapsto
+ (\delta^{-1}s^3B,\delta^{-1}s^3E,
+  \delta^{-2}s^4F,\delta^{-2}s^2G).
+\]
+$\delta=s^3B$ によって $B=1$ にできる。
+例外値の残余はそれぞれ
+$(F+G^2/K)/B^2$、$G/B^2$ であり、残る対角作用は $\mu_3$ 倍である。
+全体スカラーを許すと $s$ は自由となり、
+これらの残余には $s^4$、$s^2$ が掛かるので、零・非零の二型になる。
+
+非例外比率で代表を固定するユニポテント部分は $\partial_d$ だけである。
+残る三対角元は chart 上で
+$(a,b,c,d)\mapsto(a,\zeta^2b,\zeta c,d)$ と作用する。
+$\partial_d$ と可換であり、忠実な Levi 作用の二重被覆を同一視すると
+全安定化群は $\mathbb G_a\times\mu_3$ となる。
+\end{proof}
+
+\subsection{三次九次元成分の全方向による認証}
+
+次の四パラメータ族を置く。
+\begin{equation}\label{eq:fourfold-R1-cubic-family}
+ \Psi(u,s,w,z)=\Theta_0+u\Theta_{10}+s\Theta_{22}
+       -\frac{s^2}{4}\Theta_{25}
+       +w\left(\frac12\Theta_{17}+\Theta_{41}
+                        +\frac{s}{2}\Theta_{45}\right)+z\Theta_{42}.
+\end{equation}
+これは固定最高項 $\Theta_0$ の全ファイバーに現れる族の一つである。
+本節の成分認証と以下の退化は、この表示から独立に検証できる。
+
+\begin{theorem}\label{thm:fourfold-R1-cubic-nine}
+\[
+ \mathcal C^{(3)}_9=\overline{H\cdot\{\Psi(u,s,w,z):(u,s,w,z)\in\A^4\}}
+\]
+は全 Poisson スキームの九次元既約成分である。
+一般最高次数は三、一般 Poisson 階数は四、一般 $G/H$ 軌道次元は七・八である。
+一般 $G$ 安定化群の単位成分は $\mathbb G_a$ となる。
+この成分は既知の九次元四次成分 $D_C,\mathcal E_{9,4}$ と異なる。
+
+指定点 $\Psi_* =\Psi(1,1,1,1)$ で全接次元は十二であり、
+以下に指定する九本の線形切断による横断局所環は
+長さ十、Hilbert 関数 $(1,3,3,3)$、極大イデアルの四乗零を持つ。
+これは指定した閉切片の全局所長さであり、
+$\mathcal C^{(3)}_9$ に沿う全スキームの一般重複度はここでは決定しない。
+\end{theorem}
+
+\begin{proof}
+全 $\Q[u,s,w,z]$ 上で $[\Psi,\Psi]=0$ が成り立つ。
+また
+\[
+ \Pf(\Psi)=\frac{a^2}{8}
+ \bigl(12acw+8asu+8az-12b^2w+12bsw-3s^2w\bigr).
+\]
+指定点と chart の $(a,b,c,d)=(1,0,0,0)$ では値は $13/8$ なので階数四である。
+
+全五十六方向から得る Jacobi 微分の階数は四十四である。
+$G$ 軌道七方向、スカラー方向、族のパラメータ微分を合わせた階数は九となる。
+これらの実際の Poisson 族の接空間を $T$ と書く。
+Jacobi 微分の独立な像を与える四十四個の Euler 方向を $Y$ とし、
+全 Jacobi 核の $T$ に対する補空間を $N=\langle n_0,n_1,n_2\rangle$ とする。
+証明書には各方向の Euler 係数を記載し、
+\[
+       W=T\oplus Y\oplus N,\qquad
+       \dim T=9,\quad\dim Y=44,\quad\dim N=3
+\]
+を全五十六方向の階数計算で確認する。
+
+アフィン線形切片 $\Psi_*+(Y\oplus N)$ は余次元九である。
+全 Jacobi 条件をこの四十七変数へ制限すると、全百二十八式を保つ。
+線形消去により、四十四個の像変数 $y_i$ に対する方程式を
+\[
+                     y_i+Q_i(y,x)=0
+\]
+とできる。$Q_i$ は二次式であり、残り八十四式も二次式である。
+形式的陰関数定理により $y=y(x)$ は一意で、二次から始まる。
+この一意解の四次までの係数は、二次・三次・四次の順に代入する有限計算で得られる。
+消去後の\emph{全}形式イデアルを $I\subset\C[[x_0,x_1,x_2]]$、
+極大イデアルを $\mathfrak m=(x_0,x_1,x_2)$ とする。
+
+二次障害は正確に $(x_0x_2,x_1x_2,x_2^2)$ であり、
+これだけでは零次元性は従わない。
+四次までの全代入式と、その必要な単項式倍を有理数線形代数で処理すると
+\[
+ \dim_\C\frac{\C[[x]]}{I+\mathfrak m^3}=7,\qquad
+ \dim_\C\frac{\C[[x]]}{I+\mathfrak m^4}=10,\qquad
+ \dim_\C\frac{\C[[x]]}{I+\mathfrak m^5}=10
+\]
+となる。さらに四次の十五単項式\emph{全て}について、
+残余式の四次 jet の多項式結合であることを示す有理係数の恒等式を保存する。
+従って
+\[
+                         \mathfrak m^4\subset I+\mathfrak m^5.
+\]
+ここで右辺の未知の五次以上を捨ててはいけない。
+完成局所環 $A=\C[[x]]/I$ の有限生成加群 $\mathfrak m_A^4$ に対して
+上の包含は $\mathfrak m_A^4=\mathfrak m_A\mathfrak m_A^4$ を意味する。
+Nakayama の補題により $\mathfrak m_A^4=0$ となる。
+従って $A=A/\mathfrak m_A^5$ であり、全局所長さは正確に十、
+Hilbert 関数は $(1,3,3,3)$ である。
+検証器は像の代入式を元の全百二十八 Euler 方程式にも代入し、
+四次 jet のイデアルが一致することを別に確認する。
+
+余次元九の線形切断が零次元なので、$\Psi_*$ での全局所次元は高々九である。
+実際の族と群作用の九独立方向が逆の不等式を与える。
+従って既約な飽和閉包 $\mathcal C^{(3)}_9$ は次元九の全成分となる。
+全群作用は chart 上でアフィン線形なので、この閉包は次数三以下に含まれ、
+一般次数は三である。これにより一般次数四の $D_C,\mathcal E_{9,4}$ と分離される。
+他の既知全成分とは次元が異なる。
+
+全族を $\partial_d$ の平行移動が固定するため、
+飽和閉包上の $G/H$ 軌道次元は高々七・八である。
+指定点で両上界を達成するので一般軌道次元は七・八となり、
+一般安定化群の単位成分は実際の一変数加法群で尽くされる。
+\end{proof}
+
+\subsection{第一枝全体から三次成分への多項式曲線}
+
+\begin{proposition}\label{prop:fourfold-R1-full-transition}
+式\eqref{eq:fourfold-R1-family}の全 $R_1$ 族とその $H$ 飽和閉包は
+$\mathcal C^{(3)}_9$ に含まれる。
+具体的に
+\begin{align*}
+ \Pi(\tau)={}&p(B,E,F,G)\\
+ &+\tau\bigl[4E\Theta_9+4E^2\Theta_{20}+4B\Theta_{22}
+   +4BE(\Theta_{32}+\Theta_{40})-4BE^2\Theta_{53}\\
+ &\hspace{28mm}+G(-\Theta_{17}-2\Theta_{41}+E\Theta_{54})\bigr]\\
+ &+4B\tau^2\bigl[-\Theta_0+E(\Theta_5+\Theta_8+\Theta_{24})
+   +E^2(\Theta_{19}+\Theta_{35}-\Theta_{43})+E^3\Theta_{55}\bigr]
+\end{align*}
+は全 $\Q[B,E,F,G,\tau]$ 上で Poisson である。
+$B\tau\ne0$ のとき、この点は式\eqref{eq:fourfold-R1-cubic-family}の
+実際の平行移動と非零スカラー倍で得られる。
+\end{proposition}
+
+\begin{proof}
+$t=4B\tau$ と置き、$Bt\ne0$ 上で
+\begin{align*}
+ u&=-\frac{16BE}{t^3},&s&=-\frac{4(B+2E)}{t},\\
+ w&=\frac{8BE}{t^2}+\frac{2G}{t},&
+ z&=-\frac{16B(B^2+BE+8E^2)}{t^4}
+       +\frac{12BG}{t^3}-\frac{4BF}{t^2}
+\end{align*}
+とする。この $\Psi(u,s,w,z)$ に $(a,b,c)$ 方向の平行移動
+\[
+                       (-E,-4E/t,-4B/t^2)
+\]
+を作用させ、さらに $-t^2/(4B)$ 倍すると、表示した $\Pi(\tau)$ に厳密に一致する。
+展開後の係数は五パラメータの多項式なので、全 Jacobi 恒等式は全点へ延びる。
+検証器では、この群作用表示と元の全百二十八 Jacobi 式への代入を別に確認する。
+$\Pi(0)=p(B,E,F,G)$ だから、$B\ne0$ の全点は $\mathcal C^{(3)}_9$ に含まれる。
+この成分は閉じているので $B=0$ の点も含み、さらに $H$ 飽和閉包全体を含む。
+\end{proof}
+
+これにより $\Theta_7$ の三つの階数四枝の全成分への包含先は全て得られた。
+第一枝の各特殊点を通る\emph{他の}全成分や、
+三次九次元成分の全境界・一般重複度を本節の長さ十だけから決定したとは主張しない。
+
+再現コードは \path{scripts/verify_fourfold_R1_membership.py}、
+証明書は \path{certificates/fourfold_R1_membership.json} である。
+Singular は不要で、全 Euler・Schouten 係数から正確な有理数計算を行う。
