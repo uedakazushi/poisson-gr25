@@ -6,6 +6,8 @@ one-parameter stabilizer makes the positive normal variables homogeneous;
 all Jacobi-image variables are eliminated polynomially by weight.  The
 formal implicit-function argument for nonpositive image variables and the
 actual group-orbit product are proved in the companion paper.
+An exact cubic transition from one point of the remaining R1 stratum is
+also retained; this curve does not determine its full component membership.
 """
 from argparse import ArgumentParser
 from collections import Counter
@@ -223,6 +225,67 @@ def R2_curves(basis,span,fields,actions,coordinate_map,variables):
     return result
 
 
+def R1_cubic_transition(basis,span,fields,actions,original):
+    """An actual polynomial arc, not an assertion about the whole R1 fiber."""
+    point={7:1,25:2,41:3,44:-6,54:-18}
+    sample={
+        0:Q(-1,128),2:Q(3,512),3:Q(-1,8192),4:Q(-3,2048),5:Q(3,128),
+        6:Q(-1,256),7:1,8:Q(-17,128),9:Q(-7,8),11:Q(-3,1024),
+        12:Q(1,16384),13:Q(3,4096),14:Q(-3,256),15:Q(43,512),
+        16:Q(15,32),18:Q(23,2048),19:Q(-27,128),20:Q(-9,8),
+        21:Q(1,2048),22:Q(-1,2),23:Q(7,128),24:Q(47,128),25:2,
+        26:Q(3,8192),27:Q(-1,131072),28:Q(-3,32768),29:Q(3,2048),
+        30:Q(-17,512),31:Q(-93,512),32:Q(-9,4),33:Q(-37,8192),
+        34:Q(19,128),35:Q(141,128),36:Q(-3,16),37:Q(39,2048),
+        38:Q(33,256),39:1,41:3,43:Q(-33,128),44:-6,
+        46:Q(93,8192),47:Q(63,1024),48:Q(9,8),49:Q(51,32768),
+        50:Q(-125,2048),51:Q(-123,256),52:Q(75,512),53:Q(9,4),
+        54:-18,55:Q(171,128),
+    }
+    weights=[]
+    for i in range(56):
+        w=3+Q(3,10)*actions[7][i].get(i,0)-Q(1,2)*actions[6][i].get(i,0)
+        assert w.denominator==1;weights.append(int(w))
+    assert all(weights[i]>=0 for i in sample)
+    assert {i:a for i,a in sample.items() if weights[i]==0}==point
+    t=S.symbols('t')
+    curve={i:rational(a)*t**weights[i] for i,a in sample.items()}
+    assert not any(Z.G7.equations_in_coordinates(original,curve))
+    highest={i:a for i,a in curve.items() if V.degree(basis[i])==3}
+    assert max(V.degree(basis[i]) for i in curve)==3
+    predicted={i:S.expand(t*t*a) for i,a in exponential({0:Q(-1,128)},actions[4],-t/4).items()}
+    assert highest==predicted
+    tangents=[]
+    for row in [point,sample]:
+        q=F.linear_combination(basis,row);image=L.Span();orbit=L.Span()
+        assert not any(P.linearized(q,q))
+        for i,b in enumerate(basis):image.add(P.sparse_column(P.linearized(q,b)),i)
+        for i,f in enumerate(fields):orbit.add(P.sparse_column(P.lie_derivative(f,q)),i)
+        gdim=len(orbit);orbit.add(P.sparse_column(q),8)
+        tangents.append([56-len(image),gdim,len(orbit)])
+    assert tangents==[[14,7,7],[12,7,8]]
+    a,b,c,d=S.symbols('a b c d')
+    pf=V.R.pfaffian(F.linear_combination(basis,sample))
+    expression=S.expand(sum(rational(x)*S.prod(v**e for v,e in zip([a,b,c,d],m[:4]))
+                            for m,x in pf.items()))
+    expected=(64*a-48*b+12*c-d-192)**2*(
+        144*a*c-36*a*d-4096*a-144*b*b+36*b*c+9*b*d+7680*b
+        -9*c*c-3504*c+460*d-24576)/S.Integer(8388608)
+    assert S.expand(expression-expected)==0
+    assert S.Poly(expression,a,b,c,d).total_degree()==4
+    return {'base_point':encode(point),'sample_at_t_1':encode(sample),
+            'cocharacter':'3*scalar+3*Lie_z/10-Lie_h/2','all_56_weights':weights,
+            'curve_rule':'coefficient_i(t)=sample_at_t_1_i*t**all_56_weights_i',
+            'all_128_Jacobi_equations_vanish_identically':True,
+            'highest_cubic':'exp(-t*e/4)*(-t^2*Theta0/128)',
+            'base_dimensions_tangent_G_H':tangents[0],
+            'nonzero_curve_dimensions_tangent_G_H':tangents[1],
+            'nonzero_curve_is_one_H_orbit':True,'nonzero_curve_Poisson_rank':4,
+            'Pfaffian_at_t_1':str(S.factor(expression)),
+            'Pfaffian_total_degree_at_t_1':4,'nonzero_curve_outside_C10':True,
+            'full_component_membership':'unresolved; this is one R1 point, not the entire stratum'}
+
+
 def compute():
     basis,span,fields=F.model();original=L.reduced_rows(F.coefficient_equations(basis));assert len(original)==128
     actions,weights=symmetry(basis,span,fields)
@@ -232,6 +295,7 @@ def compute():
         item,graph,variables=full_normal_model(name,basis,span,fields,weights,original)
         if name=='R2':item['three_reduced_curves']=R2_curves(basis,span,fields,actions,graph,variables)
         data['strata'][name]=item
+    data['R1_partial_transition']=R1_cubic_transition(basis,span,fields,actions,original)
     return json.loads(json.dumps(data))
 
 
@@ -240,4 +304,4 @@ if __name__=='__main__':
     result=compute()
     if args.write:CERTIFICATE.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     else:assert result==json.loads(CERTIFICATE.read_text()),'certificate mismatch'
-    print('PASS: complete positive-weight normal rings at R2 and R3; new eight-dimensional component of multiplicity five.')
+    print('PASS: full R2/R3 normal rings, multiplicity-five eight-dimensional component, and exact R1 cubic transition.')

@@ -1,10 +1,10 @@
 # 四様体の全四次開部分：二元形式と21変数模型
 
-2026-12-07 / v0.20
+2026-12-07 / v0.21
 
 ## 確定した到達点
 
-証明の正本は [`papers/sections/fourfold-quartic-classification.tex`](../papers/sections/fourfold-quartic-classification.tex)、節 `sec:fourfold-quartic-classification`。四次開部分の全成分尽性は未完だが、全方向を保持した有限模型、二つの全層、新しい七次元全成分を得た。
+証明の正本は [`papers/sections/fourfold-quartic-classification.tex`](../papers/sections/fourfold-quartic-classification.tex)、節 `sec:fourfold-quartic-classification`。本ノートは全方向を保持した有限模型、二つの全層、七次元全成分Q7を扱う。[非零六次残余と全被約尽性](fourfold_quartic_nonzero.md) を合わせ、四次開の被約全成分は正確八つと決定した。
 
 - **全四次開のスキーム同型**：`Theta1` 係数非零部分は `Gm × A4 × X21`。最高係数と実際の平行移動4方向以外を除外していない。`X21` は三次残余8＋Gaussian定数3＋二次残余10の21変数、全98式で定義される。追加の非消失条件・Taylor切断はない。
 - **最初の14式の構造**：三次残余は `X=Sym5⊕Sym1`、二次残余は `K=Sym6⊕Sym2`。二元五次 `P`、一次 `L`、六次 `A`、二次 `T` を用いて、全14式そのものが `(A,P)_2−240 A L−450 T P=0` と `(A,P)_3−160(A,L)_1−60(T,P)_1=0` の係数と同じidealを生成する。transvectantの規格化・座標変換は本文に明記した。
@@ -66,12 +66,11 @@
 
 新Q7の四次rank4開では `P=0,T=(32/27)L²≠0`。既知C4では三次残余が零である。この全層を解く前にLを零と仮定すると、新成分を失う。
 
-## 次の着手先
+## 全四次分類への接続
 
-1. 未決層は `A≠0` で `(A,T)` が「非零六次純冪と零」の組でない場合。最初の14式は `X×K→Sym7⊕Sym5` という双線形写像なので、Kを固定した三次核から小切片を選べる。Gaussian定数3と残る84式も保持する。
-2. `X=0` の全even切片はGaussian定数3＋K10の13変数。全式を小行列式や二元形式の共変量へ書き直し、既知四次成分の閉包と照合する。一般点で三次核が零でも、特殊Kで生じる別成分を排除しない。
+[全被約尽性](fourfold_quartic_nonzero.md) では、A≠0の全軌道をa0=1,a1=0へ移し、even全ideal、Pに単純根がある切片の飽和、P=u⁵またはu³v²の全fiberを解いた。全even切片の被約台は正確五成分。Pの単純根がAの根にならない補題によって全層を覆い、Gaussian、C10、D_C、E9、C4、D_A、D_B、Q7の正確八全成分で尽くす。
 
-全even切片の素分解は完了していない。大きい中間出力は保存・主張根拠に用いず、全21模型から再生成する。
+未知の全成分は次数三以下に限られる。各既知四次成分の境界における全完成環・全特殊軌道は別に残る。最初の14式だけで尽性を主張せず、Gaussian定数3と残る84式を全て保持する。
 
 ## 再現
 
@@ -80,4 +79,4 @@ python3 scripts/verify_fourfold_quartic_classification.py
 python3 scripts/verify_fourfold_quartic_classification.py --export-singular /tmp/quartic_full.sing
 ```
 
-依存は既存のSymPy・python-flint。通常検証にSingularは不要。検証器は全Euler係数から各消去を再構成し、14式の有理線形包の一致、表現の三Lie作用、六次純冪・六次成分零の全fiber ideal、新Q7の全接・軌道・Pfaffianを確認する。巨大な展開式やCASの素分解結果を保存入力にしていない。公表上の新規性調査、形式証明器による検証、全四次rank4成分の尽性は未完。
+依存は既存のSymPy・python-flint。通常検証にSingularは不要。検証器は全Euler係数から各消去を再構成し、14式の有理線形包の一致、表現の三Lie作用、六次純冪・六次成分零の全fiber ideal、新Q7の全接・軌道・Pfaffianを確認する。巨大な展開式やCASの素分解結果を保存入力にしていない。この検証器の範囲は有限模型と指定fiberである。全四次開の被約尽性は新検証器と本文の全被覆証明を併用する。包括的な新規性調査と形式証明器による検証は未完。

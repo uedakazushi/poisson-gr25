@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-07 / v0.20
+% 2026-12-07 / v0.21
 \section{四様体の二次共変量零における全低次補正}
 \label{sec:fourfold-zero-covariant-corrections}
 
@@ -236,7 +236,7 @@ $K=H+2E^2$ と略記すると、その根基は次の五つの幾何的素イデ
 \text{枝}&0&1&2&3&4\\\hline
 \text{次元}&7&6&5&5&6\\
 \text{一般階数}&2&4&2&4&4\\
-\text{既知の帰属}&\mathcal C_{11}&\text{未決}&\text{Gaussian}&\text{未決}&\text{未決}
+\text{帰属}&\mathcal C_{11}&\text{未決}&\text{Gaussian}&\text{三成分の交叉}&\mathcal Z_8
 \end{array}
 \]
 となる。
@@ -264,10 +264,10 @@ $R=\bigcap_{i=0}^4\mathfrak p_i$ とすると、全九変数の有理数上の�
 ここでは巨大な全 Poisson ideal の primary decomposition を入力としていない。
 指定した五つの素イデアルの交わりと、有限個のイデアル包含を直接検証する。
 
-\subsection{残る三つの階数四の族}
+\subsection{三つの階数四の族と全成分への帰属}
 
 枝一・三・四の最高項の群軌道は二次元なので、その全群飽和閉包の次元はそれぞれ八・七・八である。
-これは全 Poisson 成分としての認証ではない。
+次元だけでは全 Poisson 成分としての認証にならない。
 枝一と枝三の Pfaffian はそれぞれ
 \[
  -B(a-E)^2(a+2E),\qquad
@@ -276,7 +276,10 @@ $R=\bigcap_{i=0}^4\mathfrak p_i$ とすると、全九変数の有理数上の�
 枝四では $D\ne0$ のとき $d$ の係数が $-243D^3/10$ であり、三乗ではない。
 $\mathcal C_{10,4}$ 上の Pfaffian は一つの多項式の三乗の錐に属し、この条件は閉である。
 従って三枝の一般点を同成分へ一律に包含させることはできない。
-他の既知の階数四成分への包含、または追加全成分の認証が次に残る。
+第\ref{sec:fourfold-zero-branch-membership}節では全五十六方向の完成局所環を決定し、
+枝四の全群飽和閉包を新しい八次元成分$\mathcal Z_8$へ同定する。
+枝三の稠密軌道を通る全成分も、正確に三つの既知成分であると決定する。
+枝一の全成分帰属は未決である。
 
 再現コードは \path{scripts/verify_fourfold_zero_covariant_corrections.py} である。
 \par

@@ -6,7 +6,8 @@ actual translations leave an exact 21-variable model, with all 56 Euler
 directions retained before elimination.  Its first 14 equations are two
 binary transvectant identities.  The pure-sextic and zero-sextic strata
 are solved completely; the latter gives a new smooth seven-dimensional
-rank-four component.  Exhaustiveness of the entire quartic open is open.
+rank-four component.  The remaining strata and reduced exhaustiveness
+are verified by verify_fourfold_quartic_nonzero.py and its geometric proof.
 """
 from argparse import ArgumentParser
 from fractions import Fraction as Q

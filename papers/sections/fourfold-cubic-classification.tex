@@ -1,0 +1,295 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.21
+\section{四様体の純三次分類と新しい九次元全成分}
+\label{sec:fourfold-cubic-classification}
+
+最高次数三の問題に対して、まず純三次部分の被約台を完全に分類する。
+そこには Gaussian 錐のほかに五次元と四次元の成分がある。
+四次元成分の稠密軌道における全低次補正を決定し、
+その軌道を境界に持つ新しい九次元の全 Poisson 成分を得る。
+純三次の分類を、低次項を許した全三次構造の分類とは区別する。
+
+\subsection{純三次部分の正確な三成分}
+
+$Q=\langle B_0,B_1,B_3\rangle$、
+$L=\langle B_2,B_4,B_5,B_6\rangle$ とすると、
+純三次部分は $W_3=\wedge^2Q\otimes L$ である。
+その Euler 添字を
+\[
+ (0,2,3,4,6,11,12,13,21,26,27,28)
+\]
+と並べ、対応する係数を $x_0,\ldots,x_{11}$ とする。
+階数二以下の純三次 Gaussian 錐は
+\[
+ \mathcal G^{(3)}_6=
+ \left\{\operatorname{rank}
+ \begin{pmatrix}
+ x_0&x_1&x_2&x_3\\
+ -x_4&x_5&x_6&x_7\\
+ -x_8&x_9&x_{10}&x_{11}
+ \end{pmatrix}\le1\right\}.
+\]
+ここで次の線形空間と純三次点を定める。
+\begin{align*}
+ L^{(3)}_4&=\langle\Theta_0,\Theta_2,\Theta_6,\Theta_{11}\rangle,\\
+ q_+&=\Theta_2-\Theta_6,&q_-&=\Theta_{12}-\Theta_{28},&q&=q_++q_-,\\
+ \mathcal B^{(3)}_5&=\overline{\operatorname{SL}_2\cdot L^{(3)}_4},&
+ \mathcal B^{(3)}_4&=
+ \overline{\operatorname{SL}_2\cdot\langle q_+,q_-\rangle}.
+\end{align*}
+添字の $4,5,6$ は各閉集合の次元を表す。
+これらを全 Poisson スキームの成分と数えるわけではない。
+
+\begin{theorem}\label{thm:fourfold-pure-cubic-three}
+純三次部分に全 Jacobi 条件を課したスキームの被約台は
+\[
+ \bigl(\Pois(Y_4)\cap W_3\bigr)_{\mathrm{red}}
+ =\mathcal G^{(3)}_6\cup\mathcal B^{(3)}_5\cup\mathcal B^{(3)}_4
+\]
+であり、右辺は正確に三つの既約成分である。
+$\mathcal B^{(3)}_5$ は既知の $\mathcal C_{10,4}$ に含まれる。
+$\mathcal B^{(3)}_4$ は $q$ の Levi 群による軌道を稠密開部分に持つ。
+純三次 Jacobi スキーム自体は非被約である。
+\end{theorem}
+
+\begin{proof}
+全 Jacobi 係数の線形包を取ると、イデアル $I$ は次の八式で生成される。
+\begin{align*}
+ &x_0x_6+x_1x_7+x_2x_4-x_3x_5+2x_4x_9-2x_5x_8,\\
+ &x_0x_7-2x_0x_9-2x_1x_8+x_3x_4,\\
+ &x_0x_{10}+x_1x_{11}+x_{11}x_4+x_2x_8-x_3x_9-x_7x_8,\\
+ &x_0x_{11}-2x_1x_7+2x_3x_5+x_3x_8-4x_4x_9+4x_5x_8,\\
+ &x_1x_6-x_{11}x_4-x_2x_5+x_7x_8,\\
+ &x_1x_{10}+2x_{10}x_4-x_2x_9-2x_6x_8,\\
+ &x_{10}x_4-x_{11}x_5+2x_2x_7-2x_3x_6-x_6x_8+x_7x_9,\\
+ &-2x_{10}x_3+x_{10}x_5+2x_{11}x_2-x_6x_9.
+\end{align*}
+Gaussian イデアル $J_6$ は表示した行列の全二次小行列式である。
+これは素で次元六であり、全 Jacobi と Pfaffian 条件を合わせた
+十八次元の二次式空間と一致する。
+
+残る二つの素イデアルを、実際の多項式写像の核として構成する。
+大域ベクトル場 $e,f$ の Lie 作用を $E,F$ と書き、
+\begin{align*}
+ \Phi_5(s_0,s_1,s_2,s_3,t)
+ &=\exp(tE)(s_0\Theta_0+s_1\Theta_2+s_2\Theta_6+s_3\Theta_{11}),\\
+ \Phi_4(s_0,s_1,t,r)
+ &=\exp(tE)\exp(rF)(s_0q_++s_1q_-)
+\end{align*}
+とする。$W_3$ 上で $E^6=F^6=0$ なので、両式は有限多項式である。
+$L^{(3)}_4$ は $F$ と対角群で保たれるため、
+$\Phi_5$ の像の閉包は $\mathcal B^{(3)}_5$ である。
+また $q_+,q_-$ の $h$ 重みは $3,-3$、中心重みはともに $5$ である。
+従って $s_0s_1\ne0$ の全ての点は $q$ の Levi 軌道に属し、
+Gauss 分解から $\Phi_4$ の像の閉包は $\mathcal B^{(3)}_4$ である。
+両写像の微分はそれぞれ
+$(1,0,0,1,0)$、$(1,1,0,0)$ で階数五・四を持つ。
+その座標環写像の核を $J_5,J_4$ とすれば、
+標的の多項式環が整域なので両核は素であり、次元も五・四となる。
+全八式への代入は恒等的に零である。
+
+残る根基の一致は、次の完全なイデアル所属計算で確かめる。
+各 $J_i$ を上のグラフイデアルから消去して構成し、
+$R=J_6\cap J_5\cap J_4$ と置く。
+有理数体上の次数逆辞書式順序で、$I,J_5,J_4,R$ の
+簡約標準基底の本数は順に $115,49,24,71$ となる。
+$I\subset R$ を確認した上で、$R$ の生成元を $I$ で簡約して得る
+五十九個の非零剰余 $n_i$ は全て
+\[
+ n_i^3\in I
+\]
+を満たす。従って $R\subset\sqrt I$、ゆえに $\sqrt I=R$ である。
+ある $n_i^2$ は $I$ に入らないので、$I\ne\sqrt I$ でもある。
+ここから nilradical 全体の三乗零を主張することはしない。
+
+最後に、$\Theta_0+\Theta_{11}\in\mathcal B^{(3)}_5$ は
+Pfaffian $Q_0^3\ne0$ を持ち、$q\in\mathcal B^{(3)}_4$ も階数四である。
+$q$ を $J_5$ へ代入すると単位イデアルを得るため
+$q\notin\mathcal B^{(3)}_5$ である。
+これらと次元から三成分間の包含を全て排除できる。
+$L^{(3)}_4\subset L_6$ と $\mathcal C_{10,4}=\overline{G L_6}$ から
+$\mathcal B^{(3)}_5\subset\mathcal C_{10,4}$ も従う。
+\end{proof}
+
+\subsection{九次元の全成分}
+
+\begin{theorem}\label{thm:fourfold-cubic-nine-component}
+\[
+ \beta=\Theta_1+\Theta_2-\Theta_6+\Theta_{12}-\Theta_{28},\qquad
+ \mathcal E_{9,4}=\overline{(G\times\mathbb G_m)\cdot\beta}
+\]
+と置く。$\mathcal E_{9,4}$ は一般階数四・次元九の全 Poisson 成分であり、
+その稠密 $G\times\mathbb G_m$ 軌道上で全 Poisson スキームは滑らかである。
+既知の九次元成分 $D_C$ とは異なる。
+また $q$ もこの成分の滑らかな点であり、$Gq$ は次元八である。
+\end{theorem}
+
+\begin{proof}
+$q_+,q_-$ および $\Theta_1$ の全相互 Jacobi 括弧は零である。
+$q$ と $\beta$ の両点で、全五十六方向から計算すると
+\[
+ \operatorname{rank}D_q=\operatorname{rank}D_\beta=47,\qquad
+ \dim Gq=\dim G\beta=8,
+\]
+であり、両方で $\Theta_1$ は $G$ 軌道接空間の外にある。
+従って $G$ 作用と実際の Poisson 直線 $q+s\Theta_1$ の微分は九次元を張り、
+全接空間の上界九と一致する。
+$\beta$ ではスカラー方向も $G$ 軌道接の外にあり、
+$G\times\mathbb G_m$ 軌道の次元は九である。
+これにより全局所環の正則性・唯一性と全成分性を得る。
+$q$ の Pfaffian は非零であり、その最高次数六の部分は
+$\beta$ の Pfaffian にも残るので、両点とも階数四である。
+
+四次最高項を $\Theta_1$ と正規化したとき、三次項の
+\[
+ W_3/\langle\mathcal L_{\partial_a}\Theta_1,
+ \mathcal L_{\partial_b}\Theta_1,
+ \mathcal L_{\partial_c}\Theta_1,
+ \mathcal L_{\partial_d}\Theta_1\rangle
+\]
+における像が零であることは $G$ 不変な閉条件である。
+既知の $D_C$ の稠密 $H$ 軌道はこの条件を満たす。
+一方、$\beta$ の三次項の像は
+$2\Theta_2-2\Theta_{28}\ne0$ である。
+従って $D_C\ne\mathcal E_{9,4}$。
+他の既知全成分とは次元が異なる。
+
+中心の chart 一様拡大 $\delta=s$ と全体スカラー $s^{-1}$ を
+$\beta$ に作用させると、$s\ne0$ で $q+s\Theta_1$ を得る。
+従って $s=0$ の極限 $q$ は $\mathcal E_{9,4}$ に属する。
+上の全接次元九と実族の次元から、$q$ でも全スキームは正則である。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-cubic-nine-isomorphism}
+$\mathcal E_{9,4}$ の $G$ に関する全一般安定化群は $\mu_3$ である。
+稠密な $G\times\mathbb G_m$ 軌道上の代表を $\lambda\beta$ と取ると、
+\[
+ \lambda\beta\simeq_G\mu\beta
+ \quad\Longleftrightarrow\quad \mu=\lambda\ \text{または}\ \mu=-\lambda.
+\]
+\end{proposition}
+
+\begin{proof}
+四次の規格化に用いる一意な並進を行うと、
+三次残余の二元形式は
+\[
+ P=2uv(u^3-v^3),\qquad L=0
+\]
+となる。$\omega^3=1$, $\omega\ne1$ とする。
+$P$ の五根 $\{0,\infty,1,\omega,\omega^2\}$ を保つ
+$\operatorname{PGL}_2$ 変換は正確に
+\[
+ z\longmapsto\omega^kz,\qquad
+ z\longmapsto\omega^k/z\qquad(k=0,1,2)
+\]
+の六つである。この有限判定は、相異なる三点の像の全六十通りから
+M\"obius 変換を構成し、残る二点の像を $\mathbb Q(\sqrt{-3})$ 上で
+確認することで直接検証できる。
+
+Levi 作用を $\delta\operatorname{Sym}^3(g)$, $g\in\operatorname{SL}_2$ と書く。
+三次残余上の作用は $\delta\operatorname{Sym}^5(g)$、
+最高四次係数上の作用は $\delta^2$ である。
+上の六変換の $\operatorname{SL}_2$ 持上げについて、
+$P$ 上の固有値を $\varepsilon$ とすると、
+回転三つでは $\varepsilon^2=1$、反転三つでは $\varepsilon^2=-1$ である。
+例えば射影代表の行列式はそれぞれ $\omega^k,-\omega^k$、
+$P$ の倍率は $\omega^k,-\omega^k$ なので、この等式が従う。
+
+$\lambda\beta$ を $\mu\beta$ へ移すには
+$\mu/\lambda=\delta^2$ および $\delta\varepsilon=\mu/\lambda$ が必要だから、
+$\delta=\varepsilon$、$\mu/\lambda=\pm1$ である。
+並進は最高四次項と三次項から一意に決まる。
+$\mu=\lambda$ の場合に残る三回転は、実際に $\beta$ を固定する
+chart 作用 $(a,b,c,d)\mapsto(a,\omega^kb,\omega^{2k}c,d)$ で実現される。
+$(\delta,g)$ と $(-\delta,-g)$ は同じ chart 作用なので、
+余分な二重被覆は数えず、全安定化群は $\mu_3$ となる。
+
+反転による符号の実現も明示できる。
+Weyl 元 $w=\exp(e)\exp(-f)\exp(e)$ は
+$q_+\mapsto q_-$、$q_-\mapsto-q_+$、$\Theta_1\mapsto\Theta_1$ と作用する。
+$h(i)w$ は $q\mapsto iq$ なので、中心 $\delta=i$ を合わせると
+$\beta\mapsto-\beta$ となる。これで十分性も従う。
+\end{proof}
+
+\subsection{稠密な三次最高項に対する全補正}
+
+\begin{proposition}\label{prop:fourfold-cubic-c4-fiber}
+最高三次項を $q$ と固定した、次数三以下の全 Poisson スキームの
+ファイバーは $\mathbb A^4$ であり、全て実際の平行移動で得られる。
+同じ結論は $q$ の Levi 軌道の全点で成り立つ。
+従って $\mathcal B^{(3)}_4$ のこの稠密開軌道の上にある構造全体は
+一つの $G$ 軌道 $Gq$ であり、$\mathcal E_{9,4}$ の境界に属する。
+\end{proposition}
+
+\begin{proof}
+一般の補正を $q+\pi_2+\pi_1+\pi_0$ と書く。
+$[q,-]$ の次数 $0,1,2,3,4$ の各部分での階数は
+\[
+ (6,16,17,8,0)
+\]
+である。次数四の Jacobi 条件は $[q,\pi_2]=0$ であり、
+その核は四次元である。
+独立な四つの並進微分 $\mathcal L_{\partial_a}q,\ldots,
+\mathcal L_{\partial_d}q$ がこの核を張る。
+従って一意な並進によって $\pi_2$ を零にできる。
+並進とその逆は全座標上で有限多項式なので、この操作はスキーム上で有効である。
+残った $q+\pi_1+\pi_0$ について、次数三の条件
+$[q,\pi_1]=0$ と上の階数十六から $\pi_1=0$、
+次数二の条件 $[q,\pi_0]=0$ と階数六から $\pi_0=0$ となる。
+従って全ファイバーは並進四座標の多項式環である。
+Levi 同変性によって稠密軌道全体へ移せる。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-cubic-b5-generic-fiber}
+$\mathcal B^{(3)}_5$ の幾何的一般点において、
+最高三次項を固定した全低次補正のファイバーは
+\[
+ \mathbb A^4\times\operatorname{Spec}K[\epsilon]/(\epsilon^2)
+\]
+である。ただし $K$ はその幾何的一般点の体である。
+被約ファイバーは全て実際の並進からなり、$\mathcal C_{10,4}$ に属する。
+\end{proposition}
+
+\begin{proof}
+次の二つの多項式族を取る。
+\begin{align*}
+ q_t&=\Theta_0+t(\Theta_2+\Theta_6)+\Theta_{11},\\
+ N_t&=-t\Theta_5+t\Theta_8+3\Theta_9-\Theta_{14}-\Theta_{15}+3t\Theta_{16}.
+\end{align*}
+全 $\C[t]$ 上で $[q_t,q_t]=[q_t,N_t]=0$ である。
+$t=2$ では Levi 軌道の四方向と $\partial_tq_t$ が独立な五方向を張るので、
+この族の Levi 飽和は $\mathcal B^{(3)}_5$ に稠密である。
+従って $\C(t)$ 上で全固定最高項ファイバーを求めればよい。
+
+$t=2$ において、次数 $0,1,2$ の $[q_t,-]$ の階数は $6,16,16$ である。
+また四つの並進微分と $N_t$ は独立である。
+これらは全 $t$ で二次核に入るため、$\C(t)$ 上で二次核全体を張る。
+一意な並進によって二次補正を $uN_t$ へ移す。
+次数三の Jacobi 条件は、一次補正 $\pi_1$ に関して
+\[
+ 2[q_t,\pi_1]+u^2[N_t,N_t]=0
+\]
+となる。$t=2$ で、一次十六方向の Jacobi 像に $[N_t,N_t]$ を加えた
+行列の階数は十七である。従って関数体上の余像も非零であり、
+この式は $u^2=0$ を含意する。
+一次 Jacobi 写像は単射なので、次に $\pi_1=0$ を得る。
+定数 Jacobi 写像も単射であり、次数二の条件から定数補正も零になる。
+逆に $u^2=0$ の上で $q_t+uN_t$ は全 Jacobi 条件を満たす。
+従って残余イデアルそのものが $(u^2)$ であり、主張の全ファイバーを得る。
+ここで標本の非零小行列式は関数体上の階数の下界にのみ用い、
+Jacobi 写像の階数の上界は全パラメータの五つの核恒等式で与えている。
+\end{proof}
+
+全三次最高項の低次補正を閉じるには、
+$\mathcal G^{(3)}_6$ および
+$\mathcal B^{(3)}_5,\mathcal B^{(3)}_4$ の残る特殊層における
+全ファイバーを調べる必要がある。
+一般の Gaussian 三次点は全 Poisson スキームで接次元十六を持つため、
+新たな全成分の捕捉にはその接跳躍層が重要となる。
+本節の純三次分類だけから全三次層の尽性を結論しない。
+
+再現コードは \path{scripts/verify_fourfold_cubic_classification.py} である。
+\par
+証明書は \path{certificates/fourfold_cubic_classification.json} に置く。
+通常実行でも Euler 基底から全八式、両多項式像の核、
+根基の両包含、全接空間、群作用と全六十個の三点像を再生成する。

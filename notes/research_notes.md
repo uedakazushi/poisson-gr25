@@ -1,12 +1,14 @@
 # 次数5 del Pezzo 多様体の Poisson 構造：現行研究ノート
 
-2026-12-07 / v0.20
+2026-12-07 / v0.21
 
 本文に証明のある内容は `papers/poisson-gr25.tex` のラベルを参照する。本書は未解決の核心、今後有効な構成、誤った尽性を避けるための障害をまとめる。
 
 ## 現在の入口
 
-現在の入口は [四・五・六様体の内在的分類](intrinsic_classification.md)。四様体の全成分下界は24（16,11,10,9,8×11,7×9）で、一般rank2全成分は [被約全分類](fourfold_rank_two_classification.md) による正確四つ、一般rank4は20成分を認証している。[冪零最高項](fourfold_nilpotent_corrections.md) から滑らかな7成分四つ、[一次層](fourfold_affine_components.md) から一般重複度3の7成分二つを得た。後二者の全完成環は七変数正則因子と二変数平方零環の積であり、一般安定化群はGa×μ2。全非零二次最高項の補正fiberは決定したが、[零共変量](fourfold_zero_covariant_corrections.md) のΘ7に残る三rank4枝の全成分帰属は未決である。[全四次21変数模型](fourfold_quartic_classification.md) からさらに滑らかな7次元成分Q7を得て、Sym6残余零のrank4全層も既知C4とQ7で尽くした。次は最上位14式をtransvectantで層別し、Sym6残余非零の残る型・三次最高項・全一次modular四模型を調べる。[全22変数Pfaffian開](fourfold_rank_four_local.md) と一般重複度4の [10成分](fourfold_quartic_ten_component.md) も併用する。rank2の全境界の厚み・特殊軌道は別に残る。
+現在の入口は [四・五・六様体の内在的分類](intrinsic_classification.md)。四様体の全成分下界は26（16,11,10,9×2,8×12,7×9）で、一般rank2全成分は [被約全分類](fourfold_rank_two_classification.md) による正確四つ、一般rank4は22成分を認証している。[四次開の全尽性](fourfold_quartic_nonzero.md) は正確八成分で完了し、未知の全成分は次数三以下に限られる。[純三次の三成分分類](fourfold_cubic_classification.md) から新しい滑らかな9次元全成分E9を得た。一般安定化μ3、一般同型λ~−λ、B4の稠密最高項の全fiberはA4、B5の幾何的一般最高項ではA4×双数環である。[Θ7の全局所解析](fourfold_zero_branch_membership.md) はR3を新しい8次元全成分Z8へ同定し、全完成環C[[8,u,v]]/(uv,u³,v³)、一般重複度5、稠密G軌道・安定化μ3を与える。R2には既知三成分が通り、法被約台は通常三重点、nilradicalは平方零・長さ2。[次数一以下のrank4被約台](fourfold_affine_classification.md) は正確23成分（8×2,7×21）だが、全成分数へ加算しない。
+
+四様体で次に扱うのはGaussian三次最高項の接跳躍、B5特殊値・B4境界、Θ7のR1、アフィン23部分の全成分帰属である。R1の一点からの実三次曲線は最高項がΘ0とLevi共役であり、特異Gaussian三次層へ接続する。曲線の全係数・恒等式を [零共変量のノート](fourfold_zero_branch_membership.md) に保持する。既存の [冪零最高項の全fiber](fourfold_nilpotent_corrections.md)、[一次二成分の重複度3](fourfold_affine_components.md)、[全22変数Pfaffian開](fourfold_rank_four_local.md)、[C10の一般重複度4](fourfold_quartic_ten_component.md) を併用する。rank2を含む全境界の厚み・特殊軌道は別に残る。
 
 五様体は全126変数・450二次式、定数A10の全成分捕捉、認証済みGaussian21と16次元二成分を用いる。[定数軌道と接層](fivefold_constant_strata.md) では半単純水平成分の全G同型条件、一般A3/S2、全接38/39の跳躍直線を決定した。明示定数点の全28法模型はBianchi恒等式で高々127式・正重み≤5へ縮約する。全展開・全局所枝、特殊定数層は未決。[Ga4固定全scheme](fivefold_radical_fixed.md) の正規被約台dim12とVeronese上の平方零canonical nilradical、[全局所模型](fivefold_full_local.md) の全接35標本の局所上界24も保持する。
 

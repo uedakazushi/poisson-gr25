@@ -1,6 +1,6 @@
 # 四様体：新しい四次十次元成分と一般重複度四
 
-2026-12-07 / v0.20。証明の正本は `papers/sections/fourfold-quartic-ten-component.tex`。
+2026-12-07 / v0.21。証明の正本は `papers/sections/fourfold-quartic-ten-component.tex`。
 主定理は `thm:fourfold-quartic-ten-component`、一般同型は
 `prop:fourfold-quartic-ten-isomorphism`。
 
@@ -71,11 +71,11 @@ rank4でも三次残余を零にする正規化は一般にできない。
 
 純三次の全12方向はTheta1とSchouten可換で、純三次Jacobiは独立8式。
 `Theta0+Theta11` は純三次rank4点であり、これにTheta1を加えたものがq0。
-この入口は有用だが、純三次idealの全primary分解は未完であり、本成分の証明には使わない。
+[純三次の被約分類](fourfold_cubic_classification.md) は正確三成分を与え、本成分に含まれるB5と新E9を与えるB4を区別する。純三次の全primary分解は未決であり、本成分性の証明の入力にはしない。
 [全四次21変数模型](fourfold_quartic_classification.md) は全98式まで再生成できる。
 rank4開では、本成分への所属と二次残余のSym2成分零・Sym6成分非零純冪が同値である。
 固定純冪fiberはA3と双数の積だが、これは全成分の一般横断長さ4とは異なる。
-次は非純冪残余と三次最高項を調べ、全模型の一括素分解を再開条件にはしない。
+[四次開の被約尽性](fourfold_quartic_nonzero.md) は正確八成分で完了した。次は三次最高項の特殊層と各成分の境界を調べ、全模型の一括素分解を再開条件にはしない。
 
 ## 再現
 
