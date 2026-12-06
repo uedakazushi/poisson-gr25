@@ -1,8 +1,8 @@
 # 線形切断と V5：一次文献・主張の範囲
 
-2026-12-06 / v0.12
+2026-12-06 / v0.13
 
-証明の正本は `papers/sections/linear-section-euler.tex`、`linear-section-restriction.tex`、`linear-section-v5.tex`。本ノートは引用箇所、既知結果との境界、未決点を保持する。
+証明の正本は主原稿の `linear-section-*.tex` 各節。本ノートは引用箇所、既知結果との境界、未決点を保持する。
 
 ## 1. V5 の既知分類
 
@@ -80,11 +80,13 @@ Adrien Dubouloz, Takashi Kishimoto, Pedro Montero, *Del Pezzo quintics as equiva
 | Gr 錐の二次 ideal | 次元35 |
 | Aff を張る A³ への制限 | 階数6 |
 | 被約和の二次 ideal | 次元 `35−6+1=30` |
-| 自然な Jacobi ideal の二次部分 | `h0(OY(2))=23` より次元≤23 |
-| nilradical の二次部分 | 次元≥7。斉次性から原点局所でも消えない |
+| 自然な Jacobi ideal の二次部分 | 文献から上界23、`prop:v5-euler-exact-ideal` の全係数計算で正確23 |
+| nilradical の二次部分 | 正確7次元。斉次性から原点局所でも消えない |
 | 二つの被約成分の scheme 論的交叉 | `Spec C[x,y,z]/(x,y,z)²`、長さ4 |
 
-これらは既知式からの本稿の帰結であり、先行性は未確認。全 nilradical、その指数、原点以外の厚み、embedded primes は未決。二成分別の section を被約和全体へ貼り合わせるには、長さ4の交叉上での整合性が必要であり、原点での値の一致だけでは足りない。Artin 基底上の任意の Poisson 族の持上げ、全 Poisson スキームへの一つの section、平坦性・滑らかさも未決である。
+これらは既知分類・式と本稿の全係数計算による帰結であり、先行性は未確認。V5の全 nilradical、その指数、原点以外の厚み、embedded primes は未決。自然な二 section は長さ4の交叉上で一致しないことを、差の一次階数3で決定した。さらに全七パラメータのSL2同変線形分裂のJacobi条件に矛盾があるため、被約和にも原点近傍の同変正則sectionは存在しない（`thm:v5-no-equivariant-section`）。これはMayanskiyの分類そのものの主張ではない。任意の非同変sectionとArtin基底上の任意の族の持上げは未決である。
+
+四様体の零fiberの被約二成分・nilradical四乗零、五様体のCartan全パラメータfiber・非連結fiberは、全35/15核方向のJacobi式から本稿で得た具体的分類である。これらを先行文献の定理として帰属させず、先行性の包括的確認は残す。滑らかな埋込みの標準形への帰着にのみDKM24を用いる。五様体の零fiber全点での非平坦性と、全余次元での原点の形式的非滑らかさは `linear-section-incidence.tex` の証明による。幾何点の延長可能性を否定するものではない。
 
 有限計算の再現：
 

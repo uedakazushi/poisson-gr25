@@ -1,6 +1,6 @@
 # poisson-gr25
 
-2026-12-06 / v0.12
+2026-12-06 / v0.13
 
 ## 最優先目標
 
@@ -12,14 +12,16 @@
 
 | dim Y | 全bivectorの次元 | 制限核の次元 | 全Poisson延長の状態 |
 | ---: | ---: | ---: | --- |
-| 5 | 126 | 15 | 未決。零構造の全延長fiberは被約Veronese錐A5/{±1}、固定Yの群で三軌道 |
-| 4 | 56 | 35 | 未決。Euler延長の失敗と核補正の明示例 |
-| 3（V5） | 21 | 60 | 全幾何点が延長。既知被約二成分ごとにsection |
+| 5 | 126 | 15 | 全延長可能性は未決。零fiberは被約Veronese錐。Cartan三パラメータ族の全非零fiberを九例外点込みで分類 |
+| 4 | 56 | 35 | 全延長可能性は未決。零fiberは被約化して次元6/4の二成分。全nilradicalの四乗は零、四次元成分の一般重複度4 |
+| 3（V5） | 21 | 60 | 全幾何点が延長。被約和にも原点近傍のSL2同変sectionは存在しない |
 | 2 | 6 | 90 | 全PoissonスキームA6に線形section |
 
-四・五様体では全延長を核15/35変数の二次方程式で記述する。特定のEuler延長が非Poissonであっても、別の延長が存在する場合がある。V5の自然なPoissonスキームは原点で非被約で、少なくとも7次元の二次冪零元を持つ。被約二成分の交叉は長さ4の一次近傍である。これらの帰結の新規性は未確認であり、全schemeへのsectionやArtin基底上の任意の族の持上げは主張しない。
+四・五様体では全延長を核15/35変数の二次方程式で記述し、任意の非空fiberの次元はそれぞれ6/5以下となる。五様体のCartan族では一般fiberが長さ3の非被約一点、九つの例外射影パラメータでは長さ4/5の一点や、頂点だけに冪零構造を持つ直線・二次曲面錐となる。別の非零構造では、fiberはアフィン直線と非被約二次曲面錐の非連結和である。制限写像は五様体の零fiberの全点で非平坦、全余次元c=1〜4で零bivectorにおいて形式的非滑らかである。
 
-現在は、この全延長fiberと相対incidenceを優先する。[研究の入口](notes/linear_sections.md)、[全線形空間と明示計算](notes/linear_section_restriction.md)、[Euler延長](notes/linear_section_euler.md)、[V5・一次文献](notes/linear_section_literature.md) を参照。完全分類の原目標と既知33成分の証明も保持する。
+V5の自然なPoissonスキームは原点で非被約で、二次冪零元は正確に7次元である。被約二成分の交叉は長さ4であり、EulerとLie作用によるsectionはそこで一致しない。全七パラメータの同変線形分裂を調べ、被約和にもSL2同変な局所正則sectionがないことを証明した。任意の非同変sectionやArtin基底上の任意の族の持上げは未決である。特定のEuler延長の失敗を延長不能と混同せず、今回のfiberの二成分をambientの33成分に加算しない。具体的な新結果の先行性は未確認である。
+
+現在は、この全延長fiberと相対incidenceを優先する。[研究の入口](notes/linear_sections.md)、[余次元2の零fiber](notes/linear_section_codim2_zero.md)、[非零fiber](notes/linear_section_nonzero_fiber.md)、[V5の族と同変障害](notes/linear_section_v5_families.md)、[一次文献](notes/linear_section_literature.md) を参照。完全分類の原目標と既知33成分の証明も保持する。
 
 ## ambientの現在の到達点
 

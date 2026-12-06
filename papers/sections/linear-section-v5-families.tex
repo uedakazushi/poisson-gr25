@@ -1,0 +1,291 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.13
+\section{\texorpdfstring{$V_5$}{V5}上の族と同変sectionの障害}
+\label{sec:linear-section-v5-families}
+
+この節では固定した滑らかな$V_5\subset X=\Gr(2,5)$を扱う。
+$W'=H^0(Y,\wedge^2T_Y)$、$K_Y=\ker(r_Y\colon W_Y\to W')$と書き、
+系\ref{cor:linear-section-all-euler-splitting}のEuler線形分裂を$s_E$と書く。
+前節の二成分上のsectionは、長さ4の交叉上で一致しない。
+さらに、同変な線形分裂をすべて許しても、被約な二成分の和全体に対する
+同変Poisson sectionは存在しないことを示す。
+非同変sectionの不存在や、任意のArtin基底上の族の延長不能性は主張しない。
+
+\subsection{Euler像のJacobi idealと二つのsectionの差}
+
+補題\ref{lem:v5-equivariant-model}の模型を、
+$v_i=x^{4-i}y^i$、$0\le i\le4$によって具体化する。
+$\mathfrak{sl}_2$の三行列は
+\[
+ h=\operatorname{diag}(4,2,0,-2,-4),\qquad
+ e_{i-1,i}=i,\qquad f_{i+1,i}=4-i
+\]
+であり、表示していない成分は零とする。
+不変対称形式の反対角成分を$(-1)^i/\binom4i$に取ると、netは
+\begin{equation}\label{eq:v5-families-net}
+ \ell_0=p_{12}-2p_{03},\qquad
+ \ell_1=p_{13}-8p_{04},\qquad
+ \ell_2=p_{23}-2p_{14}
+\end{equation}
+となる。$p_{01}=1$の標準chartを
+$\left(\begin{smallmatrix}I_2\\X\end{smallmatrix}\right)$、
+$X$の行優先座標を$x_0,\ldots,x_5$とすれば、$Y$への制限は
+\begin{equation}\label{eq:v5-families-chart}
+ x_0=-2x_3,\qquad x_2=-8x_5,\qquad
+ x_4=x_3^2-4x_1x_5
+\end{equation}
+で与えられる。従ってこのchartの$Y$は$\A^3$である。
+
+$A/L$の基底を
+\[
+ (q_0,\ldots,q_6)=(p_{01},p_{02},p_{03},p_{04},p_{14},p_{24},p_{34})
+\]
+で表し、$0\le a<b\le6$に対する
+$\Phi(\ell_0,\ell_1,\ell_2,q_a,q_b)$を辞書順に
+$\Theta_0,\ldots,\Theta_{20}$とする。
+$\beta_i=r_Y(\Theta_i)$は$W'$の基底であり、$s_E(\beta_i)=\Theta_i$である。
+この定義は随伴に伴う全体の符号を、実際の制限によって固定している。
+
+\begin{proposition}[Euler像の正確なideal]
+\label{prop:v5-euler-exact-ideal}
+$s_E$によるambient Jacobi idealの引戻しは、35個のPl\"ucker二次式で
+生成される$\operatorname{Cone}\Gr(2,7)$のidealと一致する。従って
+\[
+ s_E^{-1}\bigl(\Pois(X;Y)\bigr)=C_{\mathrm{Rat}}(Y)
+\]
+はスキームとしての等式である。
+一方、内在的なJacobi ideal $J$の二次部分は正確に23次元であり、
+\[
+ \dim_\C J_2=23,\qquad \dim_\C(\sqrt J/J)_2=7.
+\]
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:v5-families-net}から$\Theta_i$の15個の多項式係数を作り、
+$\sum z_i\Theta_i$のJacobi式の各chart単項式の係数を、
+$z_i z_j$の線形結合として並べる。
+この行空間の$\Q$上の階数は35であり、
+35個のPl\"ucker二次式の行空間との両包含が成立する。
+両idealは二次式で生成されるので、これによりideal自体の一致を得る。
+
+同じJacobi式の係数に\eqref{eq:v5-families-chart}を代入した行空間の
+階数は23である。全$\Theta_i$は$Y$に接するため、この制限は内在的な
+Jacobi写像と一致する。また$\wedge^3T_Y\to\wedge^3T_X|_Y$は単射であり、
+稠密chartへの制限でも大域切断は失われない。
+従って、この階数は$\dim J_2$そのものである。
+$\dim(\sqrt J)_2=30$は命題\ref{prop:v5-nonreduced-origin}による。
+
+ここで用いた有限計算は、
+\path{scripts/verify_linear_section_v5_families.py}
+の\path{model_and_gluing}で、既存のGaussian写像と
+Schouten係数式から有理数上で再生成する。
+零判定と行空間の両包含を検査しており、有限体上の階数の推測ではない。
+入力のnet、基底順序、階数および以下の明示係数は
+\path{certificates/linear_section_v5_families.json}に記録している。
+\end{proof}
+
+$\Pi=\rho_Y^{\wedge2}(\wedge^2\mathfrak{sl}_2)$と置く。
+命題\ref{prop:v5-affine-lift}の線形写像を$\Pi$全体にも$s_{\mathrm{Aff}}$と書く。
+
+\begin{proposition}[長さ4の交叉上での不一致]
+\label{prop:v5-sections-do-not-glue}
+差$s_{\mathrm{Aff}}-s_E|_\Pi\colon\Pi\to K_Y$は階数3を持つ。
+従って、$C_{\mathrm{Rat}}(Y)$上のEuler sectionと
+$C_{\mathrm{Aff}}(Y)$上のLie代数作用によるsectionは、
+両成分のスキーム論的交叉上で一致しない。
+特に、この二つのsectionは被約和全体へ貼り合わさらない。
+\end{proposition}
+
+\begin{proof}
+$\rho^{\wedge2}$の符号はベクトル場の作用を準同型にするか
+反準同型にするかによらない。
+$\rho_Y(h)\wedge\rho_Y(e)$、$\rho_Y(h)\wedge\rho_Y(f)$、
+$\rho_Y(e)\wedge\rho_Y(f)$の$\beta_i$座標は、それぞれ
+\begin{align*}
+ &\tfrac34\beta_{10}-\tfrac54\beta_{13}+\tfrac{15}2\beta_{15},\\
+ &\tfrac34\beta_4-\tfrac54\beta_8+\tfrac{15}2\beta_{11},\\
+ &\tfrac98\beta_5-\tfrac12\beta_9+\tfrac58\beta_{12}.
+\end{align*}
+同じ式で$\beta_i$を$\Theta_i$に置き換えたEuler liftと、
+ambientの三つのLie bivectorとの差を計算すると、
+$Y$への制限はすべて零で、三つの差は$\Q$上線形独立である。
+これは上記検証器で15成分の多項式列の階数として確認できる。
+
+交叉は$\Spec\C[\Pi]/\mathfrak m_\Pi^2$であるから、
+原点を零へ写す二つの線形写像がこの交叉上で一致することは、
+$\Pi$上の一次部分が一致することと同値である。
+上の階数3はこれを否定する。
+\end{proof}
+
+例えば、$\rho_Y(h)\wedge\rho_Y(e)$はPoissonであるが、
+そのEuler liftの2倍した座標Jacobi式では、成分$(0,1,2)$の
+$x_3^2x_4$の係数が720となる。
+Lie bivectorによるPoisson liftは存在するので、これは延長不能例ではない。
+命題\ref{prop:v5-euler-exact-ideal}は、実際には
+$C_{\mathrm{Aff}}(Y)$の全非零点でEuler liftが非Poissonになることを示す。
+
+\subsection{原点を通るsectionの一次部分}
+
+\begin{lemma}[二次錐のsectionの線形化]
+\label{lem:quadratic-section-linearization}
+$r\colon W\to V$を線形全射、$Z\subset W$を二次斉次方程式で定まる
+閉部分スキーム、$T\subset V$を一次方程式を持たない斉次錐とする。
+$T$の原点を含む開近傍$U$上の正則射$s\colon U\to Z$が、
+$r\circ s$は包含$U\hookrightarrow V$と一致するという条件と
+$s(0)=0$を満たすなら、
+その微分$D=d_0s\colon V\to W$は$rD=\mathrm{id}$を満たし、
+$D|_T$は$T\to Z$を定める。
+群作用と$s$が同変なら$D$も同変である。
+\end{lemma}
+
+\begin{proof}
+原点で完成し、$s$の成分を一次部分$D$と次数2以上の部分に分ける。
+$r\circ s=\mathrm{id}$の一次部分が$rD=\mathrm{id}$である。
+$Z$の任意の二次方程式$Q$について、$Q\circ s$の次数2の部分は
+$Q\circ D$である。$T$のideal $I_T$は斉次なので、完成局所環での
+この零関係から$Q\circ D\in(I_T)_2$を得る。
+従って$D(T)\subset Z$はスキームとして成立する。
+最後の主張は同変射の原点での微分から従う。
+\end{proof}
+
+\begin{corollary}[Euler sectionの延長の不存在]
+\label{cor:v5-euler-section-no-extension}
+$\Pois(Y)_{\mathrm{red}}$の原点の開近傍において、
+$C_{\mathrm{Rat}}(Y)$上で$s_E$に一致する$r_Y$の正則sectionは存在しない。
+この主張ではsectionの同変性を仮定しない。
+\end{corollary}
+
+\begin{proof}
+そのようなsectionは原点を零へ写す。
+$C_{\mathrm{Rat}}(Y)$には一次方程式がないため、その原点での接空間は
+$W'$全体であり、sectionの微分は$s_E$と等しい。
+補題\ref{lem:quadratic-section-linearization}によれば、$s_E$は
+被約和全体をPoisson構造へ写さなければならない。
+命題\ref{prop:v5-euler-exact-ideal}に矛盾する。
+\end{proof}
+
+\subsection{すべての同変線形分裂に対する障害}
+
+$U_d=\operatorname{Sym}^d\C^2$と書く。
+\begin{lemma}\label{lem:v5-equivariant-splittings}
+同変模型では
+\begin{align*}
+ W'&=U_{10}\oplus U_6\oplus U_2,\\
+ K_Y&=U_{10}\oplus U_8\oplus3U_6\oplus2U_4\oplus3U_2.
+\end{align*}
+従って、$r_Y\colon W_Y\to W'$の$\SL_2$同変な線形分裂全体は
+7次元アフィン空間であり、$W_Y^{\SL_2}=0$である。
+\end{lemma}
+
+\begin{proof}
+$W'=\wedge^2U_6=U_{10}\oplus U_6\oplus U_2$である。
+制限の核を与えるKoszul完全列の二つの項は、同変表現として
+$L\otimes H^0(X,\wedge^2T_X(-1))$と
+$\wedge^2L\otimes H^1(X,\wedge^2T_X(-2))$である。
+ここで$L=U_2$、後二者はそれぞれ
+$\operatorname{Sym}^2U_4=U_8\oplus U_4\oplus U_0$と$U_4$である。
+Clebsch--Gordan公式と$\SL_2$表現の完全可約性により、表示した$K_Y$の分解を得る。
+従って$\dim\operatorname{Hom}_{\SL_2}(W',K_Y)=1+3+3=7$である。
+$W_Y=W'\oplus K_Y$には自明表現が現れない。
+\end{proof}
+
+\begin{theorem}[同変な族のsectionの不存在]
+\label{thm:v5-no-equivariant-section}
+$\Pois(Y)_{\mathrm{red}}$の原点を含む$\SL_2$安定開近傍上には、
+$r_Y$の$\SL_2$同変な正則sectionは存在しない。
+従って、自然な全Poissonスキーム$\Pois(Y)$上にもそのようなsectionは存在しない。
+$\SL_2$を$\operatorname{Aut}(Y)=\PGL_2$に置き換えても同じ結論が成り立つ。
+\end{theorem}
+
+\begin{proof}
+同変sectionが存在すれば、その原点での値は$W_Y^{\SL_2}$に属するため零である。
+補題\ref{lem:quadratic-section-linearization}により、同変線形sectionの不存在を
+示せば十分である。この線形問題は次の有理数上の有限計算に帰着する。
+
+ベクトル場を行列の指数作用から得る反準同型の規約で書き、
+$D_e,D_f,D_h$をそのLie微分とする。
+最高$D_h$重みベクトルは$D_f$で零となり、$D_e$で重みが下がる。
+Euler像の三つの最高ベクトルを
+\[
+ u_{10}=\Theta_0,\qquad
+ u_6=-3\Theta_2+\Theta_6,\qquad
+ u_2=3\Theta_4-5\Theta_8+30\Theta_{11}
+\]
+に取る。順に$D_e^ju_d$、$0\le j\le d$を並べた21本を$b_i$とする。
+核の最高重み10の基底$k_0$と、最高重み6の基底$k_1,k_2,k_3$を
+以下のように正規化する。
+行列基底は$E_{ij}$、$i\ne j$を辞書順に並べ、その後に
+$E_{ii}-E_{44}$、$0\le i\le3$を置く。
+その作用ベクトル場の二次外積を辞書順に$B_0,\ldots,B_{275}$とする。
+\begin{align*}
+ k_0={}&-2B_{250}+B_{255},\\
+ k_1={}&5B_{15}-160B_{89}-40B_{94}-40B_{161}-20B_{166}+5B_{179}\\
+       &-20B_{217}+20B_{218}+20B_{219}-10B_{221}-5B_{257}+5B_{259},\\
+ k_2={}&25B_{15}-640B_{89}-160B_{94}-160B_{161}-30B_{166}-50B_{190}\\
+       &-60B_{217}+100B_{218}+100B_{219}-80B_{220}+10B_{221}
+        +5B_{226}-15B_{257}+5B_{260},\\
+ k_3={}&-20B_{15}+560B_{89}+160B_{94}+160B_{161}+30B_{166}+40B_{190}\\
+       &+40B_{217}-80B_{218}-80B_{219}+80B_{220}+15B_{257}+5B_{261}.
+\end{align*}
+最高重み2の核の3次元空間では任意の基底$k_4,k_5,k_6$を取る。
+各$u_d$を対応する$k_a$へ写し、他の二つの既約直和因子を零へ写す
+同変写像を$\kappa_a$とする。
+具体的には$D_e^ju_d\mapsto D_e^jk_a$である。
+これらは$\operatorname{Hom}_{\SL_2}(W',K_Y)$の基底なので、
+すべての同変線形分裂は
+\[
+ s_{\boldsymbol t}=s_E+\sum_{a=0}^6t_a\kappa_a
+\]
+と書ける。
+
+被約和の二次ideal $I_2$は30次元であり、Euler像の35次元Pl\"ucker空間から
+$\Pi$へ制限し、$c^2-4ab$を法とした写像の核として得られる。
+この写像の階数は5である。
+$\sum z_i s_{\boldsymbol t}(r_Y(b_i))$のambient Jacobi式を作り、
+各$z_i z_j$の式を$I_2$で割った剰余を取る。
+全剰余係数が零になるための必要条件には、次の五式が含まれる：
+\begin{align}
+ -9t_0-70t_1-30t_2+30t_3&=0,\notag\\
+ 9t_0+125t_1+375t_2-375t_3&=0,\notag\\
+ 5+2t_0&=0,\label{eq:v5-equivariant-five-obstructions}\\
+ 6-25t_1-225t_2+210t_3&=0,\notag\\
+ -9t_0+2t_0t_1+18t_0t_2-12t_0t_3-10t_1+10t_2+10t_3&=0.\notag
+\end{align}
+これらは最高重み2の核の全3方向を許した式であり、その基底の選び方に依存しない。
+初めの四式の係数行列式は675000なので、
+\[
+ (t_0,t_1,t_2,t_3)=
+ \left(-\frac52,\frac{69}{200},\frac{119}{200},\frac{13}{20}\right)
+\]
+を強制する。しかし最後の式の左辺は$45/2$となり、矛盾する。
+
+五式の抽出を含む計算は上記検証器の\path{equivariant_model}、
+\path{reduced_target}、\path{equivariant_obstruction}が再現する。
+全ambient 252方向の制限から$K_Y$の60方向を作り直し、
+最高重み空間の次元$1,3,3$、下降鎖の独立性、すべての核方向の消滅を確認する。
+必要方程式の行空間は7変数次数2以下の全36次元空間を張り、
+その中で$1$を表す有理係数線形結合も証明書に含む。
+五式はこの行基底の添字$0,13,14,15,5$に対応し、
+各式を得るchart単項式、trivector成分、商空間単項式が記録されている。
+従って、同変分裂の部分族を試しただけの排除ではない。
+
+全Poissonスキーム上の同変sectionを被約和へ制限すれば、いま排除した
+sectionが得られる。最後に、すべての表現の重みは偶数であり、
+中心$\{\pm1\}$は自明に作用するので$\PGL_2$についても同じである。
+\end{proof}
+
+\begin{remark}
+同変sectionの不存在から、任意の非同変sectionの不存在は従わない。
+線形分裂を群で平均化すると制限との両立性は保たれるが、
+二次のJacobi条件が保たれるとは限らない。
+また、この結果は各幾何点のPoisson延長可能性と両立する。
+任意のArtin基底上の内在的Poisson族が、何らかのambient族を持つかは未決である。
+指定した一次liftの延長に関する非形式的滑らかさは、
+別の主張である命題\ref{prop:linear-section-not-formally-smooth}を参照されたい。
+
+滑らかな埋込み$V_5$を動かす相対incidenceに、零sectionの近傍で
+$\PGL_5$同変なPoisson sectionがあれば、固定した同変模型への制限から
+上の$\PGL_2$同変sectionが得られる。従って、そのような相対sectionも存在しない。
+本節の延長・同変障害という帰結の先行性は未確認であり、
+原稿中の証明と有理数計算は形式証明器による確認とは区別する。
+\end{remark}

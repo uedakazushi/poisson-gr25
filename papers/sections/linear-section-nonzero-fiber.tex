@@ -1,0 +1,248 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.13
+\section{超平面の非零Poisson構造の全延長ファイバー}
+\label{sec:linear-section-nonzero-fiber}
+
+$Y=Z(\ell)\subset X=\Gr(2,5)$、$\ell=p_{03}+p_{14}$とする。
+本節の行列・Pl\"ucker添字は$0,\ldots,4$である。
+定理\ref{thm:linear-section-bivector-extension}により、
+制限の全核は$K_Y\simeq\operatorname{Sym}^2V$であり、
+対称行列$Q=(q_{ij})$に対応する切断を
+\[
+ k_Q=\mu(Q,\ell)
+\]
+と書く。従って、既知のPoisson延長$\pi$を一つ固定すれば、
+$\beta=\pi|_Y$の全延長は正確に$\pi+k_Q$のうちJacobiを満たすものとなる。
+本節では全15核変数を保ち、二つの非零構造の族について全スキームを決定する。
+
+\subsection{Cartan族の全パラメータにおける分類}
+
+$Y$を保つ三つの対角行列を
+\begin{align*}
+ H_a&=\operatorname{diag}(1,0,0,-1,0),&
+ H_b&=\operatorname{diag}(0,1,0,0,-1),\\
+ H_r&=\operatorname{diag}(1,1,-4,1,1)
+\end{align*}
+とし、
+\[
+ \pi_{a,b,c}=a\rho(H_a)\wedge\rho(H_b)
+       +b\rho(H_a)\wedge\rho(H_r)
+       +c\rho(H_b)\wedge\rho(H_r),\qquad
+ \beta_{a,b,c}=\pi_{a,b,c}|_Y
+\]
+と置く。これらは全てPoissonである。
+$p_{01}\ne0$の大セルで$x_0=\cdots=x_5=1$と取ると、
+三ベクトル場の値は線形独立である。
+従って$(a,b,c)\ne0$なら$\beta_{a,b,c}\ne0$であり、一般Poisson階数は2である。
+
+次のスキームを用いる。
+\begin{align*}
+ F_m&=\Spec\bigl(\C[t_1,\ldots,t_m]/(t_1,\ldots,t_m)^2\bigr),\\
+ L_{\mathrm{fat}}&=
+ \Spec\bigl(\C[z,x,y]/(x^2,xy,y^2,zx,zy)\bigr),\\
+ Q_{\mathrm{fat}}&=
+ \Spec\bigl(\C[u,v,w,\epsilon]/
+       (uw-v^2,u\epsilon,v\epsilon,w\epsilon,\epsilon^2)\bigr).
+\end{align*}
+$F_m$は長さ$m+1$を持つ。
+$L_{\mathrm{fat}}$の被約台は$\A^1$、nilradicalは原点でのみ支持される
+二次元の平方零加群$(x,y)$である。
+$Q_{\mathrm{fat}}$の被約台は二次曲面錐$uw-v^2=0$、
+nilradicalは頂点でのみ支持される一次元の平方零加群$(\epsilon)$である。
+
+\begin{theorem}[Cartan族の全延長ファイバー]
+\label{thm:linear-section-cartan-fibers}
+$(a,b,c)\ne0$に対し、$\mathcal E_Y(\beta_{a,b,c})$のスキーム同型型は次の表で尽くされる。
+\begin{center}
+\begin{tabular}{c|c|c}
+\toprule
+$[a:b:c]\in\PP^2$&全ファイバー&被約台の次元\\
+\midrule
+以下の九点以外&$F_2$&0\\
+$[1:0:0]$&$L_{\mathrm{fat}}$&1\\
+$[0:1:0],\ [0:0:1]$&$Q_{\mathrm{fat}}$&2\\
+$[0:1:1],\ [0:1:-1]$&$F_4$&0\\
+$[5:0:1],\ [-5:0:1],\ [5:1:0],\ [-5:1:0]$&$F_3$&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+同型型を射影パラメータで書くのは、非零スカラー倍による
+$\pi+k_Q\mapsto\lambda(\pi+k_Q)$がファイバー間の同型を与えるためである。
+
+一般のパラメータでは、幾何点としてのPoisson延長は$\pi_{a,b,c}$ただ一つであるが、
+全延長ファイバーは長さ3である。
+特殊な正次元ファイバーの非被約部分も、基準延長$\pi_{a,b,c}$でのみ支持される。
+\end{theorem}
+
+証明のため、全パラメータを保った方程式を与える。
+対称行列の十五座標の順序は
+\[
+ q_{00},q_{01},q_{02},q_{03},q_{04},q_{11},q_{12},q_{13},q_{14},
+ q_{22},q_{23},q_{24},q_{33},q_{34},q_{44}
+\]
+とする。四つの添字を$a_0\le b_0\le c_0\le d_0$と並べたとき、
+その標準対分けを$q_{a_0d_0}q_{b_0c_0}$と定める。
+全ての二次単項式$q_{ij}q_{kl}$について、これから同じ添字多重集合の
+標準対分けを引き、零となる式を除いた50個の式を$\mathcal M(Q)$と書く。
+これはVeronese錐の二次idealの基底である。
+
+\begin{proposition}[普遍的な74生成式]
+\label{prop:linear-section-cartan-ideal}
+$\C[a,b,c,q_{ij}]$において、$\pi_{a,b,c}+k_Q$の全Jacobi idealは次の74式で生成される。
+第一は$\mathcal M(Q)$の50式で、ただし次の二式だけを置き換える。
+\begin{align*}
+ q_{02}q_{23}-q_{03}q_{22}
+ &\longmapsto q_{02}q_{23}-q_{03}q_{22}-10bq_{22},\\
+ q_{12}q_{24}-q_{14}q_{22}
+ &\longmapsto q_{12}q_{24}-q_{14}q_{22}-10cq_{22}.
+\end{align*}
+第二は次の表の各座標に、その右欄の二つの係数をそれぞれ掛けて得る24式である。
+\begin{center}
+\begin{tabular}{c|c}
+\toprule
+座標&その座標を消す二つの係数\\
+\midrule
+$q_{00},q_{33}$&$a,b$\\
+$q_{11},q_{44}$&$a,c$\\
+$q_{01},q_{34}$&$a,b+c$\\
+$q_{04},q_{13}$&$a,b-c$\\
+$q_{02}$&$b,a+5c$\\
+$q_{23}$&$b,a-5c$\\
+$q_{12}$&$c,a-5b$\\
+$q_{24}$&$c,a+5b$\\
+\bottomrule
+\end{tabular}
+\end{center}
+これは全idealの一致であり、根基だけの記述や一般パラメータだけの記述ではない。
+\end{proposition}
+
+\begin{proof}
+大セルの座標で$\ell=x_3-x_4$であり、
+\[
+ \mathsf W=\begin{pmatrix}
+ -x_0&-x_1&1&0&0\\
+ -x_2&-x_3&0&1&0\\
+ -x_4&-x_5&0&0&1
+ \end{pmatrix}
+\]
+と置けば、$0\le i,j\le2$について
+\[
+ (k_Q)^{2i,2j+1}=\ell(\mathsf WQ\mathsf W^{\mathsf T})_{ij},\qquad
+ (k_Q)^{2i,2j}=(k_Q)^{2i+1,2j+1}=0
+\]
+となる。反対順序の係数は交代性で定める。
+これと式\eqref{eq:vf}の対角ベクトル場を、全Jacobi式へ代入する。
+
+$q_{ij}q_{kl}$と$aq_{ij},bq_{ij},cq_{ij}$を単項式として係数を整理すると、
+全係数式の有理数上の線形包は74次元となり、
+その基底を取ると命題の50式と24式を得る。
+付属検証器は、上記の行列式から全係数を再構成し、
+提示した74式との線形包の包含を両方向に検査する。
+従って同じidealを生成し、パラメータの特殊化後もその一致が保たれる。
+大セル上のJacobi恒等式は、稠密性により大域Jacobi恒等式と同値である。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:linear-section-cartan-fibers}の証明]
+$x=q_{03}$、$y=q_{14}$、$z=q_{22}$と置く。
+24式の表から、これら三座標以外が残り得る射影パラメータは、
+定理に挙げた$[1:0:0]$以外の八点だけである。
+各座標に掛かる二つの一次式の共通零点を取れば、この八点の列挙が得られる。
+
+まず$b\ne0$とする。表から$q_{00}=q_{33}=q_{02}=q_{23}=0$なので、
+50式には$x^2=0$と$(x+10b)z=0$が含まれる。
+従って
+\[
+ z=\frac{(10b-x)(x+10b)z+x^2z}{(10b)^2}=0
+\]
+がideal内で成り立つ。$c\ne0$の場合も$y^2=0$と$(y+10c)z=0$から同様である。
+よって$[1:0:0]$以外では、根基を取ることなく$z$を消去できる。
+
+九点以外では、残る変数は$x,y$だけであり、残るidealは$(x,y)^2$である。
+$[1:0:0]$では$x,y,z$が残り、
+idealは$(x^2,xy,y^2,zx,zy)$となる。
+$[0:0:1]$では$q_{00},q_{03},q_{33},q_{14}$が残り、
+順に$u,v,w,\epsilon$と書くと、残るidealは
+$(uw-v^2,u\epsilon,v\epsilon,w\epsilon,\epsilon^2)$である。
+$[0:1:0]$では$q_{11},q_{14},q_{44},q_{03}$で同じ式を得る。
+
+$[0:1:-1]$では$q_{01},q_{34},x,y$、
+$[0:1:1]$では$q_{04},q_{13},x,y$が残り、その全二次単項式がidealを生成する。
+最後の四点では$x,y$に加えて、それぞれ一つの$q_{ij}$だけが残り、
+同じく全二次単項式がidealを生成する。
+これは$F_4$および$F_3$を与える。
+付属検証器はこれらの消去後の二次式の線形包の一致も全て確認する。
+各標準環のnilradicalと支持は、その表示から直接分かる。
+\end{proof}
+
+\subsection{二つの連結成分を持つ非零ファイバー}
+
+Euler分裂に補正が必要となった具体例についても、全延長を決められる。
+\[
+ u=E_{13}+E_{04},\qquad D=\operatorname{diag}(0,4,0,0,-4),\qquad
+ \pi=\rho(u)\wedge\rho(D),\qquad \beta=\pi|_Y
+\]
+と置く。$[D,u]=4u$なので$\pi$はPoissonであり、両ベクトル場は$Y$を保つ。
+また$\beta\ne0$である。
+
+\begin{theorem}[非連結な全延長ファイバー]
+\label{thm:linear-section-disconnected-fiber}
+上の$\beta$について、スキームとして
+\[
+ \mathcal E_Y(\beta)\simeq\A^1\ \sqcup\ Q_{\mathrm{fat}}
+\]
+である。被約台は一次元と二次元のちょうど二つの既約成分を持ち、互いに交わらない。
+nilradicalは二次曲面錐の頂点でのみ支持される一次元の平方零加群である。
+\end{theorem}
+
+\begin{proof}
+全15変数に対するJacobi係数式の線形包は60次元であり、
+次の十の線形式を含む。
+\[
+ q_{03}+q_{14},\quad
+ q_{04},q_{11},q_{12},q_{13},q_{23},q_{24},q_{33},q_{34},q_{44}.
+\]
+これらを消去し、
+\[
+ A=q_{00},\quad d=q_{01},\quad B=q_{02},\quad Z=q_{14},\quad C=q_{22}
+\]
+と置くと、全idealは正確に
+\begin{equation}\label{eq:linear-section-disconnected-ideal}
+ (AC-B^2,\ AZ,BZ,CZ,Z^2,\ d(d+4),dB,dC,dZ)
+ \subset\C[A,B,C,Z,d]
+\end{equation}
+となる。検証器は、十の線形式が全係数式の線形包に含まれることと、
+代入後の全係数式の線形包が上記の九式の線形包に一致することを、$\Q$上で確認する。
+これにより、全idealの一致が得られる。
+
+$d(d+4)=0$の二因子は互いに素なので、中国剰余定理を適用できる。
+$d=-4$では$B=C=Z=0$となり、$A$だけが自由である。
+$d=0$では残る環は
+\[
+ \C[A,B,C,Z]/(AC-B^2,AZ,BZ,CZ,Z^2)
+\]
+であり、$Q_{\mathrm{fat}}$に等しい。
+後者のnilradicalは$(Z)$で、極大ideal$(A,B,C,Z)$により消される。
+またそのidealは
+\[
+ (Z,AC-B^2)\ \cap\ (A,B,C,Z)^2
+\]
+とも書け、頂点における埋込構造が明示される。
+\end{proof}
+
+\begin{remark}
+これらは固定された非零Poisson構造の\emph{全}延長ファイバーの分類である。
+被約な点集合が一つでも無限小の延長が残る例と、
+異なる次元の連結成分を持つ例が同時に得られる。
+このファイバーの成分をambient Poissonスキームの新しい全成分として数えない。
+また、超平面上の全Poisson構造をCartan族または上記の一例で尽くすとは主張しない。
+制限写像の零ファイバーにおける非平坦性への帰結は、
+命題\ref{prop:linear-section-nonflat-zero}を参照。
+本節の具体的な分類の先行性は未確認である。
+\end{remark}
+
+再現資産は\path{scripts/verify_linear_section_nonzero_fiber.py}と
+\path{certificates/linear_section_nonzero_fiber.json}である。
+有理数上の全係数式の線形包の両包含、全パラメータの74式、
+九つの例外パラメータの正確な消去後のideal、非連結なファイバーの九式を確認する。
+パラメータの尽性は24式の係数の共通零点を調べる本文の証明による。
+一標本の計算から一般値の上界を推論する手順は使わない。

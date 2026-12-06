@@ -1,36 +1,62 @@
 # 線形切断への制限・延長：現行の入口
 
-2026-12-06 / v0.12
+2026-12-06 / v0.13
 
 ## 目標と現在の結論
 
-`X=Gr(2,5)`、`A=H0(OX(1))`、`L⊂A`、`dim L=c≤4`、`Y=Z(L)` を滑らかな期待余次元の線形切断とする。固定した埋込みに沿う Poisson 延長と、切断を動かす相対 incidence を研究する。ambient の33成分は引き続き認証済みだが、完全分類は未完成である。
+`X=Gr(2,5)`、`A=H0(OX(1))`、`L⊂A`、`dim L=c≤4`、`Y=Z(L)` を滑らかな期待余次元の線形切断とする。固定した埋込みに沿う Poisson 延長と、切断を動かす相対 incidence を研究する。ambient の33成分は認証済みだが、完全分類は未完成である。今回の延長 fiber の成分を、その33成分に加算しない。
 
-全双ベクトルは線形には延長する。`W_Y` を Y に接する ambient bivector、`K_Y=H0(∧²TX⊗IY)` を零制限の核とすると、完全列
+`W_Y` を Y に接する ambient bivector、`K_Y=H0(∧²TX⊗IY)` を零制限の核とすると、完全列
 
 `0 → K_Y → W_Y → H0(Y,∧²TY) → 0`
 
-がある。Euler 写像は自然な線形分裂を与えるが、一般には Poisson 性を保たない。全 Poisson 延長は、核を全て保持した二次系で決まる。
+があり、Euler 写像は自然な線形分裂を与える。全 Poisson 延長は、全核を保持した二次系で決まる。
 
-| 余次元 c | dim Y | 内在的全 bivector | dim K_Y | Jacobi 標的 | 全 Poisson 構造の延長 |
+| c | dim Y | 内在的全 bivector | dim K_Y | Jacobi 標的 | Poisson 延長の状態 |
 | ---: | ---: | ---: | ---: | ---: | --- |
-| 1 | 5 | 126 | 15 | 210 | 未決。零構造の全 fiber は Veronese 錐 |
-| 2 | 4 | 56 | 35 | 420 | 未決。canonical Euler 延長の失敗例と核補正を構成 |
-| 3 | 3 | 21 | 60 | 625 | V5 の全幾何点が延長。被約二成分ごとに section |
+| 1 | 5 | 126 | 15 | 210 | 零 fiber は Veronese 錐。Cartan族の全非零 fiber を分類。全延長可能性は未決 |
+| 2 | 4 | 56 | 35 | 420 | 零 fiber の被約二成分は次元6/4、全 nilradical の四乗は零、四次元成分の一般重複度4。全延長可能性は未決 |
+| 3 | 3 | 21 | 60 | 625 | V5 の全幾何点が延長。同変局所 section は存在しない。非同変の場合は未決 |
 | 4 | 2 | 6 | 90 | 820 | 全 Poisson スキームに線形 section |
 
-核次元は `15c+5 binom(c,2)`、標的次元は `210c−5 binom(c,3)`。余次元2の核を二本の定義式×15方向の30次元だけに置き換えてはならない。残り5方向は Koszul の H1 に由来する。
+核次元は `15c+5 binom(c,2)`、標的次元は `210c−5 binom(c,3)`。余次元2の核35方向のうち、二本の定義式×最小 twist の30方向に含まれない5方向は Koszul の H1 に由来する。
 
-五様体の零fiberでは、固定超平面を保つambient群による全軌道も決定した。`Y=Z(ell)` とすると、零点、`v∈ker ell\{0}`、`v∉ker ell` に対応する正確三軌道で、次元0/1/5、閉包はこの順に包含する。非零点は全て `mu(v²,ell)`、一般Poisson階数2であり、スカラー倍の追加パラメータはない（`cor:linear-section-zero-fiber-orbits`）。
+## 決定した全ファイバー
 
-## 証明・計算の所在
+### 五様体
 
-- [Euler延長](linear_section_euler.md)：`papers/sections/linear-section-euler.tex` の `thm:linear-section-euler`。随伴の det L を保持した自然な写像、曲面の全 section、V5 の Rat section、相対 flag、非一意性。
-- [全線形空間と明示計算](linear_section_restriction.md)：`linear-section-restriction.tex` の `thm:linear-section-bivector-extension`、`prop:linear-section-euler-splitting`、`prop:linear-section-jacobi-target`。Bott–Koszul 証明、標準四・五様体の全252方向の接性・制限計算、Euler の失敗例、五様体の零 fiber の全 scheme。
-- [V5と一次文献](linear_section_literature.md)：`linear-section-v5.tex` の `thm:v5-all-poisson-extend`、`prop:v5-nonreduced-origin`。既知分類を用いた全幾何点延長と、既知座標からの非被約性・長さ4の成分交叉。これらの帰結の新規性は未確認。
-- `papers/sections/linear-section-incidence.tex` の `thm:linear-section-extension-fiber`：全延長 fiber の二次方程式、切断を動かす bundle と incidence。正準束は omega_Y と書き、核 K_Y と区別する。
+零 fiber は scheme として `Sym²(V)` の rank≤1 錐、すなわち `A5/{±1}`。固定超平面 `Y=Z(ell)` を保つ ambient 群による全軌道は、零点、`v∈ker ell\{0}`、`v∉ker ell` に対応する正確三軌道で、次元0/1/5、閉包はこの順に包含する。非零点は全て `mu(v²,ell)`、一般 Poisson 階数2である（`thm:linear-section-hyperplane-zero-fiber`、`cor:linear-section-zero-fiber-orbits`）。
 
-## 全延長 fiber と次の着手
+標準形 `ell=p03+p14` の三次元対角安定化 Lie 代数の全外積を調べると、非零 Cartan 族の全 fiber は一般に `Spec C[x,y]/(x,y)²`、長さ3となる。例外は射影パラメータ平面の正確九点で、長さ4/5の平方零一点、原点に二方向の冪零元を持つ直線、頂点に一方向の冪零元を持つ二次曲面錐に分かれる。全パラメータに有効な74生成式から分類する（`thm:linear-section-cartan-fibers`）。
+
+別の非零構造 `rho(E13+E04)∧rho(diag(0,4,0,0,−4))` の全 fiber は、アフィン直線と上の非被約二次曲面錐の非連結和である（`thm:linear-section-disconnected-fiber`）。どちらも全15核方向の結果であり、切片や有限 jet のみの計算ではない。詳細・全座標は [非零 fiber ノート](linear_section_nonzero_fiber.md)。
+
+### 四様体
+
+標準 pencil `L=<p03+p14,p13+p24>` で全35核方向の Jacobi ideal を構成した。追加五座標が生成する ideal Z は平方零である。Z=0 とした30変数商の被約化は、正確二成分からなる。
+
+| 成分 | 次元 | 一般 Poisson 階数 | 記述 |
+| --- | ---: | ---: | --- |
+| Segre–Veronese 錐 | 6 | 2 | `Cone(P4×P1,O(2,1))`、`mu(v²,ell)` |
+| 交差族の閉包 | 4 | 4 | pencil の異なる二点の radical を互いの定義式と組み合わせる族 |
+
+30変数商の nilradical は平方零、全35変数の nilradical N は `N⁴=0`。この指数4が最小とは主張しない。Segre–Veronese成分の一般点は全schemeでも被約・滑らかである。交差族の指定点では全接7・商接4であり、固定Yを保つ群のLie代数8次元による軌道次元は4となる。この開軌道上では商が滑らかで、平方零nilradicalは同変な局所自由加群rank3。従って全完成環は `C[[u1,…,u4,z1,z2,z3]]/(zi zj:1≤i≤j≤3)`、一般重複度は4である（`prop:codim2-cross-thickness`）。接次元だけでなく、開軌道・局所自由性・形式的分裂を用いた結論である。二成分の交叉と境界の厚みは今後の課題。詳細・素性証明・完全計算入力は [余次元2の零 fiber ノート](linear_section_codim2_zero.md)、主結果は `thm:linear-section-codim2-zero`。
+
+滑らかな余次元1・2の埋込みはそれぞれ ambient PGL5 の一軌道なので、標準形の結果を任意の固定された滑らかな埋込みへ移せる。一次資料の適用箇所は [文献ノート](linear_section_literature.md) の DKM24。
+
+## V5：幾何点と族の違い
+
+既知の被約二成分は Rat=cone Gr(2,7) と Aff=二次曲線錐である。Euler 写像と ambient sl2 作用により、成分ごとに Poisson section があり、全幾何点が延長する（`thm:v5-all-poisson-extend`）。
+
+自然な Jacobi ideal の二次部分は全係数計算で正確23次元、根基の二次部分は30次元なので、二次冪零元は正確7次元である。原点局所環でもこの7次元は消えない。被約 Rat/Aff の交叉は `Spec C[x,y,z]/(x,y,z)²`、長さ4（`prop:v5-nonreduced-origin`）。
+
+Euler lift の全 Jacobi ideal は正確に35個の Plücker 二次式で生成される。このため Euler 写像が Poisson を保つ locus は scheme として Rat に等しく、Aff の非零点の Euler lift は Poisson でない。一方、Lie 作用による Aff section は存在する。二 section の差は Aff の線形包上で階数3であり、長さ4交叉上で一致しない。
+
+`SL2` 同変な全線形分裂は七パラメータ。被約和の全二次関係を許しても、Poisson 条件の四線形式が四パラメータを強制し、別の必要二次式が非零定数になる。従って原点近傍に同変な正則 section は存在しない（`thm:v5-no-equivariant-section`）。同変な section の原点像は固定 bivector であり、W_Y に自明表現がないため零となる。原点の微分を取れば線形 Poisson section が必要になることを用いる。
+
+Euler の Rat section を保ったまま延長する正則 section も存在しない。ただし、**任意の非同変 section の不存在は未証明**。同変化のための平均は Jacobi 条件を保たないので、平均操作で未解決部分を除けない。詳細は [V5の族ノート](linear_section_v5_families.md)。既知の分類と今回の帰結を区別し、具体的な結果の先行性は未確認とする。
+
+## 一般的な制約
 
 Euler 分裂を s_L、内在的 Poisson 構造を beta とすると、全延長は正確に
 
@@ -38,17 +64,34 @@ Euler 分裂を s_L、内在的 Poisson 構造を beta とすると、全延長�
 
 `[s_L(beta),s_L(beta)]+2[s_L(beta),k]+[k,k]=0`
 
-で与えられる。これは有限 jet や閉切断への近似ではなく、全 Jacobi 方程式の代入である。
+で与えられる（`thm:linear-section-extension-fiber`）。正準束は omega_Y と書き、核 K_Y と区別する。
 
-1. **四・五様体の非零 beta に対する fiber を調べる。** 最初は群作用から得る beta と可分解 Euler 族で、全核15/35方向の二次 ideal を構成する。解の存在だけでなく、次元・被約成分・厚みを調べる。`scripts/verify_linear_section_restriction.py` の `restriction_data(c)` は全核基底と制限解法を再構成する入口である。
-2. **余次元2の零 fiber を調べる。** 全35方向を保持する。超平面の零 fiber が rank≤1 対称行列錐という結果を比較に使うが、余分な Koszul 5方向を捨てない。
-3. **V5 の族の持上げを調べる。** 自然な Poisson scheme は原点で非被約。Jacobi ideal の二次部分は次元≤23だが、根基の二次部分は30なので、少なくとも7次元の二次冪零元がある。被約 Rat/Aff 成分の交叉は長さ4の `Spec C[x,y,z]/(x,y,z)^2`。成分別 section を貼り合わせるには、この交叉上の一次情報を比較する。幾何点全射性から Artin 基底上の任意の族の持上げを結論しない。
-4. **ambient の成分との incidence を計算する。** 既知33成分の明示族に接性条件を代入し、制限像と fiber を調べる。内在的な Aut(Y) 同型分類と埋込み付きの G 軌道分類を区別する。ambient の未知成分の尽性には、従来の混合全局所問題も引き続き必要である。
+方程式の最高次部分は零 fiber の方程式なので、射影閉包の無限遠部分を使い、任意の非空 fiber の次元は零 fiber の次元以下と分かる。従って五様体では≤5、四様体では≤6（`prop:linear-section-fiber-dimension-bound`）。
 
-## 明示的な障害と注意
+五様体では、零次元の非零 fiber のある直線に base change し、5次元の零 fiber が垂直成分になることから、制限写像は零 fiber の全点で非平坦である（`prop:linear-section-nonflat-zero`）。また全余次元c=1〜4で、`k∈K_Y` かつ `[k,k]≠0` を選ぶと、一次の `t k` は `C[t]/t²` から `C[t]/t³` へ延長できない。よって零 bivector で形式的に滑らかでない（`prop:linear-section-not-formally-smooth`）。これは**指定した一次延長**の障害であり、標的の零構造が延長しないという意味ではない。
 
-四・五様体の canonical Euler 延長が非 Poisson となる入力を保存済み。ただし両入力には別の ambient Poisson 延長があり、核補正で直る。これは延長不能の反例ではない。特定の lift の Jacobi が非零であることと、全 fiber が空であることを区別する。
+## 次に着手する問題
 
-可分解 Euler 族の内在的な錐は、c=1,2,3,4 についてそれぞれ cone Gr(4,9)、cone Gr(3,8)、cone Gr(2,7)、A6、次元21,16,11,6である。四・五様体の全 Poisson 空間をこれらの錐と同一視しない。固定した ambient Gaussian 構造から得る flag 切断も、全 Poisson 線形切断を尽くすと証明したわけではない。
+1. **四・五様体の全延長可能性。** Cartan族以外の群作用・Euler族・ambient既知成分から得る beta について全15/35変数 ideal を調べる。全fiberの空性と、選んだliftの失敗を区別する。`verify_linear_section_restriction.py` の `restriction_data(c)` が全核と制限解法の入口。
+2. **余次元2の零 fiber の境界。** 一般局所環と重複度4を踏まえ、二成分の交叉、境界の embedded 構造、Nの最小冪零指数を決める。零fiberでKoszul方向が冪零であることを、非零fiberへ無条件に移さない。
+3. **V5の非同変・Artin族の持上げ。** 任意の線形分裂のPoisson条件と、非零kernel点へ原点を送るsectionを区別して調べる。同変不存在・自然なsectionの貼合せ失敗だけで全不存在を結論しない。
+4. **ambient成分との相対incidence。** 既知33成分に接性条件を課し、制限像とfiberを求める。Aut(Y)による内在的同型分類と、埋込み付きPGL5軌道を区別する。ambient未知成分の尽性には従来の混合全局所問題も必要。
 
-再現は `python3 scripts/verify_linear_section_restriction.py` と `python3 scripts/verify_v5_reduced_union.py`。通常実行は保存済み証明書との照合であり、再生成時だけ `--write-certificate` を付ける。正確な有理数計算と本文の幾何的証明を併用する。形式証明器による検証は未実施。
+## 証明・計算の所在と再現
+
+- [Euler延長](linear_section_euler.md)：自然な写像の det L 因子、曲面 section、V5 Rat section、相対 flag。
+- [全線形空間](linear_section_restriction.md)：Bott–Koszul証明、核15/35の全基底、Euler失敗と核補正、五様体零fiber。
+- [一次文献](linear_section_literature.md)：Mayanskiy等の仮定・引用箇所、既知分類と今回の帰結の境界。
+- 上記の個別ノートから主原稿の各節・命題ラベルへ進む。証明全文は主原稿を正本とする。
+
+```bash
+python3 scripts/verify_linear_section_restriction.py
+python3 scripts/verify_v5_reduced_union.py
+python3 scripts/verify_linear_section_codim2_zero.py --singular Singular
+python3 scripts/verify_linear_section_nonzero_fiber.py
+python3 scripts/verify_linear_section_v5_families.py
+```
+
+通常実行は全式を再構成して保存済み証明書と照合する。再生成時だけ `--write-certificate` を付ける。新三検証器は SymPy・python-flint、余次元2では Singular を使う。詳細と実際の確認範囲は `REPRODUCIBILITY.md`。正確な有理数計算・本文の幾何的証明・独立点検を併用し、形式証明器による検証は未実施。
+
+可分解 Euler 族の内在的な錐は c=1,2,3,4 の順に cone Gr(4,9)、cone Gr(3,8)、cone Gr(2,7)、A6、次元21,16,11,6。四・五様体の全Poisson空間をこれらの錐と同一視しない。固定したambient Gaussian構造からのflag切断が、全Poisson線形切断を尽くすと証明したわけでもない。

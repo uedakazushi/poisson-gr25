@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-06 / v0.12
+% 2026-12-06 / v0.13
 \section{Poisson延長の全ファイバーと相対分類}
 \label{sec:linear-section-incidence}
 
@@ -79,6 +79,96 @@ $\mathcal E_Y(\beta)$が空でないか、という全二次系の可解性で�
 核の一部だけに制限した方程式に解がないことから、延長不能とは結論できない。
 余次元2では核35方向のうち5方向はKoszulの$H^1$項に由来し、
 二つの方程式に最小twistの15方向を掛ける操作だけでは全核を尽くさない。
+
+\subsection{零ファイバーによる一様な次元上界}
+
+\begin{proposition}\label{prop:linear-section-fiber-dimension-bound}
+$d_0=\dim\mathcal E_Y(0)$と置く。
+任意の$\beta\in\Pois(Y)(\C)$について、非空な延長ファイバーは
+\[
+ \dim\mathcal E_Y(\beta)\le d_0
+\]
+を満たす。特に滑らかな余次元1・2の切断では、
+全ての非空ファイバーの次元は、それぞれ5・6以下である。
+\end{proposition}
+
+\begin{proof}
+$K_Y$をアフィン空間とし、\eqref{eq:linear-section-full-fiber}の方程式を
+新しい変数$t$で斉次化する。
+\[
+ [s_L\beta,s_L\beta]t^2+2[s_L\beta,k]t+[k,k]=0.
+\]
+$\mathcal E_Y(\beta)$の被約な既約成分$D$の射影閉包を
+$\overline D\subset\PP(K_Y\oplus\C)$とする。
+$\dim D>0$なら、超平面$t=0$との交叉は非空で次元$\dim D-1$を持つ。
+上の式からその交叉は$\PP(\mathcal E_Y(0))$に含まれる。
+従って$\dim D-1\le d_0-1$である。
+$d_0=0$の場合には右辺の射影スキームが空なので、正次元成分は存在しない。
+余次元1・2の場合の$d_0=5,6$は、それぞれ
+定理\ref{thm:linear-section-hyperplane-zero-fiber}と
+定理\ref{thm:linear-section-codim2-zero}による。
+\end{proof}
+
+この議論では、斉次化した生成式だけの零点スキームと射影閉包そのものを
+同一視していない。射影閉包がその零点スキームに含まれることだけを用いる。
+従って無限遠に余分な成分が生じても、次元上界の論証には影響しない。
+
+\subsection{指定した一次延長の障害と非平坦性}
+
+\begin{proposition}\label{prop:linear-section-not-formally-smooth}
+任意の滑らかな余次元$1\le c\le4$の線形切断について、
+$r_Y:\Pois(X;Y)\to\Pois(Y)$は零bivectorで形式的に滑らかではない。
+\end{proposition}
+
+\begin{proof}
+$0\ne\ell\in L$と階数5の$q\in\operatorname{Sym}^2V$を選び、
+$k=\mu(q,\ell)$と置く。
+これは$K_Y$の元であり、定理\ref{thm:factorized-minimal-twist}により
+$[k,k]\ne0$である。
+小拡大
+\[
+ R=\C[t]/(t^3)\longrightarrow R_0=\C[t]/(t^2)
+\]
+を考える。$R_0$上の$tk$は$Y$への制限が零であるPoisson構造を定める。
+これを、標的の零構造を固定したまま$R$上へ持ち上げるとすれば、
+持上げは$tk+t^2h$、$h\in K_Y$という形でなければならない。
+しかしそのJacobiは$R$上で
+\[
+ [tk+t^2h,tk+t^2h]=t^2[k,k]\ne0
+\]
+である。従ってこの相対持上げ問題には解がなく、形式的滑らかさは成り立たない。
+\end{proof}
+
+この命題は\emph{指定した一次延長}$tk$の持上げ不能性を述べる。
+標的の零構造自体には零bivectorという延長があり、
+曲面の場合の全Poisson sectionとも矛盾しない。
+
+\begin{proposition}\label{prop:linear-section-nonflat-zero}
+$Y$が滑らかな超平面切断なら、$r_Y$は零ファイバー$r_Y^{-1}(0)$の
+全ての点で平坦でない。
+\end{proposition}
+
+\begin{proof}
+滑らかな超平面切断は$\PGL(V)$の単一軌道をなすので、
+定理\ref{thm:linear-section-cartan-fibers}の標準切断へ帰着できる。
+定理\ref{thm:linear-section-cartan-fibers}の非零構造$\beta$で、
+$\mathcal E_Y(\beta)$が零次元となるものを取る。
+直線$\A^1\to\Pois(Y)$、$t\mapsto t\beta$に沿うbase changeを$Z\to\A^1$とする。
+Jacobi式と制限写像の斉次性により、$t\ne0$の部分では
+\[
+ Z|_{\mathbb G_m}\simeq\mathbb G_m\times\mathcal E_Y(\beta),
+ \qquad(t,\pi)\longleftrightarrow(t,t^{-1}\pi)
+\]
+である。従って$\A^1$を支配する$Z_{\mathrm{red}}$の既約成分は全て1次元であり、
+その$t=0$との交叉は零次元である。
+
+一方、零ファイバーの被約台は既約5次元のVeronese錐である。
+これは支配成分に含まれないので、$Z_{\mathrm{red}}$の垂直な既約成分となる。
+その全ての点で、対応する局所環の極小素idealに$t$が属する。
+Noether環の極小素idealは随伴素idealなので、$t$は各局所環の零因子である。
+従ってこれらの局所環は$\C[t]_{(t)}$上flatではない。
+平坦性はbase changeで保たれるため、元の$r_Y$も零ファイバーの全点で平坦でない。
+\end{proof}
 
 \subsection{切断を動かす相対問題}
 

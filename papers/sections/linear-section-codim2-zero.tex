@@ -1,0 +1,306 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.13
+\section{四様体上で零となる全Poisson構造}
+\label{sec:linear-section-codim2-zero}
+
+$V=\C^5$の基底を$e_0,\ldots,e_4$とし、本節では
+\begin{equation}\label{eq:codim2-pencil}
+ \ell_0=p_{03}+p_{14},\qquad \ell_1=p_{13}+p_{24},\qquad
+ L=\langle\ell_0,\ell_1\rangle,\qquad Y=Z(\ell_0,\ell_1)
+\end{equation}
+と置く。全ての非零$\ell\in L$は階数4を持ち、$Y$は滑らかである。
+滑らかな余次元2の埋込みは$\operatorname{PGL}(V)$の単一軌道をなす
+\cite[\S3.1.3, p.~602, Lemma~3.7直前]{DKM24}。
+従って以下の標準形での結果は、任意の固定した滑らかな余次元2切断へ移る。
+$K_Y=H^0(X,\wedge^2T_X\otimes\mathcal I_Y)$の次元は35である。
+零制限ファイバーを
+\[
+ \mathcal F_Y=\mathcal E_Y(0)=\{\pi\in K_Y:[\pi,\pi]=0\}
+\]
+と書く。本節ではこの\emph{全35方向}を保持する。
+
+式\eqref{eq:factorized-tensor-map}の写像$\mu$により
+\[
+ M=\mu(\operatorname{Sym}^2V\otimes L)\subset K_Y,
+ \qquad \dim M=30
+\]
+を得る。従って$M$の点を
+$\pi=\mu(Q_0,\ell_0)+\mu(Q_1,\ell_1)$と一意に書ける。
+$A=\langle e_0,e_1,e_2\rangle$とし、$\lambda=[s:t]\in\PP L$に対して
+\begin{equation}\label{eq:codim2-radical-conic}
+ \ell_\lambda=s\ell_0+t\ell_1,\qquad
+ v_\lambda=t^2e_0-st e_1+s^2e_2
+\end{equation}
+と置くと、$\ker\ell_\lambda=\C v_\lambda$である。
+以下の二つの錐を考える。
+\begin{align*}
+ C_{\mathrm{SV}}&=\{\mu(v^2,\ell):v\in V,\ \ell\in L\},\\
+ C_{\times}&=\overline{\{a\mu(v_\lambda^2,\ell_\eta)
+                  +b\mu(v_\eta^2,\ell_\lambda):
+          \lambda\ne\eta\in\PP L,\ a,b\in\C\}}.
+\end{align*}
+各$v_\lambda,\ell_\lambda$の代表元を変えても、$a,b$を動かして得る集合は変わらない。
+後者を二つのpencilのパラメータを交差させた族の閉包と呼ぶ。
+既存の幾何学的名称との同定を仮定していない。
+
+\begin{theorem}\label{thm:linear-section-codim2-zero}
+式\eqref{eq:codim2-pencil}の滑らかな四様体について、次が成り立つ。
+\begin{enumerate}
+ \item 全零ファイバーの被約化は
+ \[
+  (\mathcal F_Y)_{\mathrm{red}}=C_{\mathrm{SV}}\cup C_{\times}
+ \]
+ であり、右辺の二つが相異なる全既約成分である。
+ $C_{\mathrm{SV}}$は$\PP^4\times\PP^1$の
+ $\mathcal O(2,1)$によるSegre--Veronese錐で次元6、
+ $C_{\times}$は次元4である。従って$\dim\mathcal F_Y=6$。
+ 一般Poisson階数はそれぞれ2、4である。
+ \item $K_Y/M$に双対な五つの線形座標が定める
+ $\mathcal O(\mathcal F_Y)$のイデアル$Z$は、$Z^2=0$を満たす。
+ この五つの線形座標は原点の局所環でも非零かつ線形独立である。
+ \item $\mathcal O(\mathcal F_Y)/Z$の冪零根基は平方零である。
+ 従って$\mathcal O(\mathcal F_Y)$の冪零根基$N$は$N^4=0$を満たす。
+ この指数4は上界であり、最小指数の主張ではない。
+ \item $C_{\mathrm{SV}}$の一般点で$\mathcal F_Y$は被約かつ滑らかである。
+ $C_{\times}$には$G_Y=\operatorname{PGL}(V)_Y$の稠密開軌道があり、
+ その各閉点における全完成局所環は
+ \[
+  \C[[u_1,u_2,u_3,u_4,z_1,z_2,z_3]]/
+        (z_i z_j:1\le i\le j\le3)
+ \]
+ と同型である。従ってこの成分に沿う一般重複度は4である。
+\end{enumerate}
+\end{theorem}
+
+これは固定した$Y$への制限ファイバーの完全な被約成分分類であり、
+$\Pois(X)$の全成分分類ではない。
+全零ファイバーの埋込成分、二つの成分の交叉における冪零加群、
+非零$\beta$の全延長ファイバーは、この定理だけでは決まらない。
+
+\subsection{五つの追加方向と平方零イデアル}
+
+以下の有限計算は全て$\Q$上で行う。
+標準chart$U=\{p_{01}\ne0\}$で$X$を$\binom{I_2}{x}$と書き、
+$x$の行を$(x_0,x_1),(x_2,x_3),(x_4,x_5)$とする。
+$e_i$の商$V/S$での像を$w_i$と書けば
+\[
+ w_0=(-x_0,-x_2,-x_4),\quad
+ w_1=(-x_1,-x_3,-x_5),\quad
+ w_2=(1,0,0),\ w_3=(0,1,0),\ w_4=(0,0,1).
+\]
+$w_i$をそれぞれ二つの列方向へ挿入した六成分ベクトルを$U_i,V_i$とし、
+\[
+ \tau_{ii}=U_i\wedge V_i,\qquad
+ \tau_{ij}=U_i\wedge V_j+U_j\wedge V_i\quad(i<j)
+\]
+と置く。$\ell_0\tau_{ij}$、次に$\ell_1\tau_{ij}$を
+$0\le i\le j\le4$の辞書順で並べた30本は$M$の基底である。
+
+残る五本は、全核を計算する
+\texttt{restriction\_data(2)}の有理基底から、先の30本に順に追加して選ぶ。
+選ばれる番号は0始まりで$11,13,20,27,30$である。
+こうして得る基底を$B_0,\ldots,B_{34}$とし、
+前30本の座標を$q_0,\ldots,q_{29}$、後五本を$z_0,\ldots,z_4$と書く。
+基底の選択、全核への所属、35本の独立性は再現スクリプトで厳密に確認する。
+この指定は、大きな係数行列を本文へ転載せずに同じ基底を一意に再構成する。
+
+\begin{proposition}\label{prop:codim2-koszul-square-zero}
+全35変数のJacobi係数式が張る二次式空間は304次元であり、
+全ての$z_i z_j$、$0\le i\le j\le4$を含む。
+\end{proposition}
+
+\begin{proof}
+$\pi=\sum q_iB_i+\sum z_jB_{30+j}$を代入し、
+各$\partial_{x_a}\wedge\partial_{x_b}\wedge\partial_{x_c}$の係数を
+$x$の単項式で展開する。Jacobiは
+\[
+ \sum_{r=0}^5\bigl(
+  \pi^{ar}\partial_r\pi^{bc}
+ +\pi^{br}\partial_r\pi^{ca}
+ +\pi^{cr}\partial_r\pi^{ab}\bigr)=0
+ \quad(a<b<c)
+\]
+なので、これは有理係数の有限行列を与える。
+有理数上の消去により行階数304を得る。
+各$z_i z_j$を標的とする同じ消去で剰余が全て零になることを確認する。
+計算手順は\texttt{verify\_linear\_section\_codim2\_zero.py}の
+\texttt{kernel\_basis}、\texttt{jacobi\_rows}、\texttt{compute}に完全に指定してある。
+$U$は$X$の稠密開部分なので、ここでの全係数式が大域的Jacobiの全条件である。
+従って所属は点集合上の消失ではなく、Jacobiイデアルそのものへの所属である。
+\end{proof}
+
+$Z^2=0$は直ちに従う。Jacobiイデアルは斉次二次式で生成されるので、
+次数1に関係はない。原点で局所化した後に一次式が消えたなら、
+非零定数項を持つ多項式を掛けたものがJacobiイデアルに属するが、
+その次数1成分を見ると矛盾する。これが定理の第2項を証明する。
+
+\subsection{交差族の素イデアル}
+
+$\operatorname{Sym}^2A\otimes L$の12座標を
+\[
+ Q_0=\begin{pmatrix}a&b&c\\b&d&e\\c&e&f\end{pmatrix},\qquad
+ Q_1=\begin{pmatrix}g&h&i\\h&j&k\\i&k&l\end{pmatrix}
+\]
+とする。次の記述は$C_{\times}$の既約性と次元の証明にも使う。
+
+\begin{lemma}\label{lem:codim2-cross-prime}
+スクリプトの\texttt{CROSS\_IDEAL}に指定した24式のイデアル$P$は素であり、
+$V(P)=C_{\times}$である。
+$P:f^\infty=P$が成り立ち、$f\ne0$の座標環は
+\[
+ \C[f^{\pm1},e,u,v],\qquad u=(e-l)/f,\quad v=k/f
+\]
+と同型である。特に$\dim C_{\times}=4$。
+\end{lemma}
+
+\begin{proof}
+24式は2本の一次式$c-d,i-j$、18本の二次式、4本の三次式である。
+係数と符号は\texttt{CROSS\_IDEAL}に明示してあり、以下の検証はそのリストを入力とする。
+Singularによるイデアル除算で$P:f^\infty=P$を両包含として確認する。
+一方$f$を可逆にすると、リスト中の式を順に用いて
+\begin{equation}\label{eq:codim2-cross-chart}
+ \begin{gathered}
+ m_0=f,\quad m_1=e,\quad
+ m_2=ue+vf,\quad m_3=um_2+ve,\quad m_4=um_3+vm_2,\\
+ (a,b,c,d,e,f)=(m_4,m_3,m_2,m_2,m_1,m_0),\\
+ (g,h,i,j,k,l)=(vm_3,vm_2,vm_1,vm_1,vm_0,m_1-um_0)
+ \end{gathered}
+\end{equation}
+と解ける。例えば$fj-ek=0$から$j=ve$、
+$fh-ej-k^2+jl=0$から$h=vm_2$、
+$e^2-df+fk-el=0$から$d=m_2$を得る。
+次に$de-bf+ek-dl=0$から$b=m_3$、
+$d^2-af+dk-k^2-bl+jl=0$から$a=m_4$を得て、
+$fg-bk=0$から$g=vm_3$を得る。
+逆に式\eqref{eq:codim2-cross-chart}を24式へ代入すると恒等的に零となる。
+従って局所化の同型は両向きに成立する。
+$f$飽和であることから、元の商環はこの整域へ単射になり、$P$は素である。
+
+$T^2-uT-v$が相異なる非零根$r_1,r_2$を持つ稠密開部分では、
+漸化式$m_{n+2}=um_{n+1}+vm_n$の解は
+$m_n=\alpha r_1^n+\beta r_2^n$と一意に書ける。
+$w_r=(r^2,r,1)$は$\ell_0-r\ell_1$の核を張り、
+$v=-r_1r_2$であるから、式\eqref{eq:codim2-cross-chart}は
+\[
+ \alpha\mu(w_{r_1}^2,\ell_0-r_2\ell_1)
+ +\beta\mu(w_{r_2}^2,\ell_0-r_1\ell_1)
+\]
+となる。これは定義した交差族の稠密開部分である。
+両者の閉包を取れば$V(P)=C_{\times}$を得る。
+\end{proof}
+
+\subsection{全根基の同定と冪零構造}
+
+$z=0$を代入したJacobiイデアルを
+$I\subset R_0=\C[q_0,\ldots,q_{29}]$とする。
+その二次式空間は224次元であり、有理行簡約した224式の総項数は855である。
+$P_{\mathrm{SV}}$をSegre--Veronese錐の素イデアル、
+$P_{\times}$を補題の$P$に$A$外の18座標を加えたイデアルとし、
+$K=P_{\mathrm{SV}}\cap P_{\times}$と置く。
+
+$P_{\mathrm{SV}}$の生成式は次の255本の二次単項式差として指定できる。
+$q_iq_j$の像を、二つの$L$添字の和と、四つの$V$添字の多重集合で分類し、
+同じ像を持つ各群で一つの単項式を選び、残りとの差を取る。
+これは写像$q_{\epsilon,ij}\mapsto s_\epsilon v_iv_j$の核を生成する。
+実際、同じ像を持つ任意の次数の二単項式は、二つの因子間の添字の交換を
+繰り返して互いに移り、この交換が指定した二次関係である。
+従って商は$\C[s_0,s_1,v_0,\ldots,v_4]$の部分環であり、素である。
+その射影多様体は$\PP^4\times\PP^1$、アフィン錐の次元は6である。
+
+以下の三つの所属・非所属が全根基の同定を与える。
+\begin{equation}\label{eq:codim2-radical-certificate}
+ I\subset K,\qquad K^2\subset I,\qquad K\not\subset I.
+\end{equation}
+計算では$I$の次数付き逆辞書式Gr\"obner基底は459本となる。
+二つの素イデアルの交叉を計算すると323本の生成系を得る。
+第1の包含は全生成式の剰余が零であること、第3の非包含は
+交叉の生成式を$I$で割った144本の非零剰余で確認する。
+第2の包含は、その144本の全ての対の積を$I$で割り、
+全剰余が零になることにより確認する。
+これらは有限体の実験や数値解ではなく、$\Q$上の完全なイデアル所属計算である。
+$\Q\subset\C$の係数拡大後にも成立する。
+
+二つのイデアルは素なので$K$は根基的である。
+式\eqref{eq:codim2-radical-certificate}から$\sqrt I=K$、
+さらに$R_0/I$の冪零根基$K/I$の平方は零である。
+命題\ref{prop:codim2-koszul-square-zero}により全ファイバーとこの商の
+被約化は同じであり、全環の冪零根基は$N^2\subset Z$、従って$N^4=0$を満たす。
+
+$C_{\mathrm{SV}}$には$\mu(e_3^2,\ell_0)$が属し、これは$A$外の座標を持つので
+$C_{\times}$に属さない。逆に
+\[
+ \pi_{\times}=\mu(e_0^2,\ell_0)+\mu(e_2^2,\ell_1)
+\]
+は交差族に属するが、二つの対称行列が比例しないため
+$C_{\mathrm{SV}}$に属さない。従って二成分は互いに包含しない。
+
+$\mu(v^2,\ell)$は一つの可分解なtwisted双ベクトルの関数倍なので、
+非零なら一般階数2である。
+交差族はこの形の二項の和であり、階数は4以下である。
+$\pi_{\times}$を上のchartの点$(1,0,1,1,0,2)$で評価すると、
+座標方向$0,1,2,3$の$4\times4$Pfaffianは1となる。
+従って交差族の一般階数は4である。
+
+最後に全35方向について$[\pi,-]$の係数行列を有理数上で計算すると、
+$\pi=\mu(e_3^2,\ell_0)$で階数29、$\pi=\pi_{\times}$で階数28である。
+前者の局所次元は6であるから接次元6と等しく、全局所環は正則である。
+後者の$M$内での接次元は4である。
+これで定理\ref{thm:linear-section-codim2-zero}の第1--3項と、
+第4項のSegre--Veronese成分についての主張が従う。
+
+\subsection{交差成分の一般重複度}
+
+\begin{proposition}\label{prop:codim2-cross-thickness}
+$\pi_{\times}$の$G_Y$軌道は$C_{\times}$の稠密開部分である。
+この軌道上で全ファイバーの冪零根基は局所自由な階数3の平方零加群であり、
+完成局所環は定理\ref{thm:linear-section-codim2-zero}の第4項の環となる。
+\end{proposition}
+
+\begin{proof}
+まず$\mathfrak{pgl}(V)$の全24方向について、chart上で
+$F(\ell_0)|_Y=F(\ell_1)|_Y=0$という線形条件を解く。
+これは$Y$の埋込みを保存する群のLie環そのものであり、その次元は8である。
+得られた全8方向で$\mathcal L_F\pi_{\times}$を計算すると、像の次元は4となる。
+これらは\texttt{stabilizer\_orbit}において有理数上で計算し、
+Lie環基底の全係数を証明書へ保存する。
+従って$G_Y\pi_{\times}$は4次元であり、既約4次元成分$C_{\times}$の開軌道となる。
+$C_{\times}$は$G_Y$不変である。実際、もう一つの成分$C_{\mathrm{SV}}$は
+その定義から不変であり、二つの成分は次元も異なる。
+
+$\pi_{\times}\notin C_{\mathrm{SV}}$であり、この点では
+$Z$で割ったファイバーの局所次元と接次元がともに4なので、その局所環は正則である。
+群作用で全開軌道上に同じことが成り立つ。
+従ってこの開軌道上では、全環の冪零根基はちょうど$Z$であり、平方零である。
+$M$は$G_Y$不変なので$Z$も同変な連接加群である。
+一般自由性から局所自由な非空開部分が存在し、その非局所自由 locus は群作用で不変である。
+作用が推移的なので、$Z$は軌道全体で局所自由である。
+
+任意の軌道上の閉点で、全局所環を$B$、その正則被約商を$A=B/Z$とする。
+$\widehat A\simeq\C[[u_1,\ldots,u_4]]$は形式的滑らかなので、
+平方零拡大$\widehat B\to\widehat A$には$\C$代数としてのsectionが存在する。
+具体的には各$u_i$の$\widehat B$への持上げを選ぶと連続準同型
+$\C[[u_1,\ldots,u_4]]\to\widehat B$が定まり、商写像との合成は恒等になる。
+従って
+\[
+ \widehat B\simeq\widehat A\oplus\widehat Z,\qquad
+ \widehat Z^2=0.
+\]
+この分裂から接次元の差は$Z$のfiber次元と一致する。
+全接次元7と商の接次元4により、$Z$の階数は3である。
+よって$\widehat Z\simeq\widehat A^{\oplus3}$であり、所要の完成局所環を得る。
+成分の一般点で局所化したArtin環の長さは$1+3=4$である。
+\end{proof}
+
+\subsection{再現性と主張の範囲}
+
+再現コマンドは
+\begin{quote}\small\ttfamily
+ python3 scripts/verify\_linear\_section\_codim2\_zero.py --singular Singular
+\end{quote}
+である。Python、SymPy、python-flint、既存の多重ベクトル・制限核計算、Singularを用いる。
+証明書\texttt{certificates/linear\_section\_codim2\_zero.json}は
+全核基底の変換行列、15個の平方零所属の線形結合、二次式の階数・ハッシュ、各イデアル除算の結果、
+接空間次元とPfaffianの非零値を保持する。
+スクリプトはSingularの終了コードだけでなく、エラー出力の不在と成功標識も確認する。
+本節の有限代数計算は今回再実行したが、形式証明器による検証ではない。
+二成分の記述の新規性については、独立の先行研究調査をなお要する。

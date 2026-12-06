@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.12
+% 2026-12-06 / v0.13
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\三十三成分と線形切断への延長}
 \author{}
-\date{2026年12月6日\quad v0.12}
+\date{2026年12月6日\quad v0.13}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -130,8 +130,16 @@ $V_5$では既知の分類と$\mathfrak{sl}_2$作用を用いて全幾何点のP
 一方、四・五様体ではEuler延長がPoisson性を保たない明示例を構成し、
 全延長を15・35変数の二次方程式として記述する。
 五様体の零制限ファイバーは、スキームとして階数1以下の対称$5\times5$行列錐に一致する。
+四様体の零ファイバーの被約部分は次元6・4の正確二成分を持ち、
+全35方向のnilradicalの四乗は零である。
+四次元成分の一般横断環は平方零三変数の長さ4の環となる。
+五様体のCartan三パラメータ族では、全非零パラメータの延長ファイバーを
+九つの例外射影点を含めスキームとして分類する。
+別の非零構造では、全ファイバーがアフィン直線と非被約二次曲面錐の非連結和となる。
 また$V_5$の自然なPoissonスキームは原点で非被約であり、
-被約二成分の交叉は長さ4であることを既知の式から導く。
+二次冪零元の空間は7次元、被約二成分の交叉は長さ4である。
+両成分の自然な延長sectionはこの交叉上で一致せず、
+被約和に対してさえ原点近傍の$\SL_2$同変Poisson sectionは存在しない。
 全成分の尽性、特殊化と同型の完全な分類、および四・五様体の全Poisson延長可能性は未解決である。
 \end{abstract}
 \tableofcontents
@@ -184,9 +192,30 @@ $V_5$では、Loray--Pereira--TouzetとMayanskiyによる既知の被約二成�
 （定理\ref{thm:linear-section-extension-fiber}）。
 五様体の零構造の全延長ファイバーは被約なVeronese錐$\A^5/\{\pm1\}$と決定する
 （定理\ref{thm:linear-section-hyperplane-zero-fiber}）。
+四様体の零ファイバーは被約化すると
+$\operatorname{Cone}(\PP^4\times\PP^1,\OO(2,1))$と四次元の交差族の錐の和で尽くされる。
+Koszul由来の五座標は平方零idealを生成し、全nilradicalは四乗で消える
+（定理\ref{thm:linear-section-codim2-zero}）。
+四次元成分の開軌道では完成局所環が
+$\C[[u_1,\ldots,u_4,z_1,z_2,z_3]]/(z_iz_j:1\le i\le j\le3)$となり、
+一般重複度は4である（命題\ref{prop:codim2-cross-thickness}）。
+この零ファイバーから、任意の非空な延長ファイバーの次元は
+五様体で5以下、四様体で6以下と分かる。
+五様体のCartan三パラメータ族については全ファイバーを分類し、
+一般パラメータでは長さ3の一点スキーム、九つの例外射影点では異なる厚みや
+正次元のファイバーを得る（定理\ref{thm:linear-section-cartan-fibers}）。
+非連結な非零ファイバーも明示する（定理\ref{thm:linear-section-disconnected-fiber}）。
+さらに、制限写像は五様体の零ファイバーの全点で非平坦であり、
+任意の余次元$1\le c\le4$では零bivectorで形式的に滑らかではない。
 また$V_5$では、自然なJacobi idealと被約和の二次部分の次元差から原点の非被約性を導き、
 被約成分の交叉が長さ4であることも示す（命題\ref{prop:v5-nonreduced-origin}）。
-幾何点の持上げと、非被約基底上の族の持上げを区別する必要がある。
+全Jacobiの二次部分は23次元であり、二次冪零元は正確に7次元となる。
+二つの自然なsectionは長さ4の交叉上で一致しない。
+全七パラメータの同変線形分裂を調べることで、被約Poissonスキームに対しても
+原点近傍の$\SL_2$同変な正則sectionが存在しないことを示す
+（定理\ref{thm:v5-no-equivariant-section}）。
+任意の非同変sectionの存在は未決であり、幾何点の持上げと、
+非被約基底上の族の持上げを区別する必要がある。
 
 これらの結果は、線形切断の分類をambientの成分表だけから読むことを可能にするものではない。
 制限像、全延長ファイバー、接する切断を同時に扱う相対incidenceを用いて、
@@ -976,7 +1005,10 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 
 \input{sections/linear-section-euler}
 \input{sections/linear-section-restriction}
+\input{sections/linear-section-codim2-zero}
+\input{sections/linear-section-nonzero-fiber}
 \input{sections/linear-section-v5}
+\input{sections/linear-section-v5-families}
 \input{sections/linear-section-incidence}
 
 \section{二つの25次元成分}\label{sec:arrows}
@@ -1356,8 +1388,11 @@ $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含�
 \begin{enumerate}
 \item 線形切断への制限と延長を、全ファイバーの二次系
 \eqref{eq:linear-section-full-fiber}で調べる。
-四・五様体の全Poisson構造の延長可能性、非零構造の延長ファイバー、
-余次元2の零ファイバー、および$V_5$の非被約基底上の族の持上げが残る。
+四・五様体の全Poisson構造の延長可能性、上記の族以外の非零ファイバー、
+余次元2の零ファイバーの境界に沿う厚み、および$V_5$の非同変sectionと
+非被約基底上の族の持上げが残る。
+余次元2の零ファイバーの被約二成分、Cartan族の全スキームファイバー、
+$V_5$の原点近傍での同変section不存在は本稿で決定した。
 これはambientの全成分の尽性とは別の課題であり、相対incidenceを通して併行して進める。
 \item 第\ref{sec:classification-reduction}節の混合94変数問題の最小素成分を決定する。
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
