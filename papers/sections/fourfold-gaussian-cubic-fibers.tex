@@ -1,0 +1,225 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.22
+\section{Gaussian三次最高項の全補正}
+\label{sec:fourfold-gaussian-cubic-fibers}
+
+本節では純三次のGaussian成分$\mathcal G_6$に属する非零最高項を固定し、
+二次21・一次16・定数6の全方向の補正を決定する。
+記法は前節までのEuler基底$\Theta_0,\ldots,\Theta_{55}$と
+Hankel座標$(a,b,c,d)$を用いる。
+特に$\Theta_0=Q_0\wedge Q_1\wedge a$、
+$Q_0=ac-b^2,Q_1=ad-bc,Q_2=bd-c^2$である。
+
+\begin{theorem}\label{thm:fourfold-gaussian-cubic-fibers}
+非零Gaussian三次項$q$を最高項に持つ一般階数四のPoisson構造が存在するならば、
+$q$はLevi群によって$\Theta_0$へ移る。
+$\Theta_0$を最高項とする全補正fiberの被約台は、正確に四つの既約成分からなる。
+それぞれの次元は$9,7,7,5$であり、九次元成分はGaussianである。
+他の三成分は、三次元の実際の平行移動を除いて、次の族で与えられる：
+\begin{align}
+ P_1(u,v)={}&\Theta_0+u\Theta_{10}
+ +v(2\Theta_8+2\Theta_{16}+\tfrac32\Theta_{24}+\Theta_{36})\notag\\
+ &+v^2(-\Theta_{19}-\tfrac12\Theta_{35}
+       +\tfrac52\Theta_{43}+\Theta_{48})
+       -uv\Theta_{45}+\tfrac32v^3\Theta_{55},\notag\\
+ P_2(u,s,w,z)={}&\Theta_0+u\Theta_{10}+s\Theta_{22}
+       -\tfrac14s^2\Theta_{25}
+       +w(\tfrac12\Theta_{17}+\Theta_{41}
+                    +\tfrac12s\Theta_{45})+z\Theta_{42},
+       \label{eq:fourfold-gaussian-cubic-three-branches}\\
+ P_3(u,s,v,z)={}&\Theta_0+u\Theta_{10}+s\Theta_{22}
+                    +v\Theta_{25}+z\Theta_{42}.\notag
+\end{align}
+三族の$G$飽和閉包の次元は順に$7,9,9$である。
+\end{theorem}
+
+\subsection{全三次錐上の一様な有限被覆}
+
+$Q=\langle Q_0,Q_1,Q_2\rangle$、$L=\langle a,b,-d,c\rangle$とする。
+$\mathcal G_6\subset\bigwedge^2Q\otimes L$は$3\times4$行列の階数一錐である。
+$\PP(\bigwedge^2Q)$のLevi軌道は二つであり、
+$Q_0\wedge Q_1$と$Q_0\wedge Q_2$を代表に取れる。
+
+\begin{lemma}\label{lem:fourfold-gaussian-cubic-uniform}
+非零$\mathcal G_6$のうち、次の五つのLevi軌道以外の全点は
+全Poissonスキームの滑らかな十六次元点である：
+\[
+ \Theta_0,\quad\Theta_2,\quad\Theta_6,\quad
+ \Theta_{11},\quad\Theta_6+\Theta_{11}.
+\]
+\end{lemma}
+
+\begin{proof}
+冪零型は$A\Theta_0+B\Theta_2+C\Theta_3+D\Theta_4$と書ける。
+$C\ne0$では$C=1$、$C=0,D\ne0$では$D=1$へ正規化する。
+各々、全Jacobi微分の次数$0,1,2,3$部分には階数$6,14,14,6$を与える
+多項式左射影があり、その正方行列式は恒等的に$1$である。
+$C=D=0$では$\mathcal L_f\Theta_2=\Theta_0$により、
+$B\ne0$を$\Theta_2$へ、$B=0$を$\Theta_0$へ移せる。
+
+半単純型は$A\Theta_6+B\Theta_{11}+C\Theta_{12}+D\Theta_{13}$と書く。
+$(A,B)$と$(C,D)$が共に非零ならば、各対から一つずつ非零係数を選び、
+Leviの二つの対角作用で両係数を$1$へ移す。
+これは四つの二変数chartである。
+各chart・各次数について、正確な有理数係数の左射影で得られる
+高々三つの正方行列式が$\Q[u,v]$の単位idealを生成する。
+従って全パラメータで階数はやはり$6,14,14,6$以上である。
+片方の対が零ならば、Weyl作用と対角作用により
+$\Theta_6,\Theta_{11},\Theta_6+\Theta_{11}$の三型へ移る。
+
+四次方向のJacobi微分は零であり、以上の階数の和は$40$である。
+Gaussian成分の次元$16$が全接次元の下界になるので、
+全接次元は正確に$56-40=16$、かつ全スキームは滑らかである。
+行列式恒等式と単位idealの有理数計算は、検証器で毎回再構成する。
+有限個のパラメータ標本に基づく階数推論ではない。
+\end{proof}
+
+この補題の滑らかな点を最高項とする構造には、
+次数収縮と連結群による成分不変性を適用できる。
+その点を通る唯一の全成分はGaussianなので、全補正もGaussianになる。
+従って五つの例外fiberだけを調べればよい。
+
+\subsection{全低次方向の有限消去}
+
+最高三次項を固定し、次数$d<3$のEuler座標へ重み$3-d$を与える。
+最高項からの並進微分の像に補空間を選べば、
+二次係数の独立な三つまたは四つを一意な平行移動で零にできる。
+その後、全Jacobi像座標を重み順に消去する。
+像座標の一次係数は非零定数であり、残る非線形項にはそれより低い重みの座標しか現れない。
+従って形式的打切りではなく有限の多項式消去となる。
+全ての残余は、元の全128式に多項式グラフを再代入したものと一致する。
+
+$\Theta_2,\Theta_6,\Theta_6+\Theta_{11}$では、
+四並進を除いた自由五変数に残余条件はなく、全グラフがGaussianのPl\"ucker恒等式を満たす。
+従って全fiberはGaussian$\A^9$である。
+$\Theta_{11}$では三並進を除いた自由Euler添字は
+\[
+ (7,15,17,22,36,46,48)
+\]
+であり、その係数を$x_0,\ldots,x_6$と書くと、全残余idealは正確に
+\begin{equation}\label{eq:fourfold-gaussian-cubic-theta11-ideal}
+ (x_3x_1,x_3x_2,x_3^2,x_3x_4,x_3x_5,x_3x_6)
+\end{equation}
+となる。被約台$x_3=0$上では再び全Gaussian恒等式が成立する。
+
+$\Theta_0$では三つの並進で$z_5=z_7=z_9=0$とする。
+残る自由Euler添字と重みは
+\begin{align*}
+ &(8,10,22,23,24,25,36,38,40,41,42),\\
+ &(1,2,1,1,1,2,1,1,2,2,3)
+\end{align*}
+であり、座標を順に$x_0,\ldots,x_{10}$と書く。
+全有限残余ideal$I$は49式で生成され、その根基は次の四素idealの交わりに等しい：
+\begin{align*}
+ J_1={}&(x_{10},x_9,x_8,x_7,x_5,2x_4-3x_6,x_3,x_2,x_0-2x_6),\\
+ J_2={}&(x_8,x_7,x_6,x_4,x_3,x_0,x_2^2+4x_5),\\
+ J_3={}&(x_9,x_8,x_7,x_6,x_4,x_3,x_0),\\
+ J_G={}&(x_9,x_7,x_6,x_1x_8-x_0x_{10},x_1x_2+x_{10},x_0x_2+x_8).
+\end{align*}
+各商は順に多項式環$\C[\A^2],\C[\A^4],\C[\A^4],\C[\A^6]$である。
+最後のidealでは$x_8=-x_0x_2,x_{10}=-x_1x_2$を代入すれば
+残る二次式は自動的に零となる。
+どの素idealも他に包含されないことは上の表示から分かる。
+
+ここで$R=J_1\cap J_2\cap J_3\cap J_G$とすると、
+有理数上の有限Gr\"obner計算で$I\subset R$、
+$R$の$I$による18個の非零剰余生成元の各四乗が$I$に入ることを確認する。
+従って$\sqrt I=R$である。
+ある剰余の三乗は非零だが、個々の四乗所属からnilradical全体の四乗零は結論しない。
+四つの素グラフを元のEuler係数へ戻すと、
+$J_G$はGaussian、他は\eqref{eq:fourfold-gaussian-cubic-three-branches}となる。
+実際、そのPfaffianは
+\begin{align*}
+ \Pf(P_1)&=3v(a+v)((a+v)c-b^2)^2,\\
+ \Pf(P_2)&=\tfrac18a^2(12acw+8asu+8az-12b^2w+12bsw-3s^2w),\\
+ \Pf(P_3)&=a^3(su+z)
+\end{align*}
+である。三並進を戻すとfiber次元は$5,7,7,9$となる。
+最高項$\Theta_0$のLevi軌道は二次元である。
+表示族と全群作用の微分階数は一般点で$7,9,9$となるので、
+各飽和の次元も正確にその値である。これで定理を証明した。
+
+\subsection{一般重複度二の七次元全成分}
+
+\begin{theorem}\label{thm:fourfold-gaussian-cubic-seven}
+$p=P_1(0,1)$の$G$軌道閉包$\mathcal C^{(3)}_{7,G}$は、
+一般階数四の七次元全Poisson成分である。
+その一般元は一つの$G$軌道をなし、全安定化群は$\mathbb G_a$、
+全非零スカラー倍も同じ$G$軌道に入る。
+$p$における全完成局所環は
+\[
+ \widehat{\OO}_{\Pois(Y_4),p}
+ \simeq\C[[t_1,\ldots,t_7,x]]/(x^2)
+\]
+であり、一般重複度は二である。
+\end{theorem}
+
+\begin{proof}
+全56方向のJacobi微分の階数は48、群軌道の次元は7である。
+群軌道に横断する全法接空間は一次元であり、例えば
+\begin{align*}
+ N={}&178\Theta_{51}-190\Theta_{14}+94\Theta_2+154\Theta_6
+       +72\Theta_{15}+67\Theta_{31}\notag\\
+    &+\Theta_{34}-\Theta_{23}+157\Theta_{38}
+\end{align*}
+を取れる。$[p,N]=0$だが、$[N,N]$は全Jacobi微分の像に入らない。
+48像方向を形式的陰関数定理で消去した全残余は、一法変数$x$の二次以上の級数である。
+そのうち一つの二次係数は非零なので、それは$x^2$と単元の積となる。
+従って全残余idealは$(x^2)$である。
+実際の群作用による七次元軌道方向を戻せば、表示した全完成環を得る。
+これは全法方向を保持した一変数形式idealの決定である。
+
+$\mathcal L_{\partial_d}P_1(0,v)=-2v(\Theta_{10}-v\Theta_{45})$より、
+$v\ne0$では$u$を零にできる。
+対角作用で最高項係数を保ったまま$v$を$1$へ移せるので、
+$P_1$の一般点は$p$と$G$同型である。
+$p$のLie安定化は$\C(f+\partial_b)$であり、
+このベクトル場は実際の一径数ユニポテント群へ積分する。
+最高項の安定化LeviはBorel型である。
+対角パラメータを$(r,\delta)$とすれば、
+最高三次項と二次補正の固定条件は$r^5\delta=1,r^2=1$となる。
+二つの符号は忠実Levi作用の核$(-1,-1)$で同一視され、
+残る並進は三次・二次・一次係数から一意に決まる。
+従って全安定化群も$\mathbb G_a$である。
+また
+\[
+ \mathcal L_{h/2-3z/10}p=p
+\]
+であり、対角作用$(r,r^{-3})$は$p$を$r^2p$へ送る。
+複素数体上で全非零スカラーが得られる。
+\end{proof}
+
+\subsection{九次元境界族の十次元成分への包含}
+
+\begin{proposition}\label{prop:fourfold-gaussian-cubic-P3-C10}
+$P_3$の全族とその$G$飽和閉包は$\mathcal C_{10,4}$に含まれる。
+\end{proposition}
+
+\begin{proof}
+次の多項式列を取る：
+\begin{align*}
+ L_0&=\Theta_0,&L_7&=\Theta_7,\\
+ L_{22}&=\Theta_{22}-t\Theta_2,&
+ L_{10}&=\Theta_{10}+2t\Theta_9-t^2\Theta_6,\\
+ L_{25}&=\Theta_{25}+2t\Theta_{24}-t\Theta_5
+               -2t^2\Theta_4-t^2\Theta_{21}+t^3\Theta_1,\\
+ L_{42}&=\Theta_{42}+t(\Theta_{17}+2\Theta_{41})
+               +t^2(2\Theta_{16}+\Theta_{36})+t^3\Theta_{11}.
+\end{align*}
+$t\ne0$では$c$方向の$-1/t$並進が各列を
+$L_6=\langle\Theta_0,\Theta_1,\Theta_2,\Theta_6,\Theta_7,\Theta_{11}\rangle$
+へ移すことを直接確認できる。
+従って$L_0+uL_{10}+sL_{22}+vL_{25}+zL_{42}$は全て$\mathcal C_{10,4}$に属する。
+$t=0$で$P_3$となるから閉性により結論が従う。
+\end{proof}
+
+$P_2$の飽和は別の九次元全成分を与える。
+その全法局所次元の認証と、二次最高項$\Theta_7$の$R_1$全族の包含は、
+定理\ref{thm:fourfold-R1-cubic-nine}と
+命題\ref{prop:fourfold-R1-full-transition}で扱う。
+固定最高項の三つの非Gaussian枝を、そのまま三つの新しい全成分として加算しない。
+
+全再現コードは\path{scripts/verify_fourfold_gaussian_cubic_fibers.py}、
+証明書は\path{certificates/fourfold_gaussian_cubic_fibers.json}である。
+全chart小行列式、全128式への再代入、根基生成元の冪所属、
+全接空間と軌道、全族退化を有理数上で再計算する。
