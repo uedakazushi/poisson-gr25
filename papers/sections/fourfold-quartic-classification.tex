@@ -1,0 +1,270 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.20
+\section{四様体の全四次開部分と二元形式による最初の障害}
+\label{sec:fourfold-quartic-classification}
+
+本節では最高四次項が非零である全 Poisson 構造を、
+追加の開条件を課さずに二十一変数の有限多項式模型へ移す。
+その最上位の十四式を二元形式の二つの恒等式として記述し、
+二次残余が六次の純冪である層を完全に解く。
+これは四次開部分の全既約成分の尽性を主張するものではない。
+特に三次項を平行移動で全て消せるという仮定は置かない。
+
+\subsection{Gaussian 基準による全方向の三角消去}
+
+$W_d$ を Hankel 座標の係数次数が $d$ である部分空間とする。
+$W_4=\C\Theta_1$、$\dim W_3=12$、$\dim W_2=21$、
+$\dim W_1=16$、$\dim W_0=6$ である。
+全 Jacobi 二次式の線形包を係数次数ごとに分けると、
+次数 $5,4,3,2,1,0$ の次元はそれぞれ
+\begin{equation}\label{eq:fourfold-quartic-Jacobi-degrees}
+                 8,\ 30,\ 40,\ 30,\ 16,\ 4
+\end{equation}
+である。$D_d=[\Theta_1,-]|_{W_d}$ と置くと
+\begin{equation}\label{eq:fourfold-quartic-linear-ranks}
+ \rank D_3=0,\qquad \rank D_2=8,\qquad
+ \rank D_1=16,\qquad \rank D_0=6.
+\end{equation}
+
+まず $\Theta_1$ の係数を一に正規化する。
+その四平行移動微分は
+\begin{align*}
+ \mathcal L_{\partial_a}\Theta_1&=\Theta_{12}+\Theta_{28},&
+ \mathcal L_{\partial_b}\Theta_1&=-\Theta_3-2\Theta_{26}+\Theta_{13},\\
+ \mathcal L_{\partial_c}\Theta_1&=-2\Theta_4-\Theta_{21}+\Theta_{11},&
+ \mathcal L_{\partial_d}\Theta_1&=\Theta_6+\Theta_2.
+\end{align*}
+従って三次係数の $\Theta_{12},\Theta_3,\Theta_4,\Theta_6$ 成分を、
+一意な平行移動によって零にできる。
+残る三次項を
+\begin{equation}\label{eq:fourfold-quartic-cubic-gauge}
+ q_3=x_0\Theta_0+x_1\Theta_2+x_2\Theta_{11}+x_3\Theta_{13}
+       +x_4\Theta_{21}+x_5\Theta_{26}+x_6\Theta_{27}+x_7\Theta_{28}
+\end{equation}
+と書く。
+
+$Q_0=ac-b^2$, $Q_1=ad-bc$, $Q_2=bd-c^2$ として、三切断
+\begin{align*}
+ A_0&=Q_0-x_4a+x_5b-x_6d+x_7c+c_0,\\
+ A_1&=Q_1-x_2b-x_3c+c_1,\\
+ A_2&=Q_2+x_0a+x_1b+c_2
+\end{align*}
+を取る。ここで座標 $c$ とパラメータ $c_0,c_1,c_2$ は区別する。
+\[
+                    G(x,c)=\Gamma(A_0\wedge A_1\wedge A_2)
+\]
+は Gaussian であり、四次項は $\Theta_1$、三次項は
+\eqref{eq:fourfold-quartic-cubic-gauge}である。
+
+$\ker D_2$ は Gaussian な三方向
+$\langle\Theta_5,\Theta_{14},\Theta_{29}\rangle$ と、
+次の十次元空間 $\mathcal K$ の直和である。
+\begin{equation}\label{eq:fourfold-quartic-K-basis}
+\begin{aligned}
+ k_0&=\Theta_7,& k_1&=\Theta_{22}+2\Theta_9,\\
+ k_2&=\Theta_{24}+\tfrac12\Theta_{16}-\tfrac12\Theta_8,&
+ k_3&=\Theta_{31}-\Theta_{23},\\
+ k_4&=\Theta_{36}-2\Theta_{16},&
+ k_5&=\Theta_{37}-\tfrac12\Theta_{18}-2\Theta_{30},\\
+ k_6&=\Theta_{38}+\Theta_{15}-\Theta_{23},&
+ k_7&=\Theta_{46}-\tfrac12\Theta_{33},\\
+ k_8&=\Theta_{47}+\tfrac12\Theta_{18},& k_9&=\Theta_{49}.
+\end{aligned}
+\end{equation}
+以下 $K(y)=\sum_{i=0}^9y_i k_i$ とする。
+
+\begin{theorem}\label{thm:fourfold-quartic-full-model}
+全 Poisson スキームの $\Theta_1$ 係数非零開部分は
+\[
+                 \mathbb G_m\times\mathbb A^4\times X_{21}
+\]
+とスキーム同型である。
+第一因子は最高係数、第二因子は実際の平行移動である。
+$X_{21}$ は $(x_0,\ldots,x_7,c_0,c_1,c_2,y_0,\ldots,y_9)$ を座標とする
+二十一変数のアフィンスキームで、全 Jacobi 方程式から得る
+$14+34+30+16+4=98$ 本の多項式で定義される。
+変数 $x_i$ の重みを一、$c_i,y_i$ の重みを二とすれば、
+これらの式の重みは順に $3,4,5,6,7$ である。
+
+この模型において $K=0$ の閉部分は Gaussian な $\mathbb A^{11}$ であり、
+一般階数四の開部分は正確に $K\ne0$ である。
+\end{theorem}
+
+\begin{proof}
+最高係数の除算と、上に表示した四係数の消去は正確な群作用である。
+四次係数を一とすると必要な平行移動量は三次係数の有理線形式であり、
+その作用と逆作用は有限多項式である。
+従ってこの段階で $\mathbb G_m\times\mathbb A^4$ という因子が得られ、
+余分な非消失条件は現れない。
+
+次数五の Jacobi 方程式は、二次未知係数に関して線形である。
+Gaussian な $G(x,c)$ はその解を与え、核は上記の十三方向である。
+Gaussian 三方向は $c_0,c_1,c_2$ に対応するので、
+全二次項は一意に $G_2(x,c)+K(y)$ と書ける。
+
+一次・定数の残余を $R_1,R_0$ と書く。
+次数四の方程式は
+\[
+                  D_1R_1+[q_3,K]=0
+\]
+である。$D_1$ は単射だから、その像への固定有理線形射影を選び、
+像成分を解くことで $R_1$ が一意な多項式として決まる。
+余核成分は十四式を与える。
+同様に次数三の方程式は
+\[
+ D_0R_0+[G_2,K]+\tfrac12[K,K]+[q_3,R_1]=0
+\]
+であり、単射 $D_0$ の像成分を解くと $R_0$ が一意に決まり、
+三十四式が残る。
+次数二以下の全式も代入して残すと、表示した九十八式を得る。
+消去に用いる行列は定数有理数行列なので、
+これは幾何点だけでなく全スキームの同型を与える。
+全次数の有限式を用いており、有限次 Taylor 展開ではない。
+
+$K=0$ では上の単射性から $R_1=R_0=0$ となるので、全点は $G(x,c)$ である。
+逆に四次係数非零の Gaussian 三平面は、二次部分への射影が同型であるため
+三切断 $Q_i+\ell_i+c_i$ のグラフとして一意に書ける。
+従って Gaussian なら $K=0$ である。
+定理\ref{thm:fourfold-rank-two-degree-bound}により、
+Gaussian でない階数二以下の Poisson 構造の係数次数は二以下である。
+よってこの四次開部分では、$K\ne0$ と一般階数四が同値になる。
+\end{proof}
+
+\subsection{二元形式の二つの恒等式}
+
+平行移動を除いた三次部分を $\mathcal X$ と書く。
+標準二次元表現を $V$ とすると
+\[
+ \mathcal X\simeq\operatorname{Sym}^5V\oplus V,\qquad
+ \mathcal K\simeq\operatorname{Sym}^6V\oplus\operatorname{Sym}^2V.
+\]
+この同型を係数まで固定するため、
+二元形式 $P,L,A,T$ をそれぞれ次数 $5,1,6,2$ とし、
+係数を $p_0,\ldots,p_5$、$z_0,z_1$、$a_0,\ldots,a_6$、$t_0,t_1,t_2$ とする。
+例えば $A(u,v)=\sum a_i u^{6-i}v^i$ である。
+変換式は
+\begin{align*}
+ (x_0,x_1,x_2,x_3)&=(p_0,p_1,\tfrac34p_2+z_0,\tfrac12p_3+2z_1),\\
+ (x_4,x_5,x_6,x_7)&=(-\tfrac14p_2+z_0,\tfrac12p_3-2z_1,-p_5,p_4),\\
+ (y_0,y_1,y_2,y_3)&=(a_0,\tfrac16a_1,\tfrac2{15}a_2+\tfrac12t_0,
+                                  \tfrac3{20}a_3-\tfrac18t_1),\\
+ (y_4,y_5,y_6)&=(-\tfrac1{15}a_2+t_0,\tfrac1{15}a_4+\tfrac14t_2,
+                                       -\tfrac1{10}a_3+\tfrac12t_1),\\
+ (y_7,y_8,y_9)&=(-\tfrac13a_5,\tfrac15a_4-\tfrac74t_2,a_6)
+\end{align*}
+である。
+ここで transvectant の規格化は
+\[
+ (F,H)_r=\sum_{i=0}^r(-1)^i\binom ri
+    \frac{\partial^rF}{\partial u^{r-i}\partial v^i}
+    \frac{\partial^rH}{\partial u^i\partial v^{r-i}}
+\]
+とする。
+
+\begin{proposition}\label{prop:fourfold-quartic-first-obstruction}
+全二十一変数模型の最上位十四式は、ideal の生成系として正確に
+\begin{align}
+ (A,P)_2-240AL-450TP&=0,\label{eq:fourfold-quartic-seventh-obstruction}\\
+ (A,P)_3-160(A,L)_1-60(T,P)_1&=0
+                                      \label{eq:fourfold-quartic-fifth-obstruction}
+\end{align}
+の係数と同じである。値域は
+$\operatorname{Sym}^7V\oplus\operatorname{Sym}^5V$ である。
+特に三次残余だけに条件を課して四次開部分を分類することはできない。
+$K=0$ なら任意の三次残余が Gaussian 族へ積分されるからである。
+\end{proposition}
+
+\begin{proof}
+三次部分全体は $\wedge^2Q\otimes L\simeq
+\operatorname{Sym}^5V\oplus\operatorname{Sym}^3V\oplus V$ であり、
+平行移動像が $\operatorname{Sym}^3V$ である。
+$\mathcal K$ は上記の十列に $e,f,h$ を作用させることで
+$\operatorname{Sym}^6V\oplus\operatorname{Sym}^2V$ と確認できる。
+表示した座標変換では、次数 $n$ の単項式基底に対する作用は
+$e:v_i\mapsto(n-i)v_{i+1}$、$f:v_i\mapsto i v_{i-1}$、
+$h:v_i\mapsto(n-2i)v_i$ となる。
+
+次数四の余核成分は $[q_3,K]$ の有理線形射影であり、双線形である。
+全十四式へ座標変換を代入し、二つの transvectant の十四係数と比較すると、
+有理数上で同じ十四次元線形空間を張る。
+従って根基だけでなく生成 ideal が一致する。
+付属検証器は全 Euler・Schouten 係数から双方を作り直し、
+この線形包の一致と三つの Lie 作用を直接確認する。
+\end{proof}
+
+\subsection{六次純冪の全 fiber と十次元成分の判定}
+
+\begin{proposition}\label{prop:fourfold-quartic-pure-sextic-fiber}
+全二十一変数模型で $K=\Theta_7$ を固定した fiber は
+\[
+        \operatorname{Spec}\C[x_0,x_1,x_2,\epsilon]/(\epsilon^2)
+\]
+と同型である。その被約部分の全構造は
+\begin{equation}\label{eq:fourfold-quartic-pure-sextic-reduced}
+ \Theta_1+x_0\Theta_0+x_1\Theta_2+x_2\Theta_{11}
+                         +(1+x_0x_2)\Theta_7
+\end{equation}
+であり、$L_6$ に属する。
+
+さらに四次・階数四の開部分において、
+$\mathcal C_{10,4}$ に属することは、
+$T=0$ かつ $A$ が非零六次純冪であることと同値である。
+\end{proposition}
+
+\begin{proof}
+$y_0=1$, $y_1=\cdots=y_9=0$ を代入すると、最上位十四式の ideal は
+\[
+                    (x_4,x_6,x_7,x_3+2x_5)
+\]
+である。これを消去して $w=x_5$ とすると、
+次数三の残余式には
+\[
+ 2c_2,\qquad 2c_0-2w^2,\qquad -c_1,\qquad 22c_0-2w^2
+\]
+が現れる。従ってその線形包は $c_0,c_1,c_2,w^2$ を含む。
+全ての残余式は逆に $(c_0,c_1,c_2,w^2)$ に入る。
+これは残余式の各単項式を調べるだけで確認できるため、
+根基計算や一般標本への外挿を必要としない。
+よって全 fiber ideal は正確にこの四生成元であり、第一の同型を得る。
+$w=0$ を全係数式に代入すると
+\eqref{eq:fourfold-quartic-pure-sextic-reduced}となる。
+
+二次残余 $K$ は平行移動で変わらず、$\operatorname{SL}_2$ に関して同変である。
+実際、Gaussian 基準を平行移動しても同じ三切断のグラフ型を保ち、
+差の最高二次項は変わらない。
+また $\operatorname{SL}_2$ は二次切断空間を保ち、
+Gaussian 三方向と $\mathcal K$ の直和も保つ。
+従って任意の非零六次純冪は $\Theta_7$ へ移せる。
+第一の結論と $G$ 飽和によって、その層全体は $\mathcal C_{10,4}$ に入る。
+
+逆に $L_6$ の元
+$\alpha\Theta_1+B\Theta_0+C\Theta_2+D\Theta_6+E\Theta_{11}+F\Theta_7$
+を $\alpha=1$ に正規化した場合、二次残余は
+\[
+                          (F-BE-CD)\Theta_7
+\]
+である。$K$ の同変性と、六次純冪錐が閉であることから、
+$\mathcal C_{10,4}$ の四次開部分でも $K$ はこの閉錐に属する。
+階数四なら $K\ne0$ なので、必要性も得られる。
+\end{proof}
+
+この固定 $K$ fiber の長さ二という結論は、
+$\mathcal C_{10,4}$ に沿う全 Poisson スキームの一般重複度四とは別である。
+ここでは二次残余を十方向とも固定しており、
+全法方向を保持した局所環と取り違えない。
+
+\subsection{残る分類と再現}
+
+四次・階数四の尽性に残るのは、$K\ne0$ かつ
+$K$ が非零六次純冪でない層である。
+最初の十四式だけで十分とは主張せず、
+残る八十四式と Gaussian 定数三方向を保持する必要がある。
+例えば $A=0$, $T\ne0$ の場合、最上位式は $P=0$ を強制するが、
+$L$ を排除するには下の式が必要である。
+
+\path{scripts/verify_fourfold_quartic_classification.py} は
+全五十六基底・百二十八式から模型を再生成し、
+全三角消去、二元形式の十四式の一致、六次純冪 fiber の全 ideal を検算する。
+\texttt{--export-singular} に作業用出力先を指定すると、
+全九十八式を Singular の入力として再生成できる。
+大きい中間展開や未完の素分解出力を、検証の保存入力には用いない。

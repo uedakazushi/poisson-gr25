@@ -1,0 +1,186 @@
+% !TeX root = ../poisson-gr25.tex
+\section{四様体の一次 Poisson 成分と長さ三の全法環}
+\label{sec:fourfold-affine-components}
+
+最高次数が一以下の層にも、一般階数四の全 Poisson 成分が存在する。
+本節では二つの七次元成分を構成し、全完成局所環と一般同型類を決定する。
+階数二以下の一次層の尽性とは異なる問題であり、
+本節は一次層の全成分の尽性を主張しない。
+以下の全接空間と障害の計算では、一次層の二十二方向だけでなく
+全大域双ベクトルの五十六方向を用いる。
+
+\subsection{二つの代表と全局所環}
+
+Euler 基底で
+\begin{align*}
+ O&=(\Theta_{41}-\Theta_{52})/3,\\
+ E_0&=\Theta_{20},&
+ E_1&=\Theta_{34}-\Theta_{25},&
+ E_2&=\Theta_{35}-\Theta_{19}+\Theta_{10},\\
+ E_3&=\Theta_{48},&
+ E_4&=\Theta_{50}-\Theta_{32}+\Theta_{39},&
+ E_5&=\Theta_{51}+\Theta_{17}
+\end{align*}
+とおき、$\beta(u)=O+\sum_{i=0}^5u_iE_i$ とする。
+二つの点を
+\begin{align*}
+ \beta_{\mathrm{dbl}}&=
+ \beta\left(-\frac18,-\frac1{24},\frac1{24},-\frac18,-\frac1{24},-\frac18\right),\\
+ \beta_{\mathrm{cub}}&=
+ \beta\left(\frac7{40},-\frac1{120},-\frac1{40},\frac7{40},
+                   \frac1{40},-\frac{11}{120}\right)
+\end{align*}
+で定める。
+
+\begin{theorem}\label{thm:fourfold-affine-components}
+$\beta_{\mathrm{dbl}},\beta_{\mathrm{cub}}$ は一般階数四の一次 Poisson 双ベクトルであり、
+その $G=\operatorname{Aut}(Y_4)$ 軌道閉包
+\[
+ \mathcal A_{7,\mathrm{dbl}}=\overline{G\cdot\beta_{\mathrm{dbl}}},\qquad
+ \mathcal A_{7,\mathrm{cub}}=\overline{G\cdot\beta_{\mathrm{cub}}}
+\]
+は相異なる七次元の全既約成分である。
+各表示点での全 Poisson スキーム $\mathcal P(Y_4)$ の完成局所環は
+\begin{equation}\label{eq:fourfold-affine-complete-ring}
+ \widehat{\mathcal O}_{\mathcal P(Y_4),\beta}
+   \simeq
+ \C[[t_1,\ldots,t_7,x,y]]/(x^2,xy,y^2).
+\end{equation}
+従って各成分の一般接次元は九、一般重複度は三であり、
+各表示点を通る被約既約成分は一つだけである。
+各成分には一つの稠密な $G$ 軌道があり、一般の安定化群は
+$\mathbb G_a\times\mu_2$ である。
+非零スカラー倍は同じ $G$ 軌道に属する。
+\end{theorem}
+
+\begin{proof}
+表示式を代入した全 Jacobi 括弧は零であり、Pfaffian は
+\begin{align}
+ \operatorname{Pf}(\beta_{\mathrm{dbl}})
+       &=-\frac1{48}(a+b-c-d)^2,\label{eq:fourfold-affine-dbl-pf}\\
+ \operatorname{Pf}(\beta_{\mathrm{cub}})
+       &=-\frac1{240}(a-3b+3c-d)^2.\label{eq:fourfold-affine-cub-pf}
+\end{align}
+特に両点の階数は四である。
+全 Jacobi 微分はともに階数 $47$、核は九次元である。
+八個の自己同型群方向の像は七次元であり、核は正確に
+$\langle\partial_a+\partial_d\rangle$ である。
+$z=5(a\partial_a+b\partial_b+c\partial_c+d\partial_d)$ に対して
+$\mathcal L_z\beta=-5\beta$ なので、スカラー方向もこの七次元像に含まれる。
+
+軌道方向を除いた二次元法接空間を $(x,y)$ で表す。
+全 Jacobi 微分の四十七次元像で全二次 Schouten 括弧を割ると、
+両点で得られる独立な法二次式は正確に
+\[
+                             x^2,\quad xy,\quad y^2
+\]
+である。これらは全五十六方向から計算している。
+代表、四十七個の独立な像列、二つの法方向、全二次式の有理係数は
+\texttt{certificates/fourfold\_affine\_components.json} に与え、
+\texttt{scripts/verify\_fourfold\_affine\_components.py} が再生成して照合する。
+
+二次障害から全局所環を導く段階を明記する。
+$G$ の単位元において軌道方向に同型に写る七次元の形式的切片を選び、
+全双ベクトル空間に軌道接空間の補空間を選ぶ。
+群作用写像の微分は同型だから、形式的逆関数定理と Poisson 方程式の
+$G$ 不変性により、全局所スキームは七変数の滑らかな因子と
+横断局所スキームとの積になる。
+横断側で Jacobi 微分の四十七像方向を形式的陰関数定理で消去すると、
+$I\subset (x,y)^2\subset\C[[x,y]]$ を得る。
+上の全二次式の計算は
+\[
+                       (x,y)^2=I+(x,y)^3
+\]
+を意味する。有限生成加群 $(x,y)^2/I$ に Nakayama の補題を適用すれば
+$I=(x,y)^2$ となり、式 \eqref{eq:fourfold-affine-complete-ring} を得る。
+従って局所次元は七で被約台は既約であり、
+実際の七次元軌道の閉包が全既約成分となる。
+その軌道は成分内で開であるから、一般重複度は法環の長さ三に等しい。
+
+二つの成分の相違は、Pfaffian の一次支持の Levi 不変量から従う。
+双対の二項三次形式としてその係数を表すと、固定した線形変換を除いて
+\[
+ s^3+s^2t-st^2-t^3=(s+t)^2(s-t),\qquad
+ s^3-3s^2t+3st^2-t^3=(s-t)^3
+\]
+であり、根の重複型が異なる。
+平行移動は最高次の一次支持を変えない。
+もし両軌道閉包が同じなら、その稠密な開軌道が交わるので矛盾する。
+他に得られた次数二の七次元階数四成分とは、
+最高次数が一以下という $G$ 不変閉条件によって区別される。
+\end{proof}
+
+\begin{proof}[安定化群と同型類の証明]
+標準体積形式に関する modular ベクトル場を
+\[
+               (D\pi)^i=\sum_{j=0}^3\partial_j\pi^{ji}
+\]
+とする。両点について $D\beta=\partial_a+\partial_d=:v$ である。
+アフィン変換の Jacobian は定数なので $D$ は $G$ 同変であり、
+安定化群は $v$ を固定する。
+忠実な Levi 群によるこの三単根二項三次形式の安定化群は $S_3$ であり、
+その作用は、原始三乗根 $\omega$ を用いた
+\[
+ \rho(a,b,c,d)=(a,\omega b,\omega^2c,d),\qquad
+ \sigma(a,b,c,d)=(d,c,b,a)
+\]
+で生成される。
+これは二項三次形式の三つの異なる根の置換から従う。
+各射影変換には、三次対称冪の中心核を除くと
+形式そのものを固定する持ち上げがただ一つある。
+
+直接代入により $\sigma$ は両 $\beta$ を固定する。
+一方、式 \eqref{eq:fourfold-affine-dbl-pf}、
+\eqref{eq:fourfold-affine-cub-pf} の一次支持は
+$\rho$、$\rho^2$ で保たれない。
+$a,d$ の非零係数が比例定数を一に定め、$b$ の非零係数が
+$\omega=1$ を要求するからである。
+従って可能な Levi 部分は正確に $\{1,\sigma\}$ である。
+一次双ベクトルを保つ平行移動は、全平行移動微分の核から
+正確に $\mathbb G_av$ である。
+平行移動は一次部分の変化を打ち消せず、
+$\sigma$ は $v$ を固定するので、全安定化群は直積
+$\mathbb G_a\times\mu_2$ となる。
+最後に、中心一パラメータ部分群の非零の重み $-5$ により、
+複素数体上では全ての非零スカラー倍が同じ $G$ 軌道に属する。
+\end{proof}
+
+\subsection{全一次層の modular ベクトル場による有限模型}
+
+上の二成分の構成から、次数一以下の全層を扱うための有限模型も得られる。
+この模型の素成分分解は今後の課題であり、以下の方程式の完全性と区別する。
+
+\begin{proposition}\label{prop:fourfold-affine-modular-models}
+次数一以下の Poisson 双ベクトルは、$G$ 作用で modular ベクトル場を
+\[
+ 0,\quad\partial_a,\quad\partial_b,\quad\partial_a+\partial_d
+\]
+のいずれかに正規化できる。
+$D\pi=v$ および $\mathcal L_v\pi=0$ を線形消去した後の
+固定 $v$ に対する全 Jacobi 模型は次の大きさを持つ。
+\[
+\begin{array}{c|rrrr}
+ v\text{ の型}&0&\text{三重根}&\text{二重根}&\text{三単根}\\\hline
+ \text{自由変数数}&18&13&12&12\\
+ \text{独立 Jacobi 生成式数}&14&9&8&9
+\end{array}
+\]
+ここで定数方向六個を全て保持している。
+固定 $D\pi=v$ の座標環で $\mathcal L_v\pi=0$ の各係数は、
+全 Jacobi 係数の定数係数線形結合である。
+従ってこの線形消去は被約台だけでなく全スキームを保つ。
+\end{proposition}
+
+\begin{proof}
+次数一以下なら $D\pi$ は定ベクトルである。
+Levi 群の三次対称冪による非零ベクトルの軌道は、
+対応する二項三次形式の根の重複型によって三つに分かれる。
+中心スカラーも用いれば、表示した代表に正規化できる。
+体積形式の divergence に関する Schouten 括弧の恒等式から、
+$[\pi,\pi]=0$ なら $\mathcal L_{D\pi}\pi=0$ である。
+固定 $v$ でこれらの線形条件を消去し、残る全 Jacobi 係数を有理行基本変形すると、
+表示した四模型を得る。
+検証器は消去する各線形式が元の全 Jacobi 係数の有理数線形包に入ることも確認する。
+各模型の原点、自由方向、全生成式は同じ証明書に収録している。
+三単根模型の一次部分の原点と六方向は、本節冒頭の $O,E_0,\ldots,E_5$ である。
+\end{proof}
