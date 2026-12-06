@@ -1,6 +1,31 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.13
+2026-12-06 / v0.14
+
+## 四・五様体の全内在的分類
+
+現在の分類の入口は `notes/intrinsic_classification.md`。新しい検証器は全内在的bivector基底から式を再構成する。Euler延長自体のambient Jacobiを分類条件にしない。
+
+```sh
+python3 scripts/verify_intrinsic_reduction.py
+python3 scripts/verify_intrinsic_fourfold.py --singular Singular
+python3 scripts/verify_intrinsic_fivefold.py
+python3 scripts/verify_sixfold_intrinsic_step.py
+```
+
+| 検証器 | 検証する主張と範囲 |
+| --- | --- |
+| `verify_intrinsic_reduction.py` | 四様体の正則Gaussian構造の全ambient Jacobi、接性、内在的六係数を検証。P4への射影の逆写像を両方向で確認し、括弧 `(rq−1)²/w` の一位の極が相殺しないことを検証 |
+| `verify_intrinsic_fourfold.py` | 開Ga4軌道の全56 Euler基底、Jacobi324係数行・rank128、Ga4固定6とBorel冪単固定2、異なる対角重み、全接24/33、二次障害14/61、Gaussian標本の全接16を有理数上で検証。14二次障害のSingular基底から次元18を検証。全T固定5 A2のideal一致、W(A1)の四軌道、五標本の全接8・軌道6・族込み8とrank4を検証 |
+| `verify_intrinsic_fivefold.py` | 全126 Euler基底、全8001偏極括弧のrank450、Borelの8生成元の共通核2、全接79/68。全T固定ideal7式と8直線のscheme一致をHilbert級数と評価階数で検証。Weyl二軌道、二標本の全接16・軌道12・族込み16、Gaussian全接21、Ga4固定25方向と35二次式を検証 |
+
+依存はPython 3.12、SymPy 1.14.0、python-flint 0.9.0。四様体の局所上界だけSingularも使い、`--singular /path/to/Singular` を指定できる。JSONは証明書として保持するが、巨大な展開済みideal・Gröbner基底・中間ログは再生成可能なので収録しない。通常モードも全係数を再計算し、記録した結論を読むだけではない。JSON生成時のみ `--write-certificate` を使う。
+
+v0.14の四様体・五様体・射影の極の三検証器は、生成後の通常照合もPASSした。六様体の全四次jet検証器は、定義入力から全再生成して証明書を生成する実行がPASSした。六様体の生成後の通常照合をもう一度実行したという意味ではない。
+
+Borel固定点定理から全成分捕捉へ進む論理、族次元と全接次元による成分性、T安定化群の単位成分と正規化群による成分の相違、Hilbert級数一致によるideal一致を独立に点検した。二次障害からの局所上界は全高次局所idealの分解ではない。形式証明器による検証・外部査読は未実施。
+
+六様体の `verify_sixfold_intrinsic_step.py` はq30の全222像・8法方向から四次までの全Jacobi係数2241本を再生成する。全単項式倍で閉じたMacaulay空間の次元142、次数別2/24/116、法Hilbert関数(1,8,34,96,214)、全完成環の初めの五項(1,30,463,4892,39770)を検証する。旧97初期式idealとの一致と根基(x5,x6,x7)を確認するため、全局所次元の上界27は改善されない。形式陰関数定理の全方向性と正則な軌道22因子によるHilbert関数の変換も点検した。五次以上・s1の全有理族の第五方向恒等式は未確認である。
 
 ## 数学的計算
 
@@ -252,7 +277,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-06のv0.13統合版をLuaLaTeX・latexmkで189ページへ組版した。最終ログに未解決参照・引用・Overfull/Underfull警告がなく、全ページのテキスト領域が用紙内に収まることを確認した。余次元2の主定理・開軌道上の一般重複度4の証明、Cartan全ファイバーの分類表、V5の同変障害の五式を画像でも確認した。変更したMarkdownの参照先、原稿input、全ラベル・参照の存在と重複の不在も確認した。旧33成分の本文・証明資産は保持し、今回既存全検証器を一括再実行したという意味ではない。環境固有の修復パスはリポジトリに収録しない。VS Code UIでの操作は未確認。
+2026-12-06のv0.14統合版をLuaLaTeX・latexmkで201ページへ組版した。最終ログには未解決参照・引用・Overfull/Underfull警告がなく、全201ページのテキスト領域が用紙内に収まることを確認した。四様体の固定五平面と四つの8次元成分、五様体の16次元二成分と一般同型の対合、六様体の全四次jetを画像でも確認した。変更したMarkdownの参照先、原稿input、全ラベル・参照の存在と重複の不在も確認した。旧33成分と延長結果の本文・証明資産は保持し、既存全検証器を今回一括再実行したという意味ではない。環境固有の修復パスはリポジトリに収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

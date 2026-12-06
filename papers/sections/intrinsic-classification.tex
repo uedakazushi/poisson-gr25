@@ -1,0 +1,130 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.14
+\section{四・五・六次元の内在的な分類と全成分の捕捉}
+\label{sec:intrinsic-classification}
+
+$Y_n\subset\Gr(2,5)$を滑らかな余次元$6-n$の線形切断、$4\le n\le6$とする。
+$n=6$では$Y_6=X$、$L=0$と約束する。
+四・五次元の滑らかな切断は、それぞれ埋込みを含めて一つの標準形に帰着する
+\cite[Sections~3.1.2--3.1.3]{DKM24}。
+従って以下は特別な切断だけに限定した問題ではない。
+
+\subsection{全内在的Jacobi方程式}
+
+命題\ref{prop:phi-isom}と命題\ref{prop:linear-section-euler-splitting}により、
+$A=H^0(X,\OO_X(1))$、$B=A/L$とすると
+\begin{equation}\label{eq:intrinsic-full-space}
+ W_n=H^0(Y_n,\wedge^2T_{Y_n})
+ \simeq\det L\otimes\wedge^{n-1}B,
+ \qquad \dim W_n=\binom{n+4}{n-1}
+ =\begin{cases}56&n=4,\\126&n=5,\\252&n=6.\end{cases}
+\end{equation}
+随伴の定数直線$\det L$を自明化すれば、全内在的Poissonスキームは
+この線形空間の二次方程式
+\begin{equation}\label{eq:intrinsic-full-Jacobi}
+ \Pois(Y_n)=\{\theta\in W_n:
+ r_Y^{(3)}[e_L\theta,e_L\theta]=0\}
+\end{equation}
+で定義される。$r_Y^{(3)}$は接する三重ベクトルの制限である。
+接するベクトル場の局所分解、またはPoisson idealの局所座標表示により、
+制限とSchouten括弧は両立する。
+従って式\eqref{eq:intrinsic-full-Jacobi}は全ての内在的構造を含み、
+そのEuler延長のambient Jacobiが零であるという、より強い条件を要求しない。
+分類の入力として制限核の15・35個の補正変数を導入する必要もない。
+
+\subsection{有限固定点による尽性の還元}
+
+\begin{lemma}\label{lem:intrinsic-borel-capture}
+連結可解線形代数群$B_0$が有限次元ベクトル空間$W_0$に作用し、
+$Z\subset W_0$を$B_0$不変な閉錐とする。
+$\PP(Z)$の幾何的な$B_0$固定点が有限集合
+$\{[q_1],\ldots,[q_m]\}$ならば、$Z_{\mathrm{red}}$の
+正次元の各既約成分は少なくとも一つの$q_i$を含む。
+従って全既約成分を尽くすには、これらの点での全局所成分を決め、
+対応する大域閉包の重複を同定すれば十分である。
+\end{lemma}
+\begin{proof}
+$B_0\times\mathbb G_m$は連結なので有限集合である既約成分集合に自明に作用する。
+各成分$C$は不変な錐であり、$\PP(C)$は空でない射影多様体となる。
+Borel固定点定理により$\PP(C)$は$B_0$固定点を含む。
+$C$の錐性から対応する$q_i$自身も$C$に入る。
+点を通る大域既約成分は局所環の極小素idealから復元できる。
+完成局所環を用いる場合には、一つの大域成分が複数の形式枝を持ち得るため、
+形式枝の大域閉包を比較して重複を除く。
+\end{proof}
+
+\begin{lemma}\label{lem:intrinsic-additive-chart}
+滑らかな既約多様体$Y$に$U\simeq\mathbb G_a^n$が作用し、
+開軌道が$U$自身に同変同型であるとする。
+このとき
+\[
+ H^0(Y,\wedge^2T_Y)^U=\wedge^2\operatorname{Lie}(U)
+\]
+であり、その全ての元はPoissonである。
+\end{lemma}
+\begin{proof}
+開軌道への制限は単射であり、平行移動に不変な多項式係数の双ベクトルは定数係数である。
+逆に$U$の基本ベクトル場は$Y$全体へ延び、その外積も延びる。
+基本ベクトル場は互いに可換なので定数係数の任意の外積和がJacobi恒等式を満たす。
+\end{proof}
+
+第\ref{sec:intrinsic-fourfold}節と第\ref{sec:intrinsic-fivefold}節では、
+四・五様体で補題\ref{lem:intrinsic-borel-capture}の固定点がそれぞれ正確に二点となることを示す。
+六様体にも二つの最高ウェイト固定点があり、
+命題\ref{prop:three-degenerations}では混合点も用いて全局所問題を小さくする。
+二点への捕捉は、既約成分が二つであることを意味しない。
+固定部分の式や二次障害錐の根基だけでは、全高次局所枝を決定したことにもならない。
+
+\subsection{射影空間への双有理写像に現れる極}
+
+四様体の射影空間への標準的な双有理射影とそのblow-upの幾何は
+\cite[Proposition~3.11]{DKM24}に記述される。
+しかしこの射影は、正則Poisson構造を常に正則構造へ移すものではない。
+
+\begin{proposition}\label{prop:intrinsic-fourfold-projection-pole}
+$Y_4=\{p_{03}+p_{14}=p_{13}+p_{24}=0\}\subset X$とする。
+平面$\Sigma=\Gr(2,\langle e_0,e_1,e_2\rangle)\subset Y_4$からの射影
+\[
+ Y_4\dashrightarrow\PP^4,\qquad
+ [p]\longmapsto[p_{04}:p_{14}:p_{23}:p_{24}:p_{34}]
+\]
+は双有理であるが、ある正則Poisson構造を極を持つ有理Poisson構造へ移す。
+\end{proposition}
+\begin{proof}
+$p_{01}=1$で$(a,b,u,v)=(x_0,x_1,x_4,x_5)$と置くと、
+$x_3=u$、$x_2=av-bu$であり、$\Sigma$は$u=v=0$である。
+Gaussian双ベクトル
+\[
+ \Phi(p_{03}+p_{14},p_{13}+p_{24},p_{01},p_{02},p_{12})
+\]
+は$Y_4$に接する正則Poisson構造で、制限は
+$\beta=\partial_u\wedge\partial_v$となる。
+これはGaussian公式の六つの自由座標係数を展開して得られ、
+検証器も全ambient Jacobiと接性を直接確認する。
+射影先の$p_{14}\ne0$のチャートを$[r:-1:s:q:w]$と書けば
+\[
+ r=v/u,\quad s=a+b^2-abv/u,\quad q=av/u-b,\quad
+ w=av^2/u-bv-u=u(rq-1).
+\]
+逆写像は
+\[
+ a=\frac{s-q^2}{1-rq},\qquad b=\frac{rs-q}{1-rq},\qquad
+ u=\frac{w}{rq-1},\qquad v=\frac{rw}{rq-1}.
+\]
+特に双有理であり、$\beta$のPoisson括弧は
+\begin{equation}\label{eq:intrinsic-projection-pole}
+ \{w,r\}=\frac{(rq-1)^2}{w}
+\end{equation}
+を満たす。右辺は$w=0$の一般点で真の一位の極を持つ。
+同じ障害は$u=\tau,v=\tau r$というblow-upチャートでは
+$\beta=\tau^{-1}\partial_\tau\wedge\partial_r$と見える。
+\end{proof}
+
+従って$\PP^4$の正則Poisson構造の分類をこの射影でそのまま移すことはできない。
+双有理模型を利用するなら、許される極と例外集合上の正則延長条件を併せて分類する必要がある。
+この命題は$Y_4$から$X$へのPoisson延長不能の例ではない。
+用いた構造は既に$X$上の正則Poisson構造の制限である。
+
+補題\ref{lem:intrinsic-borel-capture}は標準的な固定点定理の応用である。
+各次元の具体的な固定点、全成分認証、式\eqref{eq:intrinsic-projection-pole}の
+先行性の包括的な確認は未了である。

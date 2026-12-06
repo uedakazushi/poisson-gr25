@@ -1,0 +1,49 @@
+{
+  "version": "2026-12-06 / v0.14",
+  "field": "Q",
+  "linear_sections": [
+    "p03+p14",
+    "p13+p24"
+  ],
+  "Gaussian_sections": [
+    "p03+p14",
+    "p13+p24",
+    "p01",
+    "p02",
+    "p12"
+  ],
+  "ambient_Jacobi_zero": true,
+  "ambient_tangent": true,
+  "fourfold_coordinates": [
+    "a=x0",
+    "b=x1",
+    "u=x4",
+    "v=x5"
+  ],
+  "dependent_coordinates": [
+    "x3=u",
+    "x2=a*v-b*u"
+  ],
+  "bivector": "d/du wedge d/dv",
+  "projection_coordinates": [
+    "r=v/u",
+    "s=a+b^2-a*b*v/u",
+    "q=a*v/u-b",
+    "w=a*v^2/u-b*v-u"
+  ],
+  "inverse": [
+    "(-q**2 + s)/(-q*r + 1)",
+    "(-q + r*s)/(-q*r + 1)",
+    "w/(q*r - 1)",
+    "r*w/(q*r - 1)"
+  ],
+  "projection_bracket_w_r": "(q*r - 1)**2/w",
+  "pole_divisor": "w=0",
+  "generic_pole_order": 1,
+  "blowup_chart": [
+    "u=tau",
+    "v=tau*r"
+  ],
+  "blowup_bivector": "(1/tau) d/dtau wedge d/dr",
+  "conclusion": "Regular Poisson classification on P4 does not directly classify Y4 by this birational projection."
+}

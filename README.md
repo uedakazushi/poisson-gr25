@@ -1,10 +1,24 @@
 # poisson-gr25
 
-2026-12-06 / v0.13
+2026-12-06 / v0.14
 
 ## 最優先目標
 
-**複素 Gr(2,5) 上の全正則 Poisson 構造を完全分類する。** 全構造を尽くすこと、正確な既約成分と一般元、特殊化・境界、PGL5による同型の条件を明らかにすることを最優先する。成分数の下界や特定の族の分類は中間成果であり、公表用編集よりも尽性の研究を優先する。現在の具体的な着手順序は [研究方針](00_research_plan.md) を参照。
+**滑らかな次数5 del Pezzo 四・五・六様体の全正則Poisson構造をそれぞれ決定する。** 全構造の尽性、正確な既約成分と一般元、境界、自己同型による同型条件を目標とする。成分数の下界や固定部分の分類は中間成果であり、完全分類は未完成である。最初に [研究方針](00_research_plan.md) と [AGENTS.md](AGENTS.md) を読み、[内在的分類の入口](notes/intrinsic_classification.md) へ進む。
+
+## 四・五・六次元の内在的分類
+
+Euler同型による全bivector空間に、制限後のJacobi条件を直接課す。全Poisson延長可能性を分類の前提にしない。四・五・六様体では射影Borel固定点はそれぞれ二点であり、全既約成分は少なくとも一つを通る。二点を通る全局所枝を決め、大域閉包の重複を同定することが尽性への経路となる。
+
+| 対象 | 全変数 | 今回までに認証した成分と全捕捉 | 再開先 |
+| --- | ---: | --- | --- |
+| 四様体 Y4 | 56 | 全Jacobi二次式128。Gaussianの全16次元成分と相異なる全8次元四成分。T固定部分5 A2はW(A1)で四軌道。二Borel点の全接24/33、尽性未決 | [四様体](notes/intrinsic_fourfold.md) |
+| 五様体 Y5 | 126 | 全Jacobi二次式450。Gaussianの21次元成分と相異なる16次元二成分。全T固定部分は8 A4、W(C2)の二軌道。二Borel点の全接79/68、尽性未決 | [五様体](notes/intrinsic_fivefold.md) |
+| 六様体 Gr(2,5) | 252 | 相異なる33成分。純二表現の被約尽性、全混合成分の実点捕捉。混合94変数の尽性は未決 | [六様体の全捕捉](notes/mixed_fixed_atlas.md) |
+
+四様体の全T固定スキームは共通A1で交わる5 A2の被約和で、一般安定化群の単位成分TとWeyl作用から四つの全8次元成分へ分かれる。rank4 Borel点では、全接24方向の二次障害から全局所次元≤18を得た。これは全高次枝の分類ではない。四つの8次元成分の一般同型条件はW(A1)作用で決まり、一般商は2次元。五様体の8 A4は固定部分の成分であり、全Poisson空間ではWeyl作用と全接16により二つの16次元成分を与え、一般同型条件はW(C2)作用、一般商は4次元となる。四・五様体の各Gaussian成分は全接次元16/21と族次元の一致で認証する。
+
+標準平面からの双有理射影 Y4 ⇢ P4 が正則Poisson構造に極を作る明示例も得た。従ってP4の正則Poisson分類をそのまま移すことはできず、当面は上記の全局所問題を優先する（[具体式と検証](notes/intrinsic_classification.md)）。本文に証明と厳密計算を与えるが、具体結果の先行性の包括的確認、形式証明、外部査読は未了。
 
 ## 線形切断への制限と延長
 
@@ -21,9 +35,9 @@
 
 V5の自然なPoissonスキームは原点で非被約で、二次冪零元は正確に7次元である。被約二成分の交叉は長さ4であり、EulerとLie作用によるsectionはそこで一致しない。全七パラメータの同変線形分裂を調べ、被約和にもSL2同変な局所正則sectionがないことを証明した。任意の非同変sectionやArtin基底上の任意の族の持上げは未決である。特定のEuler延長の失敗を延長不能と混同せず、今回のfiberの二成分をambientの33成分に加算しない。具体的な新結果の先行性は未確認である。
 
-現在は、この全延長fiberと相対incidenceを優先する。[研究の入口](notes/linear_sections.md)、[余次元2の零fiber](notes/linear_section_codim2_zero.md)、[非零fiber](notes/linear_section_nonzero_fiber.md)、[V5の族と同変障害](notes/linear_section_v5_families.md)、[一次文献](notes/linear_section_literature.md) を参照。完全分類の原目標と既知33成分の証明も保持する。
+これらは内在的分類を支える道具として保持する。[制限・延長の入口](notes/linear_sections.md)、[余次元2の零fiber](notes/linear_section_codim2_zero.md)、[非零fiber](notes/linear_section_nonzero_fiber.md)、[V5の族と同変障害](notes/linear_section_v5_families.md)、[一次文献](notes/linear_section_literature.md) を参照。一般の延長可能性とfiberの境界解析は、内在的分類に必要な箇所を優先する。
 
-## ambientの現在の到達点
+## 六様体の現在の到達点
 
 **全Poisson構造の完全分類は未完成。33個の相異なる既約成分を明示し、純二表現内の被約なPoissonスキームの既約成分をすべて決定した。未知の全成分の尽性は混合問題だけに残る。半中央方向では全正9変数の被約五枝へ進み、最大枝を標準成分へ同定した。別の枝から、一般安定化群Ga³・一般階数6の新しい26次元成分を構成し、全4法方向の有理積分により指定点の滑らかさと唯一成分を証明した。さらに二つの特異点から三次族と有理族を構成し、同じ行列型(2,3)を持つ二つの異なるGa³成分を認証した。第七中央方向の全二次錐八枝、可換冪零二族の一般軌道分類も得た。第二境界成分の全完成局所環は正則26次元上の二重構造まで決定した。第一境界点・五枝の特殊部分と補助点の全局所問題は、ambientの尽性の次の着手点である。**
 
@@ -80,7 +94,7 @@ P_Jの中央固定二次元pencilでは、一般uにおける**通常の非零�
 
 **型(2,3)にはもう一つの成分がある。** s1でも四法方向を原点正則な有理族へ積分し、26次元成分C_{26,Ga³,1}^{(2,3)}を得た。両者は一般階数・軌道次元・安定化群の埋込み型まで共通するが、同じ成分ではない。第二族が入る正規化群不変の25次元線形空間L2と旗多様体上のproper incidenceを使い、第一基点の非所属で分離した。これにより下界33が得られる。両基点で全接27、局所次元26。第二成分の厚み2に対し、第一成分の全局所ideal・一般厚みは未決である（[第一族と成分の分離](notes/mixed_pj_half_one_component.md)）。
 
-**型(3,3)成分の一般模型と第七中央方向。** この成分の一般点は、一定のGa³に固定された24次元空間の14二次式を解く有理A14模型とG作用で与えられる（[固定有理模型](notes/ga3_geometry.md)）。この模型から二変数有理族を構成し、E_(1/7)全体を新成分へ含めた（[実際の退化](notes/ga3_seventh_degeneration.md)）。元の第七中央点では全26法変数の36二次障害の根基が、次元16,16,15,15,13,12,12,11の八素枝となり、全局所次元は26〜34である。補助点q30は全8法変数の四次初期idealと成分帰属から局所次元26〜27となる。これらは全高次枝の分解・唯一性を与えない（[第七中央の局所問題](notes/mixed_pj_seventh_local.md)）。
+**型(3,3)成分の一般模型と第七中央方向。** この成分の一般点は、一定のGa³に固定された24次元空間の14二次式を解く有理A14模型とG作用で与えられる（[固定有理模型](notes/ga3_geometry.md)）。この模型から二変数有理族を構成し、E_(1/7)全体を新成分へ含めた（[実際の退化](notes/ga3_seventh_degeneration.md)）。元の第七中央点では全26法変数の36二次障害の根基が、次元16,16,15,15,13,12,12,11の八素枝となり、全局所次元は26〜34である。補助点q30は全8法変数の四次初期idealと成分帰属から局所次元26〜27となる。四次までの全単項式倍も含めた初期idealと法Hilbert関数(1,8,34,96,214)を決定したが、上界27は変わらない。次は五次以上が必要である。これらは全高次枝の分解・唯一性を与えない（[第七中央の局所問題](notes/mixed_pj_seventh_local.md)、[全四次jetと再開入力](notes/sixfold_intrinsic_step.md)）。
 
 **可換冪零二族の軌道分類。** A2/A3の一般G/H軌道は三パラメータ(a,b,c)をW(D3)（置換と偶数個の符号変更）で割って記述できる。最大階数部分では旗を内在的に復元し、第二Cauchy成分が非退化・第一成分行列Aが可逆な部分の全軌道をK=AJAᵀJのJordan型とδ=det Aで分類した。固有値が重なる場合も含む。β非退化部分のPoisson階数条件も全Aで決定した。一般全接65/61、相対法44/40、全相対idealの通常次数上限7を得たが、idealの分解・除外した特殊層は残る（[軌道と相対問題](notes/abelian_generic.md)）。
 
@@ -188,6 +202,10 @@ Heisenberg全固定スキームは、**12個の A³、4個の有理正規五次�
 
 ```sh
 python3 -m pip install -r requirements.txt
+python3 scripts/verify_intrinsic_reduction.py
+python3 scripts/verify_intrinsic_fourfold.py --singular Singular
+python3 scripts/verify_intrinsic_fivefold.py
+python3 scripts/verify_sixfold_intrinsic_step.py
 python3 scripts/verify_torus.py
 python3 scripts/verify_components.py
 python3 scripts/verify_bd_components.py

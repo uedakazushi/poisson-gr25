@@ -1,0 +1,329 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.14
+\section{四様体の内在的Poisson方程式と全成分の二点捕捉}
+\label{sec:intrinsic-fourfold}
+
+本節では、滑らかな次数5 del Pezzo四様体$Y$自身のPoissonスキームを扱う。
+標準埋込みを$Y=Z(p_{03}+p_{14},p_{13}+p_{24})\subset\Gr(2,5)$とする。
+延長ファイバーの35変数ではなく、内在的な全双ベクトルの56方向を保持する。
+
+\subsection{加法群の開軌道と56変数の全方程式}
+
+$p_{34}\ne0$のchartでは、$Y$の点を
+\begin{equation}\label{eq:intrinsic-fourfold-hankel}
+ \begin{pmatrix}
+ a&b\\ b&c\\ c&d\\ 1&0\\0&1
+ \end{pmatrix}
+\end{equation}
+の列空間として一意に表せる。従ってこのchartは$\A^4_{a,b,c,d}$である。
+$B=H^0(Y,\OO_Y(1))$の基底を
+\begin{equation}\label{eq:intrinsic-fourfold-sections}
+ (s_0,\ldots,s_7)
+ =(p_{01},p_{02},p_{04},p_{12},p_{14},p_{23},p_{24},p_{34})
+ =(ac-b^2,ad-bc,a,bd-c^2,b,-d,c,1)
+\end{equation}
+と取る。
+$\nu=da\wedge db\wedge dc\wedge dd$とし、$f,g,h\in B$に対して
+\begin{equation}\label{eq:intrinsic-fourfold-euler}
+ \iota_{\Gamma(f\wedge g\wedge h)}\nu
+ =f\,dg\wedge dh+g\,dh\wedge df+h\,df\wedge dg
+\end{equation}
+と置く。Euler写像と随伴同型により、これは大域的な同型
+\[
+ \Gamma:\wedge^3 B\xrightarrow{\sim}H^0(Y,\wedge^2T_Y)=W_4
+\]
+を与える。ここでは$\det L$の非零元を固定している。
+この同型は命題\ref{prop:linear-section-euler-splitting}の$c=2$の場合である。
+従って$0\le i<j<k\le7$に対する
+$\Theta_{ijk}=\Gamma(s_i\wedge s_j\wedge s_k)$は全56方向の基底である。
+以下ではこの三つ組の辞書順を$0,\ldots,55$で番号付けする。
+
+\begin{proposition}\label{prop:intrinsic-fourfold-full-equations}
+上の基底における内在的Jacobi idealは、正確128次元の二次式空間で生成される。
+係数式を\eqref{eq:intrinsic-fourfold-hankel}の全chart単項式について集めると324行となり、
+その$\Q$上の階数は128である。
+\end{proposition}
+
+\begin{proof}
+\eqref{eq:intrinsic-fourfold-euler}から六つの双ベクトル係数を作り、
+$\beta=\sum z_{ijk}\Theta_{ijk}$に対して、四つの三重添字の各々で
+\[
+ \sum_{r\in\{a,b,c,d\}}
+ \bigl(\beta^{ir}\partial_r\beta^{jk}
+      +\beta^{jr}\partial_r\beta^{ki}
+      +\beta^{kr}\partial_r\beta^{ij}\bigr)
+\]
+を展開する。全chart係数の行空間の有理消去が128次元を与える。
+付属検証器は56本の独立性と全324係数行を毎回再構成する。
+稠密chart上で大域三重ベクトルが零となることは大域的な零と同値なので、
+これらは内在的Poissonスキームの全方程式である。
+ambient Euler lift自体にJacobi条件を課したidealとは区別する。
+\end{proof}
+
+\subsection{全成分を捕捉する正確二点}
+
+次の四つの行列は$Y$を保ち、上のchartで平行移動を与える。
+\[
+ E_{03},\qquad E_{13}+E_{04},\qquad E_{23}+E_{14},\qquad E_{24}.
+\]
+その指数写像で得る$U\simeq\mathbb G_a^4$は、chart全体を一つの開軌道とする。
+さらに行列
+\begin{align*}
+ e&=2E_{01}+E_{12}-E_{43},&
+ f&=E_{10}+2E_{21}-E_{34},\\
+ h&=\operatorname{diag}(2,0,-2,-1,1),&
+ z&=\operatorname{diag}(2,2,2,-3,-3)
+\end{align*}
+は$Y$を保つ。chart上の対応するベクトル場は
+\begin{align*}
+ e_Y&=3b\partial_a+2c\partial_b+d\partial_c,&
+ f_Y&=a\partial_b+2b\partial_c+3c\partial_d,\\
+ h_Y&=3a\partial_a+b\partial_b-c\partial_c-3d\partial_d,&
+ z_Y&=5(a\partial_a+b\partial_b+c\partial_c+d\partial_d).
+\end{align*}
+二つの対角一径数群が生成するトーラスを$T$とする。
+$T$と$\exp(te)$は$U$を正規化し、$T$は$\exp(te)$も正規化する。
+従って$S=U\rtimes(T\ltimes\exp(\C e))$は閉連結可解代数群として構成される。
+行列の基底順序を$(e_0,e_1,e_2,e_4,e_3)$に変えると、$S$は上三角群に入る。
+
+\begin{theorem}[内在的な全成分の二点捕捉]
+\label{thm:intrinsic-fourfold-capture}
+\[
+ q_A=3\partial_a\wedge\partial_d-\partial_b\wedge\partial_c,
+ \qquad q_B=\partial_a\wedge\partial_b
+\]
+と置く。これらは大域Poisson構造であり、一般階数はそれぞれ4、2である。
+$\PP(W_4)$の$S$固定点集合は正確に$[q_A],[q_B]$の二点である。
+従って$\Pois(Y)$の任意の被約既約成分は、$q_A,q_B$の少なくとも一方を含む。
+
+Euler基底では$q_A=\Theta_{44}+3\Theta_{54}$、$q_B=\Theta_{55}$であり、
+$G_Y=\PGL(V)_Y$の軌道次元はそれぞれ1、2、
+全Poisson接空間次元はそれぞれ24、33である。
+\end{theorem}
+
+\begin{proof}
+$U$に不変な大域双ベクトルは、開軌道で全平行移動に不変なので、
+$a,b,c,d$に関して定数係数である。
+逆に全ての定数双ベクトルは、四つの大域平行移動ベクトル場の外積として延長する。
+従って
+\[
+ W_4^U=\wedge^2\langle\partial_a,\partial_b,\partial_c,\partial_d\rangle
+\]
+は正確6次元であり、全ての元がPoissonである
+（補題\ref{lem:intrinsic-additive-chart}も参照）。
+一径数冪単群$\exp(te)$に不変な部分は、上の明示式を用いると
+正確に$\langle q_A,q_B\rangle$となる。
+$h_Y,z_Y$のLie微分の指標は、$q_A$で$(0,-10)$、$q_B$で$(-4,-10)$である。
+従ってこの二次元空間の射影化で二つの対角群に固定される点は、両座標点だけである。
+冪単群には非自明な一次元指標がないので、射影的な$S$固定点はこれらで尽くされる。
+
+$C$を$\Pois(Y)$の被約既約成分とする。
+Jacobi idealの斉次性とスカラー群の連結性から$C$は錐であり、
+連結群$S$は$C$を保つ。$\PP(C)$は空でない射影多様体なので、
+Borel固定点定理により$S$固定点を持つ
+（補題\ref{lem:intrinsic-borel-capture}）。
+従って$[q_A]$または$[q_B]$が$\PP(C)$に入り、錐であることから対応する$q$も$C$に入る。
+
+$q_A\wedge q_A\ne0$、$q_B\wedge q_B=0$は定数行列から直ちに分かる。
+8本の無限小作用は$Y$を保つ全Lie環を張る
+（命題\ref{prop:codim2-cross-thickness}の次元8の計算も参照）。
+これらを$q_A,q_B$へ作用させると像の次元は1、2となる。
+$z_Y$は両点で非零スカラーとして作用するので、スカラー群を加えても軌道次元は変わらず、
+射影軌道次元はそれぞれ0、1である。
+最後に全56方向の$[q,-]$を有理数上で計算し、階数32、23を得るので、接次元は24、33である。
+\end{proof}
+
+この定理は全成分を二つの点の\emph{全局所問題}で捕捉する。
+二点の数が既約成分数であることや、局所枝が一つずつであることは主張しない。
+また、固定点だけのJacobi方程式で全局所方程式を代用しない。
+
+\subsection{トーラス固定スキームと四つの八次元成分}
+
+$T$固定部分$W_4^T$のEuler添字は正確に$(14,15,23,31,38)$である。
+この順の係数を$(u_0,u_1,u_2,u_3,u_4)$とし、
+\[
+ s=u_0,\qquad
+ (v_1,v_2,v_3,v_4)=(u_1+2u_0,u_2,u_3+4u_0,u_4+2u_0)
+\]
+と変数を取り替える。
+共通のCartan直線の生成元は
+\[
+ K=\Theta_{14}-2\Theta_{15}-4\Theta_{31}-2\Theta_{38}
+ =-\frac3{10}h_Y\wedge z_Y
+\]
+であり、$s$がその方向となる。
+
+\begin{theorem}\label{thm:intrinsic-fourfold-torus}
+$\Pois(Y)^T$の全idealは$s$を含まず、次の五式で生成される：
+\[
+ v_1v_2,\quad v_2v_3,\quad v_2v_4,\quad
+ v_3(v_1-v_4),\quad 2v_1v_4-v_3v_4.
+\]
+これは共通の直線$\C K$で交わる五つの二次元平面$L_i$の被約和である。
+$L_i=\langle K,R_i\rangle$と書き、$R_i$は$s=0$の持上げを選ぶ。
+その$v$座標は
+\[
+\begin{array}{c|rrrr}
+ i&v_1&v_2&v_3&v_4\\\hline
+ 0&0&1&0&0\\
+ 1&1&0&2&1\\
+ 2&0&0&1&0\\
+ 3&1&0&0&0\\
+ 4&0&0&0&1
+\end{array}
+\]
+で与えられる。標準次数付き座標環はCohen--Macaulayであり、
+Hilbert級数は$(1+3h+h^2)/(1-h)^2$である。
+\end{theorem}
+
+\begin{proof}
+上の五つのEuler基底の全Jacobi係数の行空間は正確5次元である。
+変数変換後の五式がその基底となり、$s$は全ての式から消える。
+五式は表の五直線上で零となる。
+$v$変数の次数逆辞書順Gr\"obner基底は6本となり、その初期idealのHilbert級数は
+$(1+3h+h^2)/(1-h)$である。
+五つの射影点での評価写像の階数は次数1で4、次数2で5であり、
+$v_1+2v_2+3v_3+4v_4$は全五点で非零である。
+従って次数2以降の評価階数は5のままであり、被約な五直線の和のHilbert級数も一致する。
+idealの包含と各次数での次元一致から、ideal自体の一致が従う。
+上の一次式はこの一次元被約環の非零因子なので、環はCohen--Macaulayである。
+自由変数$s$を加えて主張を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:intrinsic-fourfold-eight-components}
+四つの閉包
+\[
+ Z_i=\overline{G_Y\cdot L_i},\qquad i=0,1,2,3
+\]
+は$\Pois(Y)$の相異なる8次元既約成分であり、一般Poisson階数は4である。
+$\overline{G_Y\cdot L_4}=Z_3$である。
+\end{theorem}
+
+\begin{proof}
+$G_Y$は連結8次元群であり、単冪根基は$U\simeq\mathbb G_a^4$、
+Levi因子は有限中心を除いて$\operatorname{SL}_2\times\mathbb G_m$である
+\cite[Corollary~3.14]{DKM24}。
+明示した行列の$e,f,h,z$もこの構造を与える。
+各$L_i$内で、$u$座標がそれぞれ
+\[
+\begin{split}
+ &(1,-2,2,-4,-2),\quad(1,2,0,4,2),\quad(1,-2,0,3,-2),\\
+ &(1,3,0,-4,-2),\quad(1,-2,0,-4,3)
+\end{split}
+\]
+である標本を取る。全五標本で、全56方向のJacobi接次元は8、
+$G_Y$軌道次元は6、軌道と二次元族を合わせた微分像の次元は8となる。
+従って各飽和閉包は全Poissonスキームの8次元成分であり、標本では全スキームが滑らかである。
+chartの$(a,b,c,d)=(1,2,3,4)$で各標本の階数は4なので、一般階数も4である。
+
+各族の非空開部分では安定化群の単位成分が正確に$T$となる。
+$z_Y$は$\operatorname{Lie}(U)$の全方向に非零の同一重みで作用するので$U^T=0$であり、
+$N_{G_Y}(T)/T$は型$A_1$のWeyl群である。
+$\exp(\mathcal L_{e_Y})\exp(-\mathcal L_{f_Y})\exp(\mathcal L_{e_Y})$による反射は
+\[
+ (u_0,u_1,u_2,u_3,u_4)\longmapsto(-u_0,-u_4,-u_2,-u_3,-u_1)
+\]
+となる。従って五平面の置換は$(3\ 4)$であり、軌道は
+$\{0\},\{1\},\{2\},\{3,4\}$の四つである。
+
+異なる二軌道から得た飽和閉包が一致すると仮定する。
+安定化群の単位成分が$T$で共通Cartan直線外にある点からの二つの飽和像は、
+同じ既約成分の稠密構成可能集合なので交わる。
+対応する二点を結ぶ$g\in G_Y$は安定化群の単位成分を共役し、従って$T$を正規化する。
+共通直線外の点は五平面の唯一の一つに属するため、$g$は異なるWeyl軌道の平面を移すことになり矛盾する。
+よって四成分は相異なる。
+\end{proof}
+
+\begin{corollary}\label{cor:intrinsic-fourfold-generic-moduli}
+各$L_i$の適当な非空開部分において、二つの双ベクトルが$G_Y$によって同型であるための
+必要十分条件は、上の反射が生成するWeyl群の作用で移り合うことである。
+従って四つの8次元成分の一般構造の$G_Y$による商は、それぞれ次元2を持つ。
+より具体的に$\beta=sK+tR_i$と書くと、$i=0,1,2$では
+$(s,t)\sim(-s,-t)$が唯一の非自明な一般同型である。
+四番目の成分では$L_3$を代表に選べば一般パラメータは一意であり、
+$L_4$を使った代表とは$(s,t)\mapsto(-s,-t)$で対応する。
+\end{corollary}
+
+\begin{proof}
+良い二点を結ぶ群要素は、その安定化群の単位成分$T$を正規化する。
+$T$自身は固定空間へ自明に作用するので、同型は正確にWeyl作用で与えられる。
+反射は$K$を$-K$へ移し、$R_0,R_1,R_2$をそれぞれその負へ移し、
+$R_3,R_4$を負符号付きで交換する。
+また各族の飽和像は対応する成分に稠密開部分を含むため、これが一般構造の分類を与える。
+\end{proof}
+
+\subsection{十六次元のGaussian成分}
+
+\begin{theorem}\label{thm:intrinsic-fourfold-gaussian-component}
+$\Gamma$による$\operatorname{Cone}\Gr(3,B)\subset\wedge^3B$の像は、
+$\Pois(Y)$の16次元既約成分である。一般Poisson階数は2であり、
+全Poissonスキームはその一般点で被約かつ滑らかである。
+特に四様体のPoissonスキームには、少なくとも五つの相異なる既約成分がある。
+\end{theorem}
+
+\begin{proof}
+可分解な$f\wedge g\wedge h$に対し、$f\ne0$の開部分では
+\[
+ f\,dg\wedge dh+g\,dh\wedge df+h\,df\wedge dg
+ =f^3d(g/f)\wedge d(h/f)
+\]
+である。この二形式に双対な双ベクトルは、
+有理写像$Y\dashrightarrow\PP^2$の二次元一般ファイバーに接するのでPoissonである。
+したがって16次元のGrassmannian錐全体が$\Pois(Y)$に入る。
+
+$B$の上の基底に関して、次の行列の行が張る3部分空間を取る。
+\[
+ \begin{pmatrix}
+ 1&0&0&1&2&3&4&5\\
+ 0&1&0&2&3&5&7&11\\
+ 0&0&1&3&5&7&11&13
+ \end{pmatrix}.
+\]
+その$3\times3$小行列式をEuler係数とする点で、
+全56方向のJacobi線形化の階数は有理数上で40となる。
+従って全接次元は16であり、Grassmannian錐による局所次元の下界16と一致する。
+この点の全局所環は正則16次元、通過成分は唯一であり、
+同じ次元を持つ既約閉錐はその成分に等しい。
+滑らかさは開条件なので、一般点での被約性・滑らかさも従う。
+この成分の一般階数は2なので、前定理の四つの一般階数4の成分と相異なる。
+従って少なくとも五成分を得る。
+$q_A$も階数4なのでGaussian成分の外にあるが、その通過成分を尽くしたとは主張しない。
+\end{proof}
+
+\subsection{二つの全局所問題の最初の障害}
+
+\begin{proposition}\label{prop:intrinsic-fourfold-local-data}
+全接空間に対する二次障害の係数空間は、$q_A$で14次元、$q_B$で61次元である。
+$q_A$では14二次式は90項であり、その零点錐の次元は18である。
+特に$\dim_{q_A}\Pois(Y)\le18$。
+これらは二次障害であり、全完成局所idealの生成式とは主張しない。
+\end{proposition}
+
+\begin{proof}
+$D_q=[q,-]$の全像と核を上の56基底から計算する。
+核の基底$k_i$に対して$[k_i,k_j]$を$\operatorname{im}D_q$で割り、
+全剰余係数の行空間を取る。階数は14、61となる。
+これは全接方向を許した、二次の持上げ可能性の必要十分条件である。
+$q_A$の14式の次数付き逆辞書式Gr\"obner基底は291本、次元は18と計算される。
+線形像方向を形式的に消去した全局所idealの次数初期idealは、
+これら14個の二次障害を含む。従ってその接錐、ひいては全局所環の次元は、
+この二次錐の次元以下である。
+\end{proof}
+
+$z_Y$の指標別の$W_4$の次元は
+\[
+ (-10,6),\quad(-5,16),\quad(0,21),\quad(5,12),\quad(10,1)
+\]
+である。両固定点の指標は$-10$なので、その指標をスカラー作用で補正すると
+全方向の重みは非負となり、重み零の部分は定数双ベクトルの6次元空間である。
+次はこの重みを使って全像方向を消去し、重み零のパラメータも保持した
+全局所idealと最小素idealを決める。
+14式・61式の根基だけで高次の枝の尽性を結論しない。
+
+再現資産は\path{scripts/verify_intrinsic_fourfold.py}と
+\path{certificates/intrinsic_fourfold.json}である。
+全56基底・128二次式・二点の全接方向と二次障害を毎回再生成し、
+有理数上の消去とSingularによる次元計算を行う。
+証明書は基底順序、二点、全接基底、二次障害、トーラス固定idealと五平面、
+Weyl作用、四つの八次元成分とGaussian成分の標本、係数ハッシュを保持する。
+本節の内在的な成分性と二点捕捉の先行性は未確認であり、形式証明器による検証ではない。
