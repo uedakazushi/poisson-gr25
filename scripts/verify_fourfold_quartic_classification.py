@@ -4,8 +4,9 @@
 The coefficient of Theta1 is nonzero.  A scalar normalization and four
 actual translations leave an exact 21-variable model, with all 56 Euler
 directions retained before elimination.  Its first 14 equations are two
-binary transvectant identities.  This is a finite model of the entire
-quartic open, not an exhaustiveness assertion about its components.
+binary transvectant identities.  The pure-sextic and zero-sextic strata
+are solved completely; the latter gives a new smooth seven-dimensional
+rank-four component.  Exhaustiveness of the entire quartic open is open.
 """
 from argparse import ArgumentParser
 from fractions import Fraction as Q
@@ -18,6 +19,11 @@ F, L, P = V.F, V.L, V.P
 CUBIC_FREE = [0, 2, 11, 13, 21, 26, 27, 28]
 TRANSLATION_PIVOTS = [12, 3, 4, 6]
 GAUSSIAN_QUADRATIC = [5, 14, 29]
+NEW_QUARTIC_POINT = {
+    1: Q(1), 5: Q(19, 27), 8: Q(-8, 27), 11: Q(1), 16: Q(-56, 27),
+    17: Q(7, 9), 21: Q(1), 24: Q(16, 27), 25: Q(1, 9),
+    36: Q(5, 27), 41: Q(8, 27), 42: Q(-5, 27),
+}
 
 
 def rational(a):
@@ -66,6 +72,10 @@ def model():
     assert translation == [
         {12: 1, 28: 1}, {3: -1, 26: -2, 13: 1},
         {4: -2, 21: -1, 11: 1}, {6: 1, 2: 1}]
+    for i in [0, 7, 11]:
+        assert not any(P.lie_derivative(fields[3], basis[i]))
+    for i in [2, 6]:
+        assert P.lie_derivative(fields[3], basis[i]) == basis[7]
 
     x = S.symbols('x0:8')
     c = S.symbols('c0:3')
@@ -135,6 +145,14 @@ def model():
     sample.update({x[0]: 1, x[2]: 1, y[0]: s-1})
     assert {i: S.expand(f.subs(sample)) for i, f in coefficients.items()
             if S.expand(f.subs(sample))} == {0: 1, 1: 1, 7: s, 11: 1}
+    # For 1*Theta1+B*Theta0+C*Theta2+D*Theta6+E*Theta11+F*Theta7,
+    # translation by -D*d removes Theta6 and changes F to F-C*D.
+    # The Gaussian quadratic contribution is B*E*Theta7.
+    B, C, D, E = S.symbols('B C D E')
+    l6 = dict.fromkeys(x+c, 0)
+    l6.update({x[0]: B, x[1]: C-D, x[2]: E})
+    actual = {i: S.expand(f.subs(l6)) for i, f in gaussian.items()}
+    assert {i: f for i, f in actual.items() if f} == {0: B, 1: 1, 2: C-D, 7: B*E, 11: E}
     return {'basis': basis, 'coordinates': coordinates, 'fields': fields,
             'degrees': degrees, 'rows': rows, 'blocks': blocks,
             'translation': translation, 'K': k_rows, 'variables': variables,
@@ -267,6 +285,78 @@ def pure_sextic_fiber(data):
     return 'C[x0,x1,x2,epsilon]/(epsilon^2)'
 
 
+def zero_sextic_fibers(data):
+    """All A=0, T!=0 fibers: one semisimple point and three nilpotent points."""
+    x, c, y = data['x'], data['c'], data['y']
+    ell, m = S.symbols('ell m')
+    cases = [
+        ('semisimple', {y[3]: -S.Rational(1, 8), y[6]: S.Rational(1, 2)},
+         [c[0], c[1]+S.Rational(7, 8), c[2], ell, m]),
+        ('nilpotent', {y[2]: S.Rational(1, 2), y[4]: 1},
+         [c[0], c[1], m, c[2]-S.Rational(7, 8)+ell**2/3,
+          ell*(ell**2-S.Rational(27, 32))]),
+    ]
+    result = {}
+    for name, fixed_K, expected in cases:
+        fixed = dict.fromkeys(y, 0)
+        fixed.update(fixed_K)
+        top_span = L.Span()
+        for i, f in enumerate(data['residual'][4]):
+            top_span.add(polynomial_row(S.expand(f.subs(fixed)), x), i)
+        assert len(top_span) == 6
+        assert all(not top_span.solve(polynomial_row(f, x))[0]
+                   for f in [x[0], x[1], x[2]-x[4], x[3]+x[5], x[6], x[7]])
+        substitution = dict.fromkeys(x+y, 0)
+        substitution.update(fixed_K)
+        substitution.update({x[2]: ell, x[4]: ell, x[3]: 2*m, x[5]: -2*m})
+        equations = [S.expand(f.subs(substitution, simultaneous=True))
+                     for fs in data['residual'].values() for f in fs]
+        equations = list(dict.fromkeys(f for f in equations if f))
+        variables = c+(ell, m)
+        actual = S.groebner(equations, *variables, order='grevlex', domain=S.QQ)
+        target = S.groebner(expected, *variables, order='grevlex', domain=S.QQ)
+        assert all(not actual.reduce(f)[1] for f in expected)
+        assert all(not target.reduce(f)[1] for f in equations)
+        result[name] = [str(f) for f in expected]
+    assert S.gcd(ell*(ell**2-S.Rational(27, 32)), 3*ell**2-S.Rational(27, 32)) == 1
+    # The semisimple point is (-27/64)*beta4(-32/27).
+    sample = dict.fromkeys(data['variables'], 0)
+    sample.update({y[3]: -S.Rational(1, 8), y[6]: S.Rational(1, 2), c[1]: -S.Rational(7, 8)})
+    actual = {i: S.expand(f.subs(sample)) for i, f in data['coefficients'].items()}
+    expected = {1: 1, 14: S.Rational(7, 8), 15: S.Rational(1, 2),
+                23: -S.Rational(3, 8), 31: -S.Rational(1, 8), 38: S.Rational(1, 2),
+                44: -S.Rational(27, 64), 54: -S.Rational(81, 64)}
+    assert {i: f for i, f in actual.items() if f} == expected
+    # Rational representative of the two conjugate extra nilpotent points.
+    sample = dict.fromkeys(data['variables'], 0)
+    sample.update({x[2]: 1, x[4]: 1, c[2]: S.Rational(19, 27),
+                   y[2]: S.Rational(16, 27), y[4]: S.Rational(32, 27)})
+    actual = {i: S.expand(f.subs(sample)) for i, f in data['coefficients'].items()}
+    assert {i: Q(str(f)) for i, f in actual.items() if f} == NEW_QUARTIC_POINT
+    return result
+
+
+def new_quartic_component(data):
+    basis, fields = data['basis'], data['fields']
+    q = F.linear_combination(basis, NEW_QUARTIC_POINT)
+    assert not any(P.linearized(q, q))
+    image, orbit = L.Span(), L.Span()
+    for i, b in enumerate(basis):
+        image.add(P.sparse_column(P.linearized(q, b)), i)
+    for i, field in enumerate(fields):
+        orbit.add(P.sparse_column(P.lie_derivative(field, q)), i)
+    assert len(image) == 49 and len(orbit) == 7
+    assert orbit.relations == [{5: 1, 3: -1}]
+    assert not orbit.add(P.sparse_column(q), 8)[0]
+    assert P.badd(P.lie_derivative(fields[6], q),
+                  P.lie_derivative(fields[7], q), Q(1, 5)) == P.badd(F.zero(), q, 2)
+    assert P.evaluate(V.R.pfaffian(q), [1, 0, 0, 0, 0, 0]) == Q(-32, 243)
+    return {'full_Jacobi_rank': 49, 'full_tangent_dimension': 7,
+            'G_orbit_dimension': 7, 'H_orbit_dimension': 7,
+            'stabilizer_Lie_generator': 'f - partial_d',
+            'full_stabilizer': 'Ga', 'new_full_component_dimension': 7}
+
+
 def export_singular(data, destination):
     variables = data['variables']
     def fmt(poly):
@@ -288,8 +378,11 @@ if __name__ == '__main__':
     data = model()
     equivariant_obstruction(data)
     pure_sextic_fiber(data)
+    zero_sextic_fibers(data)
+    new_quartic_component(data)
     if args.export_singular:
         export_singular(data, args.export_singular)
     print('PASS: exact full quartic chart = Gm x A4 x X21; 98 equations; '
           'first 14 equations = two transvectant identities; '
-          'pure-sextic fiber A3 x dual numbers; component exhaustion remains open.')
+          'pure-sextic fiber A3 x dual numbers; all zero-sextic fibers; '
+          'new smooth quartic component of dimension seven; full exhaustion remains open.')

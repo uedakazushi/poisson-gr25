@@ -1,0 +1,860 @@
+{
+  "date": "2026-12-07",
+  "version": "v0.20",
+  "field": "Q; geometric radicals over C",
+  "Jacobi_quadratic_count": 128,
+  "Pfaffian_equations_used": false,
+  "rigid_non_Gaussian_highest_terms": {
+    "P_semisimple": {
+      "representative": [
+        [
+          15,
+          "1"
+        ],
+        [
+          31,
+          "2"
+        ],
+        [
+          38,
+          "1"
+        ]
+      ],
+      "linear_rank": 12,
+      "constant_rank": 6,
+      "translation_rank": 4,
+      "full_fiber": "A4"
+    },
+    "P_nilpotent": {
+      "representative": [
+        [
+          8,
+          "1"
+        ],
+        [
+          16,
+          "1"
+        ],
+        [
+          24,
+          "1"
+        ],
+        [
+          36,
+          "2"
+        ]
+      ],
+      "linear_rank": 12,
+      "constant_rank": 6,
+      "translation_rank": 4,
+      "full_fiber": "A4"
+    },
+    "T_special": {
+      "representative": [
+        [
+          18,
+          "6"
+        ],
+        [
+          30,
+          "3"
+        ],
+        [
+          37,
+          "2"
+        ]
+      ],
+      "linear_rank": 12,
+      "constant_rank": 6,
+      "translation_rank": 4,
+      "full_fiber": "A4"
+    }
+  },
+  "uniform_G7_charts": {
+    "semisimple_charts": [
+      {
+        "pivot": [
+          0,
+          1
+        ],
+        "constant_unit_minor_rank": 5,
+        "linear_unit_minor_rank": 11,
+        "Schur_entry_count": 17,
+        "Schur_entries_sha256": "9ff8652cb6abad387ca70189209441e47759b427cb2ca71f36b870431168700b",
+        "successive_nilpotence_certificate": [
+          [
+            "t0",
+            3
+          ],
+          [
+            "t1",
+            3
+          ],
+          [
+            "t2",
+            3
+          ],
+          [
+            "t3",
+            4
+          ]
+        ],
+        "linear_rank_drop_locus": "t0=t1=t2=t3=0"
+      },
+      {
+        "pivot": [
+          2,
+          3
+        ],
+        "constant_unit_minor_rank": 5,
+        "linear_unit_minor_rank": 11,
+        "Schur_entry_count": 17,
+        "Schur_entries_sha256": "30e419489d4dfa45c3c36a94b67f74f358b7fb5a0a843517198a8520f728ef4d",
+        "successive_nilpotence_certificate": [
+          [
+            "t0",
+            3
+          ],
+          [
+            "t1",
+            3
+          ],
+          [
+            "t2",
+            3
+          ],
+          [
+            "t3",
+            4
+          ]
+        ],
+        "linear_rank_drop_locus": "t0=t1=t2=t3=0"
+      }
+    ],
+    "complementary_minors": [
+      [
+        0,
+        [
+          "k + 1",
+          "-k"
+        ]
+      ],
+      [
+        1,
+        [
+          "k**2 + 2*k + 1",
+          "k**2"
+        ]
+      ]
+    ],
+    "boundary_torus_representatives": 7,
+    "nilpotent_two_parameter_charts": 4,
+    "all_good_full_fibers": "Gaussian A5"
+  },
+  "semisimple_special_fiber": {
+    "highest": 22,
+    "Weyl_conjugate_highest": 33,
+    "translation_factor": 2,
+    "full_slice_ideal": "(x*y^2)",
+    "slice_coordinates": [
+      [
+        10,
+        "x"
+      ],
+      [
+        22,
+        "1"
+      ],
+      [
+        40,
+        "y"
+      ],
+      [
+        41,
+        "z"
+      ],
+      [
+        42,
+        "v"
+      ],
+      [
+        45,
+        "-x*y"
+      ]
+    ],
+    "reduced_branches": [
+      "Gaussian (x=0)",
+      "C10 (y=0)"
+    ],
+    "C10_polynomial_degeneration_sha256": "55b2de1ac5ccf6dda07f8fbb5613746a263696b3d8c3412bb520219fd795bcbb"
+  },
+  "simple_nilpotent_fibers": [
+    {
+      "highest": [
+        [
+          9,
+          "1"
+        ]
+      ],
+      "full_fiber": "A4 times Spec C[s,K,J,H]/(sK,sJ,sH)",
+      "coordinate_map": [
+        [
+          9,
+          "1"
+        ],
+        [
+          10,
+          "u"
+        ],
+        [
+          17,
+          "v"
+        ],
+        [
+          20,
+          "w"
+        ],
+        [
+          41,
+          "x"
+        ],
+        [
+          42,
+          "c0"
+        ],
+        [
+          43,
+          "s"
+        ],
+        [
+          44,
+          "c1"
+        ],
+        [
+          45,
+          "c2"
+        ],
+        [
+          53,
+          "c3"
+        ],
+        [
+          54,
+          "c4"
+        ],
+        [
+          55,
+          "c5"
+        ]
+      ],
+      "ideal": [
+        "c1 - s*u",
+        "c3",
+        "c5 + s*w",
+        "s*v",
+        "s*(c0 - u*x)",
+        "s*(c4 + w*x)"
+      ]
+    },
+    {
+      "highest": [
+        [
+          7,
+          "1"
+        ],
+        [
+          16,
+          "1"
+        ]
+      ],
+      "full_fiber": "A4 times Spec C[s,K,J,H]/(sK,sJ,sH)",
+      "coordinate_map": [
+        [
+          7,
+          "1"
+        ],
+        [
+          10,
+          "u"
+        ],
+        [
+          16,
+          "1"
+        ],
+        [
+          17,
+          "v"
+        ],
+        [
+          20,
+          "w"
+        ],
+        [
+          40,
+          "-s"
+        ],
+        [
+          41,
+          "x"
+        ],
+        [
+          42,
+          "c0"
+        ],
+        [
+          44,
+          "c1"
+        ],
+        [
+          45,
+          "c2"
+        ],
+        [
+          52,
+          "s"
+        ],
+        [
+          53,
+          "c3"
+        ],
+        [
+          54,
+          "c4"
+        ],
+        [
+          55,
+          "c5"
+        ]
+      ],
+      "ideal": [
+        "c1 + s*w",
+        "c3 - s*v",
+        "c5 - s*u",
+        "s*(u + w)",
+        "s*(c0 - c4 - v*x)",
+        "s*(c2 - w*x)"
+      ]
+    }
+  ],
+  "nilpotent_Theta16_fiber": {
+    "highest": 16,
+    "translation_factor": 2,
+    "normal_linear_dimension": 5,
+    "full_slice_variables": [
+      "u",
+      "v",
+      "w",
+      "x",
+      "s",
+      "A",
+      "B",
+      "C"
+    ],
+    "full_slice_ideal": [
+      "u*v",
+      "-4*s*u + v**2",
+      "v*w",
+      "u*x",
+      "v*x",
+      "s*x",
+      "2*s*v + x**2",
+      "2*s*u + w*x",
+      "A*x + 2*B*v",
+      "2*A*s - B*x + 2*C*v",
+      "-2*B*s + C*x"
+    ],
+    "radical": "(v,x,u*s,A*s,B*s)",
+    "reduced_branches": [
+      "C11",
+      "Gaussian"
+    ],
+    "nilradical_generators": [
+      "v",
+      "x"
+    ],
+    "nilradical_nilpotence_index": 3
+  },
+  "nilpotent_Theta7_fiber": {
+    "highest": 7,
+    "translation_factor": 2,
+    "full_slice_variables": [
+      "N",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "full_slice_coordinate_map": [
+      [
+        7,
+        "1"
+      ],
+      [
+        19,
+        "N/4"
+      ],
+      [
+        20,
+        "A"
+      ],
+      [
+        25,
+        "B"
+      ],
+      [
+        32,
+        "-C/2"
+      ],
+      [
+        35,
+        "-N/4"
+      ],
+      [
+        39,
+        "C"
+      ],
+      [
+        40,
+        "D"
+      ],
+      [
+        41,
+        "E"
+      ],
+      [
+        42,
+        "F"
+      ],
+      [
+        43,
+        "-N/4"
+      ],
+      [
+        44,
+        "-B*E"
+      ],
+      [
+        45,
+        "G"
+      ],
+      [
+        48,
+        "N"
+      ],
+      [
+        53,
+        "-B*D - C*E/2"
+      ],
+      [
+        54,
+        "H"
+      ],
+      [
+        55,
+        "A*D - B*N/4 - 2*C*D - E*N/4"
+      ]
+    ],
+    "full_slice_ideal": [
+      "N**2",
+      "A*N",
+      "C*N",
+      "D*N",
+      "2*A*B - B*D - C*E",
+      "8*A*C - 8*A*D - B*N + 2*C**2 + 7*C*D",
+      "4*A*C - 24*A*D - 15*B*N + 10*C**2 + 39*C*D + 4*E*N",
+      "2*B*(2*E**2 + H) - F*N + G*(C + 4*D)",
+      "4*A*B*E + 2*B**2*D + 2*B*C*E + 4*B*D*E + 2*C*E**2 - 2*C*H + 4*D*H - G*N",
+      "D*(A - 2*C)*(C + 4*D)",
+      "2*E*(A - 2*C)*(C + 4*D) + N*(B**2 - 10*B*E - 2*E**2 + 3*H)"
+    ],
+    "five_geometric_prime_ideals": [
+      [
+        "N",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "N",
+        "A",
+        "C",
+        "D",
+        "2*E**2 + H"
+      ],
+      [
+        "N",
+        "A",
+        "B",
+        "C",
+        "G",
+        "H"
+      ],
+      [
+        "N",
+        "A - D",
+        "2*C - D",
+        "2*B - E",
+        "G",
+        "2*E**2 + H"
+      ],
+      [
+        "N",
+        "10*A - D",
+        "C + 4*D",
+        "B - 5*E",
+        "2*E**2 + H"
+      ]
+    ],
+    "reduced_fiber_component_dimensions": [
+      7,
+      6,
+      5,
+      5,
+      6
+    ],
+    "component_types": [
+      "C11",
+      "rank4 A",
+      "Gaussian",
+      "rank4 B",
+      "rank4 C"
+    ],
+    "nilradical_nilpotence_index": 4,
+    "Singular_certificate": {
+      "JINR": 0,
+      "JGB": 40,
+      "RGB": 19,
+      "POWER1": 17,
+      "POWER2": 48,
+      "POWER3": 24,
+      "POWER4": 0
+    },
+    "rank_four_branch_full_component_membership": "not yet determined"
+  },
+  "remaining_rank_four_families": {
+    "generic_Pfaffians": [
+      "-B*(-E + a)**2*(2*E + a)",
+      "-(-3*D*b - 2*E**2 + 2*E*a)*(-9*D*b - 4*E**2 + 2*E*a + 2*a**2)/8",
+      "-(243*D**3*d - 243*D**2*E*c - 81*D**2*F - 243*D**2*a*c - 27*D**2*b**2 - 30*D*E**2*b + 30*D*E*G - 30*D*E*a*b - 30*D*G*a + 60*D*a**2*b + 100*E**4 - 150*E**3*a + 50*E*a**3)/10"
+    ],
+    "saturation_dimensions": [
+      8,
+      7,
+      8
+    ],
+    "full_Jacobi_sample_data": [
+      {
+        "point": [
+          [
+            7,
+            "1"
+          ],
+          [
+            25,
+            "2"
+          ],
+          [
+            41,
+            "3"
+          ],
+          [
+            42,
+            "5"
+          ],
+          [
+            44,
+            "-6"
+          ],
+          [
+            45,
+            "7"
+          ],
+          [
+            54,
+            "-18"
+          ]
+        ],
+        "full_tangent_dimension": 14,
+        "G_orbit": 7,
+        "H_orbit": 7
+      },
+      {
+        "point": [
+          [
+            7,
+            "1"
+          ],
+          [
+            20,
+            "1"
+          ],
+          [
+            32,
+            "-1/4"
+          ],
+          [
+            39,
+            "1/2"
+          ],
+          [
+            40,
+            "1"
+          ],
+          [
+            42,
+            "1"
+          ]
+        ],
+        "full_tangent_dimension": 10,
+        "G_orbit": 7,
+        "H_orbit": 7,
+        "complete_H_normal_basis": [
+          [
+            [
+              5,
+              "-2/17"
+            ],
+            [
+              8,
+              "4/17"
+            ],
+            [
+              10,
+              "8/17"
+            ],
+            [
+              16,
+              "-14/17"
+            ],
+            [
+              24,
+              "4/17"
+            ],
+            [
+              36,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "3/8"
+            ],
+            [
+              14,
+              "-1/2"
+            ],
+            [
+              15,
+              "1"
+            ],
+            [
+              17,
+              "3/2"
+            ],
+            [
+              25,
+              "1/4"
+            ],
+            [
+              31,
+              "-1/4"
+            ],
+            [
+              38,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "2/17"
+            ],
+            [
+              8,
+              "5/51"
+            ],
+            [
+              10,
+              "-140/153"
+            ],
+            [
+              16,
+              "-3/17"
+            ],
+            [
+              24,
+              "-4/17"
+            ],
+            [
+              34,
+              "1/4"
+            ],
+            [
+              44,
+              "1"
+            ],
+            [
+              51,
+              "1/2"
+            ],
+            [
+              52,
+              "1"
+            ]
+          ]
+        ],
+        "quadratic_initial_ideal": [
+          "9*x0*x1 - 26*x1*x2",
+          "x1**2"
+        ],
+        "full_local_dimension_upper_bound": 9,
+        "higher_obstructions_and_component_membership": "not determined"
+      },
+      {
+        "point": [
+          [
+            7,
+            "1"
+          ],
+          [
+            20,
+            "1/10"
+          ],
+          [
+            32,
+            "2"
+          ],
+          [
+            39,
+            "-4"
+          ],
+          [
+            40,
+            "1"
+          ],
+          [
+            42,
+            "1"
+          ],
+          [
+            45,
+            "2"
+          ],
+          [
+            55,
+            "81/10"
+          ]
+        ],
+        "full_tangent_dimension": 10,
+        "G_orbit": 8,
+        "H_orbit": 8,
+        "complete_H_normal_basis": [
+          [
+            [
+              5,
+              "-13525/169371"
+            ],
+            [
+              8,
+              "-19570/169371"
+            ],
+            [
+              10,
+              "29350/169371"
+            ],
+            [
+              16,
+              "-27850/169371"
+            ],
+            [
+              17,
+              "50/697"
+            ],
+            [
+              24,
+              "27050/169371"
+            ],
+            [
+              25,
+              "-33250/169371"
+            ],
+            [
+              34,
+              "-1055/2091"
+            ],
+            [
+              36,
+              "49690/169371"
+            ],
+            [
+              44,
+              "4540/6273"
+            ],
+            [
+              51,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "35/169371"
+            ],
+            [
+              8,
+              "155/169371"
+            ],
+            [
+              10,
+              "31405/169371"
+            ],
+            [
+              16,
+              "-241/169371"
+            ],
+            [
+              17,
+              "-130/6273"
+            ],
+            [
+              24,
+              "-70/169371"
+            ],
+            [
+              25,
+              "87050/169371"
+            ],
+            [
+              34,
+              "-5/2091"
+            ],
+            [
+              36,
+              "-42080/169371"
+            ],
+            [
+              44,
+              "3490/6273"
+            ],
+            [
+              52,
+              "1"
+            ]
+          ]
+        ],
+        "quadratic_initial_ideal": [
+          "36994120*x0**2 - 3148450*x0*x1 - 919553*x1**2"
+        ],
+        "full_local_dimension_upper_bound": 9,
+        "higher_obstructions_and_component_membership": "not determined"
+      }
+    ]
+  },
+  "full_zero_covariant_lower_fibers_exhausted": true,
+  "new_full_Poisson_components_claimed": false
+}

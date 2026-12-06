@@ -1,0 +1,421 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.20
+\section{四様体の冪零二次最高項の全補正と四つの七次元階数四成分}
+\label{sec:fourfold-nilpotent-corrections}
+
+第\ref{sec:fourfold-quadratic-classification}節の共変量
+$\kappa:W_2\longrightarrow\langle\Theta_5,\Theta_{14},\Theta_{29}\rangle$
+が冪零非零である最高二次項を扱う。
+群作用とスカラー倍の後、その全複素幾何点は次の三直線で覆われる。
+\begin{align*}
+ N_0(t)&=\Theta_5-2\Theta_8-2\Theta_{16}-2\Theta_{24}-4\Theta_{36}+t\Theta_7,\\
+ N_1(t)&=\Theta_5+\tfrac t2(\Theta_8+\Theta_{16}+\Theta_{24})+t\Theta_{36},\\
+ N_2(t)&=\Theta_5+\tfrac{t-2}{3}\Theta_8-2\Theta_{16}+\tfrac t2\Theta_{24}+t\Theta_{36}.
+\end{align*}
+本節では各最高項を固定した全一次十六方向・定数六方向の
+Jacobi fiber を決定する。Pfaffian の消失は課さない。
+その結果、新しい七次元の一般階数四の全成分を四つ得る。
+固定最高項の fiber の被約性と、最高項層全体の非被約構造は区別する。
+
+\subsection{全 fiber の一覧}
+
+以下の記号を用いる。
+\begin{align*}
+ q_A&=\Theta_{44}+3\Theta_{54},& c&=\Theta_{42},& \xi&=\Theta_{10},\\
+ \gamma&=\Theta_{39}+\Theta_{32}-\Theta_{20},&
+ \zeta&=\Theta_{25}-2\Theta_{17},\\
+ \eta&=\Theta_{52}+\tfrac1{10}\Theta_{34}+\tfrac12\Theta_{51},&
+ \eta_{\mathrm{aff}}&=\Theta_{52}+\tfrac13\Theta_{51}.
+\end{align*}
+$\mathcal F_{i,t}$ を、$q=N_i(t)$ に対する
+\[
+ \{(\beta_1,\beta_0)\in W_1\oplus W_0:
+                 [q+\beta_1+\beta_0,q+\beta_1+\beta_0]=0\}
+\]
+とする。全並進像が四次元であれば四つの座標並進を使い、
+像が三次元のときは $\partial_a,\partial_b,\partial_c$ が張る補空間を使う。
+後者を $U_3$ と書く。以下の一意性はこの補空間を選んだ後のものであり、
+全 $\mathbb G_a^4$ による商を意味しない。
+
+\begin{theorem}\label{thm:fourfold-nilpotent-fibers}
+三直線の全固定最高項 fiber は被約で、次の一覧で尽くされる。
+\begin{enumerate}
+ \item $N_0(t)$ では全 $t$ で $\mathcal F_{0,t}\simeq\A^4$。
+       また $N_1,N_2$ でも下記の例外以外は $\A^4$ である。
+       これらの全構造は最高項自身の一意な平行移動である。
+ \item 次の七点の fiber は全て $\A^5$ である。
+       各行の正規形を、指定した並進群で動かすと全 fiber を一意に得る。
+\[
+\begin{array}{c|c|l|c}
+ i&t&\text{正規形}&\text{並進群}\\\hline
+ 1&-10/7&q+s\eta&\mathbb G_a^4\\
+ 1&-2/5&q+u q_A/3&\mathbb G_a^4\\
+ 2&-1&q+s\eta_{\mathrm{aff}}&\mathbb G_a^4\\
+ 2&2&q+s\gamma+s^2q_A&\mathbb G_a^4\\
+ 2&5&q+s\xi+r\zeta-\tfrac83r^2c&U_3\\
+ 2&8/7&q+u q_A/3&\mathbb G_a^4\\
+ 2&16/5&q+u c&\mathbb G_a^4
+\end{array}
+\]
+ \item $N_1(0)=\Theta_5$ の fiber は全点 Gaussian の $\A^8$ である。
+ \item $N_1(2)$ の fiber は
+\begin{equation}\label{eq:fourfold-nilpotent-crossing-fiber}
+ \mathcal F_{1,2}\simeq
+ \A^3\times\operatorname{Spec}\C[s,r,u]/(sr)
+\end{equation}
+であり、$U_3$ を除いた正規形は
+\begin{equation}\label{eq:fourfold-nilpotent-crossing-normal-form}
+ N_1(2)+s\xi+r\gamma+\tfrac14r^2q_A+uc,\qquad sr=0.
+\end{equation}
+従って正確に二つの $\A^5$ が $\A^4$ に沿って交わる。
+\end{enumerate}
+これは全次数の Jacobi fiber の同型であり、有限次 jet の分類ではない。
+\end{theorem}
+
+\subsection{全パラメータの階数と残余条件}
+
+\begin{proof}
+$D_{q,d}(\beta_d)=[q,\beta_d]$ と置く。
+次数二の Jacobi 方程式は $D_{q,1}(\beta_1)=0$ であり、
+四つの並進微分は常にその核に入る。
+全十六列、全六列、全四並進列から行列を作り、
+$t=7$ の像への固定有理射影を用いて正方行列式を取る。
+$N_0$ では三つとも定数 $1$ となり、全 $t$ で
+\[
+ (\rank D_{q,0},\rank D_{q,1},\rank Uq)=(6,12,4)
+\]
+である。
+
+$N_1$ の三行列式は非零有理数倍を除いて
+\begin{align*}
+ m_{0,1}&=(t-2)(t+1)^2(5t+2)^3,\\
+ m_{1,1}&=t^7(t-2)(t+2)(5t+2)^2(7t+10),\\
+ m_{U,1}&=(t-2)(t+1)^2(5t+2),
+\end{align*}
+$N_2$ では
+\begin{align*}
+ m_{0,2}&=(5t-16)(5t+2)^2(7t-8)(13t-2)^2,\\
+ m_{1,2}&=t(t-5)(t-2)(t+1)(2t-1)^2
+               (5t-4)^2(5t+2)^2(13t-2)(20t-1),\\
+ m_{U,2}&=(t-5)(5t+2)^3
+\end{align*}
+となる。全根の集合はそれぞれ
+\[
+ \{-2,-10/7,-1,-2/5,0,2\},\qquad
+ \{-1,-2/5,0,1/20,2/13,1/2,4/5,8/7,2,16/5,5\}
+\]
+である。これらの全点で正確な有理数階数計算を行う。
+通常値 $(6,12,4)$ から変わるのは次の九点だけである。
+\[
+\begin{array}{c|c|c|c|c}
+ i&t&\rank D_{q,0}&\rank D_{q,1}&\rank Uq\\\hline
+1&-10/7&6&11&4\\
+1&-2/5&5&12&4\\
+1&0&6&8&4\\
+1&2&5&11&3\\
+2&-1&6&11&4\\
+2&2&6&11&4\\
+2&5&6&11&3\\
+2&8/7&5&12&4\\
+2&16/5&5&12&4
+\end{array}
+\]
+一覧の外は行列式の非消失で下界が得られ、
+並進核の存在が $D_{q,1}$ の上界を与える。
+従って一般標本の値を特殊パラメータへ外挿していない。
+
+並進像が全一次核と一致する点では、逆平行移動で一次項を一意に消せる。
+残る全条件は定数項 $C$ に対する $D_{q,0}(C)=0$ だけである。
+定数核は $N_1(-2/5),N_2(8/7)$ で $\C q_A$、
+$N_2(16/5)$ で $\C c$ となり、通常点では零である。
+これが該当する $\A^4,\A^5$ を与える。
+
+余剰一次核がある五点では、並進像の補空間を順に
+\[
+ \C\eta,\qquad\langle\xi,\gamma\rangle,
+ \qquad\C\eta_{\mathrm{aff}},\qquad\C\gamma,
+ \qquad\langle\xi,\zeta\rangle
+\]
+と取れる。これは表の順序
+$(1,-10/7),(1,2),(2,-1),(2,2),(2,5)$ に対応する。
+全一次核に一致することは、並進像とこれらの列の独立性から確認する。
+
+一次項を $E$ とすれば次の方程式は
+\[
+ 2[q,C]+[E,E]=0.
+\]
+$D_{q,0}$ の独立列を使って全六定数座標を消去すると、
+残る定数補正は順に
+\[
+ 0,\qquad\tfrac14r^2q_A+uc,\qquad0,
+           \qquad s^2q_A,\qquad-\tfrac83r^2c
+\]
+となる。これを次数零の条件 $[E,C]=0$ まで含む全 Jacobi 式へ代入する。
+残余 ideal は $N_1(2)$ で正確に $(sr)$、他の四点では零である。
+この ideal 一致は全係数の生成空間から計算する。
+消去した定数座標は自由パラメータの多項式であり、
+並進座標の分離も多項式同型なので、表示した残余環は全 fiber の環である。
+
+最後に $N_1(0)=\Gamma(B_0\wedge B_1\wedge1)$ では
+\[
+ \Gamma\bigl((B_0+\ell_0)\wedge(B_1+\ell_1)\wedge1\bigr),
+             \qquad(\ell_0,\ell_1)\in L\oplus L
+\]
+が Gaussian な八変数多項式族を与える。
+一次係数への写像は階数八で全一次核に一致し、
+$D_{q,0}$ は単射である。従って全定数補正もこの族で一意に尽くされ、
+fiber は $\A^8$ となる。
+\end{proof}
+
+\subsection{四つの七次元全成分}
+
+次の四標本を取る。
+\begin{align*}
+ P_A&=N_1(-10/7)+\eta,\\
+ P_B&=N_2(2)+\gamma+q_A,\\
+ P_C&=N_2(5)+\xi+\zeta-\tfrac83c,\\
+ P_D&=N_2(16/5)+c.
+\end{align*}
+$G=\operatorname{Aut}(Y_4)$、$H=G\times\mathbb G_m$ とし、
+第二因子は Poisson 双ベクトルのスカラー倍として作用させる。
+\[
+ \mathcal N_{7,j}=\overline{H\cdot P_j},\qquad j=A,B,C,D
+\]
+と定める。
+
+\begin{theorem}\label{thm:fourfold-four-nilpotent-components}
+四つの $\mathcal N_{7,j}$ は相異なる七次元の全 Poisson 成分である。
+一般点は次数二・階数四であり、$H$ の稠密開軌道上で全スキームは正則七次元となる。
+一般 $G$ 軌道次元は $A,B,D$ で七、$C$ で六である。
+一般安定化群の単位成分は前者で $\mathbb G_a$、後者で $\mathbb G_a^2$ である。
+\end{theorem}
+
+\begin{proof}
+前定理の全 Jacobi 恒等式から四点はいずれも Poisson である。
+全五十六 Euler 方向で Jacobi を線形化すると、全四点で階数は四十九である。
+自己同型八方向およびスカラー方向の計算は
+\begin{equation}\label{eq:fourfold-four-nilpotent-full-tangents}
+\begin{array}{c|c|c|c|l}
+ &\dim T\Pois(Y_4)&\dim GP_j&\dim HP_j&\mathfrak{stab}_G(P_j)\\\hline
+ A&7&7&7&\langle f+\tfrac7{10}\partial_a\rangle\\
+ B&7&7&7&\langle f\rangle\\
+ C&7&6&7&\langle f,\partial_d\rangle\\
+ D&7&7&7&\langle f\rangle
+\end{array}
+\end{equation}
+となる。実際の七次元 $H$ 軌道による局所次元の下界と全接次元が一致するため、
+各点の全局所環は正則七次元であり、その唯一の通過成分は軌道閉包である。
+従って四閉包は全成分であり、一般に被約・滑らかである。
+
+階数四は全 Pfaffian により確かめる。$Q_n=ac-b^2$ と書けば
+\begin{align*}
+ \operatorname{Pf}(P_A)&=-\tfrac3{20}(d-\tfrac{30}{7}Q_n)^2,\\
+ \operatorname{Pf}(P_B)(0,0,0,0)&=-3,\\
+ \operatorname{Pf}(P_C)&=-21aQ_n-14a^2,\\
+ \operatorname{Pf}(P_D)&=3a^2.
+\end{align*}
+いずれも恒等的に零ではない。
+特に chart 原点の値が零であることを階数二と取り違えない。
+
+相互分離には最高二次項の不変量を使う。
+$P_A$ の最高項自身は階数四であるが、残る三点の最高項は階数二である。
+この区別はアフィン線形な全 $G$ 作用とスカラー倍で保存される。
+さらに $N_2(t)$ は
+\begin{equation}\label{eq:fourfold-nilpotent-highest-lie-ratio}
+ N_2(t)=-\frac{t+4}{12}f\wedge h
+                     +\frac{8-7t}{60}f\wedge z
+\end{equation}
+と書ける。
+$\wedge^2\mathfrak{sl}_2\oplus(\mathfrak{sl}_2\wedge z)$ から
+$W_2$ への写像は単射である。
+最高項を $\omega+v\wedge z$ と一意に読み、
+括弧写像 $b:\wedge^2\mathfrak{sl}_2\longrightarrow\mathfrak{sl}_2$ を用いると、
+\[
+ 2v=\rho b(\omega),\qquad
+ \rho=\frac{8-7t}{5(t+4)}
+\]
+である。この関係は $\operatorname{SL}_2$ 共役と全体のスカラー倍で不変であり、
+中心は最高二次項を変えず、平行移動も最高項を変えない。
+三点 $B,C,D$ の $\rho$ は順に
+\[
+ -1/5,\qquad-3/5,\qquad-2/5
+\]
+で異なる。従って四つの $H$ 開軌道は相互に同型でない。
+もし二成分が一致すれば、その稠密開軌道が交わるため矛盾する。
+
+次元八以上の既知一般階数四の十三成分は次元十、九、八であるので、
+次元七の四成分とは異なる。
+既知の七次元一般階数二成分とは全 Poisson 階数で区別できる。
+次数一以下の全成分とも、次数二以下の係数次数を保つ $G$ 作用と
+非零最高二次項によって区別される。
+一般最高次数が四である七次元成分とも、最高次数によって異なる。
+
+最後に、表示した一次元 Lie 環は実際の加法群へ指数化する。
+$f+\tfrac7{10}\partial_a$ は冪零なアフィン線形作用であり、$f$ も冪零である。
+$C$ の場合には $[f,\partial_d]=0$ で、独立な二つの加法群を与える。
+その次元は全安定化 Lie 環の次元と一致するので、
+安定化群の単位成分はそれぞれ $\mathbb G_a$、$\mathbb G_a^2$ である。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-nilpotent-component-isomorphism}
+$\mathcal N_{7,A},\mathcal N_{7,B},\mathcal N_{7,D}$ は $G$ の稠密開軌道を持ち、
+各成分の一般同型類は一つである。
+$\mathcal N_{7,C}$ の一般点は $\lambda P_C$、$\lambda\in\C^*$ と $G$ 同型であり、
+二つの正規形 $\lambda P_C,\mu P_C$ が $G$ 同型であるための必要十分条件は
+$\lambda=\mu$ である。
+\end{proposition}
+
+\begin{proof}
+最初の三成分では $G$ 軌道次元が成分次元七に一致するため、その軌道は稠密開である。
+$C$ の一般正規形は $H$ 開軌道から得られる。
+$q=N_2(5)$ とする。
+最高項の非零冪零共変量を射影的に保つ $\operatorname{SL}_2$ 元は
+$f$ に対応する Borel 群に入り、そのユニポテント部分は $q$ を固定する。
+全一次核を並進像で割った二次元商の基底は $\xi,\zeta$ である。
+$f$ は両者を固定し、$h$ による重みは
+\[
+ q:2,\qquad\xi:5,\qquad\zeta:3,\qquad c:4
+\]
+となる。中心の chart 一様拡大は一次項 $\xi,\zeta$ に同じ逆一次の重みで作用する。
+
+$\lambda P_C$ を $\mu P_C$ へ移す元があるとする。
+その Borel の対角パラメータを $r\in\C^*$、
+chart 一様拡大を $\delta\in\C^*$ と書く。
+最高項と、並進像で割った二つの一次係数を比較すると
+\[
+ r^2\lambda=\mu,\qquad
+ r^5\lambda/\delta=\mu,\qquad r^3\lambda/\delta=\mu.
+\]
+後二式から $r^2=1$、第一式から $\lambda=\mu$ が従う。
+並進は一次係数に並進像を加えるだけなので、この比較に影響しない。
+逆向きは恒等写像で明らかである。
+\end{proof}
+
+なお $P_D$ の全安定化群は $\mathbb G_a\times\mu_2$ である。
+実際、最高項の一意な Lie 分解が直線 $\C f$ を復元するので、
+線形部分は $f$ の Borel 群と中心の積に入る。
+$f$ のユニポテント部分を除き、対角パラメータを $r$、
+chart 一様拡大を $\delta$ とすれば、最高項と $c$ の比較から
+$r^2=1$、$r^4\delta^{-2}=1$ を得る。
+実際の chart 線形変換は $\pm I$ の二つである。
+最高項の並進写像は階数四なので追加の並進はなく、
+$-I$ は $f$ と可換である。従って前定理で述べた単位成分と、
+全安定化群とはこの場合異なる。
+
+\subsection{全 fiber の既知成分および新四成分への帰属}
+
+\begin{proposition}\label{prop:fourfold-nilpotent-fiber-containment}
+定理\ref{thm:fourfold-nilpotent-fibers}の全点は、
+既知の全 Poisson 成分と新四成分 $\mathcal N_{7,A},\ldots,\mathcal N_{7,D}$ の和に入る。
+唯一の交差 fiber \eqref{eq:fourfold-nilpotent-crossing-normal-form}では、
+$r=0$ の枝はトーラス固定第1成分、$s=0$ の枝は
+第\ref{sec:fourfold-quadratic-classification}節の $\mathcal C^{(2)}_{8,1}$ に含まれる。
+各枝の包含は、全交点で通過成分が唯一であるという主張ではない。
+\end{proposition}
+
+\begin{proof}
+通常の $\A^4$ fiber は純二次最高項の並進である。
+$N_0,N_1$ は既知トーラス固定飽和に、$N_2$ は $T_3$ に入るので、
+前者は既知八次元成分、後者は $\mathcal C_{7,\mathrm{Lie}}$ に入る。
+Gaussian fiber は $\mathcal G_4$ に入る。
+
+$N_1(-2/5)$ は、第\ref{sec:fourfold-open-orbits}節の $R_2$ を用いると
+$-\mathcal L_fR_2/5$ である。
+従って $q_A$ 方向を加えた全 fiber は、既知の線形四変数模型により
+$C^{\mathrm{oo}}_2$ に入る。
+$N_2(8/7)=-3f\wedge h/7$ であり、$q_A$ の任意の係数を許しても
+同節の四次元二次錐模型の $e=0$ 部分に入る。
+よってこの全 fiber は $C^{\mathrm{oo}}_4$ に含まれる。
+また
+\[
+ N_2(-1)+s\eta_{\mathrm{aff}}
+       =(\tfrac14f+\tfrac{s}{6}\partial_a)\wedge(z-h)
+\]
+なので、Weyl 反射とスカラー倍を通じて既知の
+$\mathcal C_{7,\mathrm{aff}}$ の正規形になる。
+
+新成分を与える三つの一パラメータ正規形では、中心の一様拡大が
+一次補正係数を逆一次、定数補正係数を逆二次に変える。
+従って非零パラメータの全点がそれぞれ $P_A,P_B,P_D$ の $G$ 軌道に入り、
+零パラメータはその閉包に入る。
+$N_2(5)+s\xi+r\zeta-\tfrac83r^2c$ では、前命題の重みと
+外部スカラーを用いると $sr\ne0$ の全点が $HP_C$ に入る。
+二パラメータの零座標を持つ点もこの多項式族の閉包に入り、
+全 fiber は $\mathcal N_{7,C}$ に含まれる。
+
+残る交差 fiber の二枝については、実際の特殊化を示す。
+$n=N_1(2)$、$N_1^+(t)=\mathcal L_e^2N_1(t)$ と置く。
+$N_1(t)$ と $N_1^+(t)$ は、固定した $t$ に対し同じ三次元
+$\operatorname{Sym}^2$ 型線形 Poisson 空間に入る。
+前節の半単純切片の記号を使えば
+\[
+ \tfrac12\mathcal L_eN_1(t)=K+(2+t/2)r_1
+\]
+であり、この線形空間はトーラス固定第1成分の純二次部分に含まれる。
+従って
+\begin{equation}\label{eq:fourfold-nilpotent-first-branch-degeneration}
+ \exp(\varepsilon^{-1}\mathcal L_{\partial_d})
+ \left(N_1(2-2s\varepsilon)
+       +\tfrac u6\varepsilon^2N_1^+(2-2s\varepsilon)\right)
+ \longrightarrow n+s\xi+uc
+\end{equation}
+は既知トーラス固定第1成分からの特殊化である。
+実際、$\partial_tN_1(t)=g$ と書くと
+\[
+ \mathcal L_{\partial_d}g=-\xi/2,\qquad
+ \mathcal L_{\partial_d}n=0,\qquad
+ \mathcal L_{\partial_d}^{2}N_1^+(2)=12c.
+\]
+三回目の並進微分は零で、展開後の負冪は全て消えるので、
+\eqref{eq:fourfold-nilpotent-first-branch-degeneration}は全 $s,u$ に対して成立する。
+
+第二の枝では $n^+=N_1^+(2)$ とし、
+\[
+ q_z=n+zn^+,\qquad
+ W(z)=c-2z(\Theta_{44}+\Theta_{54})+4z^2\Theta_{55}
+\]
+を使う。全 $z$ で $[q_z,q_z]=[q_z,W(z)]=0$ であり、
+$z\ne0$ の最高項は半単純共鳴 $(i,t)=(1,3)$ に対応する。
+従って
+\begin{equation}\label{eq:fourfold-nilpotent-second-branch-degeneration}
+ \begin{split}
+ &\exp\left(\tfrac s6\mathcal L_{\partial_b+z^{-1}\partial_d}\right)q_z
+       +\left(u-\tfrac{s^2}{6z}\right)W(z)\\
+ &\hspace{25mm}\longrightarrow n+s\gamma+\tfrac14s^2q_A+uc
+                      \qquad(z\longrightarrow0)
+ \end{split}
+\end{equation}
+は $\mathcal C^{(2)}_{8,1}$ からの特殊化である。
+ここでも全 Euler 係数で極の相殺を確認でき、有限な全多項式族として延びる。
+これで交差 fiber の両枝を含め、全点の包含が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fourfold-nilpotent-generic-exhaustiveness}
+一般点が係数次数二・階数四で、最高二次共変量 $\kappa$ が冪零非零である
+全 Poisson 成分は、正確に
+$\mathcal N_{7,A},\mathcal N_{7,B},\mathcal N_{7,C},\mathcal N_{7,D}$ の四つである。
+\end{corollary}
+
+\begin{proof}
+この層の全複素幾何点は上の有限個の全成分の和で覆われる。
+そのような全既約成分の一般点を覆うものは、その成分全体を含むので一致する。
+包含先のうち既知のトーラス固定成分、$C^{\mathrm{oo}}_2$、
+$\mathcal C^{(2)}_{8,1}$ の一般最高項は半単純であり、
+$C^{\mathrm{oo}}_4$ の一般次数は四である。
+Gaussian および二つの既知七次元成分は一般階数二である。
+従って本系の条件を満たす包含先は新四成分だけである。
+\end{proof}
+
+\subsection{検証の範囲}
+
+\path{scripts/verify_fourfold_nilpotent_corrections.py} は全 Euler 基底から
+パラメータ行列式とその全根、全一次核、定数の線形消去、
+全残余 Jacobi ideal、八変数 Gaussian 恒等式、二つの特殊化、
+全五十六方向の接空間、全群作用、Pfaffian と同型不変量を再構成する。
+計算は有理数および有理数係数多項式上で行い、Singular は必須としない。
+四標本の全 Jacobi・接空間・群作用・非零 Pfaffian は独立にも再計算した。
+形式証明器・外部査読・包括的な外部新規性確認とは区別する。
+
+本節で完了したのは、非零冪零最高共変量の被約最高項を固定した全 fiber と、
+その一般点を持つ全成分の尽性である。
+最高項層全体の冪零構造、共変量零の層、次数三・四を含む全階数四分類は別問題である。

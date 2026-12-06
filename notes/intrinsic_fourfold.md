@@ -1,6 +1,6 @@
 # 次数5 del Pezzo四様体の内在的Poisson分類
 
-2026-12-07 / v0.19
+2026-12-07 / v0.20
 
 ## 現在の到達点
 
@@ -94,7 +94,7 @@ q_Aの14二次障害は全接24変数のうち定数bivector六方向を含ま�
 
 ## 次の一手
 
-全成分と [q_B一点の全31変数有限模型](fourfold_rank_two_local.md) の105式の極小素は一対一に対応し、Gaussian14枝も素グラフとして明示済みである。[階数二被約尽性](fourfold_rank_two_classification.md) は完了したため、Pfaffian非零部分を [全22変数模型](fourfold_rank_four_local.md) で扱う。一般rank4の既知13成分のほかに成分があるかを、最高項別の低次補正と相対正重み模型で調べる。最高四次の三次残余を一律に消すことは新10成分の存在に反する。以下のq_Aの情報は補助的に使う。
+全成分と [q_B一点の全31変数有限模型](fourfold_rank_two_local.md) の105式の極小素は一対一に対応し、Gaussian14枝も素グラフとして明示済みである。[階数二被約尽性](fourfold_rank_two_classification.md) は完了したため、Pfaffian非零部分を [全22変数模型](fourfold_rank_four_local.md) で扱う。一般rank4の既知20成分以外があるかを、[四次全21模型](fourfold_quartic_classification.md)、三次最高項、二次最高項の例外fiber、一次modular四模型から調べる。最高四次の三次残余を一律に消すことは10次元成分の存在に反する。以下のq_Aの情報は補助的に使う。
 
 1. q_Aの全24接方向と32像方向を使い、全formal idealを求める。定数bivectorの六方向は重み零なので保持する。二次障害の根基分解だけで終了しない。このノートと開軌道ノートで扱う六つの8次元成分の境界・交点を調べる。新二成分は実際の多項式族でq_Aを含む。
 2. q_Bでは全33接方向と23像方向を保持し、Gaussian成分の局所枝を特定した上で、残る全枝を調べる。

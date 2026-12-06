@@ -1,0 +1,285 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.20
+\section{四様体の二次共変量零における全低次補正}
+\label{sec:fourfold-zero-covariant-corrections}
+
+本節では非零の純二次最高項 $\tau$ に対し、
+\[
+ \mathcal F_\tau=\{(\beta_1,\beta_0)\in W_1\oplus W_0:
+                     [\tau+\beta_1+\beta_0,\tau+\beta_1+\beta_0]=0\}
+\]
+を、一次十六方向・定数六方向の全スキームとして決定する。
+第\ref{sec:fourfold-g7-corrections}節と異なり、Pfaffian の消失は課さない。
+純二次共変量 $\kappa$ は式\eqref{eq:fourfold-pure-quadratic-splitting}の射影である。
+最高二次項自体が零の場合は、本節の対象に含めない。
+
+\subsection{全型と剛性的な三軌道}
+
+定理\ref{thm:fourfold-pure-quadratic-six}の共変量零切片は、
+Gaussian 成分 $G_7$、線形三空間 $P\simeq\operatorname{Sym}^2\C^2$、
+および式\eqref{eq:fourfold-zero-covariant-triangular-cone}の二次錐で尽くされる。
+後二者の非零元は、群作用と非零スカラー倍を除き
+\begin{align*}
+ p_{\mathrm{ss}}&=\Theta_{15}+2\Theta_{31}+\Theta_{38},\\
+ p_{\mathrm{n}}&=\Theta_8+\Theta_{16}+\Theta_{24}+2\Theta_{36},\\
+ t_{\mathrm{n}}&=6\Theta_{18}+3\Theta_{30}+2\Theta_{37}
+                  =\tfrac12 e\wedge(h-\tfrac75z)
+\end{align*}
+の三つである。
+
+\begin{theorem}\label{thm:fourfold-zero-covariant-corrections}
+$\kappa(\tau)=0$, $\tau\ne0$ とする。
+\begin{enumerate}
+ \item $\tau$ が上の後二者に属するなら、$\mathcal F_\tau\simeq\A^4$ であり、
+       全ての補正は $\tau$ の一意な平行移動である。
+ \item $\tau\in G_7$ の通常の型では $\mathcal F_\tau$ は Gaussian $\A^5$ である。
+       以下に列挙する例外型とその全イデアルを加えると、全 $G_7$ の補正を尽くす。
+ \item 半単純二次因子の例外は $\Theta_{22}$ とその Weyl 共役である。
+       全ファイバーは
+       $\A^2\times\Spec\C[x,y,z,v]/(xy^2)$ であり、
+       被約二枝は Gaussian 枝と $\mathcal C_{10,4}$ 内の階数四の枝である。
+ \item 冪零二次因子の例外は $\Theta_7,\Theta_9,\Theta_{16},\Theta_7+\Theta_{16}$
+       の四型である。
+       $\Theta_9,\Theta_7+\Theta_{16}$ では、全ファイバーは被約で
+       Gaussian $\A^5$ と $\mathcal C_{11}$ 内の $\A^7$ の和となる。
+       $\Theta_{16}$ は同じ被約台を持つが、nilradical の冪零指数は三である。
+       $\Theta_7$ は正確に五つの被約枝を持ち、その次元は $7,6,5,5,6$、
+       nilradical の冪零指数は四である。
+\end{enumerate}
+最後の五枝のうち三つは一般階数四である。
+それらを含む全 Poisson 成分の同定は、本定理の主張とは区別する。
+\end{theorem}
+
+まず第一項を証明する。$D_{\tau,i}(\beta)=[\tau,\beta]$ を $W_i$ 上の写像とする。
+三代表の全係数行列について、いずれも
+\[
+ \rank D_{\tau,1}=12,\qquad \rank D_{\tau,0}=6,
+ \qquad\dim\langle\mathcal L_{\partial_a}\tau,\ldots,
+                      \mathcal L_{\partial_d}\tau\rangle=4
+\]
+であり、第一の核は表示の並進像に一致する。
+任意の係数環上で一意な平行移動により一次補正を零にでき、
+その後の Jacobi 条件は $D_{\tau,0}(\beta_0)=0$ となるから、定数補正も零である。
+これは閉点だけの議論ではなく、全ファイバーの多項式同型を与える。
+$P$ 由来の全点は既存の $\mathcal S_1$ の全群飽和閉包に入り、
+$t_{\mathrm{n}}$ 由来の全点は $\mathcal C_{7,\mathrm{Lie}}$ に入る。
+
+\subsection{Gaussian 最高項の全チャート}
+
+$\tau=q\wedge u\wedge v$ と書き、$U=\langle u,v\rangle\subset\langle a,b,-d,c\rangle$ とする。
+$q$ の半単純・冪零代表は、それぞれ $Q_1=ad-bc$ と $Q_0=ac-b^2$ である。
+各固定最高項の Gaussian ファイバーは $\A^5$ である。
+全 Jacobi 微分が一次方向で階数十二、定数方向で階数五を持てば、
+全ファイバーの原点の接次元も五となる。
+一次・定数補正の重みを一・二とする正重み収縮と、
+原点での正則性から、全ファイバーはこの Gaussian $\A^5$ に一致する。
+従って必要なのは、例外を含めた全パラメータでの階数判定である。
+
+$q=Q_1$ のとき、$\Gr(2,4)$ の $p_{01}\ne0$, $p_{23}\ne0$ の二チャートを取る。
+第一のチャートは
+\[
+ U=\operatorname{rowspan}
+ \begin{pmatrix}1&0&t_0&t_1\\0&1&t_2&t_3\end{pmatrix}
+\]
+である。定数方向には、固定有理係数射影後の行列式一の五次小行列がある。
+一次方向にも同様に行列式一の十一次小行列があり、これを全パラメータで消去する。
+残る Schur 補行列の成分が同時に零となる点は、正確に $t_0=t_1=t_2=t_3=0$ である。
+実際、成分イデアルに対する厳密な Gr\"obner 除算により、
+変数の冪が属することを順に証明し、既に根基に入った変数を加えて全四変数を得る。
+証明書はその変数順と冪、補行列成分のハッシュを保持する。
+第二チャートでも同じ全消去を行う。
+従って両チャートの例外は原点だけであり、最高項はそれぞれ
+$\Theta_{22},\Theta_{33}$ である。
+
+残る $\PP^1\times\PP^1$ は、第\ref{sec:fourfold-g7-corrections}節と同じ一パラメータ族
+\[
+ \Theta_{23}+k\Theta_{24}+\Theta_{30}+k\Theta_{31}
+\]
+と七つの境界トーラス軌道で覆う。
+Pfaffian を使わない Jacobi 写像だけで、定数方向の相補的小行列式は
+$k+1,-k$、一次方向では $(k+1)^2,k^2$ となる。
+それぞれの共通零点はない。七つの境界点でも階数は五・十二である。
+以上により、半単純の場合の全チャートを覆う。
+
+$q=Q_0$ とし、$U\not\subset\langle a,b,c\rangle$ の場合は、
+同節の四つの Borel 型と各二パラメータチャートを用いる。
+各チャートで五次・十二次の投影小行列式は恒等的に一であり、全点が通常型である。
+$U\subset\langle a,b,c\rangle$ なら、最高項は
+$A\Theta_7+B\Theta_9+C\Theta_{16}$ と書ける。
+$Q_0$ を保つ $f$ の作用は
+\[
+ \mathcal L_f\Theta_7=0,\qquad
+ \mathcal L_f\Theta_9=2\Theta_7,\qquad
+ \mathcal L_f\Theta_{16}=\Theta_9.
+\]
+$C=0$ の二場合と、$C\ne0$ における $B^2-AC$ の消失・非消失により、
+非零最高項は上記四代表のいずれかになる。
+これで残る例外ファイバーの有限個の計算は全型を尽くす。
+
+\subsection{半単純例外と十次元成分への包含}
+
+最高項 $\Theta_{22}$ の一次核は
+$\langle\Theta_{10},\Theta_{25},\Theta_{32},\Theta_{40},\Theta_{41}\rangle$ である。
+$a,b$ の並進方向は $-\Theta_{32}-\Theta_{40}$、$\Theta_{25}-\Theta_{41}$ なので、
+二方向を一意に規格化した全代表は
+\begin{equation}\label{eq:fourfold-zero-semisimple-fiber}
+ \pi=\Theta_{22}+x\Theta_{10}+y\Theta_{40}+z\Theta_{41}
+                  +v\Theta_{42}-xy\Theta_{45},\qquad xy^2=0.
+\end{equation}
+全六定数方向に対する五つの線形消去と、残る式 $xy^2$ が、全 Jacobi ideal に一致する。
+$x=0$ は Pl\"ucker 恒等式により Gaussian、$y=0$ では $\Pf(\pi)=xa^3$ である。
+全イデアルの根基は $(xy)$ であり、nilradical は平方零である。
+
+後者の枝全体が $\mathcal C_{10,4}$ に入ることを、明示的な退化で示す。
+$u=-z$, $V=v-2xu$ と置き、八切断の線形空間で
+\begin{align*}
+ Q'_0&=Q_0-2ub-u^2,&Q'_1&=Q_1-uc,&Q'_2&=Q_2+ud,\\
+ B&=b+u,&F_t&=a+tQ'_0,&S_t&=1+2tc-t^2Q'_2
+\end{align*}
+とする。Euler 同型を $\Gamma$ と書けば、多項式族
+\[
+ \pi_t=\Gamma\bigl(F_t\wedge
+       (-Q'_1\wedge B-xQ'_0\wedge S_t+VB\wedge S_t+uQ'_1\wedge S_t)\bigr)
+\]
+の $t=0$ は正確に $\Theta_{22}+x\Theta_{10}+z\Theta_{41}+v\Theta_{42}$ である。
+$t\ne0$ では、平行移動 $b\mapsto b+u$, $c\mapsto c+t^{-1}$ によって
+\[
+ F_t=t\,\widetilde Q_0,\qquad
+ \widetilde Q_1=Q'_1-B/t,\qquad
+ S_t=-t^2\widetilde Q_2,
+ \qquad Q'_0\equiv-a/t\pmod{F_t}.
+\]
+従って $\pi_t$ は同じ平行移動の下で
+$L_6=Q_0\wedge\wedge^2\langle Q_1,Q_2,a,b\rangle$ に属する。
+定理\ref{thm:fourfold-quartic-ten-component}から、全族とその極限は $\mathcal C_{10,4}$ に入る。
+
+\subsection{二つの被約例外と\texorpdfstring{$\Theta_{16}$}{Theta16}の厚み}
+
+$\Theta_9$ での全一次核は
+$u\Theta_{10}+v\Theta_{17}+w\Theta_{20}+x\Theta_{41}+s\Theta_{43}$ である。
+定数係数を $c_0,\ldots,c_5$、対応する添字を $42,44,45,53,54,55$ とすると、
+全イデアルは
+\[
+ (c_1-us,c_3,c_5+ws,\ sv,\ s(c_0-ux),\ s(c_4+wx))
+\]
+である。$\Theta_7+\Theta_{16}$ では最後の一次方向を
+$s(\Theta_{52}-\Theta_{40})$ に替え、全イデアルは
+\[
+ (c_1+ws,c_3-vs,c_5-us,\ s(u+w),\ s(c_0-c_4-vx),\ s(c_2-wx))
+\]
+となる。それぞれ可逆な座標変更によって
+$\A^4\times\Spec\C[s,K,J,H]/(sK,sJ,sH)$ となる。
+$s=0$ は共通因子 $\partial_d$ を持つ $\mathcal C_{11}$ の枝、他方は Gaussian 枝である。
+
+最高項 $\Theta_{16}$ では、$b,c$ の並進二方向を規格化すると全代表は
+\begin{align*}
+ \pi={}&\Theta_{16}+u\Theta_{10}+v(\Theta_{40}-\Theta_{32})+w\Theta_{41}
+       +x(\Theta_{48}+\tfrac12\Theta_{35}+\tfrac12\Theta_{43})+s\Theta_{52}\\
+ &+A\Theta_{42}+(us+wx/2)\Theta_{44}+B\Theta_{45}
+       +vx\Theta_{53}+C\Theta_{54}+(vs+5x^2/4)\Theta_{55}
+\end{align*}
+となる。八変数 $u,v,w,x,s,A,B,C$ の全残余イデアルは
+\begin{align*}
+ I_{16}=(&uv,v^2-4us,vw,ux,vx,xs,x^2+2vs,2us+wx,\\
+         &Ax+2Bv,2As-Bx+2Cv,-2Bs+Cx).
+\end{align*}
+$v^3=x^3=vx=0$ が商で成り立ち、$v=x=0$ と置いた残余は $(us,As,Bs)$ である。
+従って
+\[
+ \sqrt{I_{16}}=(v,x,us,As,Bs)
+       =(v,x,s)\cap(v,x,u,A,B).
+\]
+前者は $\mathcal C_{11}$ の枝、後者は Gaussian 枝であり、並進因子を戻した次元は七・五。
+nilradical は $v,x$ で生成され、その三乗は零、二乗は非零である。
+これらは固定最高項の全ファイバーの結果であり、全 Poisson スキームの一般厚みを意味しない。
+
+\subsection{\texorpdfstring{$\Theta_7$}{Theta7}の全イデアルと五つの被約枝}
+
+$a,b$ の並進二方向を規格化すると、全一次核の代表は
+\[
+ A\Theta_{20}+B\Theta_{25}+C(\Theta_{39}-\Theta_{32}/2)
+ +D\Theta_{40}+E\Theta_{41}
+ +N(\Theta_{48}-\Theta_{35}/4+\Theta_{19}/4-\Theta_{43}/4)
+\]
+である。全六定数方向のうち三つを一意に消去すると、全代表は
+\begin{align*}
+ \pi={}&\Theta_7+A\Theta_{20}+B\Theta_{25}+C(\Theta_{39}-\Theta_{32}/2)
+            +D\Theta_{40}+E\Theta_{41}\\
+ &+N(\Theta_{48}-\Theta_{35}/4+\Theta_{19}/4-\Theta_{43}/4)\\
+ &+F\Theta_{42}-BE\Theta_{44}+G\Theta_{45}
+        -(BD+CE/2)\Theta_{53}+H\Theta_{54}\\
+ &+(AD-2CD-BN/4-EN/4)\Theta_{55}.
+\end{align*}
+九変数 $N,A,B,C,D,E,F,G,H$ の全イデアル $I_7$ は次の十一本で生成される。
+\begin{align*}
+ &N^2,\ AN,\ CN,\ DN,\ 2AB-BD-CE,\\
+ &8AC-8AD+2C^2+7CD-BN,\\
+ &4AC-24AD+10C^2+39CD-15BN+4EN,\\
+ &G(C+4D)+2B(H+2E^2)-FN,\\
+ &4ABE+2B^2D+2BCE+4BDE+2CE^2-2CH+4DH-GN,\\
+ &D(C+4D)(A-2C),\\
+ &2E(C+4D)(A-2C)+N(B^2-10BE-2E^2+3H).
+\end{align*}
+この表示は Taylor 切断ではなく、全 $128$ Jacobi 二次式を代入したイデアルそのものとの一致である。
+
+$K=H+2E^2$ と略記すると、その根基は次の五つの幾何的素イデアルの交わりである。
+\begin{align*}
+ \mathfrak p_0&=(N,B,C,D),\\
+ \mathfrak p_1&=(N,A,C,D,K),\\
+ \mathfrak p_2&=(N,A,B,C,G,H),\\
+ \mathfrak p_3&=(N,A-D,2C-D,2B-E,G,K),\\
+ \mathfrak p_4&=(N,10A-D,C+4D,B-5E,K).
+\end{align*}
+各商はアフィン空間であり、並進 $\A^2$ を戻した情報は
+\[
+\begin{array}{c|ccccc}
+\text{枝}&0&1&2&3&4\\\hline
+\text{次元}&7&6&5&5&6\\
+\text{一般階数}&2&4&2&4&4\\
+\text{既知の帰属}&\mathcal C_{11}&\text{未決}&\text{Gaussian}&\text{未決}&\text{未決}
+\end{array}
+\]
+となる。
+
+根基の尽性は次の小さい場合分けでも確認できる。
+$N^2=0$ から被約台で $N=0$。
+$A,C,D$ に関する二つの二次式の零点は
+\[
+ (C,D)=(0,0),\quad (A,C)=(0,0),\quad
+ (A,C)=(D,D/2),\quad (A,C)=(D/10,-4D)
+\]
+の四直線である。
+$D=0$ の場合は $C=0$、残る条件 $AB=BK=0$ が枝零・一を与える。
+$D\ne0$ の後三型では、それぞれ残る方程式が
+$(B,G,H)=0$、$(2B-E,G,K)=0$、$(B-5E,K)=0$ を与える。
+その閉包が枝二・三・四であり、以上で全点を尽くす。
+
+厚みも全イデアルから認証できる。
+$R=\bigcap_{i=0}^4\mathfrak p_i$ とすると、全九変数の有理数上の標準基底計算により
+\[
+                 I_7\subset R,\qquad R^3\not\subset I_7,
+                 \qquad R^4\subset I_7
+\]
+を得る。従って $\sqrt{I_7}=R$ であり、nilradical の冪零指数は正確に四である。
+ここでは巨大な全 Poisson ideal の primary decomposition を入力としていない。
+指定した五つの素イデアルの交わりと、有限個のイデアル包含を直接検証する。
+
+\subsection{残る三つの階数四の族}
+
+枝一・三・四の最高項の群軌道は二次元なので、その全群飽和閉包の次元はそれぞれ八・七・八である。
+これは全 Poisson 成分としての認証ではない。
+枝一と枝三の Pfaffian はそれぞれ
+\[
+ -B(a-E)^2(a+2E),\qquad
+ -\tfrac18(-3Db-2E^2+2Ea)(-9Db-4E^2+2Ea+2a^2).
+\]
+枝四では $D\ne0$ のとき $d$ の係数が $-243D^3/10$ であり、三乗ではない。
+$\mathcal C_{10,4}$ 上の Pfaffian は一つの多項式の三乗の錐に属し、この条件は閉である。
+従って三枝の一般点を同成分へ一律に包含させることはできない。
+他の既知の階数四成分への包含、または追加全成分の認証が次に残る。
+
+再現コードは \path{scripts/verify_fourfold_zero_covariant_corrections.py} である。
+\par
+証明書は \path{certificates/fourfold_zero_covariant_corrections.json} に置く。
+全方向の線形核、全チャートの一様な階数下界、全ファイバーのイデアル一致、
+小さい五素イデアルの交わりと nilradical の冪、$\mathcal C_{10,4}$ への多項式退化を再生成する。

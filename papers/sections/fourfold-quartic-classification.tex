@@ -6,7 +6,8 @@
 本節では最高四次項が非零である全 Poisson 構造を、
 追加の開条件を課さずに二十一変数の有限多項式模型へ移す。
 その最上位の十四式を二元形式の二つの恒等式として記述し、
-二次残余が六次の純冪である層を完全に解く。
+二次残余が六次の純冪である層と、六次成分が零である層を完全に解く。
+後者から一般階数四の新しい七次元全成分を得る。
 これは四次開部分の全既約成分の尽性を主張するものではない。
 特に三次項を平行移動で全て消せるという仮定は置かない。
 
@@ -253,18 +254,148 @@ $\mathcal C_{10,4}$ に沿う全 Poisson スキームの一般重複度四とは
 ここでは二次残余を十方向とも固定しており、
 全法方向を保持した局所環と取り違えない。
 
+\subsection{六次成分零の全層と新しい七次元成分}
+
+$A=0$, $T\ne0$ とする。
+式\eqref{eq:fourfold-quartic-seventh-obstruction}は $TP=0$ となり、
+従って $P=0$ である。
+固定した非零 $T$ に対して $P\mapsto TP$ は単射だから、
+これはスキーム上でも $P$ の六係数を消去する。
+残る一次二元形式を $L=\ell u+mv$ と書くと
+\[
+ x_0=x_1=x_6=x_7=0,\qquad
+ x_2=x_4=\ell,\qquad x_3=2m,\quad x_5=-2m
+\]
+となる。
+半単純非零の $T$ は $\operatorname{SL}_2$ と中心・全体スカラーの作用で $uv$ に、
+冪零非零の $T$ は $\operatorname{SL}_2$ だけで $u^2$ に正規化できる。
+
+\begin{proposition}\label{prop:fourfold-quartic-zero-sextic-fibers}
+全二十一変数模型における $A=0$、固定 $T\ne0$ の全 fiber は次で尽くされる。
+\begin{enumerate}
+ \item $T=uv$ のとき、残る全 ideal は
+ \[
+                  (c_0,c_1+7/8,c_2,\ell,m)
+ \]
+ であり、一つの被約点である。
+ この点は既知成分 $C_4^{\mathrm{oo}}$ の開軌道に属する。
+ \item $T=u^2$ のとき、残る全 ideal は
+ \begin{equation}\label{eq:fourfold-quartic-nil-quadratic-fiber}
+ (c_0,c_1,m,\ c_2-7/8+\ell^2/3,\ \ell(\ell^2-27/32)).
+ \end{equation}
+ 従って正確に三つの被約点を持つ。
+ $\ell=0$ は $C_4^{\mathrm{oo}}$ の境界点であり、
+ $\ell=\pm\sqrt{27/32}$ の二点は同じ $G$ 軌道に属する。
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+前述の六線形式を消去し、残る全九十八式へ代入する。
+半単純の場合は $y_3=-1/8,y_6=1/2$、
+冪零の場合は $y_2=1/2,y_4=1$ で、その他の $y_i$ は零である。
+残る五変数の ideal を有理数上で計算すると、正確に表示した二 ideal に一致する。
+検証器は両方向の Gr\"obner 除算によって ideal 自体の一致を確認する。
+三次式 $\ell(\ell^2-27/32)$ は重根を持たないので、後者も被約である。
+
+第\ref{sec:fourfold-open-orbits}節の記号を用いると、半単純の一点は
+\[
+ \Theta_1+\tfrac12R_4-\tfrac{27}{64}q_A
+                         =-\tfrac{27}{64}\beta_4(-32/27)
+\]
+である。
+冪零の $\ell=0$ の一点は
+$\Theta_1+\tfrac12\mathcal L_fR_4$ であり、これも同成分に入る。
+例えば
+\[
+ \Theta_1+\tfrac12\mathcal L_fR_4
+                +\tfrac\varepsilon2R_4-\tfrac{27\varepsilon^2}{64}q_A
+\]
+は、$\varepsilon\ne0$ では上の半単純点の中心・全体スカラー変換と
+$\exp(\varepsilon^{-1}f)$ の作用から得られ、
+$\varepsilon=0$ で指定点になる。
+ここで $\mathcal L_f^2R_4=0$、$\mathcal L_fq_A=0$ を用いた。
+最後の二点は $-I\in\operatorname{SL}_2$ により $L\mapsto-L$ として交換される。
+\end{proof}
+
+有理数係数の代表を得るため、最後の二点の一つを
+$T=(32/27)u^2$, $L=u$ へ移す。
+対応する全双ベクトルは
+\begin{equation}\label{eq:fourfold-quartic-seven-point}
+\begin{split}
+ \zeta={}&\Theta_1+\Theta_{11}+\Theta_{21}
+ +\tfrac{19}{27}\Theta_5-\tfrac8{27}\Theta_8
+ -\tfrac{56}{27}\Theta_{16}+\tfrac7{9}\Theta_{17}\\
+ &+\tfrac{16}{27}\Theta_{24}+\tfrac1{9}\Theta_{25}
+ +\tfrac5{27}\Theta_{36}+\tfrac8{27}\Theta_{41}
+ -\tfrac5{27}\Theta_{42}.
+\end{split}
+\end{equation}
+
+\begin{theorem}\label{thm:fourfold-quartic-seven-component}
+\[
+                         \mathcal Q_7=\overline{G\cdot\zeta}
+\]
+は一般次数四・一般階数四の七次元全 Poisson 成分である。
+その稠密 $G$ 軌道上で全 Poisson スキームは滑らかであり、
+一般安定化群は $\mathbb G_a$、一般同型類は一つである。
+全ての非零スカラー倍も同じ $G$ 軌道に属する。
+
+さらに四次・階数四の全開部分において、$A=0$ の層は
+$C_4^{\mathrm{oo}}$ と $\mathcal Q_7$ で尽くされる。
+前者では三次残余が零、後者では
+\[
+                         P=0,\qquad T=\tfrac{32}{27}L^2\ne0
+\]
+となる。
+\end{theorem}
+
+\begin{proof}
+命題\ref{prop:fourfold-quartic-zero-sextic-fibers}の全 ideal の一致が
+最後の尽性と二元形式の関係を与える。
+$\zeta$ における全五十六方向の Jacobi 微分と群作用を計算すると
+\[
+ \rank D_\zeta=49,\qquad \dim T_\zeta\Pois(Y_4)=7,
+ \qquad \dim G\cdot\zeta=\dim H\cdot\zeta=7
+\]
+である。
+全接空間の上界と実際の軌道の下界が一致するので、
+$\zeta$ は全スキームの正則七次元点であり、
+唯一の通過成分がその軌道閉包である。
+Pfaffian は $(a,b,c,d)=(1,0,0,0)$ で $-32/243$ となるので階数四である。
+既存の四次成分は次元八以上であるから $\mathcal Q_7$ と異なり、
+最高次数二以下の全成分とは次数を保つ閉条件によって異なる。
+
+全安定化 Lie 代数は $\langle f-\partial_d\rangle$ である。
+この局所冪零ベクトル場は実際の $\mathbb G_a$ を生成する。
+有限成分も除くため、Hankel chart の Levi 作用を
+$\delta\operatorname{Sym}^3(g)$、$g\in\operatorname{SL}_2$ と書く。
+最高四次項を保つには $\delta^2=1$ である。
+$T$ と $L$ の条件から $gu=\pm u$、$\delta gu=u$ が必要になる。
+二符号の組は忠実な chart 作用で同じであり、残る Levi 部分は
+$u$ を固定する一パラメータユニポテント群だけである。
+各 Levi 元に対する平行移動部分は三次項の四つの規格化条件から一意であり、
+実際に $\exp(t(f-\partial_d))$ が全てを実現する。
+従って全安定化群は $\mathbb G_a$ である。
+また
+\[
+                       \mathcal L_{h+z/5}\zeta=2\zeta
+\]
+なので、中心と $h$ の一パラメータ部分群が全非零スカラー倍を実現する。
+\end{proof}
+
 \subsection{残る分類と再現}
 
-四次・階数四の尽性に残るのは、$K\ne0$ かつ
-$K$ が非零六次純冪でない層である。
+四次・階数四の尽性に残るのは、$A\ne0$ で、
+$(A,T)$ が「非零六次純冪と零」の組でない層である。
 最初の十四式だけで十分とは主張せず、
 残る八十四式と Gaussian 定数三方向を保持する必要がある。
-例えば $A=0$, $T\ne0$ の場合、最上位式は $P=0$ を強制するが、
-$L$ を排除するには下の式が必要である。
+$A=0$ の層でも、上位式が $P=0$ を強制した後に残る $L$ を
+先に零と置くと、上で得た新成分を失う。
 
 \path{scripts/verify_fourfold_quartic_classification.py} は
 全五十六基底・百二十八式から模型を再生成し、
-全三角消去、二元形式の十四式の一致、六次純冪 fiber の全 ideal を検算する。
+全三角消去、二元形式の十四式の一致、六次純冪および六次成分零の
+全 fiber ideal、新七次元成分の全 Jacobi 微分・群作用・Pfaffian を検算する。
 \texttt{--export-singular} に作業用出力先を指定すると、
 全九十八式を Singular の入力として再生成できる。
 大きい中間展開や未完の素分解出力を、検証の保存入力には用いない。

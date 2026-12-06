@@ -4,12 +4,14 @@
 
 ## 確定した到達点
 
-証明の正本は [`papers/sections/fourfold-quartic-classification.tex`](../papers/sections/fourfold-quartic-classification.tex)、節 `sec:fourfold-quartic-classification`。四次開部分の全成分尽性は未完だが、全方向を保持した有限模型と一つの全fiberを得た。
+証明の正本は [`papers/sections/fourfold-quartic-classification.tex`](../papers/sections/fourfold-quartic-classification.tex)、節 `sec:fourfold-quartic-classification`。四次開部分の全成分尽性は未完だが、全方向を保持した有限模型、二つの全層、新しい七次元全成分を得た。
 
 - **全四次開のスキーム同型**：`Theta1` 係数非零部分は `Gm × A4 × X21`。最高係数と実際の平行移動4方向以外を除外していない。`X21` は三次残余8＋Gaussian定数3＋二次残余10の21変数、全98式で定義される。追加の非消失条件・Taylor切断はない。
 - **最初の14式の構造**：三次残余は `X=Sym5⊕Sym1`、二次残余は `K=Sym6⊕Sym2`。二元五次 `P`、一次 `L`、六次 `A`、二次 `T` を用いて、全14式そのものが `(A,P)_2−240 A L−450 T P=0` と `(A,P)_3−160(A,L)_1−60(T,P)_1=0` の係数と同じidealを生成する。transvectantの規格化・座標変換は本文に明記した。
 - **Gaussian と rank4 の区別**：この全模型では `K=0` と Gaussian が同値。既存の非Gaussian rank≤2の次数上界により、四次開のrank4部分は正確に `K≠0`。
 - **六次純冪の全fiber**：`K=Theta7` 固定fiberは正確に `A3 × Spec C[epsilon]/(epsilon²)`。被約全体は `L6` に入る。四次rank4開において、`C10,4` に属することと `T=0` かつ `A` が非零六次純冪であることは同値。
+- **六次成分A=0の全rank4層**：既知 `C4^oo` と新 `Q7` で尽くされる。`T=uv` の全固定fiberは被約一点、`T=u²` では被約三点。後者の一点はC4境界、残る二点は中心反転で共役しQ7を与える。
+- **新しい全7次元四次成分Q7**（`thm:fourfold-quartic-seven-component`）：一般rank4、全接7＝G/H軌道7なので一般に滑らか。一般安定化群はGa、全非零スカラー倍も同じG軌道に入る。次数≤2の七次元成分と異なる。
 
 固定 `K` fiber の双数構造を、全Poissonの一般横断長さと混同しない。C10の全一般横断長さ4は [十次元成分のノート](fourfold_quartic_ten_component.md) にある別の結果。
 
@@ -49,11 +51,25 @@
 
 二次残余Kは平行移動で変わらずSL2同変である。非零六次純冪はSL2でTheta7へ移せるので、この層を全てC10へ同定できる。逆向きは、L6の最高係数1の元で `K=(F−BE−CD)*Theta7` となることと純冪錐の閉性から従う。
 
+## 六次成分零の全fiberと新Q7
+
+`A=0,T≠0` なら最上位式 `T P=0` からPの六係数をscheme上で消せる。`L=ell*u+m*v` と書くと、残る全変数は `c0,c1,c2,ell,m` だけになる。
+
+- `T=uv`：全idealは `(c0,c1+7/8,c2,ell,m)`。代表は `Theta1+R4/2−27*qA/64` で、既知C4の開軌道に属する。
+- `T=u²`：全idealは `(c0,c1,m,c2−7/8+ell²/3,ell*(ell²−27/32))`。三点はすべて被約。`ell=0` はC4境界、`ell=±sqrt(27/32)` は互いにG共役で新しい軌道を与える。
+
+後者の非零点を `T=(32/27)u²,L=u` に移した有理代表のEuler係数は
+
+`{1:1,5:19/27,8:-8/27,11:1,16:-56/27,17:7/9,21:1,24:16/27,25:1/9,36:5/27,41:8/27,42:-5/27}`。
+
+全Jacobi微分の階数49、G/H軌道7、Lie安定化は `f−partial_d`。Pfaffianは `(1,0,0,0)` で `−32/243`。したがってG軌道閉包Q7は正則七次元点を持つ全成分である。全安定化群はGa：最高四次係数を保つ中心倍率δはδ²=1、Tを保つSL2対角rはr²=1、非零Lの固定からδr=1となり、残る二符号は忠実Levi作用で同じ。並進は三次項から一意に決まり、実際の `exp(t(f−partial_d))` が全てを実現する。`L_{h+z/5}q=2q` が全スカラー倍を同じG軌道に入れる。
+
+新Q7の四次rank4開では `P=0,T=(32/27)L²≠0`。既知C4では三次残余が零である。この全層を解く前にLを零と仮定すると、新成分を失う。
+
 ## 次の着手先
 
-1. `K≠0` のうち、`Sym6` 成分が純冪でないか、`Sym2` 成分が非零である層を解く。最初の14式は `X×K→Sym7⊕Sym5` という双線形写像なので、Kを固定した三次核から小切片を選べる。
-2. `A=0,T≠0` では上位式から `P=0`。残る一次二元形式LとGaussian定数3方向を下位式で解く。上位式だけでLを零とみなさない。
-3. `X=0` の全even切片はGaussian定数3＋K10の13変数。全式を小行列式や二元形式の共変量へ書き直し、既知四次四成分の閉包と照合する。一般点で三次核が零でも、特殊Kで生じる別成分を排除しない。
+1. 未決層は `A≠0` で `(A,T)` が「非零六次純冪と零」の組でない場合。最初の14式は `X×K→Sym7⊕Sym5` という双線形写像なので、Kを固定した三次核から小切片を選べる。Gaussian定数3と残る84式も保持する。
+2. `X=0` の全even切片はGaussian定数3＋K10の13変数。全式を小行列式や二元形式の共変量へ書き直し、既知四次成分の閉包と照合する。一般点で三次核が零でも、特殊Kで生じる別成分を排除しない。
 
 全even切片の素分解は完了していない。大きい中間出力は保存・主張根拠に用いず、全21模型から再生成する。
 
@@ -64,4 +80,4 @@ python3 scripts/verify_fourfold_quartic_classification.py
 python3 scripts/verify_fourfold_quartic_classification.py --export-singular /tmp/quartic_full.sing
 ```
 
-依存は既存のSymPy・python-flint。通常検証にSingularは不要。検証器は全Euler係数から各消去を再構成し、14式の有理線形包の一致、表現の三Lie作用、六次純冪fiberのideal自体の一致まで確認する。巨大な展開式やCASの素分解結果を保存入力にしていない。公表上の新規性調査、形式証明器による検証、全四次rank4成分の尽性は未完。
+依存は既存のSymPy・python-flint。通常検証にSingularは不要。検証器は全Euler係数から各消去を再構成し、14式の有理線形包の一致、表現の三Lie作用、六次純冪・六次成分零の全fiber ideal、新Q7の全接・軌道・Pfaffianを確認する。巨大な展開式やCASの素分解結果を保存入力にしていない。公表上の新規性調査、形式証明器による検証、全四次rank4成分の尽性は未完。

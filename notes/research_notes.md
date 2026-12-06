@@ -1,12 +1,12 @@
-# Gr(2,5) の Poisson 構造：現行研究ノート
+# 次数5 del Pezzo 多様体の Poisson 構造：現行研究ノート
 
-2026-12-07 / v0.19
+2026-12-07 / v0.20
 
 本文に証明のある内容は `papers/poisson-gr25.tex` のラベルを参照する。本書は未解決の核心、今後有効な構成、誤った尽性を避けるための障害をまとめる。
 
 ## 現在の入口
 
-現在の入口は [四・五・六様体の内在的分類](intrinsic_classification.md)。四様体の全成分下界は17（16,11,10,9,8×11,7×2）。[rank≤2被約全分類](fourfold_rank_two_classification.md) により正確六成分（16,11,7×4）を得て、一般rank2全成分はGaussian16・C11・7成分二つの正確四つとなる。rank4には [一般重複度4の10成分](fourfold_quartic_ten_component.md) と [二次最高項の追加8成分三つ](fourfold_quadratic_classification.md) がある。前者は六次元線形Poisson空間の飽和で、一般同型はs一致とλ~−λ、安定化自明。次は [全22変数Pfaffian開](fourfold_rank_four_local.md) と最高項別の全低次補正から、既知rank4の13成分以外を調べる。rank2尽性の入力は [次数上界](fourfold_rank_two_degree.md)、[純二次四型](fourfold_quadratic_rank_two.md)、[G7](fourfold_g7_corrections.md)、[L3/T3](fourfold_lt_corrections.md)、[最高項零](fourfold_affine_rank_two.md)、[定数因子](fourfold_rank_two_geometry.md)。全境界の厚み・特殊軌道は別に残る。
+現在の入口は [四・五・六様体の内在的分類](intrinsic_classification.md)。四様体の全成分下界は24（16,11,10,9,8×11,7×9）で、一般rank2全成分は [被約全分類](fourfold_rank_two_classification.md) による正確四つ、一般rank4は20成分を認証している。[冪零最高項](fourfold_nilpotent_corrections.md) から滑らかな7成分四つ、[一次層](fourfold_affine_components.md) から一般重複度3の7成分二つを得た。後二者の全完成環は七変数正則因子と二変数平方零環の積であり、一般安定化群はGa×μ2。全非零二次最高項の補正fiberは決定したが、[零共変量](fourfold_zero_covariant_corrections.md) のΘ7に残る三rank4枝の全成分帰属は未決である。[全四次21変数模型](fourfold_quartic_classification.md) からさらに滑らかな7次元成分Q7を得て、Sym6残余零のrank4全層も既知C4とQ7で尽くした。次は最上位14式をtransvectantで層別し、Sym6残余非零の残る型・三次最高項・全一次modular四模型を調べる。[全22変数Pfaffian開](fourfold_rank_four_local.md) と一般重複度4の [10成分](fourfold_quartic_ten_component.md) も併用する。rank2の全境界の厚み・特殊軌道は別に残る。
 
 五様体は全126変数・450二次式、定数A10の全成分捕捉、認証済みGaussian21と16次元二成分を用いる。[定数軌道と接層](fivefold_constant_strata.md) では半単純水平成分の全G同型条件、一般A3/S2、全接38/39の跳躍直線を決定した。明示定数点の全28法模型はBianchi恒等式で高々127式・正重み≤5へ縮約する。全展開・全局所枝、特殊定数層は未決。[Ga4固定全scheme](fivefold_radical_fixed.md) の正規被約台dim12とVeronese上の平方零canonical nilradical、[全局所模型](fivefold_full_local.md) の全接35標本の局所上界24も保持する。
 

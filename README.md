@@ -1,6 +1,6 @@
 # poisson-gr25
 
-2026-12-07 / v0.19
+2026-12-07 / v0.20
 
 ## 最優先目標
 
@@ -12,7 +12,7 @@ Euler同型による全bivector空間に、制限後のJacobi条件を直接課�
 
 | 対象 | 全変数 | 今回までに認証した成分と全捕捉 | 再開先 |
 | --- | ---: | --- | --- |
-| 四様体 Y4 | 56 | **全成分下界17（16,11,10,9,8×11,7×2）**。一般rank2全成分は正確四つ（16,11,7,7）。rank4では一般重複度4の10次元成分と、一般点が滑らかな8次元成分三つを追加。全rank4開を22変数へ縮約 | [内在的分類](notes/intrinsic_classification.md)・[階数二の全分類](notes/fourfold_rank_two_classification.md)・[全rank4模型](notes/fourfold_rank_four_local.md) |
+| 四様体 Y4 | 56 | **全成分下界24（16,11,10,9,8×11,7×9）**。一般rank2全成分は正確四つ（16,11,7,7）。rank4の7次元成分七つを認証し、五つは一般に滑らか、二つは一般重複度3。全二次最高項の補正fiberと全四次21変数模型を決定 | [内在的分類](notes/intrinsic_classification.md)・[冪零最高項](notes/fourfold_nilpotent_corrections.md)・[一次成分](notes/fourfold_affine_components.md) |
 | 五様体 Y5 | 126 | 認証済み21/16/16成分。全定数A10捕捉、半単純水平定数の全同型、一般A3/S2と全接38/39。全28局所模型を高々127式へ縮約 | [定数軌道と局所縮約](notes/fivefold_constant_strata.md)・[全局所模型](notes/fivefold_full_local.md)・[全固定scheme](notes/fivefold_radical_fixed.md) |
 | 六様体 Gr(2,5) | 252 | 認証済み33成分。純被約尽性と混合全捕捉。q30の全五次初期idealを決定、局所次元26/27は未決 | [六様体の全捕捉](notes/mixed_fixed_atlas.md)・[全五次局所計算](notes/sixfold_q30_completion.md) |
 
@@ -22,9 +22,13 @@ Euler同型による全bivector空間に、制限後のJacobi条件を直接課�
 
 一般rank4では [10次元成分](notes/fourfold_quartic_ten_component.md) を六次元線形Poisson空間のG飽和として構成した。一般正規形は λq_s、q_s=Θ1+Θ0+Θ11+sΘ7 で、s≠1。一般同型はsの一致とλ~−λで決まり、G安定化群は自明。Pf(q_s)=(1−s)(ac−b²)^3 で、s=1はGaussian境界となる。一般全接12、一般横断Hilbert関数(1,2,1)・長さ4を全56方向から認証した。さらに [純二次分類と低次補正](notes/fourfold_quadratic_classification.md) から、一般に被約・滑らかな8次元全成分を三つ得た。これらの一般G軌道は7次元である。
 
-全21方向の純二次Poissonスキームの被約台は、次元7・4が四つ・3の正確六成分に分類した。最高二次項のSL2共変量が半単純非零の場合は、全一次16・定数6方向の補正も尽くした。固定最高項のfiberは通常A4、四つの共鳴値でA5、Gaussian一点でA8である。冪零・零の共変量に対する全低次補正、および最高二次項が零の一般rank4層は未決であり、この純二次分類と区別する。
+全21方向の純二次Poissonスキームの被約台は、次元7・4が四つ・3の正確六成分に分類した。半単純非零に加えて [冪零](notes/fourfold_nilpotent_corrections.md)・[零共変量](notes/fourfold_zero_covariant_corrections.md) の最高項についても、全一次16・定数6方向の補正fiberを決定した。冪零型では通常A4、共鳴点のA5、Gaussian A8に加え、二つのA5がA4で交わるfiberが現れる。この解析から新しい滑らかな7次元・rank4全成分を四つ得て、一般最高共変量が非零冪零である全成分はこの四つで尽くした。零共変量のGaussian型には非被約fiberもあり、Θ7のfiberの三rank4枝について全成分への帰属は未決である。固定最高項fiberの分類と、全成分の尽性を区別する。
 
-**次はrank4の全尽性**を調べる。既知のrank4全成分は13個（10、9、8が11個）だが、総数とは主張しない。全31模型の原点Pfaffian c≠0の開は、c以外を分母にせず、定数4・一次12・二次6の全22変数模型へスキームとして縮約した。全式は九つの有理消去を元の105式へ代入する算術式として保持し、巨大展開・最小素分解は未実施。最高次数の層別と、特殊定数層も保持する相対正重み模型を併用する。
+[次数一以下の層](notes/fourfold_affine_components.md) では、さらに二つの7次元・rank4全成分を得た。各代表での全完成局所環は `C[[t1,…,t7,x,y]]/(x²,xy,y²)`、全接次元9、一般重複度3である。各成分に一つの稠密G軌道があり、一般安定化群は `Ga×μ2`。Pfaffianの一次支持の二項三次形式が二重根型・三重根型であることで二成分を区別する。全一次層はmodularベクトル場の四型により18/13/12/12変数、14/9/8/9式の全有限模型へ還元したが、全最小素分解は未決である。
+
+[四次最高項の全開部分](notes/fourfold_quartic_classification.md) は、最高係数と平行移動を分離して、21変数・98式の全スキームへ縮約した。最上位14式は二元形式の二つのtransvectant恒等式となる。rank4部分で10次元成分に属する条件は、二次残余のSym2成分が零で、Sym6成分が非零純冪であることと同値である。固定純冪fiberの長さ2と、この全成分の一般重複度4は異なる量である。Sym6残余零のrank4全層は既知C4と、新しい7次元・rank4の全成分Q7で尽くした。全56接7とG軌道7が一致し、一般に滑らかで稠密G軌道を持つ。最高次数四というG不変条件で、上の次数二・一次の六つの7成分と区別する。
+
+**次はrank4の全尽性**を調べる。既知のrank4全成分は20個（10、9、8×11、7×7）だが、総数とは主張しない。四次21変数模型でSym6残余が非零の残る型を調べ、三次最高項、零共変量Θ7の残る三rank4枝、全一次modular四模型の帰属を閉じる。全31模型の原点Pfaffian c≠0の開を与える [全22変数模型](notes/fourfold_rank_four_local.md) も併用する。こちらはcの冪だけを分母とする九消去を元の105式へ代入した算術式であり、巨大展開・最小素分解は未実施。特殊定数層に載る成分を一般の定数標本だけで除外しない。
 
 五様体の一般的な定数構造は三パラメータQ(α,β,γ)で表せ、同型条件はαとβの交換だけである。全接空間はα=β=1で39、それ以外で38。Q000の全28法模型ではBianchi恒等式により362係数式を高々127式へ縮約した。生成本数の上限であり、全展開・最小素分解や特殊定数層の解決ではない。
 
@@ -219,7 +223,14 @@ python3 scripts/verify_intrinsic_fourfold.py --singular Singular
 python3 scripts/verify_fourfold_rank_two_local.py
 python3 scripts/verify_fourfold_open_orbits.py
 python3 scripts/verify_fourfold_quartic_components.py
+python3 scripts/verify_fourfold_quartic_ten_component.py
+python3 scripts/verify_fourfold_quartic_classification.py
+python3 scripts/verify_fourfold_quadratic_classification.py --singular Singular
+python3 scripts/verify_fourfold_nilpotent_corrections.py
+python3 scripts/verify_fourfold_zero_covariant_corrections.py --singular Singular
+python3 scripts/verify_fourfold_affine_components.py
 python3 scripts/verify_fourfold_residual.py
+python3 scripts/verify_fourfold_rank_four_local.py
 python3 scripts/verify_fourfold_rank_two_degree.py
 python3 scripts/verify_fourfold_quadratic_rank_two.py --singular Singular
 python3 scripts/verify_fourfold_rank_two_geometry.py
