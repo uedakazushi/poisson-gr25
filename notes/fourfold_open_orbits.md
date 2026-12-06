@@ -1,10 +1,10 @@
 # 四様体の追加二成分と一般同型分類
 
-2026-12-06 / v0.15
+2026-12-06 / v0.16
 
 ## 結論と証明の所在
 
-四様体の全Poissonスキームに、相異なる8次元成分を二つ追加した。両者は一般rank4、G=Aut(Y)軌道次元7、G×Gmの開軌道を持つ。既知のT固定部分からの四成分では全点G軌道≤6なので別であり、新二成分はchart多項式次数2/4で区別する。Gaussian16成分も含め、認証済み全成分の次元は **16,8,8,8,8,8,8**。尽性は未証明。
+四様体の全Poissonスキームに、相異なる8次元成分を二つ追加した。両者は一般rank4、G=Aut(Y)軌道次元7、G×Gmの開軌道を持つ。既知のT固定部分からの四成分では全点G軌道≤6なので別であり、新二成分はchart多項式次数2/4で区別する。この節で扱う全成分はGaussian16と8次元六つ。さらに [四次三成分](fourfold_quartic_components.md) と [11次元rank2成分](fourfold_residual.md) があり、研究全体の下界は11である。尽性は未証明。
 
 主原稿 `sec:fourfold-open-orbits`、成分性は `thm:fourfold-two-open-orbit-components`、一般同型条件は `prop:fourfold-open-orbit-isomorphism`。証明全文は原稿に置く。
 

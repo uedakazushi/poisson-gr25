@@ -1,0 +1,137 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.16
+\section{四様体の四次三成分と有限巡回群固定部分}
+\label{sec:fourfold-quartic-components}
+
+第\ref{sec:intrinsic-fourfold}節のEuler基底を使い、
+$G=\operatorname{Aut}(Y)$、$H=G\times\mathbb G_m$とする。
+四次同次部分は$\C\Theta_1$であり、$\Theta_1$は$\operatorname{SL}_2$不変である。
+次の三つの双ベクトルを考える。
+\begin{align*}
+ \beta_A&=\Theta_1-\tfrac12\Theta_{14}+\Theta_{15}-\Theta_{31}+\Theta_{38},\\
+ \beta_B&=\Theta_1-\tfrac12\Theta_{14}+\Theta_{15}-3\Theta_{23}
+                    +2\Theta_{31}+\Theta_{38},\\
+ \beta_C&=\Theta_1+\Theta_7+\Theta_{14}+\Theta_{15}-\Theta_{31}
+                    +\Theta_{38}+9\Theta_{49}+9\Theta_{54}.
+\end{align*}
+
+\begin{theorem}\label{thm:fourfold-three-quartic-components}
+$D_i=\overline{H\cdot\beta_i}$、$i=A,B,C$は、
+$\Pois(Y)$の相異なる既約成分であり、次元はそれぞれ$8,8,9$である。
+一般Poisson階数は全て4で、指定点では全Poissonスキームが滑らかである。
+これらは第\ref{sec:intrinsic-fourfold}節と第\ref{sec:fourfold-open-orbits}節の
+七成分のいずれとも異なる。
+\end{theorem}
+
+\begin{proof}
+全56 Euler基底からJacobiを直接計算すると、
+$[\beta_i,\beta_i]=0$であり、次の表を得る。
+PfaffianはHankel chartの点$(a,b,c,d)=(1,2,3,4)$での値である。
+\[
+\begin{array}{c|rrrr}
+ &\dim T_{\beta_i}\Pois(Y)&\dim G\beta_i&\dim H\beta_i&\operatorname{Pf}(\beta_i)\\\hline
+ A&8&7&8&-60\\
+ B&8&7&8&126\\
+ C&9&8&9&-47
+\end{array}
+\]
+全接空間の次元と実際の軌道次元が一致するので、各点は全スキームの正則点であり、
+軌道閉包は既約成分となる。非零Pfaffianは一般階数4を与える。
+
+$\beta_A,\beta_B$のLie安定化代数は正確に$\C h_Y$である。
+従って両軌道の間の同型は、$h_Y$が生成する一次元トーラス$S$を正規化する。
+加法群$\mathbb G_a^4$の$S$重みは$3,1,-1,-3$で零重みがないため、
+正規化群に平行移動は含まれず、Levi因子の$T\rtimes W(A_1)$へ帰着する。
+この群は二次部分の$\Theta_{23}$係数の消失を保つので$D_A\ne D_B$である。
+既知の四次成分$C_4^\infty$の一般安定化単位成分も$S$である。
+同じ正規化群は定数部分の消失を保つが、$\beta_A,\beta_B$の定数部分は零、
+$C_4^\infty$の表示された一般元の定数部分は非零である。従ってこれとも異なる。
+$D_C$は次元9によりこれらと異なる。
+
+全$G$作用は開chart上でアフィン線形なので、係数の次数が2以下という条件は閉かつ$H$不変である。
+従って三つの四次成分は既知の五つの二次成分と異なる。
+Gaussian成分との相違は一般Poisson階数による。
+\end{proof}
+
+\subsection{十方向の固定部分における全idealの分解}
+
+$S$の位数6の部分群を$\mu_6$とする。
+全56方向の$h_Y$重みから、固定空間のEuler添字は正確に
+\[
+ 1,7,14,15,23,31,38,44,49,54
+\]
+となる。$z_1\ne0$でスカラーを用いて$z_1=1$に正規化する。
+$\alpha=(c+d)(c-2d)$と置き、
+\begin{align*}
+ \Pi(a,b,c,d,e)={}&\Theta_1+a\Theta_7+b\Theta_{14}+d\Theta_{15}
+ -(c+d)\Theta_{23}+c\Theta_{31}+d\Theta_{38}+e\Theta_{49}\\
+ &+\alpha\Theta_{44}+(3\alpha+ae)\Theta_{54}
+\end{align*}
+と書く。
+
+\begin{proposition}\label{prop:fourfold-mu6-fixed-chart}
+正規化した全$\mu_6$固定Poissonスキームは、上の写像によって
+$\operatorname{Spec}\C[a,b,c,d,e]/I$と同型であり、
+\begin{align*}
+ I={}&(a,e,c+d,2b+d)\ \cap\ (a,e,c,d)\\
+ &\cap\ (a,e,4c+d,4b-7d)\ \cap\ (a,e,c-2d,2b+d)\\
+ &\cap\ (ae-9d^2,c+d,b-d).
+\end{align*}
+特に全idealは被約であり、四本の直線と一つの二次曲面錐の和である。
+第一・第三・第四・第五の素idealに対応する一般点は、それぞれ
+$D_A,C_4^\infty,D_B,D_C$の開$H$軌道に属する。
+第二の直線はGaussian成分の部分族である。
+\end{proposition}
+
+\begin{proof}
+固定十基底の全相互Schouten括弧からJacobi idealを構成し、$z_1=1$を代入する。
+四座標$z_{15},z_{23},z_{44},z_{54}$のグラフ方程式と、表示した五素idealの交わりが
+この全idealと一致することを、有理数上のGr\"obner除算の両包含で確認する。
+第一から第四は独立な四一次式であり、第五の商は
+$\C[a,d,e]/(ae-9d^2)$だから複素数上でも素である。
+従ってこの等式は根基の一致にとどまらず、全スキームの一致を与える。
+各枝への表示式の代入と$T$・スカラー作用が最後の対応を与える。
+この固定部分の五枝を、全四次開部分の全成分の尽性とは同一視しない。
+\end{proof}
+
+\subsection{一般同型類と有限安定化群}
+
+\begin{proposition}\label{prop:fourfold-quartic-generic-isomorphism}
+各$D_i$の一般元は$G$作用を除いて$\lambda\beta_i$、$\lambda\in\C^\times$と表せる。
+その二つが同型である必要十分条件は$\mu=\pm\lambda$である。
+一般安定化群は$D_A,D_B$では一次元トーラス、$D_C$では$\mu_6$である。
+従って各一般同型類の空間は$\C^\times/(\lambda\sim-\lambda)$である。
+\end{proposition}
+
+\begin{proof}
+$H$の開軌道があるため、一般元は表示した形となる。
+$A,B$については前定理の正規化群へ帰着する。
+chartの一様拡大$r$は、次数$4,2,0$の双ベクトルにそれぞれ$r^2,1,r^{-2}$で作用する。
+Weyl反射は$\Theta_1$を保ち、$\beta_A,\beta_B$の二次部分を負にする。
+二次部分の比較から$\mu/\lambda=\pm1$が必要であり、$r=\sqrt{-1}$と反射が負号を実現する。
+同じ比較から、構造そのものを固定する群は$S$である。
+
+$C$について、最高次部分$\Theta_1$の平行移動微分は独立な四方向を張る。
+従って、三次部分が共に零である$\lambda\beta_C,\mu\beta_C$の間のアフィン同型に平行移動はない。
+Levi作用を$\operatorname{SL}_2$と一様拡大$r$に分けると、最高次の比較は
+$\lambda r^2=\mu$となる。
+定数部分$9\Theta_{54}$の$\operatorname{SL}_2$自明成分への射影は非零である。
+実際、定数六空間の$\mathfrak{sl}_2$像は次元5で、$\Theta_{54}$はその像に入らない。
+この射影を比較すると$\lambda r^{-2}=\mu$を得るので、$\mu=\pm\lambda$である。
+
+負号を実現するため、二次部分を$R_C$と書く。
+Weyl反射の後に$h(s)$、$s^6=-1/9$を作用させると$R_C$は$-R_C$となり、
+$\Theta_1,\Theta_{54}$は保たれる。さらに$r=\sqrt{-1}$を用いれば$\beta_C$全体を負にできる。
+
+安定化群では$r^2=1$であり、定数外積$\Theta_{54}$を保つ$\operatorname{SL}_2$の元は、
+二平面$\langle\partial_a,\partial_d\rangle$を保つ。
+これは$\operatorname{Sym}^3\C^2$の二つの純三乗の張る平面なので、
+その安定化群は$S$の正規化群$N_{\operatorname{SL}_2}(S)=S\cup Sw$である。
+二次部分の非零零重み成分がWeyl反射を除き、残る条件は$s^6=1$となる。
+一様拡大$-1$は$h(-1)$に一致するので追加の元を生まず、安定化群は正確に$\mu_6$である。
+\end{proof}
+
+全固定idealの両包含、三点の全Jacobi、全接空間・軌道階数、反射と重みを
+\path{scripts/verify_fourfold_quartic_components.py}で再生成する。
+\path{certificates/fourfold_quartic_components.json}には入力、五素idealと独立列を保持する。
+原稿の幾何的証明と有理数計算を併用し、形式証明器による検証とは区別する。

@@ -1,0 +1,217 @@
+% !TeX root = ../poisson-gr25.tex
+\section{四様体の新しい階数二成分と残余問題}
+\label{sec:fourfold-residual}
+
+本節では、Gaussian 成分とは異なる十一\,次元の階数二成分を構成し、
+その一般重複度を五と決定する。
+さらに全三十一変数模型を Gaussian 成分からの偏差座標で書き直し、
+階数四の開部分と全階数二問題を分離する。
+これらの有限模型の最小素分解、したがって全成分の尽性は未決定である。
+
+\subsection{共通の並進方向を持つ十一次元成分}
+
+\ref{sec:intrinsic-fourfold}節の Hankel chart の座標を $(a,b,c,d)$ とする。
+Euler 基底の最後の十個が張る空間を
+\[
+ L=\langle\Theta_{46},\ldots,\Theta_{55}\rangle
+   =\bigwedge\nolimits^3\langle bd-c^2,b,-d,c,1\rangle
+   \subset H^0(Y_4,\wedge^2T_{Y_4})
+\]
+と書く。右辺では Euler 同型を省略した。
+
+\begin{theorem}\label{thm:fourfold-rank-two-eleven}
+$G=\operatorname{Aut}(Y_4)$ に対し
+\[
+ \mathcal C_{11}=\overline{G\cdot L}
+\]
+は全内在的 Poisson スキームの十一\,次元既約成分である。
+その一般階数は二であり、Gaussian 成分とは異なる。
+被約多様体 $\mathcal C_{11}$ は有理的で、一般 $G$ 軌道の次元は七、
+一般安定化群の単位成分は $\mathbb G_a$ である。
+\end{theorem}
+
+\begin{proof}
+全五十六方向に対し
+\[
+ \partial_a\wedge\beta=0,\qquad [\partial_a,\beta]=0
+\]
+を課した線形空間は正確に $L$ である。
+従って $\beta\in L$ は chart 上で
+$\partial_a\wedge V(b,c,d)$ と書け、全点が階数二以下の Poisson 構造である。
+このことは全五十五組の括弧の消滅でも有理数上で検証する。
+
+$\operatorname{Lie}(\mathbb G_a^4)\simeq\operatorname{Sym}^3\C^2$
+において $\C\partial_a$ は最高ウェイト直線である。
+その安定化群 $P\subset G$ は次元七で、$G/P\simeq\mathbb P^1$ である。
+$P$ は $L$ を保つため、$G\times^P L$ は $\mathbb P^1$ 上の階数十の
+ベクトル束となる。その像は $\mathbb P^1$ 上の incidence の射影なので閉である。
+特に $\dim\mathcal C_{11}\le11$ である。
+
+$q=\sum_{i=46}^{55}\Theta_i$ を取る。
+全 Jacobi 微分 $[q,-]$ の階数は四十二、$G$ 軌道の次元は七であり、
+$L+T_q(Gq)$ の次元は十一である。
+従って $\dim\mathcal C_{11}=11$ である。
+同じ点で $\beta$ の全 chart 係数に共通する定数ベクトル因子は
+正確に $\C\partial_a$ である。
+この一意性は開条件なので、上の incidence は一般点で一対一となり、
+有理性が従う。
+また全 $L$ は $\partial_a$ の並進で固定され、標本の安定化 Lie 環は
+正確に $\C\partial_a$ であるから、一般安定化群の単位成分もこの $\mathbb G_a$ である。
+
+成分性には全局所次元の上界が必要である。
+$L+T_q(Gq)$ の十一方向を除いた横断アフィン空間を取り、
+全 Jacobi 像の四十二方向を形式的に消去する。
+残る三法座標を $u,v,w$ とすると、全二次障害の空間は正確に
+\begin{equation}\label{eq:fourfold-eleven-quadrics}
+ u^2-w^2,\quad uv+2w^2,\quad uw-w^2,\quad
+ v^2-4w^2,\quad vw-2w^2
+\end{equation}
+である。これらの一次倍は全十個の三次単項式を張る。
+従って横断局所環は零次元であり、全局所次元は十一以下である。
+実族の下界十一と合わせて $\mathcal C_{11}$ の全成分性が従う。
+
+最後に、$q$ の Euler 三ベクトル座標では Grassmann--Pl\"ucker 関係の一つが
+\[
+ z_{46}z_{51}-z_{47}z_{50}+z_{48}z_{49}=1
+\]
+となる。従って $q$ は Gaussian 錐の外にある。
+全計算は全五十六方向のものであり、$L$ への制限接空間で代用していない。
+\end{proof}
+
+上の点の四十五\,次元アフィン横断切片は、全像を消去した後で正確に
+\[
+ \C[u,v,w]/(\text{\eqref{eq:fourfold-eleven-quadrics}の五式})
+\]
+という長さ五の Artin 局所環を持つ。
+実際、二次関係の次元は五であり、三次初期式は全単項式を含むから、
+全環の Hilbert 関数は $(1,3,1)$ である。
+全消去後の環の極大イデアルを$\mathfrak m$とすると、
+三次初期式の全生成は$\mathfrak m^3=\mathfrak m^4$を与え、
+Nakayamaの補題により$\mathfrak m^3=0$となる。
+従って三次以上の補正は零であり、これは二次近似だけの主張ではない。
+この特定の切片の長さと一般重複度の一致は、次の別の計算で示す。
+
+\subsection{一般点の全三法環と重複度五}
+
+四パラメータ族
+\[
+ q(\mathbf a)=a_0\Theta_{46}+a_1\Theta_{47}
+       +a_2\Theta_{48}+a_3\Theta_{49}+\sum_{i=50}^{55}\Theta_i
+\]
+の $G$ 飽和は $\mathcal C_{11}$ へ優越する。
+実際、$\mathbf a=(1,1,1,1)$ で、この四方向と七軌道方向の微分は独立である。
+
+\begin{theorem}\label{thm:fourfold-rank-two-generic-thickness}
+$\mathcal C_{11}$ に沿う全 Poisson スキームの一般接次元は十四、
+一般重複度は五である。一般横断 Artin 環の Hilbert 関数は $(1,3,1)$ で、
+冪零極大イデアルの三乗は零、二乗は一次元である。
+特に $\mathcal C_{11}$ は一般非被約な全成分である。
+\end{theorem}
+
+\begin{proof}
+上の優越族上で $[q(\mathbf a),-]$ の kernel を多項式的に構成する。
+$L$ の十方向に加え、係数次数一の四本の kernel があり、
+$\mathbf a=(1,1,1,1)$ で $L$ を法として独立である。
+従って一般接次元は十四以上で、標本の階数四十二から正確に十四である。
+三本の法ベクトルを $N_0(\mathbf a),N_1(\mathbf a),N_2(\mathbf a)$ とし、
+残る一本を軌道方向と合わせる。
+全係数は証明書に保存し、全 $128$ Jacobi 二次式の微分に代入して
+恒等的消滅を検証する。
+
+$K=\C(a_0,a_1,a_2,a_3)$ 上で、十一の族・軌道方向を除いた後の
+全法接空間は、この三方向で尽くされる。
+その六つの二次障害列を
+$O_{00},O_{01},O_{02},O_{11},O_{12},O_{22}$ とする。
+係数次数二以下の像方向補正を明示的に構成して
+\begin{equation}\label{eq:fourfold-eleven-obstruction-relation}
+ a_3O_{00}-2a_0O_{01}+O_{02}
+       +4a_1O_{11}+2a_2O_{12}+O_{22}
+       \in\operatorname{im}[q(\mathbf a),-]
+\end{equation}
+を多項式恒等式として確認する。
+標本では障害の階数が五であり、表示の関係の最後の係数は一なので、
+一般障害階数は正確に五である。
+従って二次関係は次の五式と同じ空間を張る。
+\begin{equation}\label{eq:fourfold-eleven-generic-quadrics}
+ u^2-a_3w^2,\quad uv+2a_0w^2,\quad uw-w^2,\quad
+ v^2-4a_1w^2,\quad vw-2a_2w^2.
+\end{equation}
+標本で三次単項式の生成階数が十であるため、一般係数体上でも同じである。
+よって、全四十二像方向を形式消去した全三法局所環は正確に
+\[
+ K[u,v,w]/(\text{\eqref{eq:fourfold-eleven-generic-quadrics}の五式})
+\]
+となる。理由は、二次までの関係が全て上の五式で、三次以上の次数部分が
+既に零であるため、追加の高次式が長さを変えられないからである。
+従って長さは $1+3+1=5$ である。
+優越族への係数体拡大は一般重複度を変えない。
+なお、二次積の行列は
+\[
+ \begin{pmatrix}
+ a_3&-2a_0&1\\-2a_0&4a_1&2a_2\\1&2a_2&1
+ \end{pmatrix}
+\]
+であり、標本の行列式は $-16$ である。
+従って一般横断環は Gorenstein でもある。
+\end{proof}
+
+この定理は一般点の主張である。$\mathcal C_{11}$ の全境界で同じ厚みを持つことや、
+指定点を通る他の全成分がないことは主張しない。
+
+\subsection{Gaussian 偏差と階数別の全有限模型}
+
+全三十一変数模型の自由座標を $x_0,\ldots,x_{30}$ とする。
+既に得た Gaussian 素グラフを $x_j=G_j(\mathbf g)$ と書き、
+十四の自由 Gaussian 座標を $\mathbf g$、残る十七方向を
+$y_j=x_j-G_j(\mathbf g)$ とする。
+これは多項式座標変換であり、Gaussian 素イデアルは $(\mathbf y)$ となる。
+
+\begin{proposition}\label{prop:fourfold-residual-models}
+この座標変換後の全 Jacobi イデアルは、独立な $105$ 式、
+合計 $123693$ 単項式、通常次数八以下で再生成できる。
+各単項式は少なくとも一つの $y_j$ を含み、$\mathbf y$ の次数は四以下である。
+
+さらに、階数二以下の条件を全て加えたスキームは、同じ
+$z_{55}=1,z_{53}=0$ の正規化で、全二十三変数・$164$ 式の多項式模型を持つ。
+その通常次数は九以下、項数は $82007$ であり、Gaussian は十四自由変数と
+九つの偏差変数の零切片である。
+この二十三変数模型は全階数二以下の問題を保持し、Taylor 近似ではない。
+\end{proposition}
+
+\begin{proof}
+全五十六変数で $\beta\wedge\beta$ の全係数を取ると、独立な八十五二次式を得る。
+Jacobi の $128$ 式と合わせた線形包の次元は $213$ である。
+$q_B=\Theta_{55}$ における合わせた線形像は三十一\,次元であるため、
+二つの軌道座標を除き、全三十一像を正の重み順に多項式消去すると
+二十三自由変数となる。Gaussian グラフを引いた後もこの消去は正確である。
+生成式の係数ハッシュと各重みを証明書に保存する。
+
+階数二以下の非零成分が $z_{55}=0$ に全て含まれることはない。
+そのような $G$ 安定部分は、既に計算した例外部分
+$\{f q_A\}$ に含まれ、Poisson 条件からその被約台は $\C q_A$ となるが、
+非零 $q_A$ の階数は四だからである。
+従って各階数二成分は正規化の開部分に交わり、正の作用で $q_B$ を含む。
+複素数体上の二十三変数模型の最小素は、階数二以下のスキームの全成分と対応する。
+これらが全 Poisson スキームの成分でもあるかは、別途判定する必要がある。
+\end{proof}
+
+三十一変数模型の偏差変数 $y_{19}$ は
+\[
+ y_{19}=z_{42}-z_{44}z_{54}
+       =\operatorname{Pf}(\beta(0))\qquad(z_{55}=1,\ z_{53}=0)
+\]
+である。全ての一般階数四の成分は $y_{19}\ne0$ に交わる。
+実際、原点に移す点を、値が階数四で、かつ
+$\wedge^2\operatorname{Sym}^3\C^2=\operatorname{Sym}^4\C^2\oplus\C q_A$
+の第一成分が非零となるように選べる。
+第一成分が恒等的に零なら構造は $f q_A$ で、Poisson 条件から定数倍となり、
+それだけでは全成分をなさない。
+その後 $SL_2$ 作用で $z_{55}\ne0$ とし、既存の正規化を行う。
+この操作は原点での非退化性を保つ。
+従って全階数四成分の尽性は $J:y_{19}^{\infty}$、
+残る階数二問題は上の二十三変数模型から調べられる。
+両者の最小素分解は未決定である。
+
+再現コードは \path{scripts/verify_fourfold_residual.py}、
+証明書は \path{certificates/fourfold_residual.json} である。
+全巨大多項式は保存入力とせず、正確な生成コードと係数ハッシュを保持する。

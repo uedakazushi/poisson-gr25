@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.15
+% 2026-12-06 / v0.16
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四・五・六次元の成分と分類への還元}
 \author{}
-\date{2026年12月6日\quad v0.15}
+\date{2026年12月6日\quad v0.16}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -58,24 +58,31 @@ Euler同型により全双ベクトル空間をそれぞれ252、126、56次元�
 射影Borel固定点がそれぞれ正確に二点であることを示し、
 五様体の全既約成分の尽性を、その二点を通る全局所成分の解析へ帰着する。
 四様体ではさらに全成分が階数2の一固定点を含むことを示し、
-全成分と一対一に対応する31変数・105式・次数9以下の有限模型を構成する。
+全成分と一対一に対応する31変数・105式の有限模型を構成し、
+Gaussian偏差座標で通常次数を8以下に下げる。
 四様体ではGaussian錐$\operatorname{Cone}\Gr(3,8)$の全16次元成分に加え、
-相異なる六つの8次元・一般階数4の全成分を構成する。
+相異なる八つの8次元成分と一つの9次元成分を一般階数4で構成し、
+さらに一般階数2の11次元成分を構成して、その一般重複度を5と決定する。
+従って認証した全成分は少なくとも11個である。
 全トーラス固定スキームは共通$\A^1$で交わる5個の$\A^2$の被約和であり、
 Weyl群の四軌道が四つの8次元成分を与える。
-残る二成分は自己同型群とスカラー倍による開軌道を持ち、
+他の五つの階数4成分は自己同型群とスカラー倍による開軌道を持ち、
 一般同型類を$\C^*/\{\pm1\}$で記述する。
+9次元成分の一般安定化群は$\mu_6$である。
 五様体ではGaussianの21次元成分に加え、相異なる16次元成分を二つ構成する。
 その全トーラス固定スキームは、共通の$\A^3$に沿って交わる8個の$\A^4$の被約和であり、
 Weyl群の二軌道と全方向の接空間計算により二つの全成分を分離する。
 さらに加法群固定スキーム全体を決定し、Lagrangian二平面上の三次式による正規被約台と、
 純三乗Veronese錐のcanonical moduleに一致する平方零nilradicalを記述する。
+全成分が定数双ベクトルへ退化することを示し、
+階数4の指定定数点の全28法変数・正重み次数7以下の有限局所模型を与える。
 
 六様体では27次元2個、26次元10個、25次元8個、24次元12個、23次元1個の
 計33個の相異なる全既約成分を明示し、純二表現内の被約Poissonスキームを完全に決定する。
 全トーラス固定部分と全Heisenberg固定部分をスキームとして分類し、
 任意の正の階数の次数5 stable bundleによるFeigin--Odesskii族の閉包を四成分へ同定する。
-また一般重複度8、4、2の成分の全横断局所構造を決定する。
+また一般重複度8、4、2の成分の全横断局所構造を決定し、
+二つの境界点の全完成環を$\C[[v_1,\ldots,v_{25},u,d,z]]/(uz,zd^2)$と同定する。
 未解決の混合成分の尽性には、全成分の実際の固定族への縮約と、
 全相対形式問題を有限次数の多項式idealへ移す還元を与える。
 
@@ -120,6 +127,10 @@ $Y_n=X\cap\PP^{n+3}$、$n=4,5$である。
 
 四様体では開加法群軌道のHankel座標から全56本のEuler基底を作り、
 128次元のJacobi二次式空間を得る。
+この四様体はcatalecticant variety $\operatorname{S}_2\Gr(2,5)$でもあり、
+Hankel開軌道と、後述の$q_A$に対応するスカラー倍を許した同変Poisson構造は
+\cite[Lemma~3.3, Corollary~3.5]{Kuz26Catalecticant}の$n=2$の場合に含まれる。
+本稿ではこの既知の構造を基点の一つとして、全方向の変形と成分を調べる。
 全成分を捕捉する射影固定点は階数4、2の二点であり、全接次元は24、33となる。
 Gaussian錐$\operatorname{Cone}\Gr(3,8)$の一般点で全接次元16を確認して、
 これが全スキームの一成分であることを証明する。
@@ -128,13 +139,24 @@ Gaussian錐$\operatorname{Cone}\Gr(3,8)$の一般点で全接次元16を確認�
 相異なる四つの8次元・一般階数4の全成分を認証する。
 さらに$G_Y$軌道次元7の8次元成分を二つ構成し、
 それぞれの一般同型類を$\C^*/\{\pm1\}$と決定する。
-従って四様体の全成分は少なくとも七つ存在する
-（第\ref{sec:intrinsic-fourfold}、\ref{sec:fourfold-open-orbits}節）。
+さらに最高次数4の8・8・9次元三成分を構成し、
+その一般同型類も$\C^*/\{\pm1\}$と決定する。
+9次元成分の一般安定化群は正確に$\mu_6$である
+（第\ref{sec:fourfold-quartic-components}節）。
+これらとは別に、共通の並進方向を持つ10次元線形Poisson族の$G_Y$飽和から、
+Gaussian成分とは異なる11次元の階数2全成分を得る。
+その一般全接次元は14、一般横断環のHilbert関数は$(1,3,1)$で、一般重複度は5である
+（定理\ref{thm:fourfold-rank-two-eleven}、\ref{thm:fourfold-rank-two-generic-thickness}）。
+従って四様体の全成分は少なくとも11個存在する。
 全成分は階数2の一点$q_B$を含み、$z_{55}\ne0$の開部分は
 $\mathbb G_m\times\A^1$と、全31変数・105式・通常次数9以下のスキームの積となる。
 その最小素idealと大域全成分は一対一に対応し、Gaussian成分は
 17式の素idealで定義される14次元グラフとして同定できる
 （第\ref{sec:fourfold-rank-two-local}節）。
+Gaussianグラフからの偏差座標では全式の通常次数は8以下となる。
+さらに階数2以下の全問題を23変数へ有限化し、
+一般階数4の全成分を原点Pfaffianの非零開部分で捕捉する
+（命題\ref{prop:fourfold-residual-models}）。
 
 五様体では全126方向におけるJacobi二次式の線形包は450次元であり、
 射影Borel固定点は二点、全接次元は79、68である。
@@ -150,6 +172,13 @@ Gaussian錐$\operatorname{Cone}\Gr(4,9)$も全21次元成分である
 全接35の一般固定点と、Gaussian錐の外にある全接48の階数2点も構成する
 （第\ref{sec:fivefold-radical-fixed}節）。
 この固定スキームの唯一12次元成分を、全Poissonスキームの成分数には加算しない。
+並進と次数作用を用いると、全成分を10次元定数空間で捕捉できる。
+階数4の明示定数点で、軌道10方向を除く全28法変数を保持し、
+全像88方向を有限消去する362係数式の模型を構成する。
+正の重み次数は7以下であり、重み0の3変数の依存も保持する。
+また全接35の加法群固定標本の全局所次元は24以下である
+（第\ref{sec:fivefold-full-local}節）。
+一つの定数点だけですべての成分を捕捉できるという主張ではない。
 
 全成分の捕捉には標準的なBorel固定点定理を用いる。
 その具体的な二固定点・Jacobi式・成分認証には本稿で証明と計算を与えるが、
@@ -416,6 +445,11 @@ $C_{26,\mathbb G_a^3}$に含まれることを証明する
 $\C[[u_1,\ldots,u_{26},d]]/(d^2)$と決定する。
 従って$s_1$の通過成分も唯一であり、$r_1$を通る全成分は標準成分と第一成分の二つとなる
 （命題\ref{prop:sixfold-s1-double}、系\ref{cor:sixfold-r1-two-components}）。
+さらに両境界点$r_i$の全完成環は
+$\C[[v_1,\ldots,v_{25},u,d,z]]/(uz,zd^2)$である
+（定理\ref{thm:sixfold-boundary-completion}）。
+これにより27次元の平滑成分と26次元成分の二重構造、
+その25次元交叉の厚み、埋込み成分の不存在まで決定する。
 
 \begin{theorem}[基本となる四成分]\label{thm:components-intro}
 次の四つは$\Pois(X)$の相異なる既約成分である。
@@ -1012,9 +1046,12 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/intrinsic-classification}
 \input{sections/intrinsic-fourfold}
 \input{sections/fourfold-open-orbits}
+\input{sections/fourfold-quartic-components}
 \input{sections/fourfold-rank-two-local}
+\input{sections/fourfold-residual}
 \input{sections/intrinsic-fivefold}
 \input{sections/fivefold-radical-fixed}
+\input{sections/fivefold-full-local}
 \input{sections/linear-section-codim2-zero}
 \input{sections/linear-section-nonzero-fiber}
 \input{sections/linear-section-v5}
@@ -1369,6 +1406,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/mixed-pj-seventh-local}
 \input{sections/ga3-seventh-degeneration}
 \input{sections/sixfold-local-completion}
+\input{sections/sixfold-boundary-completion}
 \input{sections/sixfold-intrinsic-step}
 \input{sections/mixed-isolated-borel}
 \input{sections/mixed-finite-stabilizer}
@@ -1398,12 +1436,14 @@ $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含�
 全体の成分数に加算しない。
 全Poisson構造の完全分類を最優先目標とし、次の課題を残す。
 \begin{enumerate}
-\item 四様体の全31変数の有限idealを、明示したGaussian素idealで飽和して調べる。
-認証した六つの8次元成分に対応する模型内6次元の最小素idealを特定し、
-追加成分の有無を明らかにする。
-五様体では二つのBorel固定点を通る全局所成分と、
-Gaussian成分・二つの16次元成分との対応を決定する。
-全トーラス固定族、加法群固定模型、一般安定化群を用いて、より小さい実際の局所問題へ縮約する。
+\item 四様体の全31変数の有限idealを階数別に調べる。
+階数2以下では全23変数模型からGaussian16次元成分と一般重複度5の11次元成分を分離し、
+他の最小素と、全Poissonスキームでの成分性を判定する。
+階数4では原点Pfaffianを可逆にした全模型で、認証した八つの8次元成分と一つの9次元成分の
+対応を特定し、追加成分の有無を明らかにする。
+五様体では定数空間全体の軌道・特別層を保って全局所成分を調べる。
+明示定数点の全28変数模型の重み2の八式から消去を始め、
+Gaussian成分・二つの16次元成分と新しい枝との対応を決定する。
 固定部分だけの方程式や二次障害錐の根基を、全高次局所枝の代用にしない。
 \item 第\ref{sec:classification-reduction}節の混合94変数問題の最小素成分を決定する。
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
@@ -1474,6 +1514,10 @@ Lie微分のCartan4方向は零で、軌道部分の階数は20である。
 リポジトリ直下から以下を実行する。
 \begin{verbatim}
 python3 -m pip install -r requirements.txt
+python3 scripts/verify_fourfold_quartic_components.py
+python3 scripts/verify_fourfold_residual.py
+python3 scripts/verify_fivefold_full_local.py --singular Singular
+python3 scripts/verify_sixfold_boundary_completion.py
 python3 scripts/verify_torus.py
 python3 scripts/verify_components.py
 python3 scripts/verify_bd_components.py

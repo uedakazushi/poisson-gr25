@@ -1,6 +1,6 @@
 # 四様体の全成分を捕捉する正31変数模型
 
-2026-12-06 / v0.15
+2026-12-06 / v0.16
 
 ## 到達点と範囲
 
@@ -79,6 +79,6 @@ python3 scripts/verify_fourfold_rank_two_local.py
 python3 scripts/verify_fourfold_rank_two_local.py --export-singular /tmp/fourfold_rank_two.sing
 ```
 
-出力は31変数の正重み次数逆辞書順ringと全105式。重い計算の前に全Gaussian素idealを使った飽和と、既知6次元枝の同定を優先する。Gaussianを除く飽和は全スキームの冪零構造を保存する操作ではないので、まず被約成分の尽性へ用いる。
+出力は31変数の正重み次数逆辞書順ringと全105式。[階数別の残余模型](fourfold_residual.md) ではGaussian偏差で次数≤8へ下げ、全rank≤2の23変数模型も構成した。次はrank≤2と原点Pfaffian非零のrank4に分け、11個の認証済み全成分との対応と追加最小素を調べる。飽和は閉部分の冪零構造を保存する操作ではないので、成分の尽性と全スキーム構造を区別する。
 
 全成分q_B捕捉・開積表示・正重み有限化・Gaussian素idealの同定は、本文の証明と正確な有理計算で確認した。全最小素分解・全同型分類・形式証明器による検証・新規性の包括的確認は未実施。

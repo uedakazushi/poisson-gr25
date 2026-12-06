@@ -1,6 +1,6 @@
 # 線形切断と V5：一次文献・主張の範囲
 
-2026-12-06 / v0.15
+2026-12-06 / v0.16
 
 証明の正本は主原稿の `linear-section-*.tex` 各節。本ノートは引用箇所、既知結果との境界、未決点を保持する。
 
@@ -68,6 +68,15 @@ Adrien Dubouloz, Takashi Kishimoto, Pedro Montero, *Del Pezzo quintics as equiva
 これは四・五様体上の全 Poisson 構造の分類ではない。今回の一次資料調査では、それらの全正則 Poisson 構造の分類や、Gr(2,5) へ延長不能な具体例を確認できていない。検索で見つからなかったことを、未解決性や新規性の証明にしない。
 
 既存の `BFM23`（[arXiv:2209.06487v2](https://arxiv.org/html/2209.06487v2)）と `BKM26`（[arXiv:2604.05553v2](https://arxiv.org/html/2604.05553v2)）は同次空間上の低次数葉層・微分形式の制限を扱う。余次元1葉層の分類を、四・五次元線形切断上の全 bivector の Jacobi 方程式の分類として使うことはできない。
+
+### Kuznetsov 2026 — 書誌キー `Kuz26Catalecticant`
+
+Alexander Kuznetsov, *The odd biisotropic symplectic Grassmannian S₂Gr(3,7)*, [arXiv:2611.07079v1](https://arxiv.org/abs/2611.07079v1), 2026-11-04。2026-12-06に[一次HTML本文](https://arxiv.org/html/2611.07079v1)とPDFの該当箇所を確認。
+
+- **§3、Lemma 3.3**：S₂Gr(n,2n+1)の開加法群軌道を、(n+1)×nのcatalecticant行列の空間A^(2n)と同定する。n=2が本研究の次数5四様体とHankel chartである。
+- **Corollary 3.5**：開軌道上で非退化なG-equivariant Poisson構造をスカラー倍を除いて一意に構成する。Lie(U)=Sym^(2n−1)(C²)の外積二乗の自明SL2成分を用いる。n=2では本稿のq_Aとスカラー倍を除いて一致する。中心は非自明な指標で作用するので、ここで同変というのは安定な直線を含む意味であり、全Gによるベクトルの不変性とは区別する。
+- これは同変な基点の存在・一意性の既知結果であり、四様体上の全Poisson構造・全変形・全成分の分類ではない。本稿の全56方向のJacobi、全成分捕捉、認証した11成分と局所模型は別の主張として扱う。
+- 同文献の主対象S₂Gr(3,7)は次数61・指数3のcatalecticant六様体で、本研究の六様体Gr(2,5)とは異なる。六次元という共通点だけで結果を移さない。
 
 ## 4. 本研究で証明した帰結と、残る問題
 

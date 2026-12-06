@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.15
+2026-12-06 / v0.16
 
 ## 四・五様体の全内在的分類
 
@@ -11,10 +11,14 @@ python3 scripts/verify_intrinsic_reduction.py
 python3 scripts/verify_intrinsic_fourfold.py --singular Singular
 python3 scripts/verify_fourfold_rank_two_local.py
 python3 scripts/verify_fourfold_open_orbits.py
+python3 scripts/verify_fourfold_quartic_components.py
+python3 scripts/verify_fourfold_residual.py
 python3 scripts/verify_intrinsic_fivefold.py
 python3 scripts/verify_fivefold_radical_fixed.py --singular Singular
+python3 scripts/verify_fivefold_full_local.py --singular Singular
 python3 scripts/verify_sixfold_intrinsic_step.py
 python3 scripts/verify_sixfold_local_completion.py
+python3 scripts/verify_sixfold_boundary_completion.py
 ```
 
 | 検証器 | 検証する主張と範囲 |
@@ -23,14 +27,18 @@ python3 scripts/verify_sixfold_local_completion.py
 | `verify_intrinsic_fourfold.py` | 開Ga4軌道の全56 Euler基底、Jacobi324係数行・rank128、Ga4固定6とBorel冪単固定2、異なる対角重み、全接24/33、二次障害14/61、Gaussian標本の全接16を有理数上で検証。14二次障害のSingular基底から次元18を検証。全T固定5 A2のideal一致、W(A1)の四軌道、五標本の全接8・軌道6・族込み8とrank4を検証 |
 | `verify_fourfold_rank_two_local.py` | z55汎関数の双対巡回rank48と例外8空間、全成分open捕捉、全54方向の正重み、23像の有限多項式消去、全31変数105式・次数≤9、Gaussian14パラメータの全Jacobiと17式の素グラフを再生成。全最小素分解は未実行 |
 | `verify_fourfold_open_orbits.py` | 追加二つの多項式Poisson族の全恒等式、全56 Jacobi方向で接8、全G軌道7とスカラー込み8、安定化Lie Ch、Weyl/中心作用。線形A4・四次元二次錐のGa4飽和模型、全唯一二次関係と有理逆写像のrank4も検証。一般同型λ~−λの幾何証明を併用 |
+| `verify_fourfold_quartic_components.py` | 三quartic標本の全Jacobi、全接8/8/9・G軌道7/7/8・H軌道8/8/9、次数と定数部による分離、SL2不変射影、Weyl作用、μ6固定全10変数idealと五素idealの交わりの完全一致を検証。一般同型λ~−λと有限安定化群μ6は本文の幾何証明を併用 |
+| `verify_fourfold_residual.py` | 共通並進因子のL10、全接14・軌道7・実族込み11、全三法の五二次式と全三次生成、優越四族上の全kernel・二次障害恒等式を検証。一般重複度5を本文と併せ認証。全31偏差模型105式・次数≤8と全rank≤2の23変数164式・次数≤9を再生成し係数ハッシュを比較 |
+| `verify_fivefold_full_local.py` | 全126基底の次数分解10/35/45/31/5、指定定数点の全接38・軌道10、全像88のブロック行列と全28法、有限再帰の有理標本評価を検証。Ga4標本の37二次障害と三層の飽和・Hilbert計算から全局所次元≤24。全362式の単項式展開・最小素分解は未実行 |
+| `verify_sixfold_boundary_completion.py` | r1/r2の全7法三次jet、線形形ℓとa5²、正直線の全224像の定行列式・全252接同型を検証。重み、Nakayama、形式Morseによる全次数の証明と合わせ、全完成環C[[25,u,d,z]]/(uz,zd²)、二primary成分・交叉・nilradical・Hilbert級数を得る |
 | `verify_intrinsic_fivefold.py` | 全126 Euler基底、全8001偏極括弧のrank450、Borelの8生成元の共通核2、全接79/68。全T固定ideal7式と8直線のscheme一致をHilbert級数と評価階数で検証。Weyl二軌道、二標本の全接16・軌道12・族込み16、Gaussian全接21、Ga4固定25方向と35二次式を検証 |
 | `verify_fivefold_radical_fixed.py` | Ga4固定全25方向、Sp4同変三次式座標、35/45式・Hessian表示、J0²⊂I、Veronese annihilator、144加群関係、正確Hilbert級数、scroll sliceの全ideal一致、全接35/48と非Gaussian rank2標本を再生成。素性・正規性・全次数module同定は本文の幾何証明を併用 |
 
 依存はPython 3.12、SymPy 1.14.0、python-flint 0.9.0。四様体の局所上界および五様体固定schemeのGröbner計算にはSingularも使い、`--singular /path/to/Singular` を指定できる。JSONは証明書として保持するが、巨大な展開済みideal・Gröbner基底・中間ログは再生成可能なので収録しない。通常モードも全係数を再計算し、記録した結論を読むだけではない。JSON生成時のみ `--write-certificate` を使う。
 
-四様体・五様体・射影の極の基礎三検証器は生成後の通常照合もPASS済み。v0.15では四様体の全有限模型・追加二成分、五様体の全固定scheme、六様体の第一点の全厚みの新四検証器について、生成時の検証と通常照合を実行してPASSした。全成分open捕捉、有限三角消去、Gaussian極小素性、追加二成分の分離・一般同型・有理模型を独立に論理点検した。六様体の全四次jet検証器は、定義入力から全再生成して証明書を生成する実行がPASSした。六様体の生成後の通常照合をもう一度実行したという意味ではない。
+四様体・五様体・射影の極、全有限模型・開軌道二成分、五様体の全固定scheme、六様体の第一点の全厚みの検証器は生成時と通常照合がPASS済み。現在の新四検証器（quartic三成分、C11と階数別模型、五様体全局所模型、六様体全境界環）は生成時と通常照合の双方がPASSした。全成分open捕捉、有限三角消去、Gaussian極小素性、追加二成分の分離・一般同型・有理模型を独立に論理点検した。六様体の全四次jet検証器は、定義入力から全再生成して証明書を生成する実行がPASSした。六様体の生成後の通常照合をもう一度実行したという意味ではない。
 
-Borel固定点定理から全成分捕捉へ進む論理、族次元と全接次元による成分性、T安定化群の単位成分と正規化群による成分の相違、Hilbert級数一致によるideal一致を独立に点検した。二次障害からの局所上界は全高次局所idealの分解ではない。五様体では全次数のSchur/Borel–Weil全射、RRの次数上界に基づく七値比較、B上の144関係の全次数生成を独立監査した。六様体では全双数族の接同型によるI⊂(d²)と非零二次障害による逆包含を独立に点検した。形式証明器による検証・外部査読は未実施。
+Borel固定点定理から全成分捕捉へ進む論理、族次元と全接次元による成分性、T安定化群の単位成分と正規化群による成分の相違、Hilbert級数一致によるideal一致を独立に点検した。二次障害からの局所上界は全高次局所idealの分解ではない。五様体では全次数のSchur/Borel–Weil全射、RRの次数上界に基づく七値比較、B上の144関係の全次数生成を独立監査した。六様体では全双数族の接同型によるI⊂(d²)と非零二次障害による逆包含を独立に点検した。新しい11次元成分の全成分性・一般重複度5、quartic三成分の分離・一般同型・安定化群、五様体の全次数有限再帰と定数捕捉、六様体の重み付き全像消去・Nakayama・形式Morseを独立に論理点検した。これらの全完成環の主張は有限jetだけからの推測ではなく、本文の全次数の論証を併用する。形式証明器による検証・外部査読は未実施。
 
 六様体の `verify_sixfold_intrinsic_step.py` はq30の全222像・8法方向から四次までの全Jacobi係数2241本を再生成する。全単項式倍で閉じたMacaulay空間の次元142、次数別2/24/116、法Hilbert関数(1,8,34,96,214)、全完成環の初めの五項(1,30,463,4892,39770)を検証する。旧97初期式idealとの一致と根基(x5,x6,x7)を確認するため、全局所次元の上界27は改善されない。形式陰関数定理の全方向性と正則な軌道22因子によるHilbert関数の変換も点検した。q30の五次以上は未確認である。s1は別の全四族上の第五方向により解決した。
 
@@ -285,7 +293,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-06のv0.15統合版をLuaLaTeX・latexmkで215ページへ組版した。最終ログには未解決参照・引用・Overfull/Underfull警告がなく、全215ページのテキスト領域が用紙内に収まることを確認した。四様体の追加二成分、五様体の全nilradicalとscroll模型、六様体の第一点の全二重構造を画像でも確認した。変更したMarkdownの参照先、原稿input、全ラベル・参照の存在と重複の不在も確認した。旧33成分と延長結果の本文・証明資産は保持し、既存全検証器を今回一括再実行したという意味ではない。環境固有の修復パスはリポジトリに収録しない。VS Code UIでの操作は未確認。
+2026-12-06のv0.16統合版をLuaLaTeX・latexmkで227ページへ組版した。最終ログに未解決参照・引用・Overfull/Underfull・hyperref警告がなく、全227ページのテキスト領域が用紙内に収まることを確認した。四様体のquartic三成分と11次元成分、五様体の全28変数模型、六様体の全境界環を画像でも確認した。変更したMarkdownの参照先、原稿input、全ラベル・参照・引用キーの存在とラベル重複の不在も確認した。旧33成分と延長結果の本文・証明資産は保持し、既存全検証器を今回一括再実行したという意味ではない。環境固有の修復パスはリポジトリに収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

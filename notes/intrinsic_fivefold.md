@@ -1,6 +1,6 @@
 # 五様体の内在的 Poisson 分類
 
-2026-12-06 / v0.15。現在有効な結果と次の手順。
+2026-12-06 / v0.16。現在有効な結果と次の手順。
 
 ## 問題と厳密な到達点
 
@@ -19,11 +19,14 @@
 | 全内在的スキームの既約成分 | 相異なる 3 成分を認証：次元 21, 16, 16 |
 | 3 成分の一般 Poisson 階数 | 2, 4, 4 |
 | 2 つの 16 次元成分の一般同型 | 各 4 次元族の明示的な位数 2 の商 |
+| 全成分の定数捕捉 | 全A10定数空間が全成分を捕捉。一般rank4成分はrank4定数点を含む。一点での一様捕捉は主張しない |
+| 指定rank4定数点の全形式模型 | 全接38・軌道10、全28法（重み0/1/2が3/22/3）、362係数式・正重み次数≤7の有限再帰。未展開・未分解 |
+| 全接35のGa4固定標本 | 全局所次元≤24。二次障害錐の三層の次元計算による上界 |
 | 加法群 Ga⁴ 固定部分 | 全schemeを決定。唯一12次元正規被約台、Veronese上の平方零canonical nilradical、純三乗点の固定全完成環 |
 
 本研究で作成した計算・証明であり、これらの分類結果の先行研究に対する新規性は未確認。形式証明器による検証は行っていない。既存 ambient Gr(2,5) の 33 成分の主張を増減する結果ではない。
 
-主証明は `papers/sections/intrinsic-fivefold.tex` にある。一般の Borel 捕捉補題は `papers/sections/intrinsic-classification.tex` の `lem:intrinsic-borel-capture` を使用する。
+主証明は `papers/sections/intrinsic-fivefold.tex` と [全局所模型](fivefold_full_local.md) に対応する `papers/sections/fivefold-full-local.tex` にある。一般の Borel 捕捉補題は `papers/sections/intrinsic-classification.tex` の `lem:intrinsic-borel-capture` を使用する。
 
 ## 全 126 方向の再現規約
 
@@ -132,11 +135,12 @@ Gaussian 錐 `Cone Gr(4,9)` は 21 次元。証明書に記した整数 4×9 行
 
 [Ga4固定全scheme](fivefold_radical_fixed.md) を、被約台・全nilradical・純三乗点の固定全完成環まで決定した。固定空間は中心重み5の20次元三次式部分と、全てと可換な重み10の5方向の直和である。全Jacobiは35二次式。被約台はA5×Lagrangian二平面上の三次式錐で、唯一12次元かつ正規。平方零nilradicalは純三乗Veronese錐のcanonical moduleに一致する。
 
-全接35の一般固定点と全接48の非Gaussian rank2点を得たので、次は外側の23/32方向も保持した全局所解析へ進む。固定部分の成分性を全Poisson成分と混同しない。
+全接35の固定標本では全局所次元≤24を得た。全126方向を保持する次の入口は [定数点の全28法模型](fivefold_full_local.md)。固定部分の成分性を全Poisson成分と混同しない。
 
-1. 全接35の一般固定点で全Jacobi像を消去し、残る全方向から実際の族を構成する。
-2. 非Gaussian rank2点の全接48と、固定部分で既に決めたscroll横断模型の関係を調べる。
-3. 二Borel点の全局所枝と既知21/16/16成分への退化を対応させ、追加成分と尽性を判定する。
+1. 全28法模型の重み2の八式から、重み0の三パラメータを保って残余idealの消去・分解を始める。
+2. 定数A10の群軌道と特別層を調べ、指定定数点を含まない成分も捕捉する。
+3. Ga4標本の全24法を積分して上界24との一致を判定する。非Gaussian rank2点の全接48とscroll横断模型も保持する。
+4. 既知21/16/16成分との対応と追加成分・尽性を判定する。
 
 ## 再現
 

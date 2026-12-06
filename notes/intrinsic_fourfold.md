@@ -1,10 +1,10 @@
 # 次数5 del Pezzo四様体の内在的Poisson分類
 
-2026-12-06 / v0.15
+2026-12-06 / v0.16
 
 ## 現在の到達点
 
-内在的な全56変数のJacobi idealは128個の独立二次式で生成される。全被約既約成分は正確二つのBorel固定点の少なくとも一方を通る。**相異なる五成分を認証済み**：Gaussian錐 cone Gr(3,8) は16次元・一般rank2の成分であり、トーラス固定族の飽和から8次元・一般rank4の成分を四つ得る。各標本は全Poisson schemeで滑らか。**成分の正確な総数・全局所枝の尽性は未決**。
+内在的な全56変数のJacobi idealは128個の独立二次式で生成される。全被約既約成分は正確二つのBorel固定点の少なくとも一方を通る。**相異なる11成分を認証済み**：Gaussian16、非Gaussian rank2の11（一般重複度5）、rank4の9と8次元八つ。本ノートは全方程式、Gaussianとトーラス固定由来の四成分を扱う。追加の四次三成分は [四次三成分](fourfold_quartic_components.md)、11次元成分とrank≤2全模型は [残余分類](fourfold_residual.md) を参照。**成分の正確な総数・全局所枝の尽性は未決**。
 
 証明の正本は `papers/sections/intrinsic-fourfold.tex`。主ラベルは `thm:intrinsic-fourfold-capture`、`thm:intrinsic-fourfold-gaussian-component`、`thm:intrinsic-fourfold-torus`、`thm:intrinsic-fourfold-eight-components`、`cor:intrinsic-fourfold-generic-moduli`、`prop:intrinsic-fourfold-full-equations`、`prop:intrinsic-fourfold-local-data`。
 
@@ -34,7 +34,7 @@
 
 `q_A=3∂a∧∂d−∂b∧∂c`、`q_B=∂a∧∂b`。
 
-二つの対角群の指標が異なるので、全projective Borel固定部分は正確二点。連結可解群を各成分のprojectivizationへ作用させ、Borel固定点定理を用いる。全成分が二点のいずれかに現れるため、未発見の成分を無制限に探索する必要はなく、**二点の全局所minimal primesが核心**となる。
+二つの対角群の指標が異なるので、全projective Borel固定部分は正確二点。連結可解群を各成分のprojectivizationへ作用させ、Borel固定点定理を用いる。全成分が二点のいずれかに現れるため、未発見の成分を無制限に探索する必要はなく、全局所minimal primesへ帰着する。さらに [全有限模型](fourfold_rank_two_local.md) では全成分のq_B一点捕捉を証明し、現在の主入口としている。
 
 | 点 | Euler基底（0始まり） | rank | G_Y軌道次元 | 全接次元 | 全二次障害の独立式数 |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -90,13 +90,13 @@ Weyl反射は元のu座標で `(-u0,-u4,-u2,-u3,-u1)`、五平面の置換は `[
 
 の3×3 minorsをEuler係数とする。全Jacobi線形化のrank40、接次元16。可分解三外積全体は16次元のPoisson錐であるから、この標本で全schemeはregular16で、錐自体が一既約成分となる。これはGaussian族の存在だけでなく、全方向での成分性の証明である。
 
-q_Aの14二次障害は全接24変数のうち定数bivector六方向を含まない。90項のidealのSingularによるGröbner基底は291本、零点次元18なので、全局所次元は≤18。従ってGaussian成分の外にあるq_Aを通る成分は少なくとも一つ存在し、その次元は18以下である。この二次障害の計算自体は高次idealの分解や全成分の正確次元を決めない。別途、全接8との一致から一般rank4の8次元成分を六つ認証している。q_Bの61二次障害も全接33方向で構成し、証明書へ保持する。
+q_Aの14二次障害は全接24変数のうち定数bivector六方向を含まない。90項のidealのSingularによるGröbner基底は291本、零点次元18なので、全局所次元は≤18。従ってGaussian成分の外にあるq_Aを通る成分は少なくとも一つ存在し、その次元は18以下である。この二次障害の計算自体は高次idealの分解や全成分の正確次元を決めない。別途、一般rank4の全成分として9次元一つと8次元八つを認証している。q_Bの61二次障害も全接33方向で構成し、証明書へ保持する。
 
 ## 次の一手
 
-分類の主入口は [q_B一点の全31変数有限模型](fourfold_rank_two_local.md) に更新した。全成分と105式の極小素が一対一に対応し、Gaussian14枝も素グラフとして明示済みである。まずその素idealで飽和し、残る枝を調べる。[追加二成分](fourfold_open_orbits.md) により、認証済み全成分は16と8次元六つ。追加二つは有理8変数模型と一般同型λ~−λを持つ。以下のq_Aの情報は補助的に使う。
+分類の主入口は [q_B一点の全31変数有限模型](fourfold_rank_two_local.md) に更新した。全成分と105式の極小素が一対一に対応し、Gaussian14枝も素グラフとして明示済みである。[階数別模型](fourfold_residual.md) の全rank≤2の23変数模型と、全31変数のPfaffian非零部分を優先する。[追加二成分](fourfold_open_orbits.md) により、そこで扱う成分は16と8次元六つである。全体では四次三成分と11次元rank2成分を加え、下界11へ進んだ。追加二つは有理8変数模型と一般同型λ~−λを持つ。以下のq_Aの情報は補助的に使う。
 
-1. q_Aの全24接方向と32像方向を使い、全formal idealを求める。定数bivectorの六方向は重み零なので保持する。二次障害の根基分解だけで終了しない。認証した六つの8次元成分の境界・交点を調べる。新二成分は実際の多項式族でq_Aを含む。
+1. q_Aの全24接方向と32像方向を使い、全formal idealを求める。定数bivectorの六方向は重み零なので保持する。二次障害の根基分解だけで終了しない。このノートと開軌道ノートで扱う六つの8次元成分の境界・交点を調べる。新二成分は実際の多項式族でq_Aを含む。
 2. q_Bでは全33接方向と23像方向を保持し、Gaussian成分の局所枝を特定した上で、残る全枝を調べる。
 3. 中心トーラスのW4重みは `−10^6, −5^16, 0^21, 5^12, 10^1`。固定点の指標を補正すると全非負となる。重み順の像変数消去、零重みの定数Poisson族、SL2表現を併用する。
 4. 一般階数4の族を構成し、q_Aの上界18を達成するか確認する。rank4定数bivectorだけの6次元族や、接次元24を全成分の次元と呼ばない。
