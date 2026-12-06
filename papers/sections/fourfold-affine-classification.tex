@@ -1,0 +1,311 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.21
+\section{次数一以下の階数四部分の被約尽性}
+\label{sec:fourfold-affine-classification}
+
+本節では次数一以下の閉部分 $W_0\oplus W_1$ に属する全構造を扱う。
+前節で得た二つの全 Poisson 成分と、以下で分類する閉部分内の成分を区別する。
+\[
+ \mathcal A_{\le1}=\Pois(Y_4)\cap(W_0\oplus W_1),\qquad
+ \mathcal A_{\le1}^{(4)}=\{\pi\in\mathcal A_{\le1}:\operatorname{rank}\pi=4\}
+\]
+と置く。後者の階数は多様体の一般点での階数である。
+
+\begin{theorem}\label{thm:fourfold-affine-rank-four-exhaustion}
+被約スキーム $(\mathcal A_{\le1}^{(4)})_{\mathrm{red}}$ の既約成分は正確に二十三個であり、
+二個は八次元、二十一個は七次元である。
+modular ベクトル場 $D\pi$ の型による内訳は次の通りである。
+\[
+\begin{array}{c|c|c|c}
+ D\pi&\text{非零ベクトルの Levi 軌道次元}&\text{階数四成分数}&\text{成分次元}\\\hline
+ \text{三単根}&4&6&7\ (6\text{個})\\
+ \text{二重根}&3&12&7\ (12\text{個})\\
+ \text{三重根}&2&4&7\ (3\text{個}),\ 8\ (1\text{個})\\
+ 0&0&1&8
+\end{array}
+\]
+各成分は以下の有限個の明示模型の群飽和から得られ、特殊パラメータと全定数補正も含む。
+これは全五十六方向の Poisson スキームの成分数ではない。
+この二十三成分の全 Poisson 成分への帰属は、前節の二成分を除き一括して決定していない。
+\end{theorem}
+
+\subsection{modular ベクトル場と全定数補正}
+
+定数方向の順序を
+\[
+ (C_0,C_1,C_2,C_3,C_4,C_5)
+ =(\Theta_{42},\Theta_{44},\Theta_{45},\Theta_{53},\Theta_{54},\Theta_{55})
+\]
+とする。前節の四模型は $D\pi=v$ と $\mathcal L_v\pi=0$ を
+全 Jacobi イデアルの線形帰結として消去したものである。
+非零 $v$ の代表は $\partial_a+\partial_d,\partial_b,\partial_a$ で尽くされる。
+一次部を $\beta(x)$ と書けば、全構造は
+\[
+                  \pi=\beta(x)+\sum_{i=0}^5 c_iC_i
+\]
+であり、残る Jacobi 条件は一次部の条件 $J(x)=0$ と
+三行六列の行列による $M(x)c=0$ である。
+従って一次部を固定した全定数ファイバーは線形空間であり、
+一般の行列階数だけでなく、全階数跳躍点を調べれば全幾何点を覆える。
+
+\subsection{三単根型：十五個の被約三次元空間}
+
+前節の $O,E_0,\ldots,E_5$ を用い、$\beta(x)=O+\sum x_iE_i$ とする。
+一次部の全イデアルは
+\begin{equation}\label{eq:fourfold-affine-simple-leading}
+\begin{split}
+ J_{\mathrm{sim}}=(&x_0+15x_2x_3+15x_4x_5-3x_4,\\
+ &6x_0x_1+6x_2^2+3x_2x_3+3x_4x_5+x_4,\\
+ &3x_0x_3+18x_1x_5-18x_2x_4-3x_5^2+x_5,\\
+ &15x_0x_4+15x_2x_5-3x_2-x_3,\\
+ &6x_1x_5+x_1-6x_2x_4,\quad
+ 30x_1x_3-8x_2-x_3+30x_4^2).
+\end{split}
+\end{equation}
+\begin{proposition}\label{prop:fourfold-affine-simple-fiber}
+$D\pi=\partial_a+\partial_d$ の全ファイバーは、十五個の被約な $\A^3$ の非交和である。
+固定ベクトルの Levi 安定化群 $S_3$ による一次部の代表は次の七つである。
+\[
+\begin{array}{c|c|c|c}
+ & (x_0,x_1,x_2,x_3,x_4,x_5)&S_3\text{軌道の大きさ}&\text{一般階数}\\\hline
+ 1&(-2,2/3,-1,-2,1,-5/3)&3&4\\
+ 2&(-1/8,-1/24,1/24,-1/8,-1/24,-1/8)&3&4\\
+ 3&(13/32,1/96,-1/32,13/32,1/32,-25/96)&3&4\\
+ 4&(7/40,-1/120,-1/40,7/40,1/40,-11/120)&3&4\\
+ 5&(0,0,0,0,0,0)&1&2\\
+ 6&(0,0,0,0,0,1/3)&1&4\\
+ 7&(0,-1/12,0,0,0,-1/6)&1&4
+\end{array}
+\]
+第二・第四の飽和は前節の $\mathcal A_{7,\mathrm{dbl}},\mathcal A_{7,\mathrm{cub}}$ である。
+\end{proposition}
+
+\begin{proof}
+$\omega^2+\omega+1=0$ とする。
+三巡回の作用は
+\[
+ (x_0,x_1,x_2,x_3,x_4,x_5)\longmapsto
+ (\omega x_0,x_1,\omega^2x_2,\omega^2x_3,\omega x_4,x_5)
+\]
+であり、反転 $(a,b,c,d)\mapsto(d,c,b,a)$ は表の七代表を全て固定する。
+最初の四代表はそれぞれ三点、最後の三代表はそれぞれ一点を与える。
+これらの十五点のイデアルと \eqref{eq:fourfold-affine-simple-leading} は一致する。
+有理数上では、七つの有理点と四つの二次体上の点の素イデアルの交わりを取り、
+元の六式との両包含を確認する。商の長さは十五である。
+従って一次部のスキーム自体が被約で、他の点はない。
+
+七代表で全定数補正行列の階数は三であり、群作用により全十五点で同じ結論を得る。
+定数補正の条件は線形なので、各点上の全スキームは $\A^3$ となる。
+第五代表では定数核は実平行移動像と一致し、全ファイバーの階数は二である。
+他の六代表では非零の Pfaffian を持つ点を全式へ代入して確認する。
+安定化群の七つの軌道により、飽和の被約成分は七つであり、
+うち六つが一般階数四、各次元は $4+3=7$ である。
+\end{proof}
+
+この固定ファイバーの被約性は、二つの全 Poisson 成分の一般重複度三と両立する。
+前節の全法二方向は次数一以下の閉部分だけの方向ではない。
+
+\subsection{二重根型：九曲線と四つの垂直成分}
+
+一次部を
+\[
+\begin{split}
+ \beta_{\mathrm{dbl}}(x)={}&\tfrac13\Theta_{43}+x_0\Theta_{17}
+ +x_1(\Theta_{32}+\tfrac12\Theta_{20})+x_2\Theta_{35}\\
+ &+x_3(\Theta_{48}+\tfrac12\Theta_{19})+x_4\Theta_{50}
+ +x_5(\Theta_{51}+\Theta_{34})
+\end{split}
+\]
+と書く。一次部の全イデアルは
+\begin{equation}\label{eq:fourfold-affine-double-leading}
+\begin{split}
+ J_{\mathrm{dbl}}=(&6x_0x_2+2x_0-3x_1^2,\\
+ &12x_0x_4-3x_1x_5+3x_2x_3-x_2-6x_3^2+2x_3,\\
+ &6x_0x_5-3x_1x_3-2x_1,\quad
+ 15x_1x_4-15x_3x_5+2x_5,\\
+ &6x_2x_4-x_4-6x_5^2).
+\end{split}
+\end{equation}
+定数補正の全行列は
+\begin{equation}\label{eq:fourfold-affine-double-constant-matrix}
+M_{\mathrm{dbl}}=
+\begin{pmatrix}
+ -6x_2-3x_3-4&6x_0&6x_1&0&0&0\\
+ 12x_4&6x_2-12x_3&-6x_5&3x_1&4-3x_3&6x_0\\
+ 0&-3x_5&3x_4&3x_2-2&-3x_5&3x_1
+\end{pmatrix}.
+\end{equation}
+
+\begin{proposition}\label{prop:fourfold-affine-double-fiber}
+$J_{\mathrm{dbl}}$ は被約であり、次の九曲線の素イデアルの交わりに一致する。
+第八曲線では $t\ne0$、他では $t\in\C$ とする。
+\[
+\begin{array}{c|l|l}
+ & (x_0,x_1,x_2,x_3,x_4,x_5)&\operatorname{rank}M_{\mathrm{dbl}}=2\text{ の }t\\\hline
+ 1&(t,0,-1/3,1/3,0,0)&\text{なし}\\
+ 2&(0,0,t,1/3,0,0)&-5/6,\ 2/3\\
+ 3&(-t^2/2,t,-4/3,-2/3,0,0)&\text{なし}\\
+ 4&(t,0,-1/3,-1/6,0,0)&\text{なし}\\
+ 5&(0,0,2t,t,0,0)&-4/15,\ 1/3,\ 4/3\\
+ 6&(0,0,1/6,1/12,t,0)&\text{なし}\\
+ 7&(0,0,1/6,1/3,t,0)&\text{なし}\\
+ 8&((27/2)(20/(729t))^2,20/(729t),-8/27,2/27,-54t^2/25,t)&\text{なし}\\
+ 9&(0,0,4/15,2/15,10t^2,t)&\text{なし}
+\end{array}
+\]
+表示した点以外の行列階数は三である。
+全定数ファイバーは通常 $\A^3$、表示点では $\A^4$ となる。
+第二曲線の $t=2/3$ と第五曲線の $t=1/3$ は同じ一次部なので、跳躍点は四点である。
+固定 $D\pi=\partial_b$ の被約全ファイバーには正確に十三個の四次元成分があり、
+そのうち十二個が一般階数四である。
+\end{proposition}
+
+\begin{proof}
+各曲線の表示は $\A^1$ または $\Gm$ との同型を与えるため、そのイデアルは幾何的に素である。
+これら九素の交わりと \eqref{eq:fourfold-affine-double-leading} の両包含を
+元の全 Jacobi 係数から検証する。
+行列の三次小行列式の最大公約数は、定数因子を除き、第二曲線で
+$(3t-2)(6t+5)$、第五曲線で $(3t-4)(3t-1)(15t+4)$、他では単元となる。
+第八曲線では $t$ を可逆にしている。
+全ての根で行列階数は正確に二なので、他の跳躍はない。
+
+各曲線の跳躍点を除く部分上の核は階数三のベクトル束であり、
+その閉包は四次元既約である。これが九つの水平成分を与える。
+四跳躍点の全 $\A^4$ は別の垂直成分である。
+同じ四次元の水平成分に真に含まれることはなく、これらで全点を覆う。
+第五曲線の水平成分だけは、共通因子 $\partial_b$ を持つため階数二である。
+他の八水平成分と四垂直成分では、証明書に記載した有理標本の Pfaffian が非零となる。
+二重根ベクトルの Levi 安定化群は連結な一変数トーラスであり、十三成分をそれぞれ保つ。
+従って階数四成分の飽和は十二個、各次元は $3+4=7$ である。
+\end{proof}
+
+\subsection{三重根型：二つの基底と五つの成分}
+
+一次部を
+\[
+\begin{split}
+ \beta_{\mathrm{cub}}(x)={}&-\tfrac13\Theta_{52}+x_0\Theta_{20}+x_1\Theta_{34}
+ +x_2(\Theta_{35}-\Theta_{19})+x_3\Theta_{39}\\
+ &+x_4\Theta_{48}+x_5\Theta_{50}+x_6\Theta_{51}
+\end{split}
+\]
+と書く。一次部の被約全体は正確に
+\[
+ B_2:\ (x_0,x_1,x_2,x_3,x_4,x_5,x_6)=(0,a,0,0,0,b,-1/6),
+\]
+\[
+ B_3:\ (x_0,x_1,x_2,x_3,x_4,x_5,x_6)=(0,0,0,0,r,s,t)
+\]
+の和である。
+ここで元の一次部のスキームには冪零元がある。
+被約化の正当化には、全六 Jacobi 式が両素イデアルに入り、
+その交わりの各生成元の五乗が全六式のイデアルに入るという厳密な検算を用いる。
+nilradical 全体の五乗零は主張しない。
+
+$B_2$ 上の定数補正は
+\begin{equation}\label{eq:fourfold-affine-cube-plane-fiber}
+ (6a+5)c_0=0,\qquad
+ 6bc_0+(2-3a)c_2=0,\qquad
+ c_1-2bc_2+2ac_4=0.
+\end{equation}
+従って一般には三次元核を持ち、$a=2/3,-5/6$ の二直線上で四次元核を持つ。
+被約全体は、一般核の閉包と二つの垂直部分の正確三成分であり、いずれも五次元である。
+この三成分の一般階数は全て四である。
+
+$B_3$ 上では $c_3,c_4,c_5$ は自由であり、残る条件は
+\begin{equation}\label{eq:fourfold-affine-cube-three-space-fiber}
+ \begin{pmatrix}
+  2-3t&0&3r\\
+  6s&-6r&2\\
+  0&3t+2&-3s
+ \end{pmatrix}
+ \begin{pmatrix}c_0\\c_1\\c_2\end{pmatrix}=0.
+\end{equation}
+この行列の行列式は $2\Delta$、$\Delta=36rs+9t^2-4$ である。
+二次小行列式のイデアルは単位イデアルなので、全点で階数は二以上となる。
+従って被約全体は、$c_0=c_1=c_2=0$ の六次元成分と、
+滑らかな既約二次曲面 $\Delta=0$ 上の核直線束に自由な $\A^3$ を掛けた
+六次元成分の正確二つとなる。
+前者は共通因子 $\partial_a$ を持ち一般階数二、後者は一般階数四である。
+
+以上の五成分は、基底への射影またはその像の次元により相異なる。
+三重根ベクトルの Levi 安定化群は連結なので各成分を保つ。
+従って階数四の飽和成分は四つで、次元は七・七・七・八である。
+全定数補正は \eqref{eq:fourfold-affine-cube-plane-fiber},
+\eqref{eq:fourfold-affine-cube-three-space-fiber} に含まれ、特殊値を除いていない。
+
+\subsection{modular ベクトル場が零の場合}
+
+\begin{proposition}\label{prop:fourfold-unimodular-affine-rank-four}
+$D\pi=0$ となる次数一以下の階数四部分は、既約な八次元閉集合の開部分である。
+その閉包を $\mathcal U_{8,\mathrm{aff}}$ と書くと、これは
+\[
+ \pi=u\Theta_{48}+v\Theta_{50}+w\Theta_{51}+\sum_{i=0}^5c_iC_i,
+ \qquad
+ \operatorname{rank}\begin{pmatrix}u&v&w\\c_0&c_1&c_2\end{pmatrix}\le1
+\]
+の $G$ 飽和閉包に等しい。
+固定模型は七次元で、$c_3,c_4,c_5$ は自由である。
+この閉集合を全 Poisson 成分と認証したわけではない。
+\end{proposition}
+
+\begin{proof}
+四次元の定体積形式について $D\pi=0$ なら、Jacobi 条件は
+$\operatorname{Pf}(\pi)$ が定数であることと同値である。
+ここではこの恒等式を、全十八方向における Jacobi 係数の線形包と
+Pfaffian の全非定数係数の線形包の一致として直接確認できる。
+
+$\pi=\pi_1+C$ と書く。階数四の場合、$C$ は非退化な定数双ベクトルであり、
+$\pi_1\wedge\pi_1=\pi_1\wedge C=0$ となる。
+$\pi_1$ の一次係数の張る空間 $M\subset\wedge^2\C^4$ は全等方であり、
+非等方元 $C$ の直交空間に入る。
+この直交空間は非退化な五次元二次空間なので $\dim M\le2$ である。
+補題\ref{lem:fourfold-affine-linear-spaces}の証明から、$M\ne0$ なら共通定数因子を持つ。
+
+共通因子の三つの Levi 型について、全一次空間で $D\pi_1=0$ と因子条件を解く。
+純三乗型 $\partial_a$ では
+$\langle\Theta_{48},\Theta_{50},\Theta_{51}\rangle$、
+二重根型 $\partial_b$ では
+$\langle\tfrac12\Theta_{19}+2\Theta_{35}+\Theta_{48}\rangle$、
+三単根型では零空間となる。
+二重根型で一次部が非零なら、全定数補正条件は $c_0=c_3=c_4=0$ となり、
+Pfaffian は零なので階数四ではない。
+従って非定数の階数四構造では共通因子は純三乗型である。
+
+純三乗型の全 Jacobi 条件は、表示した行列の二次小行列式そのものである。
+この決定式多様体は既約四次元なので、自由な三定数を加えた固定模型は七次元となる。
+一次部は
+\[
+ \partial_a\wedge\bigl((-bw+2cv)\partial_b
+ +(bu+dv)\partial_c+(2cu+dw)\partial_d\bigr)
+\]
+である。括弧内の係数行列は、$(u,v,w)\ne0$ なら階数二となる。
+従って共通因子の直線は一意に復元できる。
+純三乗因子の射影軌道は $\PP^1$ なので、飽和の次元は正確に八である。
+定数構造は $(u,v,w)=0$ で全てこの模型に入り、
+$c_0c_5-c_1c_4+c_2c_3\ne0$ という開部分が非空である。
+以上から階数四部分の既約性と尽性を得る。
+\end{proof}
+
+\subsection{成分数と全空間への帰属}
+
+定理\ref{thm:fourfold-affine-rank-four-exhaustion}を証明する。
+同じ非零 modular 軌道上では、固定ファイバーの成分に対する安定化群の軌道が
+飽和の既約成分と対応する。
+三単根型では $S_3$ の六軌道、二重根型では十二成分、三重根型では四成分、
+零型では一成分が一般階数四を持つため、候補は $6+12+4+1=23$ 個である。
+
+異なる modular 型の間でこれらが真に包含されないことを確認する。
+三単根型と二重根型の候補は全て七次元なので、他の七次元候補との真包含はない。
+三重根型の八次元成分の modular 像は純三乗錐の中にあり、
+三単根・二重根型の候補を含めない。
+同じ三重根軌道上の四候補の非包含は、固定ファイバーの最小素の非包含から従う。
+零型の八次元成分は他の八次元成分と一般 modular 型が異なり、
+七次元成分にも含まれない。零型は非零型を含めない。
+従って全候補が成分であり、全点を覆うことから尽性を得る。
+
+この結果により、次数一以下から生じる一般階数四の全成分を探す問題は、
+二十三個の具体的既約部分の全空間での包含先を決める問題へ有限化した。
+全五十六方向の接・高次障害や、次数二以上への実際の変形がなお必要である。
+再現コードは \path{scripts/verify_fourfold_affine_classification.py}、
+証明書は \path{certificates/fourfold_affine_classification.json} に置く。
