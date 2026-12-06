@@ -70,10 +70,12 @@ def compute():
     basis, span, fields = F.model()
     _, weights_original = G.action_data(basis, span, fields)
     jacobi = L.reduced_rows(F.coefficient_equations(basis))
-    summary, ideal, _ = R.finite_model(basis, weights_original, jacobi)
+    summary, ideal, substitutions = R.finite_model(basis, weights_original, jacobi)
     assert len(ideal) == 105 and summary['generator_term_count'] == 123693
     degrees_original = [max(sum(m) for row in b for m in row) for b in basis]
     degree = [degrees_original[i] for i in summary['free_Euler_indices']]
+    assert all(all(sum(degree[j] for j in monomial) == degrees_original[i]
+                   for monomial in row) for i, row in substitutions.items())
     weights = summary['parameter_weights']
     groups = {}
     for j, row in enumerate(ideal):

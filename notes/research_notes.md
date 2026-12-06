@@ -1,12 +1,12 @@
 # Gr(2,5) の Poisson 構造：現行研究ノート
 
-2026-12-07 / v0.18
+2026-12-07 / v0.19
 
 本文に証明のある内容は `papers/poisson-gr25.tex` のラベルを参照する。本書は未解決の核心、今後有効な構成、誤った尽性を避けるための障害をまとめる。
 
 ## 現在の入口
 
-現在の入口は [四・五・六様体の内在的分類](intrinsic_classification.md)。四様体の [rank≤2被約全分類](fourfold_rank_two_classification.md) が完了し、正確六成分（16,11,7×4）を得た。全Poissonの一般rank2成分はGaussian16・C11・新7成分二つの正確四つで、D7/B7は既知rank4成分内の境界。新7成分の一方は一般同型ρ、他方は稠密G軌道を持ち、全成分下界は13（16,11,9,8×8,7×2）となる。尽性の入力は [次数上界](fourfold_rank_two_degree.md)、[純二次四型](fourfold_quadratic_rank_two.md)、[G7](fourfold_g7_corrections.md)、[L3/T3](fourfold_lt_corrections.md)、[最高項零](fourfold_affine_rank_two.md)、[定数因子](fourfold_rank_two_geometry.md)。次は全31模型のPfaffian非零開で九既知rank4成分以外を排除する。rank2全schemeの厚み・境界特殊軌道は別に残る。
+現在の入口は [四・五・六様体の内在的分類](intrinsic_classification.md)。四様体の全成分下界は17（16,11,10,9,8×11,7×2）。[rank≤2被約全分類](fourfold_rank_two_classification.md) により正確六成分（16,11,7×4）を得て、一般rank2全成分はGaussian16・C11・7成分二つの正確四つとなる。rank4には [一般重複度4の10成分](fourfold_quartic_ten_component.md) と [二次最高項の追加8成分三つ](fourfold_quadratic_classification.md) がある。前者は六次元線形Poisson空間の飽和で、一般同型はs一致とλ~−λ、安定化自明。次は [全22変数Pfaffian開](fourfold_rank_four_local.md) と最高項別の全低次補正から、既知rank4の13成分以外を調べる。rank2尽性の入力は [次数上界](fourfold_rank_two_degree.md)、[純二次四型](fourfold_quadratic_rank_two.md)、[G7](fourfold_g7_corrections.md)、[L3/T3](fourfold_lt_corrections.md)、[最高項零](fourfold_affine_rank_two.md)、[定数因子](fourfold_rank_two_geometry.md)。全境界の厚み・特殊軌道は別に残る。
 
 五様体は全126変数・450二次式、定数A10の全成分捕捉、認証済みGaussian21と16次元二成分を用いる。[定数軌道と接層](fivefold_constant_strata.md) では半単純水平成分の全G同型条件、一般A3/S2、全接38/39の跳躍直線を決定した。明示定数点の全28法模型はBianchi恒等式で高々127式・正重み≤5へ縮約する。全展開・全局所枝、特殊定数層は未決。[Ga4固定全scheme](fivefold_radical_fixed.md) の正規被約台dim12とVeronese上の平方零canonical nilradical、[全局所模型](fivefold_full_local.md) の全接35標本の局所上界24も保持する。
 

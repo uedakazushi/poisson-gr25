@@ -1,0 +1,477 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.19
+\section{四様体の純二次分類と三つの二次八次元全成分}
+\label{sec:fourfold-quadratic-classification}
+
+本節では四様体の階数四の分類に向けて、
+純二次 Poisson 構造の被約全分類と、ある開部分における全低次補正を決定する。
+その結果、既知の二次開軌道成分のほかに、
+次数二の三つの八次元全 Poisson 成分を得る。
+ここで用いる Jacobi 条件には Pfaffian の消失を加えない。
+次数二以下の全空間は定数六方向、一次十六方向、二次二十一方向からなる
+四十三次元で、その全 Jacobi 二次式の線形包は九十次元である。
+一般階数四の全成分の尽性は、本節だけでは主張しない。
+
+\subsection{二次共変量と純二次の六成分}
+
+八切断の基底を $B_0,\ldots,B_7$ とし、
+\[
+ Q=\langle B_0,B_1,B_3\rangle
+   =\langle ac-b^2,ad-bc,bd-c^2\rangle,\qquad
+ L=\langle B_2,B_4,B_5,B_6\rangle=\langle a,b,-d,c\rangle
+\]
+と置く。Euler 同型の下で純二次部分は
+\begin{equation}\label{eq:fourfold-pure-quadratic-splitting}
+ W_2=(\wedge^2 Q)\wedge B_7\ \oplus\ Q\wedge\wedge^2L
+\end{equation}
+と分解する。第一項への射影を $\kappa$ と書く。
+これは $\operatorname{SL}_2$ 同変であり、第一項は
+$\langle\Theta_5,\Theta_{14},\Theta_{29}\rangle\simeq\operatorname{Sym}^2\C^2$
+である。従って $\kappa(\tau)$ は半単純非零、冪零非零、零の三層に分かれる。
+群作用と非零スカラー倍により、前二者をそれぞれ
+$\Theta_{14}$、$\Theta_5$ に正規化できる。
+
+トーラス固定五平面の記号を明示的に取り直す。
+\begin{align*}
+ K&=\Theta_{14}-2\Theta_{15}-4\Theta_{31}-2\Theta_{38},\\
+ r_0&=\Theta_{23},& r_1&=\Theta_{15}+2\Theta_{31}+\Theta_{38},\\
+ r_2&=\Theta_{31},&r_3&=\Theta_{15},&r_4&=\Theta_{38},\\
+ \Pi_i&=\langle K,r_i\rangle,&
+ \mathcal S_i&=\overline{\operatorname{SL}_2\cdot\Pi_i}\subset W_2.
+\end{align*}
+Weyl 反射により $\mathcal S_3=\mathcal S_4$ である。
+純二次階数二の分類で用いた $G_7,T_3$ を引き続き用いる。
+すなわち $G_7$ は $q\wedge u\wedge v$ 型の Gaussian 錐であり、
+$T_3$ は $e\wedge(h+\rho z)$ の $\operatorname{SL}_2$ 飽和閉包である。
+
+\begin{theorem}\label{thm:fourfold-pure-quadratic-six}
+全二十一方向に Jacobi 条件だけを課した純二次 Poisson スキームの被約台は
+\[
+ \bigl(\Pois(Y_4)\cap W_2\bigr)_{\mathrm{red}}
+ =G_7\cup\mathcal S_0\cup\mathcal S_1\cup\mathcal S_2
+       \cup\mathcal S_3\cup T_3.
+\]
+右辺は正確に六つの既約成分であり、次元は順に
+$7,4,4,4,4,3$ である。
+特に純二次の一般階数四部分からは、既知のトーラス固定四型以外の型は生じない。
+\end{theorem}
+
+証明には以下の三つの全切片を用いる。
+二次 Euler 基底の添字を順に
+\begin{equation}\label{eq:fourfold-quadratic-full-indices}
+ (5,7,8,9,14,15,16,18,22,23,24,29,30,31,33,36,37,38,46,47,49)
+\end{equation}
+と並べ、その係数を $x_0,\ldots,x_{20}$ とする。
+全 Jacobi 係数の線形包は四十次元である。
+以下の計算はこの全四十式を使う。
+
+\subsubsection{半単純切片}
+
+$x_0=x_{11}=0$, $x_4=1$ とすると、Jacobi ideal は
+\[
+ x_1=x_2=x_3=x_6=x_7=x_8=x_{10}=x_{12}=x_{14}=x_{15}
+   =x_{16}=x_{18}=x_{19}=x_{20}=0
+\]
+を含む。残る四変数はトーラス固定座標
+$(u_0,u_1,u_2,u_3,u_4)=(1,x_5,x_9,x_{13},x_{17})$ であり、
+残余 ideal は
+\begin{equation}\label{eq:fourfold-semisimple-torus-ideal}
+ \bigl((4+u_3)(u_1-u_4),\ u_2(2+u_4),\
+       (2+u_1)(u_3-2u_4),\ u_2(u_1-u_4),\ u_2(u_3-2u_4)\bigr)
+\end{equation}
+である。これは既に決定したトーラス固定 ideal の $u_0=1$ 切片なので、
+被約な五直線 $K+tr_i$ の和である。
+表示した十四線形式と\eqref{eq:fourfold-semisimple-torus-ideal}による ideal は
+全 Jacobi ideal と一致する。
+有理数上の標準基底は二十本となる。
+
+\subsubsection{冪零切片}
+
+$x_0=1$, $x_4=x_{11}=0$ とする。
+全 Jacobi ideal は、十一変数
+\[
+ x_{20},x_{19},x_{18},x_{17},x_{16},x_{14},x_{13},x_{12},x_9,x_7,x_5
+\]
+の消失と $2x_{10}=x_{15}$, $3x_2=x_6+x_{15}$ を含む。
+残る変数を
+\[
+ A=x_1,\quad B=x_3,\quad C=x_6,\quad D=x_8,\quad E=x_{15}
+\]
+と書けば、全残余 ideal は正確に
+\begin{equation}\label{eq:fourfold-nilpotent-quadratic-seven}
+ \begin{split}
+ (&DE+2B+6D,\ BE+2B-2D,\ CD-2B,\ 2BD-AE-4A,\\
+  &(C+2)(2C-E),\ BC+4B+2D,\ B^2+D^2+AE+4A)
+ \end{split}
+\end{equation}
+である。
+
+複素幾何点で $D\ne0$ と仮定する。
+第三式から $B=CD/2$、第一式から $E=-C-6$ が従い、
+第二式は $(C+2)^2=0$ を与える。
+従って $C=-2$, $E=-4$, $B=-D$ であるが、最後の式は $2D^2=0$ となり矛盾する。
+従って被約台では $B=D=0$ であり、残る条件は
+\[
+ (C+2)(2C-E)=0,\qquad A(E+4)=0.
+\]
+その解は正確に三直線である。
+元の Euler 座標に戻すと
+\begin{align}
+ N_0(t)&=\Theta_5-2\Theta_8-2\Theta_{16}-2\Theta_{24}-4\Theta_{36}
+                         +t\Theta_7,\label{eq:fourfold-nilpotent-line-zero}\\
+ N_1(t)&=\Theta_5+\tfrac t2(\Theta_8+\Theta_{16}+\Theta_{24})+t\Theta_{36},
+                                                    \label{eq:fourfold-nilpotent-line-one}\\
+ N_2(t)&=\Theta_5+\tfrac{t-2}{3}\Theta_8-2\Theta_{16}
+                         +\tfrac t2\Theta_{24}+t\Theta_{36}.
+                                                    \label{eq:fourfold-nilpotent-line-two}
+\end{align}
+最初の二直線の Pfaffian はそれぞれ
+\[
+ 3t\,a^2(ac-b^2),\qquad \tfrac34t(t+4)(ac-b^2)^2
+\]
+で、第三直線では恒等的に零である。
+この切片自体は非被約である。
+全 Jacobi ideal を $J_{\mathrm n}$、三直線の素 ideal の交わりを $R_{\mathrm n}$ とすると、
+直接の標準基底計算で
+\[
+ J_{\mathrm n}\subset R_{\mathrm n},\qquad
+ R_{\mathrm n}^{5}\subset J_{\mathrm n}
+\]
+も確認できる。これは純二次スキーム全体の厚みに関する主張ではなく、
+指定した冪零切片の計算である。
+
+\subsubsection{共変量零の切片}
+
+$x_0=x_4=x_{11}=0$ とすると、全十八変数の Jacobi ideal は被約で、
+次の三つの幾何的素 ideal の交わりに一致する。
+第一は $G_7$、第二は次の線形三次元空間 $P$ である。
+\begin{align*}
+ P=\langle\;&\tfrac12\Theta_8+\tfrac12\Theta_{16}+\tfrac12\Theta_{24}+\Theta_{36},\\
+             &\Theta_{15}+2\Theta_{31}+\Theta_{38},\quad
+               -2\Theta_{18}-\Theta_{30}-\Theta_{37}+\Theta_{47}\;\rangle.
+\end{align*}
+第三は
+\begin{align*}
+ U&=\tfrac13\Theta_8+\tfrac12\Theta_{24}+\Theta_{36},\\
+ V&=3\Theta_{18}+\tfrac32\Theta_{30}+\Theta_{37},\\
+ W&=\Theta_{15}-\tfrac16\Theta_{23}+\tfrac32\Theta_{31}+\Theta_{38}
+\end{align*}
+を用いた非退化二次錐
+\begin{equation}\label{eq:fourfold-zero-covariant-triangular-cone}
+ \{uU+vV+wW:3uv+w^2=0\}.
+\end{equation}
+三者の次元は $7,3,2$ である。
+
+この ideal 一致の入力は明示的である。
+$Q\wedge\wedge^2L$ の係数を $3\times6$ 行列 $Y$ と書くと、
+$G_7$ の ideal は $Y$ の全二次小行列式、および各行と二行の和についての
+Klein 二次式の偏極で生成される。
+これは $\operatorname{Cone}(\mathbf P^2\times\Gr(2,4))$ の幾何的素 ideal である。
+$P$ の ideal は表示した三列の左核、
+第三の ideal は $\langle U,V,W\rangle$ の左核と $3uv+w^2$ である。
+これらの交わりと全 Jacobi ideal はともに百十三本の同じ標準基底を持つ。
+従って数値的な標本や最小素分解の推測を用いずに、全零切片の一致が検証できる。
+
+\begin{proof}[定理\ref{thm:fourfold-pure-quadratic-six}の証明]
+三つの切片は\eqref{eq:fourfold-pure-quadratic-splitting}の
+$\operatorname{SL}_2$ 共変量の全軌道型を覆う。
+半単純切片は $\mathcal S_i$ に入る。
+冪零切片の三直線の包含を確認する。
+
+$f=a\partial_b+2b\partial_c+3c\partial_d$ とすると
+\[
+ \mathcal L_fK=N_0(0),\qquad \mathcal L_f^2K=0,
+\]
+かつ $\mathcal L_f^3r_i=c_i\Theta_7$、$\mathcal L_f^4r_i=0$ であり、
+\[
+ (c_0,c_1,c_2,c_3,c_4)=(-36,0,12,-12,-12).
+\]
+$c_i\ne0$ に対して
+\[
+ \varepsilon\exp(\varepsilon^{-1}\mathcal L_f)K
+ +\frac{6t}{c_i}\varepsilon^3
+           \exp(\varepsilon^{-1}\mathcal L_f)r_i
+ \longrightarrow N_0(t)
+ \qquad(\varepsilon\longrightarrow0)
+\]
+なので $N_0$ 全体は $\mathcal S_0,\mathcal S_2,\mathcal S_3$ に含まれる。
+また $\mathcal L_f\Theta_{14}=\Theta_5$、
+$\mathcal L_fr_1=\Theta_8+\Theta_{16}+\Theta_{24}+2\Theta_{36}$ であり、
+両者の二回目の $f$ 微分は零である。
+従って
+\[
+ \varepsilon\exp(\varepsilon^{-1}\mathcal L_f)
+       (\Theta_{14}+\tfrac t2r_1)\longrightarrow N_1(t)
+\]
+より $N_1\subset\mathcal S_1$ である。第三直線は
+\[
+ N_2(t)=-\frac{t+4}{12}f\wedge h
+                 +\frac{8-7t}{60}f\wedge z
+\]
+なので $T_3$ に含まれる。
+
+共変量零切片の $P$ は $r_1$ の $\operatorname{SL}_2$ 生成部分で、
+$\operatorname{Sym}^2\C^2$ と同型である。
+従って $\operatorname{SL}_2\cdot\C r_1$ は $P$ に稠密で、
+$P\subset\mathcal S_1$ となる。
+\eqref{eq:fourfold-zero-covariant-triangular-cone}は
+\[
+ e\wedge(h-\tfrac75z)=4V
+\]
+の二次元軌道閉包であり、$T_3$ に入る。
+実際、$uU+vV+wW$ の係数に対する $e,f,h$ の作用は順に
+\[
+ (0,-2w/3,u),\qquad(2w,0,-3v),\qquad(2u,-2v,0)
+\]
+であり、いずれも $3uv+w^2$ を保つ。非零点 $4V$ の軌道次元は二なので、
+既約な二次錐の全体がその閉包に一致する。
+これで全被約台の被覆が得られる。
+
+$G_7,T_3$ の既約性と次元は純二次階数二の分類で証明した。
+各 $\mathcal S_i$ の一般点では $\operatorname{SL}_2$ 安定化群は一次元トーラスであり、
+二次元の固定平面を加えた飽和の次元は四である。
+五平面の Weyl 軌道は四つであり、それらの全 $G$ 飽和は既に相異なる八次元全成分と分かっている。
+従って $\mathcal S_0,\ldots,\mathcal S_3$ も相異なる。
+これらは一般階数四なので $G_7,T_3$ に含まれず、
+$G_7$ は次元七なので他のいずれにも含まれない。
+$T_3$ は $G_7$ の外にあり、
+$q_2=e\wedge(h+2z)$ における全 Jacobi 接次元が七であることから、
+八次元全成分に含まれる $\mathcal S_i$ にも含まれない。
+よって表示した六つは正確に全既約成分である。
+\end{proof}
+
+\subsection{半単純な最高二次項に対する全低次補正}
+
+最高二次項を $q_i(t)=K+tr_i$ に固定し、
+\[
+ \mathcal F_{i,t}=\{(\beta_1,\beta_0)\in W_1\oplus W_0:
+             [q_i(t)+\beta_1+\beta_0,q_i(t)+\beta_1+\beta_0]=0\}
+\]
+とする。ここでは $\beta_1$ の全十六方向、$\beta_0$ の全六方向を使う。
+
+\begin{theorem}\label{thm:fourfold-semisimple-lower-fibers}
+各固定最高項に対する $\mathcal F_{i,t}$ は被約なアフィン空間であり、
+次で尽くされる。
+\begin{enumerate}
+ \item 下記の例外以外では $\mathcal F_{i,t}\simeq\A^4$ であり、
+       全ての構造は $q_i(t)$ の一意な平行移動である。
+ \item 次の四共鳴点では $\mathcal F_{i,t}\simeq\A^5$ であり、
+       全ての構造は $q_i(t)+cC_{i,t}$ の一意な平行移動である。
+\[
+\begin{array}{c|c|c}
+ i&t&C_{i,t}\\\hline
+ 0&3/2&\Theta_{54}+\Theta_{44}/6\\
+ 1&9/5&\Theta_{54}+\Theta_{44}/3\\
+ 1&3&\Theta_{54}\\
+ 2&9/2&\Theta_{54}+2\Theta_{44}/3
+\end{array}
+\]
+ \item $(i,t)=(1,2)$、すなわち $q_i(t)=\Theta_{14}$ では
+       $\mathcal F_{1,2}\simeq\A^8$ であり、その全点は Gaussian である。
+\end{enumerate}
+従って $\kappa$ が半単純非零である最高二次項に対する全 Poisson 補正は、
+この一覧と群作用・非零スカラー倍により尽くされる。
+\end{theorem}
+
+\begin{proof}
+次数別の Jacobi 方程式のうち最初の条件は
+$D_{q,1}(\beta_1)=[q,\beta_1]=0$ である。
+平行移動の四方向 $\mathcal L_{\partial_a}q,\ldots,\mathcal L_{\partial_d}q$ は
+常にその核に入る。全係数の計算は、全 $i,t$ で平行移動写像の階数が四であり、
+\[
+ \rank D_{q,1}=12
+\]
+が $(i,t)=(1,2)$ 以外で成り立つことを与える。
+この一点での階数は八である。
+また定数方向の写像 $D_{q,0}$ は四共鳴点以外では単射であり、
+共鳴点での核は正確に表の $\C C_{i,t}$ である。
+
+これらは一般標本だけの階数計算ではない。
+全係数行列に固定有理線形射影を施した正方行列を取り、
+その行列式を $t$ の多項式として計算する。
+定数方向の六次行列式は、非零有理数倍を除いて順に
+\begin{align*}
+ m_{0,0}&=t(t-15)(t+12)(2t-9)(2t-3),\\
+ m_{0,1}&=t(t-3)(t-2)(5t-9)^2(7t-15),\\
+ m_{0,2}&=t(t-9)(t-6)(2t-15)(2t-9),\\
+ m_{0,3}&=(t-6)(t+3)(2t-15)(2t-9)^2,\\
+ m_{0,4}&=t(t-15)(t-9)(t+9)(2t-3)
+\end{align*}
+となる。一次方向の十二次行列式は同様に
+\begin{align*}
+ m_{1,0}&=t^3(t-2)(t+3)(t+12)(2t-9)(2t-3),\\
+ m_{1,1}&=t^2(t-3)(t-2)^7(5t-9),\\
+ m_{1,2}&=t^3(t-9)(t-6)^4(2t-9),\\
+ m_{1,3}&=t^3(t-6)^3(t-2)(t+3)(2t-9)^2,\\
+ m_{1,4}&=t^3(t-18)(t-6)(t+9)(2t-3)
+\end{align*}
+であり、平行移動写像の四次行列式は
+\[
+\begin{array}{c|l}
+ i&m_{U,i}\\\hline
+ 0&(t-6)(t+3)^2\\
+ 1&(t-2)(2t-3)^2(4t-9)\\
+ 2,3&(t-9)(t-6)(t-3)^2\\
+ 4&(t-9)(t+3)^2
+\end{array}
+\]
+である。これらの全零点を正確な有理数計算で調べる。
+その一覧は
+\[
+\begin{array}{c|l}
+0&-12,-3,0,3/2,2,9/2,6,15\\
+1&0,3/2,9/5,2,15/7,9/4,3\\
+2&0,3,9/2,6,15/2,9\\
+3&-3,0,2,3,9/2,6,15/2,9\\
+4&-9,-3,0,3/2,6,9,15,18
+\end{array}
+\]
+であり、実際の階数低下は前述の四共鳴点と Gaussian 一点だけである。
+一覧の外では表示した行列式が階数の下界を与え、
+四つの独立な平行移動核が一次写像の階数の上界を与える。
+従って全 $t\in\C$ が尽くされている。
+
+Gaussian 一点以外では、$\beta_1$ から平行移動ベクトルを一意に復元できる。
+逆平行移動後は $q+C$ となり、残る全 Jacobi 条件は
+$[q,C]=0$ だけである。定数同士の括弧は零だから、
+共鳴点では自由な一係数が残り、その外では $C=0$ となる。
+消去は固定最高項上の多項式座標変換であるので、
+集合論だけでなく被約な $\A^4$ または $\A^5$ が得られる。
+
+$\Theta_{14}=\Gamma(B_0\wedge B_3\wedge1)$ の場合には
+\[
+ \Gamma\bigl((B_0+\ell_0)\wedge(B_3+\ell_3)\wedge1\bigr),
+                  \qquad (\ell_0,\ell_3)\in L\oplus L
+\]
+が Gaussian な八変数多項式族を与える。
+その一次係数への写像は階数八で、$D_{q,1}$ の全核に一致する。
+全八変数の Jacobi 恒等式を検算でき、$D_{q,0}$ は単射なので、
+各一次係数に対する定数補正はこの表示で一意に決まる。
+これで全 fiber が $\A^8$ と分かる。
+\end{proof}
+
+\subsection{三つの新しい全八次元成分}
+
+四共鳴点のうち $(1,9/5)$ は既知の $C^{\mathrm{oo}}_2$ を与える。
+残る三点から
+\begin{align*}
+ \eta_0&=K+\tfrac32r_0+\Theta_{54}+\tfrac16\Theta_{44},\\
+ \eta_1&=K+3r_1+\Theta_{54},\\
+ \eta_2&=K+\tfrac92r_2+\Theta_{54}+\tfrac23\Theta_{44}
+\end{align*}
+を取り、$H=G\times\mathbb G_m$、
+\[
+ \mathcal C^{(2)}_{8,j}=\overline{H\cdot\eta_j}\qquad(j=0,1,2)
+\]
+と定める。$H$ の第二因子は双ベクトルのスカラー倍である。
+
+\begin{theorem}\label{thm:fourfold-three-quadratic-components}
+$\mathcal C^{(2)}_{8,0},\mathcal C^{(2)}_{8,1},\mathcal C^{(2)}_{8,2}$ は
+相異なる八次元の全 Poisson 成分である。
+各々の一般点は次数二、階数四であり、
+$H$ の稠密開軌道上で全 Poisson スキームは被約かつ滑らかである。
+一般 $G$ 軌道次元は七、一般安定化群の単位成分は
+$h$ が生成する一次元トーラス $S$ である。
+これらは既知のトーラス固定四成分、二次開軌道成分 $C^{\mathrm{oo}}_2$、
+および最高次数四の全成分と異なる。
+\end{theorem}
+
+\begin{proof}
+全共鳴 fiber の計算から各 $\eta_j$ は Poisson である。
+全五十六 Euler 方向による Jacobi 微分、全八自己同型方向、
+さらにスカラー方向を直接計算すると
+\[
+\begin{array}{c|c|c|c|c}
+ &\rank D_{\eta_j}&\dim T_{\eta_j}\Pois(Y_4)&
+      \dim G\eta_j&\dim H\eta_j\\\hline
+ j=0,1,2&48&8&7&8
+\end{array}
+\]
+を得る。全 $G$ 作用の Lie 核は各々正確に $\C h$ である。
+実際の $H$ 軌道による下界八と全接次元の上界八が一致するので、
+各標本で全スキームは正則八次元となる。
+従ってその唯一の通過成分は $H$ 軌道閉包であり、
+指定した三閉包は全成分である。
+これは四十三方向に制限した接空間からの推論ではない。
+
+$\eta_0,\eta_2$ の chart 原点における Pfaffian は
+それぞれ $-1/6,-2/3$ である。
+$\eta_1$ の原点 Pfaffian は零だが、全多項式は
+\[
+ \operatorname{Pf}(\eta_1)
+ =3bc+9b^2c^2-9b^3d-9ac^3+9abcd
+\]
+であり、$(a,b,c,d)=(0,1,1,0)$ で十二となる。
+従って三者とも一般階数四である。
+
+既知トーラス固定四成分では全点の $G$ 軌道次元が六以下であるから、
+軌道次元七の三標本はそれらの外にある。
+三閉包は次数二以下の閉線形空間に含まれるので、
+一般次数四の全成分とも一致しない。
+一般階数二の全成分とは階数で異なる。
+
+三者相互および $C^{\mathrm{oo}}_2$ との分離には最高二次項を用いる。
+四つの共鳴点の最高項について $\kappa=\Theta_{14}$ と正規化した
+トーラス固定五座標は
+\begin{equation}\label{eq:fourfold-four-resonant-highest-rows}
+\begin{array}{c|rrrrr}
+ \eta_0&1&-2&3/2&-4&-2\\
+ \eta_1&1&1&0&2&1\\
+ \eta_2&1&-2&0&1/2&-2\\
+ C^{\mathrm{oo}}_2&1&-1/5&0&-2/5&-1/5
+\end{array}
+\end{equation}
+である。$G$ の平行移動と中心は最高二次項を変えない。
+半単純な $\kappa$ を同一視する $\operatorname{SL}_2$ 元は、
+共変量の符号を許せば $S$ の正規化群に属する。
+トーラス自身は表示した最高項を固定し、
+Weyl 反射と全体の符号反転を合成した作用は
+\[
+ (u_0,u_1,u_2,u_3,u_4)\longmapsto(u_0,u_4,u_2,u_3,u_1)
+\]
+である。表の各行はこの作用で固定され、相互に異なる。
+従って異なる行の非零スカラー倍は $G$ 同型でない。
+もし二つの成分が一致すれば、それぞれの稠密開 $H$ 軌道が交わるので矛盾する。
+最後に実際の $S$ 不変性と全 Lie 核 $\C h$ から、
+安定化群の単位成分は $S$ と分かる。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-three-quadratic-isomorphism}
+各 $\mathcal C^{(2)}_{8,j}$ の一般点は
+$\lambda\eta_j$、$\lambda\in\C^*$ に $G$ 同型である。
+同じ成分の二つの一般正規形が $G$ 同型であるための必要十分条件は
+$\mu=\pm\lambda$ である。
+従って一般同型類は $\C^*/\{\pm1\}$ で記述される。
+\end{proposition}
+
+\begin{proof}
+稠密開 $H$ 軌道による第一の表示は定義から従う。
+二つの一般正規形を移す元は安定化単位成分 $S$ を正規化する。
+平行移動表現 $\operatorname{Sym}^3\C^2$ の $S$ 重みは
+$3,1,-1,-3$ であり零を含まないので、正規化群に平行移動部分はない。
+Levi 部分の正規化群はトーラスと Weyl 反射からなる。
+最高二次項の非零半単純共変量を比較すると $\mu=\pm\lambda$ が必要である。
+
+逆に Weyl 反射は各 $\eta_j$ の最高二次項をその負号へ、
+定数項をそれ自身へ移す。
+chart の一様拡大を複素数 $\sqrt{-1}$ 倍に選ぶと、
+二次項は変わらず定数双ベクトルの符号だけが反転する。
+従ってこの二作用の合成が $\eta_j$ を $-\eta_j$ へ移す。
+よって二符号はいずれも実現される。
+\end{proof}
+
+\subsection{確定範囲と再現}
+
+純二次二十一方向の被約尽性と、半単純非零共変量を持つ最高項の
+全一次・定数補正は本節で完了した。
+一方、冪零または零の共変量を持つ最高項の全低次補正、
+最高二次項が零の一般階数四層は、本節の尽性定理には含めない。
+純二次成分の分類だけを、次数二以下の全 Poisson 成分の尽性へ読み替えない。
+
+\path{scripts/verify_fourfold_quadratic_classification.py} は
+Euler 基底から全式を再構成し、三切片の幾何的素 ideal の交わり、
+半単純五直線の全パラメータでの階数、八変数 Gaussian 恒等式、
+四共鳴点の全五十六方向の Jacobi 微分、全群作用、Pfaffian、Weyl 作用を検証する。
+三切片の検証には有理数上の Singular を用いる。
+検証器と証明書を保存しており、有限体の標本・数値計算・有限次 jet は用いない。
+形式証明器による検証や包括的な外部新規性確認を行ったという主張ではない。

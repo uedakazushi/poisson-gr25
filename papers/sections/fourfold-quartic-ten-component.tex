@@ -1,0 +1,258 @@
+% !TeX root = ../poisson-gr25.tex
+\section{四様体の四次十次元成分と一般重複度四}
+\label{sec:fourfold-quartic-ten-component}
+
+四次係数が非零の開部分には、先に構成した
+$C_4^{\mathrm{oo}},D_A,D_B,D_C$ 以外にも
+一般階数四の成分が存在する。
+本節では六次元の線形 Poisson 空間から十次元の全成分を構成し、
+その一般の非被約構造、二つの有理同型不変量、Gaussian 境界を決定する。
+四次開部分の全成分の尽性はここでは主張しない。
+
+\subsection{六次元線形模型と成分性}
+
+以下では
+\[
+ Q_0=ac-b^2,\qquad Q_1=ad-bc,\qquad Q_2=bd-c^2
+\]
+とおき、$G=\operatorname{Aut}(Y_4)$、$H=G\times\mathbb G_m$ とする。
+第二因子は双ベクトルのスカラー倍である。
+Euler 表示により
+\begin{align*}
+ L_6&=Q_0\wedge\wedge^2\langle Q_1,Q_2,a,b\rangle\\
+ &=\langle\Theta_1,\Theta_0,\Theta_2,\Theta_6,\Theta_{11},\Theta_7\rangle,\\
+ q_s&=\Theta_1+\Theta_0+\Theta_{11}+s\Theta_7
+ \qquad(s\in\C)
+\end{align*}
+と定義する。
+
+\begin{theorem}\label{thm:fourfold-quartic-ten-component}
+$L_6$ は全ての元が Poisson である六次元線形空間である。
+その $G$ 飽和閉包
+\[
+ \mathcal C_{10,4}=\overline{G\cdot L_6}
+       =\overline{H\cdot\{q_s:s\in\C\}}
+\]
+は全 Poisson スキームの十次元既約成分であり、一般階数は四である。
+既に認証した次元八または九の階数四成分とは相異なる。
+被約な成分 $\mathcal C_{10,4}$ は有理的である。
+
+全 Poisson スキームの $\mathcal C_{10,4}$ に沿う一般接次元は十二であり、
+一般横断 Artin 環の Hilbert 関数は $(1,2,1)$、長さは四である。
+従ってこの成分に沿う全スキームは一般に非被約で、一般重複度は四である。
+\end{theorem}
+
+まず成分性の全方向での証明を与え、一般重複度は次項で証明する。
+\begin{proof}[成分性の証明]
+表示した六つの Euler 双ベクトルの全相互 Schouten 括弧は零である。
+従って $L_6$ の全点が Poisson である。
+さらに
+\begin{equation}\label{eq:fourfold-ten-Pfaffian}
+ \operatorname{Pf}
+ (A\Theta_1+B\Theta_0+C\Theta_2+D\Theta_6+E\Theta_{11}+F\Theta_7)
+       =(BE+CD-AF)Q_0^3
+\end{equation}
+という全係数恒等式が成り立つ。
+特に $\operatorname{Pf}(q_s)=(1-s)Q_0^3$ なので、$s\ne1$ のとき階数四である。
+
+$q_2$ で全 $56$ 方向の Jacobi 微分の階数は $44$、
+$G$ 軌道は八次元、$H$ 軌道は九次元である。
+さらに $\partial_s q_s=\Theta_7$ を加えた族の微分は十次元となる。
+従って $H\cdot\{q_s\}$ の閉包は正確に十次元である。
+
+この十次元の族の接空間を除いた全法接空間は、$q_2$ で次の二方向を持つ。
+\[
+ N_1(2)=\Theta_{15}-\Theta_3+2\Theta_{10}-3\Theta_{13}-3\Theta_9+\Theta_{14},
+ \qquad N_2(2)=\Theta_{21}+6\Theta_4-8\Theta_{16}.
+\]
+全 $44$ 像方向を消去した二次障害イデアルは、正確に
+\[
+                         (2y^2-z^2,yz)
+\]
+である。その二次式は正則列をなし、全一次倍は全三次式を張る。
+従って族の十接方向に横断するアフィン切片と全 Poisson スキームとの交わりは、
+$q_2$ で零次元である。
+十個の横断切断による局所次元の不等式から、全局所次元は高々十となる。
+実際の十次元族による下界と合わせ、表示の閉包は全既約成分である。
+これは二次障害から高次全イデアルの表示を推測する論法ではなく、
+零次元の接錐による局所次元上界を用いた成分性の証明である。
+
+$Q_0=0$ の安定化群を $P\subset G$ とすると、その Lie 代数は
+$\langle\partial_d,f,h,z\rangle$ であり、$\dim P=4$ である。
+$P$ は $L_6$ を保つので、$G\times^P L_6$ は十次元である。
+その像は上の十次元成分を含むから、二つの飽和閉包は一致する。
+
+階数四の点では、式 \eqref{eq:fourfold-ten-Pfaffian} の退化因子の支持から
+$Q_0=0$ の移動像が復元できる。
+従って $G\times^P L_6\to\mathcal C_{10,4}$ は一般に単射である。
+$G/P$ は、最高二次形式の軌道 $\mathbb P^1$ と、それぞれの根基方向を除いた
+三つの平行移動で記述できるので、有理四次元多様体である。
+$G\times^P L_6$ はその上の階数六ベクトル束であり、
+その全空間と双有理な $\mathcal C_{10,4}$ も有理的である。
+\end{proof}
+
+\subsection{全族上の恒等式による一般重複度}
+
+接次元十二と一標本の二次障害だけでは、一般重複度は決まらない。
+本項では全 $\C[s]$ 上の核と像補正を示し、一般点の関数体上で判定する。
+
+全 $128$ 独立 Jacobi 二次式による二次写像を $J$ とし、
+$D_s=dJ_{q_s}$ と書く。二つの多項式法方向を
+\begin{align*}
+ N_1(s)&=\Theta_{15}-\Theta_3+s\Theta_{10}
+                   -3\Theta_{13}-3\Theta_9+\Theta_{14},\\
+ N_2(s)&=(s-1)\Theta_{21}+2(s+1)\Theta_4-4s\Theta_{16}
+\end{align*}
+とする。全 $\C[s]$ 上で $D_sN_1(s)=D_sN_2(s)=0$ が成り立つ。
+八つの $G$ 方向、スカラー方向、$s$ の変化と合わせた十二方向は、
+$s=2$ で独立である。従って一般に全 Jacobi 核は十二次元であり、
+これは一標本から階数上界を推定した結果ではない。
+
+さらに、次の多項式 Euler ベクトル $\eta(s)$ は
+\begin{equation}\label{eq:fourfold-ten-generic-image-identity}
+                 D_s\eta(s)=sJ(N_1(s))+4J(N_2(s))
+\end{equation}
+を満たす。
+\begin{align*}
+ \eta(s)={}&-4\Theta_4+(4s^2+4s)\Theta_5-4s\Theta_8-4\Theta_{12}
+        +4s\Theta_{16}+(-12s^2+4s)\Theta_{17}\\
+ &-3s\Theta_{18}+s\Theta_{19}+(-8s^2+8s)\Theta_{24}
+        -s\Theta_{25}-s\Theta_{29}\\
+ &+(-8s^2+8s)\Theta_{41}-s^2\Theta_{42}-s\Theta_{48}.
+\end{align*}
+従って全法二次障害の階数は一般に高々二である。
+$s=2$ の二つの独立な障害による下界と合わせ、正確に二である。
+一般点の関数体上では、その二次イデアルを
+\begin{equation}\label{eq:fourfold-ten-generic-normal-quadrics}
+                         (4y^2-sz^2,yz)
+\end{equation}
+と取れる。この二次式の四つの一次倍の係数行列式は $\pm4s$ であり、
+一般には非零である。
+
+\begin{proof}[一般重複度の証明]
+成分の一般点の関数体を有限分離拡大し、上の優越的な族から得られる法座標を用いる。
+全像方向を形式的陰関数定理で消去すると、全法イデアル
+$I\subset K[[y,z]]$ を得る。
+その二次部分は式 \eqref{eq:fourfold-ten-generic-normal-quadrics} で尽くされる。
+この二つを先頭項に持つ実際の二つの形式方程式を $g_1,g_2\in I$ とする。
+先頭二次式が正則列なので
+\[
+ K[[y,z]]/(g_1,g_2)
+\]
+の随伴次数付き環は二次正則列の商で、Hilbert 関数は $(1,2,1)$、
+極大イデアルの三乗は零である。
+任意の追加方程式の二次項は $g_1,g_2$ の定数係数線形結合で消せるため、
+残りは三次以上であり、この商では既に零となる。
+従って $I=(g_1,g_2)$ であり、全法環の長さは四である。
+この長さは分離的な関数体拡大で変わらないので、元の成分の一般重複度も四となる。
+全完成局所環が滑らかな十変数と固定 Artin 環の積であるとは主張しない。
+\end{proof}
+
+補助的に、$q_0$ 自身の全局所次元も十であることを確認できる。
+$H$ の九軌道方向を除いた全法接三方向は
+\[
+ \Theta_7,\quad
+ \Theta_{15}-\Theta_3-3\Theta_{13}-3\Theta_9+\Theta_{14},\quad
+ \Theta_{21}-2\Theta_4
+\]
+である。これらの係数を $(x,y,z)$ とすると、二次初期式は $y^2,yz$。
+全 $44$ 像方向の二次・三次補正を構成し、同じ障害方程式の二次項を
+先に線形消去すると、真正な三次初期式 $z^3$ を得る。
+従って全初期イデアルは $(y^2,yz,z^3)$ を含み、法局所次元は高々一となる。
+$q_s$ の実際の族による下界から全局所次元は十である。
+任意の障害式の三次斉次部分だけを抜き出して初期式とした計算ではない。
+この点を通る全成分の唯一性や、境界の完成局所環は未決である。
+
+\subsection{一般同型の二つの有理不変量}
+
+\begin{proposition}\label{prop:fourfold-quartic-ten-isomorphism}
+$s,t\ne1$、$\lambda,\mu\ne0$ とする。
+\[
+  \lambda q_s\simeq_G\mu q_t
+       \quad\Longleftrightarrow\quad s=t,\quad\mu=\pm\lambda.
+\]
+各 $\lambda q_s$ の $G$ 安定化群は自明である。
+従って $\mathcal C_{10,4}$ の一般 $G$ 同型は、二つの有理不変量
+$(s,\lambda^2)$ で分類される。
+
+$L_6$ の係数を式 \eqref{eq:fourfold-ten-Pfaffian} の順序で書き、
+\[
+ B'=B-\frac{(C-D)^2}{4E},\qquad
+ F'=F-\frac{(C+D)^2}{4A}
+\]
+とおく。$AEB'\ne0$ の一般開部分では、その二不変量は
+\[
+                   s=\frac{AF'}{B'E},\qquad
+             \lambda^2=\frac{E^5}{A^2B'}
+\]
+で与えられる。
+\end{proposition}
+
+\begin{proof}
+階数四の正規形間の同型は、退化因子の支持 $Q_0=0$ を保つ。
+$Q_0$ の最高項を保つ線形部分は Borel 群と中心トーラスであり、
+許される平行移動は根基方向の $\partial_d$ だけである。
+従って同型は $P$ 内に限られる。
+
+$f$ と $\partial_d$ は可換であり、全パラメータに対して
+\begin{align*}
+ \exp(t f)\exp(u\partial_d)q_s
+  ={}&\Theta_1+(1+t^2)\Theta_0+\Theta_{11}\\
+    &+(t+u)\Theta_2+(u-t)\Theta_6+(s+u^2)\Theta_7
+\end{align*}
+となる。正規形同士を比較すると、$\Theta_2,\Theta_6$ の係数から
+$t=u=0$ でなければならない。
+
+残る $h$ のトーラスのパラメータを $r$、一様拡大を $\delta$ とすると、
+$\Theta_1,\Theta_0,\Theta_{11},\Theta_7$ の係数の倍率は
+\[
+                   \delta^2,\quad\delta r^5,\quad\delta r,\quad r^6
+\]
+である。$\lambda q_s$ と $\mu q_t$ の比較は
+$r^4=1,\delta=r,\mu=\lambda r^2,t=s$ を与える。
+逆に $(a,b,c,d)\mapsto(a,-b,c,-d)$ が $q_s$ を $-q_s$ へ送るので、
+表示の条件は十分でもある。
+$\mu=\lambda$ では $r=\pm1,\delta=r$ となり、
+どちらも実際の四座標への作用
+$\delta\operatorname{diag}(r^3,r,r^{-1},r^{-3})$ は恒等変換である。
+従って安定化群は自明である。
+
+一般の $L_6$ 元については
+\[
+ t=-\frac{C-D}{2E},\qquad u=-\frac{C+D}{2A}
+\]
+を用いると、$C,D$ を零にし、残りの係数は $(A,B',E,F')$ になる。
+四つのトーラス重さを比較すると
+$s=AF'/(B'E)$、$\lambda^2=E^5/(A^2B')$ を得る。
+これらは $P$ 不変であり、復元される退化因子を介して一般の成分上の
+$G$ 同型不変量となる。
+\end{proof}
+
+\subsection{Gaussian 境界と四次分類への含意}
+
+$s=1$ では
+\[
+ q_1=Q_0\wedge(Q_1-b)\wedge(Q_2+a)
+\]
+が分解可能な Euler 三ベクトルとなり、Gaussian 成分に入る。
+この点の全 Jacobi 接次元は十七である。
+従って一般接次元十二からのこの跳躍は、実際の Gaussian 境界上で生じる。
+この一点の接次元だけから、通過する全成分や非被約交叉の構造は決定しない。
+
+また $\Theta_1$ は全十二の純三次方向と Schouten 可換であり、
+純三次の全 Jacobi 条件は独立な八二次式である。
+純三次階数四の点 $\Theta_0+\Theta_{11}$ に $\Theta_1$ を加えることが
+本節の族の入口となる。純三次全スキームの成分分解は、この証明の入力ではない。
+
+$\Theta_1$ の平行移動微分が張る三次部分空間は四次元であるが、
+$\Theta_0+\Theta_{11}$ はその外にある。
+従って階数四の条件だけから三次残余を平行移動で零にできると仮定すると、
+本節の全成分を失う。先の四次四成分と有限巡回群固定部分の五枝は有効な成果であるが、
+それらを全四次開部分の尽性へ読み替えることはできない。
+
+再現コードは \path{scripts/verify_fourfold_quartic_ten_component.py} である。
+\par
+証明書は \path{certificates/fourfold_quartic_ten_component.json} に置く。
+全相互 Jacobi、Pfaffian、全微分、二次正則列、全 $\Q[s]$ 上の像補正、
+同じ障害式からの三次初期式、群作用と一般同型の係数比較を再生成する。
+全四次成分の尽性、全特殊軌道と境界の完成局所環は別に残る。

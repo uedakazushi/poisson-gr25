@@ -1,6 +1,6 @@
 # 四様体の四次三成分と巡回群固定部分
 
-2026-12-06 / v0.16
+2026-12-07 / v0.19
 
 ## 確定した内容
 
@@ -50,4 +50,4 @@ Theta1点の全接次元は26。次数0,1,2,3,4の接方向は0,0,13,12,1であ�
 
 `python3 scripts/verify_fourfold_quartic_components.py`。Python、SymPy、python-flintと既存Euler/Schouten実装を使う。証明書生成と通常照合を実行した。別の検算でも三点の全Jacobi、全56方向、全G作用と成分分離を確認した。
 
-全31変数模型での残余成分、一般rank2成分、全境界軌道は別に調べる。新11次元rank2成分は [rank2と残余分類](fourfold_residual.md) を参照。形式証明器・外部査読・包括的な先行性確認は未実施。
+一般rank2成分の被約尽性は [全分類](fourfold_rank_two_classification.md) で完了した。rank4には三次残余を持つ [10次元成分](fourfold_quartic_ten_component.md) があり、本節の四次三成分で尽くすとは主張しない。残余の全成分と境界軌道は [全22変数模型](fourfold_rank_four_local.md) と最高次数による分類で調べる。形式証明器・外部査読・包括的な先行性確認は未実施。

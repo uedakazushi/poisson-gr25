@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-07",
+  "version": "v0.19",
+  "field": "Q and polynomial identities over Q[s]",
+  "family": "Theta1+Theta0+Theta11+s*Theta7",
+  "component_dimension": 10,
+  "family_and_H_differential_rank": 10,
+  "local_upper_bound": {
+    "base_full_Jacobi_rank": 44,
+    "base_full_tangent_dimension": 12,
+    "base_G_orbit_dimension": 8,
+    "base_H_orbit_dimension": 9,
+    "image_Euler_indices": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "complete_H_normal_basis": [
+      [
+        [
+          7,
+          "1"
+        ]
+      ],
+      [
+        [
+          3,
+          "-1"
+        ],
+        [
+          9,
+          "-3"
+        ],
+        [
+          13,
+          "-3"
+        ],
+        [
+          14,
+          "1"
+        ],
+        [
+          15,
+          "1"
+        ]
+      ],
+      [
+        [
+          4,
+          "-2"
+        ],
+        [
+          21,
+          "1"
+        ]
+      ]
+    ],
+    "quadratic_initial_equations": [
+      "y^2",
+      "y*z"
+    ],
+    "genuine_cubic_initial_equation": "z^3",
+    "cubic_equations_after_cancelling_all_quadratic_terms": [
+      [
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          "1"
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          "1"
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          "1"
+        ]
+      ],
+      [
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          "1"
+        ]
+      ]
+    ],
+    "initial_radical": "(y,z)",
+    "full_local_dimension_upper_bound": 10
+  },
+  "generic_structure": {
+    "parameter": "s",
+    "generic_normal_basis": [
+      [
+        [
+          3,
+          "-1"
+        ],
+        [
+          9,
+          "-3"
+        ],
+        [
+          10,
+          "s"
+        ],
+        [
+          13,
+          "-3"
+        ],
+        [
+          14,
+          "1"
+        ],
+        [
+          15,
+          "1"
+        ]
+      ],
+      [
+        [
+          4,
+          "2*s + 2"
+        ],
+        [
+          16,
+          "-4*s"
+        ],
+        [
+          21,
+          "s - 1"
+        ]
+      ]
+    ],
+    "polynomial_image_correction_eta": [
+      [
+        4,
+        "-4"
+      ],
+      [
+        5,
+        "4*s**2 + 4*s"
+      ],
+      [
+        8,
+        "-4*s"
+      ],
+      [
+        12,
+        "-4"
+      ],
+      [
+        16,
+        "4*s"
+      ],
+      [
+        17,
+        "-12*s**2 + 4*s"
+      ],
+      [
+        18,
+        "-3*s"
+      ],
+      [
+        19,
+        "s"
+      ],
+      [
+        24,
+        "-8*s**2 + 8*s"
+      ],
+      [
+        25,
+        "-s"
+      ],
+      [
+        29,
+        "-s"
+      ],
+      [
+        41,
+        "-8*s**2 + 8*s"
+      ],
+      [
+        42,
+        "-s**2"
+      ],
+      [
+        48,
+        "-s"
+      ]
+    ],
+    "identity": "dJ_q(eta)=s*J(N1)+4*J(N2)",
+    "polynomial_kernel_dimension_generically": 12,
+    "generic_full_Jacobi_rank": 44,
+    "generic_full_tangent_dimension": 12,
+    "generic_normal_quadratic_rank": 2,
+    "generic_normal_quadratic_ideal": [
+      "4*y^2-s*z^2",
+      "y*z"
+    ],
+    "cubic_multiples_determinant": "-4*s",
+    "generic_transverse_Hilbert_function": [
+      1,
+      2,
+      1
+    ],
+    "generic_transverse_Artin_length": 4,
+    "full_completed_local_product": "not asserted"
+  },
+  "geometry": {
+    "linear_Poisson_model_Euler_indices": [
+      1,
+      0,
+      2,
+      6,
+      11,
+      7
+    ],
+    "linear_model_dimension": 6,
+    "linear_model_stabilizer_Lie_indices": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "linear_model_Pfaffian": "(B*E+C*D-A*F)*(a*c-b^2)^3",
+    "linear_model_normalized_B": "B-(C-D)^2/(4*E)",
+    "linear_model_normalized_F": "F-(C+D)^2/(4*A)",
+    "linear_model_generic_rational_invariants": [
+      "A*Fprime/(Bprime*E)",
+      "E^5/(A^2*Bprime)"
+    ],
+    "Pfaffian": "(1-s)*(a*c-b^2)^3",
+    "rank_four_parameter_condition": "s != 1",
+    "Gaussian_boundary": "q_1=Q0 wedge (Q1-b) wedge (Q2+a)",
+    "boundary_s_one_full_tangent_dimension": 17,
+    "unipotent_action_cubic_coefficients": {
+      "Theta0": "1+t^2",
+      "Theta11": "1",
+      "Theta2": "t+u",
+      "Theta6": "u-t"
+    },
+    "unipotent_action_quadratic_Theta7": "s+u^2",
+    "torus_weights_h_and_uniform_dilation": [
+      [
+        1,
+        "0",
+        "2"
+      ],
+      [
+        0,
+        "5",
+        "1"
+      ],
+      [
+        11,
+        "1",
+        "1"
+      ],
+      [
+        2,
+        "3",
+        "1"
+      ],
+      [
+        6,
+        "3",
+        "1"
+      ],
+      [
+        7,
+        "6",
+        "0"
+      ]
+    ],
+    "generic_G_isomorphism": "lambda*q_s ~ mu*q_t iff s=t and mu=+/-lambda",
+    "rank_four_normal_form_G_stabilizer": "trivial",
+    "generic_G_quotient_parameters": [
+      "s",
+      "lambda^2"
+    ],
+    "cubic_translation_image_dimension": 4,
+    "cubic_symbol_outside_translation_image": true,
+    "pure_cubic_Jacobi_quadratic_count": 8,
+    "all_twelve_pure_cubic_directions_compatible_with_Theta1": true
+  },
+  "component_uniqueness_at_base": "not asserted",
+  "full_quartic_exhaustiveness": "not proved; the former four rank-four components are not exhaustive"
+}

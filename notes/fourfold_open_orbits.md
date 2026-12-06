@@ -1,10 +1,10 @@
 # 四様体の追加二成分と一般同型分類
 
-2026-12-07 / v0.18
+2026-12-07 / v0.19
 
 ## 結論と証明の所在
 
-四様体の全Poissonスキームに、相異なる8次元成分を二つ追加した。両者は一般rank4、G=Aut(Y)軌道次元7、G×Gmの開軌道を持つ。既知のT固定部分からの四成分では全点G軌道≤6なので別であり、新二成分はchart多項式次数2/4で区別する。この節で扱う全成分はGaussian16と8次元六つ。さらに [四次三成分](fourfold_quartic_components.md) と [11次元rank2成分](fourfold_residual.md) があり、さらに [新七次元二成分と階数二尽性](fourfold_rank_two_classification.md) を加え、研究全体の下界は13である。rank4の尽性は未証明。
+四様体の全Poissonスキームに、相異なる8次元成分を二つ追加した。両者は一般rank4、G=Aut(Y)軌道次元7、G×Gmの開軌道を持つ。既知のT固定部分からの四成分では全点G軌道≤6なので別であり、新二成分はchart多項式次数2/4で区別する。この節で扱う全成分はGaussian16と8次元六つ。さらに [四次三成分](fourfold_quartic_components.md) と [11次元rank2成分](fourfold_residual.md) があり、さらに [新七次元二成分と階数二尽性](fourfold_rank_two_classification.md) を加え、[rank4の10次元成分](fourfold_quartic_ten_component.md) と [二次型の三成分](fourfold_quadratic_classification.md) を含め、研究全体の下界は17である。rank4の尽性は未証明。
 
 主原稿 `sec:fourfold-open-orbits`、成分性は `thm:fourfold-two-open-orbit-components`、一般同型条件は `prop:fourfold-open-orbit-isomorphism`。証明全文は原稿に置く。
 
