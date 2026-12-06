@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "field": "Q",
+  "restriction": "All free coordinates of weights 3 through 8 are zero",
+  "ambient_mixed_free_coordinates": 94,
+  "free_B_indices": [
+    2,
+    23,
+    28,
+    48,
+    53,
+    72,
+    123
+  ],
+  "free_source_coordinates": [
+    2,
+    23,
+    27,
+    46,
+    50,
+    66,
+    109
+  ],
+  "generator_count": 283,
+  "generator_terms": 6015,
+  "degree_statistics": [
+    {
+      "ordinary_degree": 4,
+      "generators": 7,
+      "terms": 30
+    },
+    {
+      "ordinary_degree": 5,
+      "generators": 28,
+      "terms": 237
+    },
+    {
+      "ordinary_degree": 6,
+      "generators": 52,
+      "terms": 594
+    },
+    {
+      "ordinary_degree": 7,
+      "generators": 67,
+      "terms": 1070
+    },
+    {
+      "ordinary_degree": 8,
+      "generators": 44,
+      "terms": 1078
+    },
+    {
+      "ordinary_degree": 9,
+      "generators": 38,
+      "terms": 992
+    },
+    {
+      "ordinary_degree": 10,
+      "generators": 35,
+      "terms": 1290
+    },
+    {
+      "ordinary_degree": 11,
+      "generators": 11,
+      "terms": 637
+    },
+    {
+      "ordinary_degree": 12,
+      "generators": 1,
+      "terms": 87
+    }
+  ],
+  "expanded_family_and_equations_sha256": "b8eff0c843be47289cf75d971974c03393a6f61c99190c4bca5e3a721c1a8daa",
+  "radical_quadric": [
+    [
+      [
+        0,
+        6
+      ],
+      "-1"
+    ],
+    [
+      [
+        2,
+        4
+      ],
+      "1"
+    ],
+    [
+      [
+        2,
+        5
+      ],
+      "-1"
+    ]
+  ],
+  "quadric_rank_over_Q": 4,
+  "all_generators_divisible_by_quadric": true,
+  "cube_membership_identity": [
+    [
+      0,
+      [
+        [
+          [
+            2,
+            2
+          ],
+          "2"
+        ]
+      ]
+    ],
+    [
+      1,
+      [
+        [
+          [
+            0,
+            1
+          ],
+          "-11/2"
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          "-3/4"
+        ]
+      ]
+    ],
+    [
+      4,
+      [
+        [
+          [
+            0,
+            6
+          ],
+          "41/16"
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          "-1"
+        ]
+      ]
+    ],
+    [
+      6,
+      [
+        [
+          [
+            0,
+            6
+          ],
+          "-1"
+        ]
+      ]
+    ],
+    [
+      33,
+      [
+        [
+          [
+            2
+          ],
+          "-1"
+        ]
+      ]
+    ]
+  ],
+  "cube_membership_verified": true,
+  "quartic_rank": 7,
+  "quartic_rank_with_quadric_squared": 8,
+  "quadric_nilpotence_order_in_restricted_ring": 3,
+  "reduced_dimension": 6,
+  "reduced_description": "A3 times the affine rank-four quadric cone",
+  "full_mixed_exhaustion_proved": false,
+  "ambient_nonreducedness_inferred_from_restriction": false
+}

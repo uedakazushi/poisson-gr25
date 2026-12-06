@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.6
+2026-12-06 / v0.7
 
 ## 数学的計算
 
@@ -27,6 +27,12 @@ python3 scripts/verify_nonlinear_rank_four.py
 python3 scripts/verify_pure_exhaustiveness.py --singular Singular
 python3 scripts/verify_mixed_finite_stabilizer.py
 python3 scripts/verify_quadratic_branches.py --singular Singular
+python3 scripts/verify_mixed_high_weights.py
+python3 scripts/verify_nonreduced_component.py
+python3 scripts/verify_mixed_fixed_directions.py
+python3 scripts/verify_mixed_low_weights.py
+python3 scripts/verify_mixed_branch_a.py
+python3 scripts/verify_mixed_branch_b.py
 ```
 
 `verify_torus.py` は有理数上で核関係、Jacobi idealの9生成元との一致、lex Gröbner基底、12枝、位数10の置換安定化群、Pfaffian因数分解、Casimir、cyclic Gaussian点の係数1/2、軌道次元20を検算する。実行済みでPASS。
@@ -87,12 +93,12 @@ python3 scripts/verify_borel_reduction.py \
 
 ## 純尽性、三つの追加成分と局所スキーム
 
-v0.6では次の6本を今回実行し、保存JSONとの完全一致を確認した。既存15本の全てを今回再実行したという意味ではない。新しい証明は原稿へ統合し、独立な論理レビューも行った。形式証明器による検証は未実施。
+次の6本は保存JSONとの完全一致を実行確認した資産である。現在の変更に対する再実行対象は、下記の法錐・最低次数・二つの階数6成分の4本とする。既存コードの全てを今回再実行したという意味ではない。原稿の論理点検と形式証明器による検証を区別する。
 
 | 検証コード | 今回確認した内容 |
 | --- | --- |
 | `verify_pure_exhaustiveness.py` | 純−階数4模型のJacobi階数96・軌道11・法19、25二次式89項、SingularによるI2=A∩Nの双方向包含（標準基底76/45）、純＋階数4模型の接空間26、階数2三軌道と二つの階数4への一次族 |
-| `verify_nonlinear_rank_four.py` | 五パラメータ有理族の全11変数Jacobi/Pf6恒等式、標本orbit22/族25/Jacobi225、Pf4=456、二つの5変数有理グラフによる局所上界、旧族との正規化群商での階数8対≤7、両族の一般Ga²安定化群 |
+| `verify_nonlinear_rank_four.py` | 五パラメータ有理族の全11変数Jacobi/Pf6恒等式、標本orbit22/族25/Jacobi225、Pf4=456、二つの5変数有理グラフによる局所上界、旧族との正規化群商での階数8対≤7、両族の一般安定化群の単位成分Ga² |
 | `verify_mixed_finite_stabilizer.py` | 次数6族の全13次数のJacobi係数、cocharacter恒等式、基点orbit24/族25/Jacobi227、非零Pf4=-50、t=1のPf6恒等0とorbit＋scale25、射影開軌道 |
 | `verify_quadratic_branches.py` | D20開軌道点の18変数40二次障害を再計算、指定七素idealの交わりK、二つのLaurentグラフの飽和一致、I2⊂KとKの42標準基底各4乗∈I2、全42順序付き対の非包含。二次障害錐の根基は6次元3枝＋5次元4枝 |
 | `verify_mixed_high_weights.py` | 最高二次数の13方向と二次補正を再生成、48二次式＋15三次式の全Jacobi ideal、根基19生成元の各3乗の所属恒等式、四線形枝への恒等代入、平方自由単項式idealの四成分、f²非所属・f³所属による閉制限の位数3冪零元。四指定標本の全Jacobi接空間・G/H軌道・Pf6恒等消滅・非零Pf4も確認。Python標準ライブラリだけで検証 |
@@ -109,6 +115,19 @@ Singularの `sat` と `sat_with_exp` の返り値を区別する。4.4.1では `
 
 楕円族の境界計算は `python3 scripts/verify_elliptic_component.py --boundaries` で再現できる。指定6点の有理数上の接空間次元26,26,26,32,32,36を実行確認した。幾何学的なtheta group同定、Borel退化、負根群の多項式積分解は原稿の証明を入力とし、数値計算だけの結論としない。
 
+## 法錐の固定方向と二つの階数6成分
+
+2026-12-06に次の4本を通常モードで実行し、保存JSONとの完全一致を確認した。全てPython標準ライブラリのみ。法錐のBorel固定点定理による尽性保証と、各族の成分性の論理も独立に点検した。既存21本を全再実行したとは報告しない。
+
+| 検証コード | 厳密計算と証明への入力 |
+| --- | --- |
+| `verify_mixed_fixed_directions.py` | 全Jacobi階数146、H軌道12、94法基底、四単純正根の同時作用階数87、U_+不変空間7次元、T0指標の重複度1,2,2,2、各固定方向族の全Jacobi恒等式。全混合成分の射影法錐が四族に交わる結論は本文のBorel固定点定理の証明を併用 |
+| `verify_mixed_low_weights.py` | 元240変数5656式から低次数7変数閉部分を再生成。283式・6015項・次数4〜12、全式がDeltaで割れること、Delta³の5項所属恒等式、Delta²非所属をQ上で検証。探索時のSingularに依存しない |
+| `verify_mixed_branch_a.py` | 3パラメータ有理族の分母払い後の全Jacobi係数、接26/G・H軌道22/族微分25、二・三次障害零と四次d⁴の係数16875/32、rank6、一般安定化群の単位成分Ga²、A³a全体包含の共役・トーラス式。独立な補空間による四次障害と有理族全Jacobiの再検算も行った |
+| `verify_mixed_branch_b.py` | 全21変数ansatzのJacobi234係数行と26式の全行空間一致、4パラメータ有理族の分母払い後の26恒等式、接27/G22/H23/族微分27、Pf6=32、A³b全体包含。別標本のG/H軌道23/24を一般値としない |
+
+低次数閉部分の式は `python3 scripts/verify_mixed_low_weights.py --write-equations /tmp/gr25-low-weights.json` で再生成できる。一般の94変数idealの完全展開や最小素分解を実行済みとは扱わない。C_25,6で四次d⁴が現れることから、一般横断環の長さ4や唯一の成分は結論しない。全境界・特殊軌道の分類も未完成。
+
 ## 組版
 
 ```sh
@@ -117,7 +136,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-06の統合版はLuaLaTeXで80ページへ組版し、最終ログに未解決参照・Overfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、表紙と新しい純尽性・非線形成分・有限安定化群成分・13変数分解・長さ8の横断環の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
+2026-12-06のv0.7統合版はLuaLaTeXで90ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、表紙、四固定中心と最低次数閉部分、二つの一般階数6成分の主要ページを画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

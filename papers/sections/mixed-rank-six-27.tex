@@ -1,0 +1,211 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.7
+\section{第二の27次元成分と3次元高次数枝の帰属}
+\label{sec:mixed-rank-six-27}
+
+最高二次数の閉部分に現れる3次元枝の一方から、標準成分とは異なる
+27次元の成分が得られる。本節では全方向の変形を明示的な有理族へ延長し、
+有限次数の障害消滅に依存せず成分性を証明する。
+$G=\operatorname{PGL}_5$、$H=G\times\C^*$とし、第二因子はスカラー倍で作用する。
+$B_i$は本稿の外積生成系の0始まりの添字を用いる。
+
+\subsection{基点と四つの法方向}
+
+最高二次数の基底$U_i$を用いて
+\[
+ q_b=\pi_{\mathrm m}+U_4+2U_5+3U_{11}
+\]
+と置く。これは自由座標$\{x_4,x_5,x_{11}\}$を持つ3次元枝の点である。
+次のbivectorを定める。
+\begin{align*}
+ R={}&15B_{55}+15B_{30}-3B_{19}+12B_{20}+2B_{21}
+       -10B_{35}-15B_{13}-8B_{22},\\
+ q_*={}&q_b+R+B_2.
+\end{align*}
+$q_b,R,B_2$は互いにcompatibleなPoisson構造である。
+特に$q_b+sR+rB_2$は二つの独立なパラメータ$s,r$を持つ線形Poisson族となる。
+
+$q_*$における全Jacobi接空間の中に、次の四つの方向を取る。
+\[
+ V_0=B_2,\qquad V_1=B_{24}+B_{12}.
+\]
+\begin{align*}
+ V_2={}&2B_{84}-4B_{32}-4B_6+3B_{10}+35B_1+135B_0\\
+       &\quad-4B_{57}-40B_{23}-6B_{36}+4B_{83},\\
+ V_3={}&B_{201}+10B_1+15B_{174}+45B_0-2B_{36}\\
+       &\quad+5B_{83}+5B_6-75B_{16}.
+\end{align*}
+全252方向を用いた厳密な線形代数により、
+\begin{equation}\label{eq:mixed27-ranks}
+ \begin{gathered}
+ \dim T_{q_*}\Pois(X)=27,\qquad
+ \dim Gq_*=22,\qquad \dim Hq_*=23,\\
+ \dim\bigl(T_{q_*}Hq_*+\langle V_0,V_1,V_2,V_3\rangle\bigr)=27.
+ \end{gathered}
+\end{equation}
+を得る。Jacobi微分の階数は225であり、四方向はいずれもその核に属する。
+以下でこれらの法方向が実際の四パラメータ族に積分されることを示す。
+
+\subsection{全Jacobi条件を満たす有理族}
+
+パラメータを$(u,v,b,t)$とし、
+\begin{gather*}
+ d=bt-3,\qquad
+ E=2b^2t^2+105b^2-3bt-9,\qquad
+ F=2b^2t^2+45b^2-7bt+3,\\
+ a=\frac{t}{6}+\frac{5b}{d},\qquad r=bt
+\end{gather*}
+と置く。族の定義域を
+\[
+ \Omega=\{(u,v,b,t)\in\mathbb A^4: dEF\ne0\}
+\]
+とする。原点は$\Omega$に属する。
+
+17個の補正係数$z_4,\ldots,z_{20}$を、次の有限な有理式で定める。
+まず
+\begin{gather*}
+ z_{20}=bt,\qquad z_{19}=-\frac{5b^2t}{d},\qquad z_6=z_{19},\qquad z_{10}=-15z_{19},\\
+ z_9=\frac{15bt}{d},\qquad z_{11}=\frac{6bt}{d},\qquad z_{12}=-\frac{9bt}{d},
+ \qquad z_{13}=\frac{bt}{d},\\
+ z_{14}=-\frac{4bt}{d},\qquad z_{17}=\frac{10bt}{d},\qquad
+ z_{15}=\frac{20bt(bt^2+30b-3t)}{3d^2},\\
+ z_{16}=\frac{(2bt^2+105b-6t)(2b^2t+bt^2+24b-3t)}{dE},
+ \qquad z_{18}=bz_{16}.
+\end{gather*}
+残る四係数は、補助式
+\begin{align*}
+ K&=10a+5b+z_{19}, &
+ c_7&=-12a^2+50ab+3az_{19}+10b^2
+\end{align*}
+を用いて
+\begin{align*}
+ z_5&=\frac{-z_{19}-Kc_7+(35a+10b)r}{1-r+bK}, &
+ z_7&=bz_5+c_7
+\end{align*}
+と定め、さらに
+\begin{align*}
+ L&=12a+5b+z_{19},\\
+ C_8&=vr+18a^2+141ab-3az_{18}+45b^2,\\
+ C_4&=-3z_5-3z_{19}+v(12a+20b+z_{19})-3az_{16},\\
+ z_4&=\frac{LC_8-C_4}{1-bL}, & z_8&=-bz_4-C_8
+\end{align*}
+とする。分母について
+\[
+ 1-r+bK=\frac{E}{3d},\qquad 1-bL=-\frac{F}{d}
+\]
+なので、全ての式は$\Omega$で定義される。
+添字列
+\begin{equation}\label{eq:mixed27-correction-indices}
+ (k_4,\ldots,k_{20})
+ =(0,1,6,8,12,13,16,19,20,21,22,23,34,35,36,83,176)
+\end{equation}
+に対して
+\begin{equation}\label{eq:mixed27-family}
+ \Psi(u,v,b,t)
+ =q_*+uV_0+vV_1+aV_2+bV_3+\sum_{j=4}^{20}z_jB_{k_j}
+\end{equation}
+と置く。
+
+\begin{proposition}\label{prop:mixed27-rational-family}
+式\eqref{eq:mixed27-family}は$\Omega$上の正則Poisson族である。
+原点では$\Psi(0)=q_*$であり、その四つの微分は
+\[
+ V_0,\quad V_1,\quad V_3-\frac53V_2,\quad \frac16V_2
+\]
+である。
+\end{proposition}
+
+\begin{proof}
+$z_j$は全て原点で2次以上であり、
+$a=t/6-5b/3+O((b,t)^3)$なので、基点と微分の主張が従う。
+Jacobi恒等式は全パラメータについて次の有限な計算で確認する。
+
+まず21個の独立な形式座標$\xi_0,\ldots,\xi_{20}$を用いて
+\[
+ q_*+\sum_{i=0}^3\xi_iV_i+\sum_{j=4}^{20}\xi_jB_{k_j}
+\]
+のJacobiを展開する。大セルの六座標の全単項式と20個の三重接ベクトルの
+係数を取ると、234個の非零係数行が得られる。
+これらは$\xi$について1次と2次の多項式であり、
+有理数上でその線形包の基底を取ると26式になる。
+全行の再生成と基底の一致を確認するので、一部の評価点や選択した障害写像への
+射影だけを検査しているのではない。
+
+式\eqref{eq:mixed27-family}の係数の共通分母として
+\[
+ D=6d^2EF,\qquad D(0)=-1458
+\]
+を取れる。$\xi=(u,v,a,b,z_4,\ldots,z_{20})$にこの族の係数を代入して
+全26式に$D^2$を掛けると、$u,v,b,t$の多項式として恒等的に零となる。
+共通分母の15項、21個の分子の計365項と26個の係数式を
+\path{certificates/mixed_branch_b.json}に保持し、
+\path{scripts/verify_mixed_branch_b.py}が標準ライブラリだけで
+全恒等式を再展開して検証する。これにより全大セルJacobi係数が消える。
+大セルが稠密で、対象が大域bivectorの族であることから、$X$全体でJacobiが消える。
+この検証は形式変形の有限次数までの打切りではない。
+\end{proof}
+
+\subsection{成分性と高次数枝の包含}
+
+\begin{theorem}\label{thm:mixed-rank-six-27-component}
+\[
+ C_{27,6}:=\overline{H\Psi(\Omega)}
+\]
+は全Poissonスキームの27次元既約成分の被約な台であり、
+$q_*$は全Poissonスキームの滑らかな点である。
+この成分は標準27次元成分と異なり、一般Poisson階数は6である。
+最高二次数の3次元枝
+\[
+ \pi_{\mathrm m}+\mathbb A^1U_4+\mathbb A^1U_5+\mathbb A^1U_{11}
+\]
+は$C_{27,6}$に含まれる。
+\end{theorem}
+
+\begin{proof}
+$H$と$\Omega$は既約である。作用写像
+$H\times\Omega\to\Pois(X)$の原点での微分は、
+命題\ref{prop:mixed27-rational-family}と式\eqref{eq:mixed27-ranks}により
+27次元の像を持つ。従ってその像の閉包は27次元以上である。
+一方、$q_*$の全Jacobi接空間は27次元なので、
+この点で局所次元と埋込次元は27に一致する。
+従って全Poissonスキームは$q_*$で滑らかであり、
+この点を通る成分は唯一である。その成分が$C_{27,6}$となる。
+
+大セルの点$(1,0,0,1,2,3)$では$q_*$の$6\times6$ Pfaffianが32である。
+従って$q_*$および$C_{27,6}$の一般点のPoisson階数は6となる。
+標準27次元成分の一般$G$軌道は20次元であり、
+軌道次元の下半連続性からその全ての点の軌道次元は20以下である。
+ところが$q_*$の$G$軌道は22次元であるから、両成分は異なる。
+既出のそれ以外の成分は26次元以下なので、それらとも異なる。
+
+包含を示す。線形Poisson平面$q_b+sR+rB_2$は$q_*$を通る。
+$q_*$を通る成分が唯一であることと平面の既約性から、
+この平面全体が$C_{27,6}$に含まれる。特に$q_b\in C_{27,6}$である。
+
+$H_i=E_{ii}-E_{44}$を0始まりの添字で用いると、
+対角Lie環の三元
+\[
+ H_0,\qquad 2H_2-H_1,\qquad H_3-H_1
+\]
+は線形空間$\langle\pi_{\mathrm m},U_4,U_5,U_{11}\rangle$を保存する。
+この順序の基底におけるLie微分の重みは
+\[
+ \begin{pmatrix}
+ -3&-1&-1&-1\\
+ -1&-4&1&-2\\
+ 1&-2&-2&-3
+ \end{pmatrix}
+\]
+である。スカラー方向の行$(1,1,1,1)$を加えた行列の行列式の絶対値は10であり、
+四係数が全て非零となる部分はこの係数トーラスの一つの軌道である。
+Lie微分と群作用の符号の違いは、この階数および軌道の結論に影響しない。
+従って三つの自由係数が全て非零である枝の稠密開部分は$Hq_b$に属する。
+$C_{27,6}$の$H$不変性と閉性により、枝の全体が同成分に含まれる。
+\end{proof}
+
+式\eqref{eq:mixed27-ranks}は有理数上の消去と非零有限体小行列式の双方で確認する。
+族の標本$(u,v,b,t)=(2,3,1,1)$では$G$軌道23次元、$H$軌道24次元であることも
+同じ検証コードで確認した。これは一般軌道次元の下界であり、
+一般安定化群や一般軌道次元の正確な値をこの標本だけから結論しない。
+本節は3次元高次数枝の一方の帰属を決定するが、
+全混合94変数idealの最小素分解を与えるものではない。

@@ -1,0 +1,244 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.7
+\section{全混合成分を捕捉する四つの法方向族}\label{sec:mixed-fixed-directions}
+
+第\ref{sec:classification-reduction}節の基点
+$q=\pi_{\mathrm m}=\pi_\lambda+\pi_\mu$において、
+$H=G\times\mathbf G_m$、$O=Hq$と置く。
+本節の目的は、全混合成分を漏らさず調べるための、
+軌道に沿う法錐の小さい中心を定めることである。
+これは特定の線形切片が全成分と交わるという主張ではない。
+
+\subsection{安定化群の法接空間表現}
+
+$U_+\subset G$を上三角冪単群とし、三次元トーラス
+\begin{equation}\label{eq:mixed-stabilizer-torus}
+ T_0=\left\{
+ \left(\operatorname{diag}(ab,a,c,b,1),a^{-2}b^{-1}\right):
+       a,b,c\in\C^*\right\}\subset H
+\end{equation}
+を取る。各元は$q$を固定する。
+実際、上三角の正根ベクトルは二つの最高ウェイトベクトルを消し、
+対角因子は両方に$a^2b$を掛ける。
+従って$K=U_+\rtimes T_0$は$q$の安定化群に含まれる連結可解群である。
+$\dim O=12$、$\dim H=25$なので、$\dim K=13$は安定化群の次元に等しく、
+$K=(H_q)^\circ$である。
+
+法接空間を
+\begin{equation}\label{eq:mixed-normal-representation}
+ N=T_q\Pois(X)/T_qO
+\end{equation}
+と書く。これは94次元の$K$表現である。
+行列単位の外積は、以下でも$\rho_2$による像を表す。
+
+\begin{proposition}\label{prop:mixed-fixed-normal-directions}
+$N^{U_+}$は次の七ベクトルの類を基底とする。
+\begin{equation}\label{eq:mixed-seven-fixed-vectors}
+\begin{array}{lll}
+ v_0=E_{12}\wedge E_{15},&
+ v_1=E_{13}\wedge E_{14},&
+ v_2=E_{13}\wedge E_{25},\\
+ v_3=E_{14}\wedge E_{24},&
+ v_4=E_{14}\wedge E_{35},&
+ v_5=E_{15}\wedge E_{34},\\
+ v_6=E_{24}\wedge E_{25}.&&
+\end{array}
+\end{equation}
+これらは正次数2の法接空間全体に一致する。
+$T_0$の指標を$a^rb^sc^t\leftrightarrow(r,s,t)$と書くと、
+\begin{equation}\label{eq:mixed-fixed-character-spaces}
+\begin{array}{c|c}
+ \text{指標}&\text{固有空間}\\ \hline
+ (-1,1,0)&\langle v_0\rangle\\
+ (0,0,-1)&\langle v_1,v_2\rangle\\
+ (0,-2,0)&\langle v_3,v_6\rangle\\
+ (-1,-1,1)&\langle v_4,v_5\rangle
+\end{array}
+\end{equation}
+である。特に、$\PP(N)$の$K$固定点集合を被約に取ると
+\begin{equation}\label{eq:mixed-four-fixed-loci}
+ F=\{[v_0]\}\ \sqcup\
+ \PP\langle v_1,v_2\rangle\ \sqcup\
+ \PP\langle v_3,v_6\rangle\ \sqcup\
+ \PP\langle v_4,v_5\rangle
+ \simeq\operatorname{Spec}\C\sqcup\PP^1\sqcup\PP^1\sqcup\PP^1
+\end{equation}
+となる。固定点部分スキームの被約性までは主張しない。
+\end{proposition}
+
+\begin{proof}
+第\ref{sec:classification-reduction}節の240変数スライスで、
+Jacobi一次写像の核を正次数ごとに取り、94個の法基底を得る。
+これらと軌道の12方向を併せた階数は106であり、
+全Jacobi微分の階数146と合わせて、全接空間を張ることが分かる。
+四つの単純正根$E_{12},E_{23},E_{34},E_{45}$の作用を、
+軌道方向を法としてこの94基底へ書き直す。
+これらを縦に並べた写像$N\to N^{\oplus4}$の階数は$\Q$上で87であり、
+その核は\eqref{eq:mixed-seven-fixed-vectors}の七方向と正確に一致する。
+単純正根が$\operatorname{Lie}(U_+)$を生成することと、標数零における
+冪単群の作用から、これは$N^{U_+}$である。
+
+$E_{ij}\wedge E_{kl}$の通常の対角ウェイトを$w=(w_1,\ldots,w_5)$とすると、
+$T_0$による指標は
+$(w_1+w_2-2,w_1+w_4-1,w_3)$である。
+七ベクトルに代入すれば表\eqref{eq:mixed-fixed-character-spaces}を得る。
+冪単群が直線を保存するとき、その直線上の指標は自明なので直線を点ごとに固定する。
+さらにトーラスが保存する直線は固有空間内にある。
+従って射影固定点の被約な集合は\eqref{eq:mixed-four-fixed-loci}である。
+
+計算は\path{scripts/verify_mixed_fixed_directions.py}で再現する。
+全94基底の$B_i$表示、四作用行列、七つの指標、
+有理数上の階数と非零小行列を
+\path{certificates/mixed_fixed_directions.json}に保存する。
+有限体の計算は非零小行列による階数の下界にだけ用い、
+核と像の全ての包含、階数の上界は$\Q$上で検証する。
+\end{proof}
+
+\subsection{軌道に沿う法錐と尽性}
+
+$D$を全Poissonスキームの被約な混合既約成分とする。
+命題\ref{prop:three-degenerations}により$O\subset D$である。
+軌道境界$\overline O\setminus O$を除いた$H$不変開集合上では、
+$O$は閉じた滑らかな部分多様体なので、法錐$C_OD$を取れる。
+その$q$上のファイバーを$(C_OD)_q$と書く。
+
+\begin{theorem}\label{thm:mixed-fixed-direction-exhaustion}
+任意の混合既約成分$D$に対し、
+\begin{equation}\label{eq:mixed-normal-cone-fixed-intersection}
+ \PP\bigl((C_OD)_q\bigr)\cap F\ne\varnothing.
+\end{equation}
+従って全混合成分の尽性を調べる際、軌道$O$に沿うblow-upの例外方向は、
+一点と三つの$\PP^1$からなる四族の近傍を調べれば、各成分を少なくとも一度捕捉する。
+複数の成分が同じ方向を共有することは排除していない。
+\end{theorem}
+
+\begin{proof}
+$H$は連結なので$D$を保存する。
+法錐の関手性から$(C_OD)_q$は$K$不変であり、
+$C_O\Pois(X)$を通じて$W/T_qO$へ閉じて埋め込まれる。
+Jacobi idealの一次項は法錐の次数1の関係となるので、その像は
+$N=\ker(d_qJ)/T_qO$に含まれる。
+
+$\dim D=12$ならば、$O\subset D$と次元の等しさから
+$D=\overline O$である。
+しかし$q$は既知の12次元より大きい混合成分にも属し、
+その成分は$\overline O$を真に含むので、これは$D$の極大性に反する。
+従って$\dim D>12$である。
+法錐は$D$と同じ次元を持ち、その全ファイバーは$H$の推移的作用により同型であるから、
+$(C_OD)_q$の次元は$\dim D-12>0$である。
+従って$\PP((C_OD)_q)$は非空な射影スキームである。
+
+その被約化は連結可解群$K$の作用を持つ非空な完備多様体である。
+必要なら一つの既約成分を取る。$K$は連結なのでその成分を保存する。
+Borel固定点定理\cite[Theorem~10.8]{MilneAG2008}により$K$固定点が存在する。
+命題\ref{prop:mixed-fixed-normal-directions}より、この点は$F$に属する。
+
+最後のblow-upに関する記述は、$D$の$O$に沿うblow-upの例外ファイバーが
+$\PP((C_OD)_q)$となることによる。
+ここで使っているのは法錐の射影化であり、法接空間全体や二次障害錐との同一視ではない。
+\end{proof}
+
+\begin{remark}\label{rem:fixed-directions-not-components}
+この定理は、94変数idealの最小素分解を完成したという意味ではない。
+また、次数7・8の13変数閉部分を全成分が通るという結論も与えない。
+法錐の一点を共有する二つの成分が、blow-up後には別の高次方向で分かれることもあり得る。
+全成分の尽性には、四族の各近傍で厳密な変換idealを調べ、
+全ての局所枝を既知成分または新しい明示族へ対応させる必要がある。
+\end{remark}
+
+\subsection{固定方向の実際のPoisson直線}
+
+表\eqref{eq:mixed-fixed-character-spaces}の一つの固有空間内で$v$を取ると、
+\begin{equation}\label{eq:mixed-fixed-linear-lifts}
+ q+t v\quad(t\in\C)
+\end{equation}
+はPoisson構造の一次族である。
+これは$v$の自己括弧と、同じ二次元固有空間内の二ベクトル間の括弧が零であることから従う。
+$q$との括弧は、七ベクトルがJacobi接空間に属するので零である。
+従って$F$の全点は全Poissonスキームの実際の法錐に現れ、
+その射影法錐の被約な$K$固定点集合も正確に$F$である。
+
+一方、七次元空間全体では交差括弧が非零となる組がある。
+全二次障害を$N^{U_+}$へ制限すると零になることも有理数上で確認できるが、
+これは高次障害の消滅を意味しない。
+特に、定理\ref{thm:mixed-fixed-direction-exhaustion}で得た方向$v$に対し、
+指定した直線\eqref{eq:mixed-fixed-linear-lifts}がその任意の成分$D$の内部にあるとは結論しない。
+同じ法方向を持つことと、同じ代数的な変形族に属することは別である。
+
+\subsection{最低次数の七変数閉部分}
+
+七つの方向を同時に残したときの高次障害も明示できる。
+正次数消去後の94自由座標のうち、次数3から8の87座標を零にする。
+残る次数2の座標を、\eqref{eq:mixed-seven-fixed-vectors}の順に
+$y_0,\ldots,y_6$と書く。
+消去した146座標には、補題\ref{lem:positive-polynomial-elimination}の
+有限多項式補正を全て代入する。
+こうして得る七変数idealを$I_{\mathrm{low}}$とし、
+\[
+ \Delta=y_2(y_4-y_5)-y_0y_6
+\]
+と置く。
+
+\begin{proposition}\label{prop:mixed-low-restriction}
+$\sqrt{I_{\mathrm{low}}}=(\Delta)$であり、対応する被約閉部分は
+\[
+ \A^3\times\{uw-vz=0\}\subset\A^3\times\A^4
+\]
+に同型な6次元既約多様体である。
+制限スキームの座標環では$\Delta^2\ne0$、$\Delta^3=0$が成り立つ。
+この制限の非被約性から、全混合Poissonスキームの非被約性を推論しない。
+\end{proposition}
+
+\begin{proof}
+240変数の全Jacobi係数5656式を再生成し、
+正次数ごとの定数係数行消去、一次項の三角消去と上記の制限を施す。
+得られる定数係数で独立な生成式は283個、総項数は6015である。
+通常次数ごとの生成式数は、次数4から12について
+\[
+ 7,\ 28,\ 52,\ 67,\ 44,\ 38,\ 35,\ 11,\ 1
+\]
+となる。これらはidealの最小生成式数ではない。
+全283式の$\Delta$による正確な多項式除算の余りが零であることを確認し、
+$I_{\mathrm{low}}\subset(\Delta)$を得る。
+
+逆包含を根基で示すため、七つの四次生成式を
+\[
+ \begin{split}
+ (g_1,\ldots,g_7)=-\Delta\bigl(&y_4y_5,\ y_5y_6,\ y_1y_6,
+ y_2(y_1+y_2),\ y_2y_4,\ y_0y_5,\\
+ &y_0y_6-\tfrac{11}{2}y_1y_5+
+       \tfrac9{16}y_2y_4+\tfrac54y_2y_5\bigr)
+ \end{split}
+\]
+と取る。また五次生成式の一つは$h=-\Delta y_2y_5^2$である。
+直接の乗算により
+\begin{align*}
+ \Delta^3={}&2y_2^2g_1
+ -\left(\tfrac{11}{2}y_0y_1+\tfrac34y_0y_2\right)g_2
+ +\left(-y_2y_4+\tfrac{41}{16}y_0y_6\right)g_5\\
+ &-y_0y_6g_7-y_2h
+\end{align*}
+を得る。
+従って$\Delta\in\sqrt{I_{\mathrm{low}}}$である。
+$\Delta$は階数4の二次形式なので、$\C$上でも既約であり、
+$(\Delta)$は素idealである。これで根基の一致が従う。
+座標変換$u=y_2,w=y_4-y_5,v=y_0,z=y_6$から被約部分の記述を得る。
+
+全式の最小次数は4なので、$\Delta^2\in I_{\mathrm{low}}$なら
+$\Delta$は$-g_i/\Delta$の七つの二次式の線形結合となる。
+しかし$y_0y_6$の係数を合わせるには第七式の係数が$-1$となり、
+そのとき現れる$y_1y_5$の係数を他の六式で消すことができない。
+従って$\Delta^2\notin I_{\mathrm{low}}$である。
+同じ非所属は四次式の有理数上の階数7と、$\Delta^2$を加えた階数8でも検証する。
+
+全消去、多項式除算、上の五項の所属恒等式と非所属の検証は
+\path{scripts/verify_mixed_low_weights.py}で再現し、
+\path{certificates/mixed_low_weights.json}と照合する。
+探索時のGr\"obner計算や数値零判定に依存せず、検証は有理数上の演算だけを用いる。
+\end{proof}
+
+四つの固定方向族$F$は全て$\Delta=0$に含まれる。
+しかしこの七変数閉部分も、法錐の尽性定理における
+blow-upの四中心の近傍全体を置き換えるものではない。
+他の87自由座標が高次に現れる局所枝を残したまま、
+厳密変換の局所idealを調べる必要がある。
