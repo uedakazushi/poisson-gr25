@@ -310,6 +310,64 @@ def main_family_stabilizer(terms):
             'generic_stabilizer_dimension':4}
 
 
+def first_two_family_stabilizers(terms):
+    """Four independent generic stabilizers, with global polynomial identities.
+
+    Matrix labels in the certificate are one-based.  The rank <= 20 locus
+    of the full G-action is closed, so the generic four-frame proves the
+    stated orbit upper bound at every point of both parameter spaces.
+    """
+    from sympy.polys.domains import QQ
+    ring=QQ.poly_ring('a','b','c','d','z')
+    a,b,c,d,z=ring.gens
+    result={}
+    for name,xs in [('one',[a,b,c,d,d,0,0,0,z]),
+                    ('two',[a,b,-60*c+90*d,c,d,0,0,0,z])]:
+        q=[{} for _ in P.pairs]
+        for m,v in terms.items():
+            coefficient=ring.one
+            for i in m: coefficient*=xs[i]
+            if not coefficient: continue
+            for j,column in enumerate(v):
+                for key,c0 in column.items():
+                    q[j][key]=q[j].get(key,ring.zero)+coefficient*ring.convert(QQ(F(c0).numerator,F(c0).denominator))
+        q=[{k:v for k,v in column.items() if v} for column in q]
+        assert not any(P.linearized(q,q))
+        if name=='one':
+            beta=ring.zero
+            diagonal=2*(c+45*d)*(c+120*d)
+            other={(2,4):-1000*(c+45*d),(4,0):5*z*(c+120*d)}
+        else:
+            beta=-3*(c-d)
+            diagonal=6*(c-6*d)*(3*c-8*d)
+            other={(2,4):100*(3*c-8*d),(4,0):-z*(c-6*d)}
+        other.update({(i,i):diagonal for i in range(4)})
+        other[4,4]=-4*diagonal
+        matrices=[{(1,3):ring.one,(1,0):beta},
+                  {(2,0):ring.one},{(2,3):ring.one},other]
+        assert all(not any(P.lie_derivative(from_matrix(t),q)) for t in matrices)
+        frame_minor=S.Matrix([[ring.to_sympy(t.get(ij,ring.zero)) for t in matrices]
+                              for ij in [(1,3),(2,0),(2,3),(0,0)]]).det()
+        assert S.expand(frame_minor-ring.to_sympy(diagonal))==0 and frame_minor!=0
+        encoded=[]
+        for t in matrices:
+            row=[]
+            for (i,j),coefficient in sorted(t.items()):
+                if not coefficient: continue
+                expression=ring.to_sympy(coefficient)
+                serialized=str(expression)
+                assert ring.from_sympy(S.sympify(serialized))==coefficient
+                row.append([i+1,j+1,serialized])
+            encoded.append(row)
+        result[name]={'matrix_indices':'one-based','parameter_order':['a','b','c','d','z'],
+                      'global_stabilizer_frame':encoded,
+                      'generic_independence_minor':str(S.factor(frame_minor)),
+                      'full_Lie_identities_zero':True,'full_Jacobi_zero':True,
+                      'whole_family_G_orbit_upper_bound':20,
+                      'whole_family_H_orbit_upper_bound':21}
+    return result
+
+
 def sample_certificates(terms):
     expected={'main':(20,21,26,27),'one':(20,21,24,28),'two':(20,21,24,28),
               'three':(20,21,24,27),'four':(21,22,24,26)}
@@ -349,9 +407,11 @@ def compute():
     terms,positive=positive_model(data)
     samples=sample_certificates(terms)
     main_stabilizer=main_family_stabilizer(terms)
+    first_two_stabilizers=first_two_family_stabilizers(terms)
     return json.loads(json.dumps({'schema_version':1,'field':'Q',
         'normalization':normalization,'tangent':tangent,'positive_slice':positive,
         'branch_samples':samples,'main_family_stabilizer':main_stabilizer,
+        'first_two_family_stabilizers':first_two_stabilizers,
         'standard_witness_sample_equality':True,
         'other_three_standard_samples_equality':True,
         'four_smooth_sample_equality':True,

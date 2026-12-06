@@ -1,0 +1,268 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.11
+\section{第一境界点の有理積分と二つの同型安定化群成分の分離}
+\label{sec:pj-half-one-component}
+
+第一境界直線にも四つの法方向を積分する実際の族が存在する。
+その像を飽和して得る成分は、前節の第二境界点の成分と一般安定化群の
+$\PGL_5$への埋込みまで一致するが、成分そのものは異なる。
+以下では第一・第二の成分をそれぞれ
+$C_{26,\mathbb G_a^3,1}^{(2,3)}$、
+$C_{26,\mathbb G_a^3,2}^{(2,3)}$と書く。
+行列添字は$1,\ldots,5$である。
+
+\begin{theorem}\label{thm:pj-half-one-component}
+原点を含む開集合$U\subset\A^4$上に、以下で明示する有理Poisson族
+$\Psi_1:U\to\Pois(X)$が存在する。その$H$飽和閉包
+\[
+ C_{26,\mathbb G_a^3,1}^{(2,3)}
+   =\overline{H\cdot\Psi_1(U)}
+\]
+は26次元の全既約成分であり、第一境界点$s_1$と$r_1$を含む。
+一般Poisson階数は6、一般$G/H$軌道次元は21/22、
+一般安定化群の単位成分は
+\[
+ 1+\mathfrak a_*\simeq\mathbb G_a^3,
+ \qquad \mathfrak a_*=\langle E_{15},E_{25},E_{24}\rangle
+\]
+に共役である。総像・共通核の次元は$(2,3)$である。
+
+基点$s=\Psi_1(0)$では全接空間次元27、全局所次元26である。
+全5法変数の二次障害idealは一つの非零平方で生成される。
+全完成局所ideal、通過成分の唯一性、一般非被約性と厚みは本定理からは決まらない。
+\end{theorem}
+
+\subsection{入力と十二次元線形模型}
+
+$\Pi e_j=e_{\pi(j)}$、$\pi=(4,1,2,5,3)$と置き、
+命題\ref{prop:pj-half-boundary-lines}の点$s_1=r_1+V_1$に対し
+$s=\Pi\cdot s_1$を用いる。その係数は
+\begin{align*}
+ s={}&-160(B_6+B_{32}+B_{57})+9120B_{24}-274968B_{27}
+        +13680B_{28}\\
+    &-120B_{45}+4074B_{48}-180B_{49}-200B_{66}-4560B_{67}\\
+    &+90B_{68}+160B_{69}
+        +40(B_{83}+B_{84}+B_{85})+150B_{88}\\
+    &+1000B_{105}+100B_{110}+70B_{126}+100B_{131}
+        +1500(B_{136}+B_{137})\\
+    &-4530B_{138}+30B_{139}-200B_{152}+100(B_{154}+B_{155}).
+\end{align*}
+次の四方向を固定する。
+\begin{align*}
+ M_0={}&B_{45}-\frac{147}{20}B_{48}+\frac32B_{49},\\
+ M_1={}&B_{24}+\frac32B_{28}+\frac{305}{1216}B_{48}-\frac12B_{67}\\
+      &-\frac{201}{1216}(B_{136}+B_{137})+\frac{603}{1216}B_{138},\\
+ M_2={}&B_{27}-\frac1{304}B_{48}
+       -\frac5{912}(B_{136}+B_{137})+\frac5{304}B_{138},\\
+ M_3={}&B_6+\frac{171}{2}B_{28}+B_{32}
+       +\frac{6339}{320}B_{48}-\frac98B_{49}+B_{57}
+       +\frac{57}{4}B_{67}\\
+      &-\frac14(B_{83}+B_{84}+B_{85})+\frac{15}{16}B_{110}
+       +\frac5{112}B_{127}\\
+      &-\frac{603}{64}(B_{136}+B_{137})
+       +\frac{1809}{64}B_{138}+\frac{25}{196}B_{147}.
+\end{align*}
+補正方向は
+\begin{align*}
+ (C_0,C_1,C_2,C_3)&=(B_{48},B_{45},B_{27},B_{24}),\\
+ C_4&=B_6+B_{32}+B_{57}-\tfrac14(B_{83}+B_{84}+B_{85}),\\
+ (C_5,C_6,C_7)&=(B_{28},B_{110},B_{127})
+\end{align*}
+とする。十二次元アフィン模型は
+\begin{equation}\label{eq:pj-half-one-linear-model}
+ Q(x)=s+\sum_{i=0}^3x_iM_i+\sum_{j=0}^7x_{j+4}C_j
+\end{equation}
+である。$s,M_i,C_j$は全て$\mathfrak a_*$に固定される。
+$M_i$は全Jacobi微分の核に属し、$C_j$の八つの像は独立である。
+全大セルJacobi係数の線形包は、証明書に明示した十二個の多項式で張られる。
+この主張は、二つの係数空間の包含を両方向に確認したものである。
+
+\subsection{四変数の有理表示}
+
+パラメータを$(a,b,c,w)$とし、まず
+\begin{equation}\label{eq:pj-half-one-reparameterization}
+ \begin{gathered}
+ x_0=a,\quad x_2=b,\quad x_3=c,\quad x_{10}=cw,\\
+ x_1=-\frac{715008w^2c+1340640wc+143001600w+500b+1487700c}{15075}
+ \end{gathered}
+\end{equation}
+と置く。次の補助式により残る七座標を定める。
+\begin{align*}
+ A&=603x_1+20b+34371c,& B&=2A-10998720,\\
+ E&=3648cw+3420c+182400,& N&=(3x_1+171c)A.
+\end{align*}
+\[
+\begin{split}
+ R={}&-603x_1^2-20x_1b-171855x_1c-1140bc-7836588c^2\\
+     &+3648cwb-1003083264cw.
+\end{split}
+\]
+ここで$A,B,E,N,R$はこの表示だけで用いる多項式である。
+\begin{equation}\label{eq:pj-half-one-rational-coordinates}
+\begin{aligned}
+ x_8&=-\frac{cA}{5362560},&
+ x_5&=\frac{480x_8-(4a-3c)(c+x_8)}{640},\\
+ x_{11}&=-\frac{5c(16cw+15c)}{112(16cw+15c+3200)},&
+ x_9&=-\frac{547200R+EN}{B(E-547200)},\\
+ x_6&=\frac{N+Bx_9}{547200},&
+ x_4&=\frac{(4a-3c)A+680960x_9}{2918400},\\
+ x_7&=\frac{320x_9-27360x_8-(c+x_8)(3x_1+171c+2x_9)}{480}.&&
+\end{aligned}
+\end{equation}
+全分母は原点で非零であり、全$x_i$は原点で零となる。
+従って$\Psi_1=Q(x(a,b,c,w))$は原点を含む開集合上で正則である。
+
+この表示の代数的な理由も明示できる。
+十二個のJacobi生成式のうち七式を、順に
+$x_8,x_5,x_{11},x_6,x_9,x_4,x_7$に関して線形消去する。
+残る全式の分子は
+\begin{equation}\label{eq:pj-half-one-quadratic-relation}
+\begin{split}
+ f={}&715008x_{10}^2+1340640x_{10}x_3+143001600x_{10}\\
+    &+15075x_1x_3+500x_2x_3+1487700x_3^2
+\end{split}
+\end{equation}
+で割り切れる。
+$\partial f/\partial x_{10}(0)=143001600\ne0$なので、
+元の四法座標を保った像補正は代数的形式級数として一意に解ける。
+この二次式の$x_{10}$に関する判別式は$x_1$について非定数一次式であり、
+$\mathbb Q(x_0,x_1,x_2,x_3)$の平方ではない。
+従って、この座標のままの補正$x_{10}$は一般に有理関数ではない。
+$x_{10}=x_3w$と置くと$f=x_3g$となり、$g=0$を$x_1$について解いた式が
+\eqref{eq:pj-half-one-reparameterization}である。
+ここでは$x_3$を可逆にしていない。表示された多項式恒等式により、
+$x_3=0$も含めた原点近傍の実際の族を得ている。
+
+\begin{proof}[定理\ref{thm:pj-half-one-component}の証明]
+式\eqref{eq:pj-half-one-rational-coordinates}を十二個の生成式へ代入すると、
+全てが有理関数として零となる。
+全Jacobi係数との線形包の一致から
+$[\Psi_1,\Psi_1]=0$が従う。有限次数までのjetの消滅による推測ではない。
+補正八座標は二次以上であり、法座標の微分は
+\[
+ \frac{\partial(x_0,x_1,x_2,x_3)}{\partial(a,b,c,w)}(0)
+ =\begin{pmatrix}
+ 1&0&0&0\\
+ 0&-20/603&-6612/67&-1906688/201\\
+ 0&1&0&0\\
+ 0&0&1&0
+ \end{pmatrix}.
+\]
+その行列式は$-1906688/201\ne0$である。
+
+基点の全Jacobi微分の階数は225、$G/H$軌道の階数は21/22である。
+四つの$M_i$を$H$軌道へ加えた階数は26なので、
+$H\times U\to\Pois(X)$の像は26次元以上である。
+一方、全230方向の横断スライスからJacobi像225方向を除いた
+全5法変数の二次障害idealは非零平方一本である。
+従って全形式法次元は4以下、全局所次元は26以下である。
+既約な像閉包の下界と一致するため、$H$飽和閉包は全既約成分となる。
+
+族全体は$1+\mathfrak a_*$に固定される。
+$\mathfrak a_*$の全行列積は零で、総像は$\langle e_1,e_2\rangle$、
+共通核は$\langle e_1,e_2,e_3\rangle$である。
+基点の安定化Lie代数は3次元なので、一般点の安定化単位成分はこの加法群に等しい。
+共通安定化群による上界と基点の軌道階数による下界を合わせると、
+一般$G/H$軌道次元は21/22となる。
+大セルの点$(1,2,3,5,7,11)$で$s$の6次Pfaffianは269933440000であり、
+一般Poisson階数は6である。
+
+$s$と$s_1$は$G$同型であり、全非零$\gamma_1(t)=r_1+tV_1$は一つの$H$軌道に属する。
+成分の$H$不変性と閉性により、$s_1$だけでなく$r_1=\gamma_1(0)$もこの成分に入る。
+\end{proof}
+
+\subsection{properなincidence射影による二成分の分離}
+
+\begin{proposition}\label{prop:pj-half-one-two-separation}
+二つの全成分
+$C_{26,\mathbb G_a^3,1}^{(2,3)}$と
+$C_{26,\mathbb G_a^3,2}^{(2,3)}$は相異なる。
+特に、本節の第一成分は既出の他の32成分とも異なる。
+\end{proposition}
+
+\begin{proof}
+命題\ref{prop:pj-half-two-fixed-smooth}の通り、
+$N_G(\mathfrak a_*)$は順序$(e_2,e_1,e_3,e_4,e_5)$のBorel群$B_*$である。
+第二の多項式族\eqref{eq:pj-half-two-polynomial}の全係数を含む
+$B_*$不変線形空間$L_2\subset W^{\mathfrak a_*}$を取る。
+具体的には、それらの係数を十根と四Cartan元のLie作用で閉じると、
+証明書の二十五次元空間が得られる。
+全十四作用による不変性、$\mathfrak a_*$による固定性、元の族の全係数の包含は
+いずれも有理数上の線形恒等式で確認される。
+$B_*$は連結なので、このLie不変性は$B_*$不変性を与える。
+
+線形空間$L_2$に対するincidence
+\[
+ \mathcal I=
+ \{(gB_*,v)\in G/B_*\times W\mid g^{-1}v\in L_2\}
+\]
+は$G/B_*\times W$の閉部分集合である。
+$G/B_*$は射影的なので、$W$への射影$\mathcal I\to W$はproperである。
+その像$Z=G\cdot L_2$は閉であり、スカラーにも不変で、
+$C_{26,\mathbb G_a^3,2}^{(2,3)}\subset Z$となる。
+これはベクトル束の全空間が絶対的にproperであるという主張ではない。
+
+第一基点$s$が$Z$に入ると仮定する。
+$s=g\ell$、$\ell\in L_2$と書けば
+\[
+ \operatorname{Ad}_g\mathfrak a_*
+ \subset\operatorname{Lie}\operatorname{Stab}_G(s)=\mathfrak a_*.
+\]
+両辺は3次元なので等号であり、$g\in N_G(\mathfrak a_*)=B_*$となる。
+従って$B_*$不変性から$s\in L_2$でなければならない。
+しかし、固定した252次元$B$基底へ標準化した係数を$b_i$と書くと、
+線形汎関数
+\[
+ \ell_0=b_{138}+b_{109}+4b_{136}
+\]
+は$L_2$上で零である一方、$\ell_0(s)=1470\ne0$である。
+同値に、証明書の行簡約基底で割った剰余は
+$1470(B_{138}-B_{139})\ne0$となる。これは矛盾である。
+
+型$(3,3)$の成分との相違は一般安定化群の総像次元による。
+他の既出26次元成分とは一般$G$軌道次元21またはPoisson階数6によって区別できる。
+異なる次元の成分とは次元で区別されるので、既出32成分のいずれとも一致しない。
+\end{proof}
+
+\subsection{半中央軌道閉包を含む四つの成分}
+
+\begin{corollary}\label{cor:half-orbit-four-components}
+18次元軌道閉包$\mathcal E_{1/2}$は
+\[
+ \mathcal E_{1/2}\subset
+ \Cstd\cap C_{26,\mathbb G_a^3}^{(3,3)}
+ \cap C_{26,\mathbb G_a^3,1}^{(2,3)}
+ \cap C_{26,\mathbb G_a^3,2}^{(2,3)}
+\]
+に含まれる。四成分は全て相異なる。
+\end{corollary}
+
+\begin{proof}
+系\ref{cor:half-orbit-two-components}と系\ref{cor:half-orbit-three-components}に加え、
+第一成分への包含を示せばよい。
+上で$r_1\in C_{26,\mathbb G_a^3,1}^{(2,3)}$を示した。
+ここで$r_1=10F(1,2,3,5,5,0,0,0,7)$である。
+第\ref{sec:mixed-pj-half-positive}節の一径数群
+$\lambda(t)=[\operatorname{diag}(t^{-1},1,1,1,t)]$は
+この正重み族を$10\sigma$へ縮約する。
+成分の閉性と$H$のスカラー作用により$\sigma$も第一成分に入り、
+$\overline{H\sigma}=\mathcal E_{1/2}$の包含が従う。
+\end{proof}
+
+\subsection{再現資産と未決の全局所構造}
+
+\path{scripts/verify_mixed_pj_half_one_component.py}は入力の共役、
+十二次元線形模型の全Jacobi、七つの線形消去、二次関係による割切れ、
+有理座標の全恒等式と原点正則性、法微分の行列式、
+全接・軌道・族微分の階数、全5法変数の二次平方を再生成する。
+証明書は\path{certificates/mixed_pj_half_one_component.json}である。
+分離に用いる$L_2$の二十五基底、不変性と非所属は
+\path{scripts/verify_mixed_pj_half_two_component.py}とその証明書が検証する。
+探索時の形式級数やpickleを再現の前提にしない。
+
+第一・第二の基点にはそれぞれ相異なる26次元成分が通る。
+第一基点については、通過成分が唯一であるとはまだいえない。
+二次平方と四次元の実際の族だけでは全形式idealの主式性や二重性は従わない。
+全族に沿う第五の接方向の正則な延長、または全高次idealの決定が次の局所問題である。
+第二点での二重構造と唯一性は、独立した全族の接方向の延長を用いる
+命題\ref{prop:pj-half-two-double}によって決まる。

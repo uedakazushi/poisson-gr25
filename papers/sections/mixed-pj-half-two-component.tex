@@ -1,0 +1,279 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.11
+\section{総像二次元の可換冪単安定化群を持つ二十六次元成分}
+\label{sec:pj-half-two-component}
+
+命題\ref{prop:pj-half-boundary-lines}の第二の正方向から、
+全四変数の三次多項式Poisson族を構成する。
+これは一般安定化群の抽象群が$\mathbb G_a^3$である点では
+定理\ref{thm:pj-half-four-component}の成分と共通するが、
+$\PGL_5$への埋込みの型が異なる。
+行列空間の総像と共通核の次元を上添字で表し、
+既存成分には必要に応じて
+$C_{26,\mathbb G_a^3}^{(3,3)}=C_{26,\mathbb G_a^3}$という別名を用いる。
+本節の行列添字は$1,\ldots,5$である。
+
+\begin{theorem}\label{thm:pj-half-two-component}
+以下の四変数Poisson族$\Phi:\A^4\to\Pois(X)$の$H$飽和閉包
+\[
+ C_{26,\mathbb G_a^3,2}^{(2,3)}
+ =\overline{H\cdot\Phi(\A^4)}
+\]
+は26次元の全既約成分である。
+一般Poisson階数は6、一般$G/H$軌道次元は21/22である。
+一般安定化群の単位成分は$\mathbb G_a^3$であり、
+そのLie代数は
+\[
+ \mathfrak a_* =\langle E_{15},E_{25},E_{24}\rangle
+\]
+に共役である。総像の次元は2、共通核の次元は3である。
+従って$C_{26,\mathbb G_a^3}^{(3,3)}$とは異なる。
+第一境界点から得る$C_{26,\mathbb G_a^3,1}^{(2,3)}$との区別は
+命題\ref{prop:pj-half-one-two-separation}による。
+
+基点$s=\Phi(0)$では全接空間次元は27、全局所次元は26である。
+全5法変数の二次障害idealは、ある座標$d$に関して$(d^2)$である。
+二次計算に加えて全四変数族上の一次厚みを構成すると、
+命題\ref{prop:pj-half-two-double}の全完成局所環が得られる。
+\end{theorem}
+
+\subsection{基点と三次多項式族}
+
+基点を次の$B_i$係数で指定する。
+\begin{align*}
+ s={}&-16(B_6+B_{32}+B_{57})+2B_{24}-93B_{27}+3B_{28}
+       -62B_{45}-12B_{47}+372B_{48}\\
+    &-93B_{49}-20B_{66}-B_{67}-94B_{68}+16B_{69}
+       +4(B_{83}+B_{84}+B_{85})+15B_{88}\\
+    &-120B_{109}+10(B_{110}+B_{131})+210(B_{136}+B_{137})
+       -720B_{138}+90B_{139}\\
+    &-20B_{152}+10(B_{154}+B_{155}).
+\end{align*}
+これは既存の第二境界直線の点と明示的に同型である。
+実際、
+\[
+ M=\begin{pmatrix}
+ 0&1&0&0&0\\
+ 0&0&1&0&-10/81\\
+ -7/930&0&0&0&1\\
+ 1&0&0&0&0\\
+ 6&0&0&1&0
+ \end{pmatrix}
+\]
+とすれば、全大セル係数の比較により
+\[
+ s=M\cdot\bigl(r_2+\tfrac1{930}V_2\bigr)
+\]
+となる。係数$1/930$は正方向の原始整数化に対応するもので、零ではない。
+
+次の四方向と補助双ベクトルを用いる。
+\begin{align*}
+ N_0&=2B_{45}-12B_{48}+3B_{49},&N_1&=B_{68},\\
+ N_2&=4B_{27}+B_{47}-31B_{48}+10B_{109}
+                    -10B_{136}-10B_{137}+30B_{138},\\
+ R&=-8B_6+B_{24}-8B_{32}-31B_{45}-8B_{57}
+                    +2(B_{83}+B_{84}+B_{85}),\\
+ N_3&=-4R+5B_{147}.
+\end{align*}
+四変数$a=(a_0,a_1,a_2,a_3)$に対し
+\begin{equation}\label{eq:pj-half-two-polynomial}
+\begin{split}
+ \Phi(a)={}&s+\sum_{i=0}^3a_iN_i
+       +a_0a_2B_{48}-4a_0a_3B_{45}\\
+     &+\frac{a_2a_3}{3}R+\frac{a_0a_2a_3}{3}B_{45}
+\end{split}
+\end{equation}
+と置く。特に分母は定数3だけであり、族は全$\A^4$上で定義される。
+
+\subsection{全Jacobi恒等式と成分性}
+
+\begin{proof}[定理\ref{thm:pj-half-two-component}の証明]
+式\eqref{eq:pj-half-two-polynomial}の定数項を含む9個の双ベクトル係数について、
+全自己・相互Schouten括弧を計算する。
+各パラメータ単項式の係数を集めると、現れる36個の全大セル三ベクトル係数が全て零になる。
+従って$[\Phi(a),\Phi(a)]=0$は全多項式恒等式である。
+三次までのjetの消滅から高次消滅を推測しているのではない。
+同じ9係数は全て$E_{15},E_{25},E_{24}$に固定される。
+
+$s$における全Jacobi微分の階数は225なので、全接空間は$252-225=27$次元である。
+$G/H$軌道の階数は21/22であり、$N_0,\ldots,N_3$を加えた階数は26である。
+従って作用写像$H\times\A^4\to\Pois(X)$の像は26次元以上である。
+
+この下界に対し、軌道に横断する全230方向から全Jacobi像225方向を除き、
+残る5法方向を保持する。$N_0,\ldots,N_3$に独立な第五方向を補い、
+全15個の二次括弧を全Jacobi像で割ると、唯一の非零障害は第五方向の自己括弧である。
+従って二次障害idealは$(d^2)$であり、全形式法次元は4以下である。
+全局所次元の上界は$22+4=26$となる。
+
+$H\times\A^4$は既約なので、その像の閉包も既約である。
+これは$s$を含み、次元26以上であり、$s$における全局所次元は26以下である。
+よって閉包の次元は26で、これを含む全既約成分とも等しい。
+
+$\mathfrak a_*$の全行列積は零である。
+その三行列の像の和は$\langle e_1,e_2\rangle$、共通核は
+$\langle e_1,e_2,e_3\rangle$である。
+族全体が$1+\mathfrak a_*\simeq\mathbb G_a^3$に固定され、
+基点では全安定化Lie代数の次元が3なので、一般点の単位成分もこの加法群に等しい。
+階数の半連続性と共通安定化群により、一般$G/H$軌道次元は21/22である。
+総像・共通核の次元は共役不変であり、既存の型$(3,3)$とは一致しない。
+既出の他の26次元成分とも区別できる。
+$\Crat,\mathcal C_{\mathrm{ref}},\mathcal C_\pm,\mathcal C_{\mathrm B}$の一般$G$軌道次元は24、
+$C_{\mathrm{nil}}$では20であり、今回の21とは異なる。
+$C_4$の一般Poisson階数は4なので今回の階数6とは異なり、
+他の次元の成分とは次元そのものによって区別される。
+
+大セルの点$(1,2,3,5,7,11)$で$s$の6次Pfaffianは75441600である。
+従って一般Poisson階数は6である。
+\end{proof}
+
+\subsection{固定スキームの正則性と全局所問題の区別}
+
+\begin{proposition}\label{prop:pj-half-two-fixed-smooth}
+全固定空間$W^{\mathfrak a_*}$は48次元であり、その全Poissonスキームは$s$で
+正則な16次元スキームである。
+その全固定接空間を$H$軌道で割った像は4次元で、全法空間5次元の
+二次障害根基超平面$d=0$と一致する。
+
+一方、$\mathfrak a_*$は全法空間5次元上では自明に作用する。
+従って、全ての不変法類が実際の固定接ベクトルへ持ち上がるわけではない。
+\end{proposition}
+
+\begin{proof}
+全252次元空間への三行列の作用の共通核を取ると48次元となる。
+その全固定空間上でのJacobi微分の階数は32なので、固定接空間は16次元である。
+正規化群$N_G(\mathfrak a_*)$は順序$(e_2,e_1,e_3,e_4,e_5)$のBorel群で次元14であり、
+$N_H(\mathfrak a_*)$軌道の次元は12である。
+この正規化群の同定は、行列空間から次のように読める。
+$U_2=\langle e_1,e_2\rangle$と$K_3=\langle e_1,e_2,e_3\rangle$は、
+それぞれ総像と共通核として内在的に定まる。
+$\mathfrak a_*\subset\operatorname{Hom}(V/K_3,U_2)$は
+\[
+ \left\{\begin{pmatrix}0&a\\c&b\end{pmatrix}\right\}
+\]
+という超平面で、その双対零化線は階数1テンソル$e_1^*\otimes\overline e_4$で張られる。
+二因子から$U_2$内の直線$\langle e_2\rangle$と$V/K_3$内の直線
+$\langle\overline e_4\rangle$が復元されるので、正規化の必要十分条件は完全旗
+\[
+ \langle e_2\rangle\subset U_2\subset K_3
+ \subset\langle e_1,e_2,e_3,e_4\rangle\subset V
+\]
+の保存である。
+式\eqref{eq:pj-half-two-polynomial}の四微分を加えた階数は16なので、
+固定スキームの局所次元も16以上である。接空間の上界と一致し、正則性が従う。
+
+四方向は全$H$軌道を法としても独立で、二次障害が消える。
+第五方向の自己障害が非零なので、その像はちょうど$d=0$である。
+全5法類への安定化Lie代数の作用を全$H$軌道を法として計算すると、全て零となる。
+ユニポテント群の不変部分を取る操作の非完全性が、ここで具体的に現れる。
+\end{proof}
+
+固定スキームの正則性だけでは、全Poissonスキームの正則性や通過成分の唯一性は従わない。
+追加の有理標本$a=(1,2,3,5)$でも、全接次元27、$G/H$軌道次元21/22、
+軌道と族微分の階数26である。
+この二点で接次元が27であることだけでは、成分の一般非被約性や一般厚みを結論できない。
+次の命題では、全四変数族に沿う第五接方向を多項式恒等式として構成して、この問題を解く。
+
+\subsection{全形式局所環と一般重複度}
+
+\begin{proposition}\label{prop:pj-half-two-double}
+$s=\Phi(0)$における全Poissonスキームの完成局所環は
+\[
+ \widehat{\mathcal O}_{\Pois(X),s}
+ \simeq\C[[u_1,\ldots,u_{26},d]]/(d^2)
+\]
+である。従って$s$を通る全既約成分は$C_{26,\mathbb G_a^3,2}^{(2,3)}$だけであり、
+被約台は$s$で正則な26次元である。この成分の一般重複度は2、一般全接次元は27である。
+\end{proposition}
+
+\begin{proof}
+第五法方向を$D$とする。
+\path{scripts/verify_mixed_pj_half_two_thickness.py}に指定する
+双ベクトル値多項式$\eta(a)$は通常次数10、104個のパラメータ単項式を持ち、
+その係数は合計1556個の$B_i$係数で指定される。
+全大セル係数の直接計算により
+\[
+ [\Phi(a),\eta(a)]=0,\qquad \eta(0)=D
+\]
+が成り立つ。従って$\Phi(a)+\epsilon\eta(a)$は
+$\C[a_0,a_1,a_2,a_3,\epsilon]/(\epsilon^2)$上の実際のPoisson族である。
+基点で、22個の独立な$H$軌道微分、四つの族微分、$\eta(0)$の階数は27であり、
+全接空間を尽くす。
+
+全252方向からJacobi像225方向を形式陰関数定理で消去し、
+全形式局所環を$\C[[t_1,\ldots,t_{27}]]/I$と書く。
+上の族に22個の形式的な軌道変数を加えると、
+接写像が同型である
+\[
+ \C[[t_1,\ldots,t_{27}]]/I
+ \longrightarrow\C[[u_1,\ldots,u_{26},\epsilon]]/(\epsilon^2)
+\]
+を得る。変数の像をべき級数環へ持ち上げれば、一次項が可逆なので
+形式座標変換となる。従ってこの座標で$I\subset(\epsilon^2)$である。
+
+既知の二次障害の平方根は軌道22方向と族4方向で零、$\eta(0)$で非零である。
+従って$I$のある元の初期二次項は$\epsilon^2$の非零定数倍となる。
+$I\subset(\epsilon^2)$と合わせると、この元は$\epsilon^2$の単元倍であり、
+逆包含も成立する。よって$I=(\epsilon^2)$である。
+
+この完成環は唯一の極小素idealを持ち、被約商は正則である。
+Hilbert--Samuel重複度は2、被約商の重複度は1なので、
+重複度の加法公式\cite[Tag 0AZX]{Stacks0AZX}から成分の一般長さは2である。
+また$\eta(a)$は一般点で四族微分と軌道方向に独立な全接方向を与え、
+基点のJacobi階数225と半連続性を合わせて一般全接次元は27となる。
+\end{proof}
+
+\subsection{第二標準境界点の全成分と半方向の軌道閉包}
+
+\begin{corollary}\label{cor:pj-half-second-two-components}
+$r_2$を通る全Poisson既約成分は、正確に
+$\Cstd$と$C_{26,\mathbb G_a^3,2}^{(2,3)}$の二つである。
+\end{corollary}
+
+\begin{proof}
+定理\ref{thm:pj-half-singular-capture}により、$r_2$を通る非標準成分は全て
+第二直線の非零軌道を含む。その軌道の点$s$を通る成分は
+命題\ref{prop:pj-half-two-double}により一つだけである。
+両成分が$r_2$を含むことは、それぞれ既存の標準退化と正方向の極限による。
+\end{proof}
+
+\begin{corollary}\label{cor:half-orbit-three-components}
+第二標準境界点$r_2$は
+\[
+ r_2\in\Cstd\cap C_{26,\mathbb G_a^3,2}^{(2,3)}
+\]
+を満たす。また18次元軌道閉包は
+\[
+ \mathcal E_{1/2}\subset C_{26,\mathbb G_a^3,2}^{(2,3)}
+\]
+に含まれる。他の三成分も含む共通部分は系\ref{cor:half-orbit-four-components}にまとめる。
+$P_2$の五変数族全体の新成分への包含は主張しない。
+\end{corollary}
+
+\begin{proof}
+$s$は$\gamma_2(1/930)$と$G$同型である。
+命題\ref{prop:pj-half-boundary-lines}により全非零$\gamma_2(t)$は一つの$H$軌道に属するので、
+成分の$H$不変性と閉性から$r_2=\gamma_2(0)$も新成分に入る。
+標準成分への所属は命題\ref{prop:pj-half-other-standard-points}による。
+
+さらに$r_2=F(1,2,270,3,5,0,0,0,7)$であり、
+第\ref{sec:mixed-pj-half-positive}節の一径数群
+$\lambda(t)=[\operatorname{diag}(t^{-1},1,1,1,t)]$による重みは全て非負である。
+重み0の成分は、スカラーの変更なしに$F(0)=\sigma$と一致する。
+従って$\lim_{t\to0}\lambda(t)r_2=\sigma$であり、
+新成分は$\overline{H\sigma}=\mathcal E_{1/2}$を含む。
+\end{proof}
+
+\subsection{再現資産と残る問題}
+
+\path{scripts/verify_mixed_pj_half_two_component.py}は、既存境界直線との入力の一致、
+三次多項式族の全Jacobi、共通安定化群、全接・軌道階数、全5法方向の二次障害、
+全固定空間の次元と正則性、追加標本、$r_2$の$\sigma$への縮約を直接再生成する。
+また正規化群に安定な25次元線形空間と第一境界点の非所属を検証し、
+命題\ref{prop:pj-half-one-two-separation}の分離証明を支える。
+証明書は\path{certificates/mixed_pj_half_two_component.json}である。
+探索時のpickleや外部Groebner計算に依存しない。
+
+全一次厚みは\path{scripts/verify_mixed_pj_half_two_thickness.py}が直接検証し、
+証明書は\path{certificates/mixed_pj_half_two_thickness.json}である。
+成分性、第一成分との相違、$s$の全完成局所環、一般重複度2、および$r_2$の全成分は証明済みである。
+$r_2$自身の完成局所環を$s$の二重構造と同一視するものではない。

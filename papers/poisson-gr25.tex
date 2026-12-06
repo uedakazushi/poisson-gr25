@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.10
+% 2026-12-06 / v0.11
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -44,9 +44,9 @@
 \DeclareMathOperator{\Ext}{Ext}
 \DeclareMathOperator{\im}{im}
 \DeclareMathOperator{\Stab}{Stab}
-\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\純部分の尽性と三十一の既約成分}
+\title{\texorpdfstring{$\Gr(2,5)$}{Gr(2,5)}のPoisson構造：\\純部分の尽性と三十三の既約成分}
 \author{}
-\date{2026年12月6日\quad v0.10}
+\date{2026年12月6日\quad v0.11}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -54,12 +54,13 @@
 固定した最大トーラスに不変なPoissonスキームを、
 共通の6次元線形空間に沿って交わる12個の7次元線形空間の被約和として決定する。
 このスキームはCohen--Macaulayである。
-また、全Poissonスキームの中に、27次元の2成分、26次元の8成分、
-25次元の8成分、24次元の12成分、23次元の1成分、合計31個の相異なる既約成分を明示する。
-26次元の八成分は、Plücker線形系の錐、そのCauchy反転、
+また、全Poissonスキームの中に、27次元の2成分、26次元の10成分、
+25次元の8成分、24次元の12成分、23次元の1成分、合計33個の相異なる既約成分を明示する。
+26次元の十成分は、Plücker線形系の錐、そのCauchy反転、
 二つの純表現内のHeisenberg不変五次曲線、Bring曲線、
 可換冪零安定化Lie代数による変形、
-一般階数4の六パラメータ多項式族、および一般安定化群の単位成分が$\mathbb G_a^3$である四パラメータ有理族から構成される。
+一般階数4の六パラメータ多項式族、および一般安定化群の単位成分が$\mathbb G_a^3$である
+二つの四パラメータ有理族と三次の四パラメータ多項式族から構成される。
 さらに、一般階数4の五パラメータ二次族と五パラメータ有理族から、
 一般安定化群の単位成分が$\mathbb G_a^2$である二つの25次元成分を得る。
 別の次数6の一パラメータ多項式族は、一般階数4・有限安定化群を持つ25次元成分を与え、
@@ -115,7 +116,9 @@ $P_J$の一般族に沿う法錐は$\PP^1\sqcup\PP^1\sqcup\PP^4$で捕捉され�
 その完全idealを四式で表示して被約な五枝へ分解する。
 最大枝の飽和は標準27次元成分内の26次元既約部分多様体であり、その指定点は全Poissonスキーム上で滑らかである。
 別の行列式枝からは全四法方向を有理積分し、一般安定化群の単位成分が$\mathbb G_a^3$である26次元成分を得る。
-第七中央方向の18次元軌道では、26法変数の全二次障害錐を八つの被約枝へ分解する。
+さらに二つの境界点から、同じ型$(2,3)$の安定化群を持つ相異なる二成分を構成する。
+第二成分の基点の全完成局所環は$\C[[u_1,\ldots,u_{26},d]]/(d^2)$であり、一般重複度は2である。
+第七中央方向の18次元軌道では、26法変数の全二次障害錐の被約台を八つの既約枝へ分解する。
 これは全高次局所枝の分解とは区別する。
 孤立代表についても二つの七次元固定族と一つの中央$\PP^1$へ還元し、
 中央閉切断だけから全法方向を排除できないことを明示的なPoisson弧で示す。
@@ -165,8 +168,8 @@ $\Pois(X)^T$は12個の7次元線形空間の被約和であり、
 である。
 \end{theorem}
 
-\begin{theorem}[三十一の相異なる既約成分]\label{thm:main-count}
-$\Pois(\Gr(2,5))$には次の31個の相異なる既約成分がある。
+\begin{theorem}[三十三の相異なる既約成分]\label{thm:main-count}
+$\Pois(\Gr(2,5))$には次の33個の相異なる既約成分がある。
 \begin{enumerate}
 \item 表\ref{tab:bd}の17個の$r$型成分：27次元1個、25次元4個、24次元12個。
 \item $\Crat$、$\mathcal C_{\mathrm{ref}}=R(\Crat)$、$\mathcal C_+$、$\mathcal C_-$の四成分。
@@ -181,6 +184,17 @@ $\Crat$の一般階数は2、残る三成分の一般階数は6である。
 \item 半中央正重み切片から得る26次元成分$C_{26,\mathbb G_a^3}$。
 一般階数は6、一般安定化群の単位成分は$\mathbb G_a^3$、一般$G/H$軌道次元は21/22である。
 四パラメータ有理族が指定点の全法方向を積分し、その完成局所環は$\C[[t_1,\ldots,t_{26}]]$となる。
+\item 特殊な三次元可換冪単群を固定する三次多項式族から得る26次元成分
+$C_{26,\mathbb G_a^3,2}^{(2,3)}$。
+一般階数6、一般$G/H$軌道次元21/22、一般安定化群の単位成分は$\mathbb G_a^3$である。
+安定化行列空間の総像次元2・共通核次元3により、直前の成分の型$(3,3)$と区別する。
+基点では全接27と二次障害による局所上界26を持ち、三次四変数族が下界26を与える。
+さらに、その全完成局所環は$\C[[u_1,\ldots,u_{26},d]]/(d^2)$であり、
+この点を通る成分は唯一で、一般重複度は2である。
+\item 第一境界点を通る正則有理四変数族から得る26次元成分
+$C_{26,\mathbb G_a^3,1}^{(2,3)}$。
+一般階数6、一般$G/H$軌道次元21/22、一般安定化群の単位成分は同じ型$(2,3)$の$\mathbb G_a^3$である。
+正規化群に安定な25次元線形空間を用いるproper incidenceにより、直前の成分と区別する。
 \item 五パラメータ二次族から得る25次元成分$C_{25,4}$。
 一般階数は4で、$\mathcal D_{20}$を含み、軌道次元22の点を持つ。
 \item 五パラメータ有理族から得る25次元成分$C_{25,4}^{\mathrm{nl}}$。
@@ -217,7 +231,9 @@ Cremmer--Gervais型の順向き・逆向きの点はそれぞれ$\mathcal C_-$�
 第\ref{sec:rank-four-component}節、第\ref{sec:rank-four-twenty-five}節、
 第\ref{sec:nonlinear-rank-four}節、第\ref{sec:mixed-finite-stabilizer}節、
 第\ref{sec:nonreduced-component}節、
-第\ref{sec:mixed-rank-six-27}節、第\ref{sec:mixed-rank-six-25}節に置く。
+第\ref{sec:mixed-rank-six-27}節、第\ref{sec:mixed-rank-six-25}節、
+第\ref{sec:pj-half-four-smooth}節、第\ref{sec:pj-half-two-component}節、
+第\ref{sec:pj-half-one-component}節に置く。
 Heisenberg全固定部分は定理\ref{thm:heis-full}で完全分類する。
 また、第\ref{sec:pure-structure}節では射影空間への下降と純部分の条件を、
 第\ref{sec:pure-twenty}節では全体の成分にはならない20次元純成分を扱う。
@@ -281,7 +297,8 @@ $[1:0],[2:1],[7:1]$の三点と決定する
 その最大7次元枝の飽和は標準成分内の26次元既約部分多様体となり、
 明示的なCartan縮約と接空間次元27から、指定点での唯一成分と滑らかさまで得る
 （定理\ref{thm:pj-half-main-standard}）。
-別の5次元枝$P_3$全体も標準成分に含まれる。
+5次元枝$P_1,P_2,P_3$の全体も標準成分に含まれる
+（命題\ref{prop:pj-half-all-linear-standard}）。
 $P_1,P_2$の指定点では標準成分自体は滑らかだが、全Poissonスキームは特異であり、全局所次元27、全接空間次元28を持つ
 （命題\ref{prop:pj-half-other-standard-points}）。
 これら二点での唯一の27次元成分は標準成分であり、全ての非標準成分を
@@ -289,8 +306,21 @@ $P_1,P_2$の指定点では標準成分自体は滑らかだが、全Poissonス�
 （定理\ref{thm:pj-half-singular-capture}）。
 行列式枝の指定点では全四法方向を有理積分し、全接26と族・軌道微分26を一致させる。
 その唯一成分$C_{26,\mathbb G_a^3}$は一般軌道次元21と一般階数6で既出の成分から区別され、
-全成分数の下界を31とする（定理\ref{thm:pj-half-four-component}）。
-この成分の一般点は、固定した$\mathbb G_a^3$に不変な24次元空間上の14二次式を解く
+一般安定化行列型$(3,3)$の成分を得る（定理\ref{thm:pj-half-four-component}）。
+一方、$s_2$では型$(2,3)$の三次四パラメータ族が全二次障害の次元上界26を達成する。
+これから型$(2,3)$の成分$C_{26,\mathbb G_a^3,2}^{(2,3)}$を得る
+（定理\ref{thm:pj-half-two-component}）。
+この第二成分の全四変数族には、第五法方向を表す多項式の一次厚みが存在し、
+基点の全完成局所環は$\C[[u_1,\ldots,u_{26},d]]/(d^2)$となる
+（命題\ref{prop:pj-half-two-double}）。
+従って$s_2$の通過成分は唯一で、$r_2$を通る全既約成分は標準成分と第二成分の二つで尽くされる。
+第一境界点$s_1$でも四変数正則有理族を構成し、別の26次元成分
+$C_{26,\mathbb G_a^3,1}^{(2,3)}$を得る。
+二つの型$(2,3)$成分は、正規化群に安定な25次元線形空間とproper incidenceで分離される。
+これにより全成分数の下界は33となる（定理\ref{thm:pj-half-one-component}）。
+半中央の18次元軌道閉包は標準成分とこの三つの26次元成分の四重交叉に入る
+（系\ref{cor:half-orbit-four-components}）。
+型$(3,3)$の成分の一般点は、固定した$\mathbb G_a^3$に不変な24次元空間上の14二次式を解く
 14次元有理模型と$G$作用で構成できる（命題\ref{prop:ga3-rational-fixed-chart}）。
 第七中央方向では、全二次障害錐の根基を八素枝へ決定し、
 さらに18次元軌道閉包を真に含む次元25以上の実際の族を構成する
@@ -330,7 +360,7 @@ $G$飽和の閉包$\Cdis$は25次元で、一般の階数は4である。
 四成分はすべて、全Poissonスキームの滑らかな点を含む。
 \end{theorem}
 
-31個という下界は、全体の成分総数を決定するものではない。
+33個という下界は、全体の成分総数を決定するものではない。
 また定理\ref{thm:torus-intro}の12という数は、固定した$T$の不変部分における成分数である。
 $S_5$はこれらを推移的に置換し、その$G$飽和の閉包は一つの成分$\Cstd$となる。
 完全分類のためには、混合94変数の局所idealに追加の最小素成分がないかを決定し、
@@ -1236,6 +1266,8 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/mixed-pj-half-positive}
 \input{sections/mixed-pj-half-standard}
 \input{sections/mixed-pj-half-four-smooth}
+\input{sections/mixed-pj-half-two-component.tex}
+\input{sections/mixed-pj-half-one-component.tex}
 \input{sections/ga3-fixed-chart}
 \input{sections/mixed-pj-seventh-local}
 \input{sections/ga3-seventh-degeneration}
@@ -1261,7 +1293,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 本稿は全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-純二表現内の被約部分を完全に分類し、全Poissonスキームの31個の相異なる成分を明示した。
+純二表現内の被約部分を完全に分類し、全Poissonスキームの33個の相異なる成分を明示した。
 純部分の20次元成分$\mathcal D_{20}$は
 $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
@@ -1271,7 +1303,7 @@ $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含�
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
 \item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、
-$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合29成分または新しい族へ対応させる。
+$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合31成分または新しい族へ対応させる。
 孤立族の代表$q+B_2$は84変数・通常次数上限10の問題へ還元される。
 法錐の固定点法の反復、または必要なblow-upと例外変数での飽和を補助的に用いる。
 13変数閉部分の四枝の帰属は全て決定したが、これだけで全94変数の尽性は結論しない。
@@ -1361,6 +1393,9 @@ python3 scripts/verify_mixed_pj_integrated.py
 python3 scripts/verify_mixed_pj_half.py
 python3 scripts/verify_mixed_pj_half_standard.py
 python3 scripts/verify_mixed_pj_half_boundary.py
+python3 scripts/verify_mixed_pj_half_two_component.py
+python3 scripts/verify_mixed_pj_half_two_thickness.py
+python3 scripts/verify_mixed_pj_half_one_component.py
 python3 scripts/verify_mixed_pj_half_four.py
 python3 scripts/verify_ga3_fixed_chart.py
 python3 scripts/verify_mixed_pj_seventh_local.py

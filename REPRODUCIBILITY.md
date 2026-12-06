@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.10
+2026-12-06 / v0.11
 
 ## 数学的計算
 
@@ -46,6 +46,9 @@ python3 scripts/verify_mixed_pj_integrated.py
 python3 scripts/verify_mixed_pj_half.py
 python3 scripts/verify_mixed_pj_half_standard.py
 python3 scripts/verify_mixed_pj_half_boundary.py
+python3 scripts/verify_mixed_pj_half_two_component.py
+python3 scripts/verify_mixed_pj_half_one_component.py
+python3 scripts/verify_mixed_pj_half_two_thickness.py
 python3 scripts/verify_mixed_pj_half_four.py
 python3 scripts/verify_ga3_fixed_chart.py
 python3 scripts/verify_mixed_pj_seventh_local.py
@@ -185,14 +188,17 @@ v0.9の次の5本は、証明書生成・通常照合の双方でPASSを確認�
 
 ## 正重み切片・標準成分への同定と一般可換族
 
-v0.10の検証資産は次の通り。9本全てで証明書生成・通常照合の双方がPASSした。補助点の四次計算も全8法変数から再生成して照合した。通常照合でも入力から式を再生成し、保存した結論だけを読むものではない。
+現行の検証資産は次の通り。以下の各検証器で証明書生成・通常照合の双方がPASSした。補助点の四次計算も全8法変数から再生成して照合した。通常照合でも入力から式を再生成し、保存した結論だけを読むものではない。
 
 | 検証コード | 正確な計算と証明への入力 |
 | --- | --- |
-| `verify_mixed_pj_half.py` | 半中央点の正規化・全安定化Lie代数・全23法表現と5不変方向。全正9法変数の像補正と全Jacobi、四生成式との両包含、五素idealの交わりとのidealそのものの一致。五枝の全接・軌道・族微分・階数。最大A7の全パラメータGa4固定恒等式、標準退化の標本との一致 |
+| `verify_mixed_pj_half.py` | 半中央点の正規化・全安定化Lie代数・全23法表現と5不変方向。全正9法変数の像補正と全Jacobi、四生成式との両包含、五素idealの交わりとのidealそのものの一致。五枝の全接・軌道・族微分・階数。最大A7の全パラメータGa4固定恒等式、P1/P2の全4安定化行列のQ[a,b,c,d,z]恒等式と一般独立性、標準退化の標本との一致。全P0〜P3の標準包含は本文のH軌道上界・横断性を併用 |
 | `verify_mixed_pj_half_standard.py` | P0/P1/P2/P3四標本への二次Cartan退化の全係数恒等式・全Jacobi。P0/P3は全接27から滑らかさ・唯一性を得て、全枝包含を既約性と併用。P1/P2は全接28・全7法の唯一二次式a1z、法重み0の6方向と1の1方向、全局所次元27。全枝包含や高次尽性とは区別 |
 | `verify_mixed_pj_half_boundary.py` | P1/P2標本から出る二つの実Poisson直線、正指標・全Jacobi、非零点のG21/H22・全接27、全5法二次idealが平方一本であること、局所上界26。全非標準成分の実点捕捉と唯一27次元成分は本文の零切片正則性・弧の縮約を併用 |
 | `verify_mixed_pj_half_four.py` | P4標本の全4法方向を積分する有理族、分母払い全Jacobi恒等式、全族共通Ga3の18Lie恒等式・全行列積零、G21/H22・族微分26・Jacobi階数226・rank6。全局所環正則26と新成分の分離は本文の幾何的証明を併用 |
+| `verify_mixed_pj_half_two_component.py` | 型(2,3)のGa³を全族共通に固定する三次四変数族、36単項式の全Jacobi恒等式、全5法二次ideal(d²)、H22+4微分26、固定48空間の全接16・正規化群軌道12、正直線との明示共役。Borel不変25次元線形包の全不変性と第一基点の非零剰余も検証。基点と別標本のG21/H22・全接27・rank6。全成分性と型(3,3)からの分離は本文の次元論と一般安定化群を併用 |
+| `verify_mixed_pj_half_one_component.py` | 第一境界点の12次元固定模型と全Jacobi12式の双方向係数包一致、七座標消去と二次関係、有理再parameter化の全式・原点正則性・法微分det、全5法二次平方、H22+4微分26、Ga³型(2,3)。第二成分との分離はtwo検証器のBorel安定25次元線形空間とproper incidenceを併用 |
+| `verify_mixed_pj_half_two_thickness.py` | 保存した次数10・104単項式・1556 B係数の多項式ηを入力とし、全[F,η]=0を直接確認。原点の第五法方向との一致、H22+四族+ηの階数27を検証。全二次平方との形式逆関数定理からC[[26,d]]/(d²)・唯一成分・一般重複度2を得る。外部CAS・探索jet不依存 |
 | `verify_ga3_fixed_chart.py` | Ga3全固定空間の次元40、指定24基底・正規化群に関する不変性、全Jacobiと14二次式のideal一致、自由14座標からの全有理恒等式、q4共役・分母非零・H込み微分26。全40固定問題の分類はしない |
 | `verify_mixed_pj_seventh_local.py` | 第七中央点の全26法基底、7次元冪単安定化代数、全36二次障害、根基八枝の両包含を支える所属恒等式・素性・非包含。全高次局所枝の八成分分解ではない。実際の不変A4とA7の全相互Jacobi、軌道＋A7微分25、rank6標本 |
 | `verify_mixed_pj_seventh_probe.py` | 補助点q30の全8法変数・222像方向から四次までの初期式を再生成し、その根基を(x5,x6,x7)と決定。全局所次元上界27と実族による下界25を得る。三変数を高次消去した全形式idealの決定とは異なる |
@@ -217,7 +223,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-06のv0.10統合版はLuaLaTeXで151ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認し、全正9変数idealと五素枝、新26次元成分の有理式・滑らかさの証明、安定化行列型の比較、Jordan層の分類、二つの特異点からの全成分捕捉、第七軌道閉包の二変数退化を画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
+2026-12-06のv0.11統合版はLuaLaTeXで161ページへ組版し、最終ログに未解決参照・引用やOverfull/Underfull警告がないことを確認した。全ページのテキスト領域がページ内に収まることを確認した。全正9変数idealと五素枝、型(3,3)成分の有理式・滑らかさ、安定化行列型の比較、Jordan層の分類、二つの特異点からの全成分捕捉、第七軌道閉包の二変数退化に加え、型(2,3)第二点の全二重局所環、第一族の有理表示、proper incidenceによる二成分の分離を画像でも確認した。LuaLaTeX format・LuaTeX-ja等を補った実行環境で、共有設定を変更せずlatexmkを実行した。環境固有のパスはリポジトリへ収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 
