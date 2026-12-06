@@ -1,6 +1,6 @@
 # 線形切断と V5：一次文献・主張の範囲
 
-2026-12-06 / v0.14
+2026-12-06 / v0.15
 
 証明の正本は主原稿の `linear-section-*.tex` 各節。本ノートは引用箇所、既知結果との境界、未決点を保持する。
 
@@ -105,3 +105,7 @@ python scripts/verify_v5_reduced_union.py
 ## 5. 書誌の正本
 
 書誌キー `May15`, `LPT13`, `IKTT25`, `DKM24` の完全な書誌情報は [references.bib](../papers/references.bib) に収録する。引用範囲と参照箇所は上記を用いる。
+
+## Veronese canonical module の比較
+
+Ornella Greco–Ivan Martino, “Syzygies of the Veronese modules”, Communications in Algebra 44 (2016), no.9, 3890–3906, DOI 10.1080/00927872.2015.1027389, [arXiv:1403.4796v2](https://arxiv.org/pdf/1403.4796)。2026-12-06に一次PDFの§1冒頭およびTheorem 1.11（PDF p.6）を確認した。環の標準次数とmoduleのshiftを明示し、本稿ではB=⊕S_(3k)に対してω_B,k=S_(3k−4)、最小次数2を用いる。五様体固定schemeのnilradicalがこのmoduleになるという同定は、本稿の35/45式、144関係と全Hilbert一致による成果であり、同文献からPoisson分類が従うと述べてはいない。全次数の証明は `thm:fivefold-radical-nilradical` を参照。

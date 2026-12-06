@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-06",
+  "version": "0.15",
+  "field": "Q",
+  "base_point_Euler_coordinates": [
+    [
+      44,
+      "1"
+    ],
+    [
+      54,
+      "3"
+    ]
+  ],
+  "quadratic_family_linear_term": [
+    [
+      14,
+      "-5"
+    ],
+    [
+      15,
+      "1"
+    ],
+    [
+      31,
+      "2"
+    ],
+    [
+      38,
+      "1"
+    ]
+  ],
+  "quartic_family_linear_term": [
+    [
+      14,
+      "7/4"
+    ],
+    [
+      15,
+      "1"
+    ],
+    [
+      23,
+      "-3/4"
+    ],
+    [
+      31,
+      "-1/4"
+    ],
+    [
+      38,
+      "1"
+    ]
+  ],
+  "quartic_family_quadratic_term": [
+    [
+      1,
+      "-27/16"
+    ]
+  ],
+  "Weyl_signs_q_R2_R4_E4": [
+    1,
+    -1,
+    -1,
+    1
+  ],
+  "central_weights_q_R2_R4_E4": [
+    -10,
+    0,
+    0,
+    10
+  ],
+  "rational_parameterizations": {
+    "P_basis_Euler_coordinates": [
+      [
+        [
+          5,
+          "-5/2"
+        ],
+        [
+          8,
+          "1/2"
+        ],
+        [
+          16,
+          "1/2"
+        ],
+        [
+          24,
+          "1/2"
+        ],
+        [
+          36,
+          "1"
+        ]
+      ],
+      [
+        [
+          14,
+          "-5"
+        ],
+        [
+          15,
+          "1"
+        ],
+        [
+          31,
+          "2"
+        ],
+        [
+          38,
+          "1"
+        ]
+      ],
+      [
+        [
+          18,
+          "-2"
+        ],
+        [
+          29,
+          "-5"
+        ],
+        [
+          30,
+          "-1"
+        ],
+        [
+          37,
+          "-1"
+        ],
+        [
+          47,
+          "1"
+        ]
+      ]
+    ],
+    "M_basis_Euler_coordinates": [
+      [
+        [
+          5,
+          "7/8"
+        ],
+        [
+          8,
+          "-1/4"
+        ],
+        [
+          16,
+          "-7/4"
+        ],
+        [
+          24,
+          "1/2"
+        ],
+        [
+          36,
+          "1"
+        ]
+      ],
+      [
+        [
+          14,
+          "7/4"
+        ],
+        [
+          15,
+          "1"
+        ],
+        [
+          23,
+          "-3/4"
+        ],
+        [
+          31,
+          "-1/4"
+        ],
+        [
+          38,
+          "1"
+        ]
+      ],
+      [
+        [
+          18,
+          "4/7"
+        ],
+        [
+          29,
+          "-1/2"
+        ],
+        [
+          30,
+          "2/7"
+        ],
+        [
+          37,
+          "-1/7"
+        ],
+        [
+          47,
+          "1"
+        ]
+      ]
+    ],
+    "quadratic_component_model": "closure of Ga4 translates of a0*q_A+a*P0+b*P1+c*P2",
+    "quartic_component_model": "closure of Ga4 translates of a0*q_A+a*M0+b*M1+c*M2+e*E4",
+    "quartic_parameter_quadric": "7*a0*e-4*a*c-7*b^2",
+    "parameter_plus_translation_differential_ranks": [
+      8,
+      8
+    ],
+    "leading_derivative_translation_recovery_ranks": [
+      4,
+      4
+    ],
+    "both_components_rational": true,
+    "quartic_reduced_component_open_e_nonzero": "A4 x A3 x Gm",
+    "quartic_open_is_not_asserted_smooth_in_full_Poisson_scheme": true
+  },
+  "components": [
+    {
+      "name": "quadratic",
+      "Euler_coordinates": [
+        [
+          14,
+          "-5"
+        ],
+        [
+          15,
+          "1"
+        ],
+        [
+          31,
+          "2"
+        ],
+        [
+          38,
+          "1"
+        ],
+        [
+          44,
+          "1"
+        ],
+        [
+          54,
+          "3"
+        ]
+      ],
+      "polynomial_degree": 2,
+      "full_family_Jacobi_coefficient_term_counts": [
+        0,
+        0,
+        0
+      ],
+      "full_Jacobi_rank": 48,
+      "full_Poisson_tangent_dimension": 8,
+      "Jacobi_selected_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        39,
+        42,
+        43,
+        44,
+        45,
+        46,
+        49,
+        50,
+        51,
+        53,
+        55
+      ],
+      "automorphism_orbit_dimension": 7,
+      "automorphism_stabilizer_Lie_basis": [
+        [
+          [
+            6,
+            "1"
+          ]
+        ]
+      ],
+      "automorphism_plus_scalar_orbit_dimension": 8,
+      "automorphism_plus_scalar_selected_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "Pfaffian_at_chart_origin": "-3",
+      "generic_Poisson_rank": 4,
+      "full_component_dimension": 8,
+      "generic_scalar_equivalence": [
+        "1",
+        "-1"
+      ]
+    },
+    {
+      "name": "quartic",
+      "Euler_coordinates": [
+        [
+          1,
+          "-27/16"
+        ],
+        [
+          14,
+          "7/4"
+        ],
+        [
+          15,
+          "1"
+        ],
+        [
+          23,
+          "-3/4"
+        ],
+        [
+          31,
+          "-1/4"
+        ],
+        [
+          38,
+          "1"
+        ],
+        [
+          44,
+          "1"
+        ],
+        [
+          54,
+          "3"
+        ]
+      ],
+      "polynomial_degree": 4,
+      "full_family_Jacobi_coefficient_term_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_Jacobi_rank": 48,
+      "full_Poisson_tangent_dimension": 8,
+      "Jacobi_selected_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        39,
+        42,
+        43,
+        44,
+        45,
+        46,
+        49,
+        50,
+        51,
+        53,
+        55
+      ],
+      "automorphism_orbit_dimension": 7,
+      "automorphism_stabilizer_Lie_basis": [
+        [
+          [
+            6,
+            "1"
+          ]
+        ]
+      ],
+      "automorphism_plus_scalar_orbit_dimension": 8,
+      "automorphism_plus_scalar_selected_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "Pfaffian_at_chart_origin": "-3",
+      "generic_Poisson_rank": 4,
+      "full_component_dimension": 8,
+      "generic_scalar_equivalence": [
+        "1",
+        "-1"
+      ]
+    }
+  ],
+  "separation_from_four_torus_components": "G orbit 7 versus at most 6",
+  "separation_from_Gaussian_component": "generic Poisson rank 4 versus 2",
+  "separation_of_the_two_components": "G preserves chart polynomial degree; 2 versus 4",
+  "certified_total_fourfold_component_dimensions": [
+    16,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "exhaustiveness_not_proved": true
+}

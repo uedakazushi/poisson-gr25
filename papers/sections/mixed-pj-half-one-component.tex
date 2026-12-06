@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-06 / v0.11
+% 2026-12-06 / v0.15
 \section{第一境界点の有理積分と二つの同型安定化群成分の分離}
 \label{sec:pj-half-one-component}
 
@@ -29,7 +29,8 @@ $\Psi_1:U\to\Pois(X)$が存在する。その$H$飽和閉包
 
 基点$s=\Psi_1(0)$では全接空間次元27、全局所次元26である。
 全5法変数の二次障害idealは一つの非零平方で生成される。
-全完成局所ideal、通過成分の唯一性、一般非被約性と厚みは本定理からは決まらない。
+全完成局所環と通過成分の唯一性、一般重複度2は、
+全族上の第五接方向を用いる命題\ref{prop:sixfold-s1-double}で決定する。
 \end{theorem}
 
 \subsection{入力と十二次元線形模型}
@@ -249,7 +250,7 @@ $\lambda(t)=[\operatorname{diag}(t^{-1},1,1,1,t)]$は
 $\overline{H\sigma}=\mathcal E_{1/2}$の包含が従う。
 \end{proof}
 
-\subsection{再現資産と未決の全局所構造}
+\subsection{再現資産と全局所構造}
 
 \path{scripts/verify_mixed_pj_half_one_component.py}は入力の共役、
 十二次元線形模型の全Jacobi、七つの線形消去、二次関係による割切れ、
@@ -260,9 +261,10 @@ $\overline{H\sigma}=\mathcal E_{1/2}$の包含が従う。
 \path{scripts/verify_mixed_pj_half_two_component.py}とその証明書が検証する。
 探索時の形式級数やpickleを再現の前提にしない。
 
-第一・第二の基点にはそれぞれ相異なる26次元成分が通る。
-第一基点については、通過成分が唯一であるとはまだいえない。
-二次平方と四次元の実際の族だけでは全形式idealの主式性や二重性は従わない。
-全族に沿う第五の接方向の正則な延長、または全高次idealの決定が次の局所問題である。
-第二点での二重構造と唯一性は、独立した全族の接方向の延長を用いる
-命題\ref{prop:pj-half-two-double}によって決まる。
+第一・第二の基点にはそれぞれ相異なる26次元成分が通り、
+各点を通る全成分はその成分だけである。
+第一点の全二重構造は命題\ref{prop:sixfold-s1-double}、
+第二点の全二重構造は命題\ref{prop:pj-half-two-double}による。
+二次平方と四次元の族だけで結論するのではなく、いずれも全族上の第五接方向の延長を用いる。
+第一点の追加検証は\path{scripts/verify_sixfold_local_completion.py}が行う。
+$r_1,r_2$自身の全完成局所環や、半中央五枝の特殊部分の尽性は未決である。

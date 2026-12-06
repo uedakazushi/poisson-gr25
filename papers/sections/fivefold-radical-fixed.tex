@@ -1,0 +1,290 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.15
+\section{五様体の加法群固定スキームと三次式の幾何}
+\label{sec:fivefold-radical-fixed}
+
+本節では前節の五様体$Y$と、その自己同型群の単冪根基
+$U=\mathbb G_a^4$を用いる。
+全Poissonスキームの閉部分$\mathcal P_5^U$を、被約台と全冪零層まで決定する。
+固定部分は一つの12次元既約被約台を持つが、これは全126方向の既約成分であるという主張ではない。
+
+\subsection{二十五方向と四変数三次式}
+
+$(V,\omega)$を四次元シンプレクティック空間とする。
+基底を$z_0,z_1,z_2,z_3$と書き、行列
+\[
+ J=\begin{pmatrix}0&0&1&0\\0&0&0&1\\-1&0&0&0\\0&-1&0&0\end{pmatrix}
+\]
+を用いる。$z$の三次式空間を$\operatorname{Sym}^3V^*$と同一視し、
+$\omega$によって双対空間にも同じシンプレクティック形式を入れる。
+
+前節のEuler基底に関して、$U$固定空間は
+\begin{equation}\label{eq:fivefold-radical-representation}
+ W_5^U=A\oplus\iota(\operatorname{Sym}^3V^*),\qquad
+ A=\langle E_{26},E_{29},E_{32},E_{48},E_{103}\rangle
+\end{equation}
+である。$\dim A=5$で、$H_r$のLie微分の固有値は$A$で10、三次式部分で5となる。
+$\iota$は$\operatorname{Sp}_4$同変であり、$\iota(z_0^3)=E_{122}$で正規化する。
+$A$の全ての元は$W_5^U$の全ての元と内在的Schouten括弧で可換である。
+従って$A$の五座標はPoisson方程式に現れない。
+
+この同型と可換性は全126基底から再計算できる。
+$E_{20},E_{21},E_{23},E_{24}$のLie微分の共通核を取り、二つの中心重みに分解する。
+三次式の最高weight $z_0^3$から二つの負単純根を作用させて20本を得る。
+検証器はさらに$\mathfrak{sp}_4$の全10生成元で同変性を確認する。
+係数には$1/3,1/6$が現れるが、全て有理数上の線形計算である。
+
+三次式を$f=\sum_{|\alpha|=3}c_\alpha z^\alpha$とし、
+$R=\C[c_\alpha:|\alpha|=3]$、$\deg c_\alpha=1$と置く。
+三階微分$D_{ijk}=\partial_i\partial_j\partial_kf$を用いて
+\[
+ T_{ij,kl}=\sum_{a,b}J_{ab}D_{aij}D_{bkl},\qquad
+ C_{jl}=\sum_{i,k}J_{ik}T_{ij,kl}
+\]
+と定める。$T$は各組内で対称、組の交換で反対称であり、$C$は対称である。
+次の二次式idealを考える：
+\begin{align}
+ I&=\bigl(6T_{ij,kl}-J_{ik}C_{jl}-J_{il}C_{jk}
+                    -J_{jk}C_{il}-J_{jl}C_{ik}\bigr),\label{eq:fivefold-radical-ideal}\\
+ J_0&=(T_{ij,kl}).\label{eq:fivefold-radical-prime}
+\end{align}
+行列$J$とideal $J_0$は区別する。
+
+\begin{proposition}\label{prop:fivefold-radical-equations}
+内在的な固定Poissonスキームは
+\[
+ \mathcal P_5^U\simeq\A^5\times\operatorname{Spec}(R/I)
+\]
+である。$I$の二次式空間は正確35次元、$J_0$の二次式空間は正確45次元である。
+$H_f$を$f$のHessianとすると、$J_0$は$H_fJH_f$の全係数でも生成される。
+また
+\[
+ \mu(f;z)=\operatorname{tr}(JH_f(z)JH_f(z))
+          =\sum_{|\beta|=2}\mu_\beta(c)z^\beta
+\]
+と置けば、$J_0=I+(\mu_\beta)$であり、十個の$\mu_\beta$の剰余類は$(J_0/I)_2$の基底となる。
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:fivefold-radical-representation}の全25方向の括弧を$Y$へ制限して計算する。
+五方向は全てと可換であり、残り20方向の全係数の行空間は35次元となる。
+式\eqref{eq:fivefold-radical-ideal}も35次元を張り、その行空間はこれに一致する。
+$T$と$H_fJH_f$の係数空間は45次元で一致し、十個の$\mu_\beta$を加えることで
+35次元空間が正確にこの45次元空間になる。
+検証器はEuler座標からこれら全ての係数空間を再構成して有理消去で照合する。
+従って閉点だけでなく、ideal自身を決定している。
+\end{proof}
+
+\subsection{唯一の被約台と全次数のHilbert比較}
+
+\begin{theorem}\label{thm:fivefold-radical-reduced}
+$J_0$は素idealであり、その零点集合は
+\[
+ \mathcal C=\bigcup_{L\in\operatorname{LG}(2,V^*)}\operatorname{Sym}^3 L
+ \subset\operatorname{Sym}^3V^*
+\]
+である。すなわち、あるLagrangian二平面の二変数だけに依存する三次式全体である。
+$\mathcal C$は正規な7次元既約錐で、射影次数は90、Hilbert級数は
+\begin{equation}\label{eq:fivefold-radical-reduced-hilbert}
+ H_{R/J_0}(t)=\frac{1+13t+46t^2+30t^3}{(1-t)^7}
+\end{equation}
+となる。さらに$\sqrt I=J_0$である。
+従って$\mathcal P_5^U$の被約台は正確に一つの12次元既約多様体$\A^5\times\mathcal C$である。
+\end{theorem}
+
+\begin{proof}
+三次式の二階縮約から得る線形写像
+$\kappa_f:\operatorname{Sym}^2V\to V^*$を考える。
+$T=0$は、その像の任意の二元のシンプレクティック積が零であることと同値である。
+従って像は次元2以下の等方部分空間で、Lagrangian平面$L$に含まれる。
+この像は$f$の最小の変数空間なので$f\in\operatorname{Sym}^3L$となる。
+逆も直ちに従い、$V(J_0)=\mathcal C$が得られる。
+
+素性は有限個の数値確認だけには依存させず、全次数のHilbert比較で証明する。
+$\mathcal S$を$\operatorname{LG}(2,V^*)$の階数2のtautological束とする。
+閉incidenceによるproper写像
+\[
+ \operatorname{Tot}(\operatorname{Sym}^3\mathcal S)\longrightarrow\mathcal C
+\]
+は、最小変数空間が二次元の開部分で同型である。
+左辺は滑らかで既約なので、$\mathcal C$の次元は$3+4=7$である。
+
+各$k\ge0$における制限
+\[
+ \operatorname{Sym}^k(\operatorname{Sym}^3 V)\longrightarrow
+ H^0\bigl(\operatorname{LG}(2,V^*),
+          \operatorname{Sym}^k(\operatorname{Sym}^3\mathcal S^*)\bigr)
+\]
+は全射である。実際、Schur functorの自然な分解で右辺に残る分割は高々二行である。
+分割$\lambda=(\lambda_1,\lambda_2)$に対し、
+$\mathbb S_\lambda V$から$H^0(\mathbb S_\lambda\mathcal S^*)$への自然写像は
+非零の最高weight商なので全射であり、重複度空間への写像は恒等写像となる。
+Borel--Weilにより各高次コホモロジーは零である。
+従って像の座標環はこの全大域切断環に等しく、滑らかな全空間の大域正則関数環として正規な整域である。
+
+この環のHilbert関数を$h(k)$とする。
+射影束$\mathbf P(\operatorname{Sym}^3\mathcal S)$は滑らかな6次元多様体であり、
+上の高次消滅とRiemann--Rochから、$h(k)$は\emph{全ての}$k\ge0$で次数6以下の多項式である。
+具体的には$r_{k,j}$を
+\[
+ r_{k,j}=\#\{(n_0,n_1,n_2,n_3)\in\Z_{\ge0}^4:
+       \textstyle\sum n_i=k,\ n_1+2n_2+3n_3=j\}
+\]
+とすると、二変数三次式のweight分解と$\operatorname{Sp}_4$のWeyl次元公式により
+\[
+ h(k)=\sum_{0\le j\le3k/2}(r_{k,j}-r_{k,j-1})
+ \frac{(3k-2j+1)(j+1)(3k-j+2)(3k+3)}6,
+ \qquad r_{k,-1}=0.
+\]
+$k=0,\ldots,6$での値は
+\[
+ 1,\ 20,\ 165,\ 800,\ 2800,\ 7896,\ 19110
+\]
+である。一方、$J_0$の有理数上のGr\"obner基底から得る正確なHilbert級数は
+式\eqref{eq:fivefold-radical-reduced-hilbert}であり、その係数も全$k\ge0$で次数6以下の多項式である。
+七つの値の一致と上記の次数上界により、両者は全次数で一致する。
+$J_0$は像のidealに含まれるので、各次数の次元一致からideal自身が一致する。
+これで素性、正規性、Hilbert級数が証明された。分子の値$1+13+46+30=90$が次数を与える。
+
+最後に、有理Gr\"obner除算で$\mu_\beta\mu_\gamma\in I$を全て確認する。
+$J_0=I+(\mu_\beta)$なので$J_0^2\subset I\subset J_0$であり、素性と合わせて$\sqrt I=J_0$を得る。
+\end{proof}
+
+\subsection{平方零nilradicalの完全な加群構造}
+
+$S=\C[u_0,u_1,u_2,u_3]$、$B=\bigoplus_{k\ge0}S_{3k}$を三次Veronese環とする。
+$K\subset R$を、純三乗$f=(\sum u_i z_i)^3$の錐のidealとする。
+従って$R/K\simeq B$である。
+
+\begin{theorem}\label{thm:fivefold-radical-nilradical}
+$N=J_0/I$は$R/I$の全nilradicalであり、$N^2=0$である。
+そのannihilatorは正確に$K$で、次数付き$B$加群として
+\begin{equation}\label{eq:fivefold-radical-canonical}
+ N\simeq\bigoplus_{k\ge2}S_{3k-4}=\omega_B.
+\end{equation}
+右辺の$S_{3k-4}$を次数$k$に置く規約である。
+特に最小生成元は次数2の十元であり、
+\[
+ H_N(t)=\frac{t^2(10+16t+t^2)}{(1-t)^4}.
+\]
+固定スキームの非被約部分の支持は正確に
+$\A^5\times\operatorname{Cone}(\nu_3(\mathbf P^3))$で、次元は9である。
+三次式模型$R/I$の随伴素idealは正確に$J_0,K$である。
+\end{theorem}
+
+\begin{proof}
+前定理により$N$は全nilradicalで、平方零である。
+純三乗の座標は$c_\alpha=\binom3\alpha u^\alpha$となる。
+同じ六次単項式を与える積を比較する126本の二次式が$K$を生成する。
+有理Gr\"obner除算により$K\mu_\beta\subset I$を確認するので、$N$は$B$加群である。
+
+$\omega_B$の明示的な加群を$M_k=S_{3k-4}$と書く。
+次数2の生成元$\binom2\beta u^\beta$を$[\mu_\beta]$へ送る。
+次数3における関係は、$|\alpha|=|\gamma|=3$、$|\beta|=|\delta|=2$、
+$\alpha+\beta=\gamma+\delta$についての
+\[
+ \binom3\gamma\binom2\delta c_\alpha\mu_\beta
+ -\binom3\alpha\binom2\beta c_\gamma\mu_\delta=0
+\]
+で与えられる。同一の五次単項式ごとに基準を一つ選ぶと144本となり、
+これらが全て$I$に属することを正確に確認する。
+
+この確認を全次数へ拡張するため、関係の生成を説明する。
+総指数$\eta$、$|\eta|=3k-4$を固定すると、$B$上の次数2生成自由加群の次数$k$部分の単項式は
+$\beta\le\eta$、$|\beta|=2$によって番号付けされる。
+任意の二つ$\beta,\delta$について$|\max(\beta,\delta)|\le4$である。
+$k\ge3$なら、$\max(\beta,\delta)\le\xi\le\eta$、$|\xi|=5$となる$\xi$を取れる。
+対応する次数3の関係に$u^{\eta-\xi}\in B$を掛ければ、この二つの単項式を結べる。
+従って上の144関係は全次数の関係を生成し、全射$M\twoheadrightarrow N$を得る。
+
+一方、正確なGr\"obner計算で
+\[
+ H_{R/I}(t)=
+ \frac{1+13t+56t^2+16t^3-17t^4+35t^5-13t^6-t^7}{(1-t)^7}
+\]
+となる。式\eqref{eq:fivefold-radical-reduced-hilbert}との差は、
+上に記した$H_N(t)=\sum_{k\ge2}\binom{3k-1}3t^k=H_M(t)$である。
+よって全射は同型である。
+$M$は整域$B$上の非零torsion-free階数1加群なので、annihilatorは$K$に等しい。
+標準的なVeronese canonical moduleの公式も、式\eqref{eq:fivefold-radical-canonical}の規約で一致する
+\cite[Theorem~1.11]{GM16}。ここでは環の生成元を次数1とし、最小次数2を明示している。
+最後に$R/J_0$の随伴素idealは$J_0$のみ、$N$の随伴素idealは$K$のみであり、
+$0\to N\to R/I\to R/J_0\to0$から主張を得る。
+\end{proof}
+
+\subsection{純三乗における固定全局所スキーム}
+
+七変数$u_0,u_1,u_2,v_0,v_1,v_2,v_3$で
+\[
+ \tau=u_0u_2-u_1^2,\qquad
+ M=\begin{pmatrix}u_0&u_1&v_0&v_1&v_2\\u_1&u_2&v_1&v_2&v_3\end{pmatrix}
+\]
+と置く。$Q$を、$M$の$2\times2$小行列式のうち最初の二列の$\tau$を除いた九式と、
+$u_0\tau,u_1\tau,u_2\tau$で生成されるidealとする。
+
+\begin{proposition}\label{prop:fivefold-radical-scroll-slice}
+$\mathcal P_5^U$の点$(a,\iota(z_0^3))$、$a\in A$における全完成局所環は
+\[
+ \C[[s_1,\ldots,s_9,u_0,u_1,u_2,v_0,v_1,v_2,v_3]]/Q
+\]
+に同型である。被約横断模型はrational normal scroll $S(2,3)$の三次元錐である。
+横断nilradicalは$[\tau]$で張られる一次元socleで、七つの横断変数の全てにより消される。
+この主張は25方向の固定スキームの全局所環であり、全126方向の局所環ではない。
+\end{proposition}
+
+\begin{proof}
+三次式の単項式を辞書順$c_0,\ldots,c_{19}$で番号付けする。
+純三乗の$\operatorname{Sp}_4$軌道の接空間は$z_0^3,z_0^2z_1,z_0^2z_2,z_0^2z_3$で張られる。
+従って群作用と形式的逆関数定理により、その四方向と切片
+$c_0=1,c_1=c_2=c_3=0$を分離できる。
+切片では
+\[
+ (c_4,c_6,c_9,c_{10},c_{12},c_{15},c_{19})
+ =(u_0,2u_1,u_2,v_0,3v_1,3v_2,v_3)
+\]
+と置き、残り九変数を
+\[
+ c_7=\tfrac23\tau,\qquad
+ c_5=c_8=c_{11}=c_{13}=c_{14}=c_{16}=c_{17}=c_{18}=0
+\]
+で消去する。元の全idealと、これらの消去式に$Q$を加えたidealについて、
+双方向のGr\"obner剰余が零となる。従って有限次数のjetの一致ではなく、ideal自身の一致である。
+四つの軌道方向と五つの自由方向を戻すと表示を得る。
+$\tau$を加えたidealは$S(2,3)$の全小行列式idealである。
+小行列式の関係から$v_j\tau=0$も従い、$u_i\tau=0$と合わせて
+nilradicalは次数2の一次元socleとなる。
+\end{proof}
+
+\subsection{全内在的分類へ戻すための二つの基点}
+
+\begin{proposition}\label{prop:fivefold-radical-full-samples}
+$a=E_{26}+2E_{29}+3E_{32}+4E_{48}+5E_{103}$とする。
+\[
+ \beta_{\mathrm{gen}}=a+\iota(z_0^3+z_1^3),\qquad
+ \beta_{\mathrm{cube}}=a+E_{122}
+\]
+はPoisson構造であり、全126方向の接空間次元、$G_Y$軌道次元、一般Poisson階数は
+それぞれ$(35,11,4)$、$(48,9,2)$である。
+$\beta_{\mathrm{cube}}$はGaussian成分$\operatorname{Cone}\Gr(4,9)$の外にある。
+\end{proposition}
+
+\begin{proof}
+固定スキームの記述から両点はPoissonである。
+全126方向のJacobi線形化と15方向の群作用を正確に計算して記載の次元を得る。
+$\beta_{\mathrm{gen}}$は大セルの一点で階数4である。
+$\beta_{\mathrm{cube}}$では全$4\times4$Pfaffianが$Y$上で恒等的に零となり、
+同じ大セルの一点で階数2である。
+後者のEuler四重外積を$\Lambda^3(\C^9)^*\to\C^9$としてflattenすると階数は6となる。
+非零可分解四重外積ならこの階数は4なので、Gaussian錐には属さない。
+\end{proof}
+
+本節は全固定スキームを決定するが、全内在的成分の個数は増やしていない。
+一般固定点の全接次元35は、固定被約族の次元12より大きい。
+この差の23方向を含めて実際の局所枝を解析することが、次の全分類の課題である。
+階数2の標本がGaussian錐の外にあることから、既知の階数4成分の境界への非所属までは結論しない。
+
+再現資産は\path{scripts/verify_fivefold_radical_fixed.py}と
+\path{certificates/fivefold_radical_fixed.json}である。
+全固定基底、三次式同型、35/45二次式、moment map、Hilbert級数、144加群関係、
+固定全局所idealの双方向包含、二標本の全方向検査を毎回再構成する。
+幾何的な素性と全次数の加群同定には、上で与えた証明を併用する。

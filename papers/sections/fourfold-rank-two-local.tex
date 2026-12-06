@@ -1,0 +1,176 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.15
+\section{四様体の全成分を捕捉する一つの正重み模型}
+\label{sec:fourfold-rank-two-local}
+
+第\ref{sec:intrinsic-fourfold}節のHankel chartとEuler基底を引き続き用い、
+$\beta=\sum_{i=0}^{55}z_i\Theta_i$と書く。
+$q_B=\Theta_{55}=\partial_a\wedge\partial_b$である。
+本節では全成分の捕捉を$q_B$一つへ強め、全56変数のJacobi idealから
+31変数の有限多項式idealを\emph{スキーム同型として}得る。
+その生成式は通常次数9以下であり、Taylor切断ではない。
+
+\subsection{例外直線と全成分の一つの開集合による捕捉}
+
+\begin{lemma}\label{lem:fourfold-rank-two-exception}
+$G=\operatorname{Aut}(Y)$とする。
+任意の$g\in G$に対して$z_{55}(g\beta)=0$となる双ベクトル全体は
+\[
+ M=q_A\cdot\langle ac-b^2,ad-bc,a,bd-c^2,b,-d,c,1\rangle
+\]
+という8次元の$G$安定部分空間である。
+その中のPoisson構造の幾何点は正確に$\C q_A$である。
+\end{lemma}
+
+\begin{proof}
+chartの原点において、$z_{55}$は定数双ベクトルの
+$\partial_a\wedge\partial_b$係数を取る汎関数である。
+定数双ベクトルの$\operatorname{SL}_2$表現は
+$\operatorname{Sym}^4\C^2\oplus\C q_A$に分解し、
+$\partial_a\wedge\partial_b$は前者の最高ウェイトベクトルである。
+従ってこの汎関数の$\operatorname{SL}_2$軌道が全て零となる定数双ベクトルは、
+$\C q_A$に限られる。
+さらに開$\mathbb G_a^4$軌道での平行移動を許すと、任意の$p\in\A^4$で
+$\beta(p)\in\C q_A$となる。よって$\beta=fq_A$、$f\in\C[a,b,c,d]$である。
+
+全56基底における汎関数$z_{55}$の双対Lie環巡回部分空間の次元は48であり、
+その零化空間の8基底は正確に表示した八関数を$q_A$に掛けたものとなる。
+これを有理数上で検証器が再構成する。逆にこの八次元空間では全ての値が$\C q_A$に入り、
+平行移動とLevi因子の作用でもこの性質が保たれるので、主張した$M$に一致する。
+
+$q_A$はchart上で非退化なので、$fq_A$のJacobi条件は$f\,df=0$に同値である。
+多項式環は整域で標数0であるから、これは$f$が定数であることを意味する。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-rank-two-open-capture}
+$\mathcal U=\Pois(Y)\cap\{z_{55}\ne0\}$と置く。
+$\Pois(Y)$の全ての既約成分は$\mathcal U$と交わる。
+また$\C q_A$に属さない任意のPoisson構造は、$G$作用によって$\mathcal U$の点へ移せる。
+\end{proposition}
+
+\begin{proof}
+第二の主張は前補題の対偶である。
+$G$は連結なので各既約成分を保つ。
+一方、$\C q_A$は6次元の全定数Poisson空間に真に含まれ、
+この直線に含まれる閉既約集合は$\Pois(Y)$の既約成分にはなれない。
+従って各成分は例外直線外の点を持ち、第二の主張を適用できる。
+\end{proof}
+
+\subsection{全54方向の横断切片と31変数の有限ideal}
+
+$f_Y=a\partial_b+2b\partial_c+3c\partial_d$の一径数群を用いると、
+全$W_4$において正確に
+\[
+ z_{55}\longmapsto z_{55},\qquad
+ z_{53}\longmapsto z_{53}-2t z_{55}
+\]
+となる。従ってスカラー作用と合わせて$\mathcal U$の各点を
+$z_{55}=1,z_{53}=0$へ一意に正規化できる。
+この二条件で定めるPoisson切片を$\mathcal S$と書く。
+群作用とその明示的な逆写像から
+\begin{equation}\label{eq:fourfold-rank-two-open-product}
+ \mathcal U\simeq\mathbb G_m\times\A^1\times\mathcal S
+\end{equation}
+がスキームとして成立する。
+
+$\frac12(h_Y+z_Y)$のトーラス作用に重み7のスカラー作用を組み合わせ、
+その作用を$\sigma$と書く。
+各Euler基底の重みは
+\[
+ w_i=\frac{\operatorname{wt}_{h_Y}(\Theta_i)
+                  +\operatorname{wt}_{z_Y}(\Theta_i)+14}{2}
+\]
+である。重み0は$\Theta_{55}$だけ、重み1は$\Theta_{53}$だけであり、
+残り54方向は全て正重みである。$\mathcal S$はこの作用で保たれる。
+
+\begin{theorem}\label{thm:fourfold-rank-two-finite-model}
+31変数の重み付き斉次ideal
+$J\subset\Q[x_0,\ldots,x_{30}]$で、次を満たすものを明示的に構成できる。
+以下、複素係数への拡大も$J$と書き、極小素は$\C$上で考える。
+\begin{enumerate}
+ \item $\mathcal S\simeq\operatorname{Spec}\C[x_0,\ldots,x_{30}]/J$。
+  変数の重みの多重度は
+  $2^3,3^4,4^6,5^5,6^6,7^4,8^3$である。
+ \item 全23像変数は31変数の通常次数5以下の多項式として消去される。
+  $J$は通常次数9以下の105個の線形独立な多項式で生成される。
+  idealとしての生成元の最小性は主張しない。
+ \item $\Pois(Y)$の既約成分と$J$の極小素idealは一対一に対応し、
+  成分の次元は模型の次元に2を加えたものである。
+  特に全既約成分は$q_B$を含む。
+ \item 全完成局所環は
+  $\widehat{\OO}_{\Pois(Y),q_B}\simeq
+    \C[[u_1,u_2,x_0,\ldots,x_{30}]]/(J)$である。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+$[q_B,-]$の全56方向の階数は23である。
+その独立な像列のEuler添字を昇順の消去で選び、残る33接方向のうち
+$z_{55},z_{53}$の二軌道方向を除く。
+残る31個の自由Euler座標を$x_0,\ldots,x_{30}$とする。
+全128個のJacobi二次式に$z_{55}=1,z_{53}=0$を代入し、
+有理数上の可逆な行操作により23個の線形像変数をそれぞれ係数1で孤立させる。
+その結果、23式は$y_i+\ell_i(x)+Q_i(x,y)=0$となり、残りは105式である。
+
+各式は$\sigma$に関して斉次である。
+$Q_i$の各項に現れる全変数の重みは正なので、そこに現れる像変数の重みは$w(y_i)$より小さい。
+従って重み順に$y_i$を代入すれば、分母を導入せずに有限回の多項式操作で全て解ける。
+これが全idealの商環同型を与えるので、全形式枝や特殊点も保持する。
+実生成では像多項式の最大通常次数は5、105残余生成式の最大次数は9となる。
+全係数の正確な計算は付属検証器に含めた。
+
+命題\ref{prop:fourfold-rank-two-open-capture}により開集合$\mathcal U$は全成分と交わる。
+式\eqref{eq:fourfold-rank-two-open-product}から、全成分と$\mathcal S$の成分は一対一となる。
+$\sigma$の全31変数の重みが正なので、各成分は原点へ収縮される。
+この原点は$q_B$に対応するため、全成分が$q_B$を含む。
+開積表示を$q_B$で完成すれば最後の主張も得られる。
+\end{proof}
+
+105生成式の重み別個数は次の通りである。
+\[
+\begin{array}{c|rrrrrrr}
+\text{重み}&8&9&10&11&12&13&14\\\hline
+\text{個数}&1&2&5&9&10&13&14\\[2pt]
+\text{重み}&15&16&17&18&19&20&21\\\hline
+\text{個数}&13&11&10&8&5&3&1
+\end{array}
+\]
+全展開は176519項であるが、入力と生成コードから再生成できるため、
+巨大な展開自体を証明書へ重複保存しない。
+証明書は31自由添字、23像添字、重み、低重み生成式、
+全生成式と像多項式のハッシュを保持する。
+
+\subsection{Gaussian成分に対応する明示的な素ideal}
+
+基底$(s_0,\ldots,s_7)$について、行空間が可分解三外積を与える行列を
+$[A\mid I_3]$、$A\in\operatorname{Mat}_{3\times5}$と書く。
+$z_{55}=1$はこのPl\"ucker chartの条件であり、$z_{53}=0$は$A_{1,4}=0$である
+（添字は0始まり）。従って14個の行列成分が自由に残る。
+
+\begin{proposition}\label{prop:fourfold-rank-two-gaussian-prime}
+模型$\mathcal S$におけるGaussian成分の素ideal$P_{\mathrm G}$は、
+31変数のうち14個を自由に取り、他の17個を$[A\mid I_3]$の
+$3\times3$小行列式と等置するグラフのidealである。
+その17生成式は証明書に明示され、$\dim\C[x]/P_{\mathrm G}=14$である。
+$P_{\mathrm G}$は$J$の極小素idealである。
+\end{proposition}
+
+\begin{proof}
+一つの先頭列と二つの末尾列を取る15個の小行列式は、符号を除いて$A$の成分である。
+そのうち$z_{53}$を除いた14個は、上で選んだ31自由座標に含まれる。
+他の17自由座標を対応する小行列式で指定すれば、14次元の多項式グラフを得る。
+全14パラメータについて、元の128Jacobi式の各係数が零になることを検証器は直接確認する。
+像方向の一意な三角消去により、このグラフは正確にGaussian錐と$\mathcal S$の交わりである。
+定理\ref{thm:intrinsic-fourfold-gaussian-component}と開積表示から極小素性が従う。
+さらに
+\[
+ A=\begin{pmatrix}1&2&-1&3&1\\2&-1&4&1&0\\3&1&2&-2&4\end{pmatrix}
+\]
+の点で全Poisson接次元は16、模型の接次元は14となることも独立に確認する。
+\end{proof}
+
+従って被約全成分の残る分類は、例えば$J:P_{\mathrm G}^{\infty}$の極小素分解から再開できる。
+これはGaussian成分の除去であり、他の成分や全スキームの厚みを決定したという意味ではない。
+新たな有限化は31変数の全idealを与えた段階であり、全極小素分解は未実行である。
+再現資産は\path{scripts/verify_fourfold_rank_two_local.py}と
+\path{certificates/fourfold_rank_two_local.json}である。
