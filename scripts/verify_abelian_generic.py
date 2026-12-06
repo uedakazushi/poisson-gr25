@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Generic normal forms and relative tangent spaces of A_2 and A_3.
+"""Normal forms, rank criteria and relative tangent spaces of A_2 and A_3.
 
 The 3-parameter normal form and its finite signed-permutation ambiguity
-are proved in the manuscript by orthogonal diagonalization.  This verifier
+and the invertible Jordan strata are proved in the manuscript by
+orthogonal linear algebra and intrinsic flag recovery. This verifier
 checks its polynomial identities, orbit/family dimensions, and the exact
 graded Jacobi ranks used to determine the GENERIC relative tangent spaces.
 It does not expand or decompose the resulting full degree-at-most-7 ideals.
@@ -38,7 +39,43 @@ def normal_form(kind):
     return roots, [P.wedge(a, b) for a, b in combinations(v, 2)], [q0, d1, d2, d3]
 
 
+def normalized_carrier_identities():
+    """All nine alpha coefficients, including repeated/nonsemisimple types."""
+    A = S.Matrix(3, 3, S.symbols('a0:9'))
+    J = S.diag(1, -1, -1)
+    K = A*J*A.T*J
+    r = S.zeros(6)
+
+    def add(i, j, c):
+        r[i, j] += c
+        r[j, i] -= c
+
+    for i, c in enumerate((-1, 1, 1)):
+        add(2*i, 2*i+1, c)
+    for k, (i, j) in enumerate(((1, 2), (2, 0), (0, 1))):
+        add(2*i, 2*j, A[k, 0]+A[k, 1])
+        add(2*i+1, 2*j+1, A[k, 0]-A[k, 1])
+        add(2*i, 2*j+1, A[k, 2])
+        add(2*i+1, 2*j, A[k, 2])
+    pf = S.expand(P.pfaffian(r.tolist()))
+    assert S.expand(pf-S.trace(K)-2*A.det()+1) == 0
+    cofactors = S.zeros(6)
+    for i, j in combinations(range(6), 2):
+        rest = [k for k in range(6) if k not in (i, j)]
+        value = (-1)**(i+j+1)*P.pfaffian(r.extract(rest, rest).tolist())
+        cofactors[i, j] = value
+        cofactors[j, i] = -value
+    gamma = S.Matrix(3, 3, lambda i, j:
+                     S.expand((cofactors[2*i, 2*j+1]+cofactors[2*j, 2*i+1])/2))
+    assert (gamma-J+A*J*A.T).applyfunc(S.expand) == S.zeros(3)
+    return {'Pfaffian': 'tr(A*J*A.T*J)+2*det(A)-1',
+            'fourth_exterior_symmetric_component': 'J-A*J*A.T',
+            'all_nine_alpha_parameters_checked': True,
+            'J': [1, -1, -1]}
+
+
 def compute():
+    all_matrix_identities = normalized_carrier_identities()
     source = [P.sparse_column(b) for b in P.B]
     rank, selected, _ = P.rank_columns(source, keep_certificate=True)
     assert rank == 252
@@ -134,9 +171,25 @@ def compute():
             'full_relative_equations_expanded_or_decomposed':False,
             'Poisson_rank_witness':rank_witness,
         }
-    return json.loads(json.dumps({'schema_version':1,
+    rank_drop_samples = []
+    for kind, triple, expected in [(2,(1,1,1),2), (2,(-1,1,1),2),
+                                   (3,(-1,1,1),2), (3,(1,1,1),6)]:
+        _, _, normal = normal_form(kind)
+        q = normal[0]
+        for c, direction in zip(triple, normal[1:]):
+            q = P.badd(q, direction, c)
+        if expected == 2:
+            for indices in combinations(range(6), 4):
+                assert not P.polynomial_pfaffian([[P.entry(q,i,j) for j in indices]
+                                                  for i in indices])
+        assert numeric_rank_witness(q)['rank_lower_bound'] == expected
+        rank_drop_samples.append({'kind': kind, 'parameters': triple,
+                                  'Poisson_rank': expected})
+    return json.loads(json.dumps({'schema_version':2,
         'normal_form_carrier_Pfaffian':'a^2+b^2+c^2+2*a*b*c-1',
         'generic_orbit_ambiguity':'permutations and even sign changes',
+        'normalized_beta_all_matrix_identities':all_matrix_identities,
+        'rank_drop_samples':rank_drop_samples,
         'W_chart_degree_dimensions':[15,66,90,66,15], 'families':records}))
 
 
@@ -149,4 +202,4 @@ if __name__=='__main__':
         CERTIFICATE.write_text(json.dumps(result,indent=2)+'\n')
     else:
         assert result==json.loads(CERTIFICATE.read_text())
-    print('PASS: A2/A3 generic normal form, relative dimensions 44/40, finite degree bound 7')
+    print('PASS: A2/A3 normal forms, all-matrix rank criteria, relative dimensions 44/40, degree bound 7')

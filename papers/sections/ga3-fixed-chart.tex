@@ -1,0 +1,170 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-06 / v0.10
+\section{三次元可換冪単安定化群による有理固定模型}
+\label{sec:ga3-fixed-chart}
+
+新成分$C_{26,\mathbb G_a^3}$の一般構成を、
+安定化群を一定にした14次元の有理模型へ書き直す。
+本節の行列添字は$1,\ldots,5$とし、
+\[
+ \mathfrak a_0=\langle E_{15},E_{25},E_{34}\rangle,
+ \qquad U_0=1+\mathfrak a_0\simeq\mathbb G_a^3
+\]
+と置く。全固定空間$W^{U_0}$は40次元である。
+その全Poissonスキームを分類するのではなく、以下の24次元線形部分を用いる。
+
+\subsection{二十四変数と十四の二次方程式}
+
+次の順序の24本を$Q_0,\ldots,Q_{23}$とする。
+\begin{align*}
+(&B_2,B_{23},B_{45},B_{47}-B_{27},B_{49},B_{52},
+ B_{57}+B_{32},B_{68},B_{69},B_{72},B_{73},\\
+ &B_{83}-2B_6,B_{85}-2B_6+B_{84},B_{88},B_{105},B_{123},
+ B_{126},B_{131}+B_{110},\\
+ &B_{142},B_{143},B_{152}+2B_{66},B_{155}+2B_{66}+B_{154},
+ B_{185},3B_{196}-3B_{197}).
+\end{align*}
+$L=\langle Q_0,\ldots,Q_{23}\rangle$と置く。
+各$Q_i$は$U_0$に固定される。
+$\pi(x)=\sum x_iQ_i$の全Jacobi方程式を述べるため、
+\begin{gather*}
+ \ell=2x_{11}+2x_{12}+x_6,\quad u=x_{11}-x_6,\quad
+ r=x_{17}-x_{20},\quad s=x_{17}+2x_{20}+2x_{21},\\
+ \alpha=x_{17}+x_{20}+3x_{21},\quad
+ \beta=x_{11}+3x_{12}+x_6,\\
+ t=x_{17}+4x_{21},\quad k=3x_{11}+6x_{12}+x_6,\quad
+ v=4x_{12}+x_6,\quad w=x_{17}+3x_{20}+6x_{21}
+\end{gather*}
+と略記する。全Jacobi idealは、次の14二次式で生成される。
+\begin{align}
+ &x_0x_{13}-\ell s,\qquad x_0r+u\ell,\qquad ux_{13}+rs,
+ \label{eq:ga3-chart-core}\\
+ &x_0x_{14}-t x_1-kx_3,\qquad x_{13}x_1-vx_{14}-wx_3,
+ \notag\\
+ &x_0x_{16}+x_1x_{22}+(x_{12}-x_6)x_5+3x_2x_{23},\notag\\
+ &\ell x_{16}+(x_{20}-x_{21})x_5+x_{22}x_3-3x_{23}x_4,\notag\\
+ &(x_{11}-x_{12})x_{16}+s x_5+x_{22}x_3+3x_{23}x_7,\notag\\
+ &x_{13}x_5+x_{14}x_{22}+3x_{15}x_{23}-(x_{17}-x_{21})x_{16},\notag\\
+ &-\alpha x_{10}+\beta x_{19},\qquad
+ -3x_{23}x_{10}+\beta x_{22},\qquad
+ \alpha x_{22}-3x_{23}x_{19},\notag\\
+ &x_0x_{15}+x_1x_{19}+x_{10}x_3+(x_{12}-x_6)x_4
+       -\ell x_7+(x_{20}-x_{21})x_2,\notag\\
+ &x_{10}x_{14}+(x_{11}-x_{12})x_{15}+x_{13}x_2+s x_4
+       +(x_{17}-x_{21})x_7+x_{19}x_3.\notag
+\end{align}
+全大セルJacobi係数と表示した14式の線形包を有理数上で双方向に比較する。
+従って、これは根基だけでなくidealそのものの一致である。
+
+\subsection{開部分の有理解と成分への帰属}
+
+\begin{proposition}\label{prop:ga3-rational-fixed-chart}
+$L\cap\Pois(X)$には14次元アフィン空間の非空開部分と同型な開部分$\mathcal U$がある。
+その$H$飽和閉包は$C_{26,\mathbb G_a^3}$に等しい。
+従って以下の有理公式は、この成分の一般点を与える十分な構成となる。
+$W^{U_0}$内や$L$内の他の全枝を尽くしたという意味ではない。
+\end{proposition}
+
+自由座標の添字を
+\[
+ I=(0,5,6,8,9,13,14,16,17,18,20,21,22,23)
+\]
+と取る。次の順序で残りの座標を定める。
+\begin{align*}
+ x_{11}&=x_6-\frac{rs}{x_{13}},&
+ x_{12}&=\frac12\left(\frac{x_0x_{13}}s-3x_6+
+                                      \frac{2rs}{x_{13}}\right),\\
+ \Delta&=tw+kx_{13},&
+ x_1&=\frac{x_{14}(kv+wx_0)}\Delta,\qquad
+ x_3=\frac{x_{14}(x_{13}x_0-tv)}\Delta,\\
+ x_{10}&=\frac{\beta x_{22}}{3x_{23}},&
+ x_{19}&=\frac{\alpha x_{22}}{3x_{23}},\\
+ x_2&=-\frac{x_0x_{16}+x_1x_{22}+(x_{12}-x_6)x_5}{3x_{23}},\\
+ x_4&=\frac{\ell x_{16}+(x_{20}-x_{21})x_5+x_{22}x_3}{3x_{23}},\\
+ x_7&=-\frac{(x_{11}-x_{12})x_{16}+s x_5+x_{22}x_3}{3x_{23}},\\
+ x_{15}&=\frac{(x_{17}-x_{21})x_{16}-x_{13}x_5-x_{14}x_{22}}{3x_{23}}.
+\end{align*}
+各略記は、それ以前に定まった座標で評価する。
+定義域は$x_{13}s x_{23}\Delta\ne0$となる自由14座標の開部分である。
+
+\begin{proof}
+式\eqref{eq:ga3-chart-core}の第一・第三式から$x_{11},x_{12}$を解き、
+続く二つの線形式から$x_1,x_3$を解く。
+残る六座標は表示した通り$x_{23}\ne0$を使って一意に解ける。
+この代入で全14式は恒等的に零になる。
+従って、自由座標への射影と上の有理公式は、指定開部分上でスキームとして互いに逆である。
+
+定理\ref{thm:pj-half-four-component}の$q_4$を
+\[
+ g=P\bigl(I-9E_{41}-36E_{35}\bigr)
+\]
+で共役する。ここで$P$は
+$(e_1,e_2,e_3,e_4,e_5)\mapsto(e_4,e_1,e_2,e_5,e_3)$の置換行列である。
+この点の$Q_i$座標は
+\begin{align*}
+ (&0,0,2352,0,3528,588,-384,-1176,384,130,0,96,96,\\
+ &360,-153120,1764,609,240,49,0,-480,240,0,-40).
+\end{align*}
+分母の値は$(x_{13},s,x_{23},\Delta)=(360,-240,-40,460800)$なので、
+この点は$\mathcal U$に入る。
+この点では全Poissonスキームが滑らかで通過成分は$C_{26,\mathbb G_a^3}$だけである。
+既約な$\mathcal U$の非空開部分がこの成分に入り、閉性から全体が入る。
+さらに$H$軌道と14自由座標の微分の階数は26である。
+従って、その飽和閉包は同じ26次元成分全体に一致する。
+\end{proof}
+
+\subsection{正規化群と安定化代数の退化}
+
+$\mathfrak a_0$の総像と共通核は$U=\langle e_1,e_2,e_3\rangle$であり、
+$U\oplus\langle e_4,e_5\rangle$に関して
+\[
+ \mathfrak a_0=
+ \left\{\begin{pmatrix}0&a\\0&b\\c&0\end{pmatrix}\right\}
+ \subset\operatorname{Hom}(V/U,U).
+\]
+射影化した階数1部分は一本の直線と、それに属さない一点である。
+従って、その正規化群のLevi部分は$U$の分解
+$\langle e_1,e_2\rangle\oplus\langle e_3\rangle$と
+$V/U$の二本の直線を保存する。
+このLevi部分の次元は$4+1+2-1=6$、
+放物型の冪単根基の次元も6なので、$\dim N_G(\mathfrak a_0)=12$となる。
+この正規化群は連結である。
+$L$はそのLie代数に不変であり、上の構成は正規化群による残余同型判定へも使える。
+その全軌道商を本節で計算したわけではない。
+
+別の可換冪単型
+\[
+ \mathfrak a_* =\langle E_{15},E_{25},14E_{14}+25E_{35}\rangle
+\]
+は、命題\ref{prop:pj-seventh-probe-fourth}の補助基点$q_*$の
+全安定化Lie代数として現れる。
+これに向かう明示的な代数の退化は
+\[
+ \mathfrak a(\varepsilon)
+ =\langle E_{15},E_{25},14E_{14}+25E_{35}+\varepsilon E_{34}\rangle
+\]
+である。$\varepsilon\ne0$では
+\[
+ g(\varepsilon)=
+ \begin{pmatrix}
+ 1&0&14&0&0\\0&1&0&0&0\\0&0&\varepsilon&0&0\\
+ 0&0&0&1&-25/\varepsilon\\0&0&0&0&1
+ \end{pmatrix}
+\]
+によって$\mathfrak a_0$から移る。
+実際、$E_{15},E_{25}$は保たれ、$E_{34}$の像は
+$14E_{14}+25E_{35}+\varepsilon E_{34}+(350/\varepsilon)E_{15}$となる。
+特殊型の階数1部分のidealは$(bc,c^2)$であり、
+一般型の直線と孤立点が、直線とその上の埋込点へ移る。
+これは安定化代数の退化の証明である。
+特定のPoisson双ベクトルが同じ退化に沿って持ち上がることは、別途Jacobi方程式を満たす曲線で示す必要がある。
+命題\ref{prop:ga3-seventh-degeneration}では、この固定有理模型を用いて
+実際の二変数Poisson族を構成する。
+これにより$q_*$だけでなく、元の18次元軌道閉包
+$\mathcal E_{1/7}$全体が$C_{26,\mathbb G_a^3}$に含まれることを示す。
+同命題は、これらの点を通る他の局所成分の不存在までは主張しない。
+
+再現資産は\path{scripts/verify_ga3_fixed_chart.py}と
+\path{certificates/ga3_fixed_chart.json}である。
+全固定空間の次元、24基底の不変性、全Jacobi idealとの一致、
+有理公式、標本の共役と微分階数、および最後の行列退化を検証する。

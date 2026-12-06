@@ -100,12 +100,16 @@ $\C[[u_1,\ldots,u_{25},d]]/(d^4)$であり、一般重複度は4となる。
 それらと孤立代表から現れる四つの相異なる21次元冪零族を幾何的に記述する。
 $P_J$の一般族に沿う法錐は$\PP^1\sqcup\PP^1\sqcup\PP^4$で捕捉され、
 両端を二つの冪零族内の実際の点へ縮約する。
+全相対形式問題そのものも、全56法変数・通常次数18以下の多項式idealへ帰着する。
 中央固定pencilの通常三次jetが存在する方向は、一般パラメータで正確に三点である。
 うち二方向を変形パラメータについて四次の実際のPoisson族へ延長し、四つの21次元族のいずれにも
 含まれない二つの17次元軌道閉包を得る。
 これらはさらに18次元の軌道閉包へ変形する。
+両18次元閉包を$C_{26,\mathbb G_a^3}$へ含める実際の族を構成する。
 可換冪零二族の一般軌道を三パラメータと$W(D_3)$作用で分類し、
 全相対局所問題を44変数・40変数、通常次数7以下の有限idealへ帰着する。
+最大階数部分では旗を内在的に復元し、第二Cauchy成分が非退化で第一成分が可逆な部分の
+全軌道を、自己随伴行列のJordan型と行列式で分類する。
 また、全横断空間に負重みがあっても弧の消失次数を用いて正重み部分へ実際に縮約する定理を与える。
 半中央方向では全成分を9変数の実際の正重みスライスへ捕捉し、
 その完全idealを四式で表示して被約な五枝へ分解する。
@@ -253,6 +257,10 @@ $\A^5\cup\A^3\cup\A^3\cup\A^1$へ被約分解する。
 $P_J$の一般族を含む成分の相対法錐は三つの射影固定族で捕捉され、
 両端から$\mathcal A_3,\mathcal N_{2,4}$への実際の交差を得る
 （第\ref{sec:mixed-pj-relative}節）。
+さらに全236相対方向が正となる一径数群を選ぶことで、全56法変数を保持した
+通常次数18以下の多項式idealを得る
+（命題\ref{prop:pj-full-positive-relative-ideal}）。
+この有限模型は分岐した弧も含み、固定pencilへの閉制限ではない。
 中央固定pencilでは、通常の非零一次相対法方向が三次jetへ延長できる条件を
 $[1:0],[2:1],[7:1]$の三点と決定する
 （定理\ref{thm:pj-central-ordinary-cubic}）。
@@ -273,12 +281,23 @@ $[1:0],[2:1],[7:1]$の三点と決定する
 その最大7次元枝の飽和は標準成分内の26次元既約部分多様体となり、
 明示的なCartan縮約と接空間次元27から、指定点での唯一成分と滑らかさまで得る
 （定理\ref{thm:pj-half-main-standard}）。
+別の5次元枝$P_3$全体も標準成分に含まれる。
+$P_1,P_2$の指定点では標準成分自体は滑らかだが、全Poissonスキームは特異であり、全局所次元27、全接空間次元28を持つ
+（命題\ref{prop:pj-half-other-standard-points}）。
+これら二点での唯一の27次元成分は標準成分であり、全ての非標準成分を
+正直線の非零点における全5法変数問題へ捕捉する。そこでは局所次元は26以下となる
+（定理\ref{thm:pj-half-singular-capture}）。
 行列式枝の指定点では全四法方向を有理積分し、全接26と族・軌道微分26を一致させる。
 その唯一成分$C_{26,\mathbb G_a^3}$は一般軌道次元21と一般階数6で既出の成分から区別され、
 全成分数の下界を31とする（定理\ref{thm:pj-half-four-component}）。
+この成分の一般点は、固定した$\mathbb G_a^3$に不変な24次元空間上の14二次式を解く
+14次元有理模型と$G$作用で構成できる（命題\ref{prop:ga3-rational-fixed-chart}）。
 第七中央方向では、全二次障害錐の根基を八素枝へ決定し、
 さらに18次元軌道閉包を真に含む次元25以上の実際の族を構成する
 （定理\ref{thm:pj-seventh-quadratic-eight}、命題\ref{prop:pj-seventh-linear-families}）。
+さらに二変数の有理Poisson族を構成し、元の第七軌道閉包も
+$C_{26,\mathbb G_a^3}$に含まれることを証明する
+（命題\ref{prop:ga3-seventh-degeneration}）。
 孤立代表$q+B_2$では84法変数から、二つの七次元固定族と中央の$\PP^1$へ帰着する
 （第\ref{sec:mixed-isolated-borel}節）。
 中央閉切断の根基を全法錐の方向排除に用いられないことも、同節で具体的に示す。
@@ -1217,7 +1236,9 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/mixed-pj-half-positive}
 \input{sections/mixed-pj-half-standard}
 \input{sections/mixed-pj-half-four-smooth}
+\input{sections/ga3-fixed-chart}
 \input{sections/mixed-pj-seventh-local}
+\input{sections/ga3-seventh-degeneration}
 \input{sections/mixed-isolated-borel}
 \input{sections/mixed-finite-stabilizer}
 \input{sections/mixed-high-weights}
@@ -1339,9 +1360,12 @@ python3 scripts/verify_mixed_pj_cubic.py
 python3 scripts/verify_mixed_pj_integrated.py
 python3 scripts/verify_mixed_pj_half.py
 python3 scripts/verify_mixed_pj_half_standard.py
+python3 scripts/verify_mixed_pj_half_boundary.py
 python3 scripts/verify_mixed_pj_half_four.py
+python3 scripts/verify_ga3_fixed_chart.py
 python3 scripts/verify_mixed_pj_seventh_local.py
 python3 scripts/verify_mixed_pj_seventh_probe.py
+python3 scripts/verify_ga3_seventh_degeneration.py
 python3 scripts/verify_abelian_generic.py
 python3 scripts/verify_mixed_isolated_borel.py
 python3 scripts/verify_mixed_rank_six_thickness.py

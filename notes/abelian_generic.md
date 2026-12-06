@@ -22,7 +22,12 @@ Cauchy分解のSym²(E3)⊗Λ²(F2)成分が非退化の一般部分でこれを
 carrierのPfaffianは a²+b²+c²+2abc−1。
 A3では大セル上の定数双ベクトルなので、これが非零ならPoisson rank6。
 A2の一般Poisson rankは4であり、carrierのrank6と区別する。
-全特殊軌道の分類はしていない。
+
+一般条件を弱めた分類も得た。A3のrank6部分では最高外冪の零因子5D_U3がU3を復元し、A2のrank4部分では特性分布Hom(L,(U2+L)/L)からU2を復元する。従って最大階数部分の全軌道判定は、一般安定化群の仮定なしに固定旗のLevi作用へ帰着する（`prop:abelian-maximal-rank-flag`）。
+
+βをdiag(−1,1,1)にした後の任意の第一成分行列をA、J=diag(1,−1,−1)、K=AJAᵀJ、δ=det Aと置く。全9係数についてcarrier Pf=tr K+2δ−1、四次外冪の対称成分Γ=J−AJAᵀを証明・計算照合した。A2のrank2条件は正確にK=I、それ以外はrank4。A3ではPf非零がrank6、Pf零・K≠Iがrank4、K=I・δ=−1がrank2となる（`prop:abelian-matrix-rank-criteria`）。例えば(a,b,c)=(1,1,1)はcarrier rank6だがA2側rank2であり、両rankの混同を避ける具体例となる。
+
+β非退化・det A≠0の最大階数部分では、KのJordan標準形とδで全G/H軌道を分類できる。δ²=det Kであり、重複固有値ごとのJordan分割を含める（`prop:abelian-jordan-orbits`）。三固有値が相異なる場合が元のW(D3)の記述に戻る。β退化、A非可逆、階数低下部分の全軌道は未分類であり、一般全接65/61をJordan特殊点に一律適用しない。
 
 全接空間の一般次元はA2で65、A3で61。
 21次元の族に対する相対法空間は44、40次元で、全方向の相対重みは1。

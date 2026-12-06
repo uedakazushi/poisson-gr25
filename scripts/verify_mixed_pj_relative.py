@@ -7,6 +7,10 @@ the eight-dimensional unipotent stabilizer, with torus multiplicities
 2,2,5.  Two boundary cocharacters give actual linear Poisson slices.
 The middle character has no nonzero nonnegative supporting cocharacter,
 and its quadratic obstruction vanishes; higher directions remain open.
+An interior cocharacter makes the whole 236-dimensional relative source
+positive.  Its 180 image variables can be eliminated polynomially, leaving
+all 56 normal variables with equation degree at most 18.  This verifier
+certifies the weights and graded ranks, not an expansion of that ideal.
 
 Requires SymPy.  This is a generic-parameter statement: the data do not
 assert unchanged representations at all specialized parameters.
@@ -124,6 +128,73 @@ def matrix_bracket(a, b):
 
 def encode(row):
     return {str(i): str(K.convert(c).as_expr()) for i, c in row.items()}
+
+
+def positive_relative_model(q, tangent_to_family, characters, jacobi):
+    """All relative directions are positive after removing T_Y.
+
+    This records the finite full relative problem, without expanding its
+    56-variable ideal.  In particular it does not retain only the nine
+    unipotent-fixed normal directions or only the central pencil.
+    """
+    h=(0,1,0,2,3)
+    weights=[sum(a*b for a,b in zip(h,w))+5 for w in BWEIGHTS]
+    groups=defaultdict(list)
+    for i,w in enumerate(weights):groups[w].append(i)
+    dimensions={w:rational_kernel([P.sparse_column(P.B[i]) for i in ids])[0]
+                for w,ids in sorted(groups.items())}
+    assert dimensions=={-1:1,0:6,1:11,2:22,3:29,4:38,5:38,
+                       6:38,7:29,8:22,9:11,10:6,11:1}
+    assert groups[-1]==[73] and groups[0]==[45,53,69,72,143,185]
+    assert all(weights[i]==0 for i in (45,69,72,185))
+    diagonal=from_matrix({(i,i):c for i,c in enumerate(h) if c})
+    assert P.lie_derivative(diagonal,q)==from_B({45:5*u,69:5,72:5,185:5})
+
+    family_groups=defaultdict(list)
+    for (i,j),column in zip(P.labels,tangent_to_family[:24]):
+        family_groups[h[i]-h[j]].append(column)
+    family_groups[0].extend(tangent_to_family[24:])
+    family_dimensions={w:kernel(columns)[0]
+                       for w,columns in sorted(family_groups.items())}
+    family_dimensions={w:n for w,n in family_dimensions.items() if n}
+    assert family_dimensions=={-1:1,0:6,1:4,2:3,3:2}
+
+    span=ExactSpan()
+    for i,column in enumerate(tangent_to_family):span.extend(column,i)
+    assert len(span)==16
+    source=[]
+    for i in sorted(range(276),key=lambda i:(weights[i],i)):
+        if span.extend(P.sparse_column(P.B[i]),26+len(source))[0]:source.append(i)
+    assert len(source)==236 and len(span)==252
+    assert min(weights[i] for i in source)>0
+    normal_weights=[(4*a+3*b)//5 for a,b in characters]
+    assert all((4*a+3*b)%5==0 for a,b in characters)
+    normal_counts=Counter(normal_weights)
+    assert normal_counts=={1:7,2:16,3:17,4:15,5:1}
+    source_counts=Counter(weights[i] for i in source)
+    image_counts={w:kernel([jacobi[i] for i in source if weights[i]==w])[0]
+                  for w in sorted(source_counts)}
+    assert {w:source_counts[w]-image_counts[w] for w in source_counts
+            if source_counts[w]>image_counts[w]}==dict(normal_counts)
+    assert sum(image_counts.values())==180
+    root_weights=sorted((h[i]-h[j] for i,j in P.labels),reverse=True)
+    target_bound=sum(root_weights[:3])+10
+    assert root_weights[:3]==[3,3,2] and target_bound==18
+    return {'cocharacter_GL':h,'cocharacter_scalar':5,
+            'torus_character_weight':'(4*a+3*b)/5',
+            'ambient_weight_dimensions':dimensions,
+            'family_tangent_weight_dimensions':family_dimensions,
+            'nonpositive_ambient_equals_nonpositive_family_tangent':True,
+            'full_relative_source_B':source,'full_relative_source_dimension':236,
+            'full_relative_source_weight_dimensions':dict(sorted(source_counts.items())),
+            'full_relative_image_weight_dimensions':image_counts,
+            'full_relative_normal_weight_dimensions':dict(sorted(normal_counts.items())),
+            'all_relative_source_weights_positive':True,
+            'full_relative_normal_dimension':56,
+            'polynomial_image_correction_degree_bound':11,
+            'full_relative_equation_degree_bound':target_bound,
+            'all_normal_directions_retained':True,
+            'full_relative_ideal_expanded_or_decomposed':False}
 
 
 def compute():
@@ -250,6 +321,7 @@ def compute():
     for name, groups0 in [('A3', left_groups), ('N24', right_groups)]:
         dimensions[name] = {str(d): rational_kernel(
             [P.sparse_column(P.B[i]) for i in indices])[0] for d, indices in sorted(groups0.items())}
+    finite_model=positive_relative_model(q,tangent_to_family,characters,J)
     return {
         'schema_version': 1, 'field': 'Q(u)', 'generic_parameter_only': True,
         'family_B_coefficients': {'45': 'u', '69': '1', '72': '1', '185': '1'},
@@ -278,6 +350,7 @@ def compute():
         'orbit_plus_abelian_fixed_space_rank_at_u_2': 21,
         'capture_statement_scope': 'components containing the closure of H P_J(A1)',
         'all_special_parameter_components_captured_by_this_relative_calculation': False,
+        'full_positive_relative_model':finite_model,
     }
 
 
@@ -291,4 +364,6 @@ if __name__ == '__main__':
     else:
         assert result == json.loads(CERTIFICATE.read_text())
     print('PASS: P_J generic relative normal 56; nine unipotent invariants; '
-          'fixed P1 + P1 + P4; two exact nonnegative fixed slices; middle quadratic obstruction zero')
+          'fixed P1 + P1 + P4; two exact nonnegative fixed slices; '
+          'middle quadratic obstruction zero; full positive relative source 236; '
+          '56-variable ideal degree bound 18')

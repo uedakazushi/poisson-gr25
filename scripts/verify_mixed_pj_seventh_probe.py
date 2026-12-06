@@ -6,8 +6,10 @@ and all image corrections through degree four are regenerated. Constant
 row combinations, ordered by degree, produce genuine initial equations of
 the full formal Kuranishi ideal (not equations of a closed restriction).
 Their radical is (x5,x6,x7), proved by exact powers x5^6,x6^3,x7^3.
-The actual local dimension is bounded between 25 and 27. A 27-dimensional
-component, uniqueness and complete integration are NOT asserted.
+This computation alone bounds the local dimension between 25 and 27.
+The separate verify_ga3_seventh_degeneration establishes membership in
+C_(26,Ga^3), raising the lower bound to 26.  A 27-dimensional component,
+uniqueness and complete integration are NOT asserted.
 
 Requires SymPy and python-flint; typically several minutes. No scratch or
 Singular input is read. Large Taylor coefficient arrays are not stored.

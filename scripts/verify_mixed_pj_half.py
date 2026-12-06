@@ -321,6 +321,9 @@ def sample_certificates(terms):
         if name=='main':
             from verify_mixed_pj_half_standard import SAMPLE_B
             assert q==from_B(SAMPLE_B)
+        if name in ('one','two','three'):
+            from verify_mixed_pj_half_standard import ADDITIONAL_WITNESSES
+            assert q==from_B(ADDITIONAL_WITNESSES[name]['sample_B'])
         if name=='four':
             from verify_mixed_pj_half_four import FOUR_B
             assert q==from_B(FOUR_B)
@@ -350,6 +353,7 @@ def compute():
         'normalization':normalization,'tangent':tangent,'positive_slice':positive,
         'branch_samples':samples,'main_family_stabilizer':main_stabilizer,
         'standard_witness_sample_equality':True,
+        'other_three_standard_samples_equality':True,
         'four_smooth_sample_equality':True,
         'full_local_component_classification_complete':False}))
 

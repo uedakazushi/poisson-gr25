@@ -23575,6 +23575,7 @@
     "generic_stabilizer_dimension": 4
   },
   "standard_witness_sample_equality": true,
+  "other_three_standard_samples_equality": true,
   "four_smooth_sample_equality": true,
   "full_local_component_classification_complete": false
 }

@@ -1,7 +1,55 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "normal_form_carrier_Pfaffian": "a^2+b^2+c^2+2*a*b*c-1",
   "generic_orbit_ambiguity": "permutations and even sign changes",
+  "normalized_beta_all_matrix_identities": {
+    "Pfaffian": "tr(A*J*A.T*J)+2*det(A)-1",
+    "fourth_exterior_symmetric_component": "J-A*J*A.T",
+    "all_nine_alpha_parameters_checked": true,
+    "J": [
+      1,
+      -1,
+      -1
+    ]
+  },
+  "rank_drop_samples": [
+    {
+      "kind": 2,
+      "parameters": [
+        1,
+        1,
+        1
+      ],
+      "Poisson_rank": 2
+    },
+    {
+      "kind": 2,
+      "parameters": [
+        -1,
+        1,
+        1
+      ],
+      "Poisson_rank": 2
+    },
+    {
+      "kind": 3,
+      "parameters": [
+        -1,
+        1,
+        1
+      ],
+      "Poisson_rank": 2
+    },
+    {
+      "kind": 3,
+      "parameters": [
+        1,
+        1,
+        1
+      ],
+      "Poisson_rank": 6
+    }
+  ],
   "W_chart_degree_dimensions": [
     15,
     66,

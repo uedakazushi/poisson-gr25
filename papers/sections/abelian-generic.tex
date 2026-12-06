@@ -99,6 +99,142 @@ $k=3$では$x_i,y_i$が大セル上の定数ベクトル場になるので、
 これはPoisson階数6の条件でもある。
 $k=2$の一般Poisson階数は4であり、carrierの階数と混同しない。
 
+\subsection{最大階数部分の旗とJordan型による特殊軌道}
+
+一般の固有値が相異なるという条件を外すため、まず旗を内在的に復元する。
+
+\begin{proposition}\label{prop:abelian-maximal-rank-flag}
+$\mathcal A_3$のPoisson階数6の点、および$\mathcal A_2$のPoisson階数4の点では、
+表示に用いた旗$U_k$は双ベクトルから一意に復元できる。
+従って、この最大階数部分の全$G$軌道判定は、
+固定した旗上の$\operatorname{GL}(E)\times\operatorname{GL}(F)$軌道判定と同値である。
+この結論には一般安定化Lie代数が6次元であるという仮定を要しない。
+\end{proposition}
+
+\begin{proof}
+$k=3$では、$L\cap U_3=0$を満たす二平面$L$の大セル上で双ベクトルは定数となる。
+階数6なら最高外冪はこのセル上で消えない。
+その零因子は、既約なSchubert超平面
+\[
+ D_{U_3}=\{L\in\Gr(2,V): L\cap U_3\ne0\}
+\]
+だけを台に持つ。$\det T_X=\mathcal O_X(5)$であるため、零因子は正確に$5D_{U_3}$となる。
+$D_{U_3}$のPl\"ucker線形方程式は、商$V/U_3$上の体積形式の引戻しであり、
+その交代形式の核が$U_3$である。従って双ベクトルから$U_3$を復元できる。
+
+$k=2$では、一般の$L\cap U_2=0$において$\mathfrak a_2$の軌道接空間は
+\[
+ \operatorname{Hom}\bigl(L,(U_2+L)/L\bigr)\subset T_LX
+\]
+であり、4次元である。Poisson階数4なら、これが双ベクトルの特性分布そのものとなる。
+この分布に現れる線形写像の像を全て張ることで$(U_2+L)/L$を復元できる。
+さらに
+\[
+ U_2=\bigcap_{L\text{ 一般}}(U_2+L)
+\]
+である。実際、$V/U_2$における$L$の像は一般の二平面を動き、それらの共通部分は零となる。
+従って$U_2$も内在的である。
+
+いずれの場合も共役は旗を保存する放物型部分群へ帰着し、
+その冪単根基は可換部分代数$\mathfrak a_k$に自明に作用する。
+$\rho|_{\wedge^2\mathfrak a_k}$は単射なので、残る同型判定はLevi作用の判定に一致する。
+\end{proof}
+
+$\beta=B_0=\operatorname{diag}(-1,1,1)$へ正規化した後の、
+第一Cauchy成分の任意の係数行列を$A\in\operatorname{Mat}_3(\C)$と書く。
+行と列の基底は命題\ref{prop:abelian-generic-orbits}の証明で用いたものとする。
+\[
+ J=\operatorname{diag}(1,-1,-1),\qquad
+ K=AJA^{\mathsf t}J,\qquad \delta=\det A
+\]
+と置く。$K$は$J$自己随伴であり、残余群により特殊直交共役を受ける。
+
+\begin{proposition}\label{prop:abelian-matrix-rank-criteria}
+$\beta$が非退化である部分全体で、carrierのPfaffianは
+\[
+ \operatorname{Pf}(r)=\operatorname{tr}K+2\delta-1
+\]
+となる。またPoisson階数は次のように決まる。
+\[
+\begin{array}{c|c|c}
+ &\text{条件}&\text{Poisson階数}\\\hline
+ \mathcal A_2&K=I&2\\
+ \mathcal A_2&K\ne I&4\\\hline
+ \mathcal A_3&\operatorname{tr}K+2\delta\ne1&6\\
+ \mathcal A_3&\operatorname{tr}K+2\delta=1,\ K\ne I&4\\
+ \mathcal A_3&K=I,\ \delta=-1&2
+\end{array}
+\]
+特に$K=I,\delta=1$ではcarrierの階数は6だが、$\mathcal A_2$側のPoisson階数は2である。
+\end{proposition}
+
+\begin{proof}
+$\bigwedge^4r$を体積形式により$\bigwedge^2(E\otimes F)^*$と同一視し、
+その$\operatorname{Sym}^2E^*\otimes\bigwedge^2F^*$成分を対称行列$\Gamma$で表す。
+外冪の規約をPfaffian小行列式で揃えると、全9個の$A$係数について
+\begin{equation}\label{eq:abelian-adjugate-quadratic}
+ \Gamma=J-AJA^{\mathsf t}=(I-K)J
+\end{equation}
+となる。この恒等式とPfaffian公式は直接展開で確認できる。
+別の確認として、相異なる特異値を持つ稠密開部分で$A$を対角化すると
+\[
+ \Gamma=\operatorname{diag}(1-a^2,b^2-1,c^2-1),
+\]
+および式\eqref{eq:abelian-carrier-pfaffian}となり、
+残余群に関する同変性と多項式性から全$A$へ延長できる。
+
+$k=2$で一般の二平面$L$へ評価すると、$\mathfrak a_2$から軌道接空間への核は
+$\ell\otimes F$という二次元部分である。ここで$\ell\subset E=(V/U_2)^*$は
+$L$の商像を消す直線であり、一般の$L$とともに全$\PP(E)$を動く。
+$r$の外二乗が四次元商において消える条件は$\Gamma(\ell,\ell)=0$である。
+従って双ベクトルの外二乗が恒等的に消える条件は$\Gamma=0$、すなわち$K=I$である。
+$\beta\ne0$と$\rho$の単射性から双ベクトル自体は非零なので、この場合の階数は2となる。
+それ以外では一般階数4である。
+
+$k=3$ではcarrierが大セルの接空間そのものなので、非零Pfaffianは階数6を与える。
+Pfaffianが零でも$K\ne I$なら式\eqref{eq:abelian-adjugate-quadratic}が非零なので階数4である。
+残る$K=I,\delta=-1$では、残余群により$A=\operatorname{diag}(-1,1,1)$に移せる。
+この代表は
+\[
+ r=(x_1+x_2+y_3)\wedge(-y_1+y_2-x_3)
+\]
+であり、階数2である。
+\end{proof}
+
+\begin{proposition}\label{prop:abelian-jordan-orbits}
+$\beta$が非退化、$\det A\ne0$である最大階数部分、すなわち
+$\mathcal A_2$では$K\ne I$、$\mathcal A_3$では$\operatorname{tr}K+2\delta\ne1$を仮定する。
+この部分における全$G/H$軌道は、$K$のJordan標準形と$\delta$で完全に分類される。
+許されるデータは、三次元の可逆なJordan型と
+\[
+ \delta^2=\det K
+\]
+を満たす非零$\delta$である。ただし上の最大階数条件を除外するデータは含めない。
+固有値が重なる場合には、その固有値ごとのJordanブロックの分割も必要である。
+例えば三固有値が全て同じなら、分割$(1,1,1)$、$(2,1)$、$(3)$を区別する。
+これは$\beta$退化、$A$非可逆、およびPoisson階数低下部分の全軌道分類を主張しない。
+\end{proposition}
+
+\begin{proof}
+旗の復元と$\beta$の正規化により、二つの特殊直交群の左右作用の問題である。
+$A$が可逆なら、左群で$K$を一致させた後の二つの行列$A,A'$について
+$A^{-1}A'$は右直交作用を与え、その行列式は$\delta'/\delta$である。
+従って$K$の特殊直交共役類と$\delta$が必要十分な不変量となる。
+
+$J$自己随伴な可逆行列の特殊直交共役類は、通常のJordan型で決まる。
+実際、$gK'=Kg$という通常の相似を取り、$g^*=Jg^{\mathsf t}J$と置くと、
+$G=g^*g$は$K'$と可換な可逆自己随伴行列である。
+複素数上で有限個の非零固有値に平方根を選び、各Jordanブロックの有限Taylor係数を補間すれば、
+$G^{-1/2}$を$G$の多項式として取れる。
+$u=gG^{-1/2}$は直交行列で、$uK'=Ku$を満たす。
+$\det u=-1$なら$-u$へ置き換える。次元が3なので、これで特殊直交行列となる。
+
+任意の三次元Jordan型は非退化対称形式に関して自己随伴にできる。
+各ブロックで反対角の単位行列を形式に取ればよく、それらの直和を$J$へ合同変換する。
+その可逆自己随伴代表$K$の多項式平方根$S$を選ぶと、$A=SJ$は$K=AJA^{\mathsf t}J$を満たす。
+$S$と$-S$で行列式の符号が交換されるので、許される二つの$\delta$をともに実現できる。
+\end{proof}
+
 \subsection{一般接空間と相対法表現}
 
 \begin{proposition}\label{prop:abelian-generic-tangent}
