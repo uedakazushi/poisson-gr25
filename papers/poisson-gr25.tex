@@ -1,4 +1,4 @@
-% 2026-12-06 / v0.17
+% 2026-12-07 / v0.18
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四・五・六次元の成分と分類への還元}
 \author{}
-\date{2026年12月6日\quad v0.17}
+\date{2026年12月7日\quad v0.18}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -63,7 +63,10 @@ Gaussian偏差座標で通常次数を8以下に下げる。
 四様体ではGaussian錐$\operatorname{Cone}\Gr(3,8)$の全16次元成分に加え、
 相異なる八つの8次元成分と一つの9次元成分を一般階数4で構成し、
 さらに一般階数2の11次元成分を構成して、その一般重複度を5と決定する。
-従って認証した全成分は少なくとも11個である。
+さらに一般階数二の七次元全成分を二つ構成し、認証した全成分は少なくとも十三個となる。
+階数二以下の被約台は正確に六成分、次元は16、11、7が四つである。
+このうち全Poisson空間の一般階数二成分は正確に四つで、次元16、11、7、7で尽くされる。
+残る二つの七次元集合は既知の階数四成分に含まれる境界である。
 さらにGaussianでない全階数2構造の係数次数を二以下へ限定し、
 純二次部分の被約四成分と、原点に支持を持つ長さ99の平方零nilradicalを決定する。
 定数因子を持つ全構造の被約台は11・7・7次元の三成分で尽くされ、
@@ -155,7 +158,8 @@ Gaussian錐$\operatorname{Cone}\Gr(3,8)$の一般点で全接次元16を確認�
 Gaussian成分とは異なる11次元の階数2全成分を得る。
 その一般全接次元は14、一般横断環のHilbert関数は$(1,3,1)$で、一般重複度は5である
 （定理\ref{thm:fourfold-rank-two-eleven}、\ref{thm:fourfold-rank-two-generic-thickness}）。
-従って四様体の全成分は少なくとも11個存在する。
+さらに二つの七次元・一般階数二の全成分を認証し、全成分の下界は十三となる
+（命題\ref{prop:fourfold-two-seven-components}）。
 全成分は階数2の一点$q_B$を含み、$z_{55}\ne0$の開部分は
 $\mathbb G_m\times\A^1$と、全31変数・105式・通常次数9以下のスキームの積となる。
 その最小素idealと大域全成分は一対一に対応し、Gaussian成分は
@@ -177,12 +181,22 @@ Gaussianとスキームとして一致し、滑らかな十六次元となる。
 後二者は既知の階数四成分の境界とGaussian成分へそれぞれ含まれる。
 $\mathcal C_{11}$の一般同型には四つの有理不変量による一意な正規形を与える
 （定理\ref{thm:fourfold-constant-factor-locus}、\ref{thm:fourfold-C11-generic-orbits}）。
-次数二以下で定数因子を持たない残余と、階数四の尽性が次の問題である。
+残る三型の全一次・定数補正と、最高二次項が零の層を全て解くことで、
+階数二以下の被約台を正確な六成分へ分解する
+（定理\ref{thm:fourfold-rank-two-exhaustiveness}）。
+全Poisson空間の一般階数二成分はGaussian十六次元、既知十一次元、
+新しい七次元二つの正確四成分で尽くされる。
+新しい一方の一般同型は一パラメータ$\rho$で決まり、
+他方は自己同型群の稠密開軌道を持つ。
+未発見の全成分は一般階数四に限られ、九つの既知階数四成分の尽性が次の核心となる。
+階数二の全非被約構造・境界軌道の分類は別に残る。
 次数二以下の構造はHankel座標のコンパクト化により $\mathbb P^4$ へ正則延長する
 （補題\ref{lem:fourfold-quadratic-projectivization}）。
 従って \cite[Theorem~A, Theorem~2.6]{CM26Degree2} の
 $\operatorname{Fol}(2,2,4)$ の八成分分類と比較できる。
-本稿の四十三次元線形部分との交わり、因子的零点、$Y_4$ の同型条件は別に必要である。
+新しい七次元二成分は、同論文の既知のAffine--Lie型$(4,1)$、$(5)$に対応する。
+本稿では$Y_4$上の全方向で成分性と一般同型を直接認証し、
+全階数二被約尽性の証明はこの外部の葉層分類に依存しない。
 
 
 五様体では全126方向におけるJacobi二次式の線形包は450次元であり、
@@ -1086,6 +1100,10 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fourfold-rank-two-degree}
 \input{sections/fourfold-quadratic-rank-two}
 \input{sections/fourfold-rank-two-geometry}
+\input{sections/fourfold-g7-corrections}
+\input{sections/fourfold-lt-corrections}
+\input{sections/fourfold-affine-rank-two}
+\input{sections/fourfold-rank-two-classification}
 \input{sections/intrinsic-fivefold}
 \input{sections/fivefold-radical-fixed}
 \input{sections/fivefold-full-local}

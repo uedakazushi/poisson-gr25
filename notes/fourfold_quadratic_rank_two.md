@@ -1,6 +1,6 @@
 # 四様体：純二次・階数二以下の完全スキーム
 
-2026-12-06 / v0.17。証明は `papers/sections/fourfold-quadratic-rank-two.tex`。
+2026-12-07 / v0.18。証明は `papers/sections/fourfold-quadratic-rank-two.tex`。
 これは全56空間のうち係数が二次斉次の21次元閉部分の分類。
 四つの純二次成分を、全Poissonスキームの新四成分と数えない。
 
@@ -64,5 +64,5 @@ python scripts/verify_fourfold_quadratic_rank_two.py --singular /path/to/Singula
 `thm:fourfold-rank-two-degree-bound` により、非Gaussianの全rank2構造の次数≤2は証明済みである。
 その非零最高二次項はこの被約四型のいずれかである。
 ここには原点以外の追加nilpotent厚みはない。
-低次補正の許容条件、最高項の各型から生じる全成分の尽性は別に解く必要がある。
+低次補正の全分類は [G7](fourfold_g7_corrections.md)、[L3/T3](fourfold_lt_corrections.md)、[最高項零](fourfold_affine_rank_two.md) に決定した。これらを合わせた [階数二被約全尽性](fourfold_rank_two_classification.md) が現在の分類の入口である。
 純二次成分と全成分を同一視しない。

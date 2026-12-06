@@ -1,0 +1,217 @@
+% !TeX root = ../poisson-gr25.tex
+\section{四様体の Gaussian 型最高二次項に対する全低次補正}
+\label{sec:fourfold-g7-corrections}
+
+本節では純二次成分 $G_7$ を最高項に持つ構造を全て決定する。
+次数一以下の全 $22$ 方向を許し、特定の Lie 部分や定数因子部分への
+制限を分類条件として課さない。
+前節の記号を用い、$W_d$ を Hankel 座標における係数次数 $d$ の双ベクトル空間とする。
+特に $\dim W_0=6,\dim W_1=16$ である。
+$0\ne\tau\in G_7$ に対し、全 Jacobi・Pfaffian 条件で定義されるスキーム
+\[
+ X_\tau=\{\tau+\beta_1+\beta_0:\beta_i\in W_i,
+           [\tau+\beta_1+\beta_0,\tau+\beta_1+\beta_0]=0,
+           (\tau+\beta_1+\beta_0)^2=0\}
+\]
+を考える。$\tau=q\wedge u\wedge v$ と書き、$q\in Q$、
+$U=\langle u,v\rangle\subset L$ とする。
+ここで外積は Euler 表示を意味する。
+$[q]$ と $U$ は $\tau$ から一意に決まる。
+
+\begin{theorem}\label{thm:fourfold-g7-corrections}
+次の例外条件を考える。
+\[
+ \operatorname{rank}(q)=3,\qquad
+ U\subset\operatorname{Supp}(q)\subset L.
+\]
+ここで $\operatorname{Supp}(q)$ は $q$ を含む最小の線形形式の空間であり、
+階数三の場合は三次元である。
+\begin{enumerate}
+ \item 例外条件を満たさなければ、$X_\tau$ は Gaussian 補正だけからなる
+  被約な $\mathbb A^5$ である。
+ \item 例外条件を満たすとき、スキームとして
+ \[
+  X_\tau\simeq\mathbb A^4\times
+       \operatorname{Spec}\C[s,K,J,H]/(sK,sJ,sH)
+ \]
+  である。従って正確に二つの被約既約成分を持つ。
+  $(K,J,H)$ の枝は Gaussian $\mathbb A^5$、$(s)$ の枝は
+  純立方型の定数因子を持つ $\mathcal C_{11}$ 内の $\mathbb A^7$ であり、
+  両者のスキーム論的交わりは $\mathbb A^4$ である。
+\end{enumerate}
+従って $G_7$ の非零最高二次項を持つ非 Gaussian 構造は、全て
+$\mathcal C_{11}$ に属する。この型から未知の階数二成分は生じない。
+\end{theorem}
+
+\subsection{固定最高項の正重み収縮}
+
+任意の $\tau$ に対し、その Gaussian 補正は $\mathbb A^5$ をなす。
+実際、$H^0(\mathcal O(1))=Q\oplus L\oplus\C$ の次数フィルトレーションに関して、
+対応する三次元部分空間の随伴次数付き空間は
+$\C q\oplus U$ である。$q$ の持ち上げには $L/U$ の二変数と定数一変数、
+$u,v$ の持ち上げには各一つの定数変数がある。
+その三外積は最高項 $\tau$ を保ち、異なる五変数は異なる点を与える。
+
+また $X_\tau$ は
+\[
+ (\beta_1,\beta_0)\longmapsto(t\beta_1,t^2\beta_0)
+\]
+で保たれる正重みアフィンスキームである。
+原点における接空間は次数別に
+\[
+ \ker D_{\tau,1}\oplus\ker D_{\tau,0},\qquad
+ D_{\tau,d}(\gamma)=([\tau,\gamma],\tau\wedge\gamma)
+\]
+と分かれる。従って $D_{\tau,1}$ と $D_{\tau,0}$ の階数がそれぞれ
+$12,5$ ならば接次元は五である。Gaussian $\mathbb A^5$ の包含から
+局所次元も五となり、原点で $X_\tau$ は正則で、唯一の枝は Gaussian 枝である。
+連結な乗法群は各既約成分を保ち、全既約成分は正重み収縮で原点を含むため、他の既約成分は存在しない。
+冪零イデアルの支持も閉な収縮不変集合であり、非空なら原点を含むので、
+原点の正則性に反する。従ってこの接階数条件だけで
+$X_\tau=\mathbb A^5$ がスキームとして従う。
+
+この論法は、全 $56$ 方向の接空間を五次元とする主張ではない。
+最高二次項を固定した全低次補正のスキームを用いている。
+
+\subsection{全非例外最高項を覆う一様階数計算}
+
+$\mathbb P(Q)$ は $\operatorname{SL}_2$ の二軌道からなり、代表を
+\[
+ q_{\mathrm s}=ad-bc,\qquad q_{\mathrm n}=ac-b^2
+\]
+と取れる。前者は階数四、後者は階数三である。
+以下の階数計算は全て有理数体上の多項式恒等式である。
+検証器 \path{scripts/verify_fourfold_g7_corrections.py} は全 Euler 基底から
+$D_{\tau,d}$ を再構成する。各表示の基点で独立な像の列を選び、
+その像への固定線形射影を施して正方行列を作る。
+その行列式が恒等的に一、または示す二つの行列式が共通零を持たないことを確認する。
+これによりパラメータの全値での階数下界を得る。
+Gaussian 補正の四つの一次接方向と一つの定数接方向が常に存在するので、
+下界 $12,5$ は正確な階数である。
+
+まず $q=q_{\mathrm s}$ とし、$L$ の順序を $(a,b,-d,c)$ とする。
+$\operatorname{Gr}(2,L)$ の Pl\"ucker 座標を $p_{ij}$ と書く。
+$p_{01}\ne0$ と $p_{23}\ne0$ の二つの大セルを、対応する二列を単位行列とした
+$2\times4$ 行列の残り四変数で表示する。
+両大セルで、$D_{\tau,0},D_{\tau,1}$ の射影行列式はそれぞれ
+$5\times5$、$12\times12$ の恒等的な一である。
+
+残余 $p_{01}=p_{23}=0$ では二つの射影
+$U\to\langle a,b\rangle$、$U\to\langle-d,c\rangle$ の階数が各一なので
+\[
+ U=\ell_1\oplus\ell_2,\qquad
+ [\ell_1]\in\mathbb P\langle a,b\rangle,\quad
+ [\ell_2]\in\mathbb P\langle-d,c\rangle.
+\]
+$q_{\mathrm s}$ を保つトーラスとスカラー倍を用いると、この全体は
+\[
+ U_k=\langle a+b,-d+kc\rangle\quad(k\in\C)
+\]
+と、次の七つの境界代表で覆われる。
+\[
+ \langle a,-d\rangle,\quad\langle a,-d+c\rangle,\quad
+ \langle b,-d\rangle,\quad\langle b,-d+c\rangle,\quad
+ \langle a,c\rangle,\quad\langle a+b,c\rangle,\quad\langle b,c\rangle.
+\]
+これは余分な代表の重複を許す有限被覆である。
+$U_k$ 上の Euler 表示は
+$\tau_k=\Theta_{23}+k\Theta_{24}+\Theta_{30}+k\Theta_{31}$ である。
+$k=0,-1$ から作る二つの射影行列式は、定数方向で
+$k+1,-k$、一次方向で $(k+1)^2,k^2$ となる。
+各対は共通零を持たない。七境界代表でも正確な階数は $5,12$ である。
+従って階数四の $q$ に対する全 $U$ を尽くす。
+
+次に $q=q_{\mathrm n}$ とし、$L_0=\langle a,b,c\rangle$ とおく。
+$U\not\subset L_0$ なら
+\[
+ U=\langle m,-d+\ell\rangle,\qquad
+ 0\ne m\in L_0,\quad \ell\in L_0/\C m.
+\]
+$q_{\mathrm n}$ を保つ Borel 群の $\mathbb P(L_0)$ 上の軌道は、
+$m=a,b,c,a+c$ の四つで尽くされる。
+実際、$f(a)=0,f(b)=a,f(c)=2b$ を用いて
+$m=\alpha a+\beta b+\gamma c$ の中間係数を消し、残る非零係数をトーラスで規格化すればよい。
+この四代表の全持ち上げは、それぞれ
+\[
+\begin{split}
+ &\langle a,-d+xb+yc\rangle,\qquad
+  \langle b,-d+xa+yc\rangle,\\
+ &\langle c,-d+xa+yb\rangle,\qquad
+  \langle a+c,-d+xa+yb\rangle
+\end{split}
+\]
+である。全ての $(x,y)\in\mathbb A^2$ に対し、二つの射影行列式は恒等的に一となる。
+これで全非例外最高項について固定最高項 fiber が Gaussian $\mathbb A^5$ と分かる。
+
+\subsection{例外最高項の全イデアルと二枝}
+
+残る条件は $q=q_{\mathrm n}$、$U\subset L_0$ である。
+最高項は
+\[
+ \tau=A\Theta_7+B\Theta_9+C\Theta_{16},\qquad(A,B,C)\ne0
+\]
+と書ける。$C\ne0$ では全体のスカラー倍により $C=1$ とする。
+定数 Euler 座標を
+\[
+ (c_0,c_1,c_2,c_3,c_4,c_5)
+       =(z_{42},z_{44},z_{45},z_{53},z_{54},z_{55})
+\]
+と書く。この最高項に対する全一次 kernel は、正確に
+\[
+ \beta_1=u\Theta_{10}+v\Theta_{17}+w\Theta_{20}+x\Theta_{41}
+          +s(\Theta_{52}+B\Theta_{43}-A\Theta_{40})
+\]
+である。五方向の独立性と kernel への包含を直接確認し、残り十一方向に対する
+射影行列式が全 $A,B$ 上で一となることにより尽性を確認する。
+定数方向の線形階数も全 $A,B$ 上で三である。
+
+全 Jacobi・Pfaffian イデアルを代入すると、イデアルそのものが
+\begin{align*}
+ (&c_1-su,\ c_3-sv,\ c_5+sw,\\
+  &s(u-Bv+Aw),\ s(c_0-Ac_4-vx),\ s(c_2-Bc_4-wx))
+\end{align*}
+となる。根基だけを比較した結果ではない。
+従って三つの線形消去後、
+\[
+ K=u-Bv+Aw,\qquad J=c_0-Ac_4-vx,\qquad H=c_2-Bc_4-wx
+\]
+と変数変換すれば、$v,w,x,c_4$ が自由で、残余イデアルは $(sK,sJ,sH)$ である。
+
+$C=0,B\ne0$ の部分は $f$ とスカラー倍により $\Theta_9$ へ移る。
+$B=C=0$ の部分は $\Theta_7$ へ移る。
+この二代表では、全一次 kernel と全イデアルを次の表で記述できる。
+共通の一次部分を $u\Theta_{10}+v\Theta_{17}+w\Theta_{20}+x\Theta_{41}$ とする。
+\[
+\begin{array}{c|c|c|c}
+ \tau&\text{追加一次項}&\text{定数の消去}&\text{残余イデアル}\\\hline
+ \Theta_7&s\Theta_{40}&c_1=-us,\ c_3=-vs,\ c_5=0
+       &s(w,\ c_2+ux,\ c_4+vx)\\
+ \Theta_9&s\Theta_{43}&c_1=us,\ c_3=0,\ c_5=-ws
+       &s(v,\ c_0-ux,\ c_4+wx)
+\end{array}
+\]
+各場合にも三つの括弧内の式は座標の一部であり、同じ標準形を得る。
+
+最後に、互いに独立な変数 $s,K,J,H$ について
+\[
+ (sK,sJ,sH)=(s)\cap(K,J,H)
+\]
+である。従ってこれは被約で、表示した二枝以外はない。
+$(K,J,H)$ の枝は、対応する Euler 三ベクトルを正規化した
+$3\times8$ 行列の全小行列式と直接照合することで Gaussian と確認できる。
+この枝は五次元なので、既述の Gaussian 全 fiber に一致する。
+$(s)$ の枝の全点は
+\[
+ \langle\Theta_7,\Theta_9,\Theta_{16},\Theta_{10},\Theta_{17},
+          \Theta_{20},\Theta_{41},\Theta_{42},\Theta_{45},\Theta_{54}\rangle
+\]
+に属する。この十次元線形空間は $\partial_d$ を定数因子とし、
+$\partial_d$ に不変な全 Poisson fiber であり、従来の
+$\partial_a$ 型の十次元空間の Weyl 共役である。
+最高二次項を固定すると残る七変数が自由となる。
+これで二枝の同定を含めて定理が証明された。
+
+検証器は全 $213$ 独立 Jacobi・Pfaffian 二次式を既存の全模型から再生成し、
+全チャートの多項式行列式、例外 fiber のイデアルの一致、
+Gaussian 小行列式表示と定数因子の恒等式を有理数体上で検証する。
+有限体の標本、全式の Taylor 切断、形式証明器による検証は用いていない。

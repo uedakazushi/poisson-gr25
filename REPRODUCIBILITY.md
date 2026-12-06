@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-06 / v0.17
+2026-12-07 / v0.18
 
 ## 四・五様体の全内在的分類
 
@@ -16,6 +16,10 @@ python3 scripts/verify_fourfold_residual.py
 python3 scripts/verify_fourfold_rank_two_degree.py
 python3 scripts/verify_fourfold_quadratic_rank_two.py --singular Singular
 python3 scripts/verify_fourfold_rank_two_geometry.py
+python3 scripts/verify_fourfold_affine_rank_two.py
+python3 scripts/verify_fourfold_g7_corrections.py
+python3 scripts/verify_fourfold_lt_corrections.py
+python3 scripts/verify_fourfold_lie_components.py
 python3 scripts/verify_intrinsic_fivefold.py
 python3 scripts/verify_fivefold_radical_fixed.py --singular Singular
 python3 scripts/verify_fivefold_full_local.py --singular Singular
@@ -37,6 +41,10 @@ python3 scripts/verify_sixfold_q30_completion.py
 | `verify_fourfold_rank_two_degree.py` | 全213 Jacobi+Pfaffian二次式からquartic開の40像・15自由の有限消去とGaussian全minor一致、純cubic18 Segre minors、二SL2型×四層の全40法微分の同時三角化、純二次G3の二代表の全微分rank40を検証。次数収縮の幾何証明と合わせ、非Gaussian rank≤2の次数≤2を証明 |
 | `verify_fourfold_quadratic_rank_two.py` | 純二次全21方向の62式と四つの幾何的素を直接構成。J⊂R、R²⊂J、全Hilbert差27t²+71t³+t⁴、非包含性、明示非零nilpotentをSingularで検証。幾何的絶対素性と合わせ、根基・平方零nilradical・primary分解を決定 |
 | `verify_fourfold_rank_two_geometry.py` | 定数因子三型の全Jacobi fiberの根基、D7の二成分への退化、C11の一般四不変量の正規化式と全六Lie方向の24恒等式を検証。全定数因子locusと全一般同型には本文の群作用の証明を併用 |
+| `verify_fourfold_affine_rank_two.py` | 全次数≤1の22方向を三法線型の全支持空間へ還元し、各全Jacobi五式・全場合分け・Gaussian共通二因子・全パラメータ定数因子を検証。線形空間補題と合わせ被約尽性を得る |
+| `verify_fourfold_g7_corrections.py` | 全G7最高項の全チャートを射影行列式で覆い、次数0/1の全22方向の階数を一様認証。例外の全213式idealを(sK,sJ,sH)へ同定し、Gaussian A5とC11内A7を確認。正重み収縮の証明と合わせ固定fiber全schemeを決定 |
+| `verify_fourfold_lt_corrections.py` | L3/T3の全16一次・6定数方向、小行列式の全パラメータ恒等式と全十候補値を検証。正確二例外ρ=−3/5,1と全固定fiber A4/A5を多項式正規化の証明と合わせ決定 |
+| `verify_fourfold_lie_components.py` | q2と(e−∂d)∧(h+z)の全56Jacobi接7、全G軌道6/7、ρ込み7を検証。全族安定化・ρ=−3/5への退化・分離の閉安定三空間・P4のJordan(4,1)/(5)と全3-minorsのgcdを認証 |
 | `verify_fivefold_constant_strata.py` | 全126基底の別開座標、半単純水平定数の群作用、全パラメータの微分行列の単位操作と跳躍ideal(α−1,β−1)、全450括弧像上の次の微分と127次元障害商を検証。Bianchiの全重み帰納法で生成本数上限127を得る。高次生成式全展開・最小素分解は未実施 |
 | `verify_sixfold_q30_completion.py` | 全222像・8法の五次2853残差、全単項式倍530次元、次数別2/24/116/388、六つの真正な五次単項式と法Hilbert関数(1,8,34,96,214,404)をQ上で再生成。根基は不変、全局所次元26/27は未決 |
 | `verify_fivefold_full_local.py` | 全126基底の次数分解10/35/45/31/5、指定定数点の全接38・軌道10、全像88のブロック行列と全28法、有限再帰の有理標本評価を検証。Ga4標本の37二次障害と三層の飽和・Hilbert計算から全局所次元≤24。全362式の単項式展開・最小素分解は未実行 |
@@ -51,6 +59,12 @@ python3 scripts/verify_sixfold_q30_completion.py
 Borel固定点定理から全成分捕捉へ進む論理、族次元と全接次元による成分性、T安定化群の単位成分と正規化群による成分の相違、Hilbert級数一致によるideal一致を独立に点検した。二次障害からの局所上界は全高次局所idealの分解ではない。五様体では全次数のSchur/Borel–Weil全射、RRの次数上界に基づく七値比較、B上の144関係の全次数生成を独立監査した。六様体では全双数族の接同型によるI⊂(d²)と非零二次障害による逆包含を独立に点検した。新しい11次元成分の全成分性・一般重複度5、quartic三成分の分離・一般同型・安定化群、五様体の全次数有限再帰と定数捕捉、六様体の重み付き全像消去・Nakayama・形式Morseを独立に論理点検した。これらの全完成環の主張は有限jetだけからの推測ではなく、本文の全次数の論証を併用する。四様体の次数収縮とHankel座標でのP4正則延長、純二次四素の幾何と原点primary分解、定数因子の全fiberと一般同型、五様体の安定化群根基の復元とBianchi全次数縮約も独立に論理点検した。形式証明器による検証・外部査読は未実施。
 
 六様体の四次計算は `verify_sixfold_intrinsic_step.py` に保持する。現在の最上位の再現先は `verify_sixfold_q30_completion.py` であり、全五次初期ideal K5=K4+x7²(x3,x4)³+x4²x6x7(x3,x4) を決定する。法Hilbert関数は(1,8,34,96,214,404)、軌道22方向を加えた全環では(1,30,463,4892,39770,265196)。実装は全法二次括弧と全Jacobi線形化で既存辞書表示との一致を確認し、FLINTで有理数の全計算を行う。標数65521の六次Hilbert値678は有限体の観察にとどまり、標数0の証明書には含めない。全完成環・局所次元26/27は未決。
+
+## v0.18で実際に再確認した範囲
+
+新しい四検証器を全て通常実行しPASSした。証明書を持つL3/T3・新七成分では生成と通常照合もPASS。G7・次数≤1は全式を毎回再生成してidealと恒等式を直接照合し、不要な巨大証明書は保存しない。旧入力の次数上界と定数因子全分類の検証器も今回再実行しPASSした。全既存検証器の一括再実行ではない。
+
+新七成分の接次元・軌道次元・ρ方向は別担当が既存Euler模型から独立に再計算し一致した。G7の全チャート、射影行列式、正重み収縮と冪零支持、例外idealの一致を独立読解・再計算した。L3/T3の任意C代数上の正規化、次数≤1の二択と三型の尽性、六成分の被覆と非包含、一般rank2全Poisson成分が正確四つである論理も点検した。新規性の包括的確認・形式証明器・外部査読は未実施。
 
 ## 数学的計算
 

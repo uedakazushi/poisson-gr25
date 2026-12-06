@@ -6,7 +6,8 @@
 その一般重複度を五と決定する。
 さらに全三十一変数模型を Gaussian 成分からの偏差座標で書き直し、
 階数四の開部分と全階数二問題を分離する。
-これらの有限模型の最小素分解、したがって全成分の尽性は未決定である。
+階数二以下の被約成分は定理\ref{thm:fourfold-rank-two-exhaustiveness}で尽くす。
+一般階数四の有限模型の最小素分解、したがって全Poisson成分の尽性は未決定である。
 
 \subsection{共通の並進方向を持つ十一次元成分}
 
@@ -209,8 +210,9 @@ $\wedge^2\operatorname{Sym}^3\C^2=\operatorname{Sym}^4\C^2\oplus\C q_A$
 その後 $SL_2$ 作用で $z_{55}\ne0$ とし、既存の正規化を行う。
 この操作は原点での非退化性を保つ。
 従って全階数四成分の尽性は $J:y_{19}^{\infty}$、
-残る階数二問題は上の二十三変数模型から調べられる。
-両者の最小素分解は未決定である。
+階数二以下の被約台は定理\ref{thm:fourfold-rank-two-exhaustiveness}により正確六成分と決定する。
+二十三変数模型はその厚みと交叉の解析に保持する。
+未決定なのは一般階数四の全成分の尽性である。
 
 再現コードは \path{scripts/verify_fourfold_residual.py}、
 証明書は \path{certificates/fourfold_residual.json} である。

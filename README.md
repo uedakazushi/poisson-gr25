@@ -1,6 +1,6 @@
 # poisson-gr25
 
-2026-12-06 / v0.17
+2026-12-07 / v0.18
 
 ## 最優先目標
 
@@ -12,11 +12,13 @@ Euler同型による全bivector空間に、制限後のJacobi条件を直接課�
 
 | 対象 | 全変数 | 今回までに認証した成分と全捕捉 | 再開先 |
 | --- | ---: | --- | --- |
-| 四様体 Y4 | 56 | 認証済み11成分。非Gaussian rank≤2は次数≤2、純二次は四型。定数因子全locus=C11∪D7∪E7、C11の一般同型は有理4変数 | [次数上界](notes/fourfold_rank_two_degree.md)・[純二次四型](notes/fourfold_quadratic_rank_two.md)・[定数因子と同型](notes/fourfold_rank_two_geometry.md) |
+| 四様体 Y4 | 56 | **rank≤2の被約台は正確六成分、全Poissonの一般rank2成分は正確四つ（16,11,7,7）**。新七次元二成分を認証し、全成分下界13。未発見の全成分は一般rank4に限られる | [階数二の全分類](notes/fourfold_rank_two_classification.md)・[全31模型とrank4開](notes/fourfold_residual.md) |
 | 五様体 Y5 | 126 | 認証済み21/16/16成分。全定数A10捕捉、半単純水平定数の全同型、一般A3/S2と全接38/39。全28局所模型を高々127式へ縮約 | [定数軌道と局所縮約](notes/fivefold_constant_strata.md)・[全局所模型](notes/fivefold_full_local.md)・[全固定scheme](notes/fivefold_radical_fixed.md) |
 | 六様体 Gr(2,5) | 252 | 認証済み33成分。純被約尽性と混合全捕捉。q30の全五次初期idealを決定、局所次元26/27は未決 | [六様体の全捕捉](notes/mixed_fixed_atlas.md)・[全五次局所計算](notes/sixfold_q30_completion.md) |
 
-四様体では、係数次数3・4の全rank≤2スキームがGaussianと一致し滑らか16次元であることから、非Gaussian全構造を次数≤2へ限定した。純二次部分はGaussian二型とLie二型の四素成分、nilradicalは原点支持・平方零・長さ99である。さらにGaussianの線形G3型は非Gaussian構造の最高次項に現れない。次は残るG7・L3・T3の三型の一次・定数補正を解く。定数因子を持つ全構造はC11∪D7∪E7で尽くされ、D7は既知二つのrank4成分の共通境界因子、E7はGaussian内に入る。C11の一般同型は四つの有理不変量で判定できる。これらの部分分類を新しい全成分として加算しない。
+四様体のrank≤2被約台はGaussian16、C11、D7、B7、C7,Lie、C7,affの正確六成分で、後四つは七次元である。D7は既知二つのrank4成分内、B7はトーラス固定由来の四rank4成分内の境界なので、全Poisson空間で一般rank2の成分は正確に16・11・7・7の四つとなる。新しいC7,Lieはqρ=e∧(h+ρz)の飽和閉包で、一般同型はρ一致、一般安定化単位成分Ga×Gm。C7,affは(e−∂d)∧(h+z)の軌道閉包で、稠密G軌道・一般安定化Gaを持つ。両成分は全56方向の接7と実族次元7の一致で認証し、一般に被約・滑らかである。
+
+尽性は非Gaussian構造の次数≤2還元、G3最高項の排除、G7・L3・T3の全低次補正、最高二次部零の全層分類を組み合わせて得る。G7の非例外fiberはGaussian A5、例外はA4×Spec C[s,K,J,H]/(sK,sJ,sH)。L3/T3のfiberはA4、ρ=1だけA5。ρ=−3/5の追加補正はC7,Lieに退化で入り、ρ=1の非零補正はC7,affを与える。固定最高項fiberの被約性と、全rank≤2スキームの厚みは区別する。**次は九既知rank4成分の尽性**を全31模型のPfaffian非零開で調べる。階数2の特殊軌道・全境界の非被約構造は別に残る。
 
 五様体の一般的な定数構造は三パラメータQ(α,β,γ)で表せ、同型条件はαとβの交換だけである。全接空間はα=β=1で39、それ以外で38。Q000の全28法模型ではBianchi恒等式により362係数式を高々127式へ縮約した。生成本数の上限であり、全展開・最小素分解や特殊定数層の解決ではない。
 

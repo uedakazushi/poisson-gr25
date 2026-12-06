@@ -1,0 +1,166 @@
+% !TeX root = ../poisson-gr25.tex
+\section{四様体のLie型最高項に対する全低次補正}
+\label{sec:fourfold-lt-corrections}
+
+第\ref{sec:fourfold-quadratic-rank-two}節の純二次四型のうち、
+$L_3,T_3$ に属する最高二次項に対する全一次・定数補正を決定する。
+本節では次数二以下の全空間 $W_0\oplus W_1\oplus W_2$ を扱い、
+Lie代数の分解可能な外積という形をあらかじめ仮定しない。
+Hankel座標における一次ベクトル場は
+\begin{align*}
+ e&=3b\partial_a+2c\partial_b+d\partial_c,&
+ f&=a\partial_b+2b\partial_c+3c\partial_d,\\
+ h&=3a\partial_a+b\partial_b-c\partial_c-3d\partial_d,&
+ z&=5(a\partial_a+b\partial_b+c\partial_c+d\partial_d)
+\end{align*}
+である。$\mathfrak u=\langle\partial_a,\partial_b,\partial_c,\partial_d\rangle$
+を平行移動のLie代数とする。
+非零の純二次Poisson構造 $q\in W_2$ を固定し、
+$\beta=q+\beta_1+\beta_0$ として
+\[
+ \mathcal F_q
+ =\{(\beta_1,\beta_0)\in W_1\oplus W_0:
+       [\beta,\beta]=0,\quad\beta^2=0\}
+\]
+を全Jacobi・Pfaffian方程式で定義されるスキームとする。
+ここで $\dim W_1=16,\ \dim W_0=6$ である。
+
+\begin{theorem}\label{thm:fourfold-lt-corrections}
+$L_3,T_3$ の非零最高二次項に対し、平行移動後の全低次補正は次表で尽くされる。
+表では最高項を線形自己同型および必要に応じた非零スカラーによって正規化し、
+$q_\rho=e\wedge(h+\rho z)$ と書く。
+\[
+\begin{array}{c|c|c}
+q&\text{平行移動後の全正規形}&\mathcal F_q\\\hline
+h\wedge z&h\wedge z&\A^4\\
+e\wedge z&e\wedge z&\A^4\\
+q_\rho,\quad \rho\ne-3/5,1&q_\rho&\A^4\\
+q_{-3/5}&e\wedge(h-3z/5-s\partial_a),\quad s\in\C&\A^4\\
+q_1&(e-s\partial_d/6)\wedge(h+z),\quad s\in\C&\A^5
+\end{array}
+\]
+最後から二行目の四パラメータは三つの独立な平行移動と $s$、
+最後の五パラメータは四つの平行移動と $s$ である。
+右欄はスキームとしての同型であり、各 $\mathcal F_q$ は被約である。
+\end{theorem}
+
+非零の $v\in\mathfrak{sl}_2$ は半単純型と冪零型に分かれるので、
+$L_3=\{v\wedge z\}$ は最初の二行で尽くされる。
+$T_3$ の $\wedge^2\mathfrak{sl}_2$ 成分が零でない部分は $q_\rho$ に帰着し、
+残りは $L_3$ の冪零型に入る。
+最高項を正規化するためのスカラー操作は、
+自己同型群による同型とスカラー倍も許す同型とを同一視する主張ではない。
+
+\subsection{全一次・定数方向に対する線形条件}
+
+固定した $q$ に対し、全Jacobiの係数次数二部分と
+全Pfaffianの係数次数三部分を合わせた写像を
+\[
+ M_1(q):W_1\longrightarrow \mathcal E_1,
+ \qquad \beta_1\longmapsto([q,\beta_1],q\wedge\beta_1)
+\]
+とする。$\mathcal E_1$ は対応する係数を収める有限次元空間である。
+同様に定数方向の写像を
+\[
+ M_0(q):W_0\longrightarrow \mathcal E_0,
+ \qquad \beta_0\longmapsto([q,\beta_0],q\wedge\beta_0)
+\]
+とする。平行移動の微分
+$T_q:\mathfrak u\to W_1,\ t\mapsto\mathcal L_tq$
+は $\ker M_1(q)$ に入る。
+
+Euler基底を用いた全方向は、正確に
+\begin{align*}
+ W_0&=\langle\Theta_i:i=42,44,45,53,54,55\rangle,\\
+ W_1&=\langle\Theta_i:i=10,17,19,20,25,32,34,35,
+                          39,40,41,43,48,50,51,52\rangle
+\end{align*}
+である。これらを全て含む有理数計算は次表を与える。
+\[
+\begin{array}{c|c|c|c|c}
+q&\rank M_1(q)&\rank T_q&\ker M_1(q)/\im T_q&\rank M_0(q)\\\hline
+h\wedge z,\ e\wedge z&12&4&0&6\\
+q_\rho,\quad\rho\ne-3/5,1&12&4&0&6\\
+q_{-3/5}&12&3&\C\gamma_-&6\\
+q_1&11&4&\C\gamma_+&6
+\end{array}
+\]
+ここで商の代表は
+\begin{align}
+ \gamma_-&=\Theta_{50}=\partial_a\wedge e,\label{eq:lt-negative-correction}\\
+ \gamma_+&=\Theta_{41}-\tfrac13\Theta_{17}
+          =-\tfrac16\partial_d\wedge(h+z)\label{eq:lt-positive-correction}
+\end{align}
+である。両者はそれ自身Poissonかつ階数二以下で、対応する最高項と
+Jacobi・Pfaffianの双方についてcompatibleである。
+これらは全係数の恒等式として検証する。
+
+パラメータ $\rho$ の一様性も有限に認証できる。
+全係数を並べた $M_1(q_\rho)$ は $44\times16$ 行列、
+$M_0(q_\rho)$ は $21\times6$ 行列で、$T_{q_\rho}$ は
+$15\times4$ 行列として表せる。
+検証器に指定したそれぞれ十二次・六次・四次の小行列式は
+\begin{align*}
+ D_1(\rho)&=-8640000\rho^2(\rho-1)(3\rho+1)(5\rho-1)(5\rho+1)\\
+ &\hspace{12mm}\cdot(5\rho+3)^2(5\rho+7)(10\rho-1)^2(15\rho+1),\\
+ D_0(\rho)&=-480\rho(5\rho+2)(5\rho+3)^2(15\rho+1)^2,\\
+ D_T(\rho)&=-24(5\rho+1)(5\rho+3)^3
+\end{align*}
+となる。小行列式の次数は正方行列のサイズを指す。
+三多項式の零点の全和集合は
+\[
+ \left\{-\tfrac75,-\tfrac35,-\tfrac25,-\tfrac13,-\tfrac15,
+        -\tfrac1{15},0,\tfrac1{10},\tfrac15,1\right\}
+\]
+であり、この十点の全行列を有理数体上で個別に計算して上の表を確認する。
+その外では $D_1\ne0$ により $\rank M_1\ge12$、
+四つの独立な平行移動が核に入ることから $\rank M_1\le12$ である。
+また $D_0\ne0$ により $M_0$ は単射である。
+従って有限個の標本から一般値を推測することなく、全複素パラメータを尽くせる。
+実際の $M_1$ の階数低下は $\rho=1$ だけ、
+$T_q$ の階数低下は $\rho=-3/5$ だけである。
+
+\subsection{定数補正の消滅とスキームとしての正規形}
+
+\begin{proof}[定理\ref{thm:fourfold-lt-corrections}の証明]
+上の表から、$\beta=q+\beta_1+\beta_0$ に対し平行移動を選ぶと、
+一次項を零、または対応する $s\gamma_\pm$ にできる。
+平行移動は最高二次項を保ち、一次項を $T_q(t)$ だけ変えるからである。
+新たな定数項を再び $\beta_0$ と書く。
+正規化した一次項自身のJacobiとPfaffianが零なので、
+次の係数次数の条件は
+\[
+ M_0(q)(\beta_0)=0
+\]
+となる。表によって $M_0(q)$ は常に単射であり、$\beta_0=0$ を得る。
+逆に表の正規形は全Jacobi・Pfaffian方程式を恒等的に満たす。
+これで全幾何点の尽性を得る。
+
+スキームについても同じ議論が成り立つ。
+$\mathfrak u$ 内で $\ker T_q$ の補空間 $U_q$ を選び、
+表の追加方向の空間を $N_q$ とする。追加方向がなければ $N_q=0$ とおく。
+線形写像
+\[
+ U_q\oplus N_q\longrightarrow\ker M_1(q),
+ \qquad(t,\gamma)\longmapsto T_q(t)+\gamma
+\]
+は同型である。平行移動による写像
+\[
+ U_q\times N_q\longrightarrow\mathcal F_q,
+ \qquad(t,\gamma)\longmapsto\exp(\mathcal L_t)(q+\gamma)
+\]
+は多項式であり、指数作用は係数次数二で停止する。
+この像の一次項から $(t,\gamma)$ は上の線形同型の逆で一意に復元される。
+任意の $\C$ 代数上でも、復元した平行移動の逆を施した後に
+$M_0$ の定数係数の左逆を使えば、残る定数項は零になる。
+従って表示した多項式写像と線形復元がスキーム同型を与える。
+各 $\mathcal F_q$ の次元は $\rank T_q+\dim N_q$ であり、
+表の $\A^4,\A^5$ を得る。
+\end{proof}
+
+再現コードは \path{scripts/verify_fourfold_lt_corrections.py}、
+証明書は \path{certificates/fourfold_lt_corrections.json} である。
+全二十二低次方向、パラメータ付き小行列式とその全零点、
+二つの追加方向の恒等式を毎回再計算する。
+本節は最高二次項を固定した次数二以下のファイバーの分類であり、
+全階数二スキームの冪零構造や全Poisson成分の尽性を直接主張するものではない。

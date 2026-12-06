@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-07",
+  "version": "v0.18",
+  "field": "Q",
+  "general_Lie_component": {
+    "Euler_coordinates": [
+      [
+        18,
+        "-32/3"
+      ],
+      [
+        29,
+        "-17/3"
+      ],
+      [
+        30,
+        "-16/3"
+      ],
+      [
+        37,
+        "-22/3"
+      ],
+      [
+        47,
+        "34/3"
+      ]
+    ],
+    "full_Jacobi_rank": 49,
+    "full_Poisson_tangent_dimension": 7,
+    "Jacobi_independent_column_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      49,
+      51,
+      53,
+      54,
+      55
+    ],
+    "automorphism_orbit_dimension": 6,
+    "automorphism_independent_column_indices": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "stabilizer_Lie_basis": [
+      [
+        [
+          4,
+          "1"
+        ]
+      ],
+      [
+        [
+          7,
+          "1"
+        ]
+      ]
+    ],
+    "sample_rho": "2",
+    "parameter_and_orbit_differential_rank": 7,
+    "parameter_and_orbit_independent_column_indices": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8
+    ],
+    "uniform_stabilizer_directions": [
+      "e",
+      "z"
+    ],
+    "full_component_dimension": 7,
+    "generic_automorphism_stabilizer_identity": "Ga x Gm",
+    "generic_isomorphism_invariant": "rho",
+    "projective_foliation_nilpotent_Jordan_type": [
+      4,
+      1
+    ],
+    "nilpotent_matrix_power_ranks": [
+      3,
+      2,
+      1,
+      0,
+      0
+    ],
+    "projective_distribution_minors_gcd": "1"
+  },
+  "affine_Lie_component": {
+    "Euler_coordinates": [
+      [
+        17,
+        "-2"
+      ],
+      [
+        18,
+        "-4"
+      ],
+      [
+        29,
+        "-4"
+      ],
+      [
+        30,
+        "-2"
+      ],
+      [
+        37,
+        "-4"
+      ],
+      [
+        41,
+        "6"
+      ],
+      [
+        47,
+        "8"
+      ]
+    ],
+    "full_Jacobi_rank": 49,
+    "full_Poisson_tangent_dimension": 7,
+    "Jacobi_independent_column_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39,
+      42,
+      43,
+      44,
+      45,
+      46,
+      49,
+      50,
+      51,
+      53,
+      55
+    ],
+    "automorphism_orbit_dimension": 7,
+    "automorphism_independent_column_indices": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+    ],
+    "stabilizer_Lie_basis": [
+      [
+        [
+          3,
+          "-1"
+        ],
+        [
+          4,
+          "1"
+        ]
+      ]
+    ],
+    "sample": "(e-partial_d) wedge (h+z)",
+    "full_component_dimension": 7,
+    "dense_automorphism_orbit": true,
+    "generic_automorphism_stabilizer_identity": "Ga",
+    "projective_foliation_nilpotent_Jordan_type": [
+      5
+    ],
+    "nilpotent_matrix_power_ranks": [
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "projective_distribution_minors_gcd": "1"
+  },
+  "component_separation": "exceptional leading term belongs to a closed SL2-stable three-space excluding q_2",
+  "negative_resonance": {
+    "rho": "-3/5",
+    "translation_identity": "exp(t partial_a)q_r=q_r+t(3+5r)e wedge partial_a",
+    "all_exceptional_corrections_in_general_Lie_component": true
+  },
+  "new_component_count": 2,
+  "new_total_certified_component_dimensions": [
+    16,
+    11,
+    9,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    7,
+    7
+  ],
+  "all_Poisson_components_classified": false
+}

@@ -1,0 +1,223 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.18
+\section{四様体の次数一以下の階数二構造}
+\label{sec:fourfold-affine-rank-two}
+
+本節では、Hankel 座標 $(a,b,c,d)$ における係数の次数が一以下の層を尽くす。
+$W_0\oplus W_1$ は定数六方向と一次十六方向からなる全二十二次元空間であり、
+Lie 代数の特定の外積部分だけに限定しない。
+$\mathcal R_4$ と $\mathcal G_4$ は前節の階数二以下の Poisson スキームと Gaussian 錐とする。
+
+\begin{theorem}\label{thm:fourfold-affine-rank-two}
+$\beta\in(W_0\oplus W_1)\cap\mathcal R_4$ が複素幾何点ならば、
+$\beta$ は Gaussian であるか、非零の共通定数因子を持つ。
+従って被約閉集合として
+\[
+ \bigl((W_0\oplus W_1)\cap\mathcal R_4\bigr)_{\mathrm{red}}
+ \subset \mathcal G_4\cup\mathcal C_{11}\cup\mathcal D_7.
+\]
+ここで $\mathcal D_7$ は定理\ref{thm:fourfold-constant-factor-locus}の
+二つの八次元全成分の共通境界因子である。
+特に、最高二次項が零の層から未知の全 Poisson 成分は生じない。
+\end{theorem}
+
+この主張は被約台についてのものである。
+次数一以下の層の非被約構造と特殊軌道を分類したという意味ではない。
+証明は、分解可能二外積の線形空間についての二択と、
+固定三平面に支持された全二十二方向の直接計算からなる。
+
+\subsection{共通因子または固定三平面}
+
+\begin{lemma}\label{lem:fourfold-affine-linear-spaces}
+$U$ を四次元複素ベクトル空間とし、
+$M\subset\wedge^2U$ の全元が分解可能であるとする。
+このとき、次の少なくとも一方が成り立つ。
+\begin{enumerate}
+ \item ある $0\ne v\in U$ に対して $M\subset v\wedge U$。
+ \item ある三次元部分空間 $W\subset U$ に対して $M\subset\wedge^2W$。
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+$\dim M\le1$ なら第一の場合である。
+そうでなければ、独立な二元の外積が零なので、これらを
+$u\wedge v,u\wedge w$ と書ける。$u,v,w$ は独立であり、
+$W=\langle u,v,w\rangle$ と置く。
+この二元との外積が零となる分解可能元の支持二平面は、
+$u$ を含むか $W$ に含まれる。
+実際、その二平面と $\langle u,v\rangle,\langle u,w\rangle$ との交線が
+異なれば、二平面は両交線で張られて $W$ に含まれる。
+交線が同じなら、それは $\C u$ である。
+
+全元が $u$ を因子に持てば第一の場合となる。
+それ以外では、$W$ 内で $u$ を含まない二平面を支持とする
+$0\ne\gamma\in M$ が存在する。
+$u\wedge z\in M$ で $z\notin W$ ならば
+$(u\wedge z)\wedge\gamma\ne0$ となり、仮定に反する。
+従ってこの場合は全元が $\wedge^2W$ に含まれる。
+\end{proof}
+
+$U=\langle\partial_a,\partial_b,\partial_c,\partial_d\rangle$ とし、
+次数一以下の双ベクトルを
+\[
+ \beta=\beta_0+a\beta_a+b\beta_b+c\beta_c+d\beta_d
+\]
+と書く。$\beta\wedge\beta=0$ の係数比較から、
+定数係数を含む全ての $i,j\in\{0,a,b,c,d\}$ について
+$\beta_i\wedge\beta_j=0$ となる。
+従ってこれらの線形包 $M$ は補題の仮定を満たす。
+第一の場合は定数因子の分類へ帰着するので、以下では第二の場合を尽くす。
+
+\subsection{三つの支持平面型の全方程式}
+
+線形自己同型群について $U\simeq\operatorname{Sym}^3\C^2$ である。
+二進三次形式の根の重複型によって $\PP(U^*)$ は三軌道に分かれるから、
+$W=\ker\ell$ の代表は
+\[
+ \ell=da,\qquad db,\qquad da+dd
+\]
+で尽くされる。
+次数一以下の全 Euler 基底の添字は
+\[
+\begin{aligned}
+ &10,17,19,20,25,32,34,35,39,40,41,42,\\[-2pt]
+ &43,44,45,48,50,51,52,53,54,55.
+\end{aligned}
+\]
+この全二十二方向で $\iota_\ell\beta=0$ を解くと、
+三型の全支持空間の次元はそれぞれ九、八、七である。
+以下にその基底と全 Jacobi イデアルを示す。
+支持が三次元なので、各空間では Pfaffian は恒等的に零である。
+
+\subsubsection{純立方法線}
+
+$\ell=da$ の場合、全支持空間の基底を
+\[
+\begin{aligned}
+ v_0&=\Theta_{10},&v_1&=\Theta_{25},&v_2&=\Theta_{39},\\
+ v_3&=\Theta_{40}-\Theta_{32}-\tfrac12\Theta_{20},&&&\\
+ v_4&=\Theta_{41}+\Theta_{17},&v_5&=\Theta_{42},&v_6&=\Theta_{44},\\
+ v_7&=\Theta_{45},&&&\\
+ v_8&=\Theta_{48}+2\Theta_{35}+\tfrac12\Theta_{19}+\tfrac52\Theta_{43}&&&
+\end{aligned}
+\]
+と取り、対応する係数を $(A,B,C,D,E,F,G,H,I)$ とする。
+全 Jacobi イデアルは次の五式で生成される。
+\begin{equation}\label{eq:fourfold-affine-cube}
+\begin{gathered}
+ AD+BE,\qquad 5AI+BD+CE,\qquad
+ 5BI-4CD-D^2+4EI,\\
+ I(5C-D),\qquad 2DH-2EG+5FI.
+\end{gathered}
+\end{equation}
+その全複素幾何点を、次の四場合で尽くす。
+\begin{enumerate}
+ \item $I=D=E=0$ の場合、$A,B,C,F,G,H$ は自由である。
+  この六次元空間の全 Euler 三外積は
+  $B_2\wedge B_7\wedge H^0(Y_4,\OO(1))$ に入るので、全点が Gaussian である。
+ \item $I=D=0$, $E\ne0$ の場合、五式から $B=C=G=0$ を得る。
+  全点が共通定数因子 $\partial_d$ を持つ。
+ \item $I=0$, $D\ne0$ の場合、$C\ne0$ であり、
+  \[
+   D=-4C,\qquad E=4B,\qquad A=B^2/C,\qquad H=-BG/C.
+  \]
+  全点が共通定数因子 $-C\partial_c+B\partial_d$ を持つ。
+ \item $I\ne0$ の場合、$D=5C$ である。
+  最初の三式から
+  \[
+   BEI=(5B+E)C^2,\qquad I(5B+4E)=45C^2
+  \]
+  を得る。従って
+  \[
+   (5B-2E)^2=(5B+E)(5B+4E)-45BE=0.
+  \]
+  複素幾何点では $5B=2E$ となる。
+  $s=I\ne0$, $t=C/I$ と置けば、全解は
+  \begin{equation}\label{eq:fourfold-affine-cube-open}
+  \begin{aligned}
+   (A,B,C,D,E)&=(-\tfrac92st^3,3st^2,st,5st,\tfrac{15}2st^2),\\
+   (F,G,H,I)&=(3t^2G-2tH,G,H,s)
+  \end{aligned}
+  \end{equation}
+  となり、共通定数因子
+  $\partial_b+2t\partial_c+3t^2\partial_d$ を持つ。
+\end{enumerate}
+
+表示した三つの因子は、対応する各層で非零である。
+$\beta$ の六つの係数へ代入すると、各因子 $v$ について
+$v\wedge\beta=0$ が全パラメータの恒等式として得られる。
+第三と第四の因子は二重根型であり、特に第四の因子は
+$\exp(-t\operatorname{ad} f)\partial_b$ である。
+ここでは $I\ne0$ の層を解く途中で平方零式を被約化しており、
+この表示を全スキームの正規形とは主張しない。
+
+\subsubsection{二重根法線}
+
+$\ell=db$ の場合、全支持空間の基底を順に
+\[
+\begin{gathered}
+ \Theta_{17},\quad\Theta_{32},\quad\Theta_{40}-\Theta_{39}-2\Theta_{20},
+ \quad\Theta_{42},\\
+ \Theta_{48},\quad\Theta_{52}+\Theta_{51},\quad\Theta_{53},\quad\Theta_{54}
+\end{gathered}
+\]
+と取り、係数を $x_0,\ldots,x_7$ とする。
+全 Jacobi イデアルは
+\begin{equation}\label{eq:fourfold-affine-double}
+ \bigl(x_0x_2,\ x_0x_5+2x_2x_4,\ x_2(x_1+4x_2),\
+       x_1x_5,\ x_2x_7+x_3x_5\bigr)
+\end{equation}
+である。被約解は正確に次の三線形空間の和となる。
+\[
+\begin{array}{c|l|l}
+ \text{次元}&\text{座標条件}&\text{帰結}\\\hline
+ 6&x_2=x_5=0&\text{Gaussian}\\
+ 3&x_0=x_4=x_5=x_7=0,\ x_1=-4x_2&\text{因子 }\partial_c\\
+ 4&x_0=x_1=x_2=x_3=0&\text{因子 }\partial_a
+\end{array}
+\]
+実際、$x_2\ne0$ なら第二の空間の条件が全て従う。
+$x_2=0$, $x_5\ne0$ なら第三の空間の条件が従い、
+残る $x_2=x_5=0$ は第一の空間である。
+逆に各空間の全点は\eqref{eq:fourfold-affine-double}を満たす。
+第一の空間の Euler 三外積は全て
+$B_4\wedge B_7\wedge H^0(Y_4,\OO(1))$ に入る。
+他の二つの因子恒等式も基底へ直接代入して従う。
+
+\subsubsection{三単根法線}
+
+$\ell=da+dd$ の場合、全支持空間の基底は順に
+\[
+\begin{gathered}
+ \Theta_{19}-\Theta_{10},\quad\Theta_{34}-\Theta_{25},\quad\Theta_{44},
+ \quad\Theta_{50}+\Theta_{39},\\
+ \Theta_{52}-\Theta_{51}-\Theta_{25}+\Theta_{41}+\Theta_{17},\quad
+ \Theta_{53}+\Theta_{42},\quad\Theta_{55}-\Theta_{45}.
+\end{gathered}
+\]
+係数を $x_0,\ldots,x_6$ とすると、全 Jacobi イデアルは
+\begin{equation}\label{eq:fourfold-affine-simple}
+ (x_0x_4,x_1x_4,x_2x_4,x_3x_4,x_4^2)
+\end{equation}
+である。被約台は $x_4=0$ の六次元線形空間であり、
+全 Euler 三外積が
+$(B_5-B_2)\wedge B_7\wedge H^0(Y_4,\OO(1))$ に入るので Gaussian である。
+この固定支持空間の非被約厚みと、全 Poisson スキームの局所構造は区別する。
+
+\begin{proof}[定理\ref{thm:fourfold-affine-rank-two}の証明]
+係数の線形包へ補題\ref{lem:fourfold-affine-linear-spaces}を適用する。
+共通定数因子を持たない場合は、ある固定三平面に支持を持つ。
+法線の三軌道は上の三計算で尽くされ、いずれの場合も Gaussian か定数因子を持つ。
+従って最初の主張が従う。
+
+定理\ref{thm:fourfold-constant-factor-locus}によれば、定数因子を持つ被約台は
+$\mathcal C_{11}\cup\mathcal D_7\cup\mathcal E_7$ であり、
+$\mathcal E_7\subset\mathcal G_4$ である。これで表示の包含を得る。
+さらに $\mathcal D_7$ も二つの既知全成分に含まれるので、
+この層は既知全成分で尽くされる。
+\end{proof}
+
+上の全支持基底、全 Jacobi イデアルとの生成空間の一致、
+Gaussian の共通二因子、全パラメータの定数因子恒等式は、
+\path{scripts/verify_fourfold_affine_rank_two.py} で有理数上の厳密計算から再構成する。
+証明は有限体での標本、数値計算、Jacobi 方程式の次数切断に依存しない。

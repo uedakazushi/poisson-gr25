@@ -1,0 +1,247 @@
+% !TeX root = ../poisson-gr25.tex
+\section{四様体の階数二被約分類と二つの七次元全成分}
+\label{sec:fourfold-rank-two-classification}
+
+$\mathcal R_4\subset\Pois(Y_4)$ を全 Jacobi 条件と全 Pfaffian 条件で
+定義される階数二以下のスキームとする。
+この節ではその被約台の全成分を決定する。
+一般階数四の全成分の尽性、$\mathcal R_4$ 全体の冪零構造、
+全境界点の自己同型軌道の分類は別問題である。
+
+\subsection{全被約台の六成分}
+
+Hankel chart の大域ベクトル場を
+\[
+ e=3b\partial_a+2c\partial_b+d\partial_c,\qquad
+ h=3a\partial_a+b\partial_b-c\partial_c-3d\partial_d,\qquad
+ z=5(a\partial_a+b\partial_b+c\partial_c+d\partial_d)
+\]
+とする。$G=\operatorname{Aut}(Y_4)$ の作用はこの chart でアフィン線形であり、
+次数のフィルトレーションを保つ。
+以下の閉包はいずれも全大域双ベクトル空間で取る。
+\begin{align*}
+ \mathcal B_7&=\overline{G\cdot
+        \{v\wedge z:v\in\mathfrak{sl}_2\}},\\
+ \mathcal C_{7,\mathrm{Lie}}&=\overline{G\cdot
+        \{q_\rho=e\wedge(h+\rho z):\rho\in\C\}},\\
+ \mathcal C_{7,\mathrm{aff}}&=\overline{G\cdot
+        \{(e-\partial_d)\wedge(h+z)\}}.
+\end{align*}
+前節までの $\mathcal G_4=\operatorname{Cone}\Gr(3,8)$、
+$\mathcal C_{11}$、$\mathcal D_7$ を引き続き用いる。
+
+\begin{theorem}\label{thm:fourfold-rank-two-exhaustiveness}
+四様体の階数二以下の被約 Poisson 空間は
+\[
+ (\mathcal R_4)_{\mathrm{red}}
+ =\mathcal G_4\cup\mathcal C_{11}\cup\mathcal D_7\cup\mathcal B_7
+       \cup\mathcal C_{7,\mathrm{Lie}}\cup\mathcal C_{7,\mathrm{aff}}
+\]
+であり、右辺は正確に六つの相異なる既約成分である。
+それらの次元は $16,11,7,7,7,7$ である。
+
+このうち全 $\Pois(Y_4)$ の一般階数二の既約成分は、正確に
+\[
+ \mathcal G_4,\qquad \mathcal C_{11},\qquad
+ \mathcal C_{7,\mathrm{Lie}},\qquad\mathcal C_{7,\mathrm{aff}}
+\]
+の四つである。$\mathcal D_7$ は既知の二つの階数四成分に、
+$\mathcal B_7$ はトーラス固定部分から得た四つの階数四成分に含まれる。
+従って既に認証した階数四の九成分と合わせて、
+全 $\Pois(Y_4)$ は少なくとも十三成分を持つ。
+\end{theorem}
+
+この定理の証明では、最高次項の型だけで成分を数えず、
+全低次補正の分類、実際の族の次元、全五十六方向の Jacobi 微分、
+既知成分への包含を組み合わせる。
+必要な新しい成分性を先に示す。
+
+\subsection{二つの七次元成分の全方向での認証}
+
+\begin{proposition}\label{prop:fourfold-two-seven-components}
+$\mathcal C_{7,\mathrm{Lie}}$ と $\mathcal C_{7,\mathrm{aff}}$ は、
+全 Poisson スキームの相異なる七次元既約成分であり、
+いずれも一般階数二で、一般点で被約かつ滑らかである。
+$q_2$ と $(e-\partial_d)\wedge(h+z)$ はそれぞれ全スキームの
+滑らかな七次元点である。
+\end{proposition}
+
+\begin{proof}
+$[e,h]=2e$、$[e,z]=0$ なので、全 $\rho$ で $q_\rho$ は Poisson である。
+また $x=e-\partial_d$、$y=h+z$ と置くと $[x,y]=2x$ であり、
+$x\wedge y$ も Poisson である。
+いずれも分解可能なので階数は二以下で、表示から恒等的に零ではない。
+
+全 Euler 基底 $\Theta_0,\ldots,\Theta_{55}$ から
+$D_\beta(\gamma)=[\beta,\gamma]$ を計算すると、次を得る。
+\[
+\begin{array}{c|c|c|c|c}
+ \beta&\rank D_\beta&\dim T_\beta\Pois(Y_4)&
+       \dim G\beta&\mathfrak{stab}_G(\beta)\\\hline
+ q_2&49&7&6&\langle e,z\rangle\\
+ (e-\partial_d)\wedge(h+z)&49&7&7&\langle e-\partial_d\rangle
+\end{array}
+\]
+各階数は有理数上で全係数から計算し、
+独立な列の添字を証明書に保持する。
+Pfaffian を追加した接空間や Lie 外積部分だけの接空間ではなく、
+全 $\Pois(Y_4)$ の接空間を使っている。
+
+全 $\rho$ で $e,z$ は $q_\rho$ を固定する独立な二つの Lie 方向である。
+従って $\dim\mathcal C_{7,\mathrm{Lie}}\le(8-2)+1=7$。
+一方、$q_2$ で六次元軌道方向に
+$\partial_\rho q_\rho=e\wedge z$ を加えた七列は独立である。
+よってこの閉包の次元は正確に七であり、
+全接空間の上界と一致するので $q_2$ は全スキームの正則点である。
+既約な閉包はそこで唯一の全成分と一致する。
+第二の点では七次元軌道そのものが同じ下界を与えるので、
+同じ論法が $\mathcal C_{7,\mathrm{aff}}$ に適用できる。
+
+二成分の分離には最高二次項を用いる。
+$q_1$ とその二回までの $f$ 作用が張る三次元線形空間 $M_1$ は
+$\mathfrak{sl}_2\oplus\C z$ に安定であり、$q_2\notin M_1$。
+この三つの線形独立性、全 Lie 生成元による安定性、非所属を厳密に検証する。
+並進は最高二次項を変えないので、
+$\mathcal C_{7,\mathrm{aff}}$ 全体の最高項は閉空間 $M_1$ に入る。
+従って $q_2\notin\mathcal C_{7,\mathrm{aff}}$ であり、二成分は相異なる。
+従来の十一成分は全て次元八以上なので、
+今回の二つの七次元全成分はいずれもそれらと異なる。
+\end{proof}
+
+\subsection{Lie 型の低次補正と境界への包含}
+
+定理 \ref{thm:fourfold-lt-corrections} により、
+$L_3$ 型の全低次補正は、純二次 $v\wedge z$ の並進で尽くされる。
+従ってその全 locus の閉包は $\mathcal B_7$ である。
+$L_3$ の次元は三、最高項を固定した補正 fiber は四次元なので、
+$\dim\mathcal B_7=7$。
+半単純な $v$ はスカラー倍を含めた $h$ の共役で稠密に尽くされ、
+冪零元はその閉包に入る。
+$h\wedge z$ の全スカラー倍はトーラス固定五平面の共通 Cartan 直線であるから、
+その $G$ 飽和閉包 $\mathcal B_7$ は、
+五平面の Weyl 四軌道に対応する四つの階数四成分の全てに含まれる。
+
+$T_3$ 型で $\rho\ne-3/5,1$ の全補正は $q_\rho$ の並進なので
+$\mathcal C_{7,\mathrm{Lie}}$ に入る。
+$\rho=-3/5$ で現れる追加補正も同じ閉包に入る。
+実際、全 $\rho,t$ に対し
+\begin{equation}\label{eq:fourfold-negative-resonance-degeneration}
+ \exp(t\partial_a)q_\rho
+      =q_\rho+t(3+5\rho)e\wedge\partial_a
+\end{equation}
+であり、二回目の Lie 微分は零である。
+従って任意の $\kappa$ を固定し、
+$t=\kappa/(3+5\rho)$ とした式は
+$q_\rho+\kappa e\wedge\partial_a$ という多項式族として
+$\rho=-3/5$ まで延びる。
+正規形の全追加方向はこの特殊化で得られる。
+
+$\rho=1$ の全正規形は
+$(e+\tau\partial_d)\wedge(h+z)$ である。
+$\tau\ne0$ の全点とその非零スカラー倍は、
+$h$ のトーラスと chart の一様拡大で一つの $G$ 軌道に入る。
+具体的に $h$ の Lie 重みは最高二次項で $-2$、
+$\partial_d\wedge(h+z)$ で $3$、
+$z$ の重みはそれぞれ $0,-5$ である。
+従って二係数を独立に非零正規化できる。
+$\tau=0$ はその境界なので、
+この全 exceptional fiber は $\mathcal C_{7,\mathrm{aff}}$ に入る。
+追加方向の存在だけで新成分と数えるのではなく、
+前命題の全接空間によって成分性を認証している。
+
+\begin{proof}[定理 \ref{thm:fourfold-rank-two-exhaustiveness} の証明]
+Gaussian でない点は、定理
+\ref{thm:fourfold-rank-two-degree-bound} により次数二以下である。
+最高二次項が零なら定理 \ref{thm:fourfold-affine-rank-two} により
+Gaussian または定数因子を持つ。
+定数因子 locus の定理 \ref{thm:fourfold-constant-factor-locus} から
+$\mathcal G_4\cup\mathcal C_{11}\cup\mathcal D_7$ に入る。
+
+最高二次項が非零なら、純二次四型のうち $G_3$ は
+系 \ref{cor:fourfold-quadratic-leading-three-types} により除外できる。
+$G_7$ 型では定理 \ref{thm:fourfold-g7-corrections} により
+Gaussian または $\mathcal C_{11}$ に入る。
+$L_3,T_3$ 型は直前の議論で
+$\mathcal B_7\cup\mathcal C_{7,\mathrm{Lie}}
+\cup\mathcal C_{7,\mathrm{aff}}$ に入る。
+以上で六つの閉既約集合による全被約台の被覆が得られる。
+
+これらに真の包含はない。
+$\mathcal G_4,\mathcal C_{11}$ と新二つの $\mathcal C_7$ は、
+既に相異なる全 Poisson 成分と認証した。
+$\mathcal D_7$ の既存標本は Gaussian と $\mathcal C_{11}$ の外にあり、
+$h\wedge z\in\mathcal B_7$ も Gaussian でなく定数因子を持たないので、
+同じ二成分の外にある。
+七次元の四集合の最高二次項の像は、順に零、
+$L_3$ の半単純元を含む集合、$T_3$ の可変 $\rho$ の集合、
+$\rho=1$ の閉錐で区別できる。
+従ってそれらは相異なり、同次元なので互いに真に含まれない。
+六つが正確な既約成分である。
+
+$\mathcal D_7,\mathcal B_7$ は前述の通り既知階数四成分に真に含まれる。
+一方、全 Poisson 成分の一般階数が二なら、その成分全体は
+閉集合 $\mathcal R_4$ に含まれるので、六成分のいずれかに一致しなければならない。
+よって全 Poisson の一般階数二成分は、表示した四つで尽くされる。
+\end{proof}
+
+\subsection{一般同型と既知の葉層族との比較}
+
+\begin{proposition}\label{prop:fourfold-seven-generic-isomorphism}
+$\mathcal C_{7,\mathrm{Lie}}$ の一般点は $q_\rho$ と $G$ 同型であり、
+二つの正規形 $q_\rho,q_{\rho'}$ が $G$ 同型であることと
+$\rho=\rho'$ は同値である。一般安定化群の単位成分は
+$\mathbb G_a\times\mathbb G_m$ である。
+
+$\mathcal C_{7,\mathrm{aff}}$ は一つの稠密 $G$ 軌道を持ち、
+その一般安定化群の単位成分は $\mathbb G_a$ である。
+\end{proposition}
+
+\begin{proof}
+最高二次項の Lie 表示を $r+v\wedge z$ と書き、
+括弧同型 $b:\wedge^2\mathfrak{sl}_2\longrightarrow\mathfrak{sl}_2$ を用いる。
+$q_\rho$ では $r=e\wedge h$、$v=\rho e$、$b(r)=2e$ なので
+\[
+                    2v=\rho\,b(r).
+\]
+この関係は Levi の共役で不変であり、中心トーラスは一次ベクトル場に
+自明に作用し、並進は最高二次項を変えない。
+従って $\rho$ は $G$ 同型から復元される。
+Lie 外積六空間の Euler 表示は単射であり、
+ここで $r,v$ を一意に分けて読むことができる。
+最高項の非零係数は $h$ のトーラスで正規化でき、
+一般の低次補正は並進で消えるので、逆にこの正規形が一般点を尽くす。
+
+$e$ の指数による $\mathbb G_a$ と $z$ の中心トーラスは可換で、
+その積は $q_\rho$ を固定する二次元閉連結群である。
+全 Lie 安定化が一般に正確に $\langle e,z\rangle$ なので、
+単位成分はその積に一致する。
+第二の場合は命題 \ref{prop:fourfold-two-seven-components} の七次元軌道が稠密である。
+$e-\partial_d$ の斉次化行列は冪零なので、その指数は閉じた
+$\mathbb G_a$ を与える。全 Lie 安定化は一次元であるから、
+これが安定化群の単位成分である。
+\end{proof}
+
+Hankel chart を $[s:a:b:c:d]$ により $\PP^4$ にコンパクト化すると、
+これらは既知の Affine--Lie 葉層族と比較できる。
+$e$ の五次元斉次化行列の冪の階数は $3,2,1,0$ なので Jordan 型は $(4,1)$、
+$e-\partial_d$ では $4,3,2,1,0$ なので $(5)$ である。
+さらに $x=(s,a,b,c,d)^t$ とし、二つの生成ベクトル場の行列を $N,H$ とすると、
+$[x,Nx,Hx]$ の全三次小行列式の最大公約因子は、
+$q_2$ と $(e-\partial_d)\wedge(h+z)$ の両方で非零定数である。
+従って一般の対応する葉層に因子的零点はなく、次数は二である。
+\cite[Section~2.3, Theorem~2.6]{CM26Degree2} の記法では、それぞれ
+\[
+        \operatorname{ALie}(4,1,2;4),\qquad
+        \operatorname{ALie}(5,2;4)
+\]
+に属する。
+これらの $\PP^4$ 上の葉層族の存在や分類は既知の入力である。
+本稿で認証したのは、$Y_4$ 上の全大域 Poisson スキームでの成分性・次元・一般同型と、
+全階数二被約空間の尽性であり、$\PP^4$ 上の既知族そのものの新規発見ではない。
+この二成分の全方向の認証は、外部の葉層分類には依存しない。
+
+検証器は \path{scripts/verify_fourfold_lie_components.py}、
+証明書は \path{certificates/fourfold_lie_components.json} である。
+全 Jacobi・Pfaffian 恒等式、五十六方向の微分、全群作用、
+負の例外値への退化、成分分離の不変線形空間、
+斉次化の Jordan 型と因子的零点の不在を有理数上で再計算する。
