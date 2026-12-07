@@ -1,0 +1,142 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.25
+\section{階数三適合条件と全局所次元の上界}
+\label{sec:fivefold-rank-three}
+
+本節では系\ref{cor:fivefold-cubic-base-ci}の必要完全交叉を正規整と決定し、
+重み三のアフィン一次系の適合条件から全局所次元の上界を二十九へ改善する。
+全高次イデアルの成分分解や、この上界の鋭さを主張するものではない。
+
+\subsection{Macaulay写像の非零小行列式}
+
+以下の計算証明書で用いる標数零への移行を先に明記する。
+斉次式 $f_1,\ldots,f_s\in\mathbb Z_{(\ell)}[u_0,\ldots,u_5]$ に対し、
+次数 $d$ のMacaulay写像は
+\[
+ \bigoplus_{i=1}^s\mathbb Z_{(\ell)}[u]_{d-\deg f_i}
+ \longrightarrow\mathbb Z_{(\ell)}[u]_d,
+ \qquad (a_i)\longmapsto\sum_i a_i f_i
+\]
+である。その行列の最大小行列式が $\mathbb F_\ell$ 上で非零なら、
+同じ小行列式は有理数上でも非零であり、この写像は $\mathbb Q$ 上で全射となる。
+従って全次数 $d$ 単項式が $(f_i)$ に属し、射影零点集合は空である。
+これは有限体での消失を標数零の消失へ持ち上げる推論ではなく、
+非零小行列式による標数零の階数下界である。
+
+\begin{lemma}\label{lem:fivefold-six-section-certificates}
+固定した整数係数の単射 $A:\A^6\hookrightarrow\A^{22}$ を取り、$x=Au$ とする。
+三二次式と純三次式を制限した四式を
+\[
+ (f_0,f_1,f_2,f_3)=(q_0(Au),q_1(Au),q_2(Au),p(Au))
+\]
+と書く。前節の四十八行中の添字集合 $B=(5,9,16)$ に対し
+\[
+ \delta=\det M_B,\qquad n=\operatorname{adj}(M_B)c_B,
+ \qquad g_i=\delta c_i-M_i n\quad(i\notin B)
+\]
+とおく。このとき、次の二つの斉次イデアルの零点集合はいずれも原点だけである。
+\begin{enumerate}
+\item 四式 $f_0,f_1,f_2,f_3$ と、その $4\times6$ Jacobian行列の全十五個の
+      $4\times4$ 小行列式が生成するイデアル。
+\item 四式 $f_0,f_1,f_2,f_3$ と、四十五本の $g_i(Au)$ が生成するイデアル。
+\end{enumerate}
+各 $g_i$ は $x$ に関する六次斉次式である。
+\end{lemma}
+
+\begin{proof}
+全百二十六Euler方向から $q_i,p,M,c$ を有理数上で再構成する。
+行の選択は定理\ref{thm:fivefold-cubic-obstructions}と共通である。
+$22\times6$ 行列 $A$、その階数六、生成式、単項式順を検証器に固定する。
+素数 $\ell=32003$ は全係数の分母を割らない。
+次数十のMacaulay行列について、次の正方小行列式を直接計算する。
+\[
+\begin{array}{c|r|r|r}
+ &\text{生成式数}&\text{行列の大きさ}&\text{非零小行列式の大きさ}\\\hline
+ \text{Jacobian条件}&19&8433\times3003&3003\times3003\\
+ \text{適合条件}&49&10323\times3003&3003\times3003
+\end{array}
+\]
+いずれも $\mathbb F_{32003}$ 上で行列式が非零である。
+前述の議論により、$\mathbb Q[u]_{10}$ の全体が対応するイデアルに入る。
+従って原点以外の幾何点はない。
+保存した証明書は選択行の添字と非零行列式の値を持ち、通常実行でも行列式を再計算する。
+巨大な行列や式の展開を前提にせず、固定入力から再生成できる。
+\end{proof}
+
+\subsection{必要完全交叉の正規整性}
+
+\begin{theorem}\label{thm:fivefold-cubic-base-normal}
+必要条件の完全交叉
+\[
+ Y=\Spec\frac{\C[x_0,\ldots,x_{21}]}{(q_0,q_1,q_2,p)}
+\]
+は正規かつ幾何学的整であり、次元十八、次数二十四である。
+補題の線形切断 $\operatorname{Proj} Y\cap\mathbb P^5$ は滑らかな型 $(2,2,2,3)$ の完全交叉曲線である。
+\end{theorem}
+
+\begin{proof}
+系\ref{cor:fivefold-cubic-base-ci}により $Y$ は純次元十八の完全交叉である。
+補題\ref{lem:fivefold-six-section-certificates}の第一の証明書から、
+制限した四式の射影零点ではJacobian階数が常に四である。
+従ってこの線形切断は滑らかな完全交叉曲線であり、
+$\mathbb P^5$ は $\operatorname{Proj} Y$ の特異部分と交わらない。
+実際、元の四式のJacobian階数が四未満なら、線形切断への制限後も四未満となる。
+
+もし $\operatorname{Proj} Y$ の特異部分の次元が十六以上なら、
+$\mathbb P^{21}$ の射影次元定理によりこの $\mathbb P^5$ と交わる。
+従って特異部分の射影次元は高々十五、アフィン次元は高々十六である。
+$Y$ は余次元一で正則であり、完全交叉なのでCohen--Macaulayである\cite{Stacks00SB}。
+Serreの条件 $(R_1)$ と $(S_2)$ より正規となる\cite{Stacks031S}。
+全既約成分は斉次錐の原点を含むが、正規スキームの異なる既約成分は交わらない。
+従って $Y$ は整である。係数体の代数閉包への拡大後も同じ非零小行列式と議論が使える。
+次元・次数は完全交叉のHilbert級数による。
+\end{proof}
+
+\subsection{適合条件の次元と全通常接錐}
+
+\begin{theorem}\label{thm:fivefold-compatibility-dimension}
+補題\ref{lem:fivefold-six-section-certificates}の四十五本の六次式を用いて
+\[
+ Z=V(q_0,q_1,q_2,p,g_i\ (i\notin B))\subset\A^{22}
+\]
+とおくと、$\dim Z\le16$ である。これは $\delta=0$ も含む閉集合全体の上界である。
+特に、重み零の全三法変数と軌道の全十方向を戻した全Poissonスキームについて
+\[
+                    \dim_{Q_{0,0,0}}\Pois(Y_5)\le29
+\]
+が成り立つ。
+\end{theorem}
+
+\begin{proof}
+補題の第二の証明書により $\operatorname{Proj} Z\cap\mathbb P^5=\varnothing$ である。
+射影次元定理から $\dim\operatorname{Proj} Z\le15$、従って $\dim Z\le16$ を得る。
+$\delta\ne0$ 上では $y=-M_B^{-1}c_B$ と解け、
+残る四十五本のアフィン一次式は正確に $g_i=0$ と同値である。
+ただしこの開集合への制限を次元上界の証明には使っていない。
+
+次に全通常接錐へ戻す。
+命題\ref{prop:fivefold-full-tangent-cone-exclusion}と同じ有限重み模型で、
+重み零変数を $z$ とすると、実際の重み三残余は
+$F_3(z)=M_z(x)y+c_z(x)$ であり、係数は $z=0$ で正則である。
+各 $g_i(z,x)$ は拡大行列の四次小行列式である。
+最後の列へ前三列の $y$ 線形結合を加えると最後の列は $F_3(z)$ となるので、
+$g_i(z,x)$ は全残余イデアルに属する。
+$x$ に関して斉次六次であるため、その通常初期項は $g_i(0,x)$ である。
+
+定理\ref{thm:fivefold-quadratic-scheme}より、全通常二次錐の被約台では
+$y=0$ および $q_0=q_1=q_2=0$ が成り立つ。
+系\ref{cor:fivefold-local-dimension-31}の純三次式の持上げは、
+初期項が $p(x)+\sum\lambda_{aij}z_ax_iy_j$ となるので、被約接錐上では $p(x)=0$ も成り立つ。
+従って全法接錐の被約台は $\A^3_z\times Z\times\{0\}_y$ に含まれる。
+軌道の十方向を戻し、局所環と接錐の次元が等しいことから
+$3+16+10=29$ の上界を得る。
+\end{proof}
+
+必要完全交叉 $Y$ の正規整性を、適合条件の空間 $Z$ や全Poisson局所環の正規整性へ
+読み替えることはできない。$Z$ には選択したpivot行が退化する部分も含まれる。
+階数三開の既約成分、重み四・五、零重み依存と全成分の尽性は残る。
+
+再現用コードは \path{scripts/verify_fivefold_rank_three.py}、
+非零小行列式の証明書は \path{certificates/fivefold_rank_three.json} に置く。
+全式は有理数で再構成し、最後の非零小行列式のみ有限体で検証する。
+形式証明器による検証ではない。

@@ -1,0 +1,117 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.25
+\section{新十七次元成分の有理同型と一パラメータ表示}
+\label{sec:fivefold-kernel-stabilizers}
+
+定理\ref{thm:fivefold-kernel-components}の三パラメータ族には、
+自己同型で除けるパラメータがある。本節ではその同型を大域行列で構成する。
+\[
+ \widetilde P(r,s,c)=P_{17}\bigl((r-c)/2,(c-s)/2,c\bigr),\qquad
+ J=\frac{(8c-r)(8c-s)}{rs}
+\]
+と置く。$J$ はまずこのパラメータ空間上の有理関数である。
+以下の同型の十分条件は、$J$ が全軌道を分離するという主張を含まない。
+
+\begin{proposition}\label{prop:fivefold-kernel-isotrivial-action}
+$crs\ne0$ とする。$u\ne0$ に対して、分母が零でない範囲で
+\[
+ r_u=\frac{8cur}{8c+(u-1)r},\qquad
+ s_u=\frac{8cs}{8cu+(1-u)s}
+\]
+と置く。添字を零始まりとして
+\[
+ U(c)=I-E_{20}+E_{21}+\frac2cE_{23}-\frac2cE_{24},\qquad
+ g_u=U(c)\operatorname{diag}(r_u/r,s_u/s,1,s_u/s,r_u/r)U(c)^{-1}
+\]
+と定めると、$g_u$ は $Y_5$ の自己同型を与え、
+\begin{equation}\label{eq:fivefold-kernel-finite-isomorphism}
+       g_u^*\widetilde P(r,s,c)=\widetilde P(r_u,s_u,c)
+\end{equation}
+が成立する。また $J(r_u,s_u,c)=J(r,s,c)$ である。
+\end{proposition}
+
+\begin{proof}
+$Y_5$ を定める交代形式を
+$\omega=e_0^*\wedge e_3^*+e_1^*\wedge e_4^*$ とする。
+$U(c)$ は $\omega$ を保ち、表示した対角行列はそれを
+$(r_u/r)(s_u/s)$ 倍する。従って $g_u$ は実際の大域自己同型である。
+
+\[
+ W=r(8c-r)\partial_r-s(8c-s)\partial_s,\quad
+ D=\operatorname{diag}(8c-r,s-8c,0,s-8c,8c-r),\quad B=UDU^{-1}
+\]
+と置く。行列 $B$ によるチャートベクトル場を $v_B$ と書くと、
+有限像消去から得た族の全係数は
+\begin{equation}\label{eq:fivefold-kernel-Lie-identity}
+                    d\widetilde P(W)=\mathcal L_{v_B}\widetilde P
+\end{equation}
+を満たす。これは $\Q[r,s,c,c^{-1}]$ 上の係数恒等式である。
+検証器は全百二十六Euler方向、像八十八、軌道十、法二十八を再構成し、
+重み二法項 $-c^2N_{2,0}/2$ を加えた重み四までの像消去で族を再生成する。
+全Jacobi係数の消失と式\eqref{eq:fivefold-kernel-Lie-identity}を別々に確認する。
+既存Lie基底の添字 $8,9,10,11,12,13,14$ に対する係数は順に
+\[
+ r-8c,\quad s-8c,\quad \frac{2(s-8c)}c,\quad
+ \frac{2(r-8c)}c,\quad \frac{16c-r-s}{2},\quad
+ -\frac{16c-r-s}{2},\quad \frac{s-r}{10}.
+\]
+その行列と $B$ の差はスカラー行列なので、チャートベクトル場は同じである。
+
+直接微分すると
+\[
+ 8cu\frac{dr_u}{du}=r_u(8c-r_u),\qquad
+ 8cu\frac{ds_u}{du}=-s_u(8c-s_u),\qquad
+ 8cu\frac{dg_u}{du}=B(r_u,s_u,c)g_u,
+ \quad g_1=I
+\]
+を得る。$U(c)$ は一定であり、共役後の行列はすべて対角だから、
+式\eqref{eq:fivefold-kernel-Lie-identity}の積分は $g_u$ の引戻しで与えられる。
+$u=1$ における線形微分方程式の形式解の一意性により、両辺は一致する。
+両辺は有理式なので、形式展開での一致は有理恒等式
+\eqref{eq:fivefold-kernel-finite-isomorphism}を与える。
+$J$ の不変性は代入でも、
+\[
+ -\frac{r^2s^2}{8}dJ
+ =cs(8c-s)\,dr+cr(8c-r)\,ds+rs(r+s-16c)\,dc
+\]
+からも従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-kernel-normal-family}
+$crs(8c-r)(J+1)\ne0$ の開集合では、$\widetilde P(r,s,c)$ は
+\[
+                 \widetilde P\left(4c,\frac{8c}{J+1},c\right)
+\]
+と $G$ 同型である。従ってこの範囲では $(J,c)$ の一致が $G$ 同型の十分条件となる。
+$H=G\times\mathbb G_m$ では $c=1$ にでき、$J$ の一致が $H$ 同型の十分条件となる。
+特に $C^K_{17}$ の稠密部分は、実際の一パラメータ族
+\[
+                    P_{17}\left(\frac32,\frac{J-7}{2(J+1)},1\right)
+\]
+の $H$ 飽和で記述できる。
+\end{corollary}
+
+\begin{proof}
+命題で $u=(8c-r)/r$ と取ると
+$r_u=4c$、$s_u=8c/(J+1)$ となる。すべての分母が表示した開集合で非零である。
+チャートの拡大 $d_t:x\mapsto tx$ は大域自己同型
+$\operatorname{diag}(t,t,t,1,1)$ から生じる。
+族の次数 $k$ の空間係数はパラメータについても次数 $k$ なので、
+\[
+             \widetilde P(tr,ts,tc)=t^2d_t^*\widetilde P(r,s,c)
+\]
+が成立する。$t=1/c$ とすれば $H$ 同型により $c=1$ となる。
+表示した開集合は三族の稠密開集合であり、$H$ 飽和の閉包は元の $C^K_{17}$ である。
+\end{proof}
+
+\begin{remark}
+異なる $J$ の値が同型となる条件、一般有限安定化群の位数と構造は未決である。
+$J$ を粗商の座標と同一視しない。$c=0$、$rs=0$ など除外した境界の分類も、
+この正規化の帰結には含めない。証明は大域自己同型による同型の十分条件を与える。
+\end{remark}
+
+再現コードは \path{scripts/verify_fivefold_kernel_stabilizers.py}、
+証明書は \path{certificates/fivefold_kernel_stabilizers.json}。
+全パラメータでのLie恒等式、有理行列微分方程式、初期条件、交代形式の保存、
+正規化公式を厳密に確認する。三つの有理パラメータ標本では、
+全チャート多項式の引戻し恒等式も直接照合する。

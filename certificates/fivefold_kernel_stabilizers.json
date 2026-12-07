@@ -1,0 +1,135 @@
+{
+  "version": "v0.25",
+  "date": "2026-12-07",
+  "field": "Q",
+  "all_intrinsic_Euler_directions_reconstructed": 126,
+  "P17_reconstructed_from_finite_image_elimination": true,
+  "full_polynomial_Jacobi_identity": true,
+  "family_coordinates": [
+    "a=(r-c)/2",
+    "b=(c-s)/2",
+    "c=c"
+  ],
+  "isotrivial_vector_field": [
+    "r*(8*c-r)",
+    "-s*(8*c-s)",
+    "0"
+  ],
+  "Lie_coefficients_in_existing_order": {
+    "8": "-8*c + r",
+    "9": "-8*c + s",
+    "10": "(-16*c + 2*s)/c",
+    "11": "(-16*c + 2*r)/c",
+    "12": "8*c - r/2 - s/2",
+    "13": "-8*c + r/2 + s/2",
+    "14": "-r/10 + s/10"
+  },
+  "exact_symbolic_infinitesimal_identity": true,
+  "J": "(8*c - r)*(8*c - s)/(r*s)",
+  "theta": [
+    "c*s*(8*c - s)",
+    "c*r*(8*c - r)",
+    "r*s*(-16*c + r + s)"
+  ],
+  "theta_equals_minus_r2s2_dJ_over_8": true,
+  "U": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "1",
+      "1",
+      "2/c",
+      "-2/c"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "r_prime": "8*c*r*u/(8*c + r*(u - 1))",
+  "s_prime": "8*c*s/(8*c*u + s*(1 - u))",
+  "g": "U*diag(r_prime/r,s_prime/s,1,s_prime/s,r_prime/r)*U^-1",
+  "g_preserves_odd_symplectic_form_up_to_scalar": true,
+  "rational_group_ODE_and_initial_condition_checked": true,
+  "full_finite_group_identity_proved_by_ODE_uniqueness_in_manuscript": true,
+  "direct_full_polynomial_checks": [
+    {
+      "r_s_c_u": [
+        2,
+        3,
+        1,
+        2
+      ],
+      "r_prime_s_prime": [
+        "16/5",
+        "24/13"
+      ],
+      "full_polynomial_pullback_identity": true
+    },
+    {
+      "r_s_c_u": [
+        1,
+        1,
+        1,
+        7
+      ],
+      "r_prime_s_prime": [
+        "4",
+        "4/25"
+      ],
+      "full_polynomial_pullback_identity": true
+    },
+    {
+      "r_s_c_u": [
+        5,
+        -1,
+        3,
+        2
+      ],
+      "r_prime_s_prime": [
+        "240/29",
+        "-24/49"
+      ],
+      "full_polynomial_pullback_identity": true
+    }
+  ],
+  "normalization_open": "c*r*s*(8*c-r)*(J+1)!=0",
+  "normalizing_u": "(8*c - r)/r",
+  "G_normal_family_r_s_c": [
+    "4*c",
+    "8*c/(J+1)",
+    "c"
+  ],
+  "H_normal_family_r_s_c": [
+    "4",
+    "8/(J+1)",
+    "1"
+  ],
+  "equal_J_c_sufficient_for_G_isomorphism_on_open": true,
+  "equal_J_sufficient_for_H_isomorphism_on_open": true,
+  "J_not_claimed_complete_moduli_invariant": true,
+  "full_finite_stabilizer_groups_not_determined": true
+}

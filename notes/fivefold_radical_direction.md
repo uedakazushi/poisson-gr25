@@ -1,6 +1,6 @@
 # 特別三空間の全閉制限と新しい17・16次元成分
 
-2026-12-07 / v0.24。
+2026-12-07 / v0.25。
 証明の正本は `papers/sections/fivefold-radical-direction.tex`、
 `prop:fivefold-kernel-full-restriction`、`thm:fivefold-kernel-components`、
 `prop:fivefold-radical-full-restriction` と `prop:fivefold-radical-not-free`。
@@ -70,8 +70,9 @@
 この上界は飽和閉包にも残る。
 新標本のG軌道15は既知二成分への所属を排除する。
 新17成分・Gaussian21成分との分離は次元による。
-従って五様体の認証済み全成分は**少なくとも5個、次元21,17,16,16,16**。
-全尽性、二新成分の一般同型条件、飽和後の全交叉・境界は未決である。
+この二族からの五成分の認証に加え、[共通点の全完成環](fivefold_kernel_boundary.md) で追加16次元成分 C^{K,28}_16 を分離した。従って認証済み全成分は**少なくとも6個、次元21,17,16,16,16,16**。
+共通点 (r,s,c)=(0,1,1) を通る全成分は正確にこの17/16/16の三つで、全完成環は C[[u1,…,u15,X,Y,Z,T]]/(XY,XZ,XT,YZ,ZT)。各二成分の交叉はそこで滑らかな15次元となる。
+[有理正規化](fivefold_kernel_stabilizers.md) は17成分の稠密部分を J=(8c−r)(8c−s)/(rs) による一パラメータ族のH飽和で記述する。記載した開集合で同じJはH同型の十分条件であり、全同型条件は未決。[有理Casimir](fivefold_kernel_casimirs.md) により新三成分の一般葉は G/F³ の代数的ファイバーの開部分である。全成分の尽性、他の交叉・境界、全有限安定化群は未決。
 
 ## 根基方向の四変数閉制限
 

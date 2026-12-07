@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-07 / v0.24
+2026-12-07 / v0.25
 
 ## 四・五様体の全内在的分類
 
@@ -47,6 +47,10 @@ python3 scripts/verify_fivefold_first_obstructions.py --singular Singular
 python3 scripts/verify_fivefold_quadratic_obstructions.py --singular Singular
 python3 scripts/verify_fivefold_cubic_obstructions.py
 python3 scripts/verify_fivefold_radical_direction.py --singular Singular
+python3 scripts/verify_fivefold_rank_three.py
+python3 scripts/verify_fivefold_kernel_boundary.py --singular Singular
+python3 scripts/verify_fivefold_kernel_stabilizers.py
+python3 scripts/verify_fivefold_kernel_casimirs.py
 python3 scripts/verify_fourfold_cubic_nine_intersection.py --singular Singular
 python3 scripts/verify_sixfold_intrinsic_step.py
 python3 scripts/verify_sixfold_local_completion.py
@@ -93,6 +97,10 @@ python3 scripts/verify_sixfold_q30_completion.py
 | `verify_fivefold_quadratic_obstructions.py` | 全126方向・全28法・全406偏極対から通常二次57式=3xx+48xy+6yyを再構成。零重み交叉81対の消滅、平方零nilradicalの余核表示、双対行列の二射影chartの加群等式から全M階数3/2/0と支持K≅A3を検証。二次障害環と全接錐を区別 |
 | `verify_fivefold_cubic_obstructions.py` | 全126方向から重み三の108係数、raw rank59、二次倍66、新49=48xy+純三次1を再構成しideal生成の両包含を検証。K制限ideal、rank3開の45適合minor、e12の第二jetと第三jet不整合、六次拡大minor値−58/3を確認。零重み復元の全接錐排除と局所上界31は本文の重み証明を併用 |
 | `verify_fivefold_radical_direction.py` | K上の全六法閉制限を全重み8まで計算し、h(h+rs)の二A3枝と原点支持の平方零nilradical長さ2を決定。実三族の全126接17/16・G15/H16・族込み17/16から新17/16全成分を認証。既存T固定成分の全点G≤12による分離は本文を併用。rho曲線の全Jacobi、全四法制限と自由因子不存在も検証 |
+| `verify_fivefold_rank_three.py` | 全重み三式をQ上で再構成。固定22×6線形切断、全Jacobian小行列式と45六次適合式について、次数10の選択3003次小行列式をmod32003で再計算。分母と非零値を確認し、本文の射影次元・Serre・全接錐の論証により必要CI18の正規整性と全局所次元≤29を得る |
+| `verify_fivefold_kernel_boundary.py` | q*の全126固有方向、像107・軌道15・法4、全重み8までの有限像消去、全ideal=(XY,XZ,XT,YZ,ZT)をSymPy/Singularで確認。三枝の実標本の全接17/16/16、G/H15/16、Euler縮約階数22/32/28と対合を再計算。本文と併せ第六成分・正確三通過成分・滑らかな交叉を得る |
+| `verify_fivefold_kernel_stabilizers.py` | 全126方向からP17を再生成し、Q[r,s,c,c^-1]上のLie恒等式、実大域行列の交代形式保存、有理ODE・初期値・Jと正規化公式を確認。三標本では全チャート多項式の引戻しを照合。同型の十分条件と一パラメータH表示であり、全有限安定化群やJの分離性は未決 |
+| `verify_fivefold_kernel_casimirs.py` | 二既存証明書の完全Euler係数から全パラメータJacobiとPfaffianを再計算。三次切断125次元・微分写像rank124、全係数のG、alpha=F dG−3G dF、pi(alpha)=0を確認。三新成分の一般元の大域有理Casimirを本文のH飽和と組み合わせる |
 | `verify_fourfold_cubic_nine_intersection.py` | p0で全56方向の接14・G7/H8、全六法と42像の直和、C10実二族とC3_9実族、全r Pfaffian恒等式を検証。七次までの全像消去と局所標準基底からHilbert(1,6,17,32,45,63,71,75)、初期根基(x3,x4,x5,x1*x2)を認証し全局所次元10。全完成環・スキーム交叉の厚みは未決 |
 | `verify_sixfold_q30_completion.py` | 全222像・8法の五次2853残差、全単項式倍530次元、次数別2/24/116/388、六つの真正な五次単項式と法Hilbert関数(1,8,34,96,214,404)をQ上で再生成。根基は不変、全局所次元26/27は未決 |
 | `verify_fivefold_full_local.py` | 全126基底の次数分解10/35/45/31/5、指定定数点の全接38・軌道10、全像88のブロック行列と全28法、有限再帰の有理標本評価を検証。Ga4標本の37二次障害と三層の飽和・Hilbert計算から全局所次元≤24。全362式の単項式展開・最小素分解は未実行 |
@@ -110,7 +118,11 @@ Borel固定点定理から全成分捕捉へ進む論理、族次元と全接次
 
 ## 現行成果の検証と論理点検
 
-五様体の全通常二次・重み三・K上の全閉制限、四様体のC3_9/C10交点に関する四検証器は、全方向からの証明書生成と通常の全再計算・照合がPASSした。作成担当とは別の担当も、四検証器を通常実行した。全二次の二つの加群chartの全パラメータ論証、重み三の生成ideal等式、純三次から全局所上界31、実六次minorから分岐弧も含む接方向排除、四様体の有限七次初期idealから局所上界10への論理を独立に点検した。K上の全六変数再帰と二つの実三族は別担当も独立に再構成し、全重みidealと標本二組の全接/G/H/族微分が一致した。新17/16の成分性と、既存T固定二成分の全点G≤12による分離も独立に点検した。全閉制限の二枝だけから全模型の尽性を推論していない。新二成分は正則な標本を持ち一般重複度1だが、rhoへの閉制限に現れる二重線は二被約枝が接する効果であり、成分の一般重複度ではない。全五様体成分は少なくとも五つ（21,17,16×3）、尽性・新規性の包括的照合・形式証明・外部査読は未実施。
+五様体の全通常二次・重み三・K上の全閉制限、四様体のC3_9/C10交点に関する四検証器は、全方向からの証明書生成と通常の全再計算・照合がPASSした。作成担当とは別の担当も通常実行した。全二次の加群chart、重み三ideal等式、実六次minorによる分岐弧の排除、四様体の有限七次初期idealから局所上界10への論理を独立点検した。K上の全六変数再帰と二実三族も別途再構成し、全重みidealと標本二組の全接/G/H/族微分が一致した。既存T固定二成分の全点G≤12による分離を確認している。rhoへの閉制限の二重線は二被約枝が接する効果であり、成分の一般重複度ではない。
+
+階数三適合条件、共通点の全完成環、有理正規化、三次切断Casimirの四検証器も、証明書生成と通常照合がPASSした。Macaulay計算では有理数上で全式を再構成し、分母が素数32003で可逆なことを確認した。選択した3003×3003小行列の行列式はJacobian条件で30475、適合条件で14038（mod 32003）となる。この非零値が標数零の階数下界を証明し、必要CI18の正規整性とQ000の全局所次元≤29を支える。有限体での消失を標数零の階数上界へ読み替えない。通常実行でも選択小行列を再構成して行列式を計算する。
+
+共通点q*では全126方向の重み分解、像107・軌道15・法4の直和、重み八までの全Jacobi、平方自由単項式idealとの両包含を検証した。全完成環・étale積分解・三枝から三つの大域成分への対応を独立に論理点検した。Euler外積縮約階数22/32/28は別実装の有理RREFでも一致し、新16成分の分離を確認した。認証済み全成分は少なくとも六つ（21,17,16×4）である。有理正規化は全パラメータLie恒等式と有理行列ODEの一意性による証明を併用し、三標本では全チャート多項式の有限引戻しも照合した。Jの一致は同型の十分条件にとどめる。Casimir検証器は保存した全Euler係数を再現入力に用い、全パラメータJacobi、Pfaffian、三次切断線形系、alpha=F dG−3G dF、pi(alpha)=0を再計算する。大域有理関数と一般葉への移行も独立点検した。全尽性・包括的新規性・形式証明・外部査読は未実施であり、既存全検証器を今回一括再実行したという意味ではない。
 
 九次元成分の一般商と一般全局所環、一次二成分の全安定化、五様体の最初の三障害について、新しい四検証器の証明書生成と通常の全再計算・照合はPASSした。群作用の有限部分・商の全定義域、Hessian pencilから正規整完全交叉へ進む幾何証明を別担当も読解監査した。局所環検証器はSingularの独立な標準基底でも第四jetとcompact三法環の長さ10を確認した。第四jetから全環へ進む相対Nakayamaと実H8×商一変数の保持は本文の証明を併用する。全pivotの非零開はr=1を含まないため、この証明書だけから旧指定点r=1の唯一成分性は主張しない。計算上の除外を真の特異値とは同一視しない。独立監査は局所環の全逆元追跡、実H8×rのétale座標、相対Nakayama、有限自由10元基底、socle次元3まで完了し、別の20単項式計算でも自由基底の消去行列式−Dを確認した。主原稿の要約・方針・ノート間の主張と適用範囲も別担当が点検した。これらは形式証明器による検証ではない。
 
@@ -390,7 +402,7 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-2026-12-07のv0.24統合版をLuaLaTeX・latexmkで353ページへ組版した。最終ログに未解決参照・引用・Overfull/Underfull・LaTeX/Package警告はない。全353ページの485685字形の境界を機械検査し、用紙外の字形はなかった。四様体の交点、五様体の全通常二次障害、接錐からの排除、全六変数閉制限、新たな二全成分を含む代表五ページ（113、179、184、186、187ページ）を画像でも確認し、欠け・重なり・文字化けは見られなかった。これは全ページの目視点検ではない。CMEX10の拡大数式記号にはPDFテキスト抽出でNULになる字形があり、抽出文字列だけを文字欠落の判定には使っていない。到達可能なTeX 89ファイル、730ラベル、852参照箇所を検査し、未定義・重複、引用キー欠落、入力ファイル欠落はなかった。ローカルMarkdownリンクも参照切れなし。六様体の既存33成分と延長結果の本文・証明資産は保持する。PDFとSyncTeXはbuildへ出力しGitでは追跡しない。環境固有の修復パスはリポジトリに収録しない。VS Code UIでの操作は未確認。
+2026-12-07のv0.25統合版をLuaLaTeX・latexmkで363ページへ組版した。最終ログに未解決参照・引用・Overfull/Underfull・LaTeX/Package警告はない。全363ページの497552字形の境界を機械検査し、用紙外の字形はなかった。必要完全交叉の正規整性と局所上界、三成分交点の全完成環、第六成分の分離、有理正規形、三次切断Casimirを含む代表六ページ（188、194、195、196、197、198ページ）を画像でも確認し、欠け・重なり・文字化けは見られなかった。これは全ページの目視点検ではない。CMEX10の拡大数式記号にはPDFテキスト抽出でNULになる字形があり、抽出文字列だけを文字欠落の判定には使っていない。到達可能なTeX 93ファイル、747ラベル、883参照箇所を検査し、未定義・重複、引用キー欠落、入力ファイル欠落はなかった。ローカルMarkdownリンクも参照切れなし。四様体の既存33成分、六様体の既存33成分と延長結果の本文・証明資産は保持する。PDFとSyncTeXはbuildへ出力しGitでは追跡しない。環境固有の修復パスはリポジトリに収録しない。VS Code UIでの操作は未確認。
 
 ## 検証の意味
 

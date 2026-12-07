@@ -1,6 +1,6 @@
 # 五様体の最初の三障害は正規既約完全交叉
 
-2026-12-07 / v0.24。
+2026-12-07 / v0.25。
 証明の正本は `papers/sections/fivefold-first-obstructions.tex`、
 `prop:fivefold-first-obstruction-normal`。
 
@@ -52,7 +52,7 @@ Jacobianの階数が3未満となる点は、
 
 最初の三式を根基分解して局所枝を分ける方針は、この基点では進展を与えない。
 この第一段階は既約であり、被約化によって式が減ることもない。
-[重み3の追加49式](fivefold_cubic_obstructions.md) は48本のy線形式と純三次Pへ分かれ、必要CI dim18・次数24と全局所次元≤31を与える。次はMの階数3開と階数低下空間Kを分けて適合条件と全高次枝を調べる。
+[重み3の追加49式](fivefold_cubic_obstructions.md) は48本のy線形式と純三次Pへ分かれ、必要CI dim18・次数24を与える。[階数三適合条件](fivefold_rank_three.md) によりこのCIは正規幾何学的整、全局所次元は29以下と決まった。次はMの階数3開の既約分解と重み四・五、零重み依存を調べる。
 重み4・5の高々64・11式、重み零パラメータ、接跳躍直線の別模型も保持する。
 
 ## 再現と文献
@@ -74,4 +74,4 @@ SymPy、python-flint、Singular 4.4.1を用いる。
 [Tag 031S](https://stacks.math.columbia.edu/tag/031S)（Serreの正規性判定）。
 2026-12-07に一次本文を確認した。
 本研究の計算はこの具体的な三障害空間の一様階数と幾何を扱う。
-五様体では [K上の全閉制限](fivefold_radical_direction.md) から新しい17・16次元成分を認証し、全成分は少なくとも五つ（21,17,16×3）となった。尽性は未解決である。
+五様体では [K上の全閉制限](fivefold_radical_direction.md) から17・16次元成分を認証し、[共通点の全完成環](fivefold_kernel_boundary.md) と外積縮約階数28/32によって別の16次元成分も分離した。全成分は少なくとも六つ（21,17,16×4）で、尽性は未解決である。
