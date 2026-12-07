@@ -1,0 +1,286 @@
+{
+  "version": "v0.30",
+  "date": "2026-12-07",
+  "field": "Q",
+  "full_model_input": "fivefold_rho_zero.json, reconstructed and exactly checked",
+  "exact_full_ideal_relation": "x0*x3=0",
+  "localized_normal": "d=x3=Euler coefficient 104",
+  "all_16_fixed_image_directions_eliminated": true,
+  "allowed_divisors": "d and polynomials with nonzero value at q0",
+  "elimination_steps": [
+    {
+      "Euler_index": 55,
+      "equations_before": 71,
+      "solution": "-(2*z88 + 1)/4"
+    },
+    {
+      "Euler_index": 86,
+      "equations_before": 69,
+      "solution": "-2*z104 - z99"
+    },
+    {
+      "Euler_index": 56,
+      "equations_before": 66,
+      "solution": "-(z13 + z23)/2"
+    },
+    {
+      "Euler_index": 29,
+      "equations_before": 63,
+      "solution": "-2*z82/z104"
+    },
+    {
+      "Euler_index": 19,
+      "equations_before": 62,
+      "solution": "z45"
+    },
+    {
+      "Euler_index": 52,
+      "equations_before": 61,
+      "solution": "-z77"
+    },
+    {
+      "Euler_index": 10,
+      "equations_before": 59,
+      "solution": "-(z15 - z41)/2"
+    },
+    {
+      "Euler_index": 7,
+      "equations_before": 57,
+      "solution": "0"
+    },
+    {
+      "Euler_index": 62,
+      "equations_before": 53,
+      "solution": "(z82 - 2*z93)/2"
+    },
+    {
+      "Euler_index": 78,
+      "equations_before": 47,
+      "solution": "-z82*z99/16"
+    },
+    {
+      "Euler_index": 13,
+      "equations_before": 46,
+      "solution": "-(-z104*z26 + 4*z23)/4"
+    },
+    {
+      "Euler_index": 82,
+      "equations_before": 43,
+      "solution": "-2*(16*z104*z45 - 2*z45 + 14*z77*z99 + z77)/9"
+    },
+    {
+      "Euler_index": 26,
+      "equations_before": 42,
+      "solution": "-(z15 + z23)*(2*z99 + 1)/z104**2"
+    },
+    {
+      "Euler_index": 45,
+      "equations_before": 40,
+      "solution": "-z77*(9*z104 + 10*z99 + 2)/(2*(7*z104 - 2))"
+    },
+    {
+      "Euler_index": 15,
+      "equations_before": 34,
+      "solution": "-(98*z104**3*z23 - 98*z104**3*z41 + 49*z104**2*z23*z88 + 49*z104**2*z23*z99 + 42*z104**2*z23 + 56*z104**2*z41 - 81*z104**2*z77**2 + 126*z104**2*z77*z93 - 28*z104*z23*z88 - 28*z104*z23*z99 - 48*z104*z23 - 8*z104*z41 - 180*z104*z77**2*z99 - 36*z104*z77**2 + 140*z104*z77*z93*z99 - 8*z104*z77*z93 + 4*z23*z88 + 4*z23*z99 + 8*z23 - 100*z77**2*z99**2 - 40*z77**2*z99 - 4*z77**2 - 40*z77*z93*z99 - 8*z77*z93)/((7*z104 - 2)**2*(z88 - 3*z99))"
+    },
+    {
+      "Euler_index": 23,
+      "equations_before": 33,
+      "solution": "-(140*z104**2*z41 + 42*z104*z41*z88 + 84*z104*z41*z99 - 47*z104*z41 + 14*z104*z77**2 + 76*z104*z77*z93 - 12*z41*z88 - 24*z41*z99 + 2*z41 - 4*z77**2 - 40*z77*z93*z99 - 40*z77*z93)/((7*z104 - 2)*(-20*z104 + 2*z88 - 4*z99 + 1))"
+    }
+  ],
+  "final_variable_Euler_indices": [
+    104,
+    88,
+    99,
+    77,
+    93,
+    41
+  ],
+  "final_equation_count": 32,
+  "exact_three_branch_checks": [
+    {
+      "B_sign": -1,
+      "D_sign": -1,
+      "residual_generator": "z93",
+      "invertible_univariate_witness": "56*z104**2 - 16*z104"
+    },
+    {
+      "B_sign": -1,
+      "D_sign": 1,
+      "residual_generator": "z93",
+      "invertible_univariate_witness": "112*z104**2 - 32*z104"
+    },
+    {
+      "B_sign": 1,
+      "D_sign": -1,
+      "residual_generator": "-8*z104**2*z41 + z93**2*(4*z104 + 1)",
+      "invertible_univariate_witness": "1568*z104**3 - 896*z104**2 + 128*z104"
+    }
+  ],
+  "branch_dimensions": [
+    2,
+    2,
+    2
+  ],
+  "open_three_branches_reduced_and_smooth": true,
+  "regular_Euler_families": [
+    {
+      "10": "t*(2*d - 1)/(4*d - 1)",
+      "13": "t/(4*d - 1)",
+      "15": "t/(4*d - 1)",
+      "23": "-t*(4*d + 1)/(4*d - 1)",
+      "26": "-16*t/(4*d - 1)",
+      "41": "t",
+      "55": "(2*d - 1)/2",
+      "56": "2*d*t/(4*d - 1)",
+      "86": "1/2",
+      "88": "1/2 - 2*d",
+      "99": "-2*d - 1/2",
+      "103": "8",
+      "104": "d",
+      "119": "-1/2"
+    },
+    {
+      "10": "t*(2*d - 1)/(4*d - 1)",
+      "13": "-t*(8*d - 1)/(4*d - 1)",
+      "15": "t/(4*d - 1)",
+      "23": "t",
+      "26": "-16*t/(4*d - 1)",
+      "41": "t",
+      "55": "(2*d - 1)/2",
+      "56": "2*d*t/(4*d - 1)",
+      "86": "-(8*d - 1)/2",
+      "88": "1/2 - 2*d",
+      "99": "2*d - 1/2",
+      "103": "8",
+      "104": "d",
+      "119": "-1/2"
+    },
+    {
+      "10": "t**2*(2*d + 1)/8",
+      "13": "-t**2/8",
+      "15": "-t**2/8",
+      "23": "t**2*(4*d + 1)/8",
+      "26": "2*t**2",
+      "41": "t**2*(4*d + 1)/8",
+      "55": "-(2*d + 1)/2",
+      "56": "-d*t**2/4",
+      "62": "-d*t",
+      "86": "1/2",
+      "88": "2*d + 1/2",
+      "93": "d*t",
+      "99": "-2*d - 1/2",
+      "103": "8",
+      "104": "d",
+      "119": "-1/2"
+    }
+  ],
+  "pinch_equation": "(4*d+1)*f^2=8*d^2*g",
+  "pinch_normalization": {
+    "f": "d*t",
+    "g": "(4*d+1)*t^2/8"
+  },
+  "three_closures_are_formal_irreducible_components_uses_manuscript_dimension_proof": true,
+  "generic_samples": [
+    {
+      "d": "1/10",
+      "t": "1/5",
+      "full_tangent": 15,
+      "G_H_orbits": [
+        13,
+        14
+      ],
+      "family_plus_orbit_rank": 15,
+      "stabilizer_Lie_relations": [
+        [
+          [
+            2,
+            "3/2"
+          ],
+          [
+            6,
+            "1"
+          ]
+        ],
+        [
+          [
+            12,
+            "-1"
+          ],
+          [
+            13,
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "d": "1/10",
+      "t": "1/5",
+      "full_tangent": 15,
+      "G_H_orbits": [
+        13,
+        14
+      ],
+      "family_plus_orbit_rank": 15,
+      "stabilizer_Lie_relations": [
+        [
+          [
+            2,
+            "3/2"
+          ],
+          [
+            6,
+            "1"
+          ]
+        ],
+        [
+          [
+            12,
+            "-1"
+          ],
+          [
+            13,
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "d": "1/10",
+      "t": "1/5",
+      "full_tangent": 15,
+      "G_H_orbits": [
+        13,
+        14
+      ],
+      "family_plus_orbit_rank": 15,
+      "stabilizer_Lie_relations": [
+        [
+          [
+            2,
+            "100"
+          ],
+          [
+            6,
+            "1"
+          ]
+        ],
+        [
+          [
+            12,
+            "-1"
+          ],
+          [
+            13,
+            "1"
+          ]
+        ]
+      ]
+    }
+  ],
+  "generic_stabilizer_identity_component_type": "maximal torus of Sp4; radical relative character trivial",
+  "global_equality_among_three_saturations_not_decided_by_this_verifier": true,
+  "d_zero_locus_and_entire_zero_resonance_not_exhausted": true
+}

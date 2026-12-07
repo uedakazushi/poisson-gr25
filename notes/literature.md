@@ -410,3 +410,5 @@ K. R. Goodearl and S. Launois, *The Dixmier--Moeglin equivalence and a Gelfand--
 本稿では五様体の二トーラス三成分に稠密な実直線の全t≠0を、明示的な逆変換付きでlog-canonicalな五次元トーラスへ移す。整数核を全tで求め、t∈Qの全中心C(h)・有理葉と、t∉Qの中心C・Zariski稠密葉を区別する。有理中心と葉に関する一般格子補題は本文で自証する。Goodearl--Launoisの結果により、可積分パラメータを含む全t≠0の族が既存rho積型と双有理Poisson非同型になる。三具体族・算術層と同等の結果の包括的先行性確認は未了。
 
 節点成分の正規化の有限性には[Stacks Project, Lemma 33.27.1, Tag 0BXR](https://stacks.math.columbia.edu/tag/0BXR)を使う。同日の一次本文確認を行った。節点の完成環の標準的性質は[Tag 0C46](https://stacks.math.columbia.edu/tag/0C46)でも確認できる。本稿の具体的な結果は、有限安定化群の枝交換から得るH/T²→H/(T²⋊μ2)という連結二重被覆と、軌道に沿う符号同変線束である。未解析境界の正規化・conductor全体を決めたとはしない。
+
+Sp4最大トーラス型の新二成分について、複数の形式枝またはpinch point型の形式枝から非正規性を結論する際には、excellentな正規局所環の完備化が正規であることを使う。[Stacks Project, Lemma 15.53.6, Tag 0C23](https://stacks.math.columbia.edu/tag/0C23)と[Section 15.53, Tag 07QS](https://stacks.math.columbia.edu/tag/07QS)の一次本文を2026-12-07に確認した。有限型複素代数の局所化がexcellentであるという仮定を満たす。新二成分の全Weyl比較、pinch型の正規化とconductorは本稿の明示計算・証明に基づき、同等の具体結果の文献上の新規性は未確認である。
