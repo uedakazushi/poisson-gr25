@@ -282,5 +282,119 @@
   ],
   "generic_stabilizer_identity_component_type": "maximal torus of Sp4; radical relative character trivial",
   "global_equality_among_three_saturations_not_decided_by_this_verifier": true,
+  "d_zero_factor_membership": {
+    "scope": "full 72-generator ideal specialized to d=x3=0, localized at q0",
+    "relation": "b*(b+2*c-2*c^2+2*a*(e+2*f))=0",
+    "sequential_linear_eliminations": [
+      {
+        "image_variable": "y15",
+        "solution": "0",
+        "generator_combination": [
+          [
+            64,
+            "1/16"
+          ]
+        ],
+        "unit": "1"
+      },
+      {
+        "image_variable": "y14",
+        "solution": "0",
+        "generator_combination": [
+          [
+            67,
+            "1/32"
+          ],
+          [
+            53,
+            "-1/32"
+          ],
+          [
+            71,
+            "-1/32"
+          ]
+        ],
+        "unit": "1"
+      },
+      {
+        "image_variable": "y12",
+        "solution": "0",
+        "generator_combination": [
+          [
+            67,
+            "1/32"
+          ]
+        ],
+        "unit": "1"
+      },
+      {
+        "image_variable": "y5",
+        "solution": "-y2",
+        "generator_combination": [
+          [
+            70,
+            "1/32"
+          ]
+        ],
+        "unit": "1"
+      },
+      {
+        "image_variable": "y11",
+        "solution": "0",
+        "generator_combination": [
+          [
+            68,
+            "1/32"
+          ]
+        ],
+        "unit": "1"
+      },
+      {
+        "image_variable": "y13",
+        "solution": "0",
+        "generator_combination": [
+          [
+            13,
+            "1/64"
+          ],
+          [
+            61,
+            "-1/64"
+          ],
+          [
+            65,
+            "1/64"
+          ]
+        ],
+        "unit": "1"
+      },
+      {
+        "image_variable": "y4",
+        "solution": "-y8",
+        "generator_combination": [
+          [
+            13,
+            "-1/2"
+          ],
+          [
+            24,
+            "1/4"
+          ],
+          [
+            37,
+            "1/4"
+          ],
+          [
+            45,
+            "-1/4"
+          ]
+        ],
+        "unit": "x2 - 1/2"
+      }
+    ],
+    "final_identity_after_eliminations": "P=-b*F34-(1-2*c)*(F23+F60)",
+    "rho_family_lies_in_second_factor": true,
+    "does_not_determine_components_or_nonreduced_structure": true
+  },
   "d_zero_locus_and_entire_zero_resonance_not_exhausted": true
 }

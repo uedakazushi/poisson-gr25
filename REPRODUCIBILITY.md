@@ -138,7 +138,7 @@ python3 scripts/verify_sixfold_q30_completion.py
 | `verify_fivefold_torus_geometry.py` | 三実直線の全Euler/Jacobi、全非零tの双方向有理逆変換と全十括弧、rank4の全Pfaffian、整数核と中心・葉の算術層を支える係数行列階数を確認。全中心・葉の完全性とvery generalへの移行は本文の格子証明、rho積型との双有理非同型はGoodearl--Launoisの一次資料を併用 |
 | `verify_fivefold_torus_moduli.py` | 全126Jacobi列・全15G方向のQ[t] Smith形から四軸全tの軌道13/14と全接跳躍を確定。外積Weyl作用・全32 transporter idealの両包含を検証。全同型・有理商・節点正規化の連結二重被覆と符号線束は本文を併用 |
 | `verify_fivefold_rho_one.py` | 全16法二次障害41式・225GB、唯一最大標準五座標空間と最高次元素点の一次生成証人を再構成。既知K17所属と併せ局所次元17・HS重複度1・唯一17通過成分を証明。零基底15変数18式と正像80の六ブロックを再構成し、全有限再帰を支える。全零依存を持つ相対残余idealは未展開・未分解。正13法zero fiberの全展開は下記の新検証器で扱う |
-| `verify_fivefold_zero_decomposition.py` | 全23変数72式を再構成し、dと原点単元だけを用いて16像を消去。全32残余の正確三枝分解・原点正則Euler族・全Jacobi・全接15・共通線全接19を確認。飽和・pinch正規化とconductorは本文を併用 |
+| `verify_fivefold_zero_decomposition.py` | 全23変数72式を再構成し、dと原点単元だけを用いて16像を消去。全32残余の正確三枝分解・原点正則Euler族・全Jacobi・全接15・共通線全接19を確認。d=0側の二因子関係も七つの単元消去と明示所属恒等式で検証。飽和・pinch正規化とconductorは本文を併用 |
 | `verify_fivefold_zero_global.py` | Sp4最大トーラスへ共役した三直線・全126接・全15Lie方向・一般rank4を検証。W(C2)全8元×9比較の72 transporter idealを厳密に解き、二大域クラス・有理商・全一般安定化群を認証。全成分性と旧15成分との分離は本文を併用 |
 | `verify_fivefold_one_branches.py` | 非零冪零曲線の全Jacobi・全接16/GH14/14・全二法と三次障害、真のSL2零部分表現を再構成。正13法の全像補正262単項式と全715残余を125独立式に圧縮、次数≤9・重み≤10を検証。`--export-singular`で全有限idealを出力。全(t³)と全被約枝帰着は同変性・重み・本文証明を併用 |
 | `verify_fourfold_cubic_nine_intersection.py` | p0で全56方向の接14・G7/H8、全六法と42像の直和、C10実二族とC3_9実族、全r Pfaffian恒等式を検証。七次までの全像消去と局所標準基底からHilbert(1,6,17,32,45,63,71,75)、初期根基(x3,x4,x5,x1*x2)を認証し全局所次元10。全完成環・スキーム交叉の厚みは未決 |

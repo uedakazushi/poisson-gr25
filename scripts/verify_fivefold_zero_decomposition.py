@@ -19,6 +19,42 @@ CERTIFICATE=ROOT/'certificates/fivefold_zero_decomposition.json'
 ELIMINATION_ORDER=[55,86,56,29,19,52,10,7,62,78,13,82,26,45,15,23]
 
 
+def check_d_zero_factor(raw,x,y):
+    """Membership in the full ideal SPECIALIZED to d=0, with one local unit."""
+    rows=[S.expand(p.subs(x[3],0)) for p in raw]
+    # F_i below always means the i-th row after the preceding substitutions.
+    specifications=[
+        (15,0,{64:S.Rational(1,16)},1),
+        (14,0,{67:S.Rational(1,32),53:-S.Rational(1,32),71:-S.Rational(1,32)},1),
+        (12,0,{67:S.Rational(1,32)},1),
+        (5,-y[2],{70:S.Rational(1,32)},1),
+        (11,0,{68:S.Rational(1,32)},1),
+        (13,0,{13:S.Rational(1,64),61:-S.Rational(1,64),65:S.Rational(1,64)},1),
+        (4,-y[8],{13:-S.Rational(1,2),24:S.Rational(1,4),37:S.Rational(1,4),45:-S.Rational(1,4)},x[2]-S.Rational(1,2))]
+    steps=[]
+    for index,solution,coefficients,unit in specifications:
+        unit=S.sympify(unit)
+        assert unit.subs(dict.fromkeys(x+y,0))!=0
+        combination=sum(c*rows[i] for i,c in coefficients.items())
+        assert S.expand(combination-unit*(y[index]-solution))==0
+        steps.append({'image_variable':str(y[index]),'solution':str(solution),
+                      'generator_combination':[[i,str(c)] for i,c in coefficients.items()],
+                      'unit':str(unit)})
+        rows=[S.expand(p.subs(y[index],solution)) for p in rows]
+    a,b,c,_,e,f,_=x
+    target=b*(b+2*c-2*c*c+2*a*(e+2*f))
+    assert S.expand(-b*rows[34]-(1-2*c)*(rows[23]+rows[60])-target)==0
+    u,s=S.symbols('u s')
+    assert S.expand((b+2*c-2*c*c+2*a*(e+2*f)).subs(
+        {a:s,b:2*u*u-S.Rational(1,2),c:S.Rational(1,2)-u,e:0,f:0}))==0
+    return {'scope':'full 72-generator ideal specialized to d=x3=0, localized at q0',
+            'relation':'b*(b+2*c-2*c^2+2*a*(e+2*f))=0',
+            'sequential_linear_eliminations':steps,
+            'final_identity_after_eliminations':'P=-b*F34-(1-2*c)*(F23+F60)',
+            'rho_family_lies_in_second_factor':True,
+            'does_not_determine_components_or_nonreduced_structure':True}
+
+
 def compute(verbose=False):
     old=Z.compute()
     assert old==json.loads((ROOT/'certificates/fivefold_rho_zero.json').read_text())
@@ -28,6 +64,7 @@ def compute(verbose=False):
     # These identities belong to the FULL quadratic ideal.
     assert raw[64]==16*y[15]
     assert S.expand(raw[0]+x[0]*raw[64]/8)==8*x[0]*x[3]
+    d_zero_factor=check_d_zero_factor(raw,x,y)
     ids=[i for i in old['fixed_Euler_indices'] if i not in [95,103,119]]
     z={i:S.Symbol('z'+str(i)) for i in ids};d=z[104]
     base={i:S.Rational(a) for i,a in old['base_Euler_coordinates']}
@@ -166,6 +203,7 @@ def compute(verbose=False):
       'three_closures_are_formal_irreducible_components_uses_manuscript_dimension_proof':True,
       'generic_samples':samples,'generic_stabilizer_identity_component_type':'maximal torus of Sp4; radical relative character trivial',
       'global_equality_among_three_saturations_not_decided_by_this_verifier':True,
+      'd_zero_factor_membership':d_zero_factor,
       'd_zero_locus_and_entire_zero_resonance_not_exhausted':True}
 
 if __name__=='__main__':
