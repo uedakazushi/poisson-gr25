@@ -1,0 +1,145 @@
+{
+  "version": "v0.24",
+  "date": "2026-12-07",
+  "field": "Q",
+  "base_parameters": [
+    0,
+    0,
+    0
+  ],
+  "all_intrinsic_directions": 126,
+  "linearized_rank": 88,
+  "orbit_dimension": 10,
+  "normal_dimensions_by_weight": [
+    3,
+    22,
+    3
+  ],
+  "normal_basis_sha256": "f9dbb00553aa873f3bfef87cbd2a1187d6365ec33e6030748951ee764cdd48b2",
+  "zero_weight_polarized_pairs_vanish": 81,
+  "quadratic_equation_count": 57,
+  "quadratic_counts_by_positive_weight": [
+    3,
+    48,
+    6
+  ],
+  "quadrics_sha256": "087b8a4d12ce466c2438cd7a2648cc6499af7758fc0f0ff2d406dd8f7f832dea",
+  "first_quadrics_reconstructed_independently": true,
+  "weight_two_ideal_square_is_the_weight_four_part": true,
+  "bilinear_matrix_shape": [
+    48,
+    3
+  ],
+  "dual_matrix_at_e0_rank": 19,
+  "rank_drop_linear_space_basis": [
+    [
+      "-4",
+      "0",
+      "-2",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "4",
+      "-2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-2",
+      "1",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "2",
+      "-1/2",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "first_quadrics_on_rank_drop_space": [
+    "0",
+    "0",
+    "0"
+  ],
+  "dual_projective_module_charts": [
+    {
+      "nonzero_kernel_coordinate": "v1",
+      "module_generates_full_free_module_rank": 22,
+      "identity_module_remainder_size": 0,
+      "singular_input_sha256": "48c739dd3e32204f36cf2fe259841549ef595dcafecedf5aabab5c580ad4e046"
+    },
+    {
+      "nonzero_kernel_coordinate": "v2",
+      "module_generates_full_free_module_rank": 22,
+      "identity_module_remainder_size": 0,
+      "singular_input_sha256": "ec157524b64e2bb0eca091e039624b12686ef647174d051df2d1694481991ecd"
+    }
+  ],
+  "bilinear_rank_strata": {
+    "outside_K": 3,
+    "K_minus_origin": 2,
+    "origin": 0,
+    "rank_one_locus_empty": true
+  },
+  "quadratic_obstruction_nilradical_square_zero": true,
+  "nilradical_reduced_support": "K=A^3 inside X=V(q0,q1,q2)",
+  "nilradical_fiber_dimensions": {
+    "outside_K": 0,
+    "K_minus_origin": 1,
+    "origin": 3
+  },
+  "common_quadratic_Hessian_radical_dimension": 3,
+  "common_quadratic_Hessian_radical_is_zero_weight_space": true,
+  "full_local_dimension_upper_bound_from_quadrics_only": 32,
+  "full_tangent_cone_or_local_ideal_not_determined": true,
+  "module_support_and_dimension_use_manuscript_proof": true
+}

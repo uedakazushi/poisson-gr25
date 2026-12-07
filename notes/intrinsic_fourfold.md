@@ -1,10 +1,10 @@
 # 次数5 del Pezzo四様体の内在的Poisson分類
 
-2026-12-07 / v0.22
+2026-12-07 / v0.24
 
 ## 現在の到達点
 
-内在的な全56変数のJacobi idealは128個の独立二次式で生成される。全成分はBorel固定点q_Bを含む。[全被約成分](fourfold_full_classification.md) は**正確33個**（16,11,10,9×3,8×14,7×13）であり、一般rank2は正確四つ、rank4は正確29個である。本ノートは全方程式、Gaussianとトーラス固定由来の四成分を扱う。全被覆は [Gaussian三次fiber](fourfold_gaussian_cubic_fibers.md)、[非Gaussian三次境界](fourfold_cubic_boundary.md)、全二次補正、[R1全族](fourfold_R1_membership.md)、[アフィン全帰属](fourfold_affine_membership.md) へ進む。全特殊軌道・境界の厚み・C3_9一般局所構造は残る。
+内在的な全56変数のJacobi idealは128個の独立二次式で生成される。全成分はBorel固定点q_Bを含む。[全被約成分](fourfold_full_classification.md) は**正確33個**（16,11,10,9×3,8×14,7×13）であり、一般rank2は正確四つ、rank4は正確29個である。本ノートは全方程式、Gaussianとトーラス固定由来の四成分を扱う。全被覆は [Gaussian三次fiber](fourfold_gaussian_cubic_fibers.md)、[非Gaussian三次境界](fourfold_cubic_boundary.md)、全二次補正、[R1全族](fourfold_R1_membership.md)、[アフィン全帰属](fourfold_affine_membership.md) へ進む。C3_9の [一般局所環](fourfold_cubic_nine_local.md) は決定済みであり、[C10との指定交点](fourfold_cubic_nine_intersection.md) は局所次元10・開上の被約交叉H軌道8となる。全特殊軌道・境界と交叉の厚み・他の通過成分は残る。
 
 証明の正本は `papers/sections/intrinsic-fourfold.tex`。主ラベルは `thm:intrinsic-fourfold-capture`、`thm:intrinsic-fourfold-gaussian-component`、`thm:intrinsic-fourfold-torus`、`thm:intrinsic-fourfold-eight-components`、`cor:intrinsic-fourfold-generic-moduli`、`prop:intrinsic-fourfold-full-equations`、`prop:intrinsic-fourfold-local-data`。
 

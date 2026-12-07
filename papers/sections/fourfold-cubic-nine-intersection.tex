@@ -1,0 +1,111 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.24
+\section{三次九次元成分と十次元成分の交点}
+\label{sec:fourfold-cubic-nine-intersection}
+
+第\ref{sec:fourfold-cubic-nine-orbits}節の正規形において
+\[
+ p_0=\Psi(1,1,0,-4)
+ =\Theta_0+\Theta_{10}+\Theta_{22}-\tfrac14\Theta_{25}-4\Theta_{42}
+\]
+を取る。命題\ref{prop:fourfold-gaussian-cubic-P3-C10}により、この点は
+$\mathcal C^{(3)}_9$ と $\mathcal C_{10,4}$ の双方に属する。
+一般点の完成環を $r=0$ に代入することはできないので、全五十六方向から調べ直す。
+
+\begin{theorem}\label{thm:fourfold-cubic-nine-intersection}
+$p_0$ における全 Poisson スキームの接次元は十四、局所次元は十である。
+$G$ 軌道と $H=G\times\mathbb G_m$ 軌道の次元は、それぞれ七と八である。
+また定理\ref{thm:fourfold-cubic-nine-orbits}の開集合 $U_9$ 上では
+\[
+       (U_9\cap\mathcal C_{10,4})_{\mathrm{red}}=H\cdot p_0.
+\]
+従ってこの二成分の被約な交差は、$p_0$ の近傍で滑らかな八次元多様体である。
+ここで交差のスキーム構造、および $p_0$ を通る全成分の一覧までは主張しない。
+\end{theorem}
+
+\begin{proof}
+まず交差を調べる。$\mathcal C_{10,4}=\overline{G L_6}$ の一般点の
+Pfaffian は、式\eqref{eq:fourfold-ten-Pfaffian}により
+$B=H^0(Y_4,\OO(1))$ の切断の三乗の定数倍である。
+三乗写像の射影像は閉じているので、これは閉包上でも必要条件となる。
+一方、正規形の Pfaffian は
+\[
+ \operatorname{Pf}(p_r)
+ =\frac32a^2\left\{r\bigl(ac-(b-\tfrac12)^2\bigr)-2a\right\}.
+\]
+$r\ne0$ では chart 上の多項式次数が四であり、次数高々二の多項式の三乗の
+非零定数倍にはなり得ない。三乗切断の錐は $G$ と全体スカラーに不変なので、
+この排除を全正規形の同型類へ適用できる。
+$r=0$ は既に $\mathcal C_{10,4}$ に含まれる。
+$U_9$ の全点を覆う正規形定理を適用すると、交差は正確に $H\cdot p_0$ である。
+複素代数群の軌道は滑らかであり、後述の階数計算でその次元は八となる。
+
+全 Jacobi 微分の階数は四十二であり、$\dim T_{p_0}\Pois(Y_4)=56-42=14$ となる。
+実際の八つの $H$ 軌道方向、四十二の像方向、六つの法方向が全五十六空間の直和をなす。
+軌道方向を局所群作用で戻す写像の微分は同型なので、完成局所環は
+\[
+ \C[[h_1,\ldots,h_8]]\widehat\otimes_\C
+ \bigl(\C[[x_0,\ldots,x_5]]/I\bigr)
+\]
+と書ける。$I$ は全百二十八 Jacobi 式から四十二像方向を形式的に消去した
+八十六残余の生成するイデアルであり、法方向を追加で凍結していない。
+
+最初の三法方向は実際の族に適合させて
+\begin{align*}
+ N_0={}&\Theta_{25},\\
+ N_1={}&-\Theta_2+2\Theta_9-\tfrac12\Theta_{24}
+              +\tfrac14\Theta_5-4\Theta_{17}-8\Theta_{41},\\
+ N_2={}&\tfrac12\Theta_{17}+\Theta_{41}+\tfrac12\Theta_{45}
+\end{align*}
+と取る。$N_0,N_1$ は
+\[
+ F(t,v)=L_0+L_{10}+L_{22}+(-\tfrac14+v)L_{25}-4L_{42}
+\]
+の $v,t$ 微分である。$L_i$ は命題\ref{prop:fourfold-gaussian-cubic-P3-C10}の
+多項式列を表す。全 Jacobi 式への代入は恒等的に零であり、この族は
+$\mathcal C_{10,4}$ に入る。$N_2$ は $p_r$ の $r$ 微分である。
+八つの軌道方向に $N_0,N_1$ を加えた階数は十、$N_2$ を加えた階数は九、
+三方向全てを加えた階数は十一である。前者が全局所次元の下界十を与える。
+
+上界のためには七次までの正確な消去で足りる。
+$\mathfrak m=(x_0,\ldots,x_5)$ とし、$I+\mathfrak m^8$ の局所標準基底から
+次数七以下の初期同次式だけを取り出した生成イデアルを $K_7$ とする。
+有理数上の計算で
+\[
+ K_7\subset\operatorname{in}_{\mathfrak m}(I),\qquad
+ \sqrt{K_7}=(x_3,x_4,x_5,x_1x_2)
+\]
+を得る。後者は、右辺への全生成元の所属と
+\[
+       x_3^6,\quad x_4^2,\quad x_5^2,\quad x_1^4x_2^3\ \in K_7
+\]
+の正確な剰余零によって検証される。
+右辺は二平面の被約な和を定め、次元は二である。
+従って $\dim\C[[x_0,\ldots,x_5]]/I\le2$、全局所次元は高々十となる。
+実際の十次元族による下界と合わせて等号を得る。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-cubic-nine-intersection-jets}
+上の全六法の局所環について、次数零から七までの Hilbert 関数は
+\[
+                    (1,6,17,32,45,63,71,75)
+\]
+である。従って $\mathfrak m^8$ で割った長さは $310$ である。
+この値は局所環全体の長さや一般重複度ではない。
+\end{proposition}
+
+\begin{proof}
+全像方向を次数七まで消去した残余を、各 $n=0,\ldots,7$ に対して
+$\mathfrak m^{n+1}$ とともに割る。正確な商次元は
+\[
+                    1,7,24,56,101,164,235,310
+\]
+であり、隣接差が表示の値を与える。
+\end{proof}
+
+$\sqrt{K_7}$ の二平面を、完成環の二つの枝と同一視してはならない。
+八次以上の関係はこの台をさらに切り得る。
+既知二成分のスキーム交差の厚み、他の通過成分、全完成環は未決定である。
+入力、全直和、実族の恒等式、有限商、初期イデアルの所属証明を
+\path{scripts/verify_fourfold_cubic_nine_intersection.py} で再生成し、
+\path{certificates/fourfold_cubic_nine_intersection.json} に基底と証明データを保持する。

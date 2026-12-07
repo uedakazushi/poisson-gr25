@@ -1,12 +1,21 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-07 / v0.23。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-07 / v0.24。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 線形切断に関する一次資料
 
 [線形切断の文献比較](linear_section_literature.md) に、MayanskiyのV5分類・Gaussian同型・21/23次元、Loray–Pereira–TouzetのRat/Aff分類、Ito–Kanemitsu–Takamatsu–TanakaのnetとV5埋込み、Dubouloz–Kishimoto–Monteroの四・五様体のambient共役について、一次本文の定理・節・書誌を記す。V5の全幾何点延長・二次冪零元の正確7次元・長さ4交叉・同変section不存在は、既知分類と本稿の計算からの帰結であり先行性未確認。四・五様体の零fiberとCartan族等の全非零fiberの具体的分類も、本稿で得た結果として文献の主張と区別する。四・五様体の全Poisson分類はこれらの文献からは得られない。
 
 四様体の全56方向のJacobi零点集合の被約台を正確33成分へ分解する結果の正本は `fourfold-full-classification.tex` である。DKM24のvector group compactificationと群作用、KuznetsovのHankel開軌道上の同変Poisson直線を既知の入力とし、全幾何点の被約成分分解を本研究の成果として区別する。2026-12-07に [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf) Theorem 1.1・Corollary 3.14、および [Kuznetsov arXiv:2611.07079v1](https://arxiv.org/html/2611.07079v1) §3・Lemma 3.3・Corollary 3.5を一次本文で確認した。後者はスカラー倍を除く同変Poisson構造の一意性であり、全56方向の成分分解ではない。一次資料を対象とする今回の検索ではY4全Poisson成分の競合する尽性定理を確認できなかったが、不存在や包括的な新規性を保証しない。五様体の全成分尽性も、これらの文献からは得られない。
+
+
+五様体の新しい17・16次元成分の正本は `fivefold-radical-direction.tex`、`thm:fivefold-kernel-components`。全126方向の接上界と実三族の次元下界から認証し、既存トーラス固定二成分との分離には全点G軌道≤12を使う。2026-12-07に次の一次資料の適用範囲を再確認した。
+
+- [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf)、Corollary 3.10、p.603：五様体の全自己同型群を与える既知入力であり、Poisson成分分類ではない。
+- [Mayanskiy arXiv:1303.5916](https://arxiv.org/pdf/1303.5916)、Theorem 3、および [LPT著者本文](https://w3.impa.br/~jvp/fano.pdf)、Theorem 7.1・§9：対象はFano三様体。quintic del Pezzo threefold V5の分類をY5へ流用しない。
+- [Kuznetsov arXiv:2611.07079v1](https://arxiv.org/html/2611.07079v1)、Corollary 3.5：偶数次元catalecticant多様体の指定した同変Poisson構造の一意性であり、Y5の有限一般安定化成分ではない。
+
+今回の限定的な一次資料検索では、このY5の二成分を直接記述する先行定理を確認できなかった。これを不存在や新規性の保証とはせず、包括的な照合を残す。書誌は既存の `DKM24`, `May15`, `LPT13`, `Kuz26Catalecticant` を用いる。全K閉制限、純三次必要条件、全接錐からの方向排除も本稿の具体的計算として区別する。
 
 ## 全安定化群と障害模型に用いる一次資料
 

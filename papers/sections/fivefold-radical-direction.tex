@@ -1,0 +1,328 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.24
+\section{混合障害の特別三空間と二つの新しい全成分}
+\label{sec:fivefold-radical-direction}
+
+命題\ref{prop:fivefold-bilinear-rank}の特別線形空間 $K\simeq\A^3$ 上で、
+重み二の全三法変数を保持した全閉制限を求める。
+その被約化は二つの滑らかな三次元族であり、全接空間との比較によって
+新しい十七次元・十六次元の全Poisson成分を与える。
+第一障害の共通根基方向は、この二族が接する線に対応する。
+この閉制限が全局所枝を尽くすことは主張しない。
+
+\subsection{特別三空間上の全六変数閉制限}
+
+$q=Q_{0,0,0}$、$D=[q,-]$ と置く。
+重み一・二の法基底をそれぞれ $N_{1,i}$、$N_{2,j}$ とする。
+全Euler基底、像、実軌道を選ぶ順序は前二節と同じであり、
+重み二の三基底の全Euler係数も証明書に記録する。
+$K$ の基底は
+\[
+ k_0=-4e_0-2e_2+e_3,\quad k_1=4e_0-2e_1+e_{11},\quad
+ k_2=-2e_0+e_1-e_2+2e_{12}-\tfrac12e_{13}+e_{15}
+\]
+である。重み零の三変数を零とし、重み一の全変数を
+$x=ak_0+bk_1+ck_2$ に制限する。重み二の変数 $v_0,v_1,v_2$ は全て残す。
+像八十八方向を解いた全双ベクトルを $\Phi(a,b,c,v_0,v_1,v_2)$ と書く。
+その係数は重み四以下の多項式であり、有限jetの記号ではない。
+
+\begin{proposition}\label{prop:fivefold-kernel-full-restriction}
+この全六変数閉制限を $\mathcal R_K$ とする。
+\[
+                  r=c+2a,\qquad s=c-2b,\qquad h=32v_0+16c^2
+\]
+と変数変換すると、その座標環は
+\begin{equation}\label{eq:fivefold-kernel-full-ring}
+ \mathcal O(\mathcal R_K)=
+ \frac{\C[r,s,c,h,v_1,v_2]}
+ {(h(h+rs),(r,s,c,h)(v_1,v_2),(v_1,v_2)^2)}.
+\end{equation}
+被約化は $h=0$ と $h=-rs$ で与えられる二つの $\A^3$ の和である。
+この二族のスキーム論的交叉は $h=0,rs=0$、すなわち二つの $\A^2$ の和となる。
+冪零根基は原点に支持を持つ二次元ベクトル空間
+$\C_0v_1\oplus\C_0v_2$ であり、平方零である。
+\end{proposition}
+
+\begin{proof}
+全百二十六Euler方向から $D$ の像八十八、実軌道十、法二十八を再構成する。
+選択した像上の左逆を $R$ と書き、
+\[
+ b_1=\sum_i(ak_0+bk_1+ck_2)_iN_{1,i},\qquad
+ C_d=\frac12\sum_{i=1}^{d-1}[b_i,b_{d-i}],\qquad b_d=n_d-R(C_d)
+\]
+と重み $d=2,3,4$ の順に定める。
+ここで $n_2=\sum_jv_jN_{2,j}$、$n_3=n_4=0$ である。
+すると $\Phi=q+b_1+b_2+b_3+b_4$ となる。
+重み五以上には双ベクトルの像方向がないので、
+重み八までの全Jacobi係数を計算すれば全条件を尽くす。
+各重みの残余係数空間の次元は
+\[
+\begin{array}{c|rrrrrrr}
+ d&2&3&4&5&6&7&8\\\hline
+ \text{次元}&0&6&18&31&39&3&0
+\end{array}
+\]
+である。重み三のイデアルは $(a,b,c)(v_1,v_2)$。
+これを法として重み四で加わる生成元は
+\[
+ (2v_0+c^2)(32v_0+17c^2-4ab+2ac-2bc),\quad
+ v_0v_1,v_0v_2,v_1^2,v_1v_2,v_2^2
+\]
+である。重み五、六、七の全残余はこの生成イデアル内に入り、重み八は零となる。
+有理数Gr\"obner基底とSingularによる両方向ideal包含で全イデアル等式を検証する。
+二因子の差が
+\[
+ (32v_0+17c^2-4ab+2ac-2bc)-16(2v_0+c^2)=(c+2a)(c-2b)
+\]
+となるので、表示した変数変換により式\eqref{eq:fivefold-kernel-full-ring}を得る。
+残りの主張は表示環から従う。特に $h(h+rs)$ は平方因子を持たないので、
+冪零元は正確に $(v_1,v_2)$ である。
+\end{proof}
+
+\subsection{実三パラメータ族からの二全成分}
+
+前命題の二枝を全双ベクトルへ戻した多項式族を
+\begin{align*}
+ P_{17}(a,b,c)&=\Phi(a,b,c,-c^2/2,0,0),\\
+ P_{16}(a,b,c)&=\Phi\bigl(a,b,c,-(17c^2-4ab+2ac-2bc)/32,0,0\bigr)
+\end{align*}
+と書く。両族の全Euler係数は、三パラメータの各単項式ごとに証明書に保持する。
+前命題の有限再帰はこれらの族の定義も与えている。
+$H=G_{Y_5}\times\mathbb G_m$ とする。
+
+\begin{theorem}\label{thm:fivefold-kernel-components}
+$\mathcal C^K_{17}=\overline{H\cdot P_{17}(\A^3)}$ と
+$\mathcal C^K_{16}=\overline{H\cdot P_{16}(\A^3)}$ は、
+それぞれ次元十七と十六の全Poissonスキームの既約成分である。
+両者は一般に滑らかで、一般Poisson階数は四、
+$G_{Y_5}$ と $H$ の一般軌道次元はそれぞれ十五と十六である。
+従って両安定化群は一般に有限であるが、その位数はここでは決定しない。
+$\mathcal C^K_{16}$ は $H$ の稠密開軌道を持ち、
+$\mathcal C^K_{17}$ の一般 $H$ 軌道は余次元一である。
+
+これらは定理\ref{thm:fivefold-three-components}の既知三成分と相異なる。
+従って五様体の全Poisson成分は少なくとも五つあり、その次元は
+\[
+                              21,17,16,16,16
+\]
+である。総数が五であるとは主張しない。
+\end{theorem}
+
+\begin{proof}
+各族の全係数から、$\Q[a,b,c]$ 上で全Jacobi恒等式を直接確認する。
+これは閉制限のイデアル検証とは別に行う。
+標本 $(a,b,c)=(0,0,1)$ における全百二十六方向の計算は
+\[
+\begin{array}{c|rrrr}
+ &\dim T\mathcal P_5&\dim G_{Y_5}\text{軌道}&\dim H\text{軌道}
+ &\operatorname{rank}d(H\times\A^3\longrightarrow\mathcal P_5)\\\hline
+ P_{17}&17&15&16&17\\
+ P_{16}&16&15&16&16
+\end{array}
+\]
+となる。別標本 $(1,2,3)$ でも同じ値を得る。
+双ベクトル、三本の族微分、全Lie作用の係数を有理数で再構成して検証する。
+
+$H\times\A^3$ は既約である。
+第一の像閉包は微分階数から次元十七以上であり、
+標本の全接次元十七が局所次元の上界を与える。
+従って次元は十七に一致し、標本の全局所環は正則で、唯一の通過成分がこの像閉包である。
+第二については既に $H$ 軌道の次元が十六で、全接次元も十六なので同じ結論を得る。
+特に両成分は一般に被約で、一般重複度は一である。
+群の次元は $\dim G_{Y_5}=15$、$\dim H=16$ なので、
+標本での軌道階数は全体の上限に達しており、一般軌道の主張も従う。
+全族はチャート原点で $Q_{0,0,0}$ と一致するので、階数は四である。
+
+新十七次元成分は次元で既知三成分から分離される。
+新十六次元成分は既知二つの十六次元成分から次の全点上界で分離する。
+既知の各成分は最大トーラス $T$ に固定された四次元族の $G_{Y_5}$ 飽和閉包である。
+族の全点で安定化群は三次元の $T$ を含むので、全ての $G_{Y_5}$ 軌道は次元十二以下である。
+この階数上界はLie作用行列の十三次小行列式の消失という閉条件であり、
+飽和閉包の全点でも保たれる。新標本の軌道次元十五はこの上界を超える。
+二つの新成分は互いに次元が異なり、Gaussian成分の次元二十一とも異なる。
+\end{proof}
+
+全六変数閉制限の平方零部分を全局所環の冪零根基と同一視しない。
+二つの実三族の交叉が二平面の和であることも、
+二つの飽和した全成分の交叉を尽くすという主張ではない。
+
+\subsection{第一障害の根基方向と共通曲線}
+
+第\ref{sec:fivefold-first-obstructions}節の三二次式の共通Hessian根基は
+\[
+ \rho=2e_0-\frac12e_3+\frac12e_{11}+2e_{12}-\frac12e_{13}+e_{15}
+       =-\tfrac12k_0+\tfrac12k_1+k_2
+\]
+である。$a=-t/2,b=t/2,c=t$ と置くと $r=s=0$ となり、
+二つの三パラメータ族は一致する。
+従って次に示す実際のPoisson曲線は $\mathcal C^K_{17}\cap\mathcal C^K_{16}$ に含まれる。
+第一障害の自由方向が全模型の自由因子であるかは別問題であり、最後にこれを否定する。
+
+$q=Q_{0,0,0}$、$D=[q,-]$ と置く。
+重み一の法基底を $N_{1,0},\ldots,N_{1,21}$、
+重み二の法基底を $N_{2,0},N_{2,1},N_{2,2}$ とする。
+これらは全Euler基底の順に $D$ の像を選び、核から実軌道を除いた
+第\ref{sec:fivefold-first-obstructions}節の基底である。
+重み二の三基底の全Euler係数も本節の証明書に記録する。
+\[
+                         \eta=\sum_{i=0}^{21}\rho_iN_{1,i}
+\]
+は次の線形双ベクトルとなる。ただし $e_a=\partial_a,\ldots,e_e=\partial_e$ と書く。
+\begin{align*}
+ \eta={}&\frac a2 e_a\wedge e_b+a e_a\wedge e_d
+       +\left(-a+2b+\frac d2\right)e_a\wedge e_e
+       +\frac c2 e_b\wedge e_c\\
+ &+\frac{a-b-d}{2}e_b\wedge e_d
+       +\frac{-b+c+e}{2}e_b\wedge e_e
+       +\left(2b-c-\frac e2\right)e_c\wedge e_d+c e_c\wedge e_e\\
+ &+\left(-2a+4b-2c-\frac72d+\frac72e\right)e_d\wedge e_e.
+\end{align*}
+直接計算により $[q,\eta]=0$、$[\eta,\eta]\ne0$、
+$[\eta,\eta]\in\operatorname{im}D$ である。
+特に $q+t\eta$ 自体はPoisson直線ではない。
+
+命題\ref{prop:fivefold-bianchi-reduction}の全二十八法模型で、
+重み零の三変数を零とし、重み一の全変数を $u=t\rho$ に制限する。
+重み二の三変数 $v_0,v_1,v_2$ は全て残す。
+像方向を同じ有限消去で解いた後の四変数閉スキームを $\mathcal R_\rho$ と書く。
+
+\begin{proposition}\label{prop:fivefold-radical-full-restriction}
+$w=v_0+t^2/2$ と置けば、全閉制限の座標環は
+\begin{equation}\label{eq:fivefold-radical-full-ring}
+ \mathcal O(\mathcal R_\rho)
+  =\frac{\C[t,w,v_1,v_2]}{((w,v_1,v_2)^2,tv_1,tv_2)}.
+\end{equation}
+その被約化は $\A^1_t$ である。冪零根基は平方零であり、
+$\C[t]$ 加群として
+\[
+ \C[t]w\oplus\C[t]/(t)\,v_1\oplus\C[t]/(t)\,v_2
+\]
+に等しい。$t\ne0$ のファイバーは長さ二、$t=0$ のファイバーは長さ四である。
+\end{proposition}
+
+\begin{proof}
+命題\ref{prop:fivefold-kernel-full-restriction}の全環に
+$r=s=0,c=t$ を代入する。このとき $a=-t/2,b=t/2$ であり、
+$h=32v_0+16t^2=32w$ となるから、定義イデアルは正確に
+\[
+            (w^2,wv_1,wv_2,v_1^2,v_1v_2,v_2^2,tv_1,tv_2)
+\]
+へ移る。これが式\eqref{eq:fivefold-radical-full-ring}である。
+表示環を $\C[t]$ 加群として分けると、冪零根基とファイバー長を得る。
+検証器はこの代入だけでなく、$b_1=t\eta$ から全像を独立に消去し、
+全重み八までの残余が同じイデアルを生成することも確認する。
+\end{proof}
+
+式\eqref{eq:fivefold-radical-full-ring}は明示した四変数閉制限の全環である。
+この環の長さ二または四を、全二十八法模型の成分の一般重複度とは解釈しない。
+特に $t\ne0$ の二重線は、全六変数閉制限の二つの被約枝を
+互いに接する線へ制限した結果であり、全成分が一般に非被約であることを意味しない。
+
+\subsection{実際の多項式Poisson曲線}
+
+曲線を再現可能な形で与えるため、Euler基底の順を固定する。
+チャート上の九切断を
+\[
+ (s_0,\ldots,s_8)=(ac-b^2,ae-bd,a,be-cd,-c,b,-e,d,1)
+\]
+とし、その四元部分集合を辞書式順に並べる。
+対応するEuler像を $E_0,\ldots,E_{125}$ とする。
+符号の規約を明示すると、$x=(a,b,c,d,e)$、四元集合 $I$ に対し、
+$\partial_{x_i}\wedge\partial_{x_j}$ の係数は
+\[
+ (-1)^{i+j-1}\det
+ \bigl(s_\ell,\partial_a s_\ell,\ldots,\partial_e s_\ell\bigr)_
+ {\ell\in I,\ \{0\}\cup(\{1,\ldots,5\}\setminus\{i+1,j+1\})}
+ \qquad(0\le i<j\le4)
+\]
+である。
+
+閉制限の被約線 $v_0=-t^2/2,v_1=v_2=0$ の像補正を戻すと、
+\begin{equation}\label{eq:fivefold-radical-curve}
+             p(t)=B_0+tB_1+t^2B_2+t^3B_3+t^4B_4
+\end{equation}
+を得る。その全係数は次の通りである。
+\begin{align*}
+ B_0={}&E_{105}+E_{106}+E_{125}=q,\\
+ B_1={}&2E_{29}+2E_{32}+2E_{48}-\tfrac12E_{64}-2E_{83}
+       +\tfrac12E_{86}\\
+      &+\tfrac12E_{94}+2E_{97}
+       -\tfrac12E_{99}+E_{101}+E_{102}=\eta,\\
+ B_2={}&-E_{14}+\tfrac14E_{19}+E_{25}-2E_{26}
+       +\tfrac14E_{27}+\tfrac14E_{28}-\tfrac14E_{45}
+       +\tfrac14E_{52}\\
+      &+\tfrac12E_{61}+\tfrac14E_{77}+\tfrac12E_{82}
+       -\tfrac12E_{91}-\tfrac12E_{95},\\
+ B_3={}&-\tfrac18E_1+\tfrac14E_{10}+\tfrac12E_{11}
+       +\tfrac18E_{13}+\tfrac14E_{15}+\tfrac18E_{21}
+       -\tfrac12E_{22}-\tfrac18E_{23}-\tfrac14E_{41},\\
+ B_4={}&-\tfrac3{16}E_7.
+\end{align*}
+
+\begin{proposition}\label{prop:fivefold-radical-polynomial-curve}
+式\eqref{eq:fivefold-radical-curve}は全 $t\in\C$ でPoisson双ベクトルを定め、
+階数は四である。全 $t\ne0$ は一つの $H=G_{Y_5}\times\mathbb G_m$ 軌道に属し、
+そこで全Poisson接空間の次元は二十八、$G_{Y_5}$ 軌道と $H$ 軌道の次元はともに十二である。
+\end{proposition}
+
+\begin{proof}
+構成は前命題から従うが、表示した全 $B_i$ からも独立に
+\[
+           \sum_{i+j=s}[B_i,B_j]=0\qquad(0\le s\le8)
+\]
+の全係数を直接確認する。従って有限jetではなく全Jacobi恒等式である。
+$B_s$ の各チャート係数は次数 $s$ の斉次式なので、
+$p(t)$ はチャート原点で $q$ と一致し、そこで階数四である。
+五次元上の交代形式の階数上限も四なので、Poisson階数は四となる。
+
+有限模型で用いた、自己同型とスカラーの組合せによる重み作用は
+$E_i\mapsto\lambda^{\deg E_i}E_i$ である。
+従って $p(t)=\lambda\cdot p(1)$、$\lambda=t\ne0$ と書ける。
+$p(1)$ における全百二十六方向のJacobi微分の階数は九十八、
+全Lie作用の階数は十二であり、スカラー方向を加えても十二である。
+これらの有理数上の階数計算から残りの主張を得る。
+\end{proof}
+
+この十二次元軌道の閉包は $\mathcal C^K_{17}\cap\mathcal C^K_{16}$ に含まれる。
+それ自体を新しい全Poisson成分とは呼ばない。
+この軌道を通る残りの全局所枝、両全成分の交叉の尽性と全厚みは未決である。
+
+\subsection{根基方向に沿う形式自由因子の不存在}
+
+\begin{proposition}\label{prop:fivefold-radical-not-free}
+基点 $Q_{0,0,0}$ の全法局所模型に、接方向が $\C\rho$ である
+形式的な平滑一次元直積因子は存在しない。
+\end{proposition}
+
+\begin{proof}
+全通常二次障害は、接方向の相互括弧を $\operatorname{im}D$ で割った写像である。
+像補正は通常次数二以上から始まるため、その通常二次部分への寄与は
+$D$ の像内にあり、この障害写像は変わらない。
+全重み一法方向との $\eta$ の括弧は像内に入るが、
+\[
+ \C^3\longrightarrow\operatorname{coker}D,\qquad
+ (a_0,a_1,a_2)\longmapsto
+   \left[\eta,\sum_j a_jN_{2,j}\right]\bmod\operatorname{im}D
+\]
+の階数は二、核は $\C(1,0,0)$ である。
+具体的には、選択した残余代表の
+$ae\,e_a\wedge e_b\wedge e_d$ と
+$d^2e_a\wedge e_b\wedge e_e$ の係数に対する後二列は
+\[
+       \begin{pmatrix}9&7\\3/2&-1/2\end{pmatrix},
+       \qquad\det=-15
+\]
+であり、最初の列は零である。
+これは全二十八法接空間の二次障害写像の制限であり、
+重み三の式 $tv_1,tv_2$ の通常二次項としても現れる。
+
+形式的な平滑因子の接方向に沿っては、最小形式表示の全二次初期式の偏極が零となる。
+実際、直積表示では式は平滑因子の変数によらず、
+形式座標変換の二次初期式への作用はその一次部分だけで決まる。
+上の階数二は $\rho$ がこの共通根基に入らないことを示すので矛盾する。
+\end{proof}
+
+以上の全有限計算は \path{scripts/verify_fivefold_radical_direction.py} が再構成し、
+\path{certificates/fivefold_radical_direction.json} と照合する。
+この自由因子の否定は、$\rho$ を一次項とする実際の曲線の存在とは両立し、
+他の接方向を持つ自由因子や全局所枝の分類を決めるものではない。

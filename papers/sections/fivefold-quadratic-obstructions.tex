@@ -1,0 +1,121 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.24
+\section{五様体の全通常二次障害と冪零部分の支持}
+\label{sec:fivefold-quadratic-obstructions}
+
+基点を $q=Q_{0,0,0}$ とし、全二十八法接空間を
+重み零の $z=(z_1,z_2,z_3)$、重み一の $x=(x_0,\ldots,x_{21})$、
+重み二の $y=(y_0,y_1,y_2)$ に分ける。
+法基底と像消去は第\ref{sec:fivefold-first-obstructions}節と同じものを用いる。
+本節の「通常二次」は全ての $z,x,y$ の次数を一と数えた二次部分であり、
+正の重み二の三障害だけとは異なる。
+
+\begin{theorem}\label{thm:fivefold-quadratic-scheme}
+全法局所環の最小形式表示における通常二次式の空間は五十七次元であり、
+その正の重み別の次元は $3,48,6$ である。
+重み零方向との偏極は全て零となる。
+従って全通常二次障害スキームは $\A^3_z\times\Spec R_2$ であり、
+\begin{equation}\label{eq:fivefold-all-quadratic-ring}
+ R_2=\frac{\C[x_0,\ldots,x_{21},y_0,y_1,y_2]}
+ {(q_0(x),q_1(x),q_2(x),M(x)y,(y_0,y_1,y_2)^2)}.
+\end{equation}
+ここで $q_0,q_1,q_2$ は命題\ref{prop:fivefold-first-obstruction-normal}の三式、
+$M(x)$ は一次式を成分とする $48\times3$ 行列である。
+$A=\C[x]/(q_0,q_1,q_2)$ とすると、$R_2$ の冪零根基 $\mathcal N$ は
+\[
+ \mathcal N=(y_0,y_1,y_2),\qquad \mathcal N^2=0,\qquad
+ \mathcal N\simeq\operatorname{coker}(M(x)^{\mathsf T}:A^{48}\longrightarrow A^3).
+\]
+特に $(\Spec R_2)_{\mathrm{red}}=X=\Spec A$ は次元十九の正規整完全交叉である。
+\end{theorem}
+
+\begin{proof}
+$D=[q,-]$ とし、全Euler基底から $\operatorname{im}D$ の八十八方向、
+実軌道十方向、その補空間となる全二十八法方向を再構成する。
+形式的な像消去は通常二次以上から始まるので、通常二次障害は
+\[
+ (n,n')\longmapsto[n,n']\bmod\operatorname{im}D
+\]
+で与えられる。重み零方向を少なくとも一つ含む八十一の偏極対は全て零である。
+残る二十五方向の全三百二十五対を有理数上で計算し、係数行空間を簡約すると、
+重み二に三式、重み三に四十八式、重み四に六式を得る。
+重み二の三式は第一障害の三式と一致し、
+重み三の式は $x_i y_j$ のみからなり、重み四の六式は正確に
+$y_i y_j$、$0\le i\le j\le2$ を張る。
+全基底と全偏極から再生成する検証器がこれらの行空間等式を確認する。
+
+従って式\eqref{eq:fivefold-all-quadratic-ring}を得る。
+$A$ が整域であることと $(y)^2=0$ から、冪零根基は正確に $(y)$ である。
+環を $y$ の次数で分ければ、その次数一部分の全関係は $M(x)y$ であり、
+表示した余核が従う。
+\end{proof}
+
+\subsection{混合障害行列の全階数層}
+
+$e_0,\ldots,e_{21}$ を $x$ 座標の標準基底とし、次の三次元線形空間を取る。
+\begin{align*}
+ K&=\langle k_0,k_1,k_2\rangle,\\
+ k_0&=-4e_0-2e_2+e_3,\\
+ k_1&=4e_0-2e_1+e_{11},\\
+ k_2&=-2e_0+e_1-e_2+2e_{12}-\tfrac12e_{13}+e_{15}.
+\end{align*}
+
+\begin{proposition}\label{prop:fivefold-bilinear-rank}
+$K\subset X$ であり、$M$ の全階数層は
+\[
+ \rank M(x)=
+ \begin{cases}
+ 3,&x\notin K,\\
+ 2,&x\in K\setminus\{0\},\\
+ 0,&x=0.
+ \end{cases}
+\]
+階数一の点は存在しない。従って $\mathcal N$ の被約支持は正確に $K$ であり、
+その幾何的ファイバーの次元は $K$ の外で零、$K\setminus\{0\}$ で一、原点で三である。
+$\Spec R_2$ は $X\setminus K$ 上で $X$ 自身と一致する。
+\end{proposition}
+
+\begin{proof}
+$v=(v_0,v_1,v_2)$ に対して $M(x)v=A(v)x$ と書き、
+一次式を成分とする $48\times22$ 行列 $A(v)$ を取る。
+$A(1,0,0)$ の階数は十九、核は上記の $K$ である。
+三式 $q_i(ak_0+bk_1+ck_2)$ は全て恒等的に零となる。
+
+射影平面 $\PP^2_v$ の $v_1\ne0$ と $v_2\ne0$ の各チャートで、
+非零座標を一と置いた $A(v)$ の四十八行が生成する加群を計算する。
+各チャートの多項式環上で、この行加群は自由加群 $\OO^{22}$ 全体である。
+具体的には有理数上の加群Gr\"obner基底を求め、
+二十二個の標準基底の全剰余が零となることを検証する。
+従って任意の幾何点で $\rank A(v)=22$ であり、
+核を持ち得る射影点は $[v_0:v_1:v_2]=[1:0:0]$ のみである。
+この計算は標本の階数からの外挿ではなく、チャート全体の加群等式である。
+
+もし $x\ne0$ で $M(x)$ が核を持てば、その非零核ベクトルは
+$\C(1,0,0)$ に属する。従って $x\in K$ であり、核は正確に一次元となる。
+逆に $x\in K$ なら $(1,0,0)$ は核に属する。
+$M(0)=0$ も明らかなので全階数層が従う。
+余核表示と有限生成加群に対するNakayamaの補題から、支持とファイバー次元を得る。
+\end{proof}
+
+このファイバー次元の主張だけから、$\mathcal N$ が $\OO_K$ に等しいことや、
+その消滅イデアルが $K$ の被約イデアルであることまでは推論しない。
+
+\begin{corollary}\label{cor:fivefold-quadratic-dimension-bound}
+基点 $Q_{0,0,0}$ における全Poisson局所次元は三十二以下である。
+全二十八法の通常二次障害の共通Hessian根基は、重み零の三方向と一致する。
+\end{corollary}
+
+\begin{proof}
+二次障害の被約台は $\A^3_z\times X$ で次元二十二である。
+全局所イデアルの通常初期イデアルはこれらの二次式を含むので、
+軌道の平滑十因子を戻した全局所次元は $22+10=32$ 以下となる。
+共通Hessian根基のベクトルは $y_i y_j$ との偏極から $y=0$ を満たす。
+混合式との偏極が全て零なら、特に $A(0,1,0)x=0$ である。
+この行列は階数二十二なので $x=0$ となる。
+重み零方向との偏極は全て零であったから結論を得る。
+\end{proof}
+
+この上界は次節の三次障害によってさらに改善される。
+本節の二次障害スキームを、全通常接錐または全局所スキームと同一視しない。
+計算は \path{scripts/verify_fivefold_quadratic_obstructions.py} が全方向から再生成し、
+\path{certificates/fivefold_quadratic_obstructions.json} と照合する。

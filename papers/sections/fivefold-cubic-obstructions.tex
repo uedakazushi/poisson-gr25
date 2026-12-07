@@ -1,0 +1,281 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.24
+\section{五様体の全重み三障害と接錐の真の縮小}
+\label{sec:fivefold-cubic-obstructions}
+
+$q=Q_{0,0,0}$ とする。本節では最初に重み零の三法変数を零に固定し、
+重み一の全二十二法変数 $x_0,\ldots,x_{21}$ と、重み二の全三法変数
+$y_0,y_1,y_2$ を保持する。
+全百二十六方向から像を消去する有限模型の重み三部分を求めると、
+前節の三二次式だけでは捉えられない純三次式と、$y$ に関する四十八本のアフィン一次式が現れる。
+最後に重み零変数を復元し、全通常接錐に対する必要条件と局所次元上界を得る。
+重み四・五を含む全イデアルの既約分解は本節では行わない。
+
+\subsection{全二十五正法変数による正確な第三段階}
+
+全Euler基底を $E_0,\ldots,E_{125}$、選択した法基底を
+$\nu_0,\ldots,\nu_{21}\in N_1$ と $\mu_0,\mu_1,\mu_2\in N_2$ とする。
+基底と添字は \path{scripts/verify_fivefold_first_obstructions.py} と共通である。
+$D=[q,-]$ の選択列による右逆射影を $\rho$、剰余射影を
+$r=1-D\rho$ と書く。$n_1(x)=\sum x_i\nu_i$、$n_2(y)=\sum y_j\mu_j$ とおくと、
+定理\ref{thm:fivefold-full-finite-model}の重み三までの消去は正確に
+\begin{align}
+ b_1&=n_1(x),&
+ b_2&=n_2(y)-\tfrac12\rho[b_1,b_1],&
+ b_3&=-\rho[b_1,b_2],\label{eq:fivefold-cubic-recursion}\\
+ F_2&=\tfrac12r[b_1,b_1],&
+ F_3&=r[b_1,b_2]\label{eq:fivefold-cubic-residuals}
+\end{align}
+となる。高い重みの補正は、この二つの残余には寄与しない。
+$F_2$ の係数空間の基底を、前節と同じ $q_0,q_1,q_2$ に取る。
+
+\begin{theorem}\label{thm:fivefold-cubic-obstructions}
+$S=\C[x_0,\ldots,x_{21},y_0,y_1,y_2]$ に
+$\mathrm{wt}(x_i)=1$、$\mathrm{wt}(y_j)=2$ を入れる。
+$F_2,F_3$ の全係数が生成するイデアルは
+\begin{equation}\label{eq:fivefold-cubic-stage}
+ I_{\le3}=(q_0,q_1,q_2,p,f_0,\ldots,f_{47}),
+ \qquad f_i=M_i(x)y+c_i(x)
+\end{equation}
+と表示できる。ここで $M$ は、行基底の可逆な定数変換を除いて前節の混合障害行列に等しい
+$48\times3$ 行列であり、
+$c_i$ と $p$ は $x$ の三次斉次式である。
+$p$ の $\C[x]/(q_0,q_1,q_2)$ における像は零でない。
+
+重み三において、三二次式の一次式倍を除いた新しい方程式空間は正確に四十九次元である。
+その $xy$ 単項式への係数射影は四十八次元で、核は $p$ の類が張る一次元空間である。
+従って、三二次式を先に課したこの段階では、四十九本という生成数上限が達成される。
+\end{theorem}
+
+\begin{proof}
+全Euler基底から $D$、軌道接空間、法基底を有理数上で再構成する。
+次元は順に $126$、$\operatorname{rank}D=88$、軌道 $10$、法 $28$ となり、
+正の法方向は全二十二本と全三本である。
+式\eqref{eq:fivefold-cubic-recursion}を全ての組に適用する。
+$F_3$ の各係数は $xy$ 項と $x^3$ 項のみを持つ。
+開座標で零でない係数を取り出すと百八本となるが、
+これらは Jacobi 値域の基底に関する独立な百八座標という意味ではない。
+
+三二次式の全一次式倍の空間を $B=\langle x_jq_i\rangle$、
+百八本の係数の線形包を $U$ とする。
+厳密な有理数消去は次を与える。
+\[
+\begin{array}{c|rrrrr}
+ &\dim B&\dim U&\dim(B+U)&\dim((B+U)/B)&
+       \dim\operatorname{pr}_{xy}(U)\\\hline
+ &66&59&115&49&48
+\end{array}
+\]
+$xy$ 係数で独立な四十八本の元の係数式を選び、$f_0,\ldots,f_{47}$ とする。
+$xy$ 係数の定数線形関係を元の式へ戻し、$B$ で剰余を取ると、
+非零剰余の空間は正確に一次元になる。その原始整数係数の生成元を $p$ と取る。
+固定した消去順では $p$ は $1780$ 項を持ち、最初の非零項は $24x_0^2x_{10}$ である。
+$p$ を再び $B$ で簡約しても変わらないので、$p\notin(q_0,q_1,q_2)$ である。
+ここで斉次三次式がこの二次生成イデアルに属することは、$B$ に属することと同値である。
+
+さらに、百八本全てが $B$、選択した四十八本、$p$ の線形包に入ることを確認する。
+逆に $p$ は百八本の定数線形結合から $B$ の元を引いたものなので、
+これは方程式の零点集合の一致にとどまらず、式\eqref{eq:fivefold-cubic-stage}のイデアル等式を与える。
+検証器は $p$ を与える両線形結合、全係数のハッシュ値、選択した行の添字を保存する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-cubic-base-ci}
+重み三まで持ち上がる $x$ の必要条件を与えるスキーム
+\[
+ Y=\Spec\frac{\C[x_0,\ldots,x_{21}]}{(q_0,q_1,q_2,p)}
+\]
+は、型 $(2,2,2,3)$、次元十八、次数二十四の完全交叉である。
+そのHilbert級数は
+\[
+                  \frac{(1-t^2)^3(1-t^3)}{(1-t)^{22}}
+\]
+となる。ここでは $Y$ の被約性・既約性・正規性は主張しない。
+\end{corollary}
+
+\begin{proof}
+命題\ref{prop:fivefold-first-obstruction-normal}により
+$\C[x]/(q_0,q_1,q_2)$ は整域であり、定理によって $p$ の像は非零である。
+従って $p$ は非零因子であり、四式は正則列をなす。
+完全交叉のHilbert級数から次元と次数を得る。
+\end{proof}
+
+\subsection{重み二変数のファイバーと階数二の全層}
+
+本節の $M(x)y$ は前節の全通常二次障害の混合四十八式と同じ係数空間を張る。
+行の選択は定数可逆行変換で結ばれるので、階数層の記述をそのまま使える。
+命題\ref{prop:fivefold-bilinear-rank}の三次元線形空間を $K\subset\A^{22}$ とする。
+法座標の標準基底を $e_i$ と書くと、次の基底を取れる。
+\begin{align*}
+ k_0&=-4e_0-2e_2+e_3,\\
+ k_1&=4e_0-2e_1+e_{11},\\
+ k_2&=-2e_0+e_1-e_2+2e_{12}-\tfrac12e_{13}+e_{15}.
+\end{align*}
+$M(x)$ の階数は $\A^{22}\setminus K$ で三、$K\setminus\{0\}$ で二、原点で零である。
+従って重み三までの $y$ ファイバーは、$K$ の外では空集合または一点である。
+次の計算は階数が落ちる全層のアフィン定数項も決定する。
+
+\begin{proposition}\label{prop:fivefold-cubic-kernel-restriction}
+$x=ak_0+bk_1+ck_2$ として、式\eqref{eq:fivefold-cubic-stage}を $K$ 上へ引き戻すと、
+$q_i$、$p$、全ての $c_i$ は恒等的に零となり、残るイデアルは正確に
+\begin{equation}\label{eq:fivefold-cubic-K-ideal}
+                 (a,b,c)(y_1,y_2)
+\end{equation}
+である。従って $K\setminus\{0\}$ 上のファイバーは
+$y_1=y_2=0$ で与えられる $\A^1_{y_0}$、原点上では $\A^3_y$ である。
+この閉制限自体は被約であり、四次元と三次元の二成分が $\A^1_{y_0}$ で交わる。
+\end{proposition}
+
+\begin{proof}
+四十八本に基底表示を代入した後の係数行空間の被約行階段形は、正確に
+\[
+                  ay_1,\ ay_2,\ by_1,\ by_2,\ cy_1,\ cy_2
+\]
+である。三次定数項と $y_0$ 係数は全て零である。
+最初の三二次式と $p$ の制限も零であることを全係数で確認する。
+これでイデアル等式\eqref{eq:fivefold-cubic-K-ideal}を得る。
+異なる変数群が生成する二つの素イデアルについて
+\[
+ (a,b,c)(y_1,y_2)=(a,b,c)\cap(y_1,y_2)
+\]
+であるから、被約性と成分・交叉の記述が従う。
+これは重み三までの $K$ 閉制限の分解であり、全局所Poissonスキームの成分分解ではない。
+\end{proof}
+
+重み四以上を復元した全 $K$ 閉制限は、第\ref{sec:fivefold-radical-direction}節で扱う。
+
+一方、$K$ の外では三変数 $y$ を消去できる。
+三行の添字集合 $A$ に対して $\delta(x)=\det M_A(x)\ne0$ とすると、
+\[
+                y=-M_A(x)^{-1}c_A(x)
+\]
+であり、$x$ への射影はこの開部分で次のスキームと同型になる。
+\begin{equation}\label{eq:fivefold-cubic-elimination}
+ \Spec\frac{\C[x,\delta^{-1}]}{
+  (q_0,q_1,q_2,p,\ g_i\ (i\notin A))},\qquad
+ g_i=\det\begin{pmatrix}M_A&c_A\\M_i&c_i\end{pmatrix}.
+\end{equation}
+ここで残る $g_i$ は四十五本であり、いずれも $x$ に関して六次斉次である。
+証明書の四十八行の零始まり添字で $A=(5,9,16)$ を取れば
+$\delta(e_{12})=29$ なので、この開部分は空でない。
+式\eqref{eq:fivefold-cubic-elimination}は当該開部分の正確な射影を与えるが、
+階数二層 $K$ を除いた表示である。
+
+\subsection{第二jetを持つが全接錐には属さない方向}
+
+必要条件 $p=0$ だけではアフィン一次系の可解性を保証しない。
+その明示例が $x=e_{12}$ である。
+対応する第一方向を
+\begin{equation}\label{eq:fivefold-obstructed-eta}
+       \eta=\nu_{12}=E_{32}+E_{48}-\tfrac12E_{55}-E_{83}+E_{97}
+\end{equation}
+とする。Euler添字は零始まりである。
+
+\begin{proposition}\label{prop:fivefold-third-jet-obstruction}
+$q+\varepsilon\eta$ は全百二十六方向の中で第二jet、すなわち
+$\C[\varepsilon]/(\varepsilon^3)$ 上の Poisson 変形へ持ち上がる。
+しかし、全百二十六方向に任意の高次係数を許しても、
+$\C[\varepsilon]/(\varepsilon^4)$ 上の第三jetへは持ち上がらない。
+\end{proposition}
+
+\begin{proof}
+$q_i(e_{12})=p(e_{12})=0$ である。第二係数は
+\begin{align*}
+ \eta_2={}&\tfrac12E_{14}+E_{17}-\tfrac12E_{25}-4E_{26}
+ -\tfrac56E_{27}-\tfrac56E_{28}+\tfrac12E_{30}\\
+ &-E_{42}+\tfrac12E_{47}+\tfrac16E_{52}-\tfrac12E_{61}+\tfrac12E_{91}
+\end{align*}
+と取れ、全Jacobi係数で $D\eta_2+\frac12[\eta,\eta]=0$ を検証できる。
+
+一方、四十八式のうち添字 $11,30,34$ は $x=e_{12}$ で
+\[
+ -2y_1,\qquad -4y_2,\qquad
+       -\frac{823}{12}y_1-\frac{239}{4}y_2-\frac13
+\]
+となる。その線形結合
+\[
+               \frac{823}{8}f_{11}+\frac{717}{16}f_{30}-3f_{34}=1
+\]
+があるから、重み三の残余は全て消せない。
+この時点で $M(e_{12})$ の階数は三、拡大行列の階数は四である。
+
+全通常第三jetの排除には、重みが異なる補正も点検する必要がある。
+第二係数の任意性は $\ker D$ にあり、その重みは $0,1,2$ のみである。
+第二係数の重み二成分は、上の固定補正に全三本の $N_2$ を加えたものに限られる。
+第三Jacobi係数の重み三部分は、その成分と $\eta$ との括弧に
+$D$ の像を加えたものとなる。第二係数の重み零・一成分はここに寄与しない。
+従って全三本の $y$ を保持した上の不整合は、全百二十六方向の第三jetを排除する。
+\end{proof}
+
+第三jet障害だけでは一般に分岐した弧の接方向を排除できない。
+この例では、実際の有限模型のイデアルに属する六次式がさらに強い結論を与える。
+
+\begin{proposition}\label{prop:fivefold-full-tangent-cone-exclusion}
+式\eqref{eq:fivefold-obstructed-eta}の方向は、重み零の全三変数と
+軌道の全十方向を復元した全Poissonスキームの通常接錐の被約台に属さない。
+特に、第一非零項が $t^m\eta$、$m\ge1$、となる形式Poisson弧は存在しない。
+\end{proposition}
+
+\begin{proof}
+定理\ref{thm:fivefold-full-finite-model}により、重み零変数 $z$ を含む
+全残余 $F_3$ の係数は、$z=0$ で正則な係数を持つ
+\[
+                      M_z(x)y+c_z(x)
+\]
+の形になる。各列の $x$ 次数は $1,1,1,3$ である。
+$z=0$ で上の選択行となる実際の四係数の添字を $(11,30,16,34)$ とし、
+その拡大四次小行列式を $g(z,x)$ とおく。
+最終列へ最初の三列の $y$ による線形結合を足すと、
+最終列は当該四残余そのものになる。
+従って $g(z,x)$ は全残余イデアルに属する。
+
+この四行の $z=0,x=e_{12}$ における拡大行列は
+\[
+ \begin{pmatrix}
+ 0&-2&0&0\\
+ 0&0&-4&0\\
+ \frac{29}{4}&-\frac{521}{6}&-\frac{165}{2}&\frac{19}{24}\\
+ 0&-\frac{823}{12}&-\frac{239}{4}&-\frac13
+ \end{pmatrix},\qquad
+                  \det=-\frac{58}{3}.
+\]
+一方、$g(z,x)$ は $x$ に関して斉次六次であり、係数は $z$ の原点で正則である。
+従って通常次数の最低斉次項は正確に $g(0,x)$ である。
+分母を原点で可逆な元で払っても、この初期項は変わらない。
+全法局所環の通常初期イデアルは $g(0,x)$ を含み、これは $e_{12}$ 上で非零である。
+軌道の平滑十因子を戻しても同じ排除が成り立つ。
+また仮に第一項 $t^m\eta$ を持つ弧があれば、$g$ の代入値の第一項は
+$-\frac{58}{3}t^{6m}$ となって矛盾する。
+\end{proof}
+
+\subsection{全局所次元の上界}
+
+\begin{corollary}\label{cor:fivefold-local-dimension-31}
+全Poissonスキームの $q=Q_{0,0,0}$ における局所次元は高々三十一である。
+\end{corollary}
+
+\begin{proof}
+定理\ref{thm:fivefold-quadratic-scheme}によれば、全二十八法変数での通常二次障害錐の
+被約台は $y=0$、$q_0=q_1=q_2=0$ であり、重み零の三変数 $z$ は自由である。
+定理\ref{thm:fivefold-cubic-obstructions}の証明で用いた $p$ の線形結合を、
+$z$ を含む実際の $F_3$ および $x_jF_2$ の同じ係数の線形結合へ持ち上げる。
+得られる全イデアルの元を $\widetilde p$ と書く。
+$z=0$ で $xy$ 項が消えるため、通常次数二の項は零である。
+重み三の単項式は $x^3$ または $xy$ のみなので、その通常三次初期項は
+\[
+              \operatorname{in}_3(\widetilde p)
+                 =p(x)+\sum_{a,i,j}\lambda_{aij}z_ax_iy_j
+\]
+の形になる。実際の $p$ が非零であるため、これは非零の三次初期式である。
+通常接錐の被約台では $y=0$ なので $p(x)=0$ も必要となる。
+従って全法接錐の被約台は $\A^3_z\times Y\times\{0\}_y$ に含まれ、
+その次元は高々 $3+18=21$ である。
+軌道の十因子を加え、局所環とその通常接錐の次元が等しいことから $31$ を得る。
+この上界は全零重み変数を復元したものであり、閉切断だけの次元上界ではない。
+\end{proof}
+
+再現コードは \path{scripts/verify_fivefold_cubic_obstructions.py}、
+証明書は \path{certificates/fivefold_cubic_obstructions.json} である。
+通常二次障害の全二十八方向の確認は定理\ref{thm:fivefold-quadratic-scheme}の再現資産に依存する。
+本節の検証器は全Euler方向、像補正、百八係数を再構成し、有理数上で階数と生成関係を確認する。
+$p$ の大量展開を重複保存せず、生成コードと有限線形結合から完全再生成できるようにする。
+全局所環の被約枝・交叉・一般重複度、および $31$ という上界の鋭さは未決である。

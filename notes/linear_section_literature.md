@@ -59,8 +59,8 @@ Adrien Dubouloz, Takashi Kishimoto, Pedro Montero, *Del Pezzo quintics as equiva
 - **Theorem 1.1**：標数0の体上の smooth quintic del Pezzo 四・五様体の一意性と vector group compactification の存在・一意性を扱う。
 - **刊行版 §3.1.2**（preprint §2.1.2）：階数4交代形式による滑らかな超平面切断は ambient PGL5 の一軌道。
 - **刊行版 §3.1.3、p.602、Lemma 3.7 直前**（preprint §2.1.3、p.7、Lemma 16 直前）：全非零元が階数4の pencil に対応する開集合を、PGL5 の homogeneous space と明記。従って滑らかな余次元2の **埋込み**にも一意性がある。
-- **Corollary 3.10、p.603**：五様体の全自己同型群がambient安定化群の制限に一致し、Sp4・加法群Ga4・乗法群を用いる行列表示を持つ。五様体のT正規化群のW(C2)への帰着の既知入力。2026-12-06に本文を再確認。
-- **Corollary 3.14、p.606**：四様体の自己同型群をGa4、GmとPGL2に関係付ける。連結性・次元8とrank1 Leviの構造がW(A1)正規化群の入力。2026-12-06に本文を再確認。
+- **Corollary 3.10、p.603**：五様体の全自己同型群がambient安定化群の制限に一致し、Sp4・加法群Ga4・乗法群を用いる行列表示を持つ。五様体のT正規化群のW(C2)への帰着の既知入力。2026-12-07に本文を再確認。
+- **Corollary 3.14、p.606**：四様体の自己同型群をGa4、GmとPGL2に関係付ける。連結性・次元8とrank1 Leviの構造がW(A1)正規化群の入力。2026-12-07に本文を再確認。
 - **Proposition 3.11**：四様体の標準平面からの射影を、平面のblow-upとP4内の有理正規三次曲線のblow-upを用いて記述する。2026-12-06に刊行版を再確認。
 - **§4、Propositions 4.5–4.6の証明**：五様体のSp4・Ga4を用いる明示群作用と四様体のvector group模型を与える。
 - 本稿では全bivectorの固定部分と全Jacobiを直接計算し、Poisson分類に必要な二Borel固定点を得る。上記の既知結果は幾何と群作用の入力として引用する。標準射影が正則Poisson構造に極を作ることは `prop:intrinsic-fourfold-projection-pole` の独立な計算である。
