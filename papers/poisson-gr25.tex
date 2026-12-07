@@ -1,4 +1,4 @@
-% 2026-12-08 / v0.32
+% 2026-12-08 / v0.33
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月8日\quad v0.32}
+\date{2026年12月8日\quad v0.33}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -130,7 +130,13 @@ Bianchi恒等式により生成式を正重み次数5以下の高々127本へ縮
 重み零パラメータを零とした最初の三二次障害は、二十二変数の正規整完全交叉、
 次元十九・次数八を定める。全通常二次障害は五十七本、追加の重み三障害は四十九本であり、
 純三次式を加えた必要完全交叉も正規整、次元十八・次数二十四となる。
-四十五本の六次適合条件により、零重みを戻した全局所次元を二十九以下に抑える。
+全拡大小行列式の適合閉集合は次元十一以下であり、
+零重みを戻した全局所次元を二十四以下に抑える。
+階数低下空間の外を十九の線形チャートで覆い、重み二変数を厳密に消去する。
+零重み三変数を固定した全正重みファイバーのJacobiイデアルを
+重み二から五の三・四十九・六十四・十一本で明示構成する。
+既知の一般階数四の十九成分は全て指定定数点を通り、局所次元は十七以上二十四以下である。
+そのうち十七成分は定数十次元空間全体を共通に含む。
 混合障害行列の階数低下空間上の全閉制限を決定し、二つの実三変数族から
 上記の17・16次元全成分を、全接次元との一致により認証する。
 両成分の指定交点の全完成環は
@@ -455,9 +461,30 @@ $(\alpha,\beta,\gamma)\sim(\beta,\alpha,\gamma)$で分類される。
 全イデアルに属する六次拡大小行列式によって排除する
 （第\ref{sec:fivefold-cubic-obstructions}節）。
 固定した六次元線形切断と非零Macaulay小行列式により、この必要完全交叉の
-正規整性を証明する。四十五本の六次適合式の零点集合は次元十六以下であり、
-重み零三方向と軌道十方向を戻した全局所次元は二十九以下となる
-（第\ref{sec:fivefold-rank-three}節）。
+正規整性を証明する（第\ref{sec:fivefold-rank-three}節）。
+$K$ の一次イデアルを生成する十九個の $\ell$ に対して、一次行列 $B_\ell$ を構成し、
+$B_\ell M=\ell^2I_3$ を有理数上で厳密に証明する。
+これにより $K$ の外全体を線形チャートで覆い、
+$y=-B_\ell c/\ell^2$ と消去する（第\ref{sec:fivefold-linear-cover}節）。
+全拡大小行列式による必要閉集合は、十一変数切断上の一次syzygyと
+次数五の非零Macaulay小行列式により次元十一以下となる。
+全通常接錐への持上げから、重み零三方向と軌道十方向を戻した
+全局所次元は二十四以下である（第\ref{sec:fivefold-compatibility-bound}節）。
+零重み三変数を零に固定した全二十五正法ファイバーについては、
+全像方向を消去し、重み二・三・四・五の三・四十九・六十四・十一本で
+全Jacobiイデアルを明示構成する。各線形チャートでは $x$ だけの次数九以下の式となる
+（第\ref{sec:fivefold-positive-model}節）。
+
+さらに既知二十全成分のうち、一般階数四の十九成分は全て $Q_{0,0,0}$ を通る。
+そのうち $L,V$ を除く十七成分は定数空間 $W_0\simeq\A^{10}$ 全体と
+十三次元の $\overline{G W_0}$ を含み、$L,V$ も
+$\{Q_{0,0,\gamma}\}$ とその十一次元の $G$ 飽和閉包を含む。
+Gaussian成分は階数二以下なのでこの点を通らず、
+局所次元は $17\le\dim_{Q_{0,0,0}}\mathcal P_5\le24$ となる
+（第\ref{sec:fivefold-constant-core}節）。
+未知成分の一点捕捉や全成分数の尽性はここからは従わない。
+また定数三パラメータは $H$ 同型でも交換以外に消せないので、
+閉ファイバーの分解と零重み依存の復元を区別する。
 
 $K$ 上の全六変数閉制限は、座標変換後に
 \[
@@ -1576,6 +1603,9 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fivefold-quadratic-obstructions}
 \input{sections/fivefold-cubic-obstructions}
 \input{sections/fivefold-rank-three}
+\input{sections/fivefold-linear-cover}
+\input{sections/fivefold-compatibility-bound}
+\input{sections/fivefold-positive-model}
 \input{sections/fivefold-radical-direction}
 \input{sections/fivefold-kernel-boundary}
 \input{sections/fivefold-kernel-stabilizers}
@@ -1606,6 +1636,7 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fivefold-one-stabilizers}
 \input{sections/fivefold-one-m-leaves}
 \input{sections/fivefold-one-leaves}
+\input{sections/fivefold-constant-core}
 \input{sections/fivefold-rho-leaves}
 \input{sections/linear-section-codim2-zero}
 \input{sections/linear-section-nonzero-fiber}
@@ -2005,8 +2036,10 @@ modular根型が変わる境界の全軌道は残る。
 全階数二部分の非被約構造と全境界特殊軌道も未決である。
 五様体では定数空間全体の軌道・特別層を保って全局所成分を調べる。
 明示定数点の全28変数模型では、通常二次五十七式と追加重み三四十九式、
-混合障害行列の全階数層、必要完全交叉の正規整性、全局所次元上界二十九を入力として、
-階数三の開で適合条件の既約成分と重み四・五を調べる。
+混合障害行列の全階数層、必要完全交叉の正規整性、全局所次元上界二十四を得た。
+既知の一般階数四の十九全成分がこの点を通ることも証明した。
+次は十九線形チャート上で、零基底の全正ファイバーの百二十七生成式を分解し、
+零重み三変数への依存を戻して未知成分の捕捉を調べる。
 指定交点の全三枝、一般重複度十五の非可積分十七次元成分、
 一般重複度三・二・一・一・三の十五次元五成分、
 負共鳴点の全三枝と交叉の厚み、四稠密軌道の全有限安定化群を得た。

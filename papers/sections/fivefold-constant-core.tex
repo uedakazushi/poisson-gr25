@@ -1,0 +1,194 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.33
+\section{既知十九成分の共通定数退化と零基底の限界}
+\label{sec:fivefold-constant-core}
+
+$W_0\simeq\A^{10}$ を第\ref{sec:fivefold-full-local}節の定数空間、
+$Q_{\alpha,\beta,\gamma}$ を\eqref{eq:fivefold-three-constant-normal}の族とし、
+\[
+ \ell_0=\{Q_{0,0,\gamma}:\gamma\in\C\},\qquad
+ \Sigma_{13}=\overline{G\cdot W_0},\qquad
+ \Sigma_{11}=\overline{G\cdot\ell_0}
+\]
+と置く。添字が次元と一致することも以下で示す。
+
+\begin{theorem}\label{thm:fivefold-constant-common-core}
+系\ref{cor:fivefold-twenty-components}の既知二十成分のうち、一般階数四の十九成分は
+全て $\Sigma_{11}$、従って $Q_{0,0,0}$ を含む。
+そのうち $C^{1,L}_{15},C^{1,V}_{15}$ を除く十七成分は、
+$W_0$ 全体、従って十三次元の $\Sigma_{13}$ を含む。
+$L,V$ の二成分では、それぞれの稠密 $H$ 軌道の閉包が $\ell_0$ 全体を含む。
+この二成分が全 $W_0$ を含むかは本定理からは決めない。
+
+Gaussian成分 $D_5$ の定数部分の被約台は階数二以下の定数双ベクトル全体、すなわち
+七次元の $\operatorname{Cone}\operatorname{Gr}(2,5)$ であり、$Q_{0,0,0}$ を含まない。
+従って
+\[
+                 17\le\dim_{Q_{0,0,0}}\mathcal P_5\le24
+\]
+であり、同点を通る相異なる大域成分は少なくとも十九個である。
+未知の全成分が同点を通ることや、通過成分が正確十九個であることは主張しない。
+\end{theorem}
+
+\subsection{評価写像の優越性による包含判定}
+
+開チャート $X\simeq\A^5$ の座標を $x=(a,b,c,d,e)$ とし、
+並進群 $U\simeq\mathbb G_a^5$ の正規化群の線形像を $L$ とする。
+第\ref{sec:fivefold-constant-strata}節の表示によれば、$\dim L=7$ であり、作用は
+\[
+ S\longmapsto A S A^{\mathsf t},\qquad
+ r\longmapsto\lambda r A^{\mathsf t}+v S A^{\mathsf t},
+ \quad S=\begin{pmatrix}a&b\\b&c\end{pmatrix},\quad r=(d,e)
+\]
+である。
+
+\begin{lemma}\label{lem:fivefold-constant-evaluation-dominance}
+$C$ を $H$ 不変な閉部分とし、$\pi_t\in C$ を滑らかな既約空間 $B$ 上のPoisson構造の代数族とする。
+\[
+ L\times B\times X\longrightarrow W_0,\qquad
+ (l,t,\xi)\longmapsto l\cdot\pi_t(\xi)
+\]
+の微分がある点で階数十ならば $W_0\subset C$ である。
+$B$ が一点なら、さらに $W_0\subset\overline{H\cdot\pi}$ である。
+\end{lemma}
+\begin{proof}
+$\pi$ の係数を $f_{ij}(x)$ と書く。並進と一様拡大をスカラーで補正した族の係数は
+$f_{ij}(\xi+\varepsilon x)$ であり、$\varepsilon\ne0$ では $H\cdot\pi$ に属する。
+$\varepsilon=0$ まで正則に延び、その極限は定数双ベクトル $\pi(\xi)$ である。
+従って写像の像は $C\cap W_0$ に含まれる。
+標数零では一点での微分階数十が $W_0$ への優越性を与え、閉性から包含が従う。
+同じ論証を $\overline{H\cdot\pi}$ に適用すれば最後の主張も従う。
+\end{proof}
+
+$P(\xi)$ を評価した五次交代行列、$A_1,\ldots,A_7$ を $L$ の五次表現のLie基底とする。
+微分行列の最初の七列は $A_iP(\xi)+P(\xi)A_i^{\mathsf t}$ の上三角十係数、
+続く五列は $P$ の $a,b,c,d,e$ による偏微分である。
+族を使うときだけ、そのパラメータによる微分を追加する。
+従って十次小行列式の非零証人一つで補題の仮定を厳密に証明できる。
+
+\subsection{十七成分の厳密な優越性証人}
+
+次表は既存の定理で相異なる全成分と認証済みの十七成分である。
+全て同じチャート点 $\xi=(1,2,3,4,5)$ で階数十を検証する。
+\[
+\begin{array}{c|c|r}
+ \text{成分}&\text{標本または族}&\text{個数}\\\hline
+ C^{\mathbb G_a}_{17}&\pi(2,4,4,4,1)&1\\
+ C^{1,M}_{16}&\text{正十三法の minus 標本}&1\\
+ C^\rho_{15},C^{\rho,1}_{15},C^{\rho,2}_{15},
+C^{\rho,-}_{15},C^{\rho,0}_{15}&q_{\lambda=2},p_4,p_3,p_-,p_0&5\\
+ C^{0,T}_{15,1},C^{0,T}_{15,2},C^{0,T}_{15,\mathrm n}
+    &\text{表示三直線の }t=3&3\\
+ C^{0,\mathrm{Sp}}_{15,1},C^{0,\mathrm{Sp}}_{15,2}&R_1(2),R_2(2)&2\\
+ C^K_{17},C^K_{16},C^{K,28}_{16}
+    &\text{境界模型の plane},X\text{ 軸},Z\text{ 軸標本}&3\\
+ Z_0,Z_1&\text{Cartan係数 }(1,2,-1)\text{ と族方向}&2
+\end{array}
+\]
+最初の十五標本では十二列だけで階数十となり、一つの $H$ 軌道閉包が $W_0$ を含む。
+最後の $Z_0,Z_1$ では評価五方向と線形七方向だけの階数は九だが、
+各四パラメータ族の最初のCartan方向を追加すると十になる。
+固定標本だけで最後の二成分を扱ったことにはしていない。
+
+全十七個の小行列式は有理数として非零である。
+例えば $C^{\mathbb G_a}_{17},Z_0,Z_1$ の証人は順に
+\[
+                    4480,\qquad6619439923200,\qquad-9089276620800
+\]
+である。全Euler係数、選択列、行列式を証明書に保持する。
+成分の帰属は、順に定理\ref{thm:fivefold-seventh-component}、
+定理\ref{thm:fivefold-one-three-new-components}、
+第\ref{sec:fivefold-rho-strata}・\ref{sec:fivefold-negative-point}節、
+定理\ref{thm:fivefold-rho-zero-torus-global}、定理\ref{thm:fivefold-zero-two-global}、
+定理\ref{thm:fivefold-kernel-boundary-completion}、定理\ref{thm:fivefold-three-components}による。
+同一Sp成分を与える二曲線を重複して数えてはいない。
+
+非可積分成分には全三パラメータの直接表示もある。
+$\pi_*=\pi(2,4,4,4,1)$ を
+\begin{equation}\label{eq:fivefold-constant-affine-evaluation}
+ \xi_{\alpha,\beta,\gamma}=
+ \left(-\frac\alpha2,0,\frac\beta4,0,
+                   \frac{\gamma-1+2\alpha+\beta/2}{4}\right)
+\end{equation}
+で評価し、許された線形自己同型
+\[
+ d'=d+\frac\beta2a-2\alpha b,
+ \qquad e'=e+\frac\beta2b-2\alpha c
+\]
+を施すと、全係数の恒等式として $Q_{\alpha,\beta,\gamma}$ を得る。
+従って一つの $H$ 軌道閉包が三パラメータ族全体を含む。
+この族と $L$ の飽和は $W_0$ の稠密開部分を含むので、全 $W_0$ の包含も従う。
+
+\subsection{二つの稠密軌道から定数直線への退化}
+
+第\ref{sec:fivefold-one-leaves}節と同じ
+$\Pi_L=Q_L^*p_L/\sqrt2$、$\Pi_V=Q_V^*p_V$ を使う。
+$\tau\ne0$ とし、各々を $\xi_L=(1,1,1,\tau,0)$、$\xi_V=(1,0,1,1,\tau)$ で評価する。
+$GL_2$ 部分において
+\[
+ A_L=\begin{pmatrix}2&-1\\-1&1\end{pmatrix},\qquad
+ A_V=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix}
+\]
+を作用させる。水平係数 $[\partial_a\wedge\partial_c]$ は順に $2,1$ となるので、
+前者だけ双ベクトルを $1/2$ 倍する。続いて混合成分を消すshearを
+\begin{align*}
+ L:\quad&d'=d-2\tau a+\tau b,&e'&=e-2\tau b+\tau c,\\
+ V:\quad&d'=d-\tfrac\tau4a+\tfrac\tau4b,
+             &e'&=e-\tfrac\tau4b+\tfrac\tau4c
+\end{align*}
+とし、最後に五座標をそれぞれ
+\[
+ \operatorname{diag}(1/2,1,2,\tau^{-1},2\tau^{-1}),\qquad
+ \operatorname{diag}(1,1,1,-8\tau^{-1},-8\tau^{-1})
+\]
+で変換する。全て許された $L$ 作用と非零スカラー倍であり、結果は厳密に
+\begin{equation}\label{eq:fivefold-constant-LV-curves}
+ Q_{0,0,\,9-16\sqrt2/\tau^2},\qquad Q_{0,0,\,16-448/\tau^2}
+\end{equation}
+となる。二つの $\gamma$ 写像は非定数なので像は $\ell_0$ に稠密であり、閉性から
+各軌道閉包が $\ell_0$ 全体を含む。
+特に $Q_{0,0,0}$ は前者では $\tau^2=16\sqrt2/9$、後者では $\tau^2=28$ で得られる。
+これは両型の評価定数像が $W_0$ 全体であるという主張ではない。
+
+\subsection{次元と零重みパラメータの不可消去性}
+
+$Q_{\alpha,\beta,\gamma}$ の $G$ 軌道次元は全て十であり、同型条件は
+$\alpha,\beta$ の交換だけである。従って $\dim\Sigma_{13}=10+3=13$、
+$\dim\Sigma_{11}=10+1=11$ となる。
+Gaussian成分の全点は階数二以下である。
+逆に階数二の定数双ベクトルの、五つの線形座標の空間におけるHodge双対は可分解三形式である。
+定数切断 $1$ とこの三つの線形切断のGaussian像が元の双ベクトルを与える。
+従って $(D_5\cap W_0)_{\mathrm{red}}=\operatorname{Cone}\operatorname{Gr}(2,5)$ である。
+$Q_{0,0,0}$ は階数四なので $D_5$ に入らない。
+既知の十七次元成分から局所次元の下界十七が従い、
+上界二十四は定理\ref{thm:fivefold-full-compatibility-bound}による。
+以上で定理\ref{thm:fivefold-constant-common-core}を証明した。
+
+\begin{proposition}\label{prop:fivefold-constant-zero-base-obstruction}
+定数族 $Q_{\alpha,\beta,\gamma}$ の $H$ 同型条件も、$G$ と同じ
+$\alpha,\beta$ の交換だけである。零重み三変数は $H$ の標準化でも消えない。
+さらに $(\alpha,\beta,\gamma)\ne(0,0,0)$ なら
+\[
+ Q_{0,0,0}\notin\overline{H\cdot Q_{\alpha,\beta,\gamma}}.
+\]
+\end{proposition}
+\begin{proof}
+定数双ベクトルでは一様拡大が $\delta_t^*q=t^{-2}q$ と作用するので、
+複素数上の非零スカラー倍は既に $G$ 共役であり、$H$ 軌道と $G$ 軌道が一致する。
+同型条件は定理\ref{thm:fivefold-constant-semisimple-orbits}による。
+これらの軌道は全て十次元であり、軌道閉包の境界に同じ次元の別軌道は入らない。
+\end{proof}
+
+十九成分を $Q_{0,0,0}$ に結ぶのは非定数構造の評価退化であり、
+他の定数正規形を同点へ標準化したものではない。
+全尽性には、零基底三変数への全依存、跳躍直線 $\alpha=\beta=1$、
+三パラメータ正規形の外にある $yz=0$ 部分、水平成分が冪零または零の層を残す。
+未知の全成分の一点捕捉は未証明である。
+
+\paragraph{厳密検証}
+\texttt{scripts/verify\_fivefold\_constant\_core.py} は全Euler模型から標本を復元し、
+内在的Jacobi、線形作用七列と評価五列、Cartan族の方向、十七個の非零小行列式を再計算する。
+さらに\eqref{eq:fivefold-constant-affine-evaluation}の三パラメータ恒等式、
+$L,V$ の全126 Euler共役と\eqref{eq:fivefold-constant-LV-curves}の全係数変換を検証する。
+証明書は \texttt{certificates/fivefold\_constant\_core.json} である。
+包含は厳密計算に上の優越性・退化の証明を併用した結果であり、形式証明器による確認ではない。

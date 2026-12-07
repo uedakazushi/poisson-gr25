@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-07 / v0.25
+% 2026-12-08 / v0.33
 \section{階数三適合条件と全局所次元の上界}
 \label{sec:fivefold-rank-three}
 
@@ -134,7 +134,10 @@ $3+16+10=29$ の上界を得る。
 
 必要完全交叉 $Y$ の正規整性を、適合条件の空間 $Z$ や全Poisson局所環の正規整性へ
 読み替えることはできない。$Z$ には選択したpivot行が退化する部分も含まれる。
-階数三開の既約成分、重み四・五、零重み依存と全成分の尽性は残る。
+第\ref{sec:fivefold-linear-cover}節では十九線形チャートで階数三開全体を覆い、
+第\ref{sec:fivefold-compatibility-bound}節では全拡大小行列式を用いて全局所上界を二十四へ強める。
+零基底に固定した重み四・五の全生成式も第\ref{sec:fivefold-positive-model}節で構成する。
+階数三開の全ファイバーの既約分解、零重み依存と全成分の尽性は残る。
 
 再現用コードは \path{scripts/verify_fivefold_rank_three.py}、
 非零小行列式の証明書は \path{certificates/fivefold_rank_three.json} に置く。

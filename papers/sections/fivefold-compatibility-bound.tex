@@ -1,0 +1,163 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.33
+\section{全階数三適合条件による局所次元上界二十四}
+\label{sec:fivefold-compatibility-bound}
+
+第\ref{sec:fivefold-rank-three}節の全重み三模型を
+\[
+ q_0(x),q_1(x),q_2(x),p(x),\qquad M(x)y+c(x),
+ \quad x\in\A^{22},\quad y\in\A^3
+\]
+と書く。$M$ は $48\times3$ の一次行列、$c$ は三次列ベクトルである。
+本節では一つのpivotに付随する四十五本だけでなく、
+拡大行列の\emph{全ての} $4\times4$ 小行列式を用いた必要閉集合
+\begin{equation}\label{eq:fivefold-all-compatibility-locus}
+ Z_{\mathrm{comp}}
+ =V\bigl(q_0,q_1,q_2,p,I_4([M\mid c])\bigr)\subset\A^{22}
+\end{equation}
+を考える。全小行列式を巨大な展開として保存する必要はない。
+固定した十一変数線形切断上で、一次syzygyから得られる四次式を利用する。
+
+\begin{theorem}\label{thm:fivefold-full-compatibility-bound}
+全階数三適合条件の必要閉集合は
+\[
+                 \dim Z_{\mathrm{comp}}\le11
+\]
+を満たす。従って零重み三方向と軌道十方向を戻した全Poisson局所環について
+\[
+                 \dim_{Q_{000}}\mathcal P_5\le24
+\]
+である。これは全必要閉集合と全局所環の次元上界であり、
+その既約成分の分解や上界の鋭さを主張するものではない。
+\end{theorem}
+
+\subsection{切断上の一次syzygyと四次適合式}
+
+検証器に保持した整数係数の単射
+$A:\A^{11}\hookrightarrow\A^{22}$ を固定し、$x=Au$ とする。
+$S=\Q[u_0,\ldots,u_{10}]$、$M_A=M(Au)$、$c_A=c(Au)$ とおく。
+一次行ベクトルを $M_A$ に掛ける係数写像は
+\begin{equation}\label{eq:fivefold-section-syzygy-map}
+ \Phi_A:S_1^{48}\longrightarrow S_2^3,\qquad r\longmapsto rM_A
+\end{equation}
+であり、その行列 $B$ は $198\times528$ である。
+標準基底を、始域では $u_\ell$ を第 $i$ 成分に置く順序
+$(i,\ell)$、終域では三つの成分と二次単項式の順序で取る。
+添字は零から始め、二次単項式は非減少添字列の辞書式順に並べる。
+
+\begin{lemma}\label{lem:fivefold-section-quartic-certificate}
+写像\eqref{eq:fivefold-section-syzygy-map}は全射である。
+その核の次の $330$ 本の一次syzygy $r_j$ に対し、
+\[
+ J_A=\bigl(q_0(Au),q_1(Au),q_2(Au),p(Au),r_j(u)c_A(u)\bigr)
+ \subset S
+\]
+は $S_5\subset J_A$ を満たす。特に $V(J_A)=\{0\}$ である。
+\end{lemma}
+\begin{proof}
+列集合
+\[
+ P=\{0,1,\ldots,194,198,199,231\}
+\]
+を選び、$B_P$ を対応する $198\times198$ 小行列とする。
+全入力の分母は素数 $32003$ と互いに素であり、計算で
+\[
+                 \det(B_P)\equiv6599\pmod{32003}
+\]
+を得る。従って $B_P$ は $\Z_{(32003)}$ 上で可逆であり、
+$\Phi_A$ は $\Q$ 上でも全射である。
+
+各非pivot列 $j$ に対し、始域の基底ベクトルを用いて
+\[
+ r_j=e_j-\sum_{a=0}^{197}(B_P^{-1}B_j)_a e_{P_a}
+\]
+と定義する。これは $\Q$ 上の厳密な一次syzygyであり、
+全ての係数は $\Z_{(32003)}$ に属する。
+非pivot列は $528-198=330$ 本なので、これらが核の基底となる。
+対応する $r_jc_A$ は四次式である。
+
+三つの二次式、一つの三次式、三百三十の四次式の
+次数五の単項式倍を並べる。行数と列数は
+\[
+ 3\binom{13}{3}+\binom{12}{2}+330\cdot11=4554,
+ \qquad \binom{15}{5}=3003
+\]
+である。証明書に保持した $3003$ 行からなる正方小行列の行列式は
+\[
+                         28518\pmod{32003}
+\]
+となり、非零である。
+$B_P^{-1}$ の分母もこの素数と互いに素なので、
+これは上に定義した\emph{有理係数}のMacaulay行列の非零小行列式である。
+従って次数五の写像は $\Q$ 上で全射となり、$S_5\subset J_A$ を得る。
+有限体で零となる小行列式から標数零の階数上界を推論する操作は用いていない。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-full-compatibility-bound}の必要閉集合の上界]
+まず $u\ne0$ なら $\operatorname{rank}M_A(u)=3$ であることを示す。
+$u_\ell\ne0$ となる座標を選ぶ。
+$\Phi_A$ の全射性により、三つの標準行ベクトル $e_k$ に対して
+$r_{\ell k}M_A=u_\ell^2e_k$ となる一次行ベクトルが存在する。
+これを $u$ で評価すると、$M_A(u)$ の行空間は $\C^3$ 全体となる。
+
+もし $u\ne0$ かつ $Au\in Z_{\mathrm{comp}}$ なら、
+全 $4\times4$ 拡大小行列式の消失と $\operatorname{rank}M_A(u)=3$ により
+$M_A(u)y+c_A(u)=0$ は可解である。
+全てのsyzygyは $r_jM_A=0$ を満たすため、$r_j(u)c_A(u)=0$ が従う。
+前三二次式と純三次式も消えるので、これは
+補題\ref{lem:fivefold-section-quartic-certificate}に反する。
+従って
+\[
+                  \operatorname{Proj}Z_{\mathrm{comp}}\cap\PP^{10}=\varnothing
+                  \quad\text{in }\PP^{21}.
+\]
+射影次元定理より $\dim\operatorname{Proj}Z_{\mathrm{comp}}\le10$、
+すなわち $\dim Z_{\mathrm{comp}}\le11$ である。
+\end{proof}
+
+\subsection{全通常接錐への持上げ}
+
+\begin{proof}[定理\ref{thm:fivefold-full-compatibility-bound}の全局所上界]
+零重み三変数を $z$ と書く。
+全像消去後の重み三残余は
+\[
+               F_3(z,x,y)=M_z(x)y+c_z(x)
+\]
+の形であり、係数は $z=0$ で正則、$x$ に関する次数は順に一と三である。
+任意の四行について、拡大行列 $[M_z\mid c_z]$ の最後の列へ
+前三列の $y$ による線形結合を加えると、その列は $F_3$ となる。
+従って対応する小行列式は全残余idealに属する。
+零基底で非零の小行列式について、その通常初期項は
+$[M\mid c]$ の対応する六次小行列式である。
+零基底で恒等零の場合、その特殊化は必要条件を加えない。
+この議論は全ての四行に同時に適用できる。
+
+第\ref{sec:fivefold-rank-three}節で示した通り、全通常二次錐の被約台では
+$y=0$ かつ $q_0(x)=q_1(x)=q_2(x)=0$ である。
+純三次障害の持上げの初期項は $p(x)$ と $zxy$ 型の項との和なので、
+$y=0$ の被約台上では $p(x)=0$ も必要となる。
+よって全通常接錐の被約台は
+\[
+                 \A^3_z\times Z_{\mathrm{comp}}\times\{0\}_y
+\]
+に含まれる。局所環と通常接錐の次元は等しいため、
+平滑な軌道十方向を含めて
+\[
+               \dim_{Q_{000}}\mathcal P_5\le10+3+11=24
+\]
+を得る。
+ここでは切断上で作った四次式を、そのまま全相対idealの式と見なしていない。
+全相対idealへの持上げに用いるのは拡大小行列式であり、
+四次式はその必要閉集合の線形切断が空であることを証明するために使った。
+\end{proof}
+
+\paragraph{再現と残る問題}
+\path{scripts/verify_fivefold_compatibility_bound.py} は
+全Euler模型から重み三の全行を再構成し、
+切断の単射性、syzygyを定義する非零小行列式、
+次数五の選択正方行列の行列式を通常実行でも検証する。
+証明書は \path{certificates/fivefold_compatibility_bound.json} である。
+十一変数切断の係数、列選択、行選択を保持し、
+巨大な有理係数syzygyや展開した全小行列式は重複保存しない。
+本節では階数三開の既約分解、重み四・五および零重み依存を含めた
+全Poisson成分の尽性は決定していない。

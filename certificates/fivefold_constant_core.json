@@ -1,0 +1,2759 @@
+{
+  "date": "2026-12-08",
+  "version": "0.33",
+  "field": "Q; L curve additionally Q(sqrt(2))",
+  "intrinsic_Euler_dimension": 126,
+  "constant_coordinate_order": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "linear_isotropy_Lie_indices": [
+    0,
+    4,
+    8,
+    9,
+    12,
+    13,
+    14
+  ],
+  "linear_isotropy_chart_matrices": [
+    [
+      [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-5",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-5"
+      ]
+    ]
+  ],
+  "dominance_witnesses": [
+    {
+      "component": "C17_Ga",
+      "source": "fivefold_affine_nonintegrable:sample_Euler_coordinates",
+      "membership_label": "thm:fivefold-seventh-component",
+      "Euler_coordinates": [
+        [
+          26,
+          "-8"
+        ],
+        [
+          29,
+          "2"
+        ],
+        [
+          34,
+          "-1"
+        ],
+        [
+          51,
+          "-1"
+        ],
+        [
+          53,
+          "3"
+        ],
+        [
+          54,
+          "3"
+        ],
+        [
+          64,
+          "-1"
+        ],
+        [
+          83,
+          "-2"
+        ],
+        [
+          94,
+          "1"
+        ],
+        [
+          97,
+          "2"
+        ],
+        [
+          101,
+          "1"
+        ],
+        [
+          102,
+          "1"
+        ],
+        [
+          103,
+          "-1"
+        ],
+        [
+          105,
+          "1"
+        ],
+        [
+          106,
+          "1"
+        ],
+        [
+          125,
+          "1"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "4480",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C16_1M",
+      "source": "fivefold_one_positive:samples.minus",
+      "membership_label": "thm:fivefold-one-three-new-components",
+      "Euler_coordinates": [
+        [
+          0,
+          "6"
+        ],
+        [
+          4,
+          "1"
+        ],
+        [
+          6,
+          "12"
+        ],
+        [
+          10,
+          "1"
+        ],
+        [
+          13,
+          "-5"
+        ],
+        [
+          15,
+          "7"
+        ],
+        [
+          20,
+          "1/2"
+        ],
+        [
+          23,
+          "1"
+        ],
+        [
+          26,
+          "1"
+        ],
+        [
+          32,
+          "-8"
+        ],
+        [
+          37,
+          "-12"
+        ],
+        [
+          41,
+          "-3"
+        ],
+        [
+          44,
+          "5"
+        ],
+        [
+          48,
+          "-16"
+        ],
+        [
+          49,
+          "-2"
+        ],
+        [
+          55,
+          "-1/2"
+        ],
+        [
+          56,
+          "2"
+        ],
+        [
+          63,
+          "-1/2"
+        ],
+        [
+          65,
+          "1"
+        ],
+        [
+          74,
+          "-2"
+        ],
+        [
+          81,
+          "-2"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          88,
+          "-1/2"
+        ],
+        [
+          92,
+          "1"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "8"
+        ],
+        [
+          119,
+          "1/2"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-101831933952000000",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_rho",
+      "source": "verify_fivefold_cubic_thickness.family(2)",
+      "membership_label": "thm:fivefold-cubic-thickness",
+      "Euler_coordinates": [
+        [
+          55,
+          "-1/2"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          88,
+          "-1/8"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "8"
+        ],
+        [
+          119,
+          "2"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-41203125/64",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_rho2",
+      "source": "fivefold_rho_stabilizers:representatives.p3",
+      "membership_label": "cor:fivefold-ten-components",
+      "Euler_coordinates": [
+        [
+          35,
+          "2"
+        ],
+        [
+          55,
+          "-1/2"
+        ],
+        [
+          67,
+          "1"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          88,
+          "-1/4"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "8"
+        ],
+        [
+          119,
+          "1"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-516195/4",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_rho1",
+      "source": "fivefold_rho_stabilizers:representatives.p4",
+      "membership_label": "cor:fivefold-ten-components",
+      "Euler_coordinates": [
+        [
+          55,
+          "-1/2"
+        ],
+        [
+          70,
+          "1"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          88,
+          "-1/6"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "8"
+        ],
+        [
+          119,
+          "3/2"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-408381440/81",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_rho_minus",
+      "source": "fivefold_rho_stabilizers:representatives.p_minus",
+      "membership_label": "prop:fivefold-rho-negative-component",
+      "Euler_coordinates": [
+        [
+          42,
+          "-3"
+        ],
+        [
+          43,
+          "-1/16"
+        ],
+        [
+          55,
+          "-1/2"
+        ],
+        [
+          73,
+          "1/16"
+        ],
+        [
+          75,
+          "1/32"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          88,
+          "1/4"
+        ],
+        [
+          91,
+          "1"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "8"
+        ],
+        [
+          119,
+          "-1"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-1723483865668905/8388608",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_rho0",
+      "source": "fivefold_rho_stabilizers:representatives.p0",
+      "membership_label": "thm:fivefold-negative-point",
+      "Euler_coordinates": [
+        [
+          55,
+          "-1/2"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          88,
+          "1/4"
+        ],
+        [
+          90,
+          "1/32"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "8"
+        ],
+        [
+          106,
+          "1"
+        ],
+        [
+          119,
+          "-1"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-256025/8",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_1_0T",
+      "source": "fivefold_torus_geometry:axis=0,t=3",
+      "membership_label": "thm:fivefold-rho-zero-torus-global",
+      "Euler_coordinates": [
+        [
+          19,
+          "1"
+        ],
+        [
+          45,
+          "-1"
+        ],
+        [
+          52,
+          "2"
+        ],
+        [
+          62,
+          "-1"
+        ],
+        [
+          77,
+          "-3"
+        ],
+        [
+          82,
+          "1"
+        ],
+        [
+          93,
+          "1"
+        ],
+        [
+          95,
+          "-1"
+        ],
+        [
+          103,
+          "8"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "nonzero_minor_determinant": "-2942352000",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_n_0T",
+      "source": "fivefold_torus_geometry:axis=1,t=3",
+      "membership_label": "thm:fivefold-rho-zero-torus-global",
+      "Euler_coordinates": [
+        [
+          19,
+          "1"
+        ],
+        [
+          45,
+          "5"
+        ],
+        [
+          52,
+          "-1"
+        ],
+        [
+          62,
+          "-1"
+        ],
+        [
+          77,
+          "-3"
+        ],
+        [
+          82,
+          "1"
+        ],
+        [
+          93,
+          "1"
+        ],
+        [
+          95,
+          "-1"
+        ],
+        [
+          103,
+          "8"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "nonzero_minor_determinant": "933573427200",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_2_0T",
+      "source": "fivefold_torus_geometry:axis=2,t=3",
+      "membership_label": "thm:fivefold-rho-zero-torus-global",
+      "Euler_coordinates": [
+        [
+          19,
+          "1"
+        ],
+        [
+          45,
+          "-1"
+        ],
+        [
+          52,
+          "-1"
+        ],
+        [
+          62,
+          "-1"
+        ],
+        [
+          77,
+          "3"
+        ],
+        [
+          82,
+          "1"
+        ],
+        [
+          93,
+          "1"
+        ],
+        [
+          95,
+          "-1"
+        ],
+        [
+          103,
+          "8"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "nonzero_minor_determinant": "-17993318400",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_1_0Sp",
+      "source": "fivefold_sp_geometry:curve=1,s=2",
+      "membership_label": "thm:fivefold-zero-two-global",
+      "Euler_coordinates": [
+        [
+          19,
+          "-2"
+        ],
+        [
+          29,
+          "-8"
+        ],
+        [
+          45,
+          "-2"
+        ],
+        [
+          52,
+          "3"
+        ],
+        [
+          62,
+          "2"
+        ],
+        [
+          77,
+          "-3"
+        ],
+        [
+          82,
+          "15"
+        ],
+        [
+          93,
+          "2"
+        ],
+        [
+          95,
+          "-7"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-12250974781440000",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C15_2_0Sp",
+      "source": "fivefold_sp_geometry:curve=2,s=2",
+      "membership_label": "thm:fivefold-zero-two-global",
+      "Euler_coordinates": [
+        [
+          19,
+          "2"
+        ],
+        [
+          29,
+          "-8"
+        ],
+        [
+          45,
+          "2"
+        ],
+        [
+          52,
+          "-5"
+        ],
+        [
+          62,
+          "-2"
+        ],
+        [
+          77,
+          "5"
+        ],
+        [
+          82,
+          "-1"
+        ],
+        [
+          93,
+          "6"
+        ],
+        [
+          95,
+          "9"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "20724056064000000",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C17_K",
+      "source": "fivefold_kernel_boundary:samples.plane",
+      "membership_label": "thm:fivefold-kernel-boundary-completion;cor:fivefold-six-components",
+      "Euler_coordinates": [
+        [
+          1,
+          "-1/8"
+        ],
+        [
+          2,
+          "3/8"
+        ],
+        [
+          7,
+          "-3/16"
+        ],
+        [
+          10,
+          "1/4"
+        ],
+        [
+          11,
+          "3/4"
+        ],
+        [
+          13,
+          "1/8"
+        ],
+        [
+          14,
+          "-5/4"
+        ],
+        [
+          15,
+          "1/4"
+        ],
+        [
+          19,
+          "1/4"
+        ],
+        [
+          22,
+          "-1/2"
+        ],
+        [
+          23,
+          "-1/8"
+        ],
+        [
+          25,
+          "1"
+        ],
+        [
+          26,
+          "9/8"
+        ],
+        [
+          27,
+          "1/4"
+        ],
+        [
+          28,
+          "1/4"
+        ],
+        [
+          29,
+          "3/4"
+        ],
+        [
+          31,
+          "5/4"
+        ],
+        [
+          32,
+          "-3/2"
+        ],
+        [
+          35,
+          "1"
+        ],
+        [
+          41,
+          "-1/4"
+        ],
+        [
+          42,
+          "-1/2"
+        ],
+        [
+          45,
+          "-1/4"
+        ],
+        [
+          47,
+          "1/2"
+        ],
+        [
+          48,
+          "3"
+        ],
+        [
+          51,
+          "1/2"
+        ],
+        [
+          52,
+          "1/4"
+        ],
+        [
+          53,
+          "1"
+        ],
+        [
+          61,
+          "1/2"
+        ],
+        [
+          64,
+          "-1/2"
+        ],
+        [
+          67,
+          "3/2"
+        ],
+        [
+          77,
+          "1/4"
+        ],
+        [
+          82,
+          "1/2"
+        ],
+        [
+          83,
+          "-2"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          95,
+          "-1/2"
+        ],
+        [
+          97,
+          "2"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          101,
+          "1"
+        ],
+        [
+          102,
+          "1"
+        ],
+        [
+          103,
+          "-1/2"
+        ],
+        [
+          105,
+          "1"
+        ],
+        [
+          106,
+          "1"
+        ],
+        [
+          109,
+          "1"
+        ],
+        [
+          125,
+          "1"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-6676675645995/268435456",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C16_K28",
+      "source": "fivefold_kernel_boundary:samples.Z_axis",
+      "membership_label": "thm:fivefold-kernel-boundary-completion;cor:fivefold-six-components",
+      "Euler_coordinates": [
+        [
+          0,
+          "-9/32"
+        ],
+        [
+          1,
+          "25/16"
+        ],
+        [
+          3,
+          "-9/16"
+        ],
+        [
+          5,
+          "9/4"
+        ],
+        [
+          7,
+          "-3/16"
+        ],
+        [
+          10,
+          "1/4"
+        ],
+        [
+          11,
+          "3/4"
+        ],
+        [
+          13,
+          "1/8"
+        ],
+        [
+          14,
+          "-5/4"
+        ],
+        [
+          15,
+          "1/4"
+        ],
+        [
+          16,
+          "3/2"
+        ],
+        [
+          17,
+          "-6"
+        ],
+        [
+          19,
+          "1/4"
+        ],
+        [
+          20,
+          "1"
+        ],
+        [
+          22,
+          "-71/16"
+        ],
+        [
+          23,
+          "-1/8"
+        ],
+        [
+          24,
+          "15/16"
+        ],
+        [
+          25,
+          "-13/8"
+        ],
+        [
+          26,
+          "171/8"
+        ],
+        [
+          27,
+          "1/4"
+        ],
+        [
+          28,
+          "-43/8"
+        ],
+        [
+          29,
+          "81/4"
+        ],
+        [
+          30,
+          "39/8"
+        ],
+        [
+          31,
+          "27/2"
+        ],
+        [
+          32,
+          "-149/2"
+        ],
+        [
+          33,
+          "7/8"
+        ],
+        [
+          34,
+          "-21/4"
+        ],
+        [
+          35,
+          "21/2"
+        ],
+        [
+          41,
+          "-1/4"
+        ],
+        [
+          42,
+          "-1/2"
+        ],
+        [
+          45,
+          "-1/4"
+        ],
+        [
+          47,
+          "1/2"
+        ],
+        [
+          48,
+          "3"
+        ],
+        [
+          51,
+          "1/2"
+        ],
+        [
+          52,
+          "1/4"
+        ],
+        [
+          53,
+          "1"
+        ],
+        [
+          57,
+          "9/8"
+        ],
+        [
+          60,
+          "-1/8"
+        ],
+        [
+          61,
+          "-25/4"
+        ],
+        [
+          63,
+          "1"
+        ],
+        [
+          64,
+          "-23/4"
+        ],
+        [
+          65,
+          "-5/4"
+        ],
+        [
+          67,
+          "9"
+        ],
+        [
+          69,
+          "7/4"
+        ],
+        [
+          77,
+          "1/4"
+        ],
+        [
+          82,
+          "1/2"
+        ],
+        [
+          83,
+          "-2"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          89,
+          "2"
+        ],
+        [
+          95,
+          "-1/2"
+        ],
+        [
+          96,
+          "3/4"
+        ],
+        [
+          97,
+          "-1/4"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          100,
+          "-1/4"
+        ],
+        [
+          101,
+          "1"
+        ],
+        [
+          102,
+          "5/2"
+        ],
+        [
+          103,
+          "-27/2"
+        ],
+        [
+          105,
+          "1"
+        ],
+        [
+          106,
+          "5/2"
+        ],
+        [
+          107,
+          "1/2"
+        ],
+        [
+          108,
+          "-15/2"
+        ],
+        [
+          109,
+          "12"
+        ],
+        [
+          110,
+          "-1/2"
+        ],
+        [
+          125,
+          "1"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-4024750391684145/536870912",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "C16_K",
+      "source": "fivefold_kernel_boundary:samples.X_axis",
+      "membership_label": "thm:fivefold-kernel-boundary-completion;cor:fivefold-six-components",
+      "Euler_coordinates": [
+        [
+          0,
+          "-63/20"
+        ],
+        [
+          1,
+          "59/8"
+        ],
+        [
+          2,
+          "1149/5"
+        ],
+        [
+          3,
+          "-63/10"
+        ],
+        [
+          4,
+          "3024/25"
+        ],
+        [
+          5,
+          "-16458/25"
+        ],
+        [
+          7,
+          "3/32"
+        ],
+        [
+          10,
+          "1/16"
+        ],
+        [
+          11,
+          "3/16"
+        ],
+        [
+          13,
+          "-1/4"
+        ],
+        [
+          14,
+          "5/8"
+        ],
+        [
+          15,
+          "1/16"
+        ],
+        [
+          16,
+          "84/5"
+        ],
+        [
+          17,
+          "-388/5"
+        ],
+        [
+          19,
+          "-3/8"
+        ],
+        [
+          20,
+          "56/5"
+        ],
+        [
+          21,
+          "-9/32"
+        ],
+        [
+          22,
+          "-611/40"
+        ],
+        [
+          23,
+          "1/4"
+        ],
+        [
+          24,
+          "69/10"
+        ],
+        [
+          25,
+          "91/20"
+        ],
+        [
+          26,
+          "867/40"
+        ],
+        [
+          27,
+          "-23/16"
+        ],
+        [
+          28,
+          "-629/20"
+        ],
+        [
+          29,
+          "717/20"
+        ],
+        [
+          30,
+          "111/4"
+        ],
+        [
+          31,
+          "-1238/25"
+        ],
+        [
+          32,
+          "4356/25"
+        ],
+        [
+          33,
+          "109/5"
+        ],
+        [
+          34,
+          "-677/10"
+        ],
+        [
+          35,
+          "-332/5"
+        ],
+        [
+          41,
+          "-1/16"
+        ],
+        [
+          42,
+          "-2"
+        ],
+        [
+          45,
+          "3/8"
+        ],
+        [
+          47,
+          "19/8"
+        ],
+        [
+          51,
+          "-5/4"
+        ],
+        [
+          52,
+          "13/8"
+        ],
+        [
+          53,
+          "-4"
+        ],
+        [
+          54,
+          "-48/5"
+        ],
+        [
+          55,
+          "-1/4"
+        ],
+        [
+          57,
+          "9"
+        ],
+        [
+          60,
+          "-67/5"
+        ],
+        [
+          61,
+          "-367/10"
+        ],
+        [
+          62,
+          "1"
+        ],
+        [
+          63,
+          "56/5"
+        ],
+        [
+          64,
+          "-81/10"
+        ],
+        [
+          65,
+          "-26"
+        ],
+        [
+          66,
+          "-4032/25"
+        ],
+        [
+          67,
+          "31644/25"
+        ],
+        [
+          69,
+          "34"
+        ],
+        [
+          70,
+          "1344/25"
+        ],
+        [
+          77,
+          "13/8"
+        ],
+        [
+          83,
+          "-19/4"
+        ],
+        [
+          86,
+          "1"
+        ],
+        [
+          88,
+          "-1/4"
+        ],
+        [
+          89,
+          "112/5"
+        ],
+        [
+          91,
+          "9/8"
+        ],
+        [
+          93,
+          "-1"
+        ],
+        [
+          94,
+          "23/8"
+        ],
+        [
+          96,
+          "102/5"
+        ],
+        [
+          97,
+          "-185/2"
+        ],
+        [
+          99,
+          "-1"
+        ],
+        [
+          100,
+          "-14/5"
+        ],
+        [
+          101,
+          "9/4"
+        ],
+        [
+          102,
+          "-37/5"
+        ],
+        [
+          103,
+          "861/10"
+        ],
+        [
+          105,
+          "9/4"
+        ],
+        [
+          106,
+          "7"
+        ],
+        [
+          107,
+          "20"
+        ],
+        [
+          108,
+          "-667/5"
+        ],
+        [
+          109,
+          "-7528/25"
+        ],
+        [
+          110,
+          "-28/5"
+        ],
+        [
+          119,
+          "1/4"
+        ],
+        [
+          123,
+          "-3/2"
+        ],
+        [
+          125,
+          "3/2"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 10,
+      "actual_Cartan_family_directions": [],
+      "full_dominance_matrix_shape": [
+        10,
+        12
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nonzero_minor_determinant": "-253224583991140502406854268734910219909/16384000000000000",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": true
+    },
+    {
+      "component": "Z0_16",
+      "source": "intrinsic_fivefold:ray=0,Cartan=(1,2,-1)",
+      "membership_label": "thm:fivefold-three-components",
+      "Euler_coordinates": [
+        [
+          19,
+          "5/2"
+        ],
+        [
+          45,
+          "-5"
+        ],
+        [
+          52,
+          "-11/2"
+        ],
+        [
+          62,
+          "-5/2"
+        ],
+        [
+          77,
+          "-17/2"
+        ],
+        [
+          82,
+          "-3/2"
+        ],
+        [
+          93,
+          "5"
+        ],
+        [
+          95,
+          "-7/2"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 9,
+      "actual_Cartan_family_directions": [
+        [
+          [
+            52,
+            "1"
+          ],
+          [
+            77,
+            "-1"
+          ],
+          [
+            82,
+            "1"
+          ],
+          [
+            95,
+            "-1"
+          ]
+        ],
+        [
+          [
+            45,
+            "-5/2"
+          ],
+          [
+            52,
+            "-5/2"
+          ],
+          [
+            77,
+            "-5/2"
+          ],
+          [
+            82,
+            "-5/2"
+          ],
+          [
+            93,
+            "5/2"
+          ],
+          [
+            95,
+            "-5/2"
+          ]
+        ],
+        [
+          [
+            19,
+            "-5/2"
+          ],
+          [
+            52,
+            "5/2"
+          ],
+          [
+            62,
+            "5/2"
+          ],
+          [
+            77,
+            "5/2"
+          ],
+          [
+            82,
+            "-5/2"
+          ],
+          [
+            95,
+            "-5/2"
+          ]
+        ]
+      ],
+      "full_dominance_matrix_shape": [
+        10,
+        15
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12
+      ],
+      "nonzero_minor_determinant": "6619439923200",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": false
+    },
+    {
+      "component": "Z1_16",
+      "source": "intrinsic_fivefold:ray=1,Cartan=(1,2,-1)",
+      "membership_label": "thm:fivefold-three-components",
+      "Euler_coordinates": [
+        [
+          19,
+          "7/2"
+        ],
+        [
+          45,
+          "-5"
+        ],
+        [
+          52,
+          "-13/2"
+        ],
+        [
+          62,
+          "-5/2"
+        ],
+        [
+          77,
+          "-17/2"
+        ],
+        [
+          82,
+          "-3/2"
+        ],
+        [
+          93,
+          "5"
+        ],
+        [
+          95,
+          "-7/2"
+        ]
+      ],
+      "complete_intrinsic_Jacobi_checked": true,
+      "chart_point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant_Poisson_rank": 4,
+      "linear_isotropy_rank": 7,
+      "evaluation_plus_linear_rank": 9,
+      "actual_Cartan_family_directions": [
+        [
+          [
+            52,
+            "1"
+          ],
+          [
+            77,
+            "-1"
+          ],
+          [
+            82,
+            "1"
+          ],
+          [
+            95,
+            "-1"
+          ]
+        ],
+        [
+          [
+            45,
+            "-5/2"
+          ],
+          [
+            52,
+            "-5/2"
+          ],
+          [
+            77,
+            "-5/2"
+          ],
+          [
+            82,
+            "-5/2"
+          ],
+          [
+            93,
+            "5/2"
+          ],
+          [
+            95,
+            "-5/2"
+          ]
+        ],
+        [
+          [
+            19,
+            "-5/2"
+          ],
+          [
+            52,
+            "5/2"
+          ],
+          [
+            62,
+            "5/2"
+          ],
+          [
+            77,
+            "5/2"
+          ],
+          [
+            82,
+            "-5/2"
+          ],
+          [
+            95,
+            "-5/2"
+          ]
+        ]
+      ],
+      "full_dominance_matrix_shape": [
+        10,
+        15
+      ],
+      "nonzero_minor_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12
+      ],
+      "nonzero_minor_determinant": "-9089276620800",
+      "A10_containment_uses_dominance_and_contraction": true,
+      "one_fixed_H_orbit_closure_suffices": false
+    }
+  ],
+  "number_of_distinct_known_components_containing_all_A10": 17,
+  "explicit_affine_component_evaluation": {
+    "source": "pi(2,4,4,4,1)",
+    "evaluation_point": [
+      "-alpha/2",
+      "0",
+      "beta/4",
+      "0",
+      "alpha/2 + beta/8 + gamma/4 - 1/4"
+    ],
+    "linear_mixed_shear": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "beta/2",
+        "-2*alpha",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "beta/2",
+        "-2*alpha",
+        "0",
+        "1"
+      ]
+    ],
+    "normalized_value": "Q_(alpha,beta,gamma)",
+    "whole_three_parameter_identity_checked": true
+  },
+  "remaining_two_constant_curves": [
+    {
+      "component": "C15_1L",
+      "source_certificate": "fivefold_one_stabilizers:representatives.flat",
+      "all_126_Euler_conjugation_rechecked": true,
+      "scalar_normalization": "sqrt(2)/2",
+      "evaluation_point": [
+        "1",
+        "1",
+        "1",
+        "tau",
+        "0"
+      ],
+      "GL2_matrix": [
+        [
+          "2",
+          "-1"
+        ],
+        [
+          "-1",
+          "1"
+        ]
+      ],
+      "induced_linear_chart_matrix": [
+        [
+          "4",
+          "-4",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-2",
+          "3",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-2",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "2",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1"
+        ]
+      ],
+      "horizontal_coefficient_before_scalar_normalization": "2",
+      "mixed_shear": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-2*tau",
+          "tau",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "-2*tau",
+          "tau",
+          "0",
+          "1"
+        ]
+      ],
+      "final_torus_chart_matrix": [
+        [
+          "1/2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/tau",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "2/tau"
+        ]
+      ],
+      "normalized_constant": "Q_(0,0,9 - 16*sqrt(2)/tau**2)",
+      "nonconstant_gamma_map": true,
+      "explicit_Q000_parameter_square": "16*sqrt(2)/9",
+      "whole_Q00gamma_line_in_H_orbit_closure_uses_closedness": true
+    },
+    {
+      "component": "C15_1V",
+      "source_certificate": "fivefold_one_stabilizers:representatives.veronese",
+      "all_126_Euler_conjugation_rechecked": true,
+      "scalar_normalization": "1",
+      "evaluation_point": [
+        "1",
+        "0",
+        "1",
+        "1",
+        "tau"
+      ],
+      "GL2_matrix": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "-1/2"
+        ]
+      ],
+      "induced_linear_chart_matrix": [
+        [
+          "1/4",
+          "1/2",
+          "1/4",
+          "0",
+          "0"
+        ],
+        [
+          "1/4",
+          "0",
+          "-1/4",
+          "0",
+          "0"
+        ],
+        [
+          "1/4",
+          "-1/2",
+          "1/4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/2",
+          "-1/2"
+        ]
+      ],
+      "horizontal_coefficient_before_scalar_normalization": "1",
+      "mixed_shear": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-tau/4",
+          "tau/4",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "-tau/4",
+          "tau/4",
+          "0",
+          "1"
+        ]
+      ],
+      "final_torus_chart_matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-8/tau",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-8/tau"
+        ]
+      ],
+      "normalized_constant": "Q_(0,0,16 - 448/tau**2)",
+      "nonconstant_gamma_map": true,
+      "explicit_Q000_parameter_square": "28",
+      "whole_Q00gamma_line_in_H_orbit_closure_uses_closedness": true
+    }
+  ],
+  "number_of_distinct_known_rank_four_components_through_Q000": 19,
+  "Q000_rank": 4,
+  "Gaussian_C21_excluded_by_rank_at_most_two": true,
+  "common_G_saturation_of_A10_dimension": 13,
+  "common_G_saturation_of_Q00gamma_dimension": 11,
+  "full_local_dimension_at_Q000_lower_bound": 17,
+  "full_local_dimension_upper_bound": 24,
+  "full_local_dimension_upper_bound_reference": "thm:fivefold-full-compatibility-bound",
+  "all_zero_base_parameters_remain_H_moduli": true,
+  "different_Q_alpha_beta_gamma_orbits_cannot_degenerate_to_Q000_uses_equal_orbit_dimensions": true,
+  "unknown_components_are_not_asserted_to_pass_Q000": true,
+  "L_V_containment_of_all_A10_not_determined": true,
+  "formal_proof_assistant_not_used": true
+}

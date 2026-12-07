@@ -1,0 +1,186 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.33
+\section{階数三領域の十九線形チャートと五次適合条件}
+\label{sec:fivefold-linear-cover}
+
+第\ref{sec:fivefold-cubic-obstructions}節の全重み三模型を用いる。
+重み零変数を零に固定し、$R=\Q[x_0,\ldots,x_{21}]$、
+$y=(y_0,y_1,y_2)^{\mathsf T}$ とおく。そのidealは
+\[
+ I_3=(q_0,q_1,q_2,p,M(x)y+c(x))\subset R[y]
+\]
+である。$M$ は四十八行三列の一次行列、$c$ は四十八個の三次式、
+$p$ は純三次障害である。
+既知の命題\ref{prop:fivefold-bilinear-rank}により、階数三領域は
+$\A^{22}\setminus K$ に等しい。
+本節ではこの全領域を十九個の\emph{線形}チャートで覆い、
+三次のpivotが消える部分を残さずに $y$ を消去する。
+
+\subsection{十九個の線形左逆}
+
+添字集合 $J=\{0,\ldots,21\}\setminus\{3,11,15\}$ を取り、
+次の十九個の一次式を定める。
+\begin{equation}\label{eq:fivefold-linear-cover-forms}
+\begin{aligned}
+ \ell_0&=x_0+4x_3-4x_{11}+2x_{15},&
+ \ell_1&=x_1+2x_{11}-x_{15},\\
+ \ell_2&=x_2+2x_3+x_{15},&
+ \ell_{12}&=x_{12}-2x_{15},&
+ \ell_{13}&=x_{13}+x_{15}/2,
+\end{aligned}
+\end{equation}
+残る $j\in J$ では $\ell_j=x_j$ とする。
+これらは線形空間 $K$ のideal $I_K$ の基底である。
+実際、$x=ak_0+bk_1+ck_2\in K$ では
+$(x_3,x_{11},x_{15})=(a,b,c)$ であり、十九式はすべて零となる。
+
+\begin{theorem}\label{thm:fivefold-linear-cover}
+各 $j\in J$ に対し、一次斉次多項式を成分とする三行四十八列行列
+$B_j(x)$ が存在し、$R$ 上で厳密に
+\begin{equation}\label{eq:fivefold-linear-left-inverse}
+                         B_j(x)M(x)=\ell_j(x)^2 I_3
+\end{equation}
+を満たす。従って $U_j=\{\ell_j\ne0\}$ は階数三領域を覆い、
+各チャートにおける全重み三スキームは
+\begin{equation}\label{eq:fivefold-linear-cover-scheme}
+ \operatorname{Spec}\frac{R_{\ell_j}}
+ {(q_0,q_1,q_2,p,\,\ell_j^2c-MB_jc)}
+\end{equation}
+と同型である。逆写像で復元される重み二座標は
+\begin{equation}\label{eq:fivefold-linear-cover-y}
+                            y=-\frac{B_jc}{\ell_j^2}
+\end{equation}
+である。各チャートの適合条件 $\ell_j^2c-MB_jc$ は四十八個の五次斉次式である。
+この同値はスキームとしてのideal等式であり、被約台だけの記述ではない。
+\end{theorem}
+
+\subsection{有限有理線形代数による全左逆の構成}
+
+$e_0,e_1,e_2$ を $R^3$ の基底とし、$M$ の第 $a$ 行を
+$m_a=\sum_{b=0}^2M_{ab}e_b$ と書く。
+本項での次数は $\deg x_i=1$、$\deg e_b=0$ である。
+線形写像
+\begin{equation}\label{eq:fivefold-linear-degree-two-map}
+ \mu_2:R_1^{48}\longrightarrow R_2^3,
+       \qquad (f_a)_a\longmapsto\sum_a f_a m_a
+\end{equation}
+の行列は $759\times1056$ である。
+標準基底は、終域で $x_ax_be_c$、$a\le b$、
+始域で $x_hm_a$ を取る。
+
+\begin{lemma}\label{lem:fivefold-linear-degree-two-rank}
+写像\eqref{eq:fivefold-linear-degree-two-map}の階数は正確に $753$ である。
+その像は、写像
+\[
+ R_2^3\longrightarrow\operatorname{Sym}^2(K^*),\qquad
+ f_0e_0+f_1e_1+f_2e_2\longmapsto f_0|_K
+\]
+の核に等しい。
+\end{lemma}
+\begin{proof}
+全 $m_a$ の第一成分は $K$ 上で零なので、$\mu_2$ の像は表示写像の核に入る。
+$(x_3,x_{11},x_{15})|_K=(a,b,c)$ より制限写像は全射であり、
+終域の次元は六である。従って $\operatorname{rank}\mu_2\le759-6=753$。
+
+他方、検証器は元の全四十八行から $\mu_2$ を有理数上で再構成する。
+証明書に指定した $753\times753$ 小行列の行列式は、
+素数 $32003$ を法として非零である。
+全係数の分母はこの素数と互いに素であるため、同じ行列式は有理数上でも非零となる。
+これにより逆の不等式を得る。
+階数上界は上の制限写像によるものであり、有限体での小行列式の消失には依存しない。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-linear-cover}の証明]
+各 $\ell_j^2e_b$ は補題の制限写像の核に属する。
+従って一次係数 $b_{j,b,a}(x)$ を用いて
+\[
+                   \ell_j^2e_b=\sum_{a=1}^{48}b_{j,b,a}(x)m_a
+\]
+と表せる。これを三行に並べれば $B_j$ が得られる。
+検証器は、補題の非零小行列を用いた\emph{有理数上の}連立一次方程式で
+全五十七個の表示を求め、元の $759$ 係数すべてに代入して等式を照合する。
+よって特定点や有限体だけで成立する左逆ではない。
+
+$F=My+c$、$v=y+B_jc/\ell_j^2$、$g=\ell_j^2c-MB_jc$ と書くと、
+$R_{\ell_j}[y]$ において
+\[
+          B_jF=\ell_j^2v,\qquad
+          g=\ell_j^2F-MB_jF,\qquad
+          F=Mv+g/\ell_j^2
+\]
+が成立する。従って $(F)=(v,g)$ であり、
+$q_0,q_1,q_2,p$ を加えても等式は保たれる。
+これが\eqref{eq:fivefold-linear-cover-scheme}と
+\eqref{eq:fivefold-linear-cover-y}を与える。
+$B_j$ の次数は一、$c$ の次数は三なので、適合式の次数は五である。
+十九個の $\ell_j$ は $I_K$ を生成するため、各 $U_j$ が $K$ の補集合全体を覆う。
+\end{proof}
+
+これらのチャートは、第\ref{sec:fivefold-rank-three}節の単一pivotを用いた
+四十五本の六次式と、共通の定義域上で同じスキームを与える。
+新しい表示では分母の非零条件は一次式だけであり、
+一つの三次pivotが消えることを理由に階数三の点を保留する必要がない。
+各チャートの五次idealの成分分解、重み四・五の条件、
+三つの零重み変数への全依存は別に解く必要がある。
+
+\subsection{二次障害nilmoduleの原点支持部分}
+
+同じ線形代数は、全通常二次障害スキームのnilmoduleをさらに明確にする。
+$R$ 上で
+\[
+          \mathcal N=\operatorname{coker}(M^{\mathsf T}:R^{48}\to R^3)
+\]
+と置く。$e_0\mapsto1$、$e_1,e_2\mapsto0$ による写像を
+$\mathcal N\to R/I_K$ とする。
+
+\begin{proposition}\label{prop:fivefold-linear-finite-module}
+次の次数付き完全列がある。
+\[
+ 0\longrightarrow\mathcal E\longrightarrow\mathcal N
+       \longrightarrow R/I_K\longrightarrow0,
+ \qquad \operatorname{Hilb}_{\mathcal E}(t)=2+15t.
+\]
+$\mathcal E$ は原点に支持される長さ十七の加群であり、
+$\mathfrak m=(x_0,\ldots,x_{21})$ に対し $\mathfrak m^2\mathcal E=0$ である。
+また $q_0,q_1,q_2$ はすでに $\mathcal N$ を零化する。
+従って $A=R/(q_0,q_1,q_2)$ 上で定義した
+定理\ref{thm:fivefold-quadratic-scheme}のnilmoduleは、この $\mathcal N$ と一致する。
+\end{proposition}
+\begin{proof}
+$M$ の第一列が $K$ 上で零であることから表示写像は定義され、明らかに全射である。
+補題\ref{lem:fivefold-linear-degree-two-rank}により、次数二でこれは同型である。
+その核は $e_1,e_2$ の像という次数零の二元と、
+$I_Ke_0$ の像という次数一の元で生成される。
+従って次数二で核が零なら、それ以降の全次数でも零である。
+
+次数零では $\dim\mathcal N_0=3$、$\dim(R/I_K)_0=1$ である。
+次数一では全四十八行が独立なので
+$\dim\mathcal N_1=3\cdot22-48=18$、$\dim(R/I_K)_1=3$ である。
+これで $\operatorname{Hilb}_{\mathcal E}(t)=2+15t$ と
+$\mathfrak m^2\mathcal E=0$ を得る。
+三つの二次式 $q_i$ は $K$ 上で零であり、
+各 $q_ie_b$ は補題の制限写像の核に属するので、すべて $\operatorname{im}\mu_2$ に入る。
+よって $q_i\mathcal N=0$ である。
+\end{proof}
+
+ここでは $y_b$ に対応する $e_b$ の次数を零としている。
+全通常次数で $\deg y_b=1$ と数えるnilidealでは一つの次数移動が入り、
+対応する有限部分のHilbert多項式は $2t+15t^2$ となる。
+この長さ十七は、\emph{全通常二次障害モデルのnilmoduleの原点支持部分}の長さである。
+本節で固定した三つの零重み変数を\emph{二次模型}へ戻すと、
+$\mathcal E$ はその三次元基底への自明な拡張となる。
+長さ十七は各正方向ファイバーでの長さである。
+$\mathcal N$ 自体は三次元支持 $K$ を持ち、有限長ではない。
+また、この十七を全Poissonスキームの一般重複度や
+$Q_{000}$ におけるHilbert--Samuel重複度と同一視しない。
+$K$ 上の全六変数閉制限は命題\ref{prop:fivefold-kernel-full-restriction}の別の計算であり、
+本節の左逆はその代わりにはならない。
+
+\paragraph{再現資産}
+\path{scripts/verify_fivefold_linear_cover.py} は全重み三模型を再構成し、
+小行列の非零性と全五十七表示を厳密に検証する。
+\path{certificates/fivefold_linear_cover.json} には選択した行・列、非零剰余、
+十九個の一次式、左逆の全係数のハッシュを保持する。
+大きな有理係数の展開は通常の保存対象とせず、必要時に
+\texttt{--dump-lifts} で再生成できる。
+形式証明器は用いていない。
