@@ -1,6 +1,6 @@
 # 負の共鳴における平方零三重成分
 
-2026-12-07 / v0.28。
+2026-12-07 / v0.29。
 証明の正本は `papers/sections/fivefold-negative-point.tex` の
 `thm:fivefold-negative-point`、`prop:fivefold-negative-point-leaves`。
 
@@ -22,7 +22,7 @@
 - 全局所環はCohen–Macaulay型2・非Gorenstein、被約台は滑らか。
 - 稠密G軌道を持ち、一般重複度3。
 - 既存C^rho_15とは一般G軌道次元14/15で分離し、他の15次元三成分とは一般重複度1/2と3で分離する。
-- これにより全成分数の下界は12、次元は `21,17×2,16×4,15×5`。全尽性は未決。
+- これにより全成分数の下界は12、次元は `21,17×2,16×4,15×5`。さらに [二トーラス三成分](fivefold_rho_zero_torus.md) を加え、現行下界は15（21,17×2,16×4,15×8）。全尽性は未決。
 
 全直線 q_(-1)+v zeta0 は厳密にPoisson。
 Gのトーラス diag(s^-1,s,1,s,s^-1) は zeta0 に重み−1で作用するので、
