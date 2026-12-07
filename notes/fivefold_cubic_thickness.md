@@ -1,6 +1,6 @@
 # 根基曲線から出る十五次元成分と三重構造
 
-2026-12-07 / v0.27。
+2026-12-07 / v0.28。
 証明の正本は `papers/sections/fivefold-cubic-thickness.tex`、
 `thm:fivefold-cubic-thickness` と `prop:fivefold-rho-normal-representation`。
 
@@ -76,7 +76,7 @@ v→0の極限がrho点なので、q*を含む第三成分もrho点を含む。
 lambda=1/2の全局所環を、lambda=2の三重環で代用しない。
 族の正確八接跳躍値と一般三重環の全成立域、lambda=1,3/2およびその反転対の
 全局所交叉は `notes/fivefold_rho_strata.md` に決定した。
-三つの新15成分を加えた認証済み下界は11である。
+四つの新15成分を加えた認証済み下界は12である。追加の平方零三重成分と全中心・葉は [負共鳴点の三重構造](fivefold_negative_point.md) を参照。
 残る全局所問題はlambda=1/2、−1/2、−1と−1/4に集中する。
 
 ## 再現

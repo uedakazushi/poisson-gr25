@@ -1,0 +1,154 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.28
+\section{四つの稠密軌道の全安定化群}
+\label{sec:fivefold-rho-stabilizers}
+
+$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とし、
+$(g,c)\in H$ は $c\,g^*$ によって双ベクトルへ作用する。
+前節までの代表に加え、
+\[
+ p_0=q_{-1}+E_{106}+\frac1{32}E_{90}
+\]
+とおく。本節では有限成分も含めた全安定化群を決める。
+
+\begin{theorem}\label{thm:fivefold-rho-full-stabilizers}
+四つの代表の全安定化群は次の通りである。
+\[
+\begin{array}{c|c|c}
+ p&\operatorname{Stab}_G(p)&\operatorname{Stab}_H(p)\\ \hline
+ p_3=q_1+2E_{35}+E_{67}&\boldsymbol\mu_3&\mathbb G_m\\
+ p_4=q_{3/2}+E_{70}&\boldsymbol\mu_4&\mathbb G_m\times\boldsymbol\mu_2\\
+ p_-=q_{-1}+\zeta&\{1\}&\mathbb G_m\\
+ p_0&\{1\}&\mathbb G_m
+\end{array}
+\]
+ここで $p_-$ と $\zeta$ は命題\ref{prop:fivefold-rho-negative-component}のものである。
+五次元空間の基底順序を従来と同じ $(0,1,2,3,4)$ とすると、
+全 $H$ 安定化群の元は次の表で尽くされる。
+$t\in\mathbb G_m$、$\varepsilon\in\{1,-1\}$ とする。
+\[
+\begin{array}{c|c|c}
+ p&g\text{ の対角成分}&c\\ \hline
+ p_3&(t,t^2,1,t^{-1},t^{-2})&t^3\\
+ p_4&(t,\varepsilon t,1,t^{-1},\varepsilon t^{-1})&\varepsilon t^2\\
+ p_-&(t^2,t^{-1},1,t^{-2},t)&t\\
+ p_0&(t,1,1,t^{-1},1)&t
+\end{array}
+\]
+各代表の全非零スカラー倍は $G$ 同型であり、$G\cdot p=H\cdot p$ である。
+対応する稠密軌道は順に $G/\boldsymbol\mu_3$、$G/\boldsymbol\mu_4$、$G$、$G$ となる。
+\end{theorem}
+
+\subsection{正規化した安定化Lie代数の中央化群}
+
+命題\ref{prop:fivefold-intrinsic-equations}の全自己同型群を用いる。
+交代形式を $\omega=e_0^*\wedge e_3^*+e_1^*\wedge e_4^*$ とすると、
+その根基は $\mathbb C e_2$ である。
+$G$ の元は、$V/\mathbb C e_2$ 上の $\operatorname{Sp}_4$ 行列、
+根基方向の非零倍率 $\rho$、根基への四つのshearを持つ行列で代表できる。
+この表示の曖昧さは行列全体の $-1$ 倍だけである。
+Euler表示での作用は、九個の線形切断への作用の第四外冪に $\rho^{-2}$ を掛けたものである。
+このtwistは第\ref{sec:fivefold-rho-strata}節で全百二十六方向の微分とも照合した。
+
+四代表すべてで $G$ 安定化Lie代数は零、$H$ 安定化Lie代数は一次元である。
+スカラー成分を一に正規化した生成元の跡零 $G$ 行列は、それぞれ
+\[
+\begin{split}
+ D_3&=\operatorname{diag}(1/3,2/3,0,-1/3,-2/3),\\
+ D_4&=\operatorname{diag}(1/2,1/2,0,-1/2,-1/2),\\
+ D_-&=\operatorname{diag}(2,-1,0,-2,1),\\
+ D_0&=\operatorname{diag}(1,0,0,-1,0).
+\end{split}
+\]
+全十五Lie方向とスカラー方向の核を取り、これらを直接確認する。
+任意の $(g,c)\in\operatorname{Stab}_H(p)$ はこのLie直線を保つ。
+スカラー因子は中心なので共役後もスカラー成分は一であり、
+従って $\operatorname{Ad}(g)D=D$ である。
+跡零代表を使っているため、射影行列のスカラーの曖昧さも生じない。
+よって全安定化群を求めるには、各 $D$ の\emph{全中央化群}を調べればよい。
+Lie代数だけから有限群を推測する議論ではない。
+
+\subsection{相異なる固有値を持つ二点}
+
+$D_3,D_-$ の五固有値は相異なるため、中央化群の代表は
+\[
+               g=\operatorname{diag}(a,b,\rho,a^{-1},b^{-1})
+\]
+で尽くされる。$g^*p=\kappa p$ と書くと、両点の $E_{55}$ 係数から
+$\kappa=(ab)^{-1}$、$E_{103}$ 係数から $\rho^2=1$ を得る。
+$p_3$ の $E_{35}$ 係数は $2a/(b^2\rho)$ なので $a^2=b\rho$。
+$p_-$ の $E_{91}$ 係数は $b/\rho$ なので $ab^2=\rho$ となる。
+行列全体の符号を使い $\rho=1$ とすれば、定理の二つの一径数群が得られる。
+全Euler係数への代入により十分性も確認できる。
+$p_3$ のスカラー指標は $t^3$、$p_-$ では $t$ であるから、
+その核である全 $G$ 安定化群は $\boldsymbol\mu_3$ と自明群である。
+
+\subsection{重複固有値と位数四の安定化群}
+
+$D_4$ の全中央化群の代表は、$\Delta=ad-bc\ne0$ として
+\[
+ g=\begin{pmatrix}
+ a&b&0&0&0\\ c&d&0&0&0\\ 0&0&\rho&0&0\\
+ 0&0&0&d/\Delta&-c/\Delta\\
+ 0&0&0&-b/\Delta&a/\Delta
+ \end{pmatrix}
+\]
+である。$g^*p_4=\kappa p_4$ の $E_{55},E_{103}$ 係数から
+$\kappa=\Delta^{-1}$、$\rho^2=1$ が従う。
+$E_{69},E_{89},E_{70}$ の係数はそれぞれ
+\[
+ -\frac{a(3a^2b-acd+3bc^2)}{3\Delta^3},\qquad
+ \frac{2a(3a^2b+acd+bc^2)}{3\Delta^3},\qquad
+ \frac{a^2(3a^2+2c^2)}{3\Delta^3}
+\]
+である。最後は $\Delta^{-1}\ne0$ に等しいので、
+$a\ne0$ かつ $3a^2+2c^2\ne0$。
+最初の二係数が零であることを加えると $b(3a^2+2c^2)=0$ となり、$b=0$ を得る。
+続いて $c=0$、最後の係数から $d^2=a^2$ が従う。
+従って $\rho=1$ に正規化した全解は
+\[
+ g=\operatorname{diag}(t,\varepsilon t,1,t^{-1},\varepsilon t^{-1}),
+ \qquad c=\varepsilon t^2
+\]
+であり、全係数への代入は恒等的に成立する。
+これらの積は $(t,\varepsilon)(t',\varepsilon')=(tt',\varepsilon\varepsilon')$ である。
+スカラー指標の核は $t^4=1$、$\varepsilon=t^2$ であり、
+$\operatorname{diag}(i,-i,1,-i,i)$ が生成する巡回群 $\boldsymbol\mu_4$ となる。
+この行列の平方は射影的にも単位元ではない。
+
+\subsection{根基へのshearを持つ中央化群}
+
+$D_0$ では固有値零の空間が根基を含むので、shearを落としてはならない。
+全中央化群の代表は
+\[
+ g=\begin{pmatrix}
+ a&0&0&0&0\\
+ 0&b&0&0&c\\
+ 0&u&\rho&0&v\\
+ 0&0&0&a^{-1}&0\\
+ 0&d&0&0&e
+ \end{pmatrix},\qquad be-cd=1
+\]
+である。$g^*p_0$ の $E_{72}$ 係数は $d^2\rho/(32a)$ であるから、$d=0$。
+従って $be=1$ であり、$E_{110}$ 係数は $e^2(-32c+v)/(32a)$ なので $v=32c$。
+$E_{55}$ と $E_{99}$ の係数差が $e^2u/(32a)$ であることから $u=0$ を得る。
+これらを代入した $E_{119},E_{90},E_{103},E_{106}$ の係数は
+\[
+ -\frac ea,\qquad \frac{e^2\rho}{32a},\qquad
+ \frac{8e}{a\rho^2},\qquad \frac{e(e+16c)}{a\rho}
+\]
+である。従って $\kappa=e/a$、$e\rho=1$、$\rho^2=1$、$e+16c=\rho$ となり、
+$e=b=\rho$、$c=v=0$ が従う。
+射影的符号を除くと定理に表示した $\mathbb G_m$ だけが残り、
+スカラー指標は $t$ なので全 $G$ 安定化群は自明である。
+これも全係数への代入で十分性を確認する。
+標数零の代数群は滑らかであるから、以上の全幾何点の記述は全安定化群の記述を与える。
+各場合のスカラー指標が全射であることから、定理の軌道とスカラー同型の主張も従う。
+
+$p_3$ の唯一の法接方向
+$\eta+4E_5-4E_{31}$ は、上記対角一径数群の全Euler重みが零なので、
+全有限安定化群 $\boldsymbol\mu_3$ に固定される。
+この記述は稠密軌道上の全安定化群についての結果であり、
+各成分の境界上の全軌道分類を主張していない。
+再現資産は \path{scripts/verify_fivefold_rho_stabilizers.py} と
+\path{certificates/fivefold_rho_stabilizers.json} である。

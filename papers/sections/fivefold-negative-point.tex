@@ -1,0 +1,152 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.28
+\section{負の共鳴における平方零三重成分}
+\label{sec:fivefold-negative-point}
+
+負の共鳴 $\lambda=-1$ には、既存の滑らかな成分とは別の全成分が現れる。
+式\eqref{eq:fivefold-rho-lambda-family}の族に対して
+\[
+ \zeta_0=E_{106}+\frac1{32}E_{90},\qquad p_0=q_{-1}+\zeta_0
+\]
+とおく。
+
+\begin{theorem}\label{thm:fivefold-negative-point}
+$p_0$ における全Poissonスキームの完成局所環は
+\[
+ \widehat{\mathcal O}_{\operatorname{Pois}(Y_5),p_0}
+ \simeq
+ \frac{\mathbb C[[u_1,\ldots,u_{15},x,y]]}{(x^2,xy,y^2)}.
+\]
+従って $p_0$ を通る全既約成分は
+$C^{\rho,0}_{15}=\overline{G\cdot p_0}$ の一つである。
+その一般全接次元は十七、一般 $G/H$ 軌道次元は十五／十五、
+一般重複度は三である。
+被約台は $p_0$ で滑らかであり、全局所環はCohen--Macaulay、型二、非Gorensteinである。
+この成分は既に構成した十一成分と相異なり、$q_{-1}$ と $q_{-1/4}$ を含む。
+\end{theorem}
+
+\begin{proof}
+まず $[q_{-1},\zeta_0]=[\zeta_0,\zeta_0]=0$ を全Euler係数で確認する。
+従って $q_{-1}+v\zeta_0$ は全 $v$ に対する実際のPoisson直線である。
+既存の固定トーラス
+$\operatorname{diag}(s^{-1},s,1,s,s^{-1})$ は $\zeta_0$ に重み $-1$ で作用するので、
+全ての非零 $v$ は一つの $G$ 軌道をなす。
+
+$p_0$ で全百二十六Euler方向のJacobi微分を再構成すると、その階数は百九、
+$G$ 軌道微分の階数は十五となる。
+スカラー方向を加えても軌道の階数は増えず、
+$H$ 安定化Lie代数は $\mathfrak g$ の第十二基底元とスカラー生成元の和で張られる。
+Jacobi微分の核から軌道に独立な二方向 $n_1,n_2$ を選ぶ。
+これらはこの $H$ トーラスに対してともに重み一であり、
+軌道十五方向、二法方向、百九像方向の和は全百二十六方向の直和となる。
+
+各法方向の自己括弧の半分と相互括弧を、Jacobi微分の全像で割る。
+$x^2,xy,y^2$ に対応する三つの像商ベクトルは線形独立である。
+検証器ではEuler列を昇順に消去し、核関係の自由番号 $98,100$ に対応する二方向を採る。
+その全係数と像の選択を証明書に保持する。
+像商の三行から得られる小行列式は
+\[
+                        \frac{88080384}{29791}\ne0
+\]
+である。この計算は全百九像方向を用いており、固定部分への閉制限ではない。
+
+実際の $G$ 作用と、上記の二法・百九像方向を合わせた写像に形式逆関数定理を適用する。
+Poisson条件は群作用で不変なので、十五軌道変数は形式的な自由因子となる。
+選択した百九Jacobi方程式によって百九像変数を一意に消去した後の全残余idealを
+$I\subset S=\mathbb C[[x,y]]$ とする。
+法方向が接方向なので $I\subset\mathfrak m^2$ であり、
+三つの二次像商の独立性により
+\[
+                         I+\mathfrak m^3=\mathfrak m^2
+\]
+が成り立つ。有限生成 $S$ 加群 $\mathfrak m^2/I$ へのNakayamaの補題から
+$I=\mathfrak m^2$ を得る。これが全完成環の表示である。
+
+横断環 $\mathbb C[x,y]/(x,y)^2$ のHilbert関数は $(1,2)$、長さ三、socle次元二である。
+従って唯一成分性、被約台の滑らかさとCohen--Macaulay型が従う。
+十五次元の実 $G$ 軌道がこの唯一成分で開かつ稠密となるので、同じ完成環と重複度が一般点でも得られる。
+既存の次元十六以上の成分とは次元で区別する。
+$C^\rho_{15}$ とは一般 $G$ 軌道次元十四／十五で、
+残る十五次元三成分とは一般重複度一または二／三で区別する。
+最後に直線の極限 $v\to0$ と反転同型から、二つの負共鳴点への包含が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-twelve-components}
+五様体の全被約Poissonスキームは、少なくとも十二個の相異なる既約成分を持つ。
+その次元は
+\[
+ 21,\qquad17,17,\qquad16,16,16,16,\qquad15,15,15,15,15
+\]
+であり、十五次元五成分の一般重複度は三、二、一、一、三である。
+\end{corollary}
+\begin{proof}
+系\ref{cor:fivefold-eleven-components}に定理\ref{thm:fivefold-negative-point}を加える。
+\end{proof}
+
+\subsection{全有理中心と標準チャートの葉}
+
+\begin{proposition}\label{prop:fivefold-negative-point-leaves}
+$p_0$ の標準チャートで
+\[
+ A=a-\frac{d^2}{32},\qquad
+ B=b+\frac{de}{16}+\frac d8,\qquad
+ C=c+\frac{e^2}{64}
+\]
+とおく。この多項式座標における非零括弧は
+\[
+ \{A,B\}=A,\quad\{B,C\}=C,\quad\{A,C\}=-\frac B4,
+ \quad\{d,e\}=-8
+\]
+である。従って
+\[
+ h_0=AC+\frac{B^2}{8},\qquad
+ \mathbb C(Y_5)=\mathbb C(h_0)(A,B,d,e),\qquad
+ Z_{\mathrm{Pois}}\bigl(\mathbb C(Y_5),p_0\bigr)=\mathbb C(h_0).
+\]
+$h_0\ne0$ の各チャートファイバーは一枚の滑らかな四次元葉で、
+$\mathbb G_m\times\mathbb A^3$ を稠密開に持つ。
+零ファイバーの葉は、二次錐の頂点を除いた部分と $\mathbb A^2_{d,e}$ の積からなる四次元葉、
+および頂点と $\mathbb A^2_{d,e}$ の積からなる二次元葉の二つである。
+$C^{\rho,0}_{15}$ の一般構造の葉の閉包は有理四次元多様体である。
+\end{proposition}
+
+\begin{proof}
+元の括弧は
+\begin{align*}
+ \{a,b\}&=a,&\{a,c\}&=-\frac b4-\frac d{32},&\{a,e\}&=-\frac d2,\\
+ \{b,c\}&=c-\frac e{32},&\{b,d\}&=-\frac d2,&\{b,e\}&=\frac e2+1,\\
+ \{c,d\}&=-\frac e4,&\{d,e\}&=-8
+\end{align*}
+であり、他の座標間の括弧は零である。
+表示座標への代入で全括弧を確認する。
+逆変換は $a=A+d^2/32$、$b=B-de/16-d/8$、$c=C-e^2/64$ なので多項式同型である。
+$A\ne0$ では $C=(h_0-B^2/8)/A$ と解け、
+$(A,B/A,d,-e/8)$ が二組の有理Darboux座標になる。
+従ってCasimir条件はこの四変数に関する偏微分の消滅と同値で、全中心が $\mathbb C(h_0)$ と分かる。
+
+各ファイバーは二次曲面 $AC+B^2/8=h_0$ と $\mathbb A^2$ の積である。
+非零ファイバーは滑らかかつ連結で全点階数四、零ファイバーは頂点の外で階数四、
+頂点上で階数二である。これより全チャート葉を得る。
+定理\ref{thm:fivefold-rho-leaves}の $q_{-1}$ のCasimirを $h_{-1}$ と書けば
+\[
+ h_0=h_{-1}+\frac{bd}{32}+\frac{d^2e}{512}+\frac{d^2}{512}.
+\]
+従って $h_0$ は三次切断を $s_8^3$ で割った大域有理関数でもある。
+上の稠密開での有理性と稠密 $G$ 軌道から、一般葉閉包の主張が従う。
+\end{proof}
+
+この積表示から、さらに
+\[
+ \Phi(a,b,c,d,e)=(a,b+d/8,c,d,e)
+\]
+は $p_0$ の標準チャートから $q_{-1}$ の標準チャートへの多項式Poisson同型である。
+全十括弧への直接代入でもこの恒等式を確認できる。
+しかし全Poissonスキームの接空間次元は $p_0$ で十七、$q_{-1}$ で十八なので、
+このチャート同型は $Y_5$ 全体のPoisson同型へ延長できない。
+アフィンチャートのPoisson同型だけでは大域同型や全成分を区別できない具体例となる。
+
+再現コードは \path{scripts/verify_fivefold_negative_point.py}、証明書は
+\path{certificates/fivefold_negative_point.json} である。
+全中心と全チャート葉の決定は、射影境界の全葉分類を意味しない。
+
+全有限安定化群は定理\ref{thm:fivefold-rho-full-stabilizers}で決定する。

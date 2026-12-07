@@ -1,6 +1,6 @@
 # 特別三空間の全閉制限と新しい17・16次元成分
 
-2026-12-07 / v0.27。
+2026-12-07 / v0.28。
 証明の正本は `papers/sections/fivefold-radical-direction.tex`、
 `prop:fivefold-kernel-full-restriction`、`thm:fivefold-kernel-components`、
 `prop:fivefold-radical-full-restriction` と `prop:fivefold-radical-not-free`。

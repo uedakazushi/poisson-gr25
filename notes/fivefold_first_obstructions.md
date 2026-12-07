@@ -1,6 +1,6 @@
 # 五様体の最初の三障害は正規既約完全交叉
 
-2026-12-07 / v0.27。
+2026-12-07 / v0.28。
 証明の正本は `papers/sections/fivefold-first-obstructions.tex`、
 `prop:fivefold-first-obstruction-normal`。
 
@@ -74,4 +74,4 @@ SymPy、python-flint、Singular 4.4.1を用いる。
 [Tag 031S](https://stacks.math.columbia.edu/tag/031S)（Serreの正規性判定）。
 2026-12-07に一次本文を確認した。
 本研究の計算はこの具体的な三障害空間の一様階数と幾何を扱う。
-五様体では [K上の全閉制限](fivefold_radical_direction.md) から17・16次元成分を認証し、[共通点の全完成環](fivefold_kernel_boundary.md) と外積縮約階数28/32によって別の16次元成分も分離した。さらに [非可積分17成分](fivefold_affine_nonintegrable.md) と [三重構造を持つ15成分](fivefold_cubic_thickness.md) と [三共鳴成分・全境界環](fivefold_rho_strata.md) を認証し、全成分は少なくとも十一個（21,17×2,16×4,15×4）となる。尽性は未解決である。
+五様体では [K上の全閉制限](fivefold_radical_direction.md) から17・16次元成分を認証し、[共通点の全完成環](fivefold_kernel_boundary.md) と外積縮約階数28/32によって別の16次元成分も分離した。さらに [非可積分17成分](fivefold_affine_nonintegrable.md) と [三重構造を持つ15成分](fivefold_cubic_thickness.md) と [三共鳴成分・全境界環](fivefold_rho_strata.md) と [平方零三重成分](fivefold_negative_point.md) を認証し、全成分は少なくとも十二個（21,17×2,16×4,15×5）となる。尽性は未解決である。

@@ -1,6 +1,7 @@
-# 十五次元四成分の全有理中心と葉
+# 十五次元成分の全有理中心と葉
 
-2026-12-07 / v0.27。
+2026-12-07 / v0.28。
+本書はq_lambda,p3,p4,p_minusの四成分を扱う。第五成分C^{rho,0}_15の全中心・標準チャートの全葉は [平方零三重成分](fivefold_negative_point.md) に記す。
 証明の正本は `papers/sections/fivefold-rho-leaves.tex`、
 `thm:fivefold-rho-leaves`、`prop:fivefold-rho-zero-leaves`、`thm:fivefold-rho-extra-leaves`。
 

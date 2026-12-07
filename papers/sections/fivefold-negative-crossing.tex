@@ -1,0 +1,165 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.28
+\section{負の共鳴点の全三成分交叉}
+\label{sec:fivefold-negative-crossing}
+
+負の共鳴から得た二成分は、元の三重成分と同じ点を通る。
+本節では零重みの実パラメータを保持し、この点の全完成局所環を決定する。
+
+\begin{theorem}\label{thm:fivefold-negative-crossing}
+$q_{-1}$ における全Poissonスキームの完成局所環は
+\[
+ \widehat{\mathcal O}_{\operatorname{Pois}(Y_5),q_{-1}}
+ \simeq
+ \frac{\mathbb C[[u_1,\ldots,u_{14},z,t,v,w]]}
+ {(zv,zw,tv,v^2w,t^2w,t^3)}.
+\]
+$z=\lambda+1$ は実際の族のパラメータであり、$t,v,w$ の接方向は順に
+$\eta,\zeta,\zeta_0$ である。
+ここで $\eta$ は第\ref{sec:fivefold-cubic-thickness}節、
+$\zeta$ は命題\ref{prop:fivefold-rho-negative-component}、
+$\zeta_0$ は第\ref{sec:fivefold-negative-point}節のものである。
+
+法イデアルのprimary分解は
+\[
+ (zv,zw,tv,v^2w,t^2w,t^3)
+ = (v,w,t^3)\cap(z,w,t)\cap\bigl(z,(t,v)^2\bigr).
+\]
+埋込素はなく、$q_{-1}$ を通る全既約成分は正確に
+\[
+ C^\rho_{15},\qquad C^{\rho,-}_{15},\qquad C^{\rho,0}_{15}
+\]
+の三つである。対応する一般重複度は三、一、三である。
+三つの被約枝は滑らかで、その共通の被約交叉は十四次元の $G$ 軌道である。
+
+上の順序による三組のprimary成分のスキーム論的交叉は、それぞれ
+\[
+ \mathbb C[[u_1,\ldots,u_{14}]],\qquad
+ \mathbb C[[u_1,\ldots,u_{14},t]]/(t^2),\qquad
+ \mathbb C[[u_1,\ldots,u_{14},v]]/(v^2).
+\]
+全完成環はCohen--Macaulay、型三、Hilbert--Samuel重複度七である。
+反転同型により $q_{-1/4}$ においても同じ結論が成り立つ。
+\end{theorem}
+
+\subsection{二つのトーラスと零重みの保持}
+
+$q_{-1}$ の全Jacobi微分の階数は百八、$G/H$ 軌道次元はともに十四である。
+全核の軌道に独立な四方向として
+\[
+ \left.\frac{d q_\lambda}{d\lambda}\right|_{\lambda=-1}
+ =\frac14E_{88}+E_{119},\qquad \eta,\qquad\zeta,\qquad\zeta_0
+\]
+を採る。十四軌道・四法・百八像方向の微分階数は百二十六である。
+全 $H$ 安定化群の中の二つのトーラス
+\[
+ S(s)=\bigl(\operatorname{diag}(s^3,s^{-1},1,s^{-3},s),s^2\bigr),
+ \qquad
+ T(r)=\bigl(\operatorname{diag}(r^{-1},r,1,r,r^{-1}),1\bigr)
+\]
+に対し、法座標の重みは
+\[
+\begin{array}{c|rrrr}
+ &z&t&v&w\\ \hline
+ S&0&2&1&1\\
+ T&0&0&1&-1
+\end{array}
+\]
+となる。全百二十六Euler方向について実際のLie作用とこの重みを照合する。
+像方向には負の重みもあるが、全法変数の重みが非負なので、
+一意な同変形式消去において負重みの像座標は零となる。
+重み零の出発点には、線形近似だけでなく実際の曲線 $q_{-1+z}$ を用いる。
+
+全百八像方程式を一意消去した法イデアルを
+$I\subset\mathbb C[[z,t,v,w]]$ とする。
+重み一、$T$ 指標一の残余方程式は $f(z)v$、指標負一では $g(z)w$ の形に限られる。
+実Poisson直線 $q_{-1}+v\zeta$ と $q_{-1}+w\zeta_0$ により $f(0)=g(0)=0$ である。
+一方、全二次障害
+\[
+ \left[\left.\frac{dq_\lambda}{d\lambda}\right|_{-1},\zeta\right],
+ \qquad
+ \left[\left.\frac{dq_\lambda}{d\lambda}\right|_{-1},\zeta_0\right]
+\]
+のJacobi微分像商はともに非零である。
+検証器はそれぞれ二十五行と二行の非零像商を保持する。
+従って各指標に少なくとも一つ、$z$ の一次係数が非零の残余方程式があり、
+単元を除いて
+\[
+                         zv,\ zw\in I
+\]
+を得る。これは最低次の必要条件だけでなく、全イデアルへの所属である。
+
+\subsection{正重み部分の全有限消去}
+
+$z=0$ で $t,v,w$ に重み二、一、一を与える。
+Euler空間の最大 $S$ 重みは十二である。
+$q_{-1}+t\eta+v\zeta+w\zeta_0$ から始め、
+重み一から十二まで全百八像方向の右逆で二次の像項を順に消す。
+全法変数が正重みなので、この操作は有限回で全形式グラフを与える。
+像座標を零に固定した線形閉切断の計算ではない。
+
+得られるEulerグラフは六十一個のパラメータ単項式を持つ。
+その全自己括弧を、重み二十四まで含めて再計算すると、
+選択した百八像方程式はすべて厳密に零である。
+残余係数の有理数上の線形包は九十五次元であり、全生成式のGr\"obner基底は
+\[
+                           t^3,\quad t^2w,\quad v^2w,\quad tv
+\]
+となる。従って $z=0$ における\emph{全}残余イデアルは
+\[
+                         I_0=(t^3,t^2w,v^2w,tv).
+\]
+全Euler係数、残余生成式、像の選択とイデアル一致を証明書に保持する。
+各次数でのTaylor安定化を全完成環の根拠にはしていない。
+
+\subsection{実パラメータを戻す議論}
+
+$J=(zv,zw)$ とおく。すでに $J\subset I$ を証明したので、
+$\mathbb C[[z,t,v,w]]/J$ 上では、$v$ または $w$ を含む項の係数を $z=0$ に特殊化できる。
+残る純 $t$ 部分の形式グラフは、既存の厳密な相対模型
+\[
+ q_\lambda+t\eta+\frac{2048\lambda}{(2\lambda-1)^2}t^2E_{26}
+\]
+である。全像方程式は恒等的に消え、全Jacobi残余は $t^3$ のみを含み、
+その像商係数は $\lambda=-1$ で非零である。
+
+より明示的に、消去後の生成式を $f_\alpha(z,t,v,w)$ とすると、$J$ を法として
+\[
+ f_\alpha(z,t,v,w)
+ =f_\alpha(0,t,v,w)+zt^3g_\alpha(z,t,v,w)
+\]
+と書ける。$t^3\in I_0$ を表す生成式の係数結合を右辺へ適用すると、
+$t^3(1+zg)\in I/J$ を得る。括弧内は単元なので $t^3\in I/J$ である。
+従って各 $f_\alpha(0,t,v,w)$ も $I/J$ に入り、逆包含も同じ表示から従う。
+これにより
+\[
+                         I=(zv,zw)+I_0
+\]
+を得る。零重みを固定した計算と相対全完成環を区別するために、
+この単元による持上げが必要である。
+
+\subsection{primary成分と厚み}
+
+表示した三つの単項式primaryイデアルの交叉は、生成単項式の最小公倍数を取れば
+$(zv,zw,tv,v^2w,t^2w,t^3)$ に一致する。
+それぞれ $z,v,w$ 軸を台とし、他の変数に関する長さは三、一、三である。
+各軸上の実Poisson族は、順に $q_{-1+z}$、$q_{-1}+v\zeta$、
+$q_{-1}+w\zeta_0$ である。
+既に相異なる全大域成分と認証した三成分に対応するので、
+形式枝の数だけから大域成分を推測する必要はない。
+三つのprimaryイデアルの和を取ると、定理の交叉環を得る。
+
+法環の通常次数Hilbert関数は $1,4,7,7,\ldots$ であり、そのHilbert級数は
+\[
+                             \frac{1+3T+3T^2}{1-T}
+\]
+である。$z+v+w$ は三つの最小素のいずれにも含まれず、埋込素もないので正則元となる。
+その商のHilbert関数は $(1,3,3)$、socle次元は三である。
+従って一次元法環はCohen--Macaulay、型三、重複度七であり、
+十四正則変数を戻しても型と重複度は変わらない。
+最後に定理\ref{thm:fivefold-rho-strata}の反転同型を用いれば $q_{-1/4}$ でも同じ表示を得る。
+
+再現資産は \path{scripts/verify_fivefold_negative_crossing.py} と
+\path{certificates/fivefold_negative_crossing.json} である。
+本節で二つの負共鳴点の全通過成分は尽くしたが、
+$q_{1/2}$ と $q_{-1/2}$ の全局所問題および五様体全体の尽性は別の課題である。

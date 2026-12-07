@@ -1,0 +1,478 @@
+{
+  "version": "v0.28",
+  "date": "2026-12-07",
+  "field": "Q",
+  "representative_Euler_coordinates": [
+    [
+      55,
+      "-1/2"
+    ],
+    [
+      86,
+      "1/2"
+    ],
+    [
+      88,
+      "1/4"
+    ],
+    [
+      90,
+      "1/32"
+    ],
+    [
+      99,
+      "-1/2"
+    ],
+    [
+      103,
+      "8"
+    ],
+    [
+      106,
+      "1"
+    ],
+    [
+      119,
+      "-1"
+    ]
+  ],
+  "line_direction_Euler_coordinates": [
+    [
+      90,
+      "1/32"
+    ],
+    [
+      106,
+      "1"
+    ]
+  ],
+  "all_line_Jacobi_coefficients_zero": true,
+  "line_direction_G_torus_weight": -1,
+  "all_126_Euler_directions_retained": true,
+  "full_image_rank": 109,
+  "full_tangent_dimension": 17,
+  "G_H_orbit_dimensions": [
+    15,
+    15
+  ],
+  "G_Lie_stabilizer_dimension": 0,
+  "H_stabilizer_Lie_relation": [
+    [
+      12,
+      "1"
+    ],
+    [
+      15,
+      "1"
+    ]
+  ],
+  "full_normal_Euler_coordinates": [
+    [
+      [
+        19,
+        "-100/93"
+      ],
+      [
+        29,
+        "-3200/93"
+      ],
+      [
+        42,
+        "6144/31"
+      ],
+      [
+        43,
+        "128/31"
+      ],
+      [
+        45,
+        "-128/93"
+      ],
+      [
+        52,
+        "1024/93"
+      ],
+      [
+        54,
+        "-608/31"
+      ],
+      [
+        62,
+        "280/93"
+      ],
+      [
+        64,
+        "688/31"
+      ],
+      [
+        73,
+        "-128/31"
+      ],
+      [
+        75,
+        "-64/31"
+      ],
+      [
+        77,
+        "-980/93"
+      ],
+      [
+        78,
+        "-8/31"
+      ],
+      [
+        80,
+        "-19/62"
+      ],
+      [
+        82,
+        "464/93"
+      ],
+      [
+        87,
+        "-1"
+      ],
+      [
+        91,
+        "-2048/31"
+      ],
+      [
+        93,
+        "-1048/93"
+      ],
+      [
+        95,
+        "-464/93"
+      ],
+      [
+        98,
+        "1"
+      ]
+    ],
+    [
+      [
+        19,
+        "152/93"
+      ],
+      [
+        29,
+        "-1088/93"
+      ],
+      [
+        34,
+        "16/3"
+      ],
+      [
+        42,
+        "-768/31"
+      ],
+      [
+        43,
+        "-16/31"
+      ],
+      [
+        45,
+        "16/93"
+      ],
+      [
+        52,
+        "-128/93"
+      ],
+      [
+        54,
+        "-2624/93"
+      ],
+      [
+        62,
+        "-128/93"
+      ],
+      [
+        64,
+        "1168/93"
+      ],
+      [
+        69,
+        "1/6"
+      ],
+      [
+        73,
+        "16/31"
+      ],
+      [
+        75,
+        "8/31"
+      ],
+      [
+        77,
+        "-296/93"
+      ],
+      [
+        78,
+        "1/31"
+      ],
+      [
+        80,
+        "7/31"
+      ],
+      [
+        82,
+        "128/93"
+      ],
+      [
+        89,
+        "1/6"
+      ],
+      [
+        91,
+        "256/31"
+      ],
+      [
+        93,
+        "224/93"
+      ],
+      [
+        95,
+        "-128/93"
+      ],
+      [
+        100,
+        "1"
+      ]
+    ]
+  ],
+  "normal_H_torus_weights": [
+    1,
+    1
+  ],
+  "full_coordinate_differential_rank": 126,
+  "image_Euler_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    95,
+    99,
+    101,
+    104,
+    105,
+    107,
+    111,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    121,
+    122
+  ],
+  "quadratic_monomial_order": [
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "quadratic_cokernel_rank": 3,
+  "nonzero_minor_Jacobi_rows": [
+    [
+      0,
+      [
+        0,
+        3,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      1,
+      [
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      4,
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    ]
+  ],
+  "nonzero_minor_matrix": [
+    [
+      "-258048/961",
+      "751104/4805",
+      "-73728/4805"
+    ],
+    [
+      "-21561344/25947",
+      "17047552/129735",
+      "-446464/129735"
+    ],
+    [
+      "-128162/129735",
+      "2239882/4540725",
+      "-67999/4540725"
+    ]
+  ],
+  "nonzero_minor_determinant": "88080384/29791",
+  "full_residual_ideal_via_formal_slice_and_Nakayama": "(x^2,x*y,y^2)",
+  "completed_local_ring": "C[[u1,...,u15,x,y]]/(x^2,x*y,y^2)",
+  "unique_full_component_dimension": 15,
+  "generic_multiplicity": 3,
+  "generic_transverse_Hilbert_function": [
+    1,
+    2
+  ],
+  "Cohen_Macaulay_type": 2,
+  "component_name": "C^{rho,0}_{15}",
+  "full_component_lower_bound": 12,
+  "component_separation": "dimension, general G orbit dimension 15 vs 14, multiplicities 3 vs 1 or 2",
+  "polynomial_product_coordinates": [
+    "a - d**2/32",
+    "b + d*e/16 + d/8",
+    "c + e**2/64",
+    "d",
+    "e"
+  ],
+  "polynomial_product_inverse": {
+    "a": "A + d**2/32",
+    "b": "B - d*e/16 - d/8",
+    "c": "C - e**2/64"
+  },
+  "linear_product_parameter_k": "-1/8",
+  "Casimir": "a*c + a*e**2/64 + b**2/8 + b*d*e/64 + b*d/32 - c*d**2/32 + d**2*e/512 + d**2/512",
+  "global_Casimir_numerator_cubic_section": "s5*s7*s8/32 - s6*s7**2/512 + s7**2*s8/512 + s8*(s0*s8 - s1*s6/64 + s3*s7/32 + 9*s5**2/8)",
+  "global_Casimir_denominator": "s8^3",
+  "all_bracket_and_inverse_identities_verified": true,
+  "rational_function_field": "C(h)(A,B,d,e)",
+  "full_rational_Poisson_centre": "C(h)",
+  "dense_rational_Darboux_coordinates": [
+    "a - d**2/32",
+    "(b + d*e/16 + d/8)/(a - d**2/32)",
+    "d",
+    "-e/8"
+  ],
+  "chart_leaves": "nonzero h: one smooth rational fourfold; zero h: punctured quadric cone times A2 and vertex times A2",
+  "generic_leaf_closure_rational": true,
+  "projective_boundary_leaves_not_classified": true,
+  "polynomial_Poisson_chart_isomorphism_to_q_minus_one": [
+    "a",
+    "b + d/8",
+    "c",
+    "d",
+    "e"
+  ],
+  "q_minus_one_full_tangent_dimension": 18,
+  "chart_isomorphism_does_not_extend_to_global_Poisson_isomorphism": true,
+  "full_finite_stabilizer_not_determined_here": true,
+  "formal_proof_assistant_not_used": true
+}
