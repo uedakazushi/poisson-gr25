@@ -19,7 +19,7 @@
 
 主原稿は [fivefold-constant-intersection.tex](../papers/sections/fivefold-constant-intersection.tex)、主定理 `thm:fivefold-LV-constant-intersection`。原稿に証明があり、全係数恒等式を [検証器](../scripts/verify_fivefold_constant_intersection.py) と [証明書](../certificates/fivefold_constant_intersection.json) で確認する。形式証明器による検証ではない。
 
-## 十定数係数の二進形式
+## 十定数係数の二元形式
 
 定数双ベクトルの係数を次で表す。
 
@@ -145,5 +145,5 @@ python scripts/verify_fivefold_constant_intersection.py
 python scripts/verify_fivefold_component_directions.py
 ```
 
-Python、SymPy、python-flint と現行 Euler 再構成コードを使用する。全十定数係数の変換、全原点安定化群の行列・一次 jet、十五 Lie 場、八次小行列式、標準形の全126 Euler 共役、内在的 Jacobi、全チャート上の二進形式恒等式、既存の全 Q00γ 曲線を通常実行で再計算して証明書と照合する。
+Python、SymPy、python-flint と現行 Euler 再構成コードを使用する。全十定数係数の変換、全原点安定化群の行列・一次 jet、十五 Lie 場、八次小行列式、標準形の全126 Euler 共役、内在的 Jacobi、全チャート上の二元形式恒等式、既存の全 Q00γ 曲線を通常実行で再計算して証明書と照合する。
 第二の検証器は二曲線の全座標、有限指数による軌道除去、全像消去、全127式への代入を再計算する。

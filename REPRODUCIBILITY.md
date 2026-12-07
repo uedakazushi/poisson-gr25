@@ -4,7 +4,7 @@
 
 ## 定数交叉と零基底の実標本
 
-`verify_fivefold_constant_intersection.py` は全原点安定化群の一般行列と一次jet、二元形式の全線形・shear変換、L/V標準形の全評価恒等式、四小行列式、全定数直線の包含と八次元稠密性を検証する。`verify_fivefold_constant_determinantal.py` は小行列式・Hilbert–Burchのsyzygy・全Segre正規化写像・三積式・六導手恒等式・局所根被覆・三単根標本の座標軸idealを有理数上で再構成する。整性・全正規化・導手・一般三単根領域の完成環には本文の証明を併用し、別担当も証明を読解監査した。両検証器は証明書生成と通常照合がPASSした。局所正規化版は別担当も通常実行し、全正規化版は積表と自由加群表示を追加し、生成・通常照合ともPASSした。
+`verify_fivefold_constant_intersection.py` は全原点安定化群の一般行列と一次jet、二元形式の全線形・shear変換、L/V標準形の全評価恒等式、四小行列式、全定数直線の包含と八次元稠密性を検証する。`verify_fivefold_constant_determinantal.py` は小行列式・Hilbert–Burchのsyzygy・全Segre正規化写像・三積式・六導手恒等式・局所根被覆・三単根標本の座標軸idealを有理数上で再構成する。整性・全正規化・導手・一般三単根領域の完成環には本文の証明を併用し、別担当も証明を読解監査した。両検証器は証明書生成と通常照合がPASSした。局所正規化版は別担当も通常実行し、全正規化版は積表と自由加群表示を追加し、生成・通常照合ともPASSした。別担当も全正規化の証明とコードを独立監査し、通常検証を実行してPASSした。
 
 `verify_fivefold_component_directions.py` はL/Vの原点微分が恒等の群作用で軌道方向を除き、全25正法座標と像補正を再構成する。全Jacobiと独立再生成した127式への全代入がQ(√7)上で零となることを確認する。L/Vはいずれもx19=1/4、x4=0に入り、重み付きスカラーε=4でx19=1にできる。これらは実在する全fiberの標本であり、チャート全体の分解や未知成分の捕捉を主張しない。
 
@@ -498,6 +498,13 @@ V5の独立監査では、KoszulとClebsch–Gordanによる表現分解、同�
 latexmk
 ```
 
+共有実行環境で複数のTeX処理が動く場合は、LuaTeX-jaの共有フォントキャッシュの更新によるlatexmkの再実行を避けるため、repo直下から次のように作業別のキャッシュを指定する。
+
+```sh
+mkdir -p build/texmf-var build/tex-cache
+TEXMFVAR="$PWD/build/texmf-var" TEXMFCACHE="$PWD/build/tex-cache" latexmk
+```
+
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-v0.34のL/V定数交叉・全正規化、大域syzygy、x4軸の全局所上界20を統合した主原稿は、LuaLaTeX・BibTeX・latexmkで組版中である。全945ラベル・1155参照、45文献キーを静的に照合し、重複ラベル・未定義参照・引用、変更したMarkdownの参照切れはない。最終組版と追加節の画像確認は、この保存時点では未完了である。実行環境のLaTeX 2026-11-01とnameref 2023-11-26の組合せには、label定義をkernelへ戻すnameref警告一件が既知であり、最終ログで再確認する。PDFとSyncTeXはbuildへ出力しGitでは追跡しない。VS Code UIでの操作は未確認。
+v0.34のL/V定数交叉・全正規化、大域syzygy、x4軸の全局所上界20を統合した主原稿は、LuaLaTeX・BibTeX・latexmkで473ページへ組版した。最終ログに未解決参照・引用、Overfull/Underfull、文字欠落はない。表紙・目次・導入と追加四節の全掲載頁を含む20ページ（1,5,9,13,21–23,198–201,205–206,299–305）を最終PDFから画像化し、数式・表・改頁に支障がないことを確認した。全945ラベル・1155参照、45文献キーを静的に照合し、重複ラベル・未定義参照・引用、変更したMarkdownの参照切れはない。実行環境のLaTeX 2026-11-01とnameref 2023-11-26の組合せでは、label定義をkernelへ戻すnameref警告一件が残る。参照・リンク先は解決しており、この警告を警告なしとは報告しない。作業別のTEXMFVAR/TEXMFCACHEを使った最終latexmkは正常終了した。PDFとSyncTeXはbuildへ出力しGitでは追跡しない。VS Code UIでの操作は未確認。

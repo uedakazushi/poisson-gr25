@@ -1,6 +1,6 @@
 # Q000の全正重みファイバー：127本の明示生成系
 
-2026-12-08 / v0.33
+2026-12-08 / v0.34
 
 ## 対象と到達点
 
@@ -56,6 +56,8 @@ python scripts/verify_fivefold_positive_model.py --export build/q000-positive.si
 127式の値と全126方向からのJacobi係数の両方で確認する。
 標本照合だけで生成性を結論するのではなく、上記Bianchi帰納法と全標的の線形代数を併用する。
 形式証明器による確認ではない。証明の正本は主原稿 `sec:fivefold-positive-model`。
+
+[L/Vからの正規化曲線](fivefold_constant_intersection.md) は全25法座標で構成済みであり、この全127式への厳密な代入でPoisson性を確認した。両者ともx19≠0に入り、ここを成分分解の最初のチャートとする。[大域syzygy](fivefold_global_syzygies.md) の410式は重み三段階を共通に記述するが、全127式を置き換えない。
 
 次は [19個の線形チャート](fivefold_linear_cover.md) の有理消去をこの全生成系へ代入し、
 重み三で可解な基底のうち重み四・五を満たすものを分ける。
