@@ -1,6 +1,6 @@
 # 零共鳴からの三つの二トーラス成分
 
-2026-12-07 / v0.30。
+2026-12-08 / v0.31。
 証明の正本は `papers/sections/fivefold-rho-zero-torus.tex`、
 `thm:fivefold-rho-zero-torus-local`、`thm:fivefold-rho-zero-torus-global`。
 本書では `q0=q_(-1/2)` とする。
@@ -86,11 +86,14 @@ Hスカラーとこの原始的指標でE19/E103係数を1と8に正規化する
 
 pの全局所次元15から既存の次元16以上の成分には属さない。
 既存十五次元五成分は一般G安定化次元が1以下であり、本節の三成分と異なる。
-この三成分にSp4最大トーラス型の二成分を加えた現在の下界は十七（21,17×2,16×4,15×10）である。後二成分と本節の三成分の分離は `fivefold_zero_global.md` に証明する。
+この三成分にSp4最大トーラス型の二成分を加えると、十七成分が得られる。
+後二成分と本節の三成分の分離は `fivefold_zero_global.md` に証明する。
+さらにk=1の新三成分を加えた現在の下界は二十（21,17×2,16×5,15×12）であり、`fivefold_one_positive.md` を参照する。
 
 H一径数作用がQ(1)をQ(s²)へ移すため、三成分全てがq0を含む。
 q0自体の全局所次元15は [真正五次初期式](fivefold_rho_zero_completion.md) で確定する。
-全23変数模型ではd=x3≠0上の正確三枝を `fivefold_zero_decomposition.md` で決定した。d=0側の枝と全冪零構造は未決である。
+全23変数模型のd=x3≠0上の三枝とd=0側の七枝を合わせ、`fivefold_zero_exhaustion.md` は
+全被約十形式枝と正確六大域通過成分を決定する。全primary構造・交叉の厚みは未決である。
 四軸環はeta曲線の非零点での全結果であり、q0の全環とは区別する。
 
 表示族の全パラメータ同型・接層と節点軌道上の正規化は `fivefold_torus_moduli.md`、全有理中心・葉の算術層は `fivefold_torus_geometry.md` に整理する。

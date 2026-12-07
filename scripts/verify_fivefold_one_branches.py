@@ -24,7 +24,7 @@ CERTIFICATE=ROOT/'certificates/fivefold_one_branches.json'
 def encode(row):
     return [[list(i) if isinstance(i,tuple) else i,str(a)] for i,a in sorted(row.items())]
 
-def positive_zero_fiber(E,derivative,normals,weights,export_singular=None):
+def positive_zero_fiber(E,derivative,normals,weights,export_singular=None,return_model=False):
     """Eliminate every positive image weight and retain the entire residual."""
     terms={(i,):n for i,n in enumerate(normals)};brackets={};residuals={};stages=[]
     central=T.weights([1,1,0,-1,-1],2)
@@ -71,7 +71,7 @@ def positive_zero_fiber(E,derivative,normals,weights,export_singular=None):
         code+='ideal I='+',\n'.join(polynomials)+';\n'
         code+='// std(I) and minAssGTZ(I) are optional additional computations.\n'
         path=Path(export_singular);path.parent.mkdir(parents=True,exist_ok=True);path.write_text(code)
-    return {'positive_normal_Euler_coordinates':list(map(encode,normals)),
+    certificate={'positive_normal_Euler_coordinates':list(map(encode,normals)),
       'positive_normal_weights':weights,'all_image_weights_eliminated_through':6,
       'full_Jacobi_weights_checked_through':12,'weight_stages':stages,
       'corrected_bivector_parameter_monomials':262,'full_nonzero_residual_coefficient_rows':715,
@@ -85,8 +85,11 @@ def positive_zero_fiber(E,derivative,normals,weights,export_singular=None):
       'selected_generators_sha256':digest(list(map(encode,selected))),
       'full_relative_zero_base_dependency_not_reconstructed':True,
       'minimal_prime_decomposition_not_certified':True}
+    if return_model:
+        return certificate,{'terms':terms,'generators':selected,'normals':normals,'weights':weights}
+    return certificate
 
-def compute(export_singular=None):
+def compute(export_singular=None,return_model=False):
     E,_,_,lie=R.W.C.chart_model()
     euler=L.Span()
     for i,e in enumerate(E):euler.add(P.sparse_column(e),i)
@@ -198,8 +201,9 @@ def compute(export_singular=None):
             if quotient.add(normal,len(quotient))[0] and w[0]>0:
                 positive_normals.append(normal);positive_weights.append(w[0])
     assert positive_weights==[1]*4+[2]*6+[3]*2+[4]
-    positive=positive_zero_fiber(E,D,positive_normals,positive_weights,export_singular)
-    return {'version':'v0.30','date':'2026-12-07','field':'Q',
+    positive=positive_zero_fiber(E,D,positive_normals,positive_weights,export_singular,return_model)
+    if return_model:positive,model=positive
+    certificate={'version':'v0.30','date':'2026-12-07','field':'Q',
       'base_Euler_coordinates':encode(qr),'base_full_tangent':28,'base_G_H_orbits':[12,12],
       'zero_normal_Euler_coordinates':list(map(encode,zero_normals)),
       'equivariant_zero_normal_Euler_coordinates':list(map(encode,equivariant_zero_normals)),
@@ -225,6 +229,10 @@ def compute(export_singular=None):
       'positive_zero_fiber_full_finite_ideal':positive,
       'positive_zero_fiber_minimal_prime_decomposition_not_certified':True,
       'formal_proof_assistant_not_used':True}
+    if return_model:
+        model.update({'E':E,'lie':lie,'q':q,'q_row':qr,'derivative':D})
+        return certificate,model
+    return certificate
 
 if __name__=='__main__':
     ap=ArgumentParser(description=__doc__);ap.add_argument('--write',action='store_true')

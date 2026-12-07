@@ -4,7 +4,7 @@
 
 ## 結論と証明の所在
 
-`fivefold_zero_decomposition.md` の三つの被約形式枝は、大域的には最初の二枝と第三枝の二クラスになる。これらのH飽和は二つの新しい15次元全成分 `C^{0,Sp}_{15,1}`、`C^{0,Sp}_{15,2}` である。一般全接15、G/H軌道13/14、一般重複度1。Y5の全成分数は少なくとも17（21,17×2,16×4,15×10）へ上がる。全尽性は未決。
+`fivefold_zero_decomposition.md` の三つの被約形式枝は、大域的には最初の二枝と第三枝の二クラスになる。これらのH飽和は二つの新しい15次元全成分 `C^{0,Sp}_{15,1}`、`C^{0,Sp}_{15,2}` である。一般全接15、G/H軌道13/14、一般重複度1。本節の成分を含む十七成分に、`fivefold_one_positive.md` の三成分を加えた現在のY5全成分数下界は20（21,17×2,16×5,15×12）。Y5全体の尽性は未決。
 
 証明は主原稿 `thm:fivefold-zero-two-global` と `cor:fivefold-seventeen-components`。全126 Jacobi方向・全15 Lie方向・全72 transporter idealを有理数上で再構成する独立検証器は `scripts/verify_fivefold_zero_global.py`、証明書は `certificates/fivefold_zero_global.json`。
 

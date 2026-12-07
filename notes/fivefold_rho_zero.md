@@ -51,10 +51,13 @@
 一般G安定化が有限のK由来16成分・共鳴15成分は、近傍全点でGmが残ることから通らない。
 従ってこれらの既存十二成分のうち、この点を通るのはC^rho_15のみである。
 五次初期関係により十六次元以上の通過成分は排除された。
-トーラス安定化型十五次元五成分は `fivefold_rho_zero_torus.md` と `fivefold_zero_global.md` を参照する。現在の既知十七成分のうち、この点を通るのはrhoと五トーラス成分の六つである。
+トーラス安定化型十五次元五成分は `fivefold_rho_zero_torus.md` と `fivefold_zero_global.md` を参照する。
+`fivefold_zero_exhaustion.md` は、この点を通る全成分がrhoと五トーラス成分の正確六つであることを証明する。
 
-**全局所次元は十五。全通過枝の完全な同定と全非被約構造は未決。**
-d=x3≠0上の全分解は `fivefold_zero_decomposition.md` で三枝と決定し、その閉包の一つはpinch point型となる。次はd=0側に含まれる枝と全厚みを決める。
+**全局所次元は十五。全被約形式枝は正確十、全大域通過成分は正確六。**
+d=x3≠0上の三枝は `fivefold_zero_decomposition.md`、d=b=0の三枝は
+`fivefold_zero_residual.md`、d=0,b≠0の四枝と全被覆は `fivefold_zero_exhaustion.md` を参照する。
+七枝は正則、三枝はpinch point型である。全primary構造・埋込素・交叉の厚みは未決。
 全七法には負・零重みがあるため、正重みの有限停止を無条件に使わない。
 
 ## 再現と確認範囲

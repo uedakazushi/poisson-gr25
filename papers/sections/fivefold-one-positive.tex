@@ -1,0 +1,397 @@
+% !TeX root = ../poisson-gr25.tex
+\section{\texorpdfstring{$k=1$}{k=1} の全被約七枝と三つの新成分}
+\label{sec:fivefold-one-positive}
+
+本節では、第\ref{sec:fivefold-rho-one}節の全有限模型の零基底原点上を分解する。
+正十三法の変数を $x_0,\ldots,x_{12}$ と添字を付け直し、その重みを
+\[
+                  (1,1,1,1,2,2,2,2,2,2,3,3,4)
+\]
+とする。すなわち、本節の $x_i$ は同節の $N_{i+3}$ に沿う法座標である。
+重み6までの全像補正を施した双ベクトルを $Q_+(x)$、
+その全Jacobi残余の125生成元のidealを $I_+$ と書く。
+以下で扱うのは、この\emph{全ideal}の被約分解であり、通常二次錐や有限jetの分解ではない。
+
+\begin{theorem}\label{thm:fivefold-one-positive-six}
+複素数上の $\operatorname{Spec}\C[x_0,\ldots,x_{12}]/I_+$ の被約成分は正確六つで、
+その次元は
+\[
+                             5,4,4,4,3,3
+\]
+である。以下に定める五次元グラフ $T$、四次元の二閉包 $B_0,B_1$、
+四次元線形空間 $M$、三次元グラフ $L$、三次元Veronese錐 $V$ がそれらを与える。
+各成分は正重みで同次かつ幾何学的に整であり、原点での完成も整域である。
+\end{theorem}
+
+\subsection{六成分の表示}
+
+$a=x_0,b=x_1,c=x_2,d=x_3$ とおく。五次元成分は
+\begin{equation}\label{eq:fivefold-one-top-graph}
+ T:\quad x_4=ac,\quad x_5=x_6=x_7=0,\quad
+ x_8=3bd+c^2,\quad x_9=x_{10}=x_{11}=0
+\end{equation}
+であり、$a,b,c,d,x_{12}$ が自由である。
+
+$a=b=c=d=0$ に支持された三成分は次の通りである。
+\begin{align}
+ M:\quad&(x_4,\ldots,x_{12})=(-8e,e,3h,h,-16i,i,0,0,j),
+          \label{eq:fivefold-one-M}\\
+ L:\quad&(x_4,\ldots,x_{12})=(0,e,h,h,-32i,i,0,0,-32h^2).
+          \label{eq:fivefold-one-L}
+\end{align}
+$M$ の $e,h,i,j$、$L$ の $e,h,i$ は自由である。
+$V$ では $x_4=0,x_5=e,x_6=x_7=h,x_8=-32i,x_9=i$ とし、
+\[
+ \ell=x_{10},\qquad m=x_{11},\qquad F=x_{12}+32h^2
+\]
+により
+\begin{equation}\label{eq:fivefold-one-Veronese}
+                \operatorname{rank}
+                 \begin{pmatrix}-e&2h&\ell\\2h&2i&m\\\ell&m&F\end{pmatrix}
+                 \le1
+\end{equation}
+と定める。これは $(\alpha,\beta,\gamma)$ に対し
+\[
+ (e,h,i,\ell,m,F)=
+ (-\alpha^2,\alpha\beta/2,\beta^2/2,\alpha\gamma,\beta\gamma,\gamma^2)
+\]
+で与えられる二次Veronese錐である。従って $V$ は正規な三次元整錐である。
+
+残る $B_0,B_1$ は次の明示グラフの正重み飽和閉包として定める。
+まず $a=1$ のチャートで、自由変数を $b,e,u$、$e\ne0$ とし、
+\begin{align*}
+ c_0&=b^2-2bu+2e-3u^2,\\
+ c_1&=-4b^2-32bu-8e-48u^2
+\end{align*}
+と置く。$k=0,1$ に対し
+\begin{align*}
+ v_k&=(2b^2-4bu-2c_k+4e-16u^2)/5,\\
+ d_k&=4b^2u+4bv_k+8bu^2-2c_ku+8eu+2uv_k,\\
+ h_k&=eu,\qquad i_k=ev_k,\\
+ \ell_k&=(i_k-8bh_k+c_ke-6b^2e-12e^2)/2,\\
+ m_k&=(4bi_k-20c_kh_k-9d_ke+8b^2h_k-4b\ell_k-10bc_ke+96eh_k)/2
+\end{align*}
+とし、最後の座標を
+\begin{align*}
+ j_0={}&-\frac e2\bigl(
+ 11b^4+78b^3u+44b^2e+258b^2u^2+156beu+438bu^3\\
+ &\hspace{40mm}+44e^2+212eu^2+287u^4\bigr),\\
+ j_1={}&e\bigl(
+ 24b^4+320b^3u+72b^2e+1472b^2u^2+496beu+2880bu^3\\
+ &\hspace{40mm}+48e^2+696eu^2+2048u^4\bigr)
+\end{align*}
+と定める。全十三座標は
+\begin{equation}\label{eq:fivefold-one-open-graphs}
+ \xi^{(k)}=(1,b,c_k,d_k,4e+c_k,e,0,h_k,
+                     3bd_k+c_k^2-40i_k,i_k,\ell_k,m_k,j_k)
+\end{equation}
+である。$B_k$ は
+\[
+ (\tau,b,e,u)\longmapsto
+             (\tau^{w_i}\xi_i^{(k)})_{0\le i\le12},\qquad \tau e\ne0,
+\]
+の像のZariski閉包とする。したがってその素idealはこの明示的な多項式写像の核で定義される。
+一般点から $\tau=x_0,b=x_1/x_0,e=x_5/x_0^2,u=x_7/x_5$ を復元できるので、
+各閉包は幾何学的に整な四次元多様体である。
+
+\subsection{全125式からの被約分解}
+
+\begin{proof}[定理\ref{thm:fivefold-one-positive-six}の証明]
+次の重み2の三つの多項式を用いる。
+\[
+ U=x_4-4x_5-ac,\qquad V_2=x_6,\qquad
+ W=x_8+40x_9-3bd-c^2.
+\]
+全重み3部分の十式は、可逆な有理係数の行操作により
+\begin{gather}
+ aU, aV_2, bU, dV_2, cW, dW,\notag\\
+ aW+16bV_2,\quad cU+16bV_2,\quad
+ bW+4cV_2,\quad dU-8cV_2
+ \label{eq:fivefold-one-weight3}
+\end{gather}
+になる。この変換では他の正法変数を特殊化していない。
+$a,b,c,d$ の最初の非零座標の順にこれらを解けば $U=V_2=W=0$ となる。
+従って全被約点は
+\[
+                     a=b=c=d=0\quad\text{または}\quad U=V_2=W=0
+\]
+に属する。より強い有限証人として、各積 $a_iR_j$ の平方は
+十式のidealに属する。ここで $a_i\in\{a,b,c,d\}$、$R_j\in\{U,V_2,W\}$ である。
+
+\paragraph{$a=b=c=d=0$ の部分.}
+$r=x_4,e=x_5,v=x_6,h=x_7,s=x_8,i=x_9$ と書く。
+全重み4部分には、非零定数倍を除き
+\begin{gather*}
+ r(r+8e),\quad(s+16i)(s+32i),\quad 2ri+es+32ei,\\
+ (v-h)(s+16i),\quad(v-3h)(s+32i),\\
+ r(s+16i)+128(v-h)(v-3h),\\
+ rv-2rh+4e(v-h),\quad rh+4e(v-h)
+\end{gather*}
+が含まれる。最初の二つの積を四通りに分け、残る式を代入すると、被約台は正確に
+\[
+ B_+: (r,v-h,s+32i)=0,\qquad
+ B_-: (r+8e,v-3h,s+16i)=0
+\]
+の和となる。例えば $r=0,s=-32i$ では $v=h$、または
+$e=i=0,v=3h$ となり、後者は $B_-$ に属する。他の三通りも同様である。
+二線形idealの交叉の各生成元の平方が元の重み4idealに属することを、有理数上でも確認する。
+これは重み4idealそのものの被約性を主張するものではない。
+
+$B_+$ に全125式を代入し、$F=x_{12}+32h^2$ とすると、全idealは正確に
+\begin{equation}\label{eq:fivefold-one-plus-full}
+ J=(i\ell-hm, 2h\ell+em, m^2-2Fi, \ell m-2Fh, \ell^2+Fe)
+\end{equation}
+となる。$H_0=ei+2h^2$ と置き、表示順の生成元を $J_1,\ldots,J_5$ とすれば
+\[
+ \ell H_0=eJ_1+hJ_2,\qquad
+ mH_0=iJ_2-2hJ_1,\qquad
+ FH_0=iJ_5-\ell J_1-hJ_4.
+\]
+また $(F,\ell,m)$ を法とした環で $H_0$ は非零因子である。
+従って
+\[
+              J=(F,\ell,m)\cap(J+(H_0)).
+\]
+第二のidealは\eqref{eq:fivefold-one-Veronese}の全二次小行列式idealである。
+両者とも素なので、$B_+$ への全制限は $L\cup V$ という被約な和そのものである。
+
+$B_-$ では $j=x_{12}$ のままとする。全125式の制限idealは正確に
+\begin{equation}\label{eq:fivefold-one-minus-full}
+                   ((e,h,i)(\ell,m),(\ell,m)^2)
+\end{equation}
+であり、その根基は $(\ell,m)$ である。これが $M$ を与える。
+以上の二つの全ideal等式は、全125残余と表示した小idealの両包含を
+有理数上のGr\"obner簡約で確認している。
+
+\paragraph{全非零 $\operatorname{Sym}^3$ 部分の捕捉.}
+全十六法には $L_0\times S$ 同変な形式スライスを選べる。
+ここで $L_0=\operatorname{SL}_2$、$S$ は本節の正重みを与える中心群であり、両者は可換である。
+第\ref{sec:fivefold-rho-one}節のGaussian消去によるスライスとの形式同型も
+$S$ 同変に選ぶ。零重み座標の変換は零重み変数だけに依存するので、
+零基底原点上のfiberを保つ。そのfiberでは全座標の重みが正であるため、
+形式同型・逆写像および移送した $L_0$ 作用の各座標は同じ重みの有限多項式となる。
+従ってこれは正十三法fiber上の実際の代数的 $L_0\times S$ 作用である。
+
+最小の重み1部分 $A=(a,b,c,d)$ への作用は線形であり、
+既に計算した全法表現の $\operatorname{Sym}^3\C^2$ に一致する。
+この表現は既約なので、非零点の $L_0$ 軌道は $a\ne0$ のチャートと交わる。
+連結群 $L_0$ は各既約成分を保つため、$A$ が恒等的に零でない成分はすべてこのチャートで捕捉される。
+また $a$ の $S$ 重みが1なので
+\[
+                 D(a)\simeq\mathbb G_m\times\{a=1\},\qquad
+                 x_i\longmapsto x_i/a^{w_i}.
+\]
+従って $a=1$ の成分を求め、その正重み飽和の閉包を取れば十分である。
+
+\paragraph{$a=1$ の全チャート.}
+\eqref{eq:fivefold-one-weight3}は全idealにおいて $U=V_2=W=0$ を与える。
+$e=x_5,h=x_7,i=x_9,\ell=x_{10},m=x_{11},j=x_{12}$ と書くと、
+元の125式のうち二式が、可逆な定数倍を除いて
+\[
+ \ell=\frac{i-8bh+ce-6b^2e-12e^2}{2},\qquad
+ m=\frac{4bi-20ch-9de+8b^2h-4b\ell-10bce+96eh}{2}
+\]
+を与える。これらを厳密に消去した七変数全idealは、次数逆辞書式で53本の
+Gr\"obner基底を持つ。このidealへの所属が確認される三つの小さな証人は
+\begin{align*}
+ P_{16}&=2b^2e^2-4beh-2ce^2+4e^3-5ei-16h^2,\\
+ P_{10}&=4b^2eh+4bei+8bh^2-2ceh-de^2+8e^2h+2hi,\\
+ P_0&=2b^2ei+4bhi+2deh+4e^2i-i^2.
+\end{align*}
+$e=0$ では $P_{16}=0$ から $h=0$、さらに $P_0=0$ から $i=0$。
+全125式への代入で、この場合は $b,c,d,j$ が自由であることを確認でき、$T$ のチャートとなる。
+
+$e\ne0$ では $h=eu$ と置く。$P_{16},P_{10}$ により
+\[
+ v=(2b^2-4bu-2c+4e-16u^2)/5,\quad i=ev,\quad
+ d=4b^2u+4bv+8bu^2-2cu+8eu+2uv
+\]
+と厳密に解ける。そのとき
+\[
+ P_0=-\frac{4e^2}{25}
+       (-b^2+2bu+c-2e+3u^2)(4b^2+32bu+c+8e+48u^2).
+\]
+二因子はそれぞれ $c=c_0,c=c_1$ を与える。
+各々を\emph{全125式}へ代入すると、残余idealは正確に
+$e(j-j_k)$ 一本である。したがって $e$ を可逆化した全残余は表示した三変数グラフとなり、
+$e=0$ を除外したまま未知の枝を捨てたのではない。
+
+ここまでで正確な六閉部分による被約被覆を得た。
+$T,B_0,B_1$ は $U=V_2=W=0$ に含まれるが、$M,L,V$ の一般点はこの三式を満たさない。
+後三者の間にも真の包含はなく、前三者のチャートは自由次元と $e$ の消失、二つの $c_k$ により相異なる。
+従って六つすべてが極大既約閉部分であり、他の成分はない。
+
+各成分の座標環は複素数上の整域で、正重みで次数付けられている。
+その原点での完成は、非零級数の最低重み同次成分の積が非零であることから整域である。
+正重み濾過と極大ideal進濾過は同値なので、これは通常の完成についての主張でもある。
+\end{proof}
+
+\subsection{三つの新しい全成分}
+
+\begin{theorem}\label{thm:fivefold-one-three-new-components}
+$H$ 飽和閉包
+\[
+ C^{1,M}_{16}=\overline{H\cdot Q_+(M)},\qquad
+ C^{1,L}_{15}=\overline{H\cdot Q_+(L)},\qquad
+ C^{1,V}_{15}=\overline{H\cdot Q_+(V)}
+\]
+は、相異なる新しい全Poisson成分である。
+三者とも一般rank4、一般重複度1、一般 $G/H$ 軌道次元14/15である。
+一般 $G$ および $H$ 安定化群の単位成分は、順に
+$\mathbb G_m,\mathbb G_m,\mathbb G_a$ となる。有限成分群はここでは決定しない。
+$C^{1,L}_{15},C^{1,V}_{15}$ は各々稠密開 $H$ 軌道を持つ。
+\end{theorem}
+
+\begin{proof}
+表示六族の全125式への代入は恒等的に零であり、実際の多項式Poisson族を与える。
+全座標の $S$ 重みが正で、像補正も同変なので、
+$S(s)Q_+(x)=Q_+((s^{w_i}x_i)_i)$ は $s\to0$ で $q$ に収束する。
+従って以下の三つの飽和閉包はいずれも $q$ を含む。
+次の全十三法座標を持つ標本を用いる。
+\[
+\begin{array}{c|c}
+ M&(0,0,0,0,-8,1,0,0,-16,1,0,0,1)\\
+ L&(0,0,0,0,0,1,0,0,-32,1,0,0,0)\\
+ V&(0,0,0,0,0,-1,1/2,1/2,-16,1/2,1,1,-7).
+\end{array}
+\]
+全126方向の接と実際の軌道を計算すると
+\[
+\begin{array}{c|rrrr}
+ &\dim T\mathcal P(Y_5)&\dim G\cdot p&\dim H\cdot p&
+ \operatorname{rank}(\Lambda^2\C^{9*}\to\Lambda^2\C^9)\\\hline
+ M&16&14&15&36\\
+ L&15&14&15&30\\
+ V&15&14&15&26
+\end{array}
+\]
+となる。最後はEuler四ベクトルの外積縮約であり、Poisson rankとは異なる。
+各標本についてチャートの四次小行列式が非零となる有理点も証明書に保存する。
+
+$L,V$ では $H$ 軌道次元が全接次元に一致するので、標本は全スキームの滑らかな点であり、
+その軌道閉包が十五次元全成分である。$M$ では
+$(e,h,i,j)=(1,0,1,1)$ における $H$ 軌道と全四パラメータ族の微分の和の階数が16となる。
+これも全接次元に一致し、十六次元全成分とその一般被約性を与える。
+
+$M$ の全族に対し、自己同型Lie代数の次の行列が恒等的に安定化する。
+\[
+ Z(e,h,i)=\begin{pmatrix}
+ -h&i&0&0&0\\ e/2&h&0&0&0\\0&0&0&0&0\\
+ -2eh&2ei&0&h&-e/2\\2ei&4ih&0&-i&-h
+ \end{pmatrix},\qquad
+ [\rho(Z),Q_+|_M]=0.
+\]
+これは $j$ にも依存しない全係数恒等式であり、
+\[
+       Z^2=(h^2+ei/2)\operatorname{diag}(1,1,0,1,1)
+\]
+を満たす。従って $M$ の稠密開で安定化Lie代数は非零で、全成分の $G$ 軌道次元は高々14である。
+標本の値から一般軌道次元は14と確定する。
+$h^2+ei/2\ne0$ ではこの一次元Lie代数は半単純元で生成されるので、一般安定化単位成分は $\mathbb G_m$ である。
+$H$ 安定化も一次元なので単位成分は同じである。
+
+$L$ の標本の安定化Lie代数は次の半単純行列で生成される。
+\[
+ Z_L=\begin{pmatrix}
+ 0&1/2&0&0&0\\1/4&0&0&0&0\\0&0&0&0&0\\
+ 0&1&0&0&-1/4\\1&0&0&-1/2&0
+ \end{pmatrix},\qquad
+ Z_L^2=\tfrac18\operatorname{diag}(1,1,0,1,1).
+\]
+$V$ の標本では
+\[
+ Z_V=\begin{pmatrix}
+ -1&1&0&0&0\\-1&1&0&0&0\\0&0&0&0&0\\
+ 2&-2&0&1&1\\-2&2&0&-1&-1
+ \end{pmatrix},\qquad Z_V^2=0,\quad\operatorname{rank}Z_V=2
+\]
+が全安定化Lie代数を生成する。この場合の安定化単位成分は $\mathbb G_a$ である。
+稠密 $H$ 軌道上でこれらの型は一定である。
+
+新 $M$ 成分は、全点で $G$ 軌道次元が高々12である既存二トーラス型十六次元成分とは、
+標本の軌道次元14で異なる。既存 $K$ 由来の二つの十六次元成分は一般 $G$ 軌道次元15なので、
+全点で軌道次元高々14である $M$ とは異なる。
+新 $L,V$ は開 $H$ 軌道上の外積縮約階数30/26が異なるため相異なる。
+既存十五次元成分のうち一般非被約のものとは一般重複度で、
+滑らかな稠密軌道型の $p_4,p_-$ 成分とは一般 $G$ 軌道次元15/14で、
+五つの既存二トーラス成分とは一般 $G$ 軌道次元13/14で分離される。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-twenty-components}
+五様体 $Y_5$ の全Poissonスキームは、少なくとも二十個の相異なる全既約成分を持つ。
+認証された成分の次元は、21が一つ、17が二つ、16が五つ、15が十二個である。
+これが全成分を尽くすかどうかは未解決である。
+\end{corollary}
+
+\begin{proof}
+系\ref{cor:fivefold-seventeen-components}の十七成分に、
+定理\ref{thm:fivefold-one-three-new-components}の十六次元一成分と十五次元二成分を加える。
+\end{proof}
+
+\subsection{形式枝と大域通過成分の尽性}
+
+\begin{theorem}\label{thm:fivefold-one-seven-passing}
+$q=q_{1/2}$ を通る全Poisson成分は正確に
+\[
+ C^K_{17},\ C^K_{16},\ C^{K,28}_{16},\ C^\rho_{15},\
+ C^{1,M}_{16},\ C^{1,L}_{15},\ C^{1,V}_{15}
+\]
+の七つである。それぞれは $q$ で一つの被約形式枝を持ち、
+全完成環の最小素の次元は $17,16,16,16,15,15,15$ である。
+正十三法fiberでの対応は
+\[
+\begin{array}{c|cccccc}
+ \text{正法の枝}&T&B_0&B_1&M&L&V\\\hline
+ \text{大域成分}&C^K_{17}&C^{K,28}_{16}&C^K_{16}&C^{1,M}_{16}&C^{1,L}_{15}&C^{1,V}_{15}
+\end{array}
+\]
+であり、零切断が $C^\rho_{15}$ の形式枝となる。
+\end{theorem}
+
+\begin{proof}
+命題\ref{prop:fivefold-one-positive-fiber-reduction}は、
+全零基底の非零半単純部分と非零冪零部分を扱い、
+零切断以外の全被約形式枝が零基底原点上に支持されることを証明している。
+逆に、今回得たfiberの各最小素が全環の最小素を与えることも確認する。
+軌道因子を除いた全法完成環を $R$、零基底原点のidealを $\mathfrak m_B$ とし、
+$R/\mathfrak m_BR$ の最小素を $R$ の素ideal $P$ として引き戻す。
+$P$ に含まれる $R$ の最小素 $P_0$ を取る。
+$P_0$ が零切断の素idealなら、$P$ は全正変数と $\mathfrak m_B$ を含み、
+対応するfiber成分は原点だけになる。これは六成分がすべて正次元であることに反する。
+従って $P_0$ は零切断以外の枝であり、既存の帰着から $\mathfrak m_BR\subset P_0$。
+fiberでの $P$ の最小性により $P=P_0$ である。
+以上から六枝と滑らかな三次元零切断が、全法完成環の最小素をちょうど尽くす。
+六枝の完成は既に整である。軌道の十二次元正則因子を戻すと表示した七次元列を得る。
+
+唯一の十七次元枝 $T$ は既知の $C^K_{17}$ に対応する。
+三つの十六次元形式枝のうち $M$ は上で新成分へ同定した。
+既知 $C^K_{16},C^{K,28}_{16}$ はともに $q$ を通るため、残る $B_0,B_1$ のいずれかへ必ず現れる。
+両枝の標本
+\[
+ (1,0,2,0,6,1,0,0,4,0,-5,0,-22),\qquad
+ (1,0,-8,0,-4,1,0,0,-96,4,-8,0,48)
+\]
+では、全接16、$G/H$ 軌道15/16、外積縮約階数28/32となる。
+したがってそれぞれ異なる開 $H$ 軌道を持つ全成分であり、
+既知二成分の縮約階数と合わせて $B_0=C^{K,28}_{16}$、$B_1=C^K_{16}$ の形式枝と決まる。
+十五次元枝は零切断と、新成分へ同定済みの $L,V$ の三つだけである。
+従って既存 $\rho$ 成分の別の垂直形式枝も存在せず、七形式枝と七大域成分の対応が確定する。
+\end{proof}
+
+\begin{remark}
+ここで決定したのは全被約枝とその帰属である。零基底への依存を戻した
+全相対idealのprimary構造、各交叉の厚み、一般成分群の有限部分は残る。
+\eqref{eq:fivefold-one-plus-full}と\eqref{eq:fivefold-one-minus-full}は指定した閉制限の全環であり、
+これらの冪零部分を全Poisson完成環の厚みへ流用しない。
+$T,M,L$ および零切断の個々の被約形式枝は滑らかで、$V$ の枝は正規なVeronese錐と
+十二正則変数の積になるが、七枝が交わる全局所環は正則ではない。
+\end{remark}
+
+再現資産は \path{scripts/verify_fivefold_one_positive.py} と
+\path{certificates/fivefold_one_positive.json} である。
+既存の全126方向の像消去から125式を毎回再構成し、平方所属、全制限idealの両包含、
+七変数の三つの所属証人、両グラフへの全125代入、全標本のJacobi・接・軌道・小行列式と
+全四パラメータ安定化恒等式を有理数上で検証する。
+Gr\"obner計算にはSingularを用いるが、大きいprimary分解は用いない。
+形式スライスからの代数化、全チャート捕捉、完成後の整性と大域成分への帰属は上の証明に依存し、
+形式証明器での検証は行っていない。

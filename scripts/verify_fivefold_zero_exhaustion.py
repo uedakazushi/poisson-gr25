@@ -123,7 +123,7 @@ def compute():
       'full_Hilbert_Samuel_multiplicity_uses_associativity':15,
       'reduced_Hilbert_Samuel_multiplicity':13,
       'whole_nonreduced_ideal_and_embedded_primes_not_determined':True,
-      'fivefold_global_component_lower_bound_unchanged':17}
+      'zero_resonance_exhaustion_adds_new_global_components':False}
 
 
 if __name__=='__main__':

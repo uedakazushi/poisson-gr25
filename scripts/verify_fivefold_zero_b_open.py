@@ -146,7 +146,7 @@ def compute(verbose=False):
       'all_five_remaining_generators_verified_equal_to_short_ideal':True,
       'rho_factor':'e^3 on g=0; b=2c(c-1)',
       'Q_factor':'e*(2*a*e-3*c^2+c)*(2*a*e+c^2-c)',
-      'CRT_and_formal_closure_arguments':'manuscript thm:fivefold-zero-exhaustion',
+      'CRT_and_formal_closure_arguments':'manuscript thm:fivefold-zero-ten-branches',
       'rho_and_three_Euler_families':[{str(i):str(c) for i,c in row.items()} for row in families],
       'family_parameters':['a','t'],'all_family_Jacobi_zero':True,
       'generic_smooth_samples':samples,
