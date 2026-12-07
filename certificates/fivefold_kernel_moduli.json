@@ -1,0 +1,274 @@
+{
+  "version": "v0.26",
+  "date": "2026-12-07",
+  "field": "Q",
+  "open_condition": "c*r*s != 0",
+  "full_Euler_dimension": 126,
+  "base_chart_transform": [
+    [
+      "0",
+      "2",
+      "0",
+      "-1/4",
+      "0"
+    ],
+    [
+      "2",
+      "0",
+      "0",
+      "0",
+      "-1/4"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "3/8"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "3/8",
+      "0"
+    ]
+  ],
+  "linear_section_action": [
+    [
+      "-4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "1/16"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "1/4",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/4",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/2",
+      "0",
+      "0",
+      "3/32"
+    ],
+    [
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "3/8",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "3/8",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3/4",
+      "0",
+      "0",
+      "-9/64"
+    ]
+  ],
+  "chart_Jacobian_determinant_equals_denominator_minus_four": true,
+  "transformed_full_tensor_upper_triangle": [
+    "-A/4",
+    "-B/2",
+    "-A*(r - 2)/2",
+    "(8*A*s + 8*B*r + 16*B - 4*D - r - 2)/16",
+    "-C/4",
+    "-(-16*A + 8*B*r - 16*B - 4*D - r - 2)/32",
+    "-(8*B*s - 16*B - 16*C + 4*E - s - 2)/32",
+    "(8*B*s + 16*B + 8*C*r + 4*E - s - 2)/16",
+    "-C*(s - 2)/2",
+    "-(64*A*C*r*s - 16*A*s - 32*A - 64*B**2*r*s + 16*B*r*s - 64*B*r - 64*B*s + 64*B - 16*C*r - 32*C - 4*D*s + 24*D + 4*E*r - 24*E - r*s + 8*r + 8*s - 8)/16"
+  ],
+  "canonical_fiber_correction": [
+    "-4*A + B*(4 - 2*r) + r/4 + 1/2",
+    "B*(2*s - 4) + 4*C - s/4 - 1/2"
+  ],
+  "normal_tensor_full_identity": true,
+  "normal_tensor_full_Jacobi": true,
+  "binary_cubic": "2*r*w**2*z + 2*s*w*z**2",
+  "binary_cubic_discriminant": "16*r**2*s**2",
+  "u": "r*s",
+  "k": "r*s + 4*r + 4*s - 32",
+  "H_invariant_uk_over_discriminant": "(r*s + 4*r + 4*s - 32)/(16*r*s)",
+  "J": "(8 - r)*(8 - s)/(r*s)",
+  "invariant_equals_3_minus_J_over_32": true,
+  "universal_GL2_radical_scaling_covariance": true,
+  "binary_cubic_quotient_covariance": true,
+  "discriminant_covariance": true,
+  "stabilizer_generators_in_transformed_ambient_basis": [
+    {
+      "name": "cycle",
+      "Poisson_multiplier": 1,
+      "matrix": [
+        [
+          "0",
+          "r/s",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-s/r",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "(-4*r + 4*s)/r",
+          "(-2*r*s + 4*r + 8*s)/s",
+          "1",
+          "(r*s - 2*r + 4*s)/(4*s)",
+          "(-r*s - r - s)/(2*r)"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "s/r"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-r/s",
+          "0"
+        ]
+      ]
+    },
+    {
+      "name": "transposition",
+      "Poisson_multiplier": -1,
+      "matrix": [
+        [
+          "0",
+          "-r/s",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-s/r",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "(-4*r + 4*s)/r",
+          "(-4*r + 4*s)/s",
+          "1",
+          "(-r + s)/(2*s)",
+          "(-r + s)/(2*r)"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-s/r"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-r/s",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "stabilizer_relations_S3": true,
+  "full_polynomial_generator_identities": true,
+  "complete_H_isomorphism_invariant_uses_intrinsic_recovery_proof": "J",
+  "complete_G_isomorphism_invariants_uses_intrinsic_recovery_proof": [
+    "J",
+    "c^4"
+  ],
+  "full_G_stabilizer_uses_exhaustion_proof": "mu_3",
+  "full_H_stabilizer_uses_exhaustion_proof": "S_3",
+  "H_scalar_projection": "sign; image {1,-1}",
+  "J_minus_one_representative_r_s_c": [
+    2,
+    12,
+    1
+  ],
+  "excluded_c_r_s_zero_boundaries_not_classified": true
+}

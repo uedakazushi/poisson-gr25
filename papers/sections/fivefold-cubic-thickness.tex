@@ -1,0 +1,163 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.26
+\section{根基曲線から出る十五次元成分と三重構造}
+\label{sec:fivefold-cubic-thickness}
+
+根基曲線の非零点を別の族へ変形すると、
+一般に非被約な十五次元の全成分が得られる。
+$E_0,\ldots,E_{125}$ は九線形切断の四重外積を辞書式順に並べたEuler基底とする。
+$\lambda\ne0$ に対して
+\begin{equation}\label{eq:fivefold-rho-lambda-family}
+ q_\lambda=-\frac12E_{55}+\frac12E_{86}
+ -\frac{1}{4\lambda}E_{88}-\frac12E_{99}+8E_{103}+\lambda E_{119}
+\end{equation}
+とおく。これは全 $\mathbb Q(\lambda)$ 上でPoissonとなる実際の有理族である。
+
+\begin{theorem}\label{thm:fivefold-cubic-thickness}
+$q_2$ における全Poissonスキームの完成局所環は
+\[
+ \widehat{\mathcal O}_{\Pois(Y_5),q_2}
+ \simeq\mathbb C[[u_1,\ldots,u_{14},z,t]]/(t^3)
+\]
+である。ここで $z=\lambda-2$ であり、十四変数は軌道方向である。
+$q_2$ を通る全成分は唯一で、その被約成分は
+\[
+ C^\rho_{15}=\overline{H\cdot\{q_\lambda\mid\lambda\ne0\}}
+\]
+と一致し、次元十五、一般重複度三、一般全接次元十六を持つ。
+一般Poisson階数は四、一般 $G/H$ 軌道次元は十四／十四。
+一般安定化群の単位成分は $G$ では $\mathbb G_m$、$H$ では $\mathbb G_m^2$ である。
+全有限拡大とパラメータの全同型条件は未決である。
+この十五次元成分は、先に認証した次元十六以上の全成分と相異なる。
+\end{theorem}
+
+\begin{proof}
+全百二十六Euler方向で $D=[q_2,-]$ の階数は百十、
+$G$ 軌道と $H$ 軌道の次元はいずれも十四である。
+族微分 $\partial_\lambda q_\lambda|_{\lambda=2}$ を加えると階数十五となる。
+残る一法方向は
+\[
+ \eta=E_{19}-32E_{29}-E_{45}-2E_{52}-E_{62}-2E_{77}+E_{93}
+\]
+である。これら十六方向と $D$ の百十個の像補空間が
+全百二十六空間を張ることを有理数上で確認する。
+
+$\kappa(\lambda)=2048\lambda/(2\lambda-1)^2$ とおくと、
+全チャート係数について
+\[
+ [q_\lambda,q_\lambda]=[q_\lambda,\eta]=0,\qquad
+ \tfrac12[\eta,\eta]+\kappa(\lambda)[q_\lambda,E_{26}]=0,
+ \qquad [E_{26},E_{26}]=0
+\]
+が成り立つ。従って
+\[
+ F(\lambda,t)=q_\lambda+t\eta+\kappa(\lambda)t^2E_{26}
+\]
+は全 $\lambda$ 方向を保った実際の三次未満のPoisson変形であり、厳密に
+\begin{equation}\label{eq:fivefold-rho-cubic-obstruction}
+ \tfrac12[F(\lambda,t),F(\lambda,t)]
+   =\kappa(\lambda)t^3[\eta,E_{26}]
+\end{equation}
+である。係数は $\lambda=2$ で正則である。
+$\kappa(2)=4096/9$ で、右辺の三次係数を $\operatorname{coker}D$ へ射影すると非零となる。
+保存した四係数は $\pm32768/9$ であり、像方向の持上げは零である。
+
+実際の $G$ 作用、二法変数 $(z,t)$、百十像変数による写像は基点で微分が同型である。
+形式的逆関数定理により像変数を一意に消去する。
+式\eqref{eq:fivefold-rho-cubic-obstruction}は全 $z$ を保持して
+$t^3$ を法として零なので、消去後の全残余イデアル $I$ は $(t^3)$ に含まれる。
+他方、三次係数の像商への射影が基点で非零であるため、
+$I$ は $t^3$ と単元の積を含む。従って $I=(t^3)$ である。
+この両包含は、有限jetの計算だけでなく全 $z$ 上の恒等式と形式的一意性を使っている。
+
+被約完成環は正則な十五次元環で、唯一の最小素を持つ。
+実際の族と軌道による下界十五が全局所次元に一致するので、その飽和閉包が唯一の全成分となる。
+完成環の表示とHilbert--Samuel加法式から一般重複度三を得る。
+
+五次元表示での二つの一パラメータ部分群
+\[
+ \operatorname{diag}(s^{-1},s,1,s,s^{-1}),\qquad
+ \operatorname{diag}(s,1,1,s^{-1},1)
+\]
+は五様体を保つ。第一は全 $q_\lambda$ を固定し、第二の引戻しは
+$q_\lambda$ を $s^{-1}q_\lambda$ にする。
+従って前者は $G$ 安定化群の一次元トーラス、後者とスカラー倍との組は
+$H$ 安定化群のもう一つのトーラスを与える。
+$q_2$ でのLie次元一／二と上半連続性により、一般単位成分を決定できる。
+チャート点 $(1,1,1,1,1)$ での $q_2$ の階数は四であり、一般階数の主張も従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-eight-components}
+五様体の全Poissonスキームは少なくとも八つの相異なる既約成分を持ち、その次元は
+\[
+ 21,17,17,16,16,16,16,15
+\]
+である。これは成分数の下界であり、全尽性を主張しない。
+\end{corollary}
+\begin{proof}
+系\ref{cor:fivefold-six-components}の六成分に、
+定理\ref{thm:fivefold-seventh-component}の十七次元成分を加えた七成分は相異なる。
+本節の十五次元全成分は、それらすべてから次元により分離される。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-rho-normal-representation}
+根基曲線の非零点は $q_{1/2}$ と $G$ 同型である。
+この点の全接次元は二十八、$G/H$ 軌道次元は十二／十二である。
+$H$ 安定化Lie代数は $\mathfrak{sl}_2\oplus\mathbb C$ であり、
+中心重みを整数化すると全十六法表現は
+\[
+ \operatorname{Sym}^2(\mathbb C^2)_{0}
+ \oplus\operatorname{Sym}^3(\mathbb C^2)_{1}
+ \oplus\bigl(\operatorname{Sym}^2(\mathbb C^2)_{2}\bigr)^{\oplus2}
+ \oplus\mathbb C^2_{3}\oplus\mathbb C_{4}
+\]
+となる。中心一パラメータ部分群の固定Poissonスキームは、
+この点の近傍で滑らかな五次元である。
+これは全Poissonスキームの滑らかさを主張しない。
+\end{proposition}
+
+\begin{proof}
+根基曲線の $t=1$ の点に作用させる行列は
+\[
+ g=\begin{pmatrix}
+ 1&0&0&0&-1/2\\0&1&0&-1/2&0\\-2&2&1&1&-1\\
+ 0&1/2&0&3/4&0\\1/2&0&0&0&3/4
+ \end{pmatrix}.
+\]
+これは定義交代形式を保存し、行列式は一である。
+命題\ref{prop:fivefold-radical-polynomial-curve}により根基曲線の全非零点は一つの$H$軌道に属する。
+本節の第二の一パラメータ部分群が非零スカラー倍を$G$作用へ吸収するので、
+それらは一つの$G$軌道にも属する。
+九線形切断への作用とその四重外積を全係数で計算すると $q_{1/2}$ を得る。
+全軌道安定化Lie代数の三次元 $G$ 部分のKilling形式は非退化であり、
+従って $\mathfrak{sl}_2$ である。
+行列 $\operatorname{diag}(1,1,0,-1,-1)$ とスカラー倍二の組はそれに可換な中心を与える。
+Cartan行列 $\operatorname{diag}(-1,1,0,1,-1)$ とこの中心の同時重みを、
+全接空間から全軌道方向を除いて計算すると表示した分解になる。
+
+中心固定の全双ベクトル空間は十七次元、その全Jacobi二次式の線形包は十八次元であり、
+$q_{1/2}$ における固定スキームの接次元は五である。
+実際の三パラメータ族
+\[
+ uE_{55}-uE_{86}-\frac{u^2}{w}E_{88}+uE_{99}+vE_{103}+wE_{119},
+ \qquad w\ne0
+\]
+は全パラメータでPoissonとなる。
+これを上記 $\operatorname{SL}_2$ で飽和した写像の微分は、
+$(u,v,w)=(-1/2,8,2)$ で階数五を持つ。
+その既約な像の閉包は $q_{1/2}$ を含むので、固定スキームの局所次元は五以上である。
+接次元五との一致から局所環は正則である。
+\end{proof}
+
+この根基点は $C^\rho_{15}$ と既存の $C^K_{17},C^K_{16}$ に属する。
+さらに $C^{K,28}_{16}$ にも属する。
+実際、\ref{sec:fivefold-kernel-stabilizers}節の有理自己同型を $r=0,c=1,s=1$ に延長し、
+その作用パラメータを $(8-v)/(7v)$ と取ると、
+$v\ne0,8$ において $q_*$ を $\widetilde P(0,v,1)$ へ移す。
+$v\to0$ の極限は根基点である。
+従ってこの深い境界では少なくとも四つの全成分が交わる。
+全通過成分の尽性と全完成環は未決である。
+
+再現コードは \path{scripts/verify_fivefold_cubic_thickness.py}、
+証明書は \path{certificates/fivefold_cubic_thickness.json} に置く。
+全係数は有理数または $\mathbb Q(\lambda)$ 上で確認し、通常実行でも再計算する。

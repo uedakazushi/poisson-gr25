@@ -1,6 +1,6 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-07 / v0.25。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-07 / v0.26。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 線形切断に関する一次資料
 
@@ -9,7 +9,7 @@
 四様体の全56方向のJacobi零点集合の被約台を正確33成分へ分解する結果の正本は `fourfold-full-classification.tex` である。DKM24のvector group compactificationと群作用、KuznetsovのHankel開軌道上の同変Poisson直線を既知の入力とし、全幾何点の被約成分分解を本研究の成果として区別する。2026-12-07に [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf) Theorem 1.1・Corollary 3.14、および [Kuznetsov arXiv:2611.07079v1](https://arxiv.org/html/2611.07079v1) §3・Lemma 3.3・Corollary 3.5を一次本文で確認した。後者はスカラー倍を除く同変Poisson構造の一意性であり、全56方向の成分分解ではない。一次資料を対象とする今回の検索ではY4全Poisson成分の競合する尽性定理を確認できなかったが、不存在や包括的な新規性を保証しない。五様体の全成分尽性も、これらの文献からは得られない。
 
 
-五様体の新しい17・16・16次元成分の正本は `fivefold-radical-direction.tex` と `fivefold-kernel-boundary.tex`。全126方向の接上界と実族・軌道の次元下界から認証し、既存トーラス固定二成分との分離には全点G軌道≤12、二つの新16成分の分離にはEuler外積縮約階数32/28を使う。指定交点の全完成環、有理一パラメータ正規化、三次切断Casimirも本稿の具体的構成として扱う。2026-12-07に次の一次資料の適用範囲を再確認した。
+五様体の新しい17・16・16次元成分の正本は `fivefold-radical-direction.tex` と `fivefold-kernel-boundary.tex`。全126方向の接上界と実族・軌道の次元下界から認証し、既存トーラス固定二成分との分離には全点G軌道≤12、二つの新16成分の分離にはEuler外積縮約階数32/28を使う。指定交点の全完成環、crs≠0での全同型条件J/(J,c⁴)と有限群μ3/S3、三次切断Casimirによる全中心C(f)も本稿の具体的構成として扱う。さらに `fivefold-affine-nonintegrable.tex` と `fivefold-cubic-thickness.tex` で、全有理中心C・稠密葉を持つ別の17次元成分と、一般重複度3の15次元成分を構成した。全成分の現在の認証済み下界は八（21,17×2,16×4,15）であり、尽性や包括的新規性を主張しない。2026-12-07に次の一次資料の適用範囲を再確認した。
 
 - [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf)、Corollary 3.10、p.603：五様体の全自己同型群を与える既知入力であり、Poisson成分分類ではない。
 - [Mayanskiy arXiv:1303.5916](https://arxiv.org/pdf/1303.5916)、Theorem 3、および [LPT著者本文](https://w3.impa.br/~jvp/fano.pdf)、Theorem 7.1・§9：対象はFano三様体。quintic del Pezzo threefold V5の分類をY5へ流用しない。
@@ -24,6 +24,8 @@
 - Dubouloz–Kishimoto–Montero, *Del Pezzo quintics as equivariant compactifications of vector groups*, Algebraic Geometry **11** (2024), no. 4, 593–619, DOI: 10.14231/AG-2024-018。 [刊行版 Corollary 3.14、p.606](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf) は四様体の自己同型群について、核が Ga⁴⋊Gm、商が PGL₂ の完全列を与える。従って複素数体上で全自己同型群は連結・次元8である。本稿の `eq:fourfold-affine-faithful-Levi` では、具体的な作用から忠実Levi群を `(SL₂×Gm)/〈(−I,−1)〉` と確認する。有限安定化群はこの実作用から計算し、引用文献の分裂という表現だけから有限中心を処理しない。
 - [Stacks Project, Tag 00SB, Lemma 10.135.3](https://stacks.math.columbia.edu/tag/00SB)：体k上の有限型k代数が局所完全交叉ならCohen–Macaulayである。五様体の三二次障害模型では、まず本文の一様階数評価により三式が正則列になることを示し、この補題を適用する。
 - [Stacks Project, Tag 031S, Lemma 10.157.4](https://stacks.math.columbia.edu/tag/031S)：Noether環の正規性はSerreの条件 `(R₁)` と `(S₂)` に同値である。同じ障害模型について、完全交叉のCohen–Macaulay性から `(S₂)`、特異点集合の余次元評価から `(R₁)` を確認して適用する。具体的な模型の正規性をStacksの補題そのものの主張とは扱わない。
+- [Stacks Project, Tag 054Q, Lemma 33.8.6](https://stacks.math.columbia.edu/tag/054Q)：既約schemeの幾何学的既約性と、その関数体中の分離代数閉包が基礎体に等しいことの同値。五様体の三族では滑らかな二次曲線の表示から相対代数閉性を証明して適用する。
+- [Stacks Project, Tag 0559, Lemma 37.27.5](https://stacks.math.columbia.edu/tag/0559)：既約な底への有限型射の生成ファイバーが幾何学的既約なら、底の非空開上で全ファイバーが幾何学的既約になる。五様体のCasimirで、別途有限個の臨界値も除いて一般ファイバーを滑らかな一枚の葉とする。両Tagの本文・仮定を2026-12-07に確認した。具体的なCasimir体C(f)の決定は本稿の証明であり、標準補題そのものの新規性は主張しない。
 
 全安定化群・一般スカラー同型の具体的証明は [fourfold_affine_stabilizers.md](fourfold_affine_stabilizers.md) と主原稿 `sec:fourfold-affine-stabilizers`、三障害模型の証明は [fivefold_first_obstructions.md](fivefold_first_obstructions.md) と対応本文に置く。四様体の全33成分分類に加え、これらの具体的な安定化群・同型条件・障害模型の幾何は本研究で証明した結果であるが、先行研究との網羅的比較による新規性の徹底確認は未完了である。引用した標準的な自己同型群の結果、完全交叉のCohen–Macaulay性、Serreの判定法自体について新規性を主張しない。
 

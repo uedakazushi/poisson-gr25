@@ -1,0 +1,224 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.26
+\section{十七次元成分の全同型条件と有限安定化群}
+\label{sec:fivefold-kernel-moduli}
+
+前節の有理同型を、全自己同型群による必要十分条件へ強める。
+以下では $G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とし、
+$\widetilde P(r,s,c)=P_{17}((r-c)/2,(c-s)/2,c)$ と書く。
+全自己同型群が奇数次元交代形式の直線を保つ射影行列群であることは
+\cite[Corollary~3.10]{DKM24}による。
+
+\begin{theorem}\label{thm:fivefold-kernel-full-moduli}
+$c r s\ne0$ の範囲で
+\[
+                  J=\frac{(8c-r)(8c-s)}{rs}
+\]
+とおく。この範囲の二点について、$H$ 同型の必要十分条件は $J$ の一致、
+$G$ 同型の必要十分条件は $(J,c^4)$ の一致である。
+各点の全安定化群は
+\[
+             \operatorname{Stab}_G\simeq\boldsymbol\mu_3,
+             \qquad \operatorname{Stab}_H\simeq S_3.
+\]
+後者のスカラー倍因子への射影は符号指標であり、像は $\{1,-1\}$ である。
+従ってこの範囲では $\pi$ と $-\pi$ は $G$ 同型である。
+
+この主張は $J=3$ と $J=-1$ も含む。
+$H$ 同型類の代表として、$J\ne-1$ では
+系\ref{cor:fivefold-kernel-normal-family}の一パラメータ族を使い、
+$J=-1$ では $\widetilde P(2,12,1)=P_{17}(1/2,-11/2,1)$ を使える。
+$c r s=0$ の境界の全同型分類は含まない。
+\end{theorem}
+
+\subsection{内在的に復元される二つの基底点}
+
+五次元ベクトル空間の交代形式の根基を $R$ とする。
+全 $G$ は $R$ を保つので、有理写像
+\[
+ Y_5\dashrightarrow \operatorname{LG}(2,V/R)\simeq Q^3
+\]
+は全自己同型に関して同変である。
+これは $R$ と交わらない二平面を $V/R$ へ射影する写像である。
+標準チャートでは $S=\left(\begin{smallmatrix}A&B\\B&C\end{smallmatrix}\right)$
+が基底座標、$(D,E)$ がファイバー座標となる。
+
+まず $c=1$ とする。全係数から、基底の関数の括弧がファイバー変数に依存せず、
+さらに $r,s$ にも依存しないことを確認する。
+$F=AC-(B-2)^2$、$L=3B-2$ とおくと、基底Poisson構造のPfaffian一形式は
+\[
+                       -\frac1{16}F(F\,dL-L\,dF)
+\]
+である。ここで $F$ と $L$ は $Q^3$ の線形切断である。
+$F=0$ は
+\[
+ S_1=\begin{pmatrix}0&2\\2&0\end{pmatrix}
+\]
+に対応する点での接超平面切断である。
+$L-9F/16$ も接超平面切断であり、対応する点は
+\[
+ S_2=\begin{pmatrix}0&-2/3\\-2/3&0\end{pmatrix}.
+\]
+二つのLagrangian平面は横断的である。
+
+\begin{lemma}\label{lem:fivefold-kernel-ordered-base-points}
+基底Poisson構造から $S_1,S_2$ は順序付きで復元できる。
+従って $\widetilde P(r,s,1)$ 同士の任意の $H$ 同型は、この二点の順序付き安定化群へ射影する。
+\end{lemma}
+
+\begin{proof}
+以下の実際の $G$ 行列 $T$ による $F$ の切断としての引戻しの分子は正確に一である。
+従って $F$ の非消滅部分は、変換後の標準Pl\"ucker座標が非零となるbig cellそのものである。
+$T^{-1}$ の標準チャートに入る条件も $F\ne0$ であるから、
+$Q^3$ の $F\ne0$ 全体が新しい $\A^3$ チャートへ移る。
+その上で基底括弧は線形 $\mathfrak{sl}_2$ 括弧であり、零点は原点一つである。
+従って零因子は $F=0$ 以外に存在できない。
+元のチャート表示では $F$ は実際に一次の零因子である。
+$F=0$ は既約な接超平面切断で、その唯一の頂点が $S_1$ を与える。
+補集合の唯一の零点は $S_2$ である。
+こうして二点は異なる役割で復元され、交換は起こらない。
+\end{proof}
+
+\subsection{全双ベクトルの低次数表示}
+
+次の実際の $G$ 行列を用いる。
+\[
+ T=\begin{pmatrix}
+ 0&2&0&-1/4&0\\
+ 2&0&0&0&-1/4\\
+ 0&0&1&0&0\\
+ 1&0&0&0&3/8\\
+ 0&1&0&3/8&0
+ \end{pmatrix}.
+\]
+これは交代形式を保存し、行列式は一である。
+二平面の標準行列
+$\left(\begin{smallmatrix}A&B\\B&C\\D&E\\1&0\\0&1\end{smallmatrix}\right)$
+を左から $T$ 倍してチャートを正規化する。
+この変換により $S_1,S_2$ は標準の横断二平面へ移る。
+
+$T$ による引戻し後の基底括弧は
+\[
+ \{A,B\}=-A/4,\qquad \{A,C\}=-B/2,\qquad \{B,C\}=-C/4.
+\]
+ファイバー座標をさらに
+\begin{align*}
+ d&=D-4A+(4-2r)B+(r+2)/4,\\
+ e&=E+(2s-4)B+4C-(s+2)/4
+\end{align*}
+と書き換える。この最後の書換え自体を $G$ の大域自己同型とは主張しない。
+$u=rs$、$k=rs+4r+4s-32$ とおくと、全括弧は
+\begin{equation}\label{eq:fivefold-kernel-canonical-tensor}
+\begin{gathered}
+ \{A,B\}=-A/4,\quad \{A,C\}=-B/2,\quad \{B,C\}=-C/4,\\
+ \{A,d\}=\{C,e\}=0,\quad
+ \{A,e\}=-d/4,\quad \{C,d\}=e/4,\\
+ \{B,d\}=d/8,\quad \{B,e\}=-e/8,\qquad
+ \{d,e\}=-4u(AC-B^2)-k/16
+\end{gathered}
+\end{equation}
+となる。全百二十六Euler方向からの変換と、この全十係数の恒等式を有理数上で確認する。
+
+この標準化のファイバー補正は、アフィン一次補正の中で一意である。
+二つの補正の差が存在すれば、その線形部分は
+$\mathfrak{sl}_2$ 加群としての $\operatorname{Sym}^2\mathbb C^2$ から
+$\mathbb C^2$ への準同型、定数部分は $\mathbb C^2$ の不変ベクトルとなるが、
+いずれも零だからである。
+
+\subsection{二元三次式と全同型条件}
+
+補題\ref{lem:fivefold-kernel-ordered-base-points}により、残る基底作用は
+$P\in\operatorname{GL}_2$ による $S\mapsto PSP^{\mathsf T}$ である。
+奇数次元空間の根基方向の倍率を $\rho\in\mathbb G_m$ とすると、
+ファイバー作用は
+\[
+ (D,E)\longmapsto\rho(D,E)P^{\mathsf T}+\eta S'+\zeta,
+ \qquad S'=PSP^{\mathsf T},\quad \eta,\zeta\in\mathbb C^2.
+\]
+実際の射影行列では $(P,\rho)$ と $(-P,-\rho)$ が同じ作用を表す。
+これで順序付き二点を保つ全 $G$ を尽くす。
+
+標準化の線形補正を $\ell:\operatorname{Sym}^2\mathbb C^2\to\mathbb C^2$ とする。
+そのうち大域の単冪作用で変わる部分は $\eta S$ である。
+商は二元三次式
+\[
+ p_\ell(z,w)=z\,\ell(\mathbf z\mathbf z^{\mathsf T})_2
+             -w\,\ell(\mathbf z\mathbf z^{\mathsf T})_1,
+ \qquad \mathbf z=\begin{pmatrix}z\\w\end{pmatrix},
+\]
+で忠実に表せる。
+具体的には $\ell(S)=(l_0A+l_1B+l_2C,m_0A+m_1B+m_2C)$ に対して
+\[
+ p_\ell=m_0z^3+(m_1-l_0)z^2w+(m_2-l_1)zw^2-l_2w^3.
+\]
+核は正確に $\ell(S)=\eta S$ という二次元部分である。
+本族では
+\[
+                p=2zw(sz+rw),\qquad \Delta(p)=16r^2s^2.
+\]
+ここで $\Delta$ は通常の二元三次式の判別式である。
+
+$d=\det P$ とし、基底括弧の倍率 $d$ を $H$ のスカラーで正規化すると、
+標準化の一意性と式\eqref{eq:fivefold-kernel-canonical-tensor}から
+\begin{equation}\label{eq:fivefold-kernel-moduli-action}
+ p'=\rho d\,p(P^{-1}z),\qquad
+ u'=\frac{\rho^2}{d^2}u,\qquad k'=\rho^2k,\qquad
+ \Delta(p')=\frac{\rho^4}{d^2}\Delta(p)
+\end{equation}
+を得る。従って
+\[
+                     \frac{uk}{\Delta(p)}=\frac{3-J}{32}
+\]
+は全 $H$ 同型で不変であり、$J$ の一致は必要である。
+
+逆に $rs\ne0$ なので三次式は相異なる三根を持つ。
+$P=\operatorname{diag}(s,r)$、$\rho=1$ により $p=2zw(z+w)$ とできる。
+この三次式を固定する連続作用 $P=tI$、$\rho=t$ は
+$(u,k)\mapsto(u/t^2,t^2k)$ である。
+$u\ne0$ だから、積 $uk$ の一致がその軌道の必要十分条件となる。
+三次式の一致後、線形補正の差は $\eta S$、定数補正の差は $\zeta$ で消せるので、
+この議論は実際の $H$ 同型を与える。$k=0$ も含めて $J$ の十分性が従う。
+
+$G$ 同型の条件も求める。一般の $c\ne0$ の族は、既存の大域座標拡大により
+$c^2\widetilde P(r/c,s/c,1)$ と $G$ 同型である。
+この全体倍率を $\kappa=c^2$ と書く。
+$G$ 作用では基底括弧の倍率を打ち消せず、$\kappa'=d\kappa$ となる。
+また本族の正規化後は $\Delta/u^2=16$ である。
+式\eqref{eq:fivefold-kernel-moduli-action}より、その二点を結ぶ作用は $d^2=1$ を満たす。
+従って $\kappa'^2=\kappa^2$、すなわち $c'^4=c^4$ が必要である。
+下で示す安定化群には $d=-1$ の元があるので、同じ $J$ の $H$ 同型の $d$ を
+必要な符号へ調整できる。これで $(J,c^4)$ の十分性も従う。
+
+\subsection{有限安定化群を尽くす}
+
+$p=2zw(z+w)$ に正規化する。$p,u,k$ を固定する作用は、
+$p$ の判別式と $u\ne0$ を使うと
+\[
+               \rho^4=d^2,\qquad \rho^2=d^2
+\]
+を満たす。従って $\rho^2=d^2=1$ である。
+三根への作用から $\operatorname{PGL}_2$ における像は $S_3$ に含まれる。
+各根置換の行列代表 $A$ に対して $p(A^{-1}z)=\lambda p(z)$ と書くと、
+$p'=p$ を満たす $P=tA$ は $t=\rho\det(A)\lambda$ に一意に決まる。
+二つの $\rho$ の選択は $(P,\rho)\sim(-P,-\rho)$ で同一になる。
+従って全安定化群は高々六元である。
+
+六元は実際に存在する。正規化された三次式について
+\[
+ P_3=\begin{pmatrix}0&1\\-1&-1\end{pmatrix},\qquad
+ P_2=\begin{pmatrix}0&-1\\-1&0\end{pmatrix},\qquad \rho=1
+\]
+を取ると、$P_3^3=P_2^2=I$、$P_2P_3P_2=P_3^{-1}$ である。
+それぞれ $d=1,-1$ で、$p,u,k$ を固定する。
+元の $r,s$ では $\operatorname{diag}(s,r)^{-1}P_i\operatorname{diag}(s,r)$ を使い、
+一意なファイバー補正を戻す。差が大域作用 $\eta S+\zeta$ であること、
+対応する五次元行列の交代形式保存、全双ベクトルの倍率 $1,-1$ と群関係を
+全 $r,s$ 上で直接検証する。
+これで全 $H$ 安定化群は $S_3$、スカラー射影は符号指標と決まる。
+その核である全 $G$ 安定化群は $A_3\simeq\boldsymbol\mu_3$ である。
+これはLie安定化空間が零であることだけからの推論ではない。
+
+再現コードは \path{scripts/verify_fivefold_kernel_moduli.py}、
+入力変換と全係数・実際の有限群行列は
+\path{certificates/fivefold_kernel_moduli.json} に置く。
+必要条件と全安定化群の尽性は、上記の内在的復元の証明を併用する。

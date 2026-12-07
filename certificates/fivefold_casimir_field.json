@@ -1,0 +1,91 @@
+{
+  "version": "0.26",
+  "date": "2026-12-07",
+  "field": "Q",
+  "input_certificate": "certificates/fivefold_kernel_casimirs.json",
+  "input_certificate_sha256": "df16ba69076cae8b203f13d6209dc0b07146993521633dc741da716d73f03acf",
+  "complete_Casimir_Jacobi_and_kernel_certificate_recomputed": true,
+  "families": [
+    {
+      "component": "C^K_17",
+      "parameter_scope": "a,b; c=1",
+      "vertical_degree": 2,
+      "numerator_at_A_B_C_zero": "-(D*E + 2*D - 2*E)/8",
+      "homogenized_conic_matrix_at_A_B_C_zero": [
+        [
+          "0",
+          "-1/16",
+          "-1/8"
+        ],
+        [
+          "-1/16",
+          "0",
+          "1/8"
+        ],
+        [
+          "-1/8",
+          "1/8",
+          "64*t"
+        ]
+      ],
+      "conic_determinant_at_A_B_C_zero": "-(128*t - 1)/512",
+      "nonzero_over_Q_t_independently_of_family_parameters": true
+    },
+    {
+      "component": "C^K_16",
+      "parameter_scope": "a,b; c=1",
+      "vertical_degree": 2,
+      "numerator_at_A_B_C_zero": "-(D*E + 2*D - 2*E)/8",
+      "homogenized_conic_matrix_at_A_B_C_zero": [
+        [
+          "0",
+          "-1/16",
+          "-1/8"
+        ],
+        [
+          "-1/16",
+          "0",
+          "1/8"
+        ],
+        [
+          "-1/8",
+          "1/8",
+          "64*t"
+        ]
+      ],
+      "conic_determinant_at_A_B_C_zero": "-(128*t - 1)/512",
+      "nonzero_over_Q_t_independently_of_family_parameters": true
+    },
+    {
+      "component": "C^{K,28}_16",
+      "parameter_scope": "fixed Z_axis representative",
+      "vertical_degree": 2,
+      "numerator_at_A_B_C_zero": "(D**2 - 2*D*E - 10*D + 4*E)/16",
+      "homogenized_conic_matrix_at_A_B_C_zero": [
+        [
+          "1/16",
+          "-1/16",
+          "-5/16"
+        ],
+        [
+          "-1/16",
+          "0",
+          "1/8"
+        ],
+        [
+          "-5/16",
+          "1/8",
+          "64*t"
+        ]
+      ],
+      "conic_determinant_at_A_B_C_zero": "-(64*t - 1)/256",
+      "nonzero_over_Q_t_independently_of_family_parameters": true
+    }
+  ],
+  "field_tower": "C(f) subset C(f)(A,B,C) subset C(Y5)",
+  "generic_conic_geometrically_integral_uses_nonzero_determinant": true,
+  "full_rational_Poisson_centre": "C(f)",
+  "relative_algebraic_closure_and_centre_use_manuscript_proof": true,
+  "general_fibres_on_chart_F_nonzero_are_single_leaves_uses_proof": true,
+  "exceptional_fibres_and_rationality_not_classified": true
+}

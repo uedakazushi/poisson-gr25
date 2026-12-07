@@ -1,0 +1,344 @@
+{
+  "version": "v0.26",
+  "date": "2026-12-07",
+  "field": "Q(lambda)",
+  "family_Euler_coordinates": [
+    [
+      55,
+      "-1/2"
+    ],
+    [
+      86,
+      "1/2"
+    ],
+    [
+      88,
+      "-1/(4*lambda)"
+    ],
+    [
+      99,
+      "-1/2"
+    ],
+    [
+      103,
+      "8"
+    ],
+    [
+      119,
+      "lambda"
+    ]
+  ],
+  "eta_Euler_coordinates": [
+    [
+      19,
+      "1"
+    ],
+    [
+      29,
+      "-32"
+    ],
+    [
+      45,
+      "-1"
+    ],
+    [
+      52,
+      "-2"
+    ],
+    [
+      62,
+      "-1"
+    ],
+    [
+      77,
+      "-2"
+    ],
+    [
+      93,
+      "1"
+    ]
+  ],
+  "second_correction_Euler_index": 26,
+  "second_correction_coefficient": "2048*lambda/(2*lambda - 1)**2",
+  "full_family_Jacobi_and_two_jet_identities": true,
+  "exact_Jacobi_half_bracket_is_t_cubed_times_correction_times_eta_E26": true,
+  "cubic_coefficient_rows": [
+    [
+      [
+        7,
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "-8"
+    ],
+    [
+      [
+        7,
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "8"
+    ],
+    [
+      [
+        16,
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "8"
+    ],
+    [
+      [
+        16,
+        [
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "-8"
+    ]
+  ],
+  "base_lambda": "2",
+  "full_image_rank": 110,
+  "full_tangent_dimension": 16,
+  "G_orbit_dimension": 14,
+  "H_orbit_dimension": 14,
+  "family_plus_orbit_rank": 15,
+  "G_stabilizer_Lie_relations": [
+    [
+      [
+        12,
+        "-1"
+      ],
+      [
+        13,
+        "1"
+      ]
+    ]
+  ],
+  "H_stabilizer_Lie_relations": [
+    [
+      [
+        12,
+        "-1"
+      ],
+      [
+        13,
+        "1"
+      ]
+    ],
+    [
+      [
+        12,
+        "1"
+      ],
+      [
+        15,
+        "1"
+      ]
+    ]
+  ],
+  "full_ambient_complement_rank": 126,
+  "cubic_obstruction_mod_image_nonzero": true,
+  "cubic_obstruction_coefficients_at_base": [
+    "-32768/9",
+    "32768/9"
+  ],
+  "completion_uses_relative_formal_inverse_function_proof": "C[[u1,...,u14,z,t]]/(t^3)",
+  "unique_full_component_dimension": 15,
+  "generic_multiplicity": 3,
+  "generic_G_stabilizer_identity_component": "Gm",
+  "generic_H_stabilizer_identity_component": "Gm^2",
+  "full_finite_extensions_not_classified": true,
+  "Poisson_rank_witness_point": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "Poisson_rank": 4,
+  "rho_conjugating_matrix": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "-1/2"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "-1/2",
+      "0"
+    ],
+    [
+      "-2",
+      "2",
+      "1",
+      "1",
+      "-1"
+    ],
+    [
+      "0",
+      "1/2",
+      "0",
+      "3/4",
+      "0"
+    ],
+    [
+      "1/2",
+      "0",
+      "0",
+      "0",
+      "3/4"
+    ]
+  ],
+  "rho_conjugation_verified_on_all_126_Euler_coefficients": true,
+  "rho_parameter": "1/2",
+  "rho_full_tangent_dimension": 28,
+  "rho_G_H_orbit_dimensions": [
+    12,
+    12
+  ],
+  "rho_G_stabilizer_Killing_determinant": "-128",
+  "rho_joint_normal_weights": [
+    [
+      [
+        0,
+        -2
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        -3
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        -1
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        3
+      ],
+      1
+    ],
+    [
+      [
+        2,
+        -2
+      ],
+      2
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        2,
+        2
+      ],
+      2
+    ],
+    [
+      [
+        3,
+        -1
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        4,
+        0
+      ],
+      1
+    ]
+  ],
+  "rho_central_fixed_Euler_indices": [
+    55,
+    69,
+    70,
+    85,
+    86,
+    88,
+    89,
+    99,
+    100,
+    103,
+    104,
+    107,
+    115,
+    116,
+    118,
+    119,
+    121
+  ],
+  "rho_central_fixed_quadratic_rank": 18,
+  "rho_central_fixed_tangent_dimension": 5,
+  "rho_central_fixed_actual_family_saturation_dimension": 5,
+  "rho_full_local_ring_not_determined": true
+}

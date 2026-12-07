@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-07 / v0.25
+% 2026-12-07 / v0.26
 \section{新十七次元成分の有理同型と一パラメータ表示}
 \label{sec:fivefold-kernel-stabilizers}
 
@@ -10,7 +10,8 @@
  J=\frac{(8c-r)(8c-s)}{rs}
 \]
 と置く。$J$ はまずこのパラメータ空間上の有理関数である。
-以下の同型の十分条件は、$J$ が全軌道を分離するという主張を含まない。
+本節では同型の十分条件を構成し、全同型に対する必要性と有限群の尽性は
+次節の定理\ref{thm:fivefold-kernel-full-moduli}で証明する。
 
 \begin{proposition}\label{prop:fivefold-kernel-isotrivial-action}
 $crs\ne0$ とする。$u\ne0$ に対して、分母が零でない範囲で
@@ -105,9 +106,11 @@ $\operatorname{diag}(t,t,t,1,1)$ から生じる。
 \end{proof}
 
 \begin{remark}
-異なる $J$ の値が同型となる条件、一般有限安定化群の位数と構造は未決である。
-$J$ を粗商の座標と同一視しない。$c=0$、$rs=0$ など除外した境界の分類も、
-この正規化の帰結には含めない。証明は大域自己同型による同型の十分条件を与える。
+定理\ref{thm:fivefold-kernel-full-moduli}では $crs\ne0$ 全体について、
+$H$ 同型は $J$ 一致、$G$ 同型は $(J,c^4)$ 一致を必要十分条件とし、
+全 $G/H$ 安定化群を $\boldsymbol\mu_3/S_3$ と決定する。
+$J=-1$ は本節の正規形の分母による除外値であり、次節では別の代表を用いる。
+$c=0$、$rs=0$ の境界および他の二つの新十六次元成分の全有限群は未決である。
 \end{remark}
 
 再現コードは \path{scripts/verify_fivefold_kernel_stabilizers.py}、

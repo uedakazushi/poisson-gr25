@@ -1,6 +1,6 @@
 # 次数5 del Pezzo 多様体の Poisson 構造：現行研究ノート
 
-2026-12-07 / v0.25
+2026-12-07 / v0.26
 
 本文に証明のある内容は `papers/poisson-gr25.tex` のラベルを参照する。本書は未解決の核心、今後有効な構成、誤った尽性を避けるための障害をまとめる。
 
@@ -10,9 +10,11 @@
 
 四様体のC3_9では [一般全局所環](fourfold_cubic_nine_local.md) の三法環・一般重複度10・Hilbert(1,3,3,3)、[一般同型](fourfold_cubic_nine_orbits.md) のA1×Gm商・全安定化Gaを決定した。一次新二成分の [全安定化](fourfold_affine_stabilizers.md) はGa²とGa×μ3であり、固定最高一次部上の全スカラー同型も決定した。一般局所環の非空開を全商へ流用せず、[r=0とC10の交点](fourfold_cubic_nine_intersection.md) は全接14・局所次元10、正規形の開上で被約交叉がH軌道8と決定した。七次の初期台の二平面を全形式枝とは同一視せず、交叉の厚み・全通過成分、sJ=0と全特殊軌道を扱う。[R1の全変形](fourfold_R1_membership.md)、[全アフィン帰属](fourfold_affine_membership.md)、[三重根四族](fourfold_affine_cube_membership.md) の正確変形曲線を入口とする。既存C10・C11・Z8および一次全成分の一般厚み、[全22変数Pfaffian開](fourfold_rank_four_local.md)、rank2全被約分類を保持する。
 
-五様体は全126変数・450二次式、定数A10捕捉、Gaussian21、トーラス固定16二成分、新しい有限安定化群の17/16/16成分を保持し、全成分数は少なくとも六（21,17,16×4）である。[定数軌道と接層](fivefold_constant_strata.md) の全同型・一般A3/S2・全接38/39を保持する。Q000の全28模型は高々127式。[第一三障害](fivefold_first_obstructions.md) の正規整CI dim19・次数8に加え、[全通常二次57式](fivefold_quadratic_obstructions.md) の平方零nilradicalの正重み側の支持K≅A3と混合行列Mの全階数層を決めた。[追加重み三49式](fivefold_cubic_obstructions.md) は48本のy線形式と純x三次Pであり、[階数三適合条件](fivefold_rank_three.md) により必要CI dim18・次数24は正規かつ幾何学的整、六次45式を加えたZはdim≤16となる。重み零と軌道を含む全局所次元は≤29。q_i=P=0を満たすe12の全通常接錐からの排除も保持する。
+五様体は全126変数・450二次式、定数A10捕捉、Gaussian21、トーラス固定16二成分、K由来17/16/16成分、Ga1固定非可積分17成分、rho由来15成分を保持し、全成分数は少なくとも八（21,17×2,16×4,15）である。[定数軌道と接層](fivefold_constant_strata.md) の全同型・一般A3/S2・全接38/39を保持する。Q000の全28模型は高々127式。[第一三障害](fivefold_first_obstructions.md) の正規整CI dim19・次数8に加え、[全通常二次57式](fivefold_quadratic_obstructions.md) の平方零nilradicalの正重み側の支持K≅A3と混合行列Mの全階数層を決めた。[追加重み三49式](fivefold_cubic_obstructions.md) は48本のy線形式と純x三次Pであり、[階数三適合条件](fivefold_rank_three.md) により必要CI dim18・次数24は正規かつ幾何学的整、六次45式を加えたZはdim≤16となる。重み零と軌道を含む全局所次元は≤29。q_i=P=0を満たすe12の全通常接錐からの排除も保持する。
 
-[K上の全六変数閉制限](fivefold_radical_direction.md) はh(h+rs)=0の二A3枝と原点支持の平方零nilradicalで、実三族から17/16全成分を得る。[交点q*の全完成環](fivefold_kernel_boundary.md) はC[[u1,…,u15,X,Y,Z,T]]/(XY,XZ,XT,YZ,ZT)。外積縮約階数32/28が二つの16枝を大域的にも分離し、通過全成分はC^K_17、C^K_16、C^{K,28}_16の正確三つである。各成分はq*で滑らか、各二成分の交叉は滑らかな15次元。[有理同型と正規形](fivefold_kernel_stabilizers.md) は指定開上で同じJがH同型の十分条件となる一パラメータ族を与えるが、必要条件と全有限安定化群は未決。[三次切断のCasimir](fivefold_kernel_casimirs.md) は新三成分の一般元にG/F³を与え、代数的可積分性を証明する。全Casimir体や連結ファイバーを決定したわけではない。rho曲線上の深い境界、階数3適合条件Zの成分と重み4/5・零重み依存、特殊定数層へ進む。[Ga4固定全scheme](fivefold_radical_fixed.md) と [全局所模型](fivefold_full_local.md) の全接35標本の局所上界24を保持する。
+[K上の全六変数閉制限](fivefold_radical_direction.md) はh(h+rs)=0の二A3枝と原点支持の平方零nilradicalである。[交点q*の全完成環](fivefold_kernel_boundary.md) はC[[u1,…,u15,X,Y,Z,T]]/(XY,XZ,XT,YZ,ZT)。外積縮約階数32/28が二つの16枝を大域的にも分離し、通過全成分はC^K_17、C^K_16、C^{K,28}_16の正確三つである。各成分と各二成分の交叉はq*で滑らか、交叉は15次元。[全同型と有限群](fivefold_kernel_moduli.md) はcrs≠0全体でH同型⇔J一致、G同型⇔(J,c⁴)一致、全G/H安定化群μ3/S3を与える。[三次切断Casimirと全中心](fivefold_kernel_casimirs.md) によりK由来三成分の一般元の全有理中心はC(G/F³)で、表示チャートF≠0の一般ファイバーは一枚の滑らかな四次元葉となる。crs=0境界、二16成分の全有限群、特殊ファイバー・極上の全葉は未決。
+
+[Ga1固定非可積分族](fivefold_affine_nonintegrable.md) は新しい17次元全成分を与える。一般G/H14/15・全接21なので一般非被約で、一般重複度5≤m≤15、正確値は未決。全有理中心はC、一般葉はZariski稠密であり、K由来三成分と対照的な幾何を持つ。[rho由来三重構造](fivefold_cubic_thickness.md) はq_2の全完成環C[[u1,…,u14,z,t]]/(t³)を決定し、新15次元成分C^rho_15・一般重複度3を得る。一般G/H14/14、G安定化単位成分Gmで、全有限拡大は未決である。新17成分の厚み・特殊同型、rho特殊λと全16法、階数3適合条件Zの残る成分と重み4/5・零重み依存、特殊定数層へ進む。[Ga4固定全scheme](fivefold_radical_fixed.md) と [全局所模型](fivefold_full_local.md) の全接35標本の局所上界24を保持する。
 
 [線形切断への制限・延長](linear_sections.md) は分類を支える既存成果として保持する。全bivectorの線形延長と核次元15/35/60/90、自然なEuler分裂、曲面の全Poisson section、V5の全幾何点延長を保持する。五様体の零fiberはVeronese錐、Cartan三パラメータ族の全非零fiberを九例外点込みで決定した。四様体の零fiberの被約化はdim6/4の二成分、全nilradicalの四乗は零である。四次元成分の開軌道上の完成環は滑らかな四次元台上の三方向平方零拡大、一般重複度4と決定した。V5の二次冪零元は正確7次元で、自然な二sectionは長さ4交叉上で一致せず、被約和にも原点近傍のSL2同変sectionはない。四・五様体の全延長可能性、余次元2の境界の厚み、V5の非同変sectionとArtin族持上げは残る。証明・計算・具体入力はリンク先へまとめる。
 
