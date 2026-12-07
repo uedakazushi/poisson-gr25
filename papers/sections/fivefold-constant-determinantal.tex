@@ -1,0 +1,215 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.34
+\section{定数交叉の行列式構造、正規化、三重枝}
+\label{sec:fivefold-constant-determinantal}
+
+前節の二元形式を
+\[
+ U=A\xi^2+B\xi\eta+C\eta^2,\qquad
+ T=t_0\xi^3+t_1\xi^2\eta+t_2\xi\eta^2+t_3\eta^3
+\]
+と書く。定数双ベクトルの残る三座標は自由である。
+$R=\C[A,B,C,t_0,t_1,t_2,t_3]$ とし、
+\begin{equation}\label{eq:fivefold-constant-HB-matrix}
+ \mathcal H=\begin{pmatrix}
+ A&0&t_0\\ B&A&t_1\\ C&B&t_2\\0&C&t_3
+ \end{pmatrix},\qquad J=I_3(\mathcal H),\qquad X=\Spec R/J
+\end{equation}
+と置く。前節の被約定数交叉は $\Xi_8=X\times\A^3$ である。
+本節の正規化・特異点はこの定数交叉についての主張であり、
+全Poisson局所環の正規化や全成分の交叉スキームを決定するものではない。
+
+\begin{theorem}\label{thm:fivefold-constant-determinantal-geometry}
+$J$ は高さ二の素イデアルであり、$X$ は五次元の有理Cohen--Macaulay多様体である。
+全変数を次数一とすると最小自由分解は
+\[
+ 0\longrightarrow R(-4)^3\xrightarrow{\mathcal H}R(-3)^4
+ \longrightarrow R\longrightarrow R/J\longrightarrow0
+\]
+であり、
+\[
+ \operatorname{Hilb}_{R/J}(t)=\frac{1+2t+3t^2}{(1-t)^5}.
+\]
+従って $\Xi_8$ は八次元、次数六である。
+被約特異集合は $\{A=B=C=0\}\times\A^3\simeq\A^7$ であり、正規ではない。
+\end{theorem}
+\begin{proof}
+$U\ne0$ では、$U$ による乗法 $\operatorname{Sym}^1\C^2\to
+\operatorname{Sym}^3\C^2$ は単射である。
+従って $J=0$ は $T=UL$ と同値であり、$\A^3\setminus\{0\}$ 上の
+階数二のベクトル束を定める。この部分は滑らか、既約、五次元である。
+$U=0$ では全ての小行列式が消える。任意の非零二元三次式は $T=QL$ と
+二次式と一次式に分解でき、$(\varepsilon Q,T)$ によりこの点も上の開部分の閉包に入る。
+$T=0$ の場合も同様である。従って $V(J)$ は既約かつ高さ二である。
+
+Hilbert--Burchの完全性判定を適用する
+\cite[\S16.F, pp.~217--218]{BV88}。
+全ての行列成分が一次式なので表示した分解は最小であり、商はCohen--Macaulayである。
+既約な台の稠密開部分で滑らかなので一般に被約であり、埋込素がないことから
+$J$ は素である。分解からHilbert級数と次数六を得る。
+$T=UL$ の開表示は有理性も与える。
+
+四つの小行列式は $A,B,C$ に関して二次、$t_i$ に関して一次である。
+従って $U=0$ では全ての一次偏微分が消える。
+$U\ne0$ の滑らかさと合わせ、被約特異集合は正確にこの余次元一の集合となる。
+よって正規性の必要条件 $R_1$ を満たさない。
+\end{proof}
+
+\subsection{全正規化と導手}
+
+$\mathcal A=R/J$ と置き、次の階数一行列式環を考える。
+\[
+ \mathcal B=
+ \C[A,B,C,b_0,b_1,b_2,c_0,c_1,c_2]\Big/
+ I_2\begin{pmatrix}A&b_0&c_0\\B&b_1&c_1\\C&b_2&c_2\end{pmatrix}.
+\]
+\begin{theorem}\label{thm:fivefold-constant-global-normalization}
+$X$ の全正規化は $\Spec\mathcal B$ であり、正規化写像は
+\[
+ t_0=b_0,\qquad t_1=b_1+c_0,\qquad
+ t_2=b_2+c_1,\qquad t_3=c_2
+\]
+と $A,B,C$ の恒等写像で与えられる。
+従って $\Xi_8$ の全正規化は $3\times3$ 階数一行列錐と $\A^3$ の積である。
+導手は $\mathcal A$ の ideal として正確に $(A,B,C)$ であり、
+$R_T=\C[t_0,t_1,t_2,t_3]$ とすると
+\[
+ \mathcal B/\mathcal A\simeq R_T(-1)^{\oplus2},\qquad
+ \operatorname{Hilb}_{\mathcal B}(t)
+   =\frac{1+4t+t^2}{(1-t)^5}.
+\]
+特に $U=T=0$ もこの全正規化の記述に含まれる。
+\end{theorem}
+\begin{proof}
+階数一行列を $(r_is_j)_{0\le i,j\le2}$ と書くと、
+\[
+ \mathcal B\simeq
+ \C[r_0,r_1,r_2,s_0,s_1,s_2]^{\mathbb G_m},
+ \qquad \lambda\cdot(r_i,s_j)=(\lambda r_i,\lambda^{-1}s_j).
+\]
+不変単項式は $r_is_j$ の積で生成され、その間の関係は二次小行列式による
+単項式の並べ替えで生成される。
+この表示から $\mathcal B$ は五次元の整域である。
+また不変環の分数体の元が不変環上整なら、多項式環上も整である。
+多項式環の整閉性によりその元は多項式環に属し、もとの不変性から
+$\mathcal B$ に属す。従って $\mathcal B$ は正規である。
+
+$U\ne0$ では第二・第三列が $U=(A,B,C)^{\mathsf t}$ の倍数であり、
+表示した $T$ は $U$ と一次式との積となる。
+従って $J$ は零に写る。この開部分で商一次式は一意に復元できるので、
+前定理の整性と合わせ、$\mathcal A\to\mathcal B$ は単射かつ双有理である。
+
+$b_0,c_0,c_1,c_2$ を $t_i,b_1,b_2$ に置き換えると、
+第二・第三列の三小行列式は
+\begin{equation}\label{eq:fivefold-constant-multiplication-table}
+ \begin{split}
+ b_1^2&=t_1b_1-t_0t_2+t_0b_2,\\
+ b_1b_2&=t_1b_2-t_0t_3,\\
+ b_2^2&=t_2b_2-t_3b_1
+ \end{split}
+\end{equation}
+となる。従って $\mathcal B$ は $\mathcal A$ 加群として $1,b_1,b_2$ で生成され、
+有限である。有限・双有理・正規なので、これが全正規化である。
+
+第一列を含む残る六小行列式は、次の六恒等式に相当する。
+\[
+ \begin{array}{ll}
+ Ab_1=Bt_0,&Ab_2=Ct_0,\\
+ Bb_1=Bt_1-At_2+Ct_0,&Bb_2=Ct_1-At_3,\\
+ Cb_1=Ct_1-At_3,&Cb_2=Ct_2-Bt_3.
+ \end{array}
+\]
+よって $(A,B,C)\mathcal B=(A,B,C)\mathcal A$ であり、
+$\mathcal A=R_T+(A,B,C)\mathcal B$ である。
+一方、$\mathcal B/(A,B,C)\mathcal B$ の定義式は
+\eqref{eq:fivefold-constant-multiplication-table}の三式だけとなる。
+$b_1,b_2$ に関する次数を先に比較する単項式順序では、これらは
+先頭単項式 $b_1^2,b_1b_2,b_2^2$ を持つモニックな標準基底である。
+三つのS多項式の剰余は直接零となる。
+従ってこの商は $R_T$ 上、基底 $1,b_1,b_2$ を持つ自由加群である。
+これから
+\[
+ \mathcal B/\mathcal A\simeq R_Tb_1\oplus R_Tb_2
+\]
+と導手 $\operatorname{Ann}_{\mathcal A}(\mathcal B/\mathcal A)=(A,B,C)$ が従う。
+全行列成分の次数を一とするため $b_1,b_2$ も次数一であり、表示した次数シフトを得る。
+最後に不変単項式の次数 $d$ の個数は $\binom{d+2}{2}^2$ なので、
+その母関数から $\mathcal B$ のHilbert級数を得る。
+\end{proof}
+
+$U=T=0$ 上の正規化写像の有限ファイバーは
+\[
+ \Spec\C[b_1,b_2]/(b_1,b_2)^2
+\]
+である。支持は階数一行列錐の頂点一つで、ファイバーの長さは三である。
+これは正規化写像のファイバーについての記述であり、全Poisson schemeの
+一般重複度や形式枝数を意味しない。
+
+\subsection{非零三次式の領域における具体座標}
+
+一次座標を選んで $t_3\ne0$ とする。
+$z=\eta/\xi$ と書き、$R_0=\C[t_0,t_1,t_2,t_3,t_3^{-1}]$ と置く。
+\begin{theorem}\label{thm:fivefold-constant-normalization}
+$t_3\ne0$ 上の $X$ の正規化は
+\[
+ \widetilde{\mathcal A}
+ =R_0[\rho,h]/(t_0+t_1\rho+t_2\rho^2+t_3\rho^3)
+\]
+である。正規化写像は
+\begin{equation}\label{eq:fivefold-constant-normalization-map}
+ A=h(t_1+\rho t_2+\rho^2t_3),\qquad
+ B=h(t_2+\rho t_3),\qquad C=ht_3
+\end{equation}
+で与えられ、元の座標環はこの中の部分環
+\[
+ \mathcal A[t_3^{-1}]=R_0+h\widetilde{\mathcal A}
+\]
+に一致する。導手は $h\widetilde{\mathcal A}$ であり、
+$\mathcal A[t_3^{-1}]$ のイデアルとしては $(A,B,C)$ に等しい。
+\end{theorem}
+\begin{proof}
+$T(z)=t_0+t_1z+t_2z^2+t_3z^3$ とすると
+\[
+ T(z)=(z-\rho)\bigl(t_1+\rho t_2+\rho^2t_3+(t_2+\rho t_3)z+t_3z^2\bigr)+T(\rho).
+\]
+従って表示した写像は四つの小行列式を消す。
+$t_3$ は単元なので、$A,B,C$ と $h,h\rho,h\rho^2$ の間の $R_0$ 線形変換は可逆である。
+また $\rho$ は三次のモニック方程式を満たすため、これらの生成元は
+$R_0+h\widetilde{\mathcal A}$ 全体を生成する。
+
+$\rho=-b_2/t_3$、$h=C/t_3$ と置けば、前定理の全正規化をこの表示に移せる。
+逆に $b_2=-\rho t_3$、$b_1=-\rho(t_2+\rho t_3)$ で全行列成分を復元する。
+関係式から $t_0$ を消すと
+$\widetilde{\mathcal A}=\C[t_1,t_2,t_3,t_3^{-1},\rho,h]$ であり、正則である。
+また $t_3$ は単元なので、全導手 $(A,B,C)$ はここで $h\widetilde{\mathcal A}$ に一致する。
+\end{proof}
+
+非零の二元三次式では一次座標を変えて $t_3\ne0$ とできるため、
+この記述は $T\ne0$ 全体を覆う。$U\ne0,T=0$ は既に滑らかである。
+$U=T=0$ は前項の階数一行列錐による全正規化で扱われる。
+
+\begin{corollary}\label{cor:fivefold-constant-three-branches}
+$U=0$ かつ $T$ が三つの相異なる根を持つ定数点において、
+$\Xi_8$ の全完成局所環は
+\[
+ \C[[s_1,\ldots,s_7,u_1,u_2,u_3]]/(u_1u_2,u_1u_3,u_2u_3)
+\]
+である。三つの滑らかな八次元形式枝が七次元の導手に沿って交わり、
+この被約定数交叉のHilbert--Samuel重複度は三である。
+\end{corollary}
+\begin{proof}
+三次式の根を付け加える有限被覆は、この領域では\'etaleである。
+従って四つの $t_i$ の局所環を完備化すると、正規化の根の代数は三つに分裂する。
+$\mathcal A[t_3^{-1}]=R_0+h\widetilde{\mathcal A}$ は、三本の正規化枝の定数項を
+同じ $R_0$ に同一視する部分環である。
+これは三つの座標軸の環と四つの平滑変数の積であり、
+自由な定数三座標を戻すと表示した環となる。
+\end{proof}
+
+\paragraph{再現と先行結果の区別}
+\path{scripts/verify_fivefold_constant_determinantal.py} は四小行列式、
+符号付き三syzygy、全正規化写像、三つの積式とS多項式、導手の六恒等式、
+非零三次式上の具体座標、三単根標本の座標軸idealを有理数上で確認する。
+整性・有限正規化・導手・全三単根領域の完成環には上記の証明を併用する。
+Hilbert--Burch理論は既知の入力であり、ここで扱うのは前節で同定した
+$L,V$ の被約定数交叉への具体的適用である。その具体的同定の包括的新規性は未確認である。

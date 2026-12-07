@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.34",
+  "field": "Q",
+  "matrix": [
+    [
+      "A",
+      "0",
+      "t0"
+    ],
+    [
+      "B",
+      "A",
+      "t1"
+    ],
+    [
+      "C",
+      "B",
+      "t2"
+    ],
+    [
+      "0",
+      "C",
+      "t3"
+    ]
+  ],
+  "four_cubic_minors": [
+    "A**2*t2 - A*B*t1 - A*C*t0 + B**2*t0",
+    "A**2*t3 - A*C*t1 + B*C*t0",
+    "A*B*t3 - A*C*t2 + C**2*t0",
+    "-A*C*t3 + B**2*t3 - B*C*t2 + C**2*t1"
+  ],
+  "signed_Hilbert_Burch_syzygies_verified": true,
+  "geometric_dimension_in_seven_variables": 5,
+  "free_constant_coordinates": 3,
+  "constant_intersection_dimension": 8,
+  "graded_resolution_shifts": [
+    0,
+    [
+      3,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4
+    ]
+  ],
+  "Hilbert_numerator_after_codimension_two_cancellation": [
+    1,
+    2,
+    3
+  ],
+  "degree": 6,
+  "global_normalization": "rank<=1 3x3 matrix cone times A3",
+  "global_normalization_matrix": [
+    [
+      "A",
+      "b0",
+      "c0"
+    ],
+    [
+      "B",
+      "b1",
+      "c1"
+    ],
+    [
+      "C",
+      "b2",
+      "c2"
+    ]
+  ],
+  "global_projection": {
+    "t0": "b0",
+    "t1": "b1 + c0",
+    "t2": "b2 + c1",
+    "t3": "c2"
+  },
+  "global_finite_module_generators": [
+    "1",
+    "b1",
+    "b2"
+  ],
+  "global_multiplication_relations": [
+    "b1**2 - b1*t1 - b2*t0 + t0*t2",
+    "b1*b2 - b2*t1 + t0*t3",
+    "b1*t3 + b2**2 - b2*t2"
+  ],
+  "global_conductor_product_relations": [
+    "A*b1 - B*t0",
+    "A*t2 + B*b1 - B*t1 - C*t0",
+    "A*t3 + C*b1 - C*t1",
+    "A*b2 - C*t0",
+    "A*t3 + B*b2 - C*t1",
+    "B*t3 + C*b2 - C*t2"
+  ],
+  "global_conductor": "(A,B,C)",
+  "normalization_quotient_module": "C[t0,t1,t2,t3](-1)^2",
+  "normalization_Hilbert_numerator": [
+    1,
+    4,
+    1
+  ],
+  "quotient_by_U_is_free_rank_three": true,
+  "normalization_singular_locus": "zero matrix times A3",
+  "normalization_open": "t3 != 0; R0=C[t0,t1,t2,t3,t3^-1]",
+  "normalization_ring": "R0[r,h]/(t0+t1*r+t2*r^2+t3*r^3)",
+  "normalization_mapping": {
+    "A": "h*(r**2*t3 + r*t2 + t1)",
+    "B": "h*(r*t3 + t2)",
+    "C": "h*t3"
+  },
+  "h_hr_hr2_from_original_coordinates": [
+    "C/t3",
+    "B/t3 - C*t2/t3**2",
+    "A/t3 - B*t2/t3**2 + C*(-t1*t3 + t2**2)/t3**3"
+  ],
+  "original_subring": "R0 + h*normalization_ring",
+  "conductor": "h*normalization_ring = (A,B,C) in original_subring",
+  "normalization_finite_module_generators": [
+    "1",
+    "r",
+    "r^2"
+  ],
+  "reduced_singular_locus": "A=B=C=0",
+  "three_distinct_root_check": [
+    "0",
+    "1",
+    "2"
+  ],
+  "three_axis_basis_determinant": "-2",
+  "three_axis_ideal": [
+    "u0*u1",
+    "u0*u2",
+    "u1*u2"
+  ],
+  "full_constant_intersection_completion_at_three_roots": "C[[s1,...,s7,u0,u1,u2]]/(u0*u1,u0*u2,u1*u2)",
+  "intersection_reduced_scheme_only": true,
+  "full_Poisson_local_ring_not_determined": true,
+  "geometric_primality_normalization_conductor_uses_manuscript": true,
+  "formal_proof_assistant_not_used": true
+}

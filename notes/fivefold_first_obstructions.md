@@ -1,6 +1,6 @@
 # 五様体の最初の三障害は正規既約完全交叉
 
-2026-12-07 / v0.29。
+2026-12-08 / v0.34。
 証明の正本は `papers/sections/fivefold-first-obstructions.tex`、
 `prop:fivefold-first-obstruction-normal`。
 
@@ -52,7 +52,7 @@ Jacobianの階数が3未満となる点は、
 
 最初の三式を根基分解して局所枝を分ける方針は、この基点では進展を与えない。
 この第一段階は既約であり、被約化によって式が減ることもない。
-[重み3の追加49式](fivefold_cubic_obstructions.md) は48本のy線形式と純三次Pへ分かれ、必要CI dim18・次数24を与える。[階数三適合条件](fivefold_rank_three.md) によりこのCIは正規幾何学的整、全局所次元は29以下と決まった。次はMの階数3開の既約分解と重み四・五、零重み依存を調べる。
+[重み3の追加49式](fivefold_cubic_obstructions.md) は48本のy線形式と純三次Pへ分かれ、必要CI dim18・次数24を与える。[階数三適合条件](fivefold_rank_three.md) によりこのCIは正規幾何学的整、この必要CIの全成分を保持する。現在の全局所次元は [全適合条件](fivefold_compatibility_bound.md) と [共通定数退化](fivefold_constant_core.md) により17以上24以下である。重み四・五も含む [全127式](fivefold_positive_model.md) と [十九チャート](fivefold_linear_cover.md) は構成済みであり、全fiber分解と零重み依存が残る。
 重み4・5の高々64・11式、重み零パラメータ、接跳躍直線の別模型も保持する。
 
 ## 再現と文献
@@ -74,4 +74,4 @@ SymPy、python-flint、Singular 4.4.1を用いる。
 [Tag 031S](https://stacks.math.columbia.edu/tag/031S)（Serreの正規性判定）。
 2026-12-07に一次本文を確認した。
 本研究の計算はこの具体的な三障害空間の一様階数と幾何を扱う。
-五様体では [K上の全閉制限](fivefold_radical_direction.md) から17・16次元成分を認証し、[共通点の全完成環](fivefold_kernel_boundary.md) と外積縮約階数28/32によって別の16次元成分も分離した。さらに [非可積分17成分](fivefold_affine_nonintegrable.md) と [三重構造を持つ15成分](fivefold_cubic_thickness.md) と [三共鳴成分・全境界環](fivefold_rho_strata.md) と [平方零三重成分](fivefold_negative_point.md) と [二トーラス三成分](fivefold_rho_zero_torus.md) を認証し、全成分は少なくとも十五個（21,17×2,16×4,15×8）となる。尽性は未解決である。
+五様体では [K上の全閉制限](fivefold_radical_direction.md) から17・16次元成分を認証し、[共通点の全完成環](fivefold_kernel_boundary.md) と外積縮約階数28/32によって別の16次元成分も分離した。さらに [非可積分17成分](fivefold_affine_nonintegrable.md) と [三重構造を持つ15成分](fivefold_cubic_thickness.md) と [三共鳴成分・全境界環](fivefold_rho_strata.md) と [平方零三重成分](fivefold_negative_point.md) と [二トーラス三成分](fivefold_rho_zero_torus.md) を認証し、さらに [Sp二成分と零共鳴尽性](fivefold_zero_exhaustion.md)、[k=1の全正fiber分解](fivefold_one_positive.md) を合わせ、全成分は少なくとも二十個（21,17×2,16×5,15×12）である。全空間の尽性は未解決である。

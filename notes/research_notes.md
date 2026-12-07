@@ -1,6 +1,6 @@
 # 次数5 del Pezzo 多様体の Poisson 構造：現行研究ノート
 
-2026-12-08 / v0.33
+2026-12-08 / v0.34
 
 本文に証明のある内容は `papers/poisson-gr25.tex` のラベルを参照する。本書は未解決の核心、今後有効な構成、誤った尽性を避けるための障害をまとめる。
 
@@ -13,6 +13,12 @@
 四様体のC3_9では [一般全局所環](fourfold_cubic_nine_local.md) の三法環・一般重複度10・Hilbert(1,3,3,3)、[一般同型](fourfold_cubic_nine_orbits.md) のA1×Gm商・全安定化Gaを決定した。一次新二成分の [全安定化](fourfold_affine_stabilizers.md) はGa²とGa×μ3であり、固定最高一次部上の全スカラー同型も決定した。一般局所環の非空開を全商へ流用せず、[r=0とC10の交点](fourfold_cubic_nine_intersection.md) は全接14・局所次元10、正規形の開上で被約交叉がH軌道8と決定した。七次の初期台の二平面を全形式枝とは同一視せず、交叉の厚み・全通過成分、sJ=0と全特殊軌道を扱う。[R1の全変形](fourfold_R1_membership.md)、[全アフィン帰属](fourfold_affine_membership.md)、[三重根四族](fourfold_affine_cube_membership.md) の正確変形曲線を入口とする。既存C10・C11・Z8および一次全成分の一般厚み、[全22変数Pfaffian開](fourfold_rank_four_local.md)、rank2全被約分類を保持する。
 
 五様体は全126変数・450二次式、全成分数は少なくとも二十（21,17×2,16×5,15×12）である。[共通定数退化](fivefold_constant_core.md) により、既知rank4十九成分は全てQ000を通る。L/V以外の十七成分は定数A10全体と十三次元G飽和閉包を含み、L/VはQ(0,0,γ)直線と十一次元の飽和閉包を含む。Gaussian21はrank2でQ000を含まない。未知成分の一点捕捉は未証明。[定数軌道と接層](fivefold_constant_strata.md) の一般A3/S2・全接38/39を保持し、零重み三パラメータはH同型でも除去できない。
+
+[L/Vの定数交叉](fivefold_constant_intersection.md) は両者とも正確に同じ既約八次元のΞ8であり、全定数A10を含まない。二元二次式Uと三次式Tの可除性の閉包を四つの三次小行列式で定義する。[行列式構造と正規化](fivefold_constant_determinantal.md) により、次数6・Cohen–Macaulay・非正規、被約特異集合A7、全正規化を3×3階数一行列錐×A3と同定し、全導手(U)を決定した。正規化環を元の環で割った加群は、Tの四係数の多項式環上で階数2、生成次数1の自由加群となる。U=0かつTが三単根を持つ点の完成環は七つの平滑変数と三座標軸の積である。これは被約定数交叉の三枝・重複度3であり、全Poisson環の枝数・重複度ではない。全28法相対模型のL/V由来の被約部分はα=β=0に支持される。
+
+[x4軸の実Poisson点](fivefold_x4_point.md) p=Q000+E32+E67では、全接29、G/H軌道11/12、安定化単位成分Ga4、全H法17である。14二次式と真正な追加35三次初期式から全局所次元≤20を証明した。七閉集合は二次障害の被覆であり、全形式枝や全成分とは数えない。この上界はpに限り、Q000自身の上界24を変更しない。
+
+[大域syzygyと適合式](fivefold_global_syzygies.md) では、Mの全syzygy加群が303本の一次係数syzygyと選択した103本の二次係数syzygyでQ上生成されることを証明した。共通の3二次・1三次・303四次・103五次式が、K外の全十九チャートで重み三模型をスキームとして記述する。303四次式は低次数idealを法として線形独立である。103の最小性、四次式だけの十分性、K上のscheme同値は主張しない。重み四・五の全正fiber条件は別に保持する。
 
 [全正fiber](fivefold_positive_model.md) は零重み三変数を零に固定した全25法方向であり、重み2/3/4/5の3/49/64/11式、計127本が全Jacobi idealを生成する。[十九線形チャート](fivefold_linear_cover.md) のBℓM=ℓ²IはQ[x]上の厳密恒等式で、K外の全fiberをxのみ・次数≤9の式へ移す。[全適合閉集合](fivefold_compatibility_bound.md) はdim≤11、零重みと軌道を戻した全局所次元は17≤dim_Q000≤24。二次nilmoduleの有限核は長さ17だが、全環の重複度と同一視しない。[第一三障害](fivefold_first_obstructions.md) の正規整CI19、[全通常二次57式](fivefold_quadratic_obstructions.md)、[重み三49式](fivefold_cubic_obstructions.md)、[正規整CI18](fivefold_rank_three.md) とe12排除も保持する。
 

@@ -1,0 +1,158 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.34
+\section{大域syzygyと四次・五次適合式}
+\label{sec:fivefold-global-syzygies}
+
+第\ref{sec:fivefold-linear-cover}節の記法を用い、
+$R=\Q[x_0,\ldots,x_{21}]$、$M\in\operatorname{Mat}_{48\times3}(R_1)$ とする。
+本節も三つの零重み変数を零に固定した\emph{全重み三模型}を扱う。
+十九チャートごとの五次式を、共通の大域的な四次・五次式から復元する。
+以下の次数は $\deg x_i=1$、$\deg e_j=0$ による。
+\[
+ \mathcal N=\operatorname{coker}\bigl(M^{\mathsf T}:R(-1)^{48}\to R^3\bigr),
+ \qquad
+ \mathcal L=\ker\bigl(M^{\mathsf T}:R(-1)^{48}\to R^3\bigr).
+\]
+$\mathcal L$ の内部次数二の元は、一次係数の行ベクトル $r$ で $rM=0$ を満たすものである。
+
+\begin{lemma}\label{lem:fivefold-global-syzygy-degrees}
+$\mathcal L$ の最小生成元の内部次数は二または三である。
+また
+\[
+                  \dim_\Q\mathcal L_2=303,
+                  \qquad \dim_\Q\mathcal L_3=6082.
+\]
+\end{lemma}
+\begin{proof}
+命題\ref{prop:fivefold-linear-finite-module}の完全列
+$0\to\mathcal E\to\mathcal N\to R/I_K\to0$ を用いる。
+$\mathcal E$ は次数零と一にのみ存在するので、Koszul複体の次数から
+\[
+ \operatorname{Tor}_i^R(\mathcal E,\Q)_j=0\quad(j>i+1).
+\]
+$I_K$ は十九個の独立な一次式で生成されるため、$R/I_K$ のKoszul解消は線形である。
+従って完全列から
+\[
+                 \operatorname{Tor}_i^R(\mathcal N,\Q)_j=0\quad(j>i+1)
+\]
+を得る。$M$ の四十八行は一次係数ベクトルとして独立であり、
+$R(-1)^{48}\to R^3\to\mathcal N\to0$ は最小表示である。
+よって $\mathcal L$ の最小生成元は $\operatorname{Tor}_2$ に対応し、内部次数は二、三に限られる。
+
+次数二については補題\ref{lem:fivefold-linear-degree-two-rank}より
+$48\cdot22-753=303$ である。
+次数三では $\mathcal N_3\simeq\operatorname{Sym}^3(K^*)$ の次元が十なので、
+\begin{equation}\label{eq:fivefold-global-syzygy-dimension}
+ \dim\mathcal L_3
+ =48\binom{23}{2}-\left(3\binom{24}{3}-\binom{5}{3}\right)
+ =12144-6062=6082.
+\end{equation}
+これらは有理数上の等式である。
+\end{proof}
+
+\subsection{全syzygy加群の有限生成}
+
+一次係数syzygyの基底を $r_1,\ldots,r_{303}$ とする。
+基底は $\mu_2$ の既知の非零 $753\times753$ 小行列を用いて有理数上で定める。
+具体的には、選択した列を $A$、残る列を $v$ としたとき、
+選択した七百五十三座標への制限に対する $A^{-1}v$ から列関係を得る。
+$\operatorname{rank}\mu_2=753$ であるため、これは元の全七百五十九座標における厳密な関係である。
+有限体のkernelを有理数へ持ち上げる構成ではない。
+
+式\eqref{eq:fivefold-linear-left-inverse}の行列から
+\begin{equation}\label{eq:fivefold-global-P}
+                  P_j=\ell_j^2I_{48}-MB_j
+\end{equation}
+を定めると、$P_jM=0$ である。
+各 $P_j$ の四十八行は二次係数syzygyであり、全部で九百十二行が得られる。
+
+\begin{theorem}\label{thm:fivefold-global-syzygy-generators}
+九百十二行から選んだ百三行 $t_1,\ldots,t_{103}$ により
+\begin{equation}\label{eq:fivefold-global-syzygy-generators}
+             \mathcal L=\sum_{a=1}^{303}Rr_a+\sum_{b=1}^{103}Rt_b
+\end{equation}
+が成立する。選択行は $P_0,P_1,P_4,P_5,P_6$ の行からなり、
+証明書に行番号を明記する。百三という追加本数の最小性は主張しない。
+\end{theorem}
+\begin{proof}
+$x_hr_a$ の六千六百六十六個と、選択した百三個の $t_b$ は、
+すべて有理数上で $\mathcal L_3$ に入る。
+その係数行列の六千八十二次小行列式は、素数 $32003$ を法として非零である。
+用いる有理数の分母はこの素数と互いに素である。
+小行列の選択では一次syzygyの基底を有限体上で可逆行変形しているが、
+その変形は $\mathbf Z_{(32003)}$ 上の可逆変形へ持ち上がるので、
+これは既に有理数上で定義したsyzygy空間の基底変更として扱える。
+従ってこれらの元の有理数上のspanは少なくとも六千八十二次元であり、
+式\eqref{eq:fivefold-global-syzygy-dimension}の上界と一致する。
+よって次数三の全kernelを張る。
+次数二は最初から $r_a$ の基底であり、
+補題\ref{lem:fivefold-global-syzygy-degrees}がそれ以上の最小生成次数を排除する。
+\end{proof}
+
+検証に使う小行列は、一次syzygyの変数倍五千九百七十九個と
+上記の二次係数syzygy百三個から選ばれる。
+この有限体上の選択だけから、一次syzygyの変数倍の\emph{有理数上の階数上界}を推論しない。
+定理に必要なのは、全候補が有理数上のkernelに入ること、
+六千八十二次小行列式が非零であること、および独立な次元上界である。
+
+\subsection{四次・五次の共通適合ideal}
+
+$F_a=r_ac\in R_4$、$G_b=t_bc\in R_5$ と置き、
+\begin{equation}\label{eq:fivefold-global-compatibility-ideal}
+                  J=(q_0,q_1,q_2,p,F_1,\ldots,F_{303},G_1,\ldots,G_{103})
+\end{equation}
+と定める。
+
+\begin{corollary}\label{cor:fivefold-global-compatibility}
+十九個の各チャート $D(\ell_j)$ において
+\[
+ J R_{\ell_j}
+ =(q_0,q_1,q_2,p,\ell_j^2c-MB_jc)R_{\ell_j}.
+\]
+従って全重み三スキームの $K$ 外の部分は、
+共通の三個の二次式、一個の三次式、三百三個の四次式、百三個の五次式によって記述される。
+$y$ は式\eqref{eq:fivefold-linear-cover-y}で復元される。
+\end{corollary}
+\begin{proof}
+$P_j$ の各行は定理の生成元で表されるので、
+$(\ell_j^2c-MB_jc)$ の各成分は $(F_a,G_b)$ に入る。
+逆に任意の行syzygy $r$ に対し
+\[
+                   r(\ell_j^2c-MB_jc)=\ell_j^2rc
+\]
+である。$\ell_j$ を可逆にすれば逆の包含も得られる。
+これは局所化したidealの等式である。
+\end{proof}
+
+さらに $\sqrt{J}$ は、
+$(q_0,q_1,q_2,p,I_4([M\mid c]))$ の根基と一致する。
+実際、$K$ 外では上のideal等式と $\operatorname{rank}M=3$ による通常の消去を用い、
+$K$ 上では $q_i,p,c$ がすべて零となるため、両閉集合はともに $K$ を含む。
+この大域的な主張は\emph{被約閉集合}についてのものであり、
+$K$ 上で二つのidealが等しいことを意味しない。
+$K$ 上の $y$ の自由度とスキーム構造は、既知の閉制限を別に用いて調べる。
+また本節は重み四・五を含む全正方向ファイバーのidealを置き換えない。
+
+\begin{proposition}\label{prop:fivefold-global-quartic-independence}
+三百三個の四次式 $F_a$ は $(R/(q_0,q_1,q_2,p))_4$ で線形独立である。
+従って式\eqref{eq:fivefold-global-compatibility-ideal}の斉次idealにおいて、
+これらの四次生成元を定数係数の線形結合と低次数生成元だけで減らすことはできない。
+\end{proposition}
+\begin{proof}
+$q_iR_2$ と $pR_1$ の表示には $3\cdot253+22=781$ 個の元がある。
+三つの独立なKoszul関係 $q_iq_j-q_jq_i$ により、そのspanの次元は高々七百七十八である。
+一方、これらと三百三個の $F_a$ を並べた次数四係数行列には、
+$32003$ を法として非零となる千八十一次小行列式がある。
+分母条件を満たすので、有理数上でも同じ小行列式は非零である。
+全spanの次元は高々 $778+303=1081$ でもあるため、
+低次数idealの次数四部分は正確に七百七十八次元であり、
+その商における $F_a$ のspanは三百三次元となる。
+\end{proof}
+
+\paragraph{再現資産と残る問題}
+\path{scripts/verify_fivefold_global_syzygies.py} は全重み三模型を再構成し、
+\path{certificates/fivefold_global_syzygies.json} に指定した二つの小行列式を厳密な有限体演算で再計算する。
+有理数上のkernelへの包含と上界は、上記の制限写像、左逆恒等式、加群の次数、およびTorの証明に依存する。
+有限体上の消失を標数零の上界に使わず、形式証明器も用いていない。
+証明書には小行列の添字だけを保持し、大きな有理係数多項式の展開は保存しない。
+四次式だけの十分性、百三個の五次式の最小化、これらのidealの被約成分分解は未解決である。

@@ -1,0 +1,202 @@
+{
+  "version": "v0.34",
+  "date": "2026-12-08",
+  "constant_order": [
+    "A=Pab",
+    "B=Pac",
+    "C=Pbc",
+    "D=Pad",
+    "E=Pae",
+    "F=Pbd",
+    "G=Pbe",
+    "H=Pcd",
+    "I=Pce",
+    "J=Pde"
+  ],
+  "binary_forms": [
+    "A*xi**2 + B*eta*xi + C*eta**2",
+    "D*xi**3 + E*eta*xi**2 + 2*F*eta*xi**2 + 2*G*eta**2*xi + H*eta**2*xi + I*eta**3"
+  ],
+  "augmented_matrix": [
+    [
+      "A",
+      "0",
+      "D"
+    ],
+    [
+      "B",
+      "A",
+      "E + 2*F"
+    ],
+    [
+      "C",
+      "B",
+      "2*G + H"
+    ],
+    [
+      "0",
+      "C",
+      "I"
+    ]
+  ],
+  "defining_cubic_minors": [
+    "2*A**2*G + A**2*H - A*B*E - 2*A*B*F - A*C*D + B**2*D",
+    "A**2*I - A*C*E - 2*A*C*F + B*C*D",
+    "A*B*I - 2*A*C*G - A*C*H + C**2*D",
+    "-A*C*I + B**2*I - 2*B*C*G - B*C*H + C**2*E + 2*C**2*F"
+  ],
+  "normal_form_minors": [
+    "alpha",
+    "0",
+    "0",
+    "beta"
+  ],
+  "GL2_and_vertical_scalar_covariance_checked": true,
+  "mixed_shear_binary_cubic_difference": "U*(v1*xi-v0*eta)",
+  "full_point_stabilizer_matrix": [
+    [
+      "p",
+      "q",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "r",
+      "s",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "v0",
+      "v1",
+      "lambda",
+      "0",
+      "0"
+    ],
+    [
+      "-(-b0*s + b1*r)/(p*s - q*r)",
+      "-(-b1*s + b2*r)/(p*s - q*r)",
+      "0",
+      "s/(p*s - q*r)",
+      "-r/(p*s - q*r)"
+    ],
+    [
+      "(-b0*q + b1*p)/(p*s - q*r)",
+      "(-b1*q + b2*p)/(p*s - q*r)",
+      "0",
+      "-q/(p*s - q*r)",
+      "p/(p*s - q*r)"
+    ]
+  ],
+  "full_point_stabilizer_first_jet": [
+    [
+      "p**2",
+      "2*p*q",
+      "q**2",
+      "0",
+      "0"
+    ],
+    [
+      "p*r",
+      "p*s + q*r",
+      "q*s",
+      "0",
+      "0"
+    ],
+    [
+      "r**2",
+      "2*r*s",
+      "s**2",
+      "0",
+      "0"
+    ],
+    [
+      "p*v0",
+      "p*v1 + q*v0",
+      "q*v1",
+      "lambda*p",
+      "lambda*q"
+    ],
+    [
+      "r*v0",
+      "r*v1 + s*v0",
+      "s*v1",
+      "lambda*r",
+      "lambda*s"
+    ]
+  ],
+  "full_15_Lie_field_degrees": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "translations_linear_quadratic_dimensions": [
+    5,
+    7,
+    3
+  ],
+  "quadratic_Lie_indices_with_zero_first_jet": [
+    5,
+    6,
+    7
+  ],
+  "Q00gamma_linear_saturation_rank": 8,
+  "rank_eight_selected_rows": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+  ],
+  "rank_eight_determinant": "20",
+  "canonical_components": [
+    {
+      "component": "C15_1L",
+      "all_126_Euler_conjugation_rechecked": true,
+      "complete_intrinsic_Jacobi_checked": true,
+      "binary_quadratic": "2*a*(2*a*eta*xi + 2*b*eta**2 + b*xi**2 + c*eta*xi)",
+      "binary_cubic": "-2*d*eta*(2*a*eta*xi + 2*b*eta**2 + b*xi**2 + c*eta*xi)",
+      "divisibility_identity": "a*T+d*eta*U=0",
+      "horizontal_discriminant": "4*a**2*(4*a**2 + 4*a*c - 8*b**2 + c**2)",
+      "all_four_cubic_minors_vanish_identically": true,
+      "whole_Q00gamma_curve_rechecked": "9 - 16*sqrt(2)/tau**2"
+    },
+    {
+      "component": "C15_1V",
+      "all_126_Euler_conjugation_rechecked": true,
+      "complete_intrinsic_Jacobi_checked": true,
+      "binary_quadratic": "-(c + 1)*(a*xi**2 - c*eta**2)",
+      "binary_cubic": "-e*xi*(a*xi**2 - c*eta**2)",
+      "divisibility_identity": "(c+1)*T-e*xi*U=0",
+      "horizontal_discriminant": "4*a*c*(c + 1)**2",
+      "all_four_cubic_minors_vanish_identically": true,
+      "whole_Q00gamma_curve_rechecked": "16 - 448/tau**2"
+    }
+  ],
+  "constant_intersection_reduced_dimension": 8,
+  "constant_intersections_L_and_V_coincide": true,
+  "full_A10_containment_in_either_component": false,
+  "U_zero_stratum_included_with_arbitrary_binary_cubic": true,
+  "irreducibility_and_global_orbit_evaluation_use_manuscript": true,
+  "relative_LV_reduced_support_requires_alpha_beta_zero": true,
+  "all_positive_Euler_directions_have_zero_constant_term": true,
+  "full_positive_fibre_component_decomposition_not_claimed": true,
+  "formal_proof_assistant_not_used": true
+}

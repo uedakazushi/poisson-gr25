@@ -1,6 +1,20 @@
 # 再現手順と検証範囲
 
-2026-12-08 / v0.33
+2026-12-08 / v0.34
+
+## 定数交叉と零基底の実標本
+
+`verify_fivefold_constant_intersection.py` は全原点安定化群の一般行列と一次jet、二元形式の全線形・shear変換、L/V標準形の全評価恒等式、四小行列式、全定数直線の包含と八次元稠密性を検証する。`verify_fivefold_constant_determinantal.py` は小行列式・Hilbert–Burchのsyzygy・全Segre正規化写像・三積式・六導手恒等式・局所根被覆・三単根標本の座標軸idealを有理数上で再構成する。整性・全正規化・導手・一般三単根領域の完成環には本文の証明を併用し、別担当も証明を読解監査した。両検証器は証明書生成と通常照合がPASSした。局所正規化版は別担当も通常実行し、全正規化版は積表と自由加群表示を追加し、生成・通常照合ともPASSした。
+
+`verify_fivefold_component_directions.py` はL/Vの原点微分が恒等の群作用で軌道方向を除き、全25正法座標と像補正を再構成する。全Jacobiと独立再生成した127式への全代入がQ(√7)上で零となることを確認する。L/Vはいずれもx19=1/4、x4=0に入り、重み付きスカラーε=4でx19=1にできる。これらは実在する全fiberの標本であり、チャート全体の分解や未知成分の捕捉を主張しない。
+
+## x4軸の実点の全局所上界20
+
+`verify_fivefold_x4_point.py` は全126 Euler方向から微分階数97・全接29・G/H軌道11/12・全H法17を再構成する。14二次式、真正な追加35初期三次式、Q上の七閉集合による被覆を全包含と三乗所属で検証する。標数32003で各制限の完全な標準基底を計算し、先頭単項式からも次元8/8/8/6/6/6/7を独立確認する。全分母が同素数と互いに素であることと、各次数の関係行列の階数不等式により、標数零の法次元≤8、全局所次元≤20を得る。全方向からの通常照合を親側でも独立実行し、本文の局所積分解・三次初期式・Q被覆・Hilbert関数比較を読解監査した。通常全再計算・証明書照合はPASSした。七つの全形式枝や正標数と標数零の次元一致を主張しない。
+
+## 全syzygy加群と大域適合式
+
+`verify_fivefold_global_syzygies.py` は全重み三模型を有理数から再構成する。既存753次非零小行列で有理数上のsyzygy基底を定義し、303本の一次係数と103本の選択二次係数の生成性に使う6082次小行列式を標数32003で再計算する。剰余は10370である。303四次式の独立性に使う1081次小行列式の剰余は25127である。全分母は32003と互いに素。Q上の上界6082と生成次数2/3のTor論証を併用し、有限体の非零性をQ上の下界へ用いる。証明書生成・通常照合はPASS、別担当がTor・局所化ideal等式・大域根基一致・四次独立性を読解監査した。最小追加本数103や有限体での消失の標数零への持上げは主張しない。証明書は選択小行列の添字を保持し、巨大な有理係数展開を保存しない。Python・python-flintを使用し、Singularや探索キャッシュは不要。
 
 ## 四・五様体の全内在的分類
 
@@ -49,9 +63,14 @@ python3 scripts/verify_fivefold_cubic_obstructions.py
 python3 scripts/verify_fivefold_radical_direction.py --singular Singular
 python3 scripts/verify_fivefold_rank_three.py
 python3 scripts/verify_fivefold_linear_cover.py
+python3 scripts/verify_fivefold_global_syzygies.py
 python3 scripts/verify_fivefold_compatibility_bound.py
 python3 scripts/verify_fivefold_positive_model.py
 python3 scripts/verify_fivefold_constant_core.py
+python3 scripts/verify_fivefold_constant_intersection.py
+python3 scripts/verify_fivefold_constant_determinantal.py
+python3 scripts/verify_fivefold_component_directions.py
+python3 scripts/verify_fivefold_x4_point.py --singular Singular
 python3 scripts/verify_fivefold_kernel_boundary.py --singular Singular
 python3 scripts/verify_fivefold_kernel_stabilizers.py
 python3 scripts/verify_fivefold_kernel_casimirs.py
@@ -481,4 +500,4 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-v0.33の十九線形チャート・全適合条件上界24・全正fiberの127生成式・既知十九成分の共通定数退化を統合した主原稿は、LuaLaTeX・BibTeX・latexmkで462ページへ組版した。最終ログに未解決参照・引用、Overfull/Underfull、文字欠落はない。表紙・目次・導入と追加四節の全掲載頁を含む15ページ（1,5,21,22,195–201,291–294）を画像で確認し、数式・表・改頁に支障がないことを確認した。全920ラベル・1132参照と44文献キーを静的にも照合し、重複ラベル・未定義参照・引用、変更したMarkdownの参照切れはない。実行環境のLaTeX 2026-11-01とnameref 2023-11-26の組合せでは、label定義をkernelへ戻すnameref警告一件が残る。参照・リンク先は解決しており、この警告を警告なしとは報告しない。PDFとSyncTeXはbuildへ出力しGitでは追跡しない。VS Code UIでの操作は未確認。
+v0.34のL/V定数交叉・全正規化、大域syzygy、x4軸の全局所上界20を統合した主原稿は、LuaLaTeX・BibTeX・latexmkで組版中である。全945ラベル・1155参照、45文献キーを静的に照合し、重複ラベル・未定義参照・引用、変更したMarkdownの参照切れはない。最終組版と追加節の画像確認は、この保存時点では未完了である。実行環境のLaTeX 2026-11-01とnameref 2023-11-26の組合せには、label定義をkernelへ戻すnameref警告一件が既知であり、最終ログで再確認する。PDFとSyncTeXはbuildへ出力しGitでは追跡しない。VS Code UIでの操作は未確認。

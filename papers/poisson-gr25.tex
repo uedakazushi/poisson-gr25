@@ -1,4 +1,4 @@
-% 2026-12-08 / v0.33
+% 2026-12-08 / v0.34
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月8日\quad v0.33}
+\date{2026年12月8日\quad v0.34}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -137,6 +137,9 @@ Bianchi恒等式により生成式を正重み次数5以下の高々127本へ縮
 重み二から五の三・四十九・六十四・十一本で明示構成する。
 既知の一般階数四の十九成分は全て指定定数点を通り、局所次元は十七以上二十四以下である。
 そのうち十七成分は定数十次元空間全体を共通に含む。
+残る二成分の被約定数交叉は同じ八次元の行列式多様体となり、
+次数六のCohen--Macaulay構造、余次元一の非正規部分、
+全正規化・導手と一般点の三形式枝を決定する。
 混合障害行列の階数低下空間上の全閉制限を決定し、二つの実三変数族から
 上記の17・16次元全成分を、全接次元との一致により認証する。
 両成分の指定交点の全完成環は
@@ -466,6 +469,10 @@ $K$ の一次イデアルを生成する十九個の $\ell$ に対して、一�
 $B_\ell M=\ell^2I_3$ を有理数上で厳密に証明する。
 これにより $K$ の外全体を線形チャートで覆い、
 $y=-B_\ell c/\ell^2$ と消去する（第\ref{sec:fivefold-linear-cover}節）。
+さらに全syzygy加群を三百三本の一次係数と百三本の選択した二次係数syzygyで生成する。
+これらから三百三個の四次・百三個の五次適合式を作り、
+全十九チャートで同じ重み三スキームを記述する。四次式は低次数idealを法として線形独立である
+（第\ref{sec:fivefold-global-syzygies}節）。
 全拡大小行列式による必要閉集合は、十一変数切断上の一次syzygyと
 次数五の非零Macaulay小行列式により次元十一以下となる。
 全通常接錐への持上げから、重み零三方向と軌道十方向を戻した
@@ -474,6 +481,9 @@ $y=-B_\ell c/\ell^2$ と消去する（第\ref{sec:fivefold-linear-cover}節）�
 全像方向を消去し、重み二・三・四・五の三・四十九・六十四・十一本で
 全Jacobiイデアルを明示構成する。各線形チャートでは $x$ だけの次数九以下の式となる
 （第\ref{sec:fivefold-positive-model}節）。
+実点 $p=Q_{000}+E_{32}+E_{67}$ では全接次元二十九、全 $H$ 法次元十七であり、
+十四二次式と追加三十五三次初期式から全局所次元を二十以下に抑える
+（第\ref{sec:fivefold-x4-point}節）。この評価は $Q_{000}$ 自身の上界を変更しない。
 
 さらに既知二十全成分のうち、一般階数四の十九成分は全て $Q_{0,0,0}$ を通る。
 そのうち $L,V$ を除く十七成分は定数空間 $W_0\simeq\A^{10}$ 全体と
@@ -482,6 +492,17 @@ $\{Q_{0,0,\gamma}\}$ とその十一次元の $G$ 飽和閉包を含む。
 Gaussian成分は階数二以下なのでこの点を通らず、
 局所次元は $17\le\dim_{Q_{0,0,0}}\mathcal P_5\le24$ となる
 （第\ref{sec:fivefold-constant-core}節）。
+残る二成分の定数交叉も被約集合として正確に決定する。
+いずれも二元二次形式 $U$ が三次形式 $T$ を割る条件の閉包
+$\Xi_8$ であり、四行三列行列の四つの最大小行列式で定義される。
+$\Xi_8$ は既約八次元、次数六、Cohen--Macaulayであり、
+余次元一の特異集合を持つ非正規多様体である。
+$U=T=0$ も含む全正規化を三行三列の階数一行列錐と $\A^3$ の積と同定し、
+導手 $(A,B,C)$ を決定する。$U=0$ かつ $T$ が三単根を持つ点では
+三つの滑らかな形式枝が交わることを示す。
+これらは被約定数交叉の結果であり、全Poisson環の枝数や重複度ではない
+（第\ref{sec:fivefold-constant-intersection}--\ref{sec:fivefold-constant-determinantal}節）。
+全二十八法相対模型で $L,V$ 由来の被約部分は $\alpha=\beta=0$ に支持される。
 未知成分の一点捕捉や全成分数の尽性はここからは従わない。
 また定数三パラメータは $H$ 同型でも交換以外に消せないので、
 閉ファイバーの分解と零重み依存の復元を区別する。
@@ -1604,8 +1625,10 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fivefold-cubic-obstructions}
 \input{sections/fivefold-rank-three}
 \input{sections/fivefold-linear-cover}
+\input{sections/fivefold-global-syzygies}
 \input{sections/fivefold-compatibility-bound}
 \input{sections/fivefold-positive-model}
+\input{sections/fivefold-x4-point}
 \input{sections/fivefold-radical-direction}
 \input{sections/fivefold-kernel-boundary}
 \input{sections/fivefold-kernel-stabilizers}
@@ -1637,6 +1660,8 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fivefold-one-m-leaves}
 \input{sections/fivefold-one-leaves}
 \input{sections/fivefold-constant-core}
+\input{sections/fivefold-constant-intersection}
+\input{sections/fivefold-constant-determinantal}
 \input{sections/fivefold-rho-leaves}
 \input{sections/linear-section-codim2-zero}
 \input{sections/linear-section-nonzero-fiber}
@@ -2040,6 +2065,10 @@ modular根型が変わる境界の全軌道は残る。
 既知の一般階数四の十九全成分がこの点を通ることも証明した。
 次は十九線形チャート上で、零基底の全正ファイバーの百二十七生成式を分解し、
 零重み三変数への依存を戻して未知成分の捕捉を調べる。
+$L,V$ の定数交叉は同じ $\Xi_8$ と決定し、全相対模型で
+$\alpha=\beta=0$ への被約支持を得た。
+両成分からの実曲線は $x_{19}\ne0$ の全正ファイバーに正規化できるため、
+この二標本の周囲で全方程式を分解することを優先する。
 指定交点の全三枝、一般重複度十五の非可積分十七次元成分、
 一般重複度三・二・一・一・三の十五次元五成分、
 負共鳴点の全三枝と交叉の厚み、四稠密軌道の全有限安定化群を得た。
@@ -2055,8 +2084,8 @@ $\mathbb G_m,\mathbb G_m,\mathbb G_a$ であり、十五次元の二成分には
 新三成分の指定開では、全同型条件、有限部分を含む全安定化群、
 全有理中心 $\C(h)$ と有理な一般葉閉包を決定した。
 $L/V$ は有理Darboux対の有無でも双有理Poisson非同型となる。
-次は $Q_{000}$ の階数三適合条件を複数のpivot開で覆い、
-残る成分に重み四・五と零重み依存を戻して全成分の尽性へ進む。
+$Q_{000}$ の重み四・五を含む全正ファイバーと十九チャートは構成済みである。
+各チャートでの全成分とその零重み依存を対応させ、全成分の尽性へ進む。
 $M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 零基底の全依存を戻したprimary構造と、七枝の交叉の厚みも残る。
 五つの二トーラス成分の表示族の全有理中心・葉は決定し、表示族外の特殊軌道、

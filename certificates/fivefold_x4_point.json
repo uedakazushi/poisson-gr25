@@ -1,0 +1,975 @@
+{
+  "point_Euler_coordinates": [
+    [
+      32,
+      "1"
+    ],
+    [
+      67,
+      "1"
+    ],
+    [
+      105,
+      "1"
+    ],
+    [
+      106,
+      "1"
+    ],
+    [
+      125,
+      "1"
+    ]
+  ],
+  "entire_axis_is_Poisson": true,
+  "full_linearized_rank": 97,
+  "full_tangent_dimension": 29,
+  "G_H_orbit_dimensions": [
+    11,
+    12
+  ],
+  "G_H_stabilizer_Lie_relations": [
+    [
+      [
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        3,
+        "1"
+      ],
+      [
+        8,
+        "1"
+      ]
+    ],
+    [
+      [
+        10,
+        "1"
+      ]
+    ],
+    [
+      [
+        11,
+        "1"
+      ]
+    ]
+  ],
+  "stabilizer_Lie_matrices": [
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "G_H_stabilizer_identity_component": "Ga4",
+  "full_H_normal_Euler_coordinates": [
+    [
+      [
+        29,
+        "1"
+      ]
+    ],
+    [
+      [
+        32,
+        "2"
+      ],
+      [
+        34,
+        "1"
+      ],
+      [
+        54,
+        "-1/2"
+      ],
+      [
+        64,
+        "1"
+      ]
+    ],
+    [
+      [
+        32,
+        "-2"
+      ],
+      [
+        35,
+        "1"
+      ],
+      [
+        54,
+        "1/2"
+      ],
+      [
+        69,
+        "1"
+      ]
+    ],
+    [
+      [
+        32,
+        "2"
+      ],
+      [
+        35,
+        "-1"
+      ],
+      [
+        70,
+        "1"
+      ]
+    ],
+    [
+      [
+        32,
+        "2"
+      ],
+      [
+        35,
+        "-1"
+      ],
+      [
+        54,
+        "1"
+      ],
+      [
+        89,
+        "1"
+      ]
+    ],
+    [
+      [
+        32,
+        "4"
+      ],
+      [
+        34,
+        "2"
+      ],
+      [
+        48,
+        "2"
+      ],
+      [
+        51,
+        "1"
+      ],
+      [
+        53,
+        "-2"
+      ],
+      [
+        54,
+        "-1"
+      ],
+      [
+        55,
+        "1"
+      ],
+      [
+        86,
+        "1"
+      ],
+      [
+        88,
+        "-2"
+      ],
+      [
+        90,
+        "1"
+      ]
+    ],
+    [
+      [
+        48,
+        "-2"
+      ],
+      [
+        51,
+        "-1"
+      ],
+      [
+        53,
+        "4"
+      ],
+      [
+        94,
+        "1"
+      ]
+    ],
+    [
+      [
+        32,
+        "3"
+      ],
+      [
+        34,
+        "1"
+      ],
+      [
+        48,
+        "1"
+      ],
+      [
+        53,
+        "-1"
+      ],
+      [
+        54,
+        "-1/2"
+      ],
+      [
+        83,
+        "-1"
+      ],
+      [
+        88,
+        "-1"
+      ],
+      [
+        97,
+        "1"
+      ]
+    ],
+    [
+      [
+        5,
+        "1"
+      ],
+      [
+        17,
+        "-1"
+      ],
+      [
+        25,
+        "1"
+      ],
+      [
+        26,
+        "3"
+      ],
+      [
+        28,
+        "1"
+      ],
+      [
+        30,
+        "-1"
+      ],
+      [
+        31,
+        "1"
+      ],
+      [
+        32,
+        "2"
+      ],
+      [
+        34,
+        "1"
+      ],
+      [
+        48,
+        "-6"
+      ],
+      [
+        51,
+        "-3"
+      ],
+      [
+        53,
+        "2"
+      ],
+      [
+        54,
+        "-3/2"
+      ],
+      [
+        55,
+        "1"
+      ],
+      [
+        61,
+        "2"
+      ],
+      [
+        65,
+        "1"
+      ],
+      [
+        85,
+        "2"
+      ],
+      [
+        86,
+        "-1"
+      ],
+      [
+        88,
+        "-2"
+      ],
+      [
+        99,
+        "1"
+      ]
+    ],
+    [
+      [
+        5,
+        "1"
+      ],
+      [
+        32,
+        "2"
+      ],
+      [
+        34,
+        "1"
+      ],
+      [
+        53,
+        "-4"
+      ],
+      [
+        54,
+        "-1"
+      ],
+      [
+        66,
+        "1"
+      ],
+      [
+        100,
+        "1"
+      ]
+    ],
+    [
+      [
+        32,
+        "-4"
+      ],
+      [
+        34,
+        "-2"
+      ],
+      [
+        53,
+        "3"
+      ],
+      [
+        54,
+        "3/2"
+      ],
+      [
+        88,
+        "2"
+      ],
+      [
+        101,
+        "1"
+      ],
+      [
+        102,
+        "1"
+      ]
+    ],
+    [
+      [
+        103,
+        "1"
+      ]
+    ],
+    [
+      [
+        5,
+        "-1"
+      ],
+      [
+        17,
+        "1"
+      ],
+      [
+        25,
+        "-1"
+      ],
+      [
+        26,
+        "-3"
+      ],
+      [
+        28,
+        "-1"
+      ],
+      [
+        30,
+        "1"
+      ],
+      [
+        48,
+        "8"
+      ],
+      [
+        51,
+        "4"
+      ],
+      [
+        53,
+        "-2"
+      ],
+      [
+        54,
+        "1"
+      ],
+      [
+        61,
+        "-2"
+      ],
+      [
+        65,
+        "-1"
+      ],
+      [
+        85,
+        "-2"
+      ],
+      [
+        86,
+        "2"
+      ],
+      [
+        104,
+        "1"
+      ]
+    ],
+    [
+      [
+        26,
+        "1"
+      ],
+      [
+        48,
+        "1"
+      ],
+      [
+        113,
+        "1"
+      ]
+    ],
+    [
+      [
+        17,
+        "2"
+      ],
+      [
+        25,
+        "1"
+      ],
+      [
+        26,
+        "1"
+      ],
+      [
+        28,
+        "1"
+      ],
+      [
+        30,
+        "-2"
+      ],
+      [
+        48,
+        "-10"
+      ],
+      [
+        50,
+        "1"
+      ],
+      [
+        51,
+        "-4"
+      ],
+      [
+        53,
+        "8"
+      ],
+      [
+        61,
+        "2"
+      ],
+      [
+        85,
+        "4"
+      ],
+      [
+        116,
+        "1"
+      ]
+    ],
+    [
+      [
+        17,
+        "1"
+      ],
+      [
+        26,
+        "1"
+      ],
+      [
+        48,
+        "-4"
+      ],
+      [
+        50,
+        "1"
+      ],
+      [
+        51,
+        "-1"
+      ],
+      [
+        53,
+        "2"
+      ],
+      [
+        85,
+        "1"
+      ],
+      [
+        118,
+        "1"
+      ]
+    ],
+    [
+      [
+        122,
+        "1"
+      ]
+    ]
+  ],
+  "full_H_normal_dimension": 17,
+  "quadratic_generators": 14,
+  "quadratic_generators_sha256": "a5fbc1eabe07092b87c28a506a91576b014a1e023f0db0c2b271e4788b07553f",
+  "quadratic_linear_multiples_rank": 222,
+  "additional_initial_cubic_generators": 35,
+  "initial_cubic_generators_sha256": "6ddd164607a46c4d0e6c2adfbf394d3de0f1adb5ed9f2c27bf2aa0daf122126d",
+  "quadratic_closed_cover": [
+    {
+      "branch": 2,
+      "equations": [
+        "14*t5^2-249*t5*t6+14*t5*t7-3*t6*t7+134*t5*t9-176*t6*t9+68*t7*t9+376*t9^2-37*t5*t10+6*t6*t10+3*t7*t10-244*t9*t10-6*t10^2-75*t5*t12+21*t6*t12-63*t7*t12-442*t9*t12+225*t10*t12+99*t12^2",
+        "2*t2*t5-4*t3*t5-2*t4*t5+t1*t9+3*t2*t9-4*t4*t9+2*t5*t9-4*t6*t9+t7*t9+10*t9^2-7*t9*t10-t1*t12-t2*t12-4*t3*t12+2*t4*t12-2*t5*t12+4*t6*t12-t7*t12-13*t9*t12+7*t10*t12+3*t12^2",
+        "t14",
+        "t13"
+      ]
+    },
+    {
+      "branch": 2,
+      "equations": [
+        "988*t9^2-222*t9*t10-2817*t9*t12+342*t10*t12+1530*t12^2",
+        "-17784*t2*t9+35568*t3*t9+17784*t4*t9+1080*t1*t10+7236*t2*t10-7992*t3*t10-8316*t4*t10+6960*t9*t10-3960*t10^2-2691*t1*t12+24849*t2*t12-65844*t3*t12-22158*t4*t12-17342*t9*t12+3747*t10*t12+15249*t12^2",
+        "4446*t1*t9+13338*t2*t9-17784*t4*t9-9864*t9*t10-4446*t1*t12-4446*t2*t12-17784*t3*t12+8892*t4*t12+27847*t9*t12+6384*t10*t12-19176*t12^2",
+        "t14",
+        "t7-2*t10+4*t12",
+        "t6-8/9*t9+1/3*t10+1/3*t12",
+        "t5"
+      ]
+    },
+    {
+      "branch": 2,
+      "equations": [
+        "t14",
+        "t12",
+        "t9",
+        "t7-2*t10",
+        "t6+1/3*t10",
+        "t5"
+      ]
+    },
+    {
+      "branch": 2,
+      "equations": [
+        "19*t10*t13^2+222*t10*t13*t14-72*t13^2*t14+80*t10*t14^2+144*t13*t14^2",
+        "-19*t10*t13+1350*t9*t14-110*t10*t14+72*t13*t14",
+        "675*t9*t13+56*t10*t13+40*t10*t14+72*t13*t14",
+        "50625*t9^2+75*t9*t10-300*t10^2+76*t10*t13-160*t10*t14-288*t13*t14",
+        "238200*t9*t10+11100*t10^2-39919*t10*t13+40500*t2*t14-162000*t4*t14-664535*t10*t14+151272*t13*t14-911250*t14^2",
+        "-11693400*t9*t10+684600*t10^2+769500*t2*t13-3078000*t4*t13-4870547*t10*t13+3193520*t10*t14-11565414*t13*t14",
+        "t12",
+        "t7-18*t9-4*t10",
+        "t6-15*t9-t10+t14",
+        "t5",
+        "t1+3*t2-4*t4-32*t9-7*t10-20*t14"
+      ]
+    },
+    {
+      "branch": 2,
+      "equations": [
+        "t13+2*t14",
+        "t12",
+        "t10+2*t14",
+        "t9",
+        "t7+8*t14",
+        "t6+3*t14",
+        "t5",
+        "t1+19/9*t2-4/9*t4-6*t14"
+      ]
+    },
+    {
+      "branch": 2,
+      "equations": [
+        "t13",
+        "t12",
+        "t10",
+        "t9",
+        "t7",
+        "t6+t14",
+        "t5",
+        "t1+19/9*t2-4/9*t4"
+      ]
+    },
+    {
+      "branch": 4,
+      "equations": [
+        "3*t6*t13-8*t6*t14+3*t13*t14+32*t14^2",
+        "t12",
+        "t10",
+        "t9",
+        "t7",
+        "t5",
+        "t2-1/4*t4"
+      ]
+    }
+  ],
+  "rational_quadratic_cover_verification": [
+    {
+      "branch": 2,
+      "cover_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intersection_standard_basis_size": 24,
+      "all_generator_cubes_in_original_quadratic_ideal": true,
+      "original_quadratic_ideal_in_every_cover_ideal": true
+    },
+    {
+      "branch": 4,
+      "cover_indices": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "intersection_standard_basis_size": 16,
+      "all_generator_cubes_in_original_quadratic_ideal": true,
+      "original_quadratic_ideal_in_every_cover_ideal": true
+    }
+  ],
+  "modulus": 32003,
+  "initial_cubic_cover_bounds": [
+    {
+      "cover_index": 0,
+      "free_variables": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "higher_cover_equations": 2,
+      "independent_restricted_cubics": 21,
+      "all_denominators_prime_to_modulus": true,
+      "modular_standard_basis_size": 187,
+      "leading_exponents_sha256": "74bfd6e671f87eb2d87ced43edab4818ec7c063600078538446531e7d4fbd7d0",
+      "modular_Krull_dimension": 8,
+      "dimension_independently_checked_from_monomial_supports": true
+    },
+    {
+      "cover_index": 1,
+      "free_variables": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16
+      ],
+      "higher_cover_equations": 3,
+      "independent_restricted_cubics": 26,
+      "all_denominators_prime_to_modulus": true,
+      "modular_standard_basis_size": 42,
+      "leading_exponents_sha256": "39bc76be4c900a7aa5bc6ffb6c982b85481eeeeac2280e921c0a6f174ff55d1c",
+      "modular_Krull_dimension": 8,
+      "dimension_independently_checked_from_monomial_supports": true
+    },
+    {
+      "cover_index": 2,
+      "free_variables": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        13,
+        16
+      ],
+      "higher_cover_equations": 0,
+      "independent_restricted_cubics": 1,
+      "all_denominators_prime_to_modulus": true,
+      "modular_standard_basis_size": 1,
+      "leading_exponents_sha256": "2e4626af6d2c8539e47329dbdf60128511447223b1e720b107e7cb875884c79f",
+      "modular_Krull_dimension": 8,
+      "dimension_independently_checked_from_monomial_supports": true
+    },
+    {
+      "cover_index": 3,
+      "free_variables": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16
+      ],
+      "higher_cover_equations": 6,
+      "independent_restricted_cubics": 35,
+      "all_denominators_prime_to_modulus": true,
+      "modular_standard_basis_size": 32,
+      "leading_exponents_sha256": "3e8816047a9a87428419ac6045841d7a1970aecf78f52cad0afa6e6c5ee47806",
+      "modular_Krull_dimension": 6,
+      "dimension_independently_checked_from_monomial_supports": true
+    },
+    {
+      "cover_index": 4,
+      "free_variables": [
+        0,
+        2,
+        3,
+        4,
+        11,
+        15,
+        16
+      ],
+      "higher_cover_equations": 0,
+      "independent_restricted_cubics": 5,
+      "all_denominators_prime_to_modulus": true,
+      "modular_standard_basis_size": 5,
+      "leading_exponents_sha256": "43529ccb6332349457076d2b08e534b0dcae1499dc2995a1fdab27d0541f2dc0",
+      "modular_Krull_dimension": 6,
+      "dimension_independently_checked_from_monomial_supports": true
+    },
+    {
+      "cover_index": 5,
+      "free_variables": [
+        0,
+        2,
+        3,
+        4,
+        11,
+        15,
+        16
+      ],
+      "higher_cover_equations": 0,
+      "independent_restricted_cubics": 5,
+      "all_denominators_prime_to_modulus": true,
+      "modular_standard_basis_size": 5,
+      "leading_exponents_sha256": "20185c85435e7c278ca8632dbad96e7749dea1ed5169790432cc256ff6dba1bf",
+      "modular_Krull_dimension": 6,
+      "dimension_independently_checked_from_monomial_supports": true
+    },
+    {
+      "cover_index": 6,
+      "free_variables": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        11,
+        13,
+        15,
+        16
+      ],
+      "higher_cover_equations": 1,
+      "independent_restricted_cubics": 10,
+      "all_denominators_prime_to_modulus": true,
+      "modular_standard_basis_size": 11,
+      "leading_exponents_sha256": "12caa19f9065b84fd15de64ab63cbf83ee77fea7a05cc06cfa7bee7f4b0533c1",
+      "modular_Krull_dimension": 7,
+      "dimension_independently_checked_from_monomial_supports": true
+    }
+  ],
+  "normal_tangent_cone_dimension_upper_bound": 8,
+  "full_local_dimension_upper_bound": 20,
+  "seven_cover_sets_not_asserted_to_be_irreducible_or_formal_branches": true,
+  "higher_formal_equations_not_reconstructed": true
+}

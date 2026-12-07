@@ -1,0 +1,232 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.34
+\section{$L,V$二成分の定数交叉と零基底への支持}
+\label{sec:fivefold-constant-intersection}
+
+第\ref{sec:fivefold-constant-core}節では、既知の一般階数四の十九成分が
+$Q_{000}$ を通り、$L,V$ を除く十七成分が全定数空間 $W_0\simeq\A^{10}$ を含むことを示した。
+本節では残る二成分の定数交叉を正確に決定する。
+
+定数双ベクトルの十係数を
+\[
+ \begin{array}{c|cccccccccc}
+ \text{係数}&A&B&C&D&E&F&G&H&I&J\\\hline
+ \text{成分}&ab&ac&bc&ad&ae&bd&be&cd&ce&de
+ \end{array}
+\]
+と書く。補助変数 $\xi,\eta$ に関する二つの二進形式を
+\begin{equation}\label{eq:fivefold-constant-binary-forms}
+ \begin{split}
+ U&=A\xi^2+B\xi\eta+C\eta^2,\\
+ T&=D\xi^3+(E+2F)\xi^2\eta+(2G+H)\xi\eta^2+I\eta^3
+ \end{split}
+\end{equation}
+と定める。$T$ の係数を $t_0,t_1,t_2,t_3$ とし、
+\begin{equation}\label{eq:fivefold-constant-incidence-matrix}
+ \mathcal A(U,T)=
+ \begin{pmatrix}
+ A&0&t_0\\B&A&t_1\\C&B&t_2\\0&C&t_3
+ \end{pmatrix}
+\end{equation}
+の全四個の三次小行列式の零集合を $\Xi_8\subset W_0$ とする。
+$U\ne0$ ではこの条件は $U\mid T$ と同値である。
+$U=0$ では小行列式は全て消え、$T$ は任意である。
+$\Xi_8$ の定義に $U\ne0$ という開条件は課していない。
+
+\begin{theorem}\label{thm:fivefold-LV-constant-intersection}
+$\Xi_8$ は既約八次元の閉部分であり、被約交叉として
+\[
+ (C^{1,L}_{15}\cap W_0)_{\mathrm{red}}
+ = (C^{1,V}_{15}\cap W_0)_{\mathrm{red}}
+ =\Xi_8
+ =\overline{L\cdot\{Q_{0,0,\gamma}:\gamma\in\C\}}
+\]
+が成り立つ。ここで $L$ は原点の全安定化群の線形微分像であり、七次元である。
+従ってこの二成分は全定数空間 $W_0$ を含まない。
+
+さらに定数項を $Q_{\alpha,\beta,\gamma}$ に取る全二十八法相対模型では、
+$C^{1,L}_{15}$ または $C^{1,V}_{15}$ に由来する部分の被約台は
+$\alpha=\beta=0$ 上に支持される。
+この必要条件は、閉正ファイバーの枝数やその大域帰属を決定するものではない。
+\end{theorem}
+
+$\Xi_8$ の次数六のCohen--Macaulay構造、余次元一の非正規部分、
+全領域での有限正規化と導手は
+定理\ref{thm:fivefold-constant-determinantal-geometry}・
+\ref{thm:fivefold-constant-global-normalization}で決定する。
+
+\subsection{線形作用に対する二進形式の変換}
+
+水平三座標は $S=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$、
+垂直二座標は $r=(d,e)$ と表示する。
+$A_0=\left(\begin{smallmatrix}p&q\\r_0&s\end{smallmatrix}\right)\in GL_2$ による
+$S\mapsto A_0SA_0^{\mathsf t}$、$r\mapsto\lambda rA_0^{\mathsf t}$ の作用では、
+\[
+ U\longmapsto\det(A_0)\,U(p\xi+r_0\eta,q\xi+s\eta),\qquad
+ T\longmapsto\lambda\,T(p\xi+r_0\eta,q\xi+s\eta).
+\]
+また $r\mapsto r+(v_0,v_1)S$ の作用は
+\[
+                 U\longmapsto U,\qquad
+                 T\longmapsto T+U(v_1\xi-v_0\eta)
+\]
+となる。従って $U\ne0$ 上の可除性とその閉包 $\Xi_8$ は $L$ 不変であり、
+双ベクトルの非零スカラー倍でも保たれる。
+
+$U\ne0$ の部分では、$U$ の三係数、商一次式の二係数、
+$T$ への写像の核の二係数および $J$ により、次元は $3+2+2+1=8$ である。
+この部分は既約である。
+$U=0$、$T\ne0$ の任意の点について、複素数上で $T=U_0V_0$ となる
+非零二次形式 $U_0$ と一次形式 $V_0$ を選ぶ。
+$(U,T)=(tU_0,T)$、$t\ne0$ は可除性を満たすので、元の点はその閉包に入る。
+$T=0$ も同様である。従って四小行列式の零集合全体がこの既約閉包と一致する。
+
+判別式が非零の $U$ を $\xi\eta$ に移し、混合shearを使うと、
+$U\mid T$ は $D=I=0$ となる。
+さらに $FG\ne0$ の開部分では定数正規形のトーラス正規化により
+$F=G=1$ とでき、残る係数は $J=\gamma$ である。
+従って $L\cdot\{Q_{00\gamma}\}$ は $\Xi_8$ に稠密である。
+独立な厳密確認として、$Q_{000}$ における線形群七方向と $\gamma$ 方向の微分も階数八となる。
+
+\subsection{全原点安定化群の一次jet}
+
+評価定数の条件を全成分へ延ばすには、全自己同型群の非アフィンな元も扱う必要がある。
+五様体の全自己同型群の行列表示は第\ref{sec:fivefold-constant-strata}節と同じものを用いる。
+定義交代形式の根基を中央の一次元因子とし、座標を $2+1+2$ に分ける。
+チャート原点の全安定化群の元は、共通中心の商を取る前には
+\begin{equation}\label{eq:fivefold-full-point-stabilizer}
+ g=\begin{pmatrix}
+ A_0&0&0\\v&\lambda&0\\A_0^{-\mathsf t}B_0&0&A_0^{-\mathsf t}
+ \end{pmatrix},\qquad
+ A_0\in GL_2,\quad \lambda\ne0,\quad B_0=B_0^{\mathsf t}
+\end{equation}
+と書ける。実際、原点の二平面を保存する条件と交代形式の根基の保存から
+この零ブロックが強制され、交代形式の保存は残るブロックに
+$A_0^{\mathsf t}D=I$ と $A_0^{\mathsf t}C$ の対称性を課す。
+従ってこの表示で全原点安定化群を尽くす。
+
+チャート上の作用は
+\[
+ S\longmapsto A_0S(I+B_0S)^{-1}A_0^{\mathsf t},\qquad
+ r\longmapsto(vS+\lambda r)(I+B_0S)^{-1}A_0^{\mathsf t}.
+\]
+その原点での微分は正確に
+\[
+ S\longmapsto A_0SA_0^{\mathsf t},\qquad
+ r\longmapsto(vS+\lambda r)A_0^{\mathsf t}
+\]
+である。対称行列 $B_0$ の三方向は一次jetに現れない。
+$A_0=I,v=0,\lambda=1$ の三次元部分群は原点を固定し、その微分は恒等である。
+従って全原点安定化群の微分像は上に使った七次元群 $L$ と一致する。
+全十五Lie方向を独立に展開しても、並進五方向、線形七方向、一次jet零の二次三方向を得る。
+
+任意の $g\in G$ で $g(o)=x$ が表示チャートに属するとき、
+$g=t_xh$、$h(o)=o$ と分解できる。$t_x$ はチャートの並進であり、微分は恒等である。
+従って $g^*\pi$ の原点での評価は、$\pi(x)$ に $L$ の元の微分作用を施したものになる。
+この条件を満たす $g$ は $G$ の稠密開部分をなす。
+評価は全Euler空間上の線形写像なので、評価定数についての閉多項式条件は
+この稠密開部分から全 $H$ 軌道とその閉包へ延びる。
+これにより、一つのアフィン部分群だけでなく全自己同型群の共役を扱える。
+
+\subsection{二標準形の全評価恒等式}
+
+第\ref{sec:fivefold-one-leaves}節の標準形
+$\Pi_L=Q_L^*p_L/\sqrt2$、$\Pi_V=Q_V^*p_V$ を使う。
+各構造の任意のチャート点 $(a,b,c,d,e)$ で評価して
+\eqref{eq:fivefold-constant-binary-forms}を作ると、厳密に
+\begin{equation}\label{eq:fivefold-LV-evaluation-divisibility}
+              aT+d\eta U=0\quad(L),\qquad
+              (c+1)T-e\xi U=0\quad(V)
+\end{equation}
+となる。各式から、それぞれ $a\ne0$、$c+1\ne0$ の稠密開部分で可除性が従い、
+多項式恒等式により全四小行列式は全チャート上で消える。
+従って全 $H$ 軌道の原点評価とその閉包の評価は $\Xi_8$ に含まれる。
+$L,V$ は稠密 $H$ 軌道を持つ全成分なので、
+\[
+                 C^{1,L}_{15}\cap W_0\subset\Xi_8,
+                 \qquad C^{1,V}_{15}\cap W_0\subset\Xi_8
+\]
+を得る。
+
+逆の包含は定理\ref{thm:fivefold-constant-common-core}の全直線
+$\{Q_{00\gamma}\}$ の包含と、両成分の閉性・$L$ 不変性から従う。
+これで定数交叉の主張が証明された。
+例えば $Q_{1,0,0}$ では最初の三次小行列式が一となるので、
+この定数は両成分に属さない。
+
+全二十八法模型では、零基底の定数項は正確に $Q_{\alpha,\beta,\gamma}$ である。
+残る全Euler方向と全像補正は正重み、すなわちチャート座標に関して正次数を持つため、
+原点評価を変えない。
+この定数正規形に四個の小行列式を代入した値は順に
+\[
+                              \alpha,\quad0,\quad0,\quad\beta
+\]
+となる。従って全相対模型の $L,V$ 由来の被約部分に $\alpha=\beta=0$ が必要となる。
+$\gamma$ 方向は定数直線に沿って実際に存在する。
+閉 $\gamma=0$ ファイバーの各枝がどの大域成分へ入るか、またはその逆対応は、
+これとは別の問題である。
+
+\subsection{$x_{19}\ne0$ に入る全正ファイバーの二曲線}
+
+第\ref{sec:fivefold-positive-model}節の全二十五正法座標を $(x,y)$ とし、
+$x\in\A^{22}$ の標準基底を $\mathbf e_0,\ldots,\mathbf e_{21}$ とする。
+次の二点は全百二十七式を満たす。
+\begin{align*}
+ v_L={}&4\mathbf e_0-\tfrac12\mathbf e_1+\tfrac12\mathbf e_2
+ +\tfrac34\mathbf e_{11}-3\mathbf e_{12}\\
+ &\quad+\tfrac12\mathbf e_{13}-\tfrac32\mathbf e_{15}+\tfrac14\mathbf e_{19},\\
+ v_V={}&\tfrac{23}{7}\mathbf e_0+\tfrac12\mathbf e_1-\tfrac12\mathbf e_2
+ -\left(\tfrac12+\tfrac{2\sqrt7}{7}\right)\mathbf e_3\\
+ &\quad+\tfrac14\mathbf e_5
+ +\left(\tfrac12-\tfrac{2\sqrt7}{7}\right)\mathbf e_{11}
+ +2\mathbf e_{12}-\tfrac14\mathbf e_{13}\\
+ &\quad+\mathbf e_{15}+\tfrac14\mathbf e_{19}.
+\end{align*}
+\[
+                    w_L=(-1,0,0),\qquad w_V=(-\tfrac7{16},0,0).
+\]
+正重み斉次性により
+\[
+       x(\varepsilon)=\varepsilon v_L,\quad y(\varepsilon)=\varepsilon^2w_L,
+       \qquad
+       x(\varepsilon)=\varepsilon v_V,\quad y(\varepsilon)=\varepsilon^2w_V
+\]
+は全 $\varepsilon$ で正ファイバー内の曲線である。
+各非零点は、それぞれ $L,V$ 成分の稠密 $H$ 軌道に属する。
+両方とも $x_4=0$、$x_{19}=\varepsilon/4$ であり、
+十九チャートのうち $x_{19}\ne0$ が両曲線の非零部分を同時に捉える。
+$x_{19}=1$ に正規化するときは $\varepsilon=4$ とし、
+$x$ を四倍、$y$ を十六倍する。従って正規化後の $y$ は順に $(-16,0,0)$、$(-7,0,0)$ である。
+
+構成を明記する。$L$ では $\Pi_L$ に一様拡大 $\delta_{16\sqrt2/9}$ の引戻しを施すと、
+$\{d,e\}=-9a-de$ となり、他の二次係数は変わらない。
+これを $(1,1,1,1,0)$ で評価する。
+$V$ では $\Pi_V$ を $(1,0,1,1,2\sqrt7)$ で評価する。
+第\ref{sec:fivefold-constant-core}節と同じ許容線形変換により、両定数項を厳密に $Q_{000}$ にする。
+
+全重み一接空間を、二次Lie場 $Z_5,Z_6,Z_7$ の三軌道方向と
+二十二法方向に分解する。軌道係数は順に
+\[
+                    (3/4,1/2,2),\qquad(3/4,-1/4,3/4)
+\]
+である。従って $\exp(-\varepsilon\sum c_jZ_j)$ の作用でこれらを消す。
+この三次元群は原点を固定して一次jetが恒等なので、全曲線で定数項 $Q_{000}$ を保ち、
+零基底を生じない。Lie作用の指数展開は第五反復で零となり、有限計算で全Euler係数を得る。
+そこから三つの重み二法係数を読むと $w_L,w_V$ を得る。
+全像消去をこの二十五座標から再構成した双ベクトルも、正規化した双ベクトルに完全に一致する。
+これらは高次条件を省いた接方向ではなく、全正ファイバーの実際の曲線である。
+この二曲線の存在だけで、全正ファイバーの既約成分と大域成分との一対一対応は主張しない。
+
+\paragraph{厳密検証}
+\path{scripts/verify_fivefold_constant_intersection.py} は、
+十定数係数の二進形式の全変換式、全原点安定化群の一般行列と一次jet、
+全十五Lie場、階数八の非零小行列式、標準形への全126 Euler共役、
+内在的Jacobi、\eqref{eq:fivefold-LV-evaluation-divisibility}と全四小行列式を検証する。
+既存の全 $Q_{00\gamma}$ 曲線の係数変換も再照合する。
+証明書は \path{certificates/fivefold_constant_intersection.json} である。
+幾何的な閉包・稠密性の論証と厳密係数計算を組み合わせた証明であり、形式証明器は用いていない。
+二曲線は \path{scripts/verify_fivefold_component_directions.py} が全Euler係数から構成し、
+軌道除去、全像消去、内在的Jacobi、および独立に再生成した全百二十七式への代入を確認する。
+後者は $\Q(\sqrt7)$ 上の厳密計算である。
+全二十五座標と正規化後の全Euler係数は
+\path{certificates/fivefold_component_directions.json} に保持する。
