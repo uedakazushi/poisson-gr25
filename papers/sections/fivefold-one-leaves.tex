@@ -1,0 +1,244 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.32
+\section{\texorpdfstring{$k=1$}{k=1} の二つの開軌道の中心・葉・双有理分離}
+\label{sec:fivefold-one-leaves}
+
+本節では $C^{1,L}_{15}$ と $C^{1,V}_{15}$ の稠密 $H$ 軌道を扱う。
+第\ref{sec:fivefold-one-positive}節の標本をそれぞれ $p_L,p_V$ と書く。
+両成分とも一般階数は4であるが、有理Poisson体は異なる型を持つ。
+以下の結論は指定した稠密軌道全体に適用される。
+その補集合の特殊構造や、表示開部分の外にある葉の分類は主張しない。
+
+\begin{theorem}\label{thm:fivefold-one-leaves}
+次が成り立つ。
+\begin{enumerate}
+ \item $p_L,p_V$ の全有理Poisson中心はいずれも一変数有理体 $\C(h)$ である。
+ 両者の一般シンプレクティック葉の閉包は有理四様体である。
+ \item $p_L$ はスカラー倍と自己同型による移送の後、ある開部分上で
+ $\mathbb A^1_h\times\mathbb G_m^4$ の積型となる。そのトーラス座標を
+ $(x,y,\delta,z)$ とすると、非零括弧は
+ \[
+                    \{x,y\}=2xy,\qquad
+                    \{\delta,z\}=-\delta z
+ \]
+ のみである。各 $h$ ファイバーはこの開部分上の一枚の葉である。
+ \item $p_V$ には、全ての $h\in\C$ に対するファイバーが
+ $\mathbb A^4$ の非空主開部分となる明示的な有理座標が存在する。
+ 各ファイバーはこの開部分上の一枚の葉であり、
+ $\{f,g\}=1$ を満たす有理関数対も存在する。
+ \item $p_L$ には $\{f,g\}=1$ を満たす有理関数対が存在しない。
+ 従って、両成分の稠密 $H$ 軌道に属する構造は、互いに双有理Poisson同型でない。
+ $L$ 型は第\ref{sec:fivefold-rho-leaves}節の有理Darboux対を持つ
+ $\rho$ 積型とも双有理Poisson同型でない。
+\end{enumerate}
+\end{theorem}
+
+\subsection{標本の簡約と全中心を決める基準}
+
+標準五変数チャートを $(a,b,c,d,e)$ とする。
+第\ref{sec:fivefold-one-stabilizers}節のシンプレクティック行列
+$Q_L,Q_V$を使い、全Euler標準形
+\eqref{eq:fivefold-one-L-canonical-row}、\eqref{eq:fivefold-one-V-canonical-row}を
+\[
+              \Pi_L=\frac1{\sqrt2}Q_L^*p_L,
+              \Pi_V=Q_V^*p_V,
+              \kappa=16\sqrt2
+\]
+と正規化する。有限個のチャート係数を合わせただけでなく、
+全Euler座標の一致と完全な内在的Jacobi恒等式を検証している。
+
+以下では、中心の包含だけでなく、その尽性を次の基準で確かめる。
+
+\begin{lemma}\label{lem:fivefold-one-full-centre}
+標数0の体上で $K=\C(h)(z_1,z_2,z_3,z_4)$ が純超越拡大であり、
+$h$ が中心的で、$(\{z_i,z_j\})$ が $K$ 上可逆であるとする。
+このとき $K$ のPoisson中心は正確に $\C(h)$ である。
+\end{lemma}
+\begin{proof}
+中心元 $f$ に対する $\{z_i,f\}=0$ は、可逆行列を係数とする
+$\partial f/\partial z_j$ の同次一次方程式である。
+従って全ての相対偏微分が消える。標数0の純超越拡大なので
+$f\in\C(h)$ であり、逆の包含は仮定から従う。
+\end{proof}
+
+\subsection{\texorpdfstring{$L$}{L} 型の対数積表示}
+
+$\Pi_L$ の非零括弧は
+\begin{align*}
+ \{a,b\}&=2ab,& \{a,c\}&=2a(2a+c),& \{b,c\}&=4ab,\\
+ \{b,d\}&=-bd,& \{b,e\}&=-be,&
+ \{c,d\}&=-2(2a+c)d+2be,\\
+ \{c,e\}&=-4bd,& \{d,e\}&=-\kappa a-de.
+\end{align*}
+$\{a,d\}=\{a,e\}=0$ である。次の有理関数を取る。
+\begin{equation}\label{eq:fivefold-one-L-centre}
+ \begin{aligned}
+ t&=\frac{c+2a}{b},& F&=\kappa a+de,\\
+ h&=\frac{2d^2-tde+e^2}{a}-\kappa t,&
+ y&=\frac{bF}{d^2}.
+ \end{aligned}
+\end{equation}
+ここで $t$ を含む中間座標の括弧は
+\begin{align*}
+ \{a,b\}&=2ab,& \{b,d\}&=-bd,& \{b,e\}&=-be,\\
+ \{t,d\}&=-td+2e,& \{t,e\}&=-4d+te,&
+ \{d,e\}&=-\kappa a-de
+\end{align*}
+であり、他は零である。この表示から $h$ が中心的であることが直接分かる。
+さらに
+\[
+                 (h,x,y,\delta,z)=(h,a,bF/d^2,d,F)
+\]
+と取ると、非零括弧は
+\begin{equation}\label{eq:fivefold-one-L-log-product}
+                  \{x,y\}=2xy,\qquad
+                  \{\delta,z\}=-\delta z
+\end{equation}
+のみとなる。逆写像は
+\begin{equation}\label{eq:fivefold-one-L-inverse}
+ \begin{split}
+ a&=x,\qquad d=\delta,\qquad
+ e=\frac{z-\kappa x}{\delta},\qquad
+ b=\frac{y\delta^2}{z},\\
+ t&=\frac{2\delta^2+e^2-xh}{z},\qquad c=bt-2x
+ \end{split}
+\end{equation}
+である。従って、元のチャートの
+\[
+                 U_L=\{ab d(\kappa a+de)\ne0\}
+\]
+は、正確に $\mathbb A^1_h\times\mathbb G_m^4$ と同型である。
+相対四変数のPoisson行列式は
+\[
+                         4x^2y^2\delta^2z^2
+\]
+なので、補題\ref{lem:fivefold-one-full-centre}は全中心 $\C(h)$ を与える。
+各 $h$ ファイバーは連結な滑らかな四次元トーラスで、Poisson階数が常に4である。
+従って各ファイバーは $U_L$ 上の一枚のシンプレクティック葉となる。
+
+\subsection{\texorpdfstring{$V$}{V} 型の有理ファイバーとDarboux対}
+
+$\Pi_V$ の非零括弧は
+\begin{align*}
+ \{a,b\}&=-a(c+1),& \{a,d\}&=-ae,& \{a,e\}&=a-cd,\\
+ \{b,c\}&=c(c+1),& \{b,d\}&=\frac{cd-a}{2},&
+ \{b,e\}&=\frac{ce}{2},\\
+ \{d,e\}&=-a+8c-d-\frac{e^2}{2}+8.
+\end{align*}
+$\{a,c\}=\{c,d\}=\{c,e\}=0$ である。
+\begin{equation}\label{eq:fivefold-one-V-centre}
+ \begin{gathered}
+ t=\frac ac,\qquad v=\frac{d-t}{e},\qquad D=v^2-t,\\
+ h=\frac{(d-t)^2-te^2}{c+1}+16t-t^2
+ \end{gathered}
+\end{equation}
+と置く。まず $u=d-t$ とすると
+\[
+ \{t,u\}=-te,\qquad \{t,e\}=-u,\qquad
+ \{u,e\}=(c+1)(8-t)-\frac{e^2}{2}.
+\]
+また、$b$ による導分は $c+1,u,e$ にそれぞれ
+$c(c+1),cu/2,ce/2$ と作用する。
+従って
+\[
+ w=\frac{e^2}{c+1},\qquad
+ \{t,v\}=v^2-t,\qquad \{t,w\}=-2vw,\qquad
+ \{v,w\}=16-2t-w
+\]
+であり、
+\[
+                         h=w(v^2-t)+16t-t^2
+\]
+が中心的であることを直接確かめられる。
+
+座標 $(h,t,v,\epsilon,\beta)=(h,t,v,e,b)$ を使い、
+\[
+                   N=h-16t+t^2,\qquad D=v^2-t
+\]
+と書くと、逆写像は
+\begin{equation}\label{eq:fivefold-one-V-inverse}
+ c=\frac{\epsilon^2D}{N}-1,\qquad
+ a=tc,\qquad b=\beta,\qquad d=t+v\epsilon,\qquad e=\epsilon
+\end{equation}
+である。これは
+\[
+ U_V=\{c(c+1)eD\ne0\}
+ \ \simeq\ 
+ \{\epsilon D N(\epsilon^2D-N)\ne0\}
+       \subset\mathbb A^5_{h,t,v,\epsilon,\beta}
+\]
+という同型を与える。左辺では \eqref{eq:fivefold-one-V-centre} の有理式で $D$ を読む。
+新座標の非零括弧は
+\begin{align}
+ \{t,v\}&=D,&
+ \{t,\epsilon\}&=-v\epsilon,\notag\\
+ \{v,\epsilon\}&=
+       \epsilon\left(\frac{(8-t)D}{N}-\frac12\right),&
+ \{\epsilon,\beta\}&=-\frac{c\epsilon}{2},
+       \qquad c=\frac{\epsilon^2D}{N}-1.
+ \label{eq:fivefold-one-V-rational-brackets}
+\end{align}
+$h$ は全座標と可換であり、$\{t,\beta\}=\{v,\beta\}=0$ である。
+相対四変数 $(t,v,\epsilon,\beta)$ のPoisson行列式は
+\[
+                         \frac{D^2c^2\epsilon^2}{4}
+\]
+なので、$U_V$ 全体で階数4となり、全中心は補題により正確に $\C(h)$ となる。
+
+各 $h=\eta\in\C$ のファイバーは
+\[
+ \epsilon(v^2-t)(t^2-16t+\eta)
+       \bigl(\epsilon^2(v^2-t)-(t^2-16t+\eta)\bigr)\ne0
+\]
+で定まる $\mathbb A^4_{t,v,\epsilon,\beta}$ の主開部分である。
+全ての $\eta$ に対して除外多項式は非零であるから、これは非空、滑らか、既約である。
+複素位相でも連結なので、各ファイバーは $U_V$ 上の一枚の葉である。
+両型とも表示葉の閉包は元の葉の閉包に一致し、一般葉の閉包が有理であることも従う。
+
+最後に $\{v,D\}=D$ なので、
+\begin{equation}\label{eq:fivefold-one-V-Darboux}
+                       f=D,\qquad g=-\frac vD,
+                       \qquad \{f,g\}=1
+\end{equation}
+を得る。これは正規化された有限被覆を導入せず、元の有理関数体の中で成立する。
+
+\subsection{対数型による双有理Poisson分離}
+
+$L$ 型の体は、中心 $K_0=\C(h)$ 上の非退化対数Poisson体
+$K_0(x,y,\delta,z)$ である。
+この体に $\{f,g\}=1$ となる有理関数対はない。
+これは \cite[Proposition 5.2(a), Corollary 5.3]{GoodearlLaunois2011}
+の帰結であり、本例では次の定数項論法でも確認できる。
+
+有理関数体を反復Laurent級数体
+$K_0((x))((y))((\delta))((z))$ に埋め込む。
+対数括弧は $D_i=z_i\partial/\partial z_i$ と定数反対称行列
+$(\lambda_{ij})$ を用いて（ここで $(z_1,z_2,z_3,z_4)=(x,y,\delta,z)$）
+\[
+             \{f,g\}=\sum_{i,j}\lambda_{ij}D_i(f)D_j(g)
+\]
+と表される。反復定数項 $\operatorname{CT}$ は各 $D_i$ の像上で零であり、
+積の微分則から
+\[
+ \operatorname{CT}\{f,g\}
+  =-\operatorname{CT}\left(f\sum_{i,j}\lambda_{ij}D_iD_j(g)\right)=0
+\]
+となる。最後の等号は $D_iD_j=D_jD_i$ と反対称性による。
+$\operatorname{CT}(1)=1$ なので、所要の対は存在しない。
+
+有理Darboux対の存在は双有理Poisson同型で保存される。
+またPoisson双ベクトルの非零スカラー倍は、Darboux対の第二成分の逆スカラー倍で補正できる。
+従って \eqref{eq:fivefold-one-V-Darboux} と $L$ 型の不存在は、
+二つの稠密 $H$ 軌道を双有理Poisson同型の意味でも分離する。
+同じ理由で $L$ 型は、有理Darboux対を持つ $\rho$ 積型からも分離される。
+以上で定理\ref{thm:fivefold-one-leaves}を証明した。
+
+\paragraph{厳密検証と適用範囲}
+\texttt{scripts/verify\_fivefold\_one\_leaves.py} は全126 Euler座標での
+二つの基底変換、内在的Jacobi恒等式、全ての有理括弧、両向きの座標逆写像、
+二つの階数行列式、$V$ 型のDarboux恒等式を
+$\mathbb Q(\sqrt2)$ 上で検証する。
+結果は \texttt{certificates/fivefold\_one\_leaves.json} に収める。
+中心の尽性と葉の連結性は上記の証明によるもので、形式証明器は使っていない。
+主張は指定した開部分と一般葉の閉包に関するものであり、
+極や除外因子上の全葉、成分の境界点における特殊構造の分類は残る。

@@ -1,4 +1,4 @@
-% 2026-12-08 / v0.31
+% 2026-12-08 / v0.32
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月8日\quad v0.31}
+\date{2026年12月8日\quad v0.32}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -177,6 +177,12 @@ Sp型の二成分にも全表示族の対数正準表示を与え、有理中心
 このfiberの被約成分を正確六つ、次元五・四・四・四・三・三に分解し、
 零切断と合わせてこの点の全被約形式枝と大域通過成分がともに正確七つであることを証明する。
 新三成分の一般点は全Poissonスキームの滑らかな点であり、十五次元の二成分は稠密開軌道を持つ。
+十六次元成分の半単純領域を二パラメータ正規形へ移し、
+反転による全同型条件、例外値を含む全安定化群、有理商の関数体を決定する。
+二つの稠密軌道についても全有限成分を含む安定化群とスカラー倍の同型条件を決定する。
+三成分の一般構造は全有理中心 $\C(h)$ と有理な一般葉閉包を持つ。
+十五次元の一成分は対数積表示を持ち有理Darboux対が存在せず、
+もう一成分にはそのような対が存在するので、両者は双有理Poisson同型でも分離される。
 零基底に依存する全primary構造、指定共鳴点以外の全局所枝と全成分の尽性はなお未解決である。
 定数空間の半単純水平成分の全同型条件と、その一般三パラメータ族の
 全接次元38から39への跳躍直線も決定する。
@@ -635,8 +641,26 @@ $\mathbb G_m,\mathbb G_m,\mathbb G_a$ である。
 $21$ が一つ、$17$ が二つ、$16$ が五つ、$15$ が十二個となる
 （系\ref{cor:fivefold-twenty-components}）。
 この帰着から全非被約構造を零基底への特殊化だけで復元することは主張しない。
-両共鳴点の全primary構造と交叉の厚み、新三成分の全同型・有限安定化・中心と葉、
-他の特殊局所層・全境界と特殊定数層の尽性は残る。
+新しい十六次元成分では $\delta=h^2+ei/2\ne0$ の全パラメータを
+$\alpha P_z$、$\alpha^2=16\delta$、$z=(j-16ei)/(128\delta)$ へ正規化する。
+$G$ 同型は $\alpha^2$ の一致と $z$ の一致または反転、
+$H$ 同型は $z$ の一致または反転で尽くされる。
+一般の全 $G/H$ 安定化群は $\mathbb G_m$ と
+$\mathbb G_m\rtimes\boldsymbol\mu_2$ であり、$z=\pm1$ の全有限部分と積法則も求める
+（第\ref{sec:fivefold-one-moduli}節）。
+$L/V$ の全 $G$ 安定化群は $\mathbb G_m\times\boldsymbol\mu_2$ と $\mathbb G_a$、
+全 $H$ 安定化群は $(\mathbb G_m\rtimes\boldsymbol\mu_2)\times\boldsymbol\mu_2$ と
+$\mathbb G_a\rtimes\boldsymbol\mu_2$ となり、
+非零倍の $G$ 同型は倍率の二乗一致で判定できる
+（第\ref{sec:fivefold-one-stabilizers}節）。
+三成分の一般構造について全有理中心 $\C(h)$ と有理な一般葉閉包を得る。
+$M$ の正規形の全二パラメータ、および $L/V$ の稠密軌道では、
+表示開部分の全Casimir fiberが一枚の非空有理葉となる。
+$L$ の対数積表示と $V$ の有理Darboux対により、
+両者は双有理Poisson同型の意味でも異なる
+（第\ref{sec:fivefold-one-m-leaves}、\ref{sec:fivefold-one-leaves}節）。
+両共鳴点の全primary構造と交叉の厚み、$M$ の $\delta=0$、$L/V$ の軌道境界、
+他の特殊局所層・射影境界の葉と特殊定数層の全尽性は残る。
 
 五様体の全自己同型群の入力は \cite[Corollary~3.10]{DKM24} による。
 一方、\cite[Theorem~3]{May15} と \cite[Theorem~9.1]{LPT13} の
@@ -1578,6 +1602,10 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fivefold-rho-one}
 \input{sections/fivefold-one-branches}
 \input{sections/fivefold-one-positive}
+\input{sections/fivefold-one-moduli}
+\input{sections/fivefold-one-stabilizers}
+\input{sections/fivefold-one-m-leaves}
+\input{sections/fivefold-one-leaves}
 \input{sections/fivefold-rho-leaves}
 \input{sections/linear-section-codim2-zero}
 \input{sections/linear-section-nonzero-fiber}
@@ -1991,7 +2019,12 @@ $k=0$ では全被約完成局所環の正確十枝と六大域成分への対�
 $k=1$ でも全百二十五式の被約分解を完了し、正確七形式枝と七大域通過成分を決定した。
 新しい16・15・15次元成分の一般安定化単位成分はそれぞれ
 $\mathbb G_m,\mathbb G_m,\mathbb G_a$ であり、十五次元の二成分には開 $H$ 軌道がある。
-次は新三成分の全同型条件、安定化群の有限部分、有理中心と葉を調べる。
+新三成分の指定開では、全同型条件、有限部分を含む全安定化群、
+全有理中心 $\C(h)$ と有理な一般葉閉包を決定した。
+$L/V$ は有理Darboux対の有無でも双有理Poisson非同型となる。
+次は $Q_{000}$ の階数三適合条件を複数のpivot開で覆い、
+残る成分に重み四・五と零重み依存を戻して全成分の尽性へ進む。
+$M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 零基底の全依存を戻したprimary構造と、七枝の交叉の厚みも残る。
 五つの二トーラス成分の表示族の全有理中心・葉は決定し、表示族外の特殊軌道、
 非可積分成分の特殊局所層と $pqt(q-p)=0$ 境界も残る。

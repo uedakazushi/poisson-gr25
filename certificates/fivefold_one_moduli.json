@@ -1,0 +1,589 @@
+{
+  "version": "v0.32",
+  "date": "2026-12-08",
+  "field": "Q",
+  "exceptional_split_lift_field": "Q(i), i^2=-1",
+  "parameter_scope": "every complex (e,h,i,j) with delta=h^2+e*i/2 != 0; every complex z in the normalized family",
+  "full_model_reconstructed": true,
+  "all_125_residuals_on_M_zero": true,
+  "polynomial_shear": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "e",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "2*i",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "sheared_family": {
+    "10": "4*(e*i + 2*h**2)",
+    "13": "-4*(e*i + 2*h**2)",
+    "15": "4*(e*i + 2*h**2)",
+    "19": "-3*h",
+    "20": "3*e/2",
+    "23": "4*(e*i + 2*h**2)",
+    "26": "k",
+    "33": "-e/2",
+    "41": "-4*(e*i + 2*h**2)",
+    "44": "3*i",
+    "45": "3*h",
+    "49": "-i",
+    "52": "-2*h",
+    "55": "-1/2",
+    "60": "e/2",
+    "62": "-h",
+    "65": "e/2",
+    "74": "-i",
+    "77": "-2*h",
+    "81": "-i",
+    "86": "1/2",
+    "88": "-1/2",
+    "93": "h",
+    "96": "-e/2",
+    "99": "-1/2",
+    "103": "8",
+    "112": "-i",
+    "119": "1/2"
+  },
+  "invariants_before_normalization": {
+    "delta": "h^2+e*i/2",
+    "k": "j-16*e*i"
+  },
+  "SL2_covariance": [
+    {
+      "SL2_matrix": [
+        [
+          "1",
+          "u"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "parameter_action": {
+        "e": "e",
+        "h": "e*u/2 + h",
+        "i": "-e*u**2/2 - 2*h*u + i"
+      }
+    },
+    {
+      "SL2_matrix": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "u",
+          "1"
+        ]
+      ],
+      "parameter_action": {
+        "e": "e + 4*h*u - 2*i*u**2",
+        "h": "h - i*u",
+        "i": "i"
+      }
+    },
+    {
+      "SL2_matrix": [
+        [
+          "t",
+          "0"
+        ],
+        [
+          "0",
+          "1/t"
+        ]
+      ],
+      "parameter_action": {
+        "e": "e*t**2",
+        "h": "h",
+        "i": "i/t**2"
+      }
+    }
+  ],
+  "normal_family_N": {
+    "10": "8*s**2",
+    "13": "-8*s**2",
+    "15": "8*s**2",
+    "19": "-3*s",
+    "23": "8*s**2",
+    "26": "k",
+    "41": "-8*s**2",
+    "45": "3*s",
+    "52": "-2*s",
+    "55": "-1/2",
+    "62": "-s",
+    "77": "-2*s",
+    "86": "1/2",
+    "88": "-1/2",
+    "93": "s",
+    "99": "-1/2",
+    "103": "8",
+    "119": "1/2"
+  },
+  "normalized_family": "P_z=N(1/4,8*z)",
+  "normalization": {
+    "s^2": "delta",
+    "alpha": "4*s",
+    "z": "(j-16*e*i)/(128*delta)"
+  },
+  "all_parameter_Smith": [
+    {
+      "action": "G",
+      "rank": 14,
+      "nonunit_factors": []
+    },
+    {
+      "action": "H",
+      "rank": 15,
+      "nonunit_factors": []
+    },
+    {
+      "action": "H_and_family",
+      "rank": 16,
+      "nonunit_factors": []
+    }
+  ],
+  "central_torus_conjugation": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "central_torus_family": {
+    "19": "-1/4",
+    "32": "-8*z",
+    "33": "-1/2",
+    "45": "-1/4",
+    "48": "8",
+    "49": "-1/2",
+    "60": "-1/2",
+    "62": "-3/4",
+    "63": "1/2",
+    "65": "1/2",
+    "74": "1/2",
+    "81": "1/2",
+    "82": "-1/2",
+    "92": "1/2",
+    "93": "-3/4",
+    "95": "-1/2",
+    "96": "1/2",
+    "112": "-1/2"
+  },
+  "full_normalizer_outer_matrix": [
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "exhaustive_column_line_reduction": [
+    {
+      "outer": 0,
+      "lines": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "all_nine_cases": [
+        {
+          "columns": [
+            0,
+            0
+          ],
+          "determinant": "0",
+          "ab_minus_cd": "1"
+        },
+        {
+          "columns": [
+            0,
+            1
+          ],
+          "determinant": "1",
+          "ab_minus_cd": "0"
+        },
+        {
+          "columns": [
+            0,
+            2
+          ],
+          "determinant": "-1",
+          "ab_minus_cd": "1"
+        },
+        {
+          "columns": [
+            1,
+            0
+          ],
+          "determinant": "-1",
+          "ab_minus_cd": "0"
+        },
+        {
+          "columns": [
+            1,
+            1
+          ],
+          "determinant": "0",
+          "ab_minus_cd": "-1"
+        },
+        {
+          "columns": [
+            1,
+            2
+          ],
+          "determinant": "-1",
+          "ab_minus_cd": "1"
+        },
+        {
+          "columns": [
+            2,
+            0
+          ],
+          "determinant": "1",
+          "ab_minus_cd": "1"
+        },
+        {
+          "columns": [
+            2,
+            1
+          ],
+          "determinant": "1",
+          "ab_minus_cd": "1"
+        },
+        {
+          "columns": [
+            2,
+            2
+          ],
+          "determinant": "0",
+          "ab_minus_cd": "0"
+        }
+      ],
+      "survivors": [
+        "diagonal",
+        "antidiagonal"
+      ],
+      "coefficient_19_forces_lambda": 1,
+      "coefficient_33": "-(a^2-c^2)/(2*(a*d-b*c))",
+      "diagonal_remaining_coefficient": "(-a + d)/(2*d)",
+      "antidiagonal_remaining_coefficient": "(b - c)/(2*b)",
+      "forced_column_ratios": {
+        "a/d": 1,
+        "c/b": 1
+      }
+    },
+    {
+      "outer": 1,
+      "lines": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "all_nine_cases": [
+        {
+          "columns": [
+            0,
+            0
+          ],
+          "determinant": "0",
+          "ab_minus_cd": "1"
+        },
+        {
+          "columns": [
+            0,
+            1
+          ],
+          "determinant": "1",
+          "ab_minus_cd": "0"
+        },
+        {
+          "columns": [
+            0,
+            2
+          ],
+          "determinant": "1",
+          "ab_minus_cd": "1"
+        },
+        {
+          "columns": [
+            1,
+            0
+          ],
+          "determinant": "-1",
+          "ab_minus_cd": "0"
+        },
+        {
+          "columns": [
+            1,
+            1
+          ],
+          "determinant": "0",
+          "ab_minus_cd": "-1"
+        },
+        {
+          "columns": [
+            1,
+            2
+          ],
+          "determinant": "-1",
+          "ab_minus_cd": "-1"
+        },
+        {
+          "columns": [
+            2,
+            0
+          ],
+          "determinant": "-1",
+          "ab_minus_cd": "1"
+        },
+        {
+          "columns": [
+            2,
+            1
+          ],
+          "determinant": "1",
+          "ab_minus_cd": "-1"
+        },
+        {
+          "columns": [
+            2,
+            2
+          ],
+          "determinant": "0",
+          "ab_minus_cd": "0"
+        }
+      ],
+      "survivors": [
+        "diagonal",
+        "antidiagonal"
+      ],
+      "coefficient_19_forces_lambda": -1,
+      "coefficient_33": "-(a^2-c^2)/(2*(a*d-b*c))",
+      "diagonal_remaining_coefficient": "(-a - d)/(2*d)",
+      "antidiagonal_remaining_coefficient": "(-b - c)/(2*b)",
+      "forced_column_ratios": {
+        "a/d": -1,
+        "c/b": -1
+      }
+    }
+  ],
+  "four_entire_transporter_ideals": [
+    {
+      "outer": 0,
+      "type": "diagonal",
+      "GL2_representative": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "entire_coefficient_ideal": [
+        "lam - 1",
+        "rho**2 - 1",
+        "Z - z"
+      ]
+    },
+    {
+      "outer": 0,
+      "type": "antidiagonal",
+      "GL2_representative": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "entire_coefficient_ideal": [
+        "lam - 1",
+        "rho**2 - z",
+        "Z*z - 1"
+      ]
+    },
+    {
+      "outer": 1,
+      "type": "diagonal",
+      "GL2_representative": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "-1"
+        ]
+      ],
+      "entire_coefficient_ideal": [
+        "lam + 1",
+        "rho**2 - z",
+        "Z*z - 1"
+      ]
+    },
+    {
+      "outer": 1,
+      "type": "antidiagonal",
+      "GL2_representative": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "entire_coefficient_ideal": [
+        "lam + 1",
+        "rho**2 - 1",
+        "Z - z"
+      ]
+    }
+  ],
+  "all_parameter_G_isomorphism": "alpha^2=beta^2 and (Z=z or z*Z=1)",
+  "all_parameter_H_isomorphism": "Z=z or z*Z=1",
+  "full_G_stabilizers": {
+    "z_not_1_or_minus_1": "Gm",
+    "z_1_or_minus_1": "Gm x mu2"
+  },
+  "full_H_stabilizers": {
+    "z_not_1_or_minus_1": "Gm semidirect mu2, inversion action",
+    "z_minus_1": "(Gm semidirect mu2) x mu2",
+    "z_1": "(Gm x mu2) semidirect mu2; tau(t,epsilon)=(t^-1*(-1)^epsilon,epsilon)"
+  },
+  "exceptional_group_relations": [
+    {
+      "z": 1,
+      "sigma_radical": "1",
+      "sigma_square_in_projective_G": "1",
+      "tau_square": "1",
+      "tau_sigma_tau_inverse": "T(-1)*sigma"
+    },
+    {
+      "z": -1,
+      "sigma_radical": "I",
+      "sigma_square_in_projective_G": "T(-1)",
+      "tau_square": "1",
+      "tau_sigma_tau_inverse": "T(-1)*sigma"
+    }
+  ],
+  "rational_quotient_fields": {
+    "G": "C(alpha^2,z+1/z)",
+    "H": "C(z+1/z)"
+  },
+  "normalizer_exhaustion_and_descent_use_manuscript_proof": true,
+  "delta_zero_boundary_not_classified": true
+}

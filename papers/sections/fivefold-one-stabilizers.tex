@@ -1,0 +1,220 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.32
+\section{\texorpdfstring{$k=1$}{k=1} の二つの稠密軌道の全安定化群}
+\label{sec:fivefold-one-stabilizers}
+
+第\ref{sec:fivefold-one-positive}節の $L$ で $(e,h,i)=(1,0,1)$ とした点を $p_L$、
+$V$ で $(\alpha,\beta,\gamma)=(1,1,1)$ とした点を $p_V$ とする。
+定理\ref{thm:fivefold-one-three-new-components}により、
+$H\cdot p_L,H\cdot p_V$ はそれぞれ $C^{1,L}_{15},C^{1,V}_{15}$ の稠密開軌道である。
+本節ではその全安定化群を求める。$H=G\times\mathbb G_m$ の作用規約は
+$(g,s)\cdot p=s\,g^*p$ とする。
+
+\begin{theorem}\label{thm:fivefold-one-full-stabilizers}
+二つの稠密開軌道の全安定化群は
+\[
+\begin{array}{c|c|c}
+ &\operatorname{Stab}_G(p)&\operatorname{Stab}_H(p)\\ \hline
+ p_L&\mathbb G_m\times\boldsymbol\mu_2&
+       (\mathbb G_m\rtimes\boldsymbol\mu_2)\times\boldsymbol\mu_2\\
+ p_V&\mathbb G_a&\mathbb G_a\rtimes\boldsymbol\mu_2
+\end{array}
+\]
+である。$L$ の最初の半直積では $\boldsymbol\mu_2$ がトーラスを反転し、
+最後の $\boldsymbol\mu_2$ は中央にある。
+$V$ の半直積では $\boldsymbol\mu_2$ が加法群を符号反転する。
+両者とも全 $H$ 安定化群のスカラー指標の像は正確に $\boldsymbol\mu_2$ である。
+従って $p=p_L,p_V$ のそれぞれについて、任意の $\lambda,\mu\in\C^\times$ に対し
+\[
+             \lambda p\simeq_G\mu p
+             \quad\Longleftrightarrow\quad \lambda^2=\mu^2.
+\]
+各稠密開 $H$ 軌道の $G$ による幾何学的商は $\mathbb G_m$ であり、
+正規形 $\lambda p$ では $\lambda^2$ を商座標に取れる。
+\end{theorem}
+
+\subsection{標準座標と全正規化群への還元}
+
+第\ref{sec:fivefold-rho-stabilizers}節と同じ交代形式
+$\omega=e_0^*\wedge e_3^*+e_1^*\wedge e_4^*$ を使う。
+$G$ は $\omega$ を保つ五次行列を同時符号で割った表示を持ち、
+根基 $\C e_2$ への四つのshearも含む。
+根基の倍率を $\rho$ とすると、Euler作用は九個の切断の第四外冪に
+$\rho^{-2}$ を掛けたものである。
+
+$s=\sqrt2$ とおき、次の二行列を取る。
+\[
+ Q_L=\begin{pmatrix}
+ 1/2&s/4&0&-1/2&s/2\\
+ s/4&1/4&0&s/4&-1/2\\
+ 0&0&1&0&0\\
+ 1&0&0&0&s\\
+ 0&1&0&s&0
+ \end{pmatrix},\qquad
+ Q_V=\begin{pmatrix}
+ 1&0&0&0&-1/2\\
+ 1&0&0&0&1/2\\
+ 0&0&1&0&0\\
+ -1&1&0&1/2&1/2\\
+ 1&-1&0&1/2&1/2
+ \end{pmatrix}.
+\]
+両者は $Q^{\mathsf T}\omega Q=\omega$、$\det Q=1$ を満たす。
+$\bar p_L=Q_L^*p_L$、$\bar p_V=Q_V^*p_V$ と書けば、全Euler座標で
+\begin{align}
+ \bar p_L={}&32E_{32}+\frac{\sqrt2}{2}
+ (E_{19}+E_{45}-2E_{52}-E_{62}+8E_{66}+2E_{77}-E_{93}),
+ \label{eq:fivefold-one-L-canonical-row}\\
+ \bar p_V={}&E_{32}-8E_{48}-E_{54}+E_{97}-8E_{103}\notag\\
+ &+\frac12(-E_{34}+E_{49}-E_{74}-E_{81}-E_{86}
+       +E_{88}-E_{92}-E_{99}+E_{104}+E_{112}+E_{119})
+ \label{eq:fivefold-one-V-canonical-row}
+\end{align}
+となる。既知の安定化Lie生成元はそれぞれ
+\[
+ \frac{\sqrt2}{4}\operatorname{diag}(1,1,0,-1,-1),\qquad
+ N=\begin{pmatrix}
+ 0&0&0&0&1\\0&0&0&1&0\\0&0&0&0&0\\0&0&0&0&0\\0&0&0&0&0
+ \end{pmatrix}
+\]
+へ変わる。従って安定化単位成分は
+\[
+ T(t)=\operatorname{diag}(t,t,1,t^{-1},t^{-1}),\qquad
+ U_V(t)=I+tN
+\]
+である。全 $H$ 安定化群の元はこの単位成分を正規化する。
+以下では正規化群の全成分を残し、$g^*\bar p=\kappa\bar p$ を解く。
+$H$ のスカラー成分は $\kappa^{-1}$ である。
+
+\subsection{半単純の場合の有限成分}
+
+分解 $\C^5=\langle e_0,e_1\rangle\oplus\C e_2\oplus\langle e_3,e_4\rangle$
+で書くと、$T$ の全正規化群は
+\[
+ C(A,\rho)=\operatorname{diag}(A,\rho,A^{-\mathsf T}),\qquad
+ W C(A,\rho),\qquad
+ W=\begin{pmatrix}0&0&I_2\\0&1&0\\-I_2&0&0\end{pmatrix}
+\]
+で尽くされる。ここで $A=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$、
+$\Delta=ad-bc\ne0$、$\rho\ne0$ とする。
+非零の二固有空間を保存または交換するため、根基へのshearは零である。
+
+$C(A,\rho)^*\bar p_L$ の $E_{19}$ 係数は $\sqrt2/2$ なので $\kappa=1$。
+$E_{48},E_{33}$ 係数は
+\[
+       \frac{32b^2}{\rho^2\Delta},\qquad
+       -\frac{\sqrt2 ac}{\Delta}
+\]
+であり、$b=c=0$ を強制する。
+その後の $E_{32},E_{66}$ 係数は
+\[
+                   \frac{32a}{d\rho^2},\qquad
+                   \frac{4\sqrt2 a^2}{d^2}
+\]
+となるので、全必要条件は $d=a\rho^2$、$\rho^4=1$ である。
+これらを全百二十六係数に戻すと恒等式が成立する。
+
+もう一方の成分では $E_{19}$ 係数が $-\sqrt2/2$ なので $\kappa=-1$。
+$E_{48},E_{33}$ 係数は
+\[
+       -\frac{32d^2}{\rho^2\Delta},\qquad
+       -\frac{\sqrt2 ac}{\Delta}
+\]
+であり、$d=a=0$ を強制する。その後の $E_{32},E_{66}$ 係数は
+\[
+                   \frac{32c}{b\rho^2},\qquad
+                   -\frac{4\sqrt2 c^2}{b^2}
+\]
+となる。従って全必要十分条件は $c=-b\rho^2$、$\rho^4=1$ である。
+ここでも全係数への代入で十分性を確認できる。
+
+同時符号の商を取り、根基成分を一にした射影行列で表示すると、
+全安定化群は $T(t)$ と次の二つの対合で生成される。
+\[
+ U_L=\operatorname{diag}(1,-1,1,-1,1),\qquad
+ K=\begin{pmatrix}
+ 0&0&0&0&1\\0&0&0&-1&0\\0&0&1&0&0\\0&-1&0&0&0\\1&0&0&0&0
+ \end{pmatrix}.
+\]
+$U_L$ は $\omega$ の倍率 $-1$ を持つが、$iU_L$ は $\omega$ を保つ代表であり、
+根基倍率は $i$ となる。従って作用計算にこのtwistを含める必要がある。
+全Euler作用と行列積から
+\[
+ T(t)^*\bar p_L=U_L^*\bar p_L=\bar p_L,\qquad K^*\bar p_L=-\bar p_L,
+\]
+\[
+ U_L^2=K^2=1,\qquad U_LT=TU_L,\qquad U_LK=KU_L,
+ \qquad KT(t)K=T(t^{-1})
+\]
+を得る。$U_L$ は $T$ に属さず、$K$ は $T$ を反転する。
+従って全 $G$ 安定化群は $T\times\langle U_L\rangle$、
+全 $H$ 安定化群は
+$\langle (T,1),(K,-1)\rangle\times\langle(U_L,1)\rangle$
+となり、定理の $L$ の行を得る。
+
+\subsection{冪零の場合の根基shearと全有限部分}
+
+$N^2=0$、$\operatorname{rank}N=2$ であり、
+その像と、根基を除いた核はともに $\langle e_0,e_1\rangle$ である。
+$N$ の像への作用を $A$ とすると、正規化条件は
+\[
+          A\begin{pmatrix}0&1\\1&0\end{pmatrix}A^{\mathsf T}
+          \in\C^\times\begin{pmatrix}0&1\\1&0\end{pmatrix}
+\]
+となる。したがって $A$ は可逆な対角行列または反対角行列である。
+前者の全正規化群は
+\[
+ D=\begin{pmatrix}
+ a&0&0&au&av\\
+ 0&d&0&dv&dw\\
+ 0&0&\rho&x&y\\
+ 0&0&0&a^{-1}&0\\
+ 0&0&0&0&d^{-1}
+ \end{pmatrix},\qquad ad\rho\ne0
+\]
+である。$u,v,w$ は全対称shear、$x,y$ は根基への全shearを表す。
+後者は $P D$ であり、$P$ は $e_0,e_1$ および $e_3,e_4$ をそれぞれ交換し、
+$e_2$ を固定する行列である。
+これらは直接 $DND^{-1}=adN$ を満たす。
+
+$D^*\bar p_V$ の $E_{50},E_{51},E_{55},E_{115}$ 係数は
+\[
+ \frac{dx}{2a\rho},\qquad \frac{dy}{2a\rho},\qquad
+ -\frac{dw}{2a},\qquad \frac{du}{a}
+\]
+であり、目標の四係数はすべて零なので、$x=y=w=u=0$ となる。
+残る $E_{49},E_{86},E_{34},E_{48}$ 係数は
+\[
+ \frac d{2a},\qquad -\frac1{2ad},\qquad
+ -\frac1{2d\rho},\qquad -\frac{8d}{a\rho^2}.
+\]
+元の係数と比較すると
+\[
+             \kappa=d/a,\qquad d^2=1,\qquad a=\rho,\qquad\rho^2=1
+\]
+を得る。$v$ は自由であり、この条件の下で全係数が一致する。
+他方、$(P D)^*\bar p_V$ の $E_{33}$ 係数は $a/(2d)\ne0$ である。
+$\bar p_V$ の同係数は零なので、この正規化群成分には解がない。
+
+同時符号の商によって $a=\rho=1$ とできる。
+従って全 $H$ 安定化群は $U_V(t)=I+tN$ と
+\[
+                    (J,-1),\qquad J=\operatorname{diag}(1,-1,1,1,-1)
+\]
+で生成される。$J^*\bar p_V=-\bar p_V$、$J^2=1$、$JNJ=-N$ であり、
+スカラー指標の核は $U_V$ だけである。
+これで定理の $V$ の行が従う。
+
+\begin{proof}[スカラー同型と商の主張]
+いずれの場合も、全 $H$ 安定化群のスカラー指標の像は $\{1,-1\}$ である。
+従って $g^*(\lambda p)=\mu p$ が成り立つことと $\mu/\lambda\in\{1,-1\}$ は同値である。
+$G$ は $H$ の正規部分群であり、稠密軌道 $H/\operatorname{Stab}_H(p)$ の
+$G$ 商は $\mathbb G_m/\boldsymbol\mu_2$ となる。
+二乗写像によってこれを $\mathbb G_m$ と同一視できる。
+標数零の代数群は滑らかなので、上の全幾何点の記述は全安定化群を決定する。
+\end{proof}
+
+以上は各成分の稠密開軌道の結果であり、境界上の特殊安定化群は別の問題である。
+全正規化群のEuler係数と十分性の検証は
+\path{scripts/verify_fivefold_one_stabilizers.py}、
+\path{certificates/fivefold_one_stabilizers.json} に収録する。

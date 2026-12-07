@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-08 / v0.31
+2026-12-08 / v0.32
 
 ## 四・五様体の全内在的分類
 
@@ -72,6 +72,10 @@ python3 scripts/verify_fivefold_zero_decomposition.py
 python3 scripts/verify_fivefold_zero_global.py
 python3 scripts/verify_fivefold_one_branches.py
 python3 scripts/verify_fivefold_one_positive.py --singular Singular
+python3 scripts/verify_fivefold_one_moduli.py --check
+python3 scripts/verify_fivefold_one_stabilizers.py
+python3 scripts/verify_fivefold_one_m_leaves.py
+python3 scripts/verify_fivefold_one_leaves.py
 python3 scripts/verify_fourfold_cubic_nine_intersection.py --singular Singular
 python3 scripts/verify_sixfold_intrinsic_step.py
 python3 scripts/verify_sixfold_local_completion.py
@@ -147,6 +151,10 @@ python3 scripts/verify_sixfold_q30_completion.py
 | `verify_fivefold_sp_geometry.py` | 三直線全非零パラメータのlog-canonical五トーラス、全10括弧・双方向逆写像・Pfaffian・整数核を検証。零パラメータの中心と非退化行列も別計算。全中心・葉は本文と既知のlog-canonical理論を併用 |
 | `verify_fivefold_one_branches.py` | 非零冪零曲線の全Jacobi・全接16/GH14/14・全二法と三次障害、真のSL2零部分表現を再構成。正13法の全像補正262単項式と全715残余を125独立式に圧縮、次数≤9・重み≤10を検証。`--export-singular`で全有限idealを出力。全(t³)と全被約枝帰着は同変性・重み・本文証明を併用 |
 | `verify_fivefold_one_positive.py` | 上記全125式を再構成し、重み3/4の根基、零Sym³上の二閉制限の全ideal等式、非零Sym³チャートの三所属証人と二グラフを有理数上で確認。全六枝への全式代入、全126接・15Lie・外積縮約とPoisson rank4の標本、M全族の安定化恒等式、L/Vの全Lie核を照合。SL2による全チャート捕捉・六正枝から七形式枝・七大域成分・新三成分の分離は本文の証明を併用。Singular 4.4.1を使用 |
+| `verify_fivefold_one_moduli.py --check` | M全模型・125式、shearとSL2同変性、全zでG/H/族14/15/16のSmith、全正規化群の列と比率の排除、四全係数ideal・z±1の全群関係を検証。全同型の必要性と一般商の降下は本文。通常照合は--check、無指定は証明書生成 |
+| `verify_fivefold_one_stabilizers.py` | L/V標本の全Euler共役、全正規化群の両成分、根基shearを含む必要十分条件、中央μ2商と全群の積法則・スカラー指標像を厳密検証 |
+| `verify_fivefold_one_m_leaves.py` | M全正規形のEuler復元、全Jacobi・五Pfaffian・中心微分・双方向有理逆写像・全六相対括弧・非退化PfaffianをQ(s,k)上で検証。対数部分体の全括弧と二次拡大式、s=0のDarboux対も検証。全中心・全fiber・拡大次数は本文を併用 |
+| `verify_fivefold_one_leaves.py` | L/Vの全126 Euler共役とJacobi、対数積型／有理fiber型の全括弧、双方向逆写像、相対行列式、VのDarboux対をQ(√2)上で確認。全中心・全fiberとLのDarboux不存在は本文を併用 |
 | `verify_fourfold_cubic_nine_intersection.py` | p0で全56方向の接14・G7/H8、全六法と42像の直和、C10実二族とC3_9実族、全r Pfaffian恒等式を検証。七次までの全像消去と局所標準基底からHilbert(1,6,17,32,45,63,71,75)、初期根基(x3,x4,x5,x1*x2)を認証し全局所次元10。全完成環・スキーム交叉の厚みは未決 |
 | `verify_sixfold_q30_completion.py` | 全222像・8法の五次2853残差、全単項式倍530次元、次数別2/24/116/388、六つの真正な五次単項式と法Hilbert関数(1,8,34,96,214,404)をQ上で再生成。根基は不変、全局所次元26/27は未決 |
 | `verify_fivefold_full_local.py` | 全126基底の次数分解10/35/45/31/5、指定定数点の全接38・軌道10、全像88のブロック行列と全28法、有限再帰の有理標本評価を検証。Ga4標本の37二次障害と三層の飽和・Hilbert計算から全局所次元≤24。全362式の単項式展開・最小素分解は未実行 |
@@ -164,7 +172,9 @@ Borel固定点定理から全成分捕捉へ進む論理、族次元と全接次
 
 ## 現行成果の検証と論理点検
 
-k=1の正十三法fiberは全125式から正確六被約成分へ分解した。新検証器は証明書生成と通常の全再計算・照合がPASSし、別担当も全チャートの分解、Veronese錐を含む全制限idealの交叉、SL2同変形式模型の正重みによる代数化、完成後の整性を点検した。全零基底の既存帰着と合わせた七形式枝・七大域成分の尽性、新16・15・15成分の全接次元と族次元の一致、既存成分との分離も独立に確認した。全Euler標本から全126方向・全15Lie・外積縮約を別計算し、M/L/Vで接16/15/15、G14、H15、縮約階数36/30/26が一致した。M全族の多項式安定化、Lの半単純核、Vの平方零核から一般安定化単位成分Gm/Gm/Gaを得る。全零基底依存のprimary構造と有限成分群は未決であり、特殊fiberの冪零部分を成分の一般厚みへ読み替えない。旧 `verify_fivefold_one_branches.py` の変更は再利用する模型を返す選択肢の追加で、既定の証明書出力を保ち、旧検証器自身の通常再照合もPASSした。形式証明器による検証ではない。
+Mの同型、L/Vの全群、Mの中心・葉、L/Vの中心・葉の四検証器は、証明書生成と通常の全再計算・照合がPASSした。Mでは全125残余からの族復元、多項式shearとSL2生成元の全Euler恒等式、全15LieのQ[z] Smith、正規化群の全成分・列直線・列比率の排除、四つの全係数ideal、z=0/±1と中央符号商を含む全群を検証する。別担当も旧rho用の独立作用実装で四idealと正規形を照合し、二つの例外H群の異なる中心、商関数体の降下を点検した。L/Vでは全正規化群の根基shearと全有限成分を保持し、全126係数で必要十分条件を確認した。三つの葉計算は全Jacobi・全有理括弧・双方向逆写像・非退化行列を確認し、全中心の尽性と全表示fiberの非空性・連結性は原稿の証明を独立点検した。Mの対数部分体の指数は正確二であり、全体の対数表示とはしない。LのDarboux不存在は再確認したGoodearl–Launoisの一次結果と本文の定数項証明、VとMのs=0のDarboux対は直接計算による。四検証器にSingularは不要。形式証明器、外部査読、包括的新規性確認、既存全検証器の今回の一括実行は行っていない。
+
+k=1の正十三法fiberは全125式から正確六被約成分へ分解した。新検証器は証明書生成と通常の全再計算・照合がPASSし、別担当も全チャートの分解、Veronese錐を含む全制限idealの交叉、SL2同変形式模型の正重みによる代数化、完成後の整性を点検した。全零基底の既存帰着と合わせた七形式枝・七大域成分の尽性、新16・15・15成分の全接次元と族次元の一致、既存成分との分離も独立に確認した。全Euler標本から全126方向・全15Lie・外積縮約を別計算し、M/L/Vで接16/15/15、G14、H15、縮約階数36/30/26が一致した。M全族の多項式安定化、Lの半単純核、Vの平方零核から一般安定化単位成分Gm/Gm/Gaを得る。全零基底依存のprimary構造は未決であり、特殊fiberの冪零部分を成分の一般厚みへ読み替えない。一般構造の有限成分群は上記の四検証器と本文で決定した。旧 `verify_fivefold_one_branches.py` の変更は再利用する模型を返す選択肢の追加で、既定の証明書出力を保ち、旧検証器自身の通常再照合もPASSした。形式証明器による検証ではない。
 
 零共鳴点の全被約十枝・六大域通過成分を、d開三枝、d=b=0三枝、d=0,b開四枝の全式による被覆で決定した。b閉側はEuler模型からの標準再構成と証明書照合がPASS、b開側も証明書生成・通常再照合がPASSし、独立担当が十一段消去と五残余の短形を再実行して一致を確認した。全六Euler族のH1PS同変性、既存Sp二族・T四軸への全係数移送、全126接・15Lieの標本を確認した。形式局所化の議論では、逆元を持つ像消去を形式べき級数への無条件代入とせず、全有限模型の恒等式・素点の分数体・原点正則グラフを用いる。三pinch枝と一般長さ3のrho枝から全HS重複度15を得るが、全primary構造や埋込素の計算とは区別する。Sp型三表示直線の全log-canonical座標と零パラメータの中心・葉の新検証器は生成・通常照合ともPASSした。形式証明器・外部査読・包括的新規性確認は未実施。旧全検証器の一括再実行ではない。
 
@@ -459,4 +469,4 @@ latexmk
 
 主原稿は `papers/poisson-gr25.tex`、出力は `build/poisson-gr25.pdf`、SyncTeXもbuildに置く。LuaLaTeX、latexmk、BibTeX、日本語フォントを含むTeX Live / MacTeXが必要。`.latexmkrc` と `.vscode/` はresearch-hubの設定を参照した。主原稿にprogram magic commentを置かない。
 
-v0.31の両共鳴点の全被約枝・新三成分・Sp型の中心と葉を統合した主原稿は、LuaLaTeX・BibTeX・latexmkで439ページへ組版した。最終ログに未解決参照・引用、Overfull/Underfull、文字欠落はない。表紙・目次・導入と追加四節の全掲載頁を含む20ページ（1,5,22,249–258,265–271）を画像で確認し、数式・表・改頁に支障がないことを確認した。実行環境のLaTeX 2026-11-01とnameref 2023-11-26の組合せでは、label定義をkernelへ戻すnameref警告一件が残る。参照・リンク先は解決しており、この警告を警告なしとは報告しない。PDFとSyncTeXはbuildへ出力しGitでは追跡しない。VS Code UIでの操作は未確認。
+v0.32の三成分の全安定化群・M半単純領域の同型分類・有理中心と葉・L/V双有理分離を統合した主原稿は、LuaLaTeX・BibTeX・latexmkで452ページへ組版した。最終ログに未解決参照・引用、Overfull/Underfull、文字欠落はない。表紙・目次・導入と追加四節の全掲載頁を含む18ページ（1,5,22,23,271–284）を画像で確認し、数式・表・改頁に支障がないことを確認した。実行環境のLaTeX 2026-11-01とnameref 2023-11-26の組合せでは、label定義をkernelへ戻すnameref警告一件が残る。参照・リンク先は解決しており、この警告を警告なしとは報告しない。PDFとSyncTeXはbuildへ出力しGitでは追跡しない。VS Code UIでの操作は未確認。

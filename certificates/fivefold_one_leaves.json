@@ -1,0 +1,360 @@
+{
+  "version": "0.32",
+  "date": "2026-12-08",
+  "field": "Q(sqrt(2))",
+  "source_certificate": "certificates/fivefold_one_stabilizers.json",
+  "intrinsic_Euler_dimension": 126,
+  "representatives": {
+    "flat": {
+      "component": "C^{1,L}_{15}",
+      "canonical_Euler_coordinates": [
+        [
+          19,
+          "sqrt(2)/2"
+        ],
+        [
+          32,
+          "32"
+        ],
+        [
+          45,
+          "sqrt(2)/2"
+        ],
+        [
+          52,
+          "-sqrt(2)"
+        ],
+        [
+          62,
+          "-sqrt(2)/2"
+        ],
+        [
+          66,
+          "4*sqrt(2)"
+        ],
+        [
+          77,
+          "sqrt(2)"
+        ],
+        [
+          93,
+          "-sqrt(2)/2"
+        ]
+      ],
+      "symplectic_conjugation_all_126_Euler_coefficients_rechecked": true,
+      "complete_intrinsic_Euler_Jacobi_identity": true,
+      "canonical_chart_matrix": [
+        [
+          "0",
+          "2*sqrt(2)*a*b",
+          "2*sqrt(2)*a*(2*a + c)",
+          "0",
+          "0"
+        ],
+        [
+          "-2*sqrt(2)*a*b",
+          "0",
+          "4*sqrt(2)*a*b",
+          "-sqrt(2)*b*d",
+          "-sqrt(2)*b*e"
+        ],
+        [
+          "-2*sqrt(2)*a*(2*a + c)",
+          "-4*sqrt(2)*a*b",
+          "0",
+          "-2*sqrt(2)*(2*a*d - b*e + c*d)",
+          "-4*sqrt(2)*b*d"
+        ],
+        [
+          "0",
+          "sqrt(2)*b*d",
+          "2*sqrt(2)*(2*a*d - b*e + c*d)",
+          "0",
+          "-32*a - sqrt(2)*d*e"
+        ],
+        [
+          "0",
+          "sqrt(2)*b*e",
+          "4*sqrt(2)*b*d",
+          "32*a + sqrt(2)*d*e",
+          "0"
+        ]
+      ],
+      "scalar_normalization": "canonical_tensor/sqrt(2)",
+      "kappa": "16*sqrt(2)",
+      "auxiliary_t": "(2*a + c)/b",
+      "auxiliary_F": "16*sqrt(2)*a + d*e",
+      "coordinates_h_x_y_delta_z": [
+        "-16*sqrt(2)*(2*a + c)/b + (2*d**2 + e**2 - d*e*(2*a + c)/b)/a",
+        "a",
+        "b*(16*sqrt(2)*a + d*e)/d**2",
+        "d",
+        "16*sqrt(2)*a + d*e"
+      ],
+      "inverse": [
+        [
+          "a",
+          "x"
+        ],
+        [
+          "b",
+          "delta**2*y/z"
+        ],
+        [
+          "c",
+          "delta**2*y*(2*delta**2 - h*x + (-16*sqrt(2)*x + z)**2/delta**2)/z**2 - 2*x"
+        ],
+        [
+          "d",
+          "delta"
+        ],
+        [
+          "e",
+          "(-16*sqrt(2)*x + z)/delta"
+        ]
+      ],
+      "source_open": "a*b*d*(kappa*a+d*e) != 0",
+      "target_open": "A1_h times Gm_(x,y,delta,z)^4",
+      "Poisson_matrix_in_target_coordinates": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2*x*y",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-2*x*y",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-delta*z"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "delta*z",
+          "0"
+        ]
+      ],
+      "all_forward_brackets_and_two_inverse_compositions_checked": true,
+      "relative_rank_four_determinant": "4*delta**2*x**2*y**2*z**2",
+      "full_rational_centre": "C(h)",
+      "every_displayed_h_fibre": "a single Gm^4 symplectic leaf on the open",
+      "rational_Darboux_pair": false,
+      "no_Darboux_pair_uses": "logarithmic Laurent-series constant-term proof"
+    },
+    "veronese": {
+      "component": "C^{1,V}_{15}",
+      "canonical_Euler_coordinates": [
+        [
+          32,
+          "1"
+        ],
+        [
+          34,
+          "-1/2"
+        ],
+        [
+          48,
+          "-8"
+        ],
+        [
+          49,
+          "1/2"
+        ],
+        [
+          54,
+          "-1"
+        ],
+        [
+          74,
+          "-1/2"
+        ],
+        [
+          81,
+          "-1/2"
+        ],
+        [
+          86,
+          "-1/2"
+        ],
+        [
+          88,
+          "1/2"
+        ],
+        [
+          92,
+          "-1/2"
+        ],
+        [
+          97,
+          "1"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "-8"
+        ],
+        [
+          104,
+          "1/2"
+        ],
+        [
+          112,
+          "1/2"
+        ],
+        [
+          119,
+          "1/2"
+        ]
+      ],
+      "symplectic_conjugation_all_126_Euler_coefficients_rechecked": true,
+      "complete_intrinsic_Euler_Jacobi_identity": true,
+      "canonical_chart_matrix": [
+        [
+          "0",
+          "-a*(c + 1)",
+          "0",
+          "-a*e",
+          "a - c*d"
+        ],
+        [
+          "a*(c + 1)",
+          "0",
+          "c*(c + 1)",
+          "-(a - c*d)/2",
+          "c*e/2"
+        ],
+        [
+          "0",
+          "-c*(c + 1)",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "a*e",
+          "(a - c*d)/2",
+          "0",
+          "0",
+          "-(2*a - 16*c + 2*d + e**2 - 16)/2"
+        ],
+        [
+          "-a + c*d",
+          "-c*e/2",
+          "0",
+          "(2*a - 16*c + 2*d + e**2 - 16)/2",
+          "0"
+        ]
+      ],
+      "coordinates_h_t_v_epsilon_beta": [
+        "-a**2/c**2 + 16*a/c + (-a*e**2/c + (-a/c + d)**2)/(c + 1)",
+        "a/c",
+        "(-a/c + d)/e",
+        "e",
+        "b"
+      ],
+      "inverse": [
+        [
+          "a",
+          "t*(epsilon**2*(-t + v**2)/(h + t**2 - 16*t) - 1)"
+        ],
+        [
+          "b",
+          "beta"
+        ],
+        [
+          "c",
+          "epsilon**2*(-t + v**2)/(h + t**2 - 16*t) - 1"
+        ],
+        [
+          "d",
+          "epsilon*v + t"
+        ],
+        [
+          "e",
+          "epsilon"
+        ]
+      ],
+      "auxiliary_D": "-t + v**2",
+      "auxiliary_N": "h + t**2 - 16*t",
+      "source_open": "c*(c+1)*e*((d-a/c)^2/e^2-a/c) != 0",
+      "target_open": "epsilon*(t - v**2)*(h + t**2 - 16*t)*(epsilon**2*t - epsilon**2*v**2 + h + t**2 - 16*t) != 0",
+      "Poisson_matrix_in_target_coordinates": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-t + v**2",
+          "-epsilon*v",
+          "0"
+        ],
+        [
+          "0",
+          "t - v**2",
+          "0",
+          "epsilon*(-h + t**2 - 2*t*v**2 + 16*v**2)/(2*(h + t**2 - 16*t))",
+          "0"
+        ],
+        [
+          "0",
+          "epsilon*v",
+          "-epsilon*(-h + t**2 - 2*t*v**2 + 16*v**2)/(2*(h + t**2 - 16*t))",
+          "0",
+          "epsilon*(epsilon**2*t - epsilon**2*v**2 + h + t**2 - 16*t)/(2*(h + t**2 - 16*t))"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-epsilon*(epsilon**2*t - epsilon**2*v**2 + h + t**2 - 16*t)/(2*(h + t**2 - 16*t))",
+          "0"
+        ]
+      ],
+      "all_forward_brackets_and_two_inverse_compositions_checked": true,
+      "relative_rank_four_determinant": "epsilon**2*(t - v**2)**2*(epsilon**2*t - epsilon**2*v**2 + h + t**2 - 16*t)**2/(4*(h + t**2 - 16*t)**2)",
+      "every_h_fibre_nonempty_principal_open_in_A4": true,
+      "nonzero_excluded_polynomial_coefficient_uniform_in_h": "epsilon^3*t^2*v^4: 1",
+      "full_rational_centre": "C(h)",
+      "every_displayed_h_fibre": "a single smooth rational symplectic leaf on the open",
+      "Darboux_pair_in_target_coordinates": [
+        "-t + v**2",
+        "-v/(-t + v**2)"
+      ],
+      "Darboux_pair_bracket_exactly_one": true
+    }
+  },
+  "full_centres_use": "purely transcendental degree-four extension of C(h) and invertible relative Poisson matrix",
+  "all_fibres_on_each_displayed_open_connected_uses": "nonempty irreducible complex smooth principal opens",
+  "general_component_scope_uses": "the certified dense H orbits of L and V",
+  "general_leaf_closures_for_both": "rational fourfolds",
+  "L_and_V_generically_birationally_Poisson_nonisomorphic": true,
+  "birational_nonisomorphism_invariant": "existence of rational f,g with {f,g}=1",
+  "boundary_leaves_not_classified": true,
+  "formal_proof_assistant_not_used": true
+}

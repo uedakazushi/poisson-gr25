@@ -1,0 +1,281 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.32
+\section{新十六次元成分の半単純領域における全同型分類}
+\label{sec:fivefold-one-moduli}
+
+第\ref{sec:fivefold-one-positive}節の四変数族を
+$Q_M(e,h,i,j)=Q_+|_M$ と書き、
+\[
+ \delta=h^2+\frac{ei}{2},\qquad k=j-16ei
+\]
+とおく。本節では $\delta\ne0$ の全パラメータを扱う。
+この領域の $H$ 飽和は $C^{1,M}_{16}$ に稠密である。
+$\delta=0$ にある冪零領域の全同型分類は本節の主張に含めない。
+
+\subsection{正規形と全同型条件}
+
+次のPoisson族を定める。
+\begin{equation}\label{eq:fivefold-one-M-normal-form}
+ N(s,k)=Q_M(0,s,0,k),\qquad
+ P_z=N(1/4,8z),\qquad
+ \pi(\alpha,z)=\alpha P_z\quad(\alpha\in\C^*,\ z\in\C).
+\end{equation}
+$E_0,\ldots,E_{125}$ を既定のEuler基底とすると、$N(s,k)$ の非零係数は
+\[
+\begin{array}{c|rrrrrrrrr}
+\nu&10&13&15&19&23&26&41&45&52\\\hline
+[E_\nu]N&8s^2&-8s^2&8s^2&-3s&8s^2&k&-8s^2&3s&-2s
+\end{array}
+\]
+および
+\[
+\begin{array}{c|rrrrrrrrr}
+\nu&55&62&77&86&88&93&99&103&119\\\hline
+[E_\nu]N&-1/2&-s&-2s&1/2&-1/2&s&-1/2&8&1/2
+\end{array}
+\]
+である。
+
+\begin{theorem}\label{thm:fivefold-one-M-moduli}
+$\delta\ne0$ の任意の $Q_M(e,h,i,j)$ は、
+\[
+ \alpha^2=16\delta,\qquad
+ z=\frac{j-16ei}{128\delta}
+\]
+を満たす $\pi(\alpha,z)$ に $G$ 同型である。
+全ての $\alpha,\beta\in\C^*$ と $z,Z\in\C$ について、
+\begin{align*}
+ \pi(\alpha,z)\simeq_G\pi(\beta,Z)
+ &\quad\Longleftrightarrow\quad
+ \alpha^2=\beta^2\ \text{かつ}\ (Z=z\ \text{または}\ zZ=1),\\
+ \pi(\alpha,z)\simeq_H\pi(\beta,Z)
+ &\quad\Longleftrightarrow\quad
+ Z=z\ \text{または}\ zZ=1.
+\end{align*}
+従って $z=0$ は他のパラメータと同型にならない。
+全パラメータで $G$ 軌道次元は十四、$H$ 軌道次元は十五である。
+\end{theorem}
+
+\begin{proof}[正規化と軌道次元]
+座標を $U\oplus\C\oplus U^*$、$U=\langle e_0,e_1\rangle$ の順に書く。
+多項式行列
+\[
+ n(e,i)=I+eE_{30}+2iE_{41}
+\]
+は退化交代形式を保つ。ここで $E_{ab}$ は行列単位であり、
+Euler基底 $E_\nu$ とは添字の数で区別する。
+Euler表現への作用を適用すると $Q_M$ は
+\begin{equation}\label{eq:fivefold-one-M-sheared}
+ \widetilde Q(e,h,i,k)
+ =q_{1/2}+eA_e+hA_h+iA_i+8\delta B+kE_{26}
+\end{equation}
+へ移る。各係数は
+\begin{align*}
+ A_e&=(3E_{20}-E_{33}+E_{60}+E_{65}-E_{96})/2,\\
+ A_h&=-3E_{19}+3E_{45}-2E_{52}-E_{62}-2E_{77}+E_{93},\\
+ A_i&=3E_{44}-E_{49}-E_{74}-E_{81}-E_{112},\\
+ B&=E_{10}-E_{13}+E_{15}+E_{23}-E_{41}
+\end{align*}
+である。これは全像補正を含めたEuler係数の恒等式である。
+
+$A=\left(\begin{smallmatrix}-h&i\\e/2&h\end{smallmatrix}\right)$ とすると、
+式\eqref{eq:fivefold-one-M-sheared}は $\mathrm{SL}_2$ に関して同変であり、
+ブロック行列 $\operatorname{diag}(p,1,p^{-\mathsf t})$ の作用は
+$A\mapsto p^{-1}Ap$、$k\mapsto k$ を与える。
+例えば上三角単冪元 $p=\left(\begin{smallmatrix}1&u\\0&1\end{smallmatrix}\right)$ は
+\[
+ (e,h,i)\longmapsto
+ (e,h+ue/2,i-2uh-u^2e/2)
+\]
+と作用する。下三角単冪元と対角元についても全係数恒等式を検証する。
+これらは $\mathrm{SL}_2$ を生成するので同変性が従う。
+$A^2=\delta I$ だから、$\delta\ne0$ では $s^2=\delta$ を選び
+$A$ を $\operatorname{diag}(-s,s)$ に共役できる。
+これにより $Q_M$ は $N(s,k)$ と同型になる。
+さらに
+\[
+ \operatorname{diag}(1,(4s)^{-1},1,1,4s)
+\]
+の作用は $N(s,k)$ を $4sP_{k/(128s^2)}$ へ移す。
+これで正規形が得られた。
+
+全十五Lie方向の $P_z$ への作用行列を $\Q[z]$ 上で作る。
+非零Smith因子は全て単元で、本数は十四である。
+スカラー方向を加えると十五、さらに $dP_z/dz$ を加えると十六となり、
+いずれも非単元Smith因子はない。
+従ってこれらの階数は $z=0,\pm1$ を含む全ての複素 $z$ で一定である。
+$P_z$ は $\operatorname{diag}(t^{-1},t,1,t,t^{-1})$ に固定されるので、
+$G,H$ 安定化群の単位成分はいずれもこの一次元トーラスである。
+以下で全正規化群を用いて同型の必要十分条件を示す。
+\end{proof}
+
+\subsection{全正規化群の係数方程式}
+
+座標 $1,4$ を符号付きで交換する交代形式保存行列
+\[
+ v(e_1)=e_4,\qquad v(e_4)=-e_1,
+ \qquad v(e_a)=e_a\quad(a=0,2,3)
+\]
+を $P_z$ に適用した族を $R_z$ とする。
+その安定化群の単位成分は
+\[
+ T(t)=\operatorname{diag}(t,t,1,t^{-1},t^{-1})
+\]
+である。全正規化群は次の二つの成分からなる。
+\[
+ g(p,\rho)=\begin{pmatrix}p&0&0\\0&\rho&0\\0&0&p^{-\mathsf t}\end{pmatrix},
+ \qquad
+ w=\begin{pmatrix}0&0&I_2\\0&1&0\\-I_2&0&0\end{pmatrix},
+ \qquad
+ N_G(T)=\{g(p,\rho),\,wg(p,\rho)\}.
+\]
+ここで $p\in\mathrm{GL}_2$、$\rho\ne0$ とし、
+$(p,\rho)$ と $(-p,-\rho)$ は同じ射影変換を表す。
+実際、$T$ の二つの非零重み空間はLagrangianであり、
+正規化群はそれらを保存または交換する。
+残る零重み空間は交代形式の核である。
+従って核への非零shearは正規化群に属さず、上記以外の成分はない。
+
+\begin{lemma}\label{lem:fivefold-one-M-transporters}
+$p=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$、$D=ad-bc\ne0$ とする。
+$w^\varepsilon g(p,\rho)$ が $R_z$ を $\lambda R_Z$ に移すとき、
+$T$ の自由倍を除いて $p$ は次表の四型に尽くされる。
+各行の最後の欄は、全Euler係数から得られる同型idealそのものである。
+\[
+\begin{array}{c|c|l}
+ \varepsilon&p&\text{全係数ideal}\\\hline
+ 0&I_2&(\lambda-1,\rho^2-1,Z-z)\\
+ 0&J=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)
+     &(\lambda-1,\rho^2-z,zZ-1)\\
+ 1&D_0=\operatorname{diag}(1,-1)&(\lambda+1,\rho^2-z,zZ-1)\\
+ 1&K=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)
+     &(\lambda+1,\rho^2-1,Z-z)
+\end{array}
+\]
+\end{lemma}
+\begin{proof}
+Euler作用は九つのPl\"ucker切断への作用の第四外積に
+$\det(g)^{-2}=\rho^{-2}$ を掛けて得られる。
+$\eta=(-1)^\varepsilon$ とすると、変換後の係数のうち五つは
+\begin{align*}
+ [E_{19}]&=-\eta/4,&
+ [E_{33}]&=-\frac{a^2-c^2}{2D},&
+ [E_{52}]&=-\frac{ab-cd}{D},\\
+ [E_{66}]&=-\frac{2ac(a+\eta c)^2}{D^2},&
+ [E_{111}]&=\frac{2bd(b+\eta d)^2}{D^2}.
+\end{align*}
+一方、$R_Z$ の対応する係数は $-1/4,-1/2,0,0,0$ である。
+従って $\lambda=\eta$ であり、各非零列は三直線
+\[
+ \C(1,0),\quad\C(0,1),\quad\C(1,-\eta)
+\]
+のいずれかに属する。
+$D\ne0$ により二列は異なる直線上にある。
+残る六通りに $ab=cd$ を適用すると、座標二軸を使う対角型と反対角型だけが残る。
+係数 $33$ を比較すると、対角型では $a/d=\lambda$、
+反対角型では $c/b=\lambda$ となる。
+これで表の四代表が得られた。
+
+各代表を全係数に代入して分母を払うと、表のidealを得る。
+この等式は $\Q[\lambda,\rho,Z,z]$ 上のGr\"obner基底の一致として検証する。
+特に表の第二・第三行の追加条件は $zZ=1$ であり、$z=0$ を途中で除外していない。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-one-M-moduli}の同型条件]
+任意の同型は安定化群の単位成分を共役するので、
+共通トーラス $T$ を正規化しなければならない。
+従って補題\ref{lem:fivefold-one-M-transporters}は全同型を尽くす。
+$G$ 同型では $\lambda=\beta/\alpha$ であり、
+表の条件は $\beta=\pm\alpha$ および $Z=z$ または $zZ=1$ に等しい。
+必要な $\rho$ は全て複素数上で存在する。
+$H$ では非零スカラーを自由に調整できるため、$\alpha,\beta$ の条件だけが消える。
+\end{proof}
+
+\subsection{有限成分を含む全安定化群と有理商}
+
+\begin{theorem}\label{thm:fivefold-one-M-full-stabilizers}
+$T\simeq\mathbb G_m$ とする。$\pi(\alpha,z)$ の全 $G$ 安定化群は
+\[
+ \operatorname{Stab}_G(\pi(\alpha,z))\simeq
+ \begin{cases}
+ T,&z\ne\pm1,\\
+ T\times\boldsymbol\mu_2,&z=\pm1.
+ \end{cases}
+\]
+全 $H$ 安定化群は次の通りである。
+\[
+\begin{array}{c|l}
+ z\ne\pm1&T\rtimes\boldsymbol\mu_2\quad\text{（反転作用）}\\
+ z=-1&(T\rtimes\boldsymbol\mu_2)\times\boldsymbol\mu_2\\
+ z=1&(T\times\boldsymbol\mu_2)\rtimes\boldsymbol\mu_2,
+ \quad(t,\epsilon)\longmapsto(t^{-1}(-1)^\epsilon,\epsilon)
+\end{array}
+\]
+最後の行では最初の $\boldsymbol\mu_2$ を $\epsilon\in\{0,1\}$ と書いた。
+従って一般点で既に $H$ 安定化群は二成分を持ち、
+$z=\pm1$ では四成分になる。
+\end{theorem}
+\begin{proof}
+同型表の第一行は射影変換として正確に $T$ を与える。
+$\rho=\pm1$ の二つの表示は
+$(p,\rho)\sim(-p,-\rho)$ により同じ連結トーラスに含まれる。
+第四行は、$H$ における位数二の元
+\[
+ \tau=(wg(K,1),-1)
+\]
+を与える。これは $T(t)$ を $T(t^{-1})$ に共役する。
+第二行が安定化群に加わるのは $z^2=1$ の場合だけである。
+その代表を $\sigma=g(J,\rho)$、$\rho^2=z$ とする。
+行列の積を直接計算すると
+\[
+ \tau^2=1,\qquad
+ \sigma T(t)=T(t)\sigma,\qquad
+ \tau\sigma\tau^{-1}=T(-1)\sigma
+\]
+を得る。$z=1$ では $\rho=1$ と選べば $\sigma^2=1$ であり、
+最後の行の半直積が従う。
+$z=-1$ では $\rho=\sqrt{-1}$ と選ぶと射影群において
+$\sigma^2=T(-1)$ である。
+この場合 $\sigma'=T(\sqrt{-1})\sigma$ は位数二であり、$\tau$ と可換になる。
+これで第二行の直積が得られる。
+全正規化群の表に他の安定化元はない。
+\end{proof}
+
+二つの例外値の全 $H$ 群は互いに同型ではない。
+実際、$z=1$ の中心は $T(\sqrt{-1})\sigma$ で生成される
+$\boldsymbol\mu_4$ であるのに対し、$z=-1$ の中心は
+$\boldsymbol\mu_2\times\boldsymbol\mu_2$ である。
+
+\begin{corollary}\label{cor:fivefold-one-M-rational-quotients}
+新成分の有理商の関数体は
+\[
+ \C(C^{1,M}_{16})^G=\C(\alpha^2,z+z^{-1}),\qquad
+ \C(C^{1,M}_{16})^H=\C(z+z^{-1})
+\]
+である。従って $G$ による一般商は有理曲面、
+$H$ による一般商は有理曲線である。
+元の四変数族では $\alpha^2=16\delta$、
+$z=(j-16ei)/(128\delta)$ を代入すればよい。
+\end{corollary}
+\begin{proof}
+全パラメータの $G$ 軌道、スカラー方向、$dP_z/dz$ の合成階数は十六である。
+従って $G\times\mathbb G_m\times\mathbb A^1$ による表示は
+既知の十六次元成分へ優越的である。
+一般の二代表の同一 $G$ 軌道条件は、
+$(\alpha,z)\mapsto(-\alpha,z)$ と
+$(\alpha,z)\mapsto(\alpha,z^{-1})$ で尽くされる。
+よって不変有理関数の降下条件はこの有限関係の不変性に等しく、
+その関数体は $\C(\alpha^2,z+z^{-1})$ である。
+$H$ ではスカラーも消えるので第二式を得る。
+$z+z^{-1}$ が $z=0$ で極を持つことは有理商の関数体に関する主張と両立し、
+全パラメータ同型定理から $z=0$ を除外する理由にはならない。
+\end{proof}
+
+\paragraph{検証の範囲}
+\texttt{scripts/verify\_fivefold\_one\_moduli.py} は全有限模型を再構成し、
+$M$ 上の全125残余式、多項式shear、生成元による $\mathrm{SL}_2$ 同変性、
+全パラメータSmith因子、全正規化群の列直線還元、
+四つの全係数idealを有理係数で厳密に検証する。
+例外値での群の積と分裂は $\Q(\sqrt{-1})$ 上の厳密行列計算で検証する。
+全正規化群への帰着と有理関数の降下は上記の証明に依存する。
+これは $\delta=0$ の全境界分類や形式証明器による検証ではない。

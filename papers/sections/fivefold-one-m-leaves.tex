@@ -1,0 +1,175 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.32
+\section{正共鳴の十六次元成分の有理中心と葉}
+\label{sec:fivefold-one-m-leaves}
+
+第\ref{sec:fivefold-one-positive}節の成分
+$\mathcal C^{1,M}_{16}$について、正規形
+\eqref{eq:fivefold-one-M-normal-form}を
+\[
+ N(s,k)=Q_M(0,s,0,k),\qquad (s,k)\in\C^2
+\]
+と書く。本節の座標変換には$s$や$k$での除算がなく、
+以下の結論はこの表示族の全パラメータで成り立つ。
+定理\ref{thm:fivefold-one-M-moduli}により、
+これは$M$の半単純開部分全体、従って同成分の一般元を扱う。
+$s=0$の表示族を$M$の全冪零境界の正規形と主張するものではない。
+
+\subsection{Pfaffian一形式の積分}
+
+標準アフィンチャートの座標を$(a,b,c,d,e)$とし、
+\begin{equation}\label{eq:fivefold-one-M-leaf-functions}
+ \begin{gathered}
+ r=16s^2,\qquad \Delta=ac-b^2,\qquad
+ T=ae^2-2bde+cd^2,\qquad u=ae-bd,\\
+ Q=1+r\Delta,\qquad F=1+8sb-r\Delta,\qquad
+ h_M=\frac{T+16\Delta+(k+8r)\Delta^2}{Q^2}
+ \end{gathered}
+\end{equation}
+と置く。$T$は族のパラメータでなくチャート上の多項式である。
+
+\begin{theorem}\label{thm:fivefold-one-M-center-leaves}
+全$(s,k)\in\C^2$について、$N(s,k)$は一般階数四であり、
+\begin{equation}\label{eq:fivefold-one-M-full-center}
+ Z_{\mathrm{Pois}}\bigl(\C(Y_5),N(s,k)\bigr)=\C(h_M),
+ \qquad \C(Y_5)=\C(h_M)(b,\Delta,d,u)
+\end{equation}
+が成り立つ。開部分
+\[
+ \Omega_M=\{aTQF\ne0\}\subset\A^5
+\]
+上では、全$H\in\C$に対して$h_M=H$のfiberが非空で、
+一枚の滑らかな有理四次元symplectic葉である。
+従って$\mathcal C^{1,M}_{16}$の一般構造の一般葉閉包は有理である。
+\end{theorem}
+
+\begin{proof}
+$N(s,k)$の全Euler係数から得られるPoisson行列を$P$とする。
+添字を$(a,b,c,d,e)$の順に取り、符号付き四次Pfaffian一形式を
+\[
+ \alpha=\sum_{j=0}^4(-1)^j\Pf(P_{\widehat j})\,dx_j
+\]
+と定める。全五係数を計算すると
+\begin{equation}\label{eq:fivefold-one-M-pfaffian-form}
+ \alpha=F\beta,\qquad
+ \beta=(rT-k\Delta-8)\,d\Delta-\frac{Q}{2}\,dT,
+ \qquad dh_M=-\frac{2\beta}{Q^3}
+\end{equation}
+を得る。最後の等式は\eqref{eq:fivefold-one-M-leaf-functions}の微分でも直ちに分かる。
+よって$P\,dh_M=0$である。
+
+有理座標$(H,B,X,D,U)=(h_M,b,\Delta,d,u)$を考え、
+\begin{equation}\label{eq:fivefold-one-M-inverse}
+ \begin{gathered}
+ W=H(1+rX)^2-16X-(k+8r)X^2,\qquad S=U^2+XD^2,\\
+ a=\frac{S}{W},\qquad b=B,\qquad
+ c=\frac{X+B^2}{a},\qquad d=D,\qquad e=\frac{U+BD}{a}
+ \end{gathered}
+\end{equation}
+と置く。恒等式$aT=u^2+\Delta d^2$から、
+これらが双方向の逆写像であることが分かる。
+そのJacobianは
+\[
+ \det\frac{\partial(h_M,b,\Delta,d,u)}{\partial(a,b,c,d,e)}
+ =-\frac{aT}{Q^2}
+\]
+である。従って$\Omega_M$は
+\begin{equation}\label{eq:fivefold-one-M-leaf-open}
+ \{S W(1+rX)(1+8sB-rX)\ne0\}\subset\A^5_{H,B,X,D,U}
+\end{equation}
+と同型になる。
+
+括弧の非退化性も明示できる。$g=2rb+8s$と書くと、
+$(b,\Delta,d,u)$の相対括弧は
+\begin{equation}\label{eq:fivefold-one-M-relative-brackets}
+ \begin{gathered}
+ \{b,\Delta\}=0,\qquad \{\Delta,d\}=-Qu,\qquad \{\Delta,u\}=Q\Delta d,\\
+ \{b,d\}=-\tfrac12(Fd+gu),\qquad \{b,u\}=\tfrac12(g\Delta d-Fu),\\
+ \{d,u\}=\tfrac12\bigl(3ru^2+(2r\Delta-1)d^2\bigr)-a(k\Delta+8).
+ \end{gathered}
+\end{equation}
+最後の$a$は\eqref{eq:fivefold-one-M-inverse}で表せる。
+この四次交代行列のPfaffianは
+\begin{equation}\label{eq:fivefold-one-M-relative-pfaffian}
+ \frac12(u^2+\Delta d^2)QF
+ =\frac12 S(1+rX)(1+8sB-rX)
+\end{equation}
+で、\eqref{eq:fivefold-one-M-leaf-open}上で可逆である。
+
+これで関数体の表示\eqref{eq:fivefold-one-M-full-center}の第二式が得られ、
+$\C(h_M)$上の相対Poisson行列も非退化となる。
+中心に属する有理関数は四つの独立変数$b,\Delta,d,u$に関する偏微分がすべて零なので、
+標数零であることから$\C(h_M)$に属する。これはCasimirの存在だけでなく全中心の決定である。
+
+各$H$を固定した\eqref{eq:fivefold-one-M-leaf-open}は$\A^4$の非空開部分である。
+実際、$S$、$1+rX$、$1+8sB-rX$はどの$(s,k)$でも零多項式にならず、
+$W$も$H\ne0$なら定数項$H$を持つ。
+$H=0$なら$W$の$X$の係数が$-16$なので、やはり零多項式ではない。
+従って各fiberは滑らかで既約、有理であり、
+\eqref{eq:fivefold-one-M-relative-pfaffian}により至るところsymplecticである。
+複素位相で連結なので一枚の葉となる。
+有理Casimirは葉上で一定なので、この開部分と交わる葉の閉包は
+$h_M=H$のfiber閉包に含まれる。
+しかもその四次元既約開fiberを含むため、対応する既約成分に一致する。
+従って同じ有理関数体を持ち、有理である。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-one-M-leaf-scope}
+$s=0$では$h_M=T+16\Delta+k\Delta^2$となり、上の証明を変更せず使える。
+一方、$QF=0$や$aT=0$上の葉、射影境界上の葉、
+および$M$族の半単純開の補集合の全同型分類はこの定理に含めない。
+有理な葉閉包を得たことから、有理Darboux座標の存在は結論しない。
+\end{remark}
+
+\subsection{対数型の二次部分体と零パラメータ}
+
+\begin{proposition}\label{prop:fivefold-one-M-log-subfield}
+$s\ne0$とし、$v=u/d$を用いて
+\[
+ x=\frac{\Delta+v^2}{Q},\qquad
+ y=\frac{1+4sv}{1-4sv},\qquad A=\frac aQ,\qquad Z=\frac FQ
+\]
+と置く。$\C(h_M)(x,y,A,Z)$は$\C(Y_5)$のPoisson部分体であり、
+非零括弧は
+\[
+             \{x,y\}=8sxy,\qquad \{A,Z\}=8sAZ
+\]
+だけである。全関数体はこの部分体の正確二次拡大である。
+一方、$s=0$では$x_0=\Delta+(u/d)^2$と$y_0=(u/d)/x_0$が
+$\{x_0,y_0\}=1$を満たす。
+\end{proposition}
+
+\begin{proof}
+\eqref{eq:fivefold-one-M-relative-brackets}と元の括弧を代入すれば、
+全六括弧が表示通りになる。非退化な四次交代行列を持つので、
+四元$x,y,A,Z$は$\C(h_M)$上代数的独立である。
+逆に
+\[
+ v=\frac{y-1}{4s(y+1)},\qquad
+ \Delta=\frac{x-v^2}{1-16s^2x},\qquad
+ a=AQ,\qquad b=\frac{ZQ-1+16s^2\Delta}{8s}
+\]
+を復元でき、\eqref{eq:fivefold-one-M-inverse}の$W$を用いて
+$d^2=AW/x$を得る。さらに$u=vd$、$c=(\Delta+b^2)/a$、
+$e=(u+bd)/a$で全関数体を得る。
+$W$は$A$を含まない非零元なので、$AW/x$の$A$に沿う付値は一であり、
+平方ではない。従って拡大次数は正確二である。
+その非自明な対合は$(d,e)\mapsto(-d,-e)$である。
+$s=0$の主張は$\{\Delta,v\}=\Delta+v^2$から直接計算できる。
+\end{proof}
+
+この部分体に関する対数標準形から、二次拡大である全関数体の
+有理Darboux対の不存在を推論することはできない。
+$s\ne0$の全関数体の双有理Poisson分類は別の課題として残る。
+
+\subsection{再現可能な検証}
+
+\texttt{verify\_fivefold\_one\_m\_leaves.py}は正十三法の全模型を再構成し、
+$Q_M(0,s,0,k)$と使用する全Euler係数の一致を確認する。
+その後、全内在的Jacobi恒等式、五つのPfaffian、
+\eqref{eq:fivefold-one-M-pfaffian-form}、座標変換の双方向の逆写像、
+全六相対括弧と\eqref{eq:fivefold-one-M-relative-pfaffian}を
+$\Q(s,k)$上で厳密に照合する。
+対数部分体の全括弧、二次拡大の式と対合、$s=0$のDarboux対も確認する。
+全中心と全表示fiberの葉に関する結論は、これらの恒等式に上記の関数体と非空性の証明を併用する。
+形式証明器による検証や、射影境界の葉の計算ではない。
