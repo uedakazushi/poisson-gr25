@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-07 / v0.29
+2026-12-07 / v0.30
 
 ## 四・五様体の全内在的分類
 
@@ -66,6 +66,8 @@ python3 scripts/verify_fivefold_rho_zero.py
 python3 scripts/verify_fivefold_rho_zero_completion.py
 python3 scripts/verify_fivefold_rho_zero_torus.py
 python3 scripts/verify_fivefold_rho_one.py
+python3 scripts/verify_fivefold_torus_geometry.py
+python3 scripts/verify_fivefold_torus_moduli.py
 python3 scripts/verify_fourfold_cubic_nine_intersection.py --singular Singular
 python3 scripts/verify_sixfold_intrinsic_step.py
 python3 scripts/verify_sixfold_local_completion.py
@@ -130,6 +132,8 @@ python3 scripts/verify_sixfold_q30_completion.py
 | `verify_fivefold_rho_zero.py` | 全126方向のT作用、13軌道・7法・106像、非零重み像90方向の消去、固定23変数の全246係数と72式の線形包一致、全二次/三次像消去・八二次と真正三次初期式、根基五線形空間を確認。有限型étale模型と中間評価15〜16・一般安定化Gm包含を本文と併せ証明。下記五次検証で局所次元15を確定するが全局所枝分解は未決 |
 | `verify_fivefold_rho_zero_completion.py` | 全106像を五次まで消去し、多項式倍を含む切断Macaulay閉包を再構成。元の残余係数の明示多項式線形結合でx2²x5³をm6を法として証明。必要初期ideal17本GB・法次元2、実二パラメータ族＋G軌道の階数15を確認し、全局所次元15を得る。全枝・厚みは未決 |
 | `verify_fivefold_rho_zero_torus.py` | 実eta曲線の全Jacobi、Sp4共役、全126方向とT²固定9方向、105非零重み像消去、全7変数10式から四軸idealへの両包含、全normalizerと原始指標・アンカー正規化、四軸の大域三クラス、一般全群・節点自己交叉を検証。一般15接と実15族により新三全成分を認証 |
+| `verify_fivefold_torus_geometry.py` | 三実直線の全Euler/Jacobi、全非零tの双方向有理逆変換と全十括弧、rank4の全Pfaffian、整数核と中心・葉の算術層を支える係数行列階数を確認。全中心・葉の完全性とvery generalへの移行は本文の格子証明、rho積型との双有理非同型はGoodearl--Launoisの一次資料を併用 |
+| `verify_fivefold_torus_moduli.py` | 全126Jacobi列・全15G方向のQ[t] Smith形から四軸全tの軌道13/14と全接跳躍を確定。外積Weyl作用・全32 transporter idealの両包含を検証。全同型・有理商・節点正規化の連結二重被覆と符号線束は本文を併用 |
 | `verify_fivefold_rho_one.py` | 全16法二次障害41式・225GB、唯一最大標準五座標空間と最高次元素点の一次生成証人を再構成。既知K17所属と併せ局所次元17・HS重複度1・唯一17通過成分を証明。零基底15変数18式と正像80の六ブロックを再構成し、全有限再帰を支える。全相対残余idealは未展開・未分解 |
 | `verify_fourfold_cubic_nine_intersection.py` | p0で全56方向の接14・G7/H8、全六法と42像の直和、C10実二族とC3_9実族、全r Pfaffian恒等式を検証。七次までの全像消去と局所標準基底からHilbert(1,6,17,32,45,63,71,75)、初期根基(x3,x4,x5,x1*x2)を認証し全局所次元10。全完成環・スキーム交叉の厚みは未決 |
 | `verify_sixfold_q30_completion.py` | 全222像・8法の五次2853残差、全単項式倍530次元、次数別2/24/116/388、六つの真正な五次単項式と法Hilbert関数(1,8,34,96,214,404)をQ上で再生成。根基は不変、全局所次元26/27は未決 |

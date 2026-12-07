@@ -1,0 +1,195 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.30
+\section{二トーラス三成分の全直線族の同型と接空間層}
+\label{sec:fivefold-torus-moduli}
+
+第\ref{sec:fivefold-rho-zero-torus}節の四直線を $\ell_j(t)$、$0\le j\le3$ とし、
+$\alpha\in\mathbb C^*$ に対して $\pi_j(\alpha,t)=\alpha\ell_j(t)$ とおく。
+本節では、これらの代表族の全パラメータについて同型と安定化群を決定する。
+各成分の射影境界全体をこの族が覆うとは主張しない。
+
+\subsection{全パラメータの安定化群と同型条件}
+
+\begin{theorem}\label{thm:fivefold-torus-full-moduli}
+全ての $j,t$ で $G$ 軌道次元は十三、$H$ 軌道次元は十四であり、
+全 $G$ 安定化群は $T_2$ である。
+全 $H$ 安定化群は、$j=0,2$ または $t=0$ のとき
+$T_2\rtimes\boldsymbol\mu_2$、$j=1,3$ かつ $t\ne0$ のとき $T_2$ となる。
+
+$\pi_j(\alpha,t)$ と $\pi_k(\beta,s)$ の $G$ 同型は、次の条件で尽くされる。
+\begin{enumerate}
+ \item $t=s=0$ なら、添字によらず $\beta^2=\alpha^2$。
+ \item $j=k\in\{0,2\}$ かつ $t\ne0$ なら、$s=t$ かつ $\beta^2=\alpha^2$。
+ \item $j=k\in\{1,3\}$ かつ $t\ne0$ なら、$s=t$ かつ $\beta=\alpha$。
+ \item $\{j,k\}=\{1,3\}$ かつ $t\ne0$ なら、
+ \[
+      2t-1\ne0,\qquad s=\frac{t}{2t-1},\qquad \beta=(2t-1)\alpha.
+ \]
+\end{enumerate}
+上の四条件以外に同型はない。
+$H$ 同型の条件は、同じ一覧から $\alpha,\beta$ に関する条件を除いたものである。
+特に $t=1/2$ の $\ell_1,\ell_3$ は互いに同型ではない。
+\end{theorem}
+\begin{proof}
+全十五Lie方向の作用行列を $\mathbb Q[t]$ 上で作ると、
+各軸で非零Smith因子は全て単元であり、その本数は十三である。
+スカラー方向を加えると十四、さらに $d\ell_j/dt$ を加えると十五となり、
+いずれも非単元Smith因子はない。
+従って三つの階数は全ての複素 $t$ で一定である。
+全族は $T_2$ 固定なので、安定化群の単位成分は常に $T_2$ に等しい。
+これにより、任意の二代表を移す $G$ 元は $T_2$ を正規化しなければならない。
+
+定理\ref{thm:fivefold-rho-zero-torus-global}で求めた全正規化群は
+$N_G(T_2)=T_3\rtimes\langle w\rangle$ である。
+$E_{103}$ の係数だけが原始指標 $\chi^{-1}$ で変化し、
+残る八係数は $T_3$ に固定される。
+従って $E_{103}$ の非零係数の調整には追加の有限不変量がない。
+その係数を除き、$r=\beta/\alpha$ とおいた全八係数の同型イデアルは次の表で尽くされる。
+表は $\mathbb Q[r,s,t]$ のイデアル自体の等式である。
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+正規化群の成分 & 添字の条件 & 全係数イデアル\\
+\midrule
+$T_3$ & $j=k$ & $(r-1,s-t)$\\
+$T_3$ & $j\ne k$ & $(r-1,s,t)$\\
+$T_3w$ & $j=k\in\{0,2\}$ & $(r+1,s-t)$\\
+$T_3w$ & $\{j,k\}=\{1,3\}$ & $(r-2t+1,rs-t)$\\
+$T_3w$ & その他 & $(r+1,s,t)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+例えば交換する二軸では、$E_{19}$ の係数が $2t-1$ となるため
+$r=2t-1$ であり、残る係数が $rs=t$ を与える。
+$t=1/2$ ではこの二式が両立しない。
+この計算は全三十二組について、元の外積作用から再構成した係数と
+表示イデアルのGr\"obner基底を比較して検証する。
+
+同一代表の安定化では、対角部分は正確に $T_2$ である。
+非自明Weyl成分が $H$ 安定化に入るのは $j=0,2$ または $t=0$ の場合だけであり、
+このとき $(w,-1)$ が位数二の代表となる。
+$G$ 安定化には、この符号を補うスカラーがないので入らない。
+以上から同型条件と有限成分を含めた全安定化群が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-torus-rational-quotients}
+三成分を $C_1=C^{0,T}_{15,1}$、$C_2=C^{0,T}_{15,2}$、
+$C_{\mathrm n}=C^{0,T}_{15,\mathrm n}$ と書く。
+それぞれの $G$ および $H$ による有理商の関数体は
+\[
+\begin{array}{c|cc}
+ &G&H\\\hline
+ C_1&\mathbb C(t,\alpha^2)&\mathbb C(t)\\
+ C_2&\mathbb C(t,\alpha^2)&\mathbb C(t)\\
+ C_{\mathrm n}&\mathbb C(t,\alpha)&\mathbb C(t)
+\end{array}
+\]
+となる。第三行では軸一を代表に選ぶ。
+従ってアフィン構造の一般商は有理曲面、スカラーを同一視した一般商は有理曲線である。
+この関数体表示は、成分全体に分離的な幾何商が存在するという主張ではない。
+\end{corollary}
+\begin{proof}
+$G\times\mathbb G_m\times\mathbb A^1\to C_i$ は優越的であり、
+全十五次元の微分階数を持つ。一般の二つの代表が同じ $G$ 軌道に入る条件は、
+前定理の全正規化群計算で尽くされる。
+従ってこの優越表示に関する不変有理関数の降下条件は、
+前二族では $\alpha\mapsto-\alpha$ 不変、軸一の一般部分では自明である。
+標数零であるため、一般ファイバーに沿って一定な有理関数は基底の関数体へ降下する。
+これが表示した $G$ 不変関数体を与える。
+$H$ では非零スカラーを更に除くので、いずれも $\mathbb C(t)$ となる。
+\end{proof}
+
+\subsection{全接空間の跳躍点}
+
+\begin{proposition}\label{prop:fivefold-torus-all-tangent-strata}
+各直線上の全Poisson接空間は一般に十五次元であり、
+例外は正確に次の通りである。括弧内は全接次元を示す。
+\begin{center}
+\begin{tabular}{cl}
+\toprule
+軸 & 例外パラメータ（全接次元）\\
+\midrule
+$0$ & $0\ (18),\quad4\ (17),\quad8\ (17),\quad16/3\ (16)$\\
+$1$ & $0\ (18),\quad2\ (16),\quad4\ (18)$\\
+$2$ & $0\ (18),\quad2\ (16),\quad8/3\ (16),\quad4\ (18)$\\
+$3$ & $0\ (18),\quad2/3\ (16),\quad4/7\ (18)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+表外の全点は全Poissonスキームの滑らかな十五次元点であり、
+対応する一成分だけが通る。表内の全局所枝や非被約構造は、
+$t=0$ の四軸環を除き、本命題だけでは決まらない。
+\end{proposition}
+\begin{proof}
+$T_2$ の二つの一径数部分群として
+\[
+ \operatorname{diag}(u^{-1},u,1,u,u^{-1}),\qquad
+ \operatorname{diag}(v^{-2},1,v,v^2,1)
+\]
+を用いる。全百二十六Jacobi微分列を同時重みで分け、
+各ブロックのSmith標準形を $\mathbb Q[t]$ 上で計算する。
+非零Smith因子の本数の合計は百十一である。
+単元でない因子は、定数倍を除いて次の一覧となる。
+\[
+\begin{array}{c|l}
+0&(t-8)(3t-16),\ (t-8)(t-4),\ t,t,t,\ t-4\\
+1&t-4,\ (t-4)(t-2),\ t,t,t,\ t-4\\
+2&(t-4)(3t-8),\ t-4,\ t,t,t,\ t-4,\ t-2\\
+3&7t-4,\ (3t-2)(7t-4),\ t,t,t,\ 7t-4.
+\end{array}
+\]
+ある値における階数の減少は、その値で零になる因子の本数に等しい。
+従って例外と全接次元を全て得る。
+表外では既知の十五次元成分による下界と接空間による上界が一致するため、
+全局所環は十五次元正則局所環となる。
+\end{proof}
+
+\subsection{節点成分の正規化上の二重被覆}
+
+\begin{proposition}\label{prop:fivefold-torus-node-normalization}
+$\nu:\widetilde C_{\mathrm n}\to C_{\mathrm n}$ を正規化とし、
+$\mathcal O=H\cdot p$ とおく。
+逆像 $\nu^{-1}(\mathcal O)$ は連結な滑らかな軌道であり、
+その写像は非自明な二重有限\'etale被覆
+\[
+ H/T_2\ \longrightarrow\ H/(T_2\rtimes\boldsymbol\mu_2)=\mathcal O
+\]
+に同型である。
+$B=\mathbb C[[u_1,\ldots,u_{14}]]$ とおくと、$p$ における完成正規化とconductorは
+\[
+ \overline{B[[r,s]]/(rs)}=B[[r]]\oplus B[[s]],
+ \qquad \mathfrak c=(r,s).
+\]
+正規化による構造層の差の $p$ における完成は $B$ であり、
+その完成での支持は $\mathcal O$ の完成である。
+$\mathcal O$ に沿う差の層は、安定化群の有限商 $\boldsymbol\mu_2$ の
+符号表現に付随する $H$ 同変線束となる。
+\end{proposition}
+\begin{proof}
+四軸環の二枝が $C_{\mathrm n}$ に属することから、その完成環は
+$A=B[[r,s]]/(rs)$ である。
+$A$ を $B[[r]]\oplus B[[s]]$ に埋め込むと、その像は定数項の等しい組である。
+従って差を取る写像による完全列
+\[
+ 0\longrightarrow A\longrightarrow B[[r]]\oplus B[[s]]
+   \xrightarrow{(f,g)\mapsto f(0)-g(0)}B\longrightarrow0
+\]
+を得る。右側の二環は正規であり、有限整拡大なので正規化である。
+両成分で定数項が零になる条件がconductor $(r,s)$ を与える。
+有限型複素スキームの正規化は有限であり\cite{Stacks0BXR}、ここで用いる正規化と完成の比較は
+excellent環の標準的性質による。
+
+$H$ 作用は正規化へ一意に持ち上がる。
+全 $H$ 安定化群 $T_2\rtimes\boldsymbol\mu_2$ の非自明有限成分は
+軸一と三を交換し、$T_2$ はそれぞれを保つ。
+従って $p$ の上の二点は同じ $H$ 軌道に入り、その各安定化群は正確に $T_2$ である。
+上の局所表示は軌道の各点で成立するので、その逆像は表示した有限\'etale被覆となる。
+$H$ は連結であるから $H/T_2$ も連結であり、二つの大域的なコピーの和ではない。
+枝交換は上の差写像を符号反転するので、差の層の同変構造は符号表現である。
+その完成が $B$ であることから、大域的な自明線束とは結論しない。
+\end{proof}
+
+本節の再現資産は \path{scripts/verify_fivefold_torus_moduli.py} と
+\path{certificates/fivefold_torus_moduli.json} である。
+全Smith形、全三十二係数イデアル、Weylの外積作用を有理数上で再生成する。
+正規化と有理商への移行は本文の証明を併用する。

@@ -1,4 +1,4 @@
-% 2026-12-07 / v0.29
+% 2026-12-07 / v0.30
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月7日\quad v0.29}
+\date{2026年12月7日\quad v0.30}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -153,6 +153,11 @@ $H$ に関して $J$ の一致、$G$ に関して $(J,c^4)$ の一致と決定�
 標準開部分で葉を明示する。
 零共鳴からの実曲線上では全完成環が十四正則変数と四座標軸の和の積となる。
 全正規化群によって四形式枝を三大域成分へ同定し、その一つが非正規であることを示す。
+三成分の稠密代表族は全非零パラメータで対数標準形に双有理変換でき、
+有理パラメータでは全中心 $\C(h)$ と有理な一般葉閉包を持つが、
+非有理パラメータでは全中心 $\C$ とZariski稠密な一般葉を持つ。
+従ってvery generalな非可積分性と、稠密な可積分層が同じ成分内に共存する。
+全表示族の同型条件と接空間層も決定し、節点軌道上の正規化に連結二重被覆を得る。
 零共鳴点の全局所次元は真正な五次初期条件から十五と決まる。
 もう一つの根基点では全十六法の二次障害から局所次元十七、重複度一、
 唯一の十七次元通過成分を決定する。
@@ -547,6 +552,22 @@ $\mathbb G_m,\mathbb G_m\times\boldsymbol\mu_2,\mathbb G_m,\mathbb G_m$ と決�
 従ってこの成分は非正規である
 （第\ref{sec:fivefold-rho-zero-torus}節）。
 三成分は一般に被約かつ滑らかで、既存の十二成分と相異なる。
+各表示直線の全パラメータで $G/H$ 軌道次元は十三／十四と一定である。
+全有限安定化群と同型条件を決定し、一般 $G$ 商は有理曲面、$H$ 商は有理曲線となる。
+全接跳躍点も有限個の値として尽くし、節点軌道上の正規化は
+$H/T_2\to H/(T_2\rtimes\boldsymbol\mu_2)$ という連結二重有限\'etale被覆になる
+（第\ref{sec:fivefold-torus-moduli}節）。
+さらに三族 $\ell_0(t),\ell_1(t),\ell_2(t)$ の $t\ne0$ では、
+実際の稠密開トーラス上でPoisson構造を定数反対称行列による対数標準形へ変換する。
+その整数核は $t\in\Q$ のとき階数一、$t\notin\Q$ のとき零である。
+従って前者の全有理中心は $\C(h)$、葉は稠密開四トーラスを持つ有理四様体へ閉じ、
+後者の全有理中心は $\C$、葉は $Y_5$ にZariski稠密となる。
+この三成分では非可積分性はvery generalな構造についての性質であり、
+非空Zariski開上の全点で一様に成り立つわけではない。
+対数標準形の一般理論\cite[Proposition~5.2(a), Corollary~5.3]{GoodearlLaunois2011}
+を適用すると、全 $t\ne0$ で $\{f,g\}=1$ となる有理関数対が存在しない。
+従って有理な葉閉包を持つ場合でも、既存の定数symplectic因子を持つrho積型とは
+双有理Poisson同型でない（第\ref{sec:fivefold-torus-geometry}節）。
 五様体の認証済み全成分は少なくとも十五個、次元は
 $21$ が一つ、$17$ が二つ、$16$ が四つ、$15$ が八つとなる
 （系\ref{cor:fivefold-fifteen-components}）。
@@ -1489,6 +1510,8 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fivefold-rho-zero}
 \input{sections/fivefold-rho-zero-completion}
 \input{sections/fivefold-rho-zero-torus}
+\input{sections/fivefold-torus-moduli}
+\input{sections/fivefold-torus-geometry}
 \input{sections/fivefold-rho-one}
 \input{sections/fivefold-rho-leaves}
 \input{sections/linear-section-codim2-zero}
@@ -1896,6 +1919,8 @@ modular根型が変わる境界の全軌道は残る。
 負共鳴点の全三枝と交叉の厚み、四稠密軌道の全有限安定化群を得た。
 さらに二トーラス型の十五次元三成分と節点自己交叉、
 $k=0,1$ の全局所次元十五／十七を決定した。
+二トーラス三成分では対数標準形・全有理中心・葉の算術層、全表示族同型と接跳躍、
+節点軌道上の連結二重正規化被覆を得た。
 次は $k=0$ の全七十二式の枝と厚み、$k=1$ の十六次元以下の枝を優先する。
 新三成分の全有理中心・葉と特殊軌道、非可積分成分の特殊局所層と $pqt(q-p)=0$ 境界も残る。
 零重み依存を保持し、認証済みの全十五成分で局所枝が尽くされるかを決定する。

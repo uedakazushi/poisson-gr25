@@ -1,0 +1,219 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.30
+\section{二トーラス三成分の関数体と算術的な葉の変化}
+\label{sec:fivefold-torus-geometry}
+
+定理\ref{thm:fivefold-rho-zero-torus-global}の三成分には、
+同じ成分内で有理Casimirの有無がパラメータの有理性に応じて変化する現象がある。
+本節では、その全有理中心と、稠密開集合を通る全ての葉を決める。
+対象とする実直線は $\ell_0(t),\ell_1(t),\ell_2(t)$ である。
+それぞれの $H$ 飽和は $C^{0,T}_{15,1},C^{0,T}_{15,\mathrm n},C^{0,T}_{15,2}$ に稠密となる。
+
+\subsection{三つのlog-canonical表示}
+
+標準チャートの座標を $(a,b,c,d,e)$ とし、$F=ac-b^2$ とおく。
+以下でlog-canonicalというのは、ある定数反対称行列 $B=(B_{ij})$ に対して
+$\{y_i,y_j\}=B_{ij}y_i y_j$ と書けることをいう。
+この種類のPoisson関数体とその双有理不変量は
+\cite[\S5]{GoodearlLaunois2011}で研究されている。
+
+\begin{theorem}\label{thm:fivefold-torus-logarithmic}
+任意の $t\in\C^\times$ に対し、各 $\ell_j(t)$ の関数体は次の有理座標で
+log-canonicalになる。
+\begin{enumerate}
+\item $j=0$ では $D=tde-8$、$(y_1,\ldots,y_5)=(a,b,F,d,D)$ とする。
+上三角部分の非零係数は
+\[
+ B_{12}=t-8,\quad B_{13}=3t-16,\quad
+ B_{14}=B_{24}=4-t,\quad B_{34}=8-2t,\quad B_{45}=t.
+\]
+\item $j=1$ では $D=tde-8$、$K=bD-ctd^2$、
+$(y_1,\ldots,y_5)=(c,d,D,F,K)$ とする。
+非零係数は
+\[
+\begin{aligned}
+ B_{12}&=4-2t,&B_{14}&=16-4t,&B_{15}&=8-4t,\\
+ B_{23}&=t,&B_{24}&=2t-8,&B_{25}&=2t-4.
+\end{aligned}
+\]
+\item $j=2$ では
+\[
+\begin{gathered}
+ D=tde+8,\qquad A=aD-btd^2,\qquad C=cD-bte^2,\\
+ H=AC-64b^2=DR,\\
+ R=ac(tde+8)-bt(ae^2+cd^2)+b^2(tde-8)
+\end{gathered}
+\]
+とし、$(y_1,\ldots,y_5)=(A,b,H,d,D)$ とする。
+非零係数は
+\[
+ B_{12}=2t-8,\quad B_{13}=6t-16,\quad
+ B_{14}=B_{24}=4-t,\quad B_{34}=8-2t,\quad B_{45}=-t.
+\]
+\end{enumerate}
+各場合に $y_1\cdots y_5\ne0$ は実際に $\mathbb G_m^5$ と同型な稠密開集合であり、
+表示した $B_j(t)$ の階数は、全ての $t\ne0$ で四である。
+その核はそれぞれ次のベクトルで生成される。
+\begin{equation}\label{eq:fivefold-torus-log-kernels}
+\begin{aligned}
+ v_0(t)&=(0,16-3t,t-8,0,t-4),\\
+ v_1(t)&=(0,0,0,t-2,4-t),\\
+ v_2(t)&=(0,8-3t,t-4,0,4-t).
+\end{aligned}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+全Euler表示に $\ell_j(t)$ を代入した十個の括弧に対し、表示した座標のJacobianを
+左右から掛けると、上記のlog-canonical括弧を得る。
+この計算は $\Q(t)$ 上で厳密に行い、分母に現れるパラメータは $t$ だけである。
+逆変換は次の通りである。
+$j=0$ では
+\[
+ c=\frac{F+b^2}{a},\qquad e=\frac{D+8}{td}.
+\]
+$j=1$ では
+\[
+ b=\frac{K+ctd^2}{D},\qquad a=\frac{F+b^2}{c},\qquad
+ e=\frac{D+8}{td}.
+\]
+$j=2$ では
+\[
+ e=\frac{D-8}{td},\qquad
+ a=\frac{A+btd^2}{D},\qquad
+ c=\frac{(H+64b^2)/A+bte^2}{D}.
+\]
+これらは表示した五座標が全て非零である任意の点で正則であり、
+双方向の代入が恒等写像になる。従って単なる関数体の生成元ではなく、
+実際の五次元トーラス開集合を与える。
+
+各 $B_j(t)v_j(t)=0$ は直接確認でき、$v_j(t)$ は全 $t$ で非零である。
+全ての四次Pfaffianの最大公約数は $\Q[t]$ で定数倍の $t$ となる。
+従って $t\ne0$ では階数が四より下がらず、核は表示した一次元空間となる。
+検証器は全Jacobi恒等式、逆変換、全括弧、五個のPfaffianを再計算する。
+\end{proof}
+
+\subsection{整数核、有理中心、葉}
+
+\begin{lemma}\label{lem:fivefold-log-center-lattice}
+$B$ を複素数係数の反対称 $n\times n$ 行列とし、
+$K=\C(y_1,\ldots,y_n)$ に $\{y_i,y_j\}=B_{ij}y_i y_j$ を入れる。
+$M_B=\ker(B)\cap\Z^n$ とおくと
+\[
+ Z_{\mathrm{Pois}}(K)=\C(y^m\mid m\in M_B).
+\]
+トーラス上のsymplectic leavesは、Lie代数 $\operatorname{im}B$ を持つ
+連結複素解析的部分群の剰余類である。
+その部分群のZariski閉包を消す指標格子は正確に $M_B$ である。
+\end{lemma}
+\begin{proof}
+Laurent単項式に対して
+$\{y^u,y^v\}=(u^tBv)y^{u+v}$ である。
+$D_i=y_i^{-1}\{y_i,-\}$ はLaurent単項式を固有ベクトルとする可換導分で、
+全ての $D_i$ に消されることがCasimir条件と同値になる。
+
+互いに素なLaurent多項式 $P,Q$ の比 $P/Q$ が全ての $D_i$ に消されるとする。
+$D_i(P)Q=PD_i(Q)$ と互いに素であることから、$P\mid D_i(P)$、$Q\mid D_i(Q)$ となる。
+Newton多面体を比較すると、$D_i(P)$ の台は $P$ の台に含まれるため、
+商 $D_i(P)/P$ は定数である。$Q$ についても同じであり、その定数は一致する。
+従って $P,Q$ は同じ同時固有値を持つ。
+それらの台の指数の全ての差は $M_B$ に入り、任意の一単項式をくくり出せば
+$P/Q\in\C(y^m:m\in M_B)$ となる。逆包含は単項式の括弧から明らかである。
+
+局所的な対数座標ではPoisson行列は定数 $B$ であるから、
+葉の接分布は $\operatorname{im}B$ の平行移動である。
+これを指数写像で積分して解析的部分群とその剰余類を得る。
+指標 $y^m$ がこの部分群上で恒等的に一となる条件は
+$m$ が $\operatorname{im}B$ を消すこと、すなわち $Bm=0$ である。
+代数的トーラスの部分群は消える整数指標で決まるので、最後の主張も従う。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-torus-arithmetic-leaves}
+各 $j=0,1,2$ と $t\in\C^\times$ に対し、次が成り立つ。
+\begin{enumerate}
+\item $t\notin\Q$ なら全有理中心は $\C$ であり、
+定理\ref{thm:fivefold-torus-logarithmic}のトーラスを通る全ての葉は $Y_5$ にZariski稠密である。
+\item $t\in\Q^\times$ なら、次の表の指数方向を原始整数ベクトルに直して得る
+Laurent単項式 $h_{j,t}$ に対し、全有理中心は $\C(h_{j,t})$ である。
+トーラス内の各葉は $h_{j,t}$ の一ファイバーであり、$\mathbb G_m^4$ と同型である。
+従って、それらの大域葉のZariski閉包は有理四次元多様体である。
+\end{enumerate}
+\[
+\begin{array}{c|c|c}
+ j&\text{関数の組}&\text{指数方向}\\\hline
+ 0&(b,F,tde-8)&(16-3t,t-8,t-4)\\
+ 1&(F,b(tde-8)-ctd^2)&(t-2,4-t)\\
+ 2&(b,R)&(8-3t,t-4)
+\end{array}
+\]
+共通点 $\ell_j(0)=p$ では、全有理中心は
+$\C(h_0)$、$h_0=(ac-b^2)/b^2$ である。
+$ab\ne0$ 上の各 $h_0$ ファイバーは一枚の葉で、
+$\mathbb G_m^2\times\A^2$ と同型になる。
+\end{theorem}
+
+\begin{proof}
+$B_j(t)=B_{j,0}+tB_{j,1}$ と書く。
+係数は有理数であり、二つの係数行列を縦に並べた $10\times5$ 行列は各 $j$ で階数五を持つ。
+従って $t\notin\Q$ と $m\in\Z^5$ に対し $B_j(t)m=0$ なら、
+各行で有理数と $t$ の有理数倍の和が零になるため
+$B_{j,0}m=B_{j,1}m=0$、従って $m=0$ である。
+補題\ref{lem:fivefold-log-center-lattice}により中心は $\C$ であり、
+各葉の閉包は全トーラス、従って全 $Y_5$ となる。
+
+$t\in\Q^\times$ なら $B_j(t)$ は有理数係数で階数四なので、
+整数核は式\eqref{eq:fivefold-torus-log-kernels}の原始整数ベクトル $m$ で生成される。
+再び同補題を使うと中心は $\C(y^m)$ となる。
+$m$ は原始的なので、$y^m:\mathbb G_m^5\to\mathbb G_m$ の核は連結四トーラスである。
+そのLie代数は $\operatorname{im}B_j(t)$ に一致するから、
+各ファイバーは正確に一枚の葉である。
+三番目の式では $H=DR$ により、$b^{8-3t}H^{t-4}D^{4-t}$ の指数方向が
+$b^{8-3t}R^{t-4}$ に簡約される。
+ここで非整数指数の表示は閉対数一形式の記法であり、それ自体を有理関数とは扱わない。
+
+$t=0$ では直接 $h_0$ がCasimirである。
+$c=(h_0+1)b^2/a$ により
+\[
+ \C(Y_5)=\C(h_0)(a,b,d,e).
+\]
+残る四変数の反対称行列の行列式は $4096a^2b^2$ である。
+従って中心は正確に $\C(h_0)$、$ab\ne0$ 内の各ファイバーは連結で全点階数四となり、
+$\mathbb G_m^2\times\A^2$ の一枚の葉である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-torus-very-general}
+二トーラス三成分のそれぞれで、very generalなPoisson構造の全有理中心は $\C$ であり、
+一般葉は $Y_5$ にZariski稠密である。
+一方、有理な四次元閉包を持つ一般葉と非定数有理Casimirを持つ構造も各成分にZariski稠密に存在する。
+従って、前者の性質が各成分の非空Zariski開集合の全点で成り立つとは主張できない。
+\end{corollary}
+\begin{proof}
+$H\times\A^1\to C^{0,T}_{15,*}$ は優勢で、その像は構成可能である。
+各固定 $t$ の $H$ 軌道は次元十四以下で、成分の次元十五より小さい。
+この像に含まれる非空Zariski開を取り、その補集合と有理パラメータの
+軌道閉包の可算和を除けば第一の主張を得る。
+他方、$\Q^\times$ は $\A^1_\C$ にZariski稠密なので、
+有理パラメータの $H$ 飽和の和は成分に稠密である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-torus-no-darboux}
+全ての $j=0,1,2$ と $t\ne0$ に対し、$\ell_j(t)$ の関数体には
+$\{f,g\}=1$ を満たす有理関数 $f,g$ が存在しない。
+従って有理パラメータで一般葉が有理であっても、
+これらのPoisson関数体は、定理\ref{thm:fivefold-rho-leaves}の
+線形Poisson因子と定数symplectic因子の積型関数体とは同型でない。
+共通点 $t=0$ では $\{d,-e/8\}=1$ となる。
+\end{corollary}
+\begin{proof}
+log-canonical関数体には定数一を括弧として実現する有理関数対が存在しないという
+\cite[Proposition 5.2(a), Corollary 5.3]{GoodearlLaunois2011}を適用する。
+$t=0$ の括弧は全Euler表示から $\{d,e\}=-8$ である。
+\end{proof}
+
+\noindent
+以上は稠密トーラスを通る葉と全関数体の結果である。
+トーラスの補集合や射影境界に含まれる全ての葉、
+三成分の表示族の外にある全特殊構造の分類は残る。
+具体的な有理座標、全恒等式、核の証明書は
+\path{scripts/verify_fivefold_torus_geometry.py} と
+\path{certificates/fivefold_torus_geometry.json} に置く。

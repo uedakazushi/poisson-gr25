@@ -402,3 +402,11 @@ T. J. Hodges and M. Yakimov, *Triangular Poisson structures on Lie groups and sy
 GSSV12のTheorem 1.1（§4のTheorem 4.3）も[一次PDF](https://arxiv.org/pdf/0909.0361)で再確認した。その尽性は固定cluster構造とのcompatible条件を仮定する。triangularな冪零族の飽和や、それを通る全Jacobi変形の尽性を与えるものとはしない。
 
 本稿のA_2,A_3は6次元可換radicalの外積、N_{2,4},N_{1,3}は2次元中心Zを持つ二段冪零radical nに対するZ∧nから作る。これらがCYBEを満たすことは既知のLie代数構成に属し、直接にも[Z,n]=0、[n,n]⊂Z、dim Z=2から従う。本稿の具体的な成果は、各G飽和の次元21・一般Poisson階数・一般軌道次元、安定化Lie代数の交換子からの二つの旗型の区別、そして法錐の固定方向から実際の線形Poisson族への縮約である。四族の存在そのものの新規性は主張せず、これらと同等の具体的な尽性還元の先行性についても最終確認は未了。
+
+## 18. 対数標準Poisson関数体と二トーラス三成分
+
+K. R. Goodearl and S. Launois, *The Dixmier--Moeglin equivalence and a Gelfand--Kirillov problem for Poisson polynomial algebras*, Bull. Soc. Math. France **139** (2011), no. 1, 1--39。[一次PDF](https://www.numdam.org/item/BSMF_2011__139_1_1_0.pdf)のpp.32--34、Proposition 5.2(a)とCorollary 5.3を2026-12-07に確認した。標数零の対数標準Poisson関数体には、括弧が非零定数となる有理関数対が存在しない。これは既知の入力であり、本稿の新しい一般定理とはしない。
+
+本稿では五様体の二トーラス三成分に稠密な実直線の全t≠0を、明示的な逆変換付きでlog-canonicalな五次元トーラスへ移す。整数核を全tで求め、t∈Qの全中心C(h)・有理葉と、t∉Qの中心C・Zariski稠密葉を区別する。有理中心と葉に関する一般格子補題は本文で自証する。Goodearl--Launoisの結果により、可積分パラメータを含む全t≠0の族が既存rho積型と双有理Poisson非同型になる。三具体族・算術層と同等の結果の包括的先行性確認は未了。
+
+節点成分の正規化の有限性には[Stacks Project, Lemma 33.27.1, Tag 0BXR](https://stacks.math.columbia.edu/tag/0BXR)を使う。同日の一次本文確認を行った。節点の完成環の標準的性質は[Tag 0C46](https://stacks.math.columbia.edu/tag/0C46)でも確認できる。本稿の具体的な結果は、有限安定化群の枝交換から得るH/T²→H/(T²⋊μ2)という連結二重被覆と、軌道に沿う符号同変線束である。未解析境界の正規化・conductor全体を決めたとはしない。
