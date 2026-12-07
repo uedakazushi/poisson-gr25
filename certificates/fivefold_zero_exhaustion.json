@@ -1,0 +1,146 @@
+{
+  "version": "v0.31",
+  "date": "2026-12-08",
+  "field": "Q",
+  "input_certificates": [
+    "fivefold_zero_decomposition.json",
+    "fivefold_zero_residual.json",
+    "fivefold_zero_b_open.json",
+    "fivefold_rho_zero_torus.json",
+    "fivefold_zero_global.json"
+  ],
+  "normal_torus_action": {
+    "a": "z^-2*a",
+    "t": "z^2*t"
+  },
+  "all_six_full_families_equivariant": true,
+  "Sp_membership": [
+    {
+      "branch": "A",
+      "t": 1,
+      "weyl": 2,
+      "target_R": 0,
+      "target_parameter": "a/(2 - 2*a)",
+      "zero_character_scalar": "a - 1",
+      "nonzero_residual_character_coefficient": "-8"
+    },
+    {
+      "branch": "D",
+      "t": 1,
+      "weyl": 3,
+      "target_R": 2,
+      "target_parameter": "a/(2 - 6*a)",
+      "zero_character_scalar": "1 - 3*a",
+      "nonzero_residual_character_coefficient": "8"
+    }
+  ],
+  "T_membership": [
+    {
+      "branch": "B",
+      "t": -4,
+      "target_axis": 0,
+      "scalar": "1 - 8*a",
+      "axis_parameter": "-64*a/(1 - 8*a)"
+    },
+    {
+      "branch": "C",
+      "t": 4,
+      "target_axis": 2,
+      "scalar": "1 - 16*a",
+      "axis_parameter": "-32*a/(1 - 16*a)"
+    },
+    {
+      "branch": "E",
+      "t": 4,
+      "target_axis": 1,
+      "scalar": "1 - 4*a",
+      "axis_parameter": "16*a/(1 - 4*a)"
+    },
+    {
+      "branch": "F",
+      "t": -4,
+      "target_axis": 3,
+      "scalar": "1 - 20*a",
+      "axis_parameter": "-16*a/(1 - 20*a)"
+    }
+  ],
+  "b_closed_generic_smooth_samples": [
+    {
+      "branch": "A",
+      "a": "1/10",
+      "t": "1/5",
+      "full_tangent": 15,
+      "G_H_orbit": [
+        13,
+        14
+      ],
+      "family_plus_orbit_rank": 15
+    },
+    {
+      "branch": "B",
+      "a": "1/10",
+      "t": "1/5",
+      "full_tangent": 15,
+      "G_H_orbit": [
+        13,
+        14
+      ],
+      "family_plus_orbit_rank": 15
+    },
+    {
+      "branch": "C",
+      "a": "1/10",
+      "t": "1/5",
+      "full_tangent": 15,
+      "G_H_orbit": [
+        13,
+        14
+      ],
+      "family_plus_orbit_rank": 15
+    }
+  ],
+  "formal_branch_grouping": {
+    "rho": [
+      "rho"
+    ],
+    "T1": [
+      "B"
+    ],
+    "T2": [
+      "C"
+    ],
+    "Tn": [
+      "E",
+      "F"
+    ],
+    "Sp1": [
+      "J--",
+      "J-+",
+      "A"
+    ],
+    "Sp2": [
+      "J+-",
+      "D"
+    ]
+  },
+  "exact_formal_branch_count_uses_manuscript_exhaustion": 10,
+  "exact_global_components_through_q0_uses_manuscript": 6,
+  "smooth_reduced_formal_branches": 7,
+  "pinch_reduced_formal_branches": 3,
+  "generic_lengths": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "full_Hilbert_Samuel_multiplicity_uses_associativity": 15,
+  "reduced_Hilbert_Samuel_multiplicity": 13,
+  "whole_nonreduced_ideal_and_embedded_primes_not_determined": true,
+  "fivefold_global_component_lower_bound_unchanged": 17
+}

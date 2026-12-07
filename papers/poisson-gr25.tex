@@ -1,4 +1,4 @@
-% 2026-12-07 / v0.30
+% 2026-12-08 / v0.31
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月7日\quad v0.30}
+\date{2026年12月8日\quad v0.31}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -163,6 +163,10 @@ $H$ に関して $J$ の一致、$G$ に関して $(J,c^4)$ の一致と決定�
 一つの閉包はpinch point型で、正規化とconductorを明示できる。
 これらの一般安定化群は先の三成分とは埋込みの異なる二トーラスであり、
 全Weyl比較により三形式枝を二つの新大域成分へ同定する。
+残る閉部分も全方程式で解き、零共鳴点の被約完成局所環を正確十枝へ分解する。
+七枝は正則、三枝はpinch point型で、正確六つの大域成分に対応する。
+全局所環のHilbert--Samuel重複度は十五、被約化の重複度は十三である。
+Sp型の二成分にも全表示族の対数正準表示を与え、有理中心と葉の算術的な変化を決定する。
 もう一つの根基点では全十六法の二次障害から局所次元十七、重複度一、
 唯一の十七次元通過成分を決定する。
 零基底の非零冪零点では全完成環が滑らかな十五次元台上の三重構造となる。
@@ -593,8 +597,17 @@ $H/T_2\to H/(T_2\rtimes\boldsymbol\mu_2)$ という連結二重有限\'etale被�
 従って五様体の認証済み全成分は少なくとも十七個、次元は
 $21$ が一つ、$17$ が二つ、$16$ が四つ、$15$ が十個となる
 （系\ref{cor:fivefold-seventeen-components}）。
-既知十七成分のうち $q_{-1/2}$ を通るものは、$C^\rho_{15}$ と五つの二トーラス成分の六つである。
-$d=0$ 側の追加形式枝・全非被約構造と、この点の全通過成分の尽性は未決である。
+さらに $d=0,b=0$ 側の被約三枝と、$d=0,b\ne0$ 側の三重rho枝および三被約枝を求める。
+これらと $d\ne0$ の三枝で、全被約完成局所環は正確十枝に尽くされる。
+七枝は正則、三枝はpinch point型であり、全て十五次元である。
+各枝の全Euler族を既存の代表族へ明示的に移すと、
+$q_{-1/2}$ を通る大域成分は $C^\rho_{15}$ と五つの二トーラス成分の正確六つとなる。
+形式枝数は順に $1,1,1,2,3,2$ であり、全局所環のHilbert--Samuel重複度は十五、
+被約化の重複度は十三である（第\ref{sec:fivefold-zero-exhaustion}節）。
+全primaryイデアル、埋込素、成分交叉上の厚みは未決である。
+二つのSp型成分も全非零表示パラメータでlog-canonicalな五トーラス開集合を持ち、
+有理値では全中心 $\C(h)$ と四トーラス葉、非有理値では中心 $\C$ と稠密な葉を持つ
+（第\ref{sec:fivefold-sp-geometry}節）。
 一方、$k=1$ の点 $q_{1/2}$ では、全十六法の二次障害四十一本から
 全局所次元十七、Hilbert--Samuel重複度一を得る。
 十七次元の通過成分は $C^K_{17}$ 一つであり、下次元の枝は別に残る。
@@ -1543,6 +1556,9 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fivefold-torus-geometry}
 \input{sections/fivefold-zero-decomposition}
 \input{sections/fivefold-zero-global}
+\input{sections/fivefold-zero-residual}
+\input{sections/fivefold-zero-exhaustion}
+\input{sections/fivefold-sp-geometry}
 \input{sections/fivefold-rho-one}
 \input{sections/fivefold-one-branches}
 \input{sections/fivefold-rho-leaves}
@@ -1953,10 +1969,10 @@ modular根型が変わる境界の全軌道は残る。
 $k=0,1$ の全局所次元十五／十七を決定した。
 二トーラス三成分では対数標準形・全有理中心・葉の算術層、全表示族同型と接跳躍、
 節点軌道上の連結二重正規化被覆を得た。
-$k=0$ の $d\ne0$ 上の全三枝と、その二大域成分への対応は決定した。
-次は $d=0$ 側の枝と全厚みを調べる。
+$k=0$ では全被約完成局所環の正確十枝と六大域成分への対応を決定した。
+全局所環の重複度は十五だが、primary成分と埋込素・交叉上の厚みは残る。
 $k=1$ では零切断以外を正十三法へ帰着したので、全百二十五式の被約分解を優先する。
-新しい二つの $T_{\mathrm{Sp}}$ 成分の中心・葉、既存三トーラス成分の表示族外の特殊軌道、
+五つの二トーラス成分の表示族の全有理中心・葉は決定し、表示族外の特殊軌道、
 非可積分成分の特殊局所層と $pqt(q-p)=0$ 境界も残る。
 零重み依存を必要な箇所で保持し、認証済みの全十七成分で局所枝が尽くされるかを決定する。
 $C^K_{17}$ の $crs\ne0$ の全同型と全有限安定化群は解決したので、

@@ -1,0 +1,286 @@
+{
+  "version": "v0.31",
+  "date": "2026-12-08",
+  "field": "Q",
+  "input_certificate": "fivefold_rho_zero.json",
+  "input_sha256": "8e65acf790554b146de55da63b24318db756a69ce6743c8a2882efd12da465d5",
+  "scope": "full ideal specialized to d=0 and localized at b and origin units",
+  "elimination_steps": [
+    {
+      "variable": "y9",
+      "solution": "0",
+      "invertible_coefficient": "1",
+      "equations_before": 31
+    },
+    {
+      "variable": "y8",
+      "solution": "-(x4 + 2*x5)/2",
+      "invertible_coefficient": "2",
+      "equations_before": 29
+    },
+    {
+      "variable": "y10",
+      "solution": "(x1 + 2*x2)/2",
+      "invertible_coefficient": "-2",
+      "equations_before": 27
+    },
+    {
+      "variable": "y0",
+      "solution": "y3*(x4 + 2*x5)/x1",
+      "invertible_coefficient": "x1",
+      "equations_before": 23
+    },
+    {
+      "variable": "y7",
+      "solution": "-(16*x0*x6 + x0*y6 + 64*x2*x4 - 8*x4 - 16*x5)/(2*(2*x2 - 1))",
+      "invertible_coefficient": "2*(2*x2 - 1)",
+      "equations_before": 22
+    },
+    {
+      "variable": "y1",
+      "solution": "-(4*x0*x4*y3 + 8*x0*x5*y3 - 2*x1*y2 + x1*y3)/(2*x1**2)",
+      "invertible_coefficient": "2*x1**2",
+      "equations_before": 21
+    },
+    {
+      "variable": "y2",
+      "solution": "y3*(4*x0*x4 + 8*x0*x5 + 2*x1*x2 + x1)/(2*x1)",
+      "invertible_coefficient": "-2*x1",
+      "equations_before": 20
+    },
+    {
+      "variable": "y3",
+      "solution": "-2*x1*x6/(4*x2 - 1)",
+      "invertible_coefficient": "4*x2 - 1",
+      "equations_before": 19
+    },
+    {
+      "variable": "y6",
+      "solution": "32*(6*x0*x1*x4*x6 + 12*x0*x1*x5*x6 - 8*x0*x2*x4*x6 + 6*x0*x4*x6 + 8*x0*x5*x6 + 3*x1**2*x6 + 2*x1*x6 - 4*x2*x4**2 + 24*x2*x4*x5 + x4**2 - 6*x4*x5)/((4*x2 - 1)*(2*x0*x4 - 4*x0*x5 - 2*x1*x2 + x1 + 4*x2**2 - 6*x2 + 2))",
+      "invertible_coefficient": "-(4*x2 - 1)*(2*x0*x4 - 4*x0*x5 - 2*x1*x2 + x1 + 4*x2**2 - 6*x2 + 2)",
+      "equations_before": 14
+    },
+    {
+      "variable": "x1",
+      "solution": "-2*(x0*x4 + 2*x0*x5 - x2**2 + x2)",
+      "invertible_coefficient": "1",
+      "equations_before": 13
+    },
+    {
+      "variable": "x5",
+      "solution": "-(2*x0*x6 + 4*x2*x4 - x4)/(2*(4*x2 - 1))",
+      "invertible_coefficient": "2*(4*x2 - 1)",
+      "equations_before": 9
+    }
+  ],
+  "remaining_variables": [
+    "a",
+    "c",
+    "e",
+    "g"
+  ],
+  "short_ideal": [
+    "g*Q",
+    "e*H"
+  ],
+  "Q": "2*x0**2*x6 + x2**2*(4*x2 - 1)",
+  "H": "4*x0**2*x4**2*x6 - 4*x0*x2*x4*x6 + 8*x2**3*x4**2 - 3*x2**3*x6 - 10*x2**2*x4**2 + 4*x2**2*x6 + 2*x2*x4**2 - x2*x6",
+  "b": "2*(2*x0**2*x6 + 4*x2**3 - 5*x2**2 + x2)/(4*x2 - 1)",
+  "f": "-(2*x0*x6 + 4*x2*x4 - x4)/(2*(4*x2 - 1))",
+  "all_five_remaining_generators_verified_equal_to_short_ideal": true,
+  "rho_factor": "e^3 on g=0; b=2c(c-1)",
+  "Q_factor": "e*(2*a*e-3*c^2+c)*(2*a*e+c^2-c)",
+  "CRT_and_formal_closure_arguments": "manuscript thm:fivefold-zero-exhaustion",
+  "rho_and_three_Euler_families": [
+    {
+      "55": "(2*t - 1)/2",
+      "86": "-(2*t - 1)/2",
+      "88": "(2*t - 1)**2/2",
+      "99": "(2*t - 1)/2",
+      "103": "8",
+      "119": "-1/2",
+      "125": "a"
+    },
+    {
+      "7": "a*t**4",
+      "10": "-t**2*(2*a*t - 1)/2",
+      "13": "t**2*(2*a*t - 1)/2",
+      "15": "-t**2/2",
+      "19": "a*t**2/2",
+      "23": "-t**2*(2*a*t - 1)/2",
+      "26": "8*t**2",
+      "41": "-t**2*(4*a*t - 1)/2",
+      "45": "-a*t**2/2",
+      "55": "(2*a*t - 1)/2",
+      "62": "-a*t**2/2",
+      "86": "-(2*a*t - 1)/2",
+      "88": "-(4*a*t - 1)/2",
+      "93": "a*t**2/2",
+      "99": "(2*a*t - 1)/2",
+      "103": "8",
+      "119": "-1/2",
+      "125": "a"
+    },
+    {
+      "7": "a*t**4",
+      "10": "-t**2*(2*a*t - 1)/2",
+      "13": "t**2*(2*a*t - 1)/2",
+      "15": "-t**2/2",
+      "19": "-t*(a*t - 1)/4",
+      "23": "-t**2*(2*a*t - 1)/2",
+      "26": "-8*t**2",
+      "29": "-8*t",
+      "41": "-t**2*(4*a*t - 1)/2",
+      "45": "t*(a*t - 1)/4",
+      "52": "t*(3*a*t - 1)/2",
+      "55": "(2*a*t - 1)/2",
+      "62": "t*(a*t - 1)/4",
+      "77": "t*(3*a*t - 1)/2",
+      "86": "-(2*a*t - 1)/2",
+      "88": "-(4*a*t - 1)/2",
+      "93": "-t*(a*t - 1)/4",
+      "99": "(2*a*t - 1)/2",
+      "103": "8",
+      "119": "-1/2",
+      "125": "a"
+    },
+    {
+      "7": "a*t**4",
+      "10": "-t**2*(2*a*t - 1)/2",
+      "13": "t**2*(2*a*t - 1)/2",
+      "15": "-t**2/2",
+      "19": "t*(3*a*t - 1)/4",
+      "23": "-t**2*(2*a*t - 1)/2",
+      "26": "-8*t**2",
+      "29": "8*t",
+      "41": "-t**2*(4*a*t - 1)/2",
+      "45": "-t*(3*a*t - 1)/4",
+      "52": "-t*(a*t - 1)/2",
+      "55": "(2*a*t - 1)/2",
+      "62": "-t*(3*a*t - 1)/4",
+      "77": "-t*(a*t - 1)/2",
+      "86": "-(2*a*t - 1)/2",
+      "88": "-(4*a*t - 1)/2",
+      "93": "t*(3*a*t - 1)/4",
+      "99": "(2*a*t - 1)/2",
+      "103": "8",
+      "119": "-1/2",
+      "125": "a"
+    }
+  ],
+  "family_parameters": [
+    "a",
+    "t"
+  ],
+  "all_family_Jacobi_zero": true,
+  "generic_smooth_samples": [
+    {
+      "branch": 1,
+      "a": "1/10",
+      "t": "1/5",
+      "full_tangent": 15,
+      "G_H_orbit": [
+        13,
+        14
+      ],
+      "family_plus_orbit_rank": 15,
+      "Lie_relations": [
+        [
+          [
+            2,
+            "25"
+          ],
+          [
+            6,
+            "1"
+          ]
+        ],
+        [
+          [
+            12,
+            "-1"
+          ],
+          [
+            13,
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "branch": 2,
+      "a": "1/10",
+      "t": "1/5",
+      "full_tangent": 15,
+      "G_H_orbit": [
+        13,
+        14
+      ],
+      "family_plus_orbit_rank": 15,
+      "Lie_relations": [
+        [
+          [
+            12,
+            "-1"
+          ],
+          [
+            13,
+            "1"
+          ]
+        ],
+        [
+          [
+            2,
+            "-25"
+          ],
+          [
+            6,
+            "-1"
+          ],
+          [
+            14,
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "branch": 3,
+      "a": "1/10",
+      "t": "1/5",
+      "full_tangent": 15,
+      "G_H_orbit": [
+        13,
+        14
+      ],
+      "family_plus_orbit_rank": 15,
+      "Lie_relations": [
+        [
+          [
+            12,
+            "-1"
+          ],
+          [
+            13,
+            "1"
+          ]
+        ],
+        [
+          [
+            2,
+            "25"
+          ],
+          [
+            6,
+            "1"
+          ],
+          [
+            14,
+            "1"
+          ]
+        ]
+      ]
+    }
+  ],
+  "entire_zero_resonance_thickness_not_determined": true
+}

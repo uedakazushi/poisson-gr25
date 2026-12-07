@@ -1,0 +1,508 @@
+{
+  "version": "v0.31",
+  "date": "2026-12-08",
+  "field": "Q(s)",
+  "families": [
+    {
+      "curve": 0,
+      "component": "C15_1_0Sp",
+      "Euler_coordinates": [
+        [
+          19,
+          "-s"
+        ],
+        [
+          29,
+          "-8"
+        ],
+        [
+          45,
+          "-s"
+        ],
+        [
+          52,
+          "2*s - 1"
+        ],
+        [
+          62,
+          "s"
+        ],
+        [
+          77,
+          "1 - 2*s"
+        ],
+        [
+          82,
+          "-1"
+        ],
+        [
+          93,
+          "s"
+        ],
+        [
+          95,
+          "4*s + 1"
+        ]
+      ],
+      "parameter_scope": "all complex s != 0",
+      "full_Euler_Jacobi_zero": true,
+      "torus_coordinates": [
+        "a",
+        "b",
+        "-b*e**2*s + c*(-4*b + d*e*s)",
+        "e",
+        "-4*b + d*e*s"
+      ],
+      "rational_inverse": [
+        [
+          "a",
+          "y1"
+        ],
+        [
+          "b",
+          "y2"
+        ],
+        [
+          "c",
+          "(s*y2*y4**2 + y3)/y5"
+        ],
+        [
+          "d",
+          "(4*y2 + y5)/(s*y4)"
+        ],
+        [
+          "e",
+          "y4"
+        ]
+      ],
+      "inverse_denominators": [
+        "1",
+        "1",
+        "y5",
+        "s*y4",
+        "1"
+      ],
+      "all_logarithmic_brackets_verified": true,
+      "logarithmic_matrix": [
+        [
+          "0",
+          "2 - 4*s",
+          "6 - 4*s",
+          "2",
+          "2 - 4*s"
+        ],
+        [
+          "4*s - 2",
+          "0",
+          "4*s + 2",
+          "2*s + 1",
+          "0"
+        ],
+        [
+          "4*s - 6",
+          "-4*s - 2",
+          "0",
+          "2*s + 1",
+          "-4*s - 2"
+        ],
+        [
+          "-2",
+          "-2*s - 1",
+          "-2*s - 1",
+          "0",
+          "-6*s - 1"
+        ],
+        [
+          "4*s - 2",
+          "0",
+          "4*s + 2",
+          "6*s + 1",
+          "0"
+        ]
+      ],
+      "kernel_direction": [
+        "-2*s - 1",
+        "3 - 2*s",
+        "2*s - 1",
+        "0",
+        "0"
+      ],
+      "four_by_four_Pfaffians": [
+        "-8*s*(2*s + 1)",
+        "-8*s*(2*s - 3)",
+        "8*s*(2*s - 1)",
+        "0",
+        "0"
+      ],
+      "Pfaffian_gcd_monic": "s",
+      "constant_and_linear_coefficient_joint_rank": 5,
+      "Casimir_functions": [
+        "a",
+        "b",
+        "-b*e**2*s + c*(-4*b + d*e*s)"
+      ],
+      "Casimir_exponent_direction": [
+        "-2*s - 1",
+        "3 - 2*s",
+        "2*s - 1"
+      ],
+      "logarithmic_Casimir_one_form_verified": true,
+      "rational_center_uses_proof": {
+        "s_not_in_Q": "C",
+        "s_in_Q_nonzero": "C(primitive Laurent monomial)"
+      },
+      "torus_leaves_uses_proof": {
+        "s_not_in_Q": "all leaves Zariski dense",
+        "s_in_Q_nonzero": "all leaves isomorphic to Gm^4"
+      }
+    },
+    {
+      "curve": 1,
+      "component": "C15_1_0Sp",
+      "Euler_coordinates": [
+        [
+          19,
+          "-s"
+        ],
+        [
+          29,
+          "-8"
+        ],
+        [
+          45,
+          "-s"
+        ],
+        [
+          52,
+          "2*s - 1"
+        ],
+        [
+          62,
+          "s"
+        ],
+        [
+          77,
+          "1 - 2*s"
+        ],
+        [
+          82,
+          "8*s - 1"
+        ],
+        [
+          93,
+          "s"
+        ],
+        [
+          95,
+          "1 - 4*s"
+        ]
+      ],
+      "parameter_scope": "all complex s != 0",
+      "full_Euler_Jacobi_zero": true,
+      "torus_coordinates": [
+        "c",
+        "b",
+        "a*(4*b + d*e*s) - b*d**2*s",
+        "d",
+        "4*b + d*e*s"
+      ],
+      "rational_inverse": [
+        [
+          "a",
+          "(s*y2*y4**2 + y3)/y5"
+        ],
+        [
+          "b",
+          "y2"
+        ],
+        [
+          "c",
+          "y1"
+        ],
+        [
+          "d",
+          "y4"
+        ],
+        [
+          "e",
+          "(-4*y2 + y5)/(s*y4)"
+        ]
+      ],
+      "inverse_denominators": [
+        "y5",
+        "1",
+        "1",
+        "1",
+        "s*y4"
+      ],
+      "all_logarithmic_brackets_verified": true,
+      "logarithmic_matrix": [
+        [
+          "0",
+          "4*s - 2",
+          "20*s - 6",
+          "8*s - 2",
+          "4*s - 2"
+        ],
+        [
+          "2 - 4*s",
+          "0",
+          "12*s - 2",
+          "6*s - 1",
+          "0"
+        ],
+        [
+          "6 - 20*s",
+          "2 - 12*s",
+          "0",
+          "6*s - 1",
+          "2 - 12*s"
+        ],
+        [
+          "2 - 8*s",
+          "1 - 6*s",
+          "1 - 6*s",
+          "0",
+          "1 - 10*s"
+        ],
+        [
+          "2 - 4*s",
+          "0",
+          "12*s - 2",
+          "10*s - 1",
+          "0"
+        ]
+      ],
+      "kernel_direction": [
+        "6*s - 1",
+        "3 - 10*s",
+        "2*s - 1",
+        "0",
+        "0"
+      ],
+      "four_by_four_Pfaffians": [
+        "-8*s*(6*s - 1)",
+        "8*s*(10*s - 3)",
+        "-8*s*(2*s - 1)",
+        "0",
+        "0"
+      ],
+      "Pfaffian_gcd_monic": "s",
+      "constant_and_linear_coefficient_joint_rank": 5,
+      "Casimir_functions": [
+        "c",
+        "b",
+        "a*(4*b + d*e*s) - b*d**2*s"
+      ],
+      "Casimir_exponent_direction": [
+        "6*s - 1",
+        "3 - 10*s",
+        "2*s - 1"
+      ],
+      "logarithmic_Casimir_one_form_verified": true,
+      "rational_center_uses_proof": {
+        "s_not_in_Q": "C",
+        "s_in_Q_nonzero": "C(primitive Laurent monomial)"
+      },
+      "torus_leaves_uses_proof": {
+        "s_not_in_Q": "all leaves Zariski dense",
+        "s_in_Q_nonzero": "all leaves isomorphic to Gm^4"
+      }
+    },
+    {
+      "curve": 2,
+      "component": "C15_2_0Sp",
+      "Euler_coordinates": [
+        [
+          19,
+          "s"
+        ],
+        [
+          29,
+          "-8"
+        ],
+        [
+          45,
+          "s"
+        ],
+        [
+          52,
+          "-2*s - 1"
+        ],
+        [
+          62,
+          "-s"
+        ],
+        [
+          77,
+          "2*s + 1"
+        ],
+        [
+          82,
+          "-1"
+        ],
+        [
+          93,
+          "3*s"
+        ],
+        [
+          95,
+          "4*s + 1"
+        ]
+      ],
+      "parameter_scope": "all complex s != 0",
+      "full_Euler_Jacobi_zero": true,
+      "torus_coordinates": [
+        "a",
+        "c",
+        "b*(-4*b + d*e*s) - c*d**2*s",
+        "d",
+        "-4*b + d*e*s"
+      ],
+      "rational_inverse": [
+        [
+          "a",
+          "y1"
+        ],
+        [
+          "b",
+          "(s*y2*y4**2 + y3)/y5"
+        ],
+        [
+          "c",
+          "y2"
+        ],
+        [
+          "d",
+          "y4"
+        ],
+        [
+          "e",
+          "(y5 + 4*(s*y2*y4**2 + y3)/y5)/(s*y4)"
+        ]
+      ],
+      "inverse_denominators": [
+        "1",
+        "y5",
+        "1",
+        "1",
+        "s*y4*y5"
+      ],
+      "all_logarithmic_brackets_verified": true,
+      "logarithmic_matrix": [
+        [
+          "0",
+          "8*s + 4",
+          "4",
+          "-4*s",
+          "2"
+        ],
+        [
+          "-8*s - 4",
+          "0",
+          "-16*s - 4",
+          "-8*s - 2",
+          "-8*s - 2"
+        ],
+        [
+          "-4",
+          "16*s + 4",
+          "0",
+          "-8*s - 2",
+          "0"
+        ],
+        [
+          "4*s",
+          "8*s + 2",
+          "8*s + 2",
+          "0",
+          "6*s + 1"
+        ],
+        [
+          "-2",
+          "8*s + 2",
+          "0",
+          "-6*s - 1",
+          "0"
+        ]
+      ],
+      "kernel_direction": [
+        "-4*s - 1",
+        "-1",
+        "2*s + 1",
+        "0",
+        "0"
+      ],
+      "four_by_four_Pfaffians": [
+        "-8*s*(4*s + 1)",
+        "-8*s",
+        "8*s*(2*s + 1)",
+        "0",
+        "0"
+      ],
+      "Pfaffian_gcd_monic": "s",
+      "constant_and_linear_coefficient_joint_rank": 5,
+      "Casimir_functions": [
+        "a",
+        "c",
+        "b*(-4*b + d*e*s) - c*d**2*s"
+      ],
+      "Casimir_exponent_direction": [
+        "-4*s - 1",
+        "-1",
+        "2*s + 1"
+      ],
+      "logarithmic_Casimir_one_form_verified": true,
+      "rational_center_uses_proof": {
+        "s_not_in_Q": "C",
+        "s_in_Q_nonzero": "C(primitive Laurent monomial)"
+      },
+      "torus_leaves_uses_proof": {
+        "s_not_in_Q": "all leaves Zariski dense",
+        "s_in_Q_nonzero": "all leaves isomorphic to Gm^4"
+      }
+    }
+  ],
+  "common_parameter_zero": {
+    "Euler_coordinates": [
+      [
+        29,
+        "-8"
+      ],
+      [
+        52,
+        "-1"
+      ],
+      [
+        77,
+        "1"
+      ],
+      [
+        82,
+        "-1"
+      ],
+      [
+        95,
+        "1"
+      ]
+    ],
+    "Casimir": "a*c/b**2",
+    "rational_inverse_c": "b**2*h/a",
+    "relative_symplectic_determinant": "1024*a**2*b**4",
+    "full_rational_center_uses_proof": "C(a*c/b^2)",
+    "dense_leaf_open_uses_proof": "Gm^2 x A2",
+    "rational_Darboux_pair": [
+      "d",
+      "-e/(16*b)"
+    ]
+  },
+  "all_three_curves_have_generic_Poisson_rank_four_for_every_parameter": true,
+  "nonzero_parameters_have_no_rational_pair_with_bracket_one_uses_reference": "Goodearl-Launois (2011), Proposition 5.2(a), Corollary 5.3",
+  "second_component_generic_H_quotient": {
+    "coordinate": "s**2/(2*s + 1)**2",
+    "integrability_locus_in_finite_quotient_uses_proof": "squares of rational numbers",
+    "interpretation_scope": "displayed family and the generic quotient; no boundary exhaustion"
+  },
+  "general_projective_boundary_leaves_not_classified": true,
+  "full_component_exhaustiveness_not_asserted": true
+}

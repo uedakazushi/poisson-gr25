@@ -1,0 +1,196 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.31
+\section{Sp型二トーラス二成分の全有理中心と算術的な葉}
+\label{sec:fivefold-sp-geometry}
+
+定理\ref{thm:fivefold-zero-two-global}の二成分
+$C^{0,\mathrm{Sp}}_{15,1},C^{0,\mathrm{Sp}}_{15,2}$ について、
+表示直線の全パラメータで有理Poisson中心を決める。
+実直線 $R_0,R_1$ の $H$ 飽和は第一成分に稠密であり、
+$R_2$ の飽和は第二成分に稠密である。
+本節では標準チャートの座標 $(a,b,c,d,e)$ と区別するため、
+これらの直線のパラメータを $s$ と書く。
+
+\subsection{全非零パラメータのトーラス開集合}
+
+$s\ne0$ に対して
+\[
+\begin{gathered}
+ D_-=sde-4b,\qquad D_+=sde+4b,\\
+ K_0=cD_--bse^2,\qquad
+ K_1=aD_+-bsd^2,\qquad
+ K_2=bD_--csd^2
+\end{gathered}
+\]
+とおく。
+
+\begin{theorem}\label{thm:fivefold-sp-logarithmic}
+全ての $s\in\C^\times$ について、$R_j(s)$ は次の五座標で
+log-canonicalな稠密開集合 $U_{j,s}\simeq\mathbb G_m^5$ を持つ。
+\[
+\begin{array}{c|c|c}
+ j&(y_1,y_2,y_3,y_4,y_5)&(v_{j,1},v_{j,2},v_{j,3})\\\hline
+ 0&(a,b,K_0,e,D_-)&(-2s-1,\ 3-2s,\ 2s-1)\\
+ 1&(c,b,K_1,d,D_+)&(6s-1,\ 3-10s,\ 2s-1)\\
+ 2&(a,c,K_2,d,D_-)&(-4s-1,\ -1,\ 2s+1)
+\end{array}
+\]
+すなわち $U_{j,s}$ は表示した五座標が全て非零となる標準チャート内の開集合であり、
+$\{y_i,y_k\}=B_{ik}^{(j)}(s)y_i y_k$ の係数は次の表で与えられる。
+\[
+\begin{array}{c|rrr}
+ (i,k)&j=0&j=1&j=2\\\hline
+ (1,2)&2-4s&4s-2&8s+4\\
+ (1,3)&6-4s&20s-6&4\\
+ (1,4)&2&8s-2&-4s\\
+ (1,5)&2-4s&4s-2&2\\
+ (2,3)&4s+2&12s-2&-16s-4\\
+ (2,4)&2s+1&6s-1&-8s-2\\
+ (2,5)&0&0&-8s-2\\
+ (3,4)&2s+1&6s-1&-8s-2\\
+ (3,5)&-4s-2&2-12s&0\\
+ (4,5)&-6s-1&1-10s&6s+1
+\end{array}
+\]
+この反対称行列の階数は全 $s\ne0$ で四、核は
+$v_j(s)=(v_{j,1},v_{j,2},v_{j,3},0,0)$ で生成される。
+\end{theorem}
+
+\begin{proof}
+全Euler表示の $R_j(s)$ に対してJacobi恒等式を確認した上で、
+表示した多項式座標のJacobianをPoisson行列の左右から掛けると表の括弧を得る。
+各逆変換は以下の通りである。
+$j=0$ では $a,b,e$ をそのまま残して
+\[
+ d=\frac{D_-+4b}{se},\qquad c=\frac{K_0+bse^2}{D_-}.
+\]
+$j=1$ では $c,b,d$ を残して
+\[
+ e=\frac{D_+-4b}{sd},\qquad a=\frac{K_1+bsd^2}{D_+}.
+\]
+$j=2$ では $a,c,d$ を残して
+\[
+ b=\frac{K_2+csd^2}{D_-},\qquad e=\frac{D_-+4b}{sd}.
+\]
+いずれも任意の五つの非零 $y_i$ に対して正則で、双方向の代入が恒等写像になる。
+従って実際のトーラス開集合を与える。
+
+符号付き四次Pfaffianの五つ組は、それぞれ
+\[
+ 8s\,v_0(s),\qquad -8s\,v_1(s),\qquad 8s\,v_2(s)
+\]
+である。
+各 $v_j(s)$ は全パラメータで非零なので、$s\ne0$ では階数が四となり、
+表示した核を得る。括弧、逆変換、Pfaffianは全て $\Q(s)$ 上の厳密な恒等式であり、
+逆変換のパラメータ分母は $s$ だけである。
+\end{proof}
+
+\subsection{全有理中心と稠密開集合を通る葉}
+
+\begin{theorem}\label{thm:fivefold-sp-arithmetic-leaves}
+各 $j=0,1,2$ に対し、$R_j(s)$ は全ての $s\in\C$ で一般Poisson階数四を持ち、
+全有理中心と葉は次のようになる。
+\begin{enumerate}
+\item $s\notin\Q$ では全有理中心は $\C$ である。
+$U_{j,s}$ を通る全ての葉は $Y_5$ にZariski稠密である。
+\item $s\in\Q^\times$ では、定理\ref{thm:fivefold-sp-logarithmic}の
+$v_j(s)$ に比例する原始整数ベクトルを $m=(m_1,m_2,m_3,0,0)$ とおき、
+\[
+ h_{j,s}=y_1^{m_1}y_2^{m_2}y_3^{m_3}
+\]
+とすれば、全有理中心は $\C(h_{j,s})$ である。
+$U_{j,s}$ 内の各葉は $h_{j,s}:U_{j,s}\to\mathbb G_m$ の一ファイバーに一致し、
+$\mathbb G_m^4$ と同型である。
+それらを含む大域葉のZariski閉包は有理四次元多様体となる。
+\item 三直線の共通点
+\[
+ R_*(0)=R_0(0)=R_1(0)=R_2(0)
+       =-8E_{29}-E_{52}+E_{77}-E_{82}+E_{95}
+\]
+では全有理中心は $\C(h_0)$、$h_0=ac/b^2$ である。
+標準チャートの $ab\ne0$ 上の各 $h_0$ ファイバーは一枚の葉であり、
+$\mathbb G_m^2\times\A^2$ と同型である。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+$B^{(j)}(s)=B_{j,0}+sB_{j,1}$ と書く。
+$B_{j,0}$ と $B_{j,1}$ を縦に並べた $10\times5$ 行列の階数は各 $j$ で五である。
+従って $s\notin\Q$ のとき $B^{(j)}(s)m=0$ を満たす整数ベクトル $m$ は零だけである。
+実際、各行が有理数と $s$ の有理数倍の和であるため、二つの係数行列がともに $m$ を消す。
+補題\ref{lem:fivefold-log-center-lattice}を適用すれば第一の主張を得る。
+
+$s\in\Q^\times$ では、階数四と核の表示により整数核は $\Z m$ である。
+同補題から全中心は $\C(y^m)$ となる。
+$m$ が原始的なので $y^m$ の核は連結四トーラスであり、
+そのLie代数は $\operatorname{im}B^{(j)}(s)$ に等しい。
+従って各ファイバーは一枚の葉であり、その稠密開集合が四トーラスなので閉包は有理的である。
+この議論は全ての非零有理パラメータに適用され、核の一部の係数が零になる値も含む。
+非整数指数の式を有理関数とは扱わず、上の $h_{j,s}$ は必ず原始整数指数で定める。
+
+$s=0$ では全Euler表示から直接 $h_0$ がCasimirであることが分かり、
+$c=h_0b^2/a$ により
+\[
+ \C(Y_5)=\C(h_0)(a,b,d,e)
+\]
+となる。
+残る四変数のPoisson行列の行列式は $1024a^2b^4$ である。
+よって中心は正確に $\C(h_0)$ であり、
+$ab\ne0$ の各ファイバーは連結かつ全点で非退化な
+$\mathbb G_m^2\times\A^2$ の一枚の葉となる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-sp-very-general}
+二成分 $C^{0,\mathrm{Sp}}_{15,1},C^{0,\mathrm{Sp}}_{15,2}$ のそれぞれで、
+very generalなPoisson構造は全有理中心が $\C$ で、一般葉が $Y_5$ にZariski稠密である。
+一方、非定数有理Casimirと有理な一般葉閉包を持つ構造も各成分にZariski稠密である。
+従って中心が $\C$ となる性質は、各成分の非空Zariski開の全点では成立しない。
+\end{corollary}
+\begin{proof}
+二成分はそれぞれ $H\times\A^1$ から $R_0,R_2$ によって優勢に表示される。
+固定パラメータの構造は $T_{\mathrm{Sp}}$ で固定されるので、各 $H$ 軌道の次元は
+十四以下であり、十五次元の全成分より小さい。
+優勢写像の像に含まれる非空開を取り、その補集合と
+有理パラメータの $H$ 軌道閉包の可算和を除けば第一の主張が従う。
+$\Q^\times$ の直線内での稠密性から第二の主張を得る。
+\end{proof}
+
+第二成分の一般 $H$ 商の座標
+\[
+ q=u^2,\qquad u=\frac{s}{2s+1}
+\]
+を用いると、この算術性は次のようにも書ける。
+表示族上で $q$ が有限であるとき、非定数有理Casimirが存在する条件は
+\[
+ q\in\{r^2:r\in\Q\}
+\]
+である。
+実際、$u^2$ が有理数の平方であることと $u\in\Q$ は同値で、
+$s=u/(1-2u)$ を用いれば $s\in\Q$ と同値になる。
+$q=\infty$ に対応する表示点 $s=-1/2$ も定理の有理パラメータの場合に含まれる。
+これは表示族と一般商についての記述であり、表示族外の特殊軌道の尽性を追加するものではない。
+
+\begin{corollary}\label{cor:fivefold-sp-no-darboux}
+全ての $j=0,1,2$ と $s\ne0$ について、$R_j(s)$ の関数体に
+$\{f,g\}=1$ を満たす有理関数対は存在しない。
+共通点 $s=0$ では
+\[
+ \left\{d,-\frac{e}{16b}\right\}=1
+\]
+である。
+従って非零パラメータのPoisson関数体は、この共通点や
+定理\ref{thm:fivefold-rho-leaves}の定数symplectic因子を持つ積型関数体とは同型でない。
+\end{corollary}
+\begin{proof}
+非零パラメータではlog-canonical関数体についての
+\cite[Proposition 5.2(a), Corollary 5.3]{GoodearlLaunois2011}を適用する。
+$s=0$ の式は
+$\{d,e\}=-16b+de$、$\{d,b\}=bd$ から直接従う。
+\end{proof}
+
+\noindent
+本節で決めたのは、表示三直線の全有理中心と、指定した稠密開集合を通る全ての葉である。
+開集合の補集合、射影境界に含まれる葉、成分の表示族外の特殊構造の全分類は残る。
+全Euler係数からの再現と恒等式の証明書は
+\path{scripts/verify_fivefold_sp_geometry.py}、
+\path{certificates/fivefold_sp_geometry.json} に置く。

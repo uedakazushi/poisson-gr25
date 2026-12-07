@@ -1,0 +1,210 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.31
+\section{零共鳴の閉部分 \texorpdfstring{$d=b=0$}{d=b=0} の三枝}
+\label{sec:fivefold-zero-residual}
+
+定理\ref{thm:fivefold-rho-zero-finite}の全有限模型を用い、
+七法変数と全障害イデアルを
+\[
+ (a,b,c,d,e,f,g)=(x_0,\ldots,x_6),\qquad
+ K\subset R=\mathbb C[[a,b,c,d,e,f,g]]
+\]
+と書く。本節は全模型の閉部分 $d=b=0$ の被約化を決定する。
+像変数を零にした閉制限や、有限次数の初期式による代用は行わない。
+
+\begin{theorem}\label{thm:fivefold-zero-b-closed}
+全形式障害イデアルに対して
+\begin{equation}\label{eq:fivefold-zero-b-closed-primes}
+ \sqrt{K+(b,d)}=J_A\cap J_B\cap J_C,
+\end{equation}
+ただし
+\[
+\begin{aligned}
+ J_A&=(b,d,e,f+ag,c^2-2a^2g),\\
+ J_B&=(b,d,c-2ae,g-2e^2,f+e/2+2ae^2),\\
+ J_C&=(b,d,c+4a(e+f),g-8(e+f)^2,e+2f+16a(e+f)^2).
+\end{aligned}
+\]
+三者は相異なる二次元素イデアルであり、$K$ 自体の最小素でもある。
+$R/J_A$ は pinch point 型の整域、$R/J_B,R/J_C$ は正則環である。
+十三軌道因子を戻した三つの十五次元形式成分は、
+それぞれ全Poissonスキームの一般重複度一を持つ。
+\end{theorem}
+
+\begin{proof}
+二十三変数全有限模型の七十二生成元を $F_0,\ldots,F_{71}$ とする。
+以下では各代入を全七十二式に施し、式の番号を保持する。
+まず $d=0$ での全多項式恒等式は順に
+\[
+ y_{15}=y_{14}=y_{12}=0,\qquad y_5=-y_2,\qquad
+ y_{11}=y_{13}=0,\qquad y_4=-y_8
+\]
+を与える。前六つの証人は順に
+\[
+ \frac{F_{64}}{16},\quad
+ \frac{F_{67}-F_{53}-F_{71}}{32},\quad
+ \frac{F_{67}}{32},\quad
+ \frac{F_{70}}{32},\quad
+ \frac{F_{68}}{32},\quad
+ \frac{F_{13}-F_{61}+F_{65}}{64}.
+\]
+最後は
+\[
+ -\frac12F_{13}+\frac14F_{24}+\frac14F_{37}-\frac14F_{45}
+       =\left(c-\frac12\right)(y_4+y_8)
+\]
+による。ここで除く非定数因子は原点単元 $c-1/2$ だけである。
+さらに $b=0$ とすると
+\[
+\begin{aligned}
+ (2c-1)y_9
+   &=\frac32F_{13}-\frac12F_{24}-\frac14F_{37}+\frac12F_{50},\\
+ (4c-1)y_3
+   &=-\frac32F_{16}-\frac12F_{19}+F_{25}+\frac12F_{29}
+     +\frac12F_{38}+\frac14F_{42}-\frac12F_{51}-\frac12F_{54}.
+\end{aligned}
+\]
+第二式は第一式による $y_9=0$ の代入後の恒等式である。
+従って $y_9=y_3=0$。この段階で
+\begin{equation}\label{eq:fivefold-zero-b-closed-square}
+ a y_0-(e+2f)^2=\frac12(F_{19}+F_{25}+F_{29})
+\end{equation}
+も成立する。
+
+\paragraph{$a\ne0$ の部分.}
+$h=y_{10}$、$E=e+2f$ とおく。
+$F_{34},F_{23},F_{24},F_{13}+F_{50}$、
+式\eqref{eq:fivefold-zero-b-closed-square}、$F_{13}$ を順に用いると
+\begin{equation}\label{eq:fivefold-zero-b-closed-open}
+\begin{gathered}
+ E=-\frac{c^2+(1-2c)h}{a},\qquad
+ y_8=\frac{h-c^2}{2a},\qquad
+ y_1=\frac{Eh}{a},\qquad y_2=-\frac{cE}{a},\qquad
+ y_0=\frac{E^2}{a},\\
+ g=\frac{c^2-(1-2c)h(1-2h)}{2a^2}.
+\end{gathered}
+\end{equation}
+この消去は $a$ と原点単元だけを可逆にして行った全イデアルの操作である。
+全剰余式のうち
+\[
+ F_{41}=\frac{4h^2(h-1)(2c-1)}{a^2},\qquad
+ F_{47}=\frac{8ch(h-1)(2c-1)}{a^2}
+\]
+を得る。従って $h^2,ch$ が全イデアルに属し、被約化では $h=0$。
+
+この代入後、残る像変数 $y_6,y_7$ に関する $F_{53},F_{56}$ の係数行列は
+\[
+ \det=16D,\qquad D=4af+2c^2+2c-1
+\]
+を持つ。$D$ は原点で $-1$ なので可逆であり、解は
+\[
+ y_6=\frac{32(2af+c^2)(4af+3c^2)}{a^2D},\qquad
+ y_7=\frac{16(2af+c^2)(4af+2c^2+c)}{aD}.
+\]
+これを\emph{全七十二式}へ戻すと、非零の剰余は $F_{57},F_{59}$ だけであり、
+\begin{equation}\label{eq:fivefold-zero-b-closed-cubic}
+ F_{57}=-F_{59}
+ =-\frac{128}{a^3D}
+       (2af+c^2)(4af+2c^2+c)(4af+4c^2-c).
+\end{equation}
+三因子は $f$ に関する相異なる一次式である。
+したがって $a\ne0$ 部分の被約台は正確に三つの既約面へ分かれる。
+
+\paragraph{三閉包の正則な表示.}
+$t=c/a$ とすると、三族は共通して $b=d=0,c=at,g=t^2/2$ を持ち、
+残る法係数は次の表で与えられる。
+\begin{center}
+\begin{tabular}{c|c|c|c}
+ 枝 & $e$ & $f$ & 追加の像係数\\\hline
+ $A$ & $0$ & $-at^2/2$ & $y_6=y_7=0$\\
+ $B$ & $t/2$ & $-t/4-at^2/2$ & $y_6=-16t^2,\ y_7=0$\\
+ $C$ & $at^2-t/2$ & $t/4-at^2$ & $y_6=-16t^2,\ y_7=-16at^2$
+\end{tabular}
+\end{center}
+三族に共通する像補正は
+\[
+ y_0=at^4,\quad y_2=at^3,\quad y_4=at^2/2,
+ \quad y_5=-at^3,\quad y_8=-at^2/2,
+\]
+表示しない像係数は零である。これは全て多項式であり、
+全七十二Jacobi式を恒等的に満たす。
+
+$A$ の像は $J_A$ の曲面と一致する。
+実際、その像係数は
+\[
+ y_0=4ag^2,\quad y_2=2cg,\quad y_4=ag,
+ \quad y_5=-2cg,\quad y_8=-ag
+\]
+と $a,c,g$ の多項式で書ける。
+従って像は $c^2=2a^2g$ の閉埋込みであり、その完成も整域である。
+$B$ では $t=2e$、$C$ では $t=-4(e+f)$ を回収できるため、
+いずれの像も $(a,t)$ を座標とする正則閉曲面である。
+その消去イデアルがそれぞれ $J_B,J_C$ であることは直接代入で確認できる。
+
+\paragraph{除外した $a=0$ の部分.}
+$a=0$ では $F_{34}$ から
+\[
+ h=-\frac{c^2}{1-2c},\qquad
+ F_{23}=\frac{2c^2(c-1)}{2c-1}
+\]
+となる。係数は原点単元なので、被約化では $c=h=0$。
+続いて $F_{13},F_{41},F_{16}$ から $y_8=y_1=y_2=0$、
+式\eqref{eq:fivefold-zero-b-closed-square}から $(e+2f)^2=0$ を得る。
+被約化で $e=-2f$ とし、$F_{17},F_{53},F_{56}$ により
+\[
+ y_0=y_7=0,\qquad y_6=-256f^2
+\]
+を消去すると、全剰余の非零式は
+\[
+ F_{57}=-F_{59}=512f(8f^2-g)
+\]
+だけとなる。従ってこの閉部分の被約台は
+\[
+ a=b=c=d=e=f=0
+ \quad\text{と}\quad
+ a=b=c=d=0,\ e=-2f,\ g=8f^2
+\]
+の二曲線で尽くされる。前者は族 $A$ の $a=0$ 像、
+後者は族 $B,C$ の $a=0$ 像である。
+よって $a=0$ のみに支持された追加の被約最小素はなく、
+式\eqref{eq:fivefold-zero-b-closed-primes}が従う。
+
+各閉曲面は二次元であり、定理\ref{thm:fivefold-rho-zero-dimension}による
+全法模型の次元も二なので、三素は $K$ 自体の最小素となる。
+最後に三族の一般点では $a,c\ne0$ であるから、$ch=0$ は $h=0$ を
+被約化せずに強制する。式\eqref{eq:fivefold-zero-b-closed-cubic}の三因子も
+その開部分では互いに離れる。
+一般点では $a$ が可逆なので、元の全式の関係 $ad=0$ が $d=0$ を強制する。
+この特殊化の全イデアルに属する関係
+\[
+ b\bigl(b+2c-2c^2+2a(e+2f)\bigr)=0
+\]
+における第二因子は三族上で $2at(1-2at)$ であり、一般点では非零である。
+従って $b=0$ も元の全スキームで強制され、各一般点の全環が正則となる。
+これが三成分の全一般重複度一を証明する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-zero-b-closed-pinch}
+$J_A$ に対応する被約形式成分の法環の正規化は
+\[
+ \mathbb C[[a,t]],\qquad c=at,\quad g=t^2/2.
+\]
+conductor は元の環で $(a,c)$、正規化側で $(a)$ である。
+これは当該被約成分自身の正規化とconductorであり、
+全Poisson完成環の冪零構造を記述するものではない。
+\end{corollary}
+\begin{proof}
+$G=2g$ と置けば環は
+$\mathbb C[[a,c,G]]/(c^2-a^2G)=\mathbb C[[a,at,t^2]]$ となる。
+$t=c/a$ は分数体に属し、$t^2=G$ により整である。
+正則環 $\mathbb C[[a,t]]$ への有限双有理包含が正規化を与える。
+$a\mathbb C[[a,t]]$ は元の環に含まれ、$a=0$ 上の非零な
+$t^2$ の級数に $t$ を掛けたものは含まれないので、conductor は $(a,at)$ となる。
+\end{proof}
+
+\paragraph{検証資産と範囲.}
+\texttt{scripts/verify\_fivefold\_zero\_residual.py} は元の全Euler模型を再構成し、
+全消去恒等式、明示的平方の所属、開側・閉側の全残余式、
+三つの多項式族と境界包含を検証する。
+本節は $K+(b,d)$ の被約分解であり、全原点環のprimary分解は主張しない。
+三形式成分の大域帰属と、他の開部分を合わせた全通過成分の尽性は別に扱う。

@@ -1,0 +1,308 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.31
+\section{零共鳴点の全十形式枝と正確六通過成分}
+\label{sec:fivefold-zero-exhaustion}
+
+$q_0=q_{-1/2}$ の全有限模型について、
+定理\ref{thm:fivefold-zero-open-three}の $d\ne0$ と
+定理\ref{thm:fivefold-zero-b-closed}の $d=b=0$ の間に残る部分を決定する。
+七法座標と全障害イデアルを引き続き
+\[
+ R=\C[[a,b,c,d,e,f,g]],\qquad K\subset R
+\]
+とする。
+最終結果は $K$ の被約化の完全な分解であり、
+全Poissonスキームの原点におけるprimary分解は別の問題として残る。
+
+\subsection{\texorpdfstring{$d=0,b\ne0$}{d=0,b nonzero} の全イデアル}
+
+\begin{proposition}\label{prop:fivefold-zero-b-open}
+$u=4c-1$ とおき、
+\[
+\begin{aligned}
+ Q={}&2a^2g+c^2u,\\
+ H_0={}&4a^2e^2g-4aceg+8c^3e^2-3c^3g\\
+       &-10c^2e^2+4c^2g+2ce^2-cg
+\end{aligned}
+\]
+とする。
+全二十三変数有限型局所模型の $d=0,b\ne0$ 部分で、全像変数と $b,f$ を消去すると、
+残る全イデアルは
+\begin{equation}\label{eq:fivefold-zero-b-open-ideal}
+                (gQ,eH_0),\qquad
+ b=\frac{2Q}{u}-2c,\qquad f=-\frac{ag}{u}-\frac e2
+\end{equation}
+となる。ここでは $b$ と原点単元だけを可逆にしている。
+この部分は四つの部分の非交和に分かれ、一つは横断方程式 $e^3=0$ を持ち、
+残る三つは被約である。
+
+全形式法環へ戻した被約閉包は
+\begin{equation}\label{eq:fivefold-zero-b-open-saturation}
+ \sqrt{(K+(d)):b^\infty}=J_\rho\cap J_D\cap J_E\cap J_F,
+\end{equation}
+ただし
+\[
+\begin{aligned}
+ J_\rho&=(d,e,f,g,b-2c^2+2c),\\
+ J_D&=(d,e,b+2c,c^2-2af,(1-4c)f-ag),\\
+ J_E&=(d,b+2c,c-aT_E,e+2f-aT_E^2,
+                2g-(1-4c)T_E^2),\quad T_E=e+6f,\\
+ J_F&=(d,b+2c,c-aT_F,e+2f-aT_F^2,
+                2g-(1-4c)T_F^2),\quad T_F=3e+2f.
+\end{aligned}
+\]
+四者は相異なる二次元素イデアルである。
+$R/J_\rho,R/J_E,R/J_F$ は正則、$R/J_D$ はpinch point型である。
+\end{proposition}
+
+\begin{proof}
+定理\ref{thm:fivefold-zero-b-closed}の冒頭と同じ七つの像変数を消去する。
+その後、全七十二式を保持した定数行操作と、可逆係数の一次式による消去を
+\[
+ y_9,y_8,y_{10},y_0,y_7,y_1,y_2,y_3,y_6,b,f
+\]
+の順に行う。
+非定数の除数は $b$ の冪、$2c-1$、$4c-1$、および
+\[
+        2ae-4af-2bc+b+4c^2-6c+2
+\]
+の積だけであり、$b$ 以外は全て原点単元である。
+残余は五式となり、そのうち四式は $gQ$ の倍で、$gQ$ 自身も含まれる。
+残る式を $P$ とすると
+\[
+             P-16e(4c-1)^4H_0\in(gQ)
+\]
+が多項式恒等式である。従って、原点単元を除いて
+式\eqref{eq:fivefold-zero-b-open-ideal}を得る。
+この操作は全イデアルの等式であり、根基や有限次数の切断だけの計算ではない。
+
+$b=2Q/u-2c$ が可逆である環で、$g,Q$ は互いに素である。
+実際、$g=Q=0$ の商では $c^2=0$、$b=-2c$ なので $b^2=0$ となり、
+$b$ の可逆性に矛盾する。
+中国剰余定理により $g=0$ 側と $Q=0$ 側へ分かれる。
+$g=0$ では
+\[
+ b=2c(c-1),\qquad eH_0=2c(c-1)(4c-1)e^3.
+\]
+$c$ も可逆なので、この側の全横断イデアルは $(e^3)$ となる。
+被約閉包は $J_\rho$ である。
+
+$Q=0$ 側では $b=-2c$ から $c$ が可逆であり、
+$2a^2g=-c^2u$ から $a,g$ も可逆となる。
+この商で
+\[
+ H_0=-\frac{cu}{2a^2}
+             (2ae-3c^2+c)(2ae+c^2-c).
+\]
+三因子 $e,2ae-3c^2+c,2ae+c^2-c$ は互いに素である。
+最初の因子と残る因子との差は、それぞれ可逆な $c(1-3c)$、$c(c-1)$ を与え、
+最後の二因子の差は $2c(1-2c)$ で可逆である。
+再び中国剰余定理により、全イデアルが三つの被約因子へ分かれる。
+
+$t=c/a$ を使うと、この三つは共通して
+\[
+ b=-2at,\quad c=at,\quad d=0,\qquad
+ g=\frac{1-4at}{2}t^2
+\]
+を持ち、残る法係数は次の通りである。
+\[
+\begin{array}{c|cc}
+ &e&f\\\hline
+ D&0&at^2/2\\
+ E&(3at^2-t)/2&(t-at^2)/4\\
+ F&(t-at^2)/2&(3at^2-t)/4
+\end{array}
+\]
+全像係数へ逆代入すると、全Euler表示は $a,t$ の多項式となり、
+全Jacobi恒等式を満たす。
+$D$ では $G=2g/(1-4c)$ とおくと
+\[
+ R/J_D\simeq\C[[a,c,G]]/(c^2-a^2G),\qquad
+ c=at,\quad G=t^2,\quad f=at^2/2.
+\]
+全Euler係数は $a,c,G$ の多項式として降りるので、この曲面の閉埋込みを与える。
+従ってその完成も整域である。
+$E,F$ では、それぞれ $t=T_E,T_F$ を法係数から回収でき、
+像は $(a,t)$ を座標とする正則な閉曲面となる。
+$J_\rho$ の全グラフは定理\ref{thm:fivefold-rho-zero-dimension}の
+実族 $P(1/2-c,a)$ で与えられる。
+
+形式完成へ移す際には、逆元 $b^{-1}$ を含む式への無限級数の代入を必要としない。
+まず上の有限型局所模型でのイデアル等式を用いる。
+$K+(d)$ を含み $b$ を含まない任意の形式素イデアルの剰余体で同じ恒等式を読むと、
+その素は上記四つの $J$ のいずれかを含む。
+逆に全Eulerグラフと形式陰関数定理の一意性から、各 $J$ は $K+(d)$ を含む。
+各 $J$ は素で $b$ を含まないので、局所化と縮約により
+式\eqref{eq:fivefold-zero-b-open-saturation}が従う。
+\end{proof}
+
+\subsection{全被約形式枝の尽性}
+
+\begin{theorem}\label{thm:fivefold-zero-ten-branches}
+$q_0$ の全形式法イデアルの根基は
+\begin{equation}\label{eq:fivefold-zero-ten-primes}
+ \sqrt K=
+ J_{--}\cap J_{-+}\cap J_{+-}
+ \cap J_\rho\cap J_A\cap J_B\cap J_C\cap J_D\cap J_E\cap J_F.
+\end{equation}
+$J_{--},J_{-+},J_{+-}$ は定理\ref{thm:fivefold-zero-open-three}、
+$J_A,J_B,J_C$ は定理\ref{thm:fivefold-zero-b-closed}、
+残る四素は命題\ref{prop:fivefold-zero-b-open}のものである。
+これらが全最小素であり、全て二次元である。
+七つの被約法枝は正則、$J_{+-},J_A,J_D$ の三つはpinch point型である。
+従って全Poissonスキームの $q_0$ における被約完成環には、
+正確に十個の十五次元形式既約成分がある。
+\end{theorem}
+
+\begin{proof}
+三つの開閉部分
+\[
+       d\ne0,\qquad d=0, b\ne0,\qquad d=b=0
+\]
+は全素点を尽くす。
+最初の部分では定理\ref{thm:fivefold-zero-open-three}が三つの最小素を与える。
+第二の部分では命題\ref{prop:fivefold-zero-b-open}の四素を得る。
+第三の部分は定理\ref{thm:fivefold-zero-b-closed}の三素で尽くされる。
+
+最後の定理で除いた $a=0$ 部分も、全残余式から
+\[
+ a=b=c=d=e=f=0,\qquad
+ a=b=c=d=0, e=-2f, g=8f^2
+\]
+の二曲線で尽くされる。
+それぞれ $J_A$、$J_B,J_C$ の閉曲面に含まれるので、
+この閉集合のみに支持された低次元の最小素も追加されない。
+したがって、ここで次元二だけを根拠に低次元成分を除外してはいない。
+
+表示した十の素はいずれも全Eulerグラフを持つ二次元の閉曲面であり、
+$K$ を含む。
+定理\ref{thm:fivefold-rho-zero-dimension}の全法次元二から、それぞれが $K$ の最小素である。
+三つの部分の間では $d,b$ の一般値が異なるため相異なり、
+各部分の内部でも既述の分解によって相異なる。
+以上で式\eqref{eq:fivefold-zero-ten-primes}と十枝の尽性を得る。
+十三次元の正則軌道因子を戻すと、全て十五次元となる。
+\end{proof}
+
+三つのpinch枝の正規化とconductorは、十三正則因子を除けば次の表になる。
+\[
+\begin{array}{c|c|c|c}
+ \text{枝}&\text{正規化の座標}&\text{元の環での表示}&\text{conductor}\\\hline
+ J_{+-}&(d,t)&f=dt, g=(1+4d)t^2/8&(d,f)\\
+ J_A&(a,t)&c=at, g=t^2/2&(a,c)\\
+ J_D&(a,t)&c=at, f=at^2/2, g=(1-4at)t^2/2&(a,c)
+\end{array}
+\]
+いずれも当該被約形式成分の正規化を記述している。
+
+\subsection{十形式枝の六大域成分への対応}
+
+\begin{theorem}\label{thm:fivefold-zero-six-global}
+$q_0$ を通る全Poissonスキームの大域既約成分は、正確に次の六つである。
+その各成分の $q_0$ における全形式枝は表の通りである。
+\[
+\begin{array}{c|c|c}
+ \text{大域成分}&\text{形式枝}&\text{枝数}\\\hline
+ C^\rho_{15}&J_\rho&1\\
+ C^{0,T}_{15,1}&J_B&1\\
+ C^{0,T}_{15,2}&J_C&1\\
+ C^{0,T}_{15,\mathrm n}&J_E,J_F&2\\
+ C^{0,\mathrm{Sp}}_{15,1}&J_{--},J_{-+},J_A&3\\
+ C^{0,\mathrm{Sp}}_{15,2}&J_{+-},J_D&2
+\end{array}
+\]
+被約大域成分自身は、最初の三成分で $q_0$ において正則であり、
+最後の三成分で非正規である。
+\end{theorem}
+
+\begin{proof}
+$J_{--},J_{-+},J_{+-}$ の帰属は
+定理\ref{thm:fivefold-zero-two-global}で決定している。
+$J_\rho$ の実族 $P(1/2-c,a)$ は $a=0$ に既知の $\rho$ 族を含む。
+この曲線の一般点では唯一の通過成分が $C^\rho_{15}$ である。
+実族の像の閉包は既約なので、それを含む全成分も $C^\rho_{15}$ となる。
+
+残る六族 $A,B,C,D,E,F$ については、全Euler表示に
+$H$ の一変数部分群を作用させると
+\begin{equation}\label{eq:fivefold-zero-six-family-action}
+                   (a,t)\longmapsto(\lambda^{-2}a,\lambda^2t)
+\end{equation}
+となる。
+具体的には $\operatorname{diag}(\lambda,\lambda,1,\lambda^{-1},\lambda^{-1})$
+とPoissonスカラー $\lambda^2$ の組であり、全Euler係数でこの恒等式を確認する。
+従って各 $t\ne0$ 部分の $H$ 飽和を調べるには、$t$ を任意の一つの非零値へ固定すればよい。
+
+$A,D$ では $t=1$ とし、\S\ref{sec:fivefold-zero-global}のsymplectic行列を作用させ、
+それぞれ同節のWeyl代表 $w_2,w_3$ を続いて作用させる。
+$T_{\mathrm{Sp}}$ 固定空間の八つの零指標係数は、次のように厳密に一致する。
+\[
+\begin{array}{c|c|c|c}
+ \text{族}&\text{目標直線}&\text{直線パラメータ }s&\text{スカラー比 }r\\\hline
+ A&R_0(s)&a/(2(1-a))&a-1\\
+ D&R_2(s)&a/(2(1-3a))&1-3a
+\end{array}
+\]
+残る $E_{29}$ 係数は非零であり、補完トーラスの指標 $\rho^{-2}$ により
+$rR_j(s)$ の係数へ合わせられる。$E_{78}$ は零である。
+パラメータ変換は非定数なので、飽和閉包はそれぞれ
+$C^{0,\mathrm{Sp}}_{15,1},C^{0,\mathrm{Sp}}_{15,2}$ と一致する。
+
+$B,C,E,F$ には、既知の零共鳴の四軸を与えたsymplectic共役を用いる。
+次の表の $t$ に固定した族を共役し、$E_{19}$ の係数 $\alpha$ で割ると、
+$E_{103}$ 以外の全係数が表示した軸 $\ell_j(s)$ と一致する。
+$E_{103}$ の非零係数は補完トーラスで $8$ に戻せる。
+\[
+\begin{array}{c|r|c|c|c}
+ \text{族}&t&j&\alpha&s\\\hline
+ B&-4&0&1-8a&-64a/(1-8a)\\
+ C&4&2&1-16a&-32a/(1-16a)\\
+ E&4&1&1-4a&16a/(1-4a)\\
+ F&-4&3&1-20a&-16a/(1-20a)
+\end{array}
+\]
+これは法接方向だけの比較ではなく、全Euler係数の恒等式である。
+既知の四軸の大域同一性 $\{0\},\{2\},\{1,3\}$ と合わせると、
+表の帰属を得る。
+
+六つの大域成分は既に相異なることが証明されている。
+また、有限型複素スキームの局所環はexcellentであり、
+その完成の全形式枝は元の全通過成分を捕捉する。
+定理\ref{thm:fivefold-zero-ten-branches}が全十枝を尽くすので、
+この六成分以外に $q_0$ を通る大域成分はない。
+
+最初の三成分では完成後の唯一の被約枝が正則であるため、
+成分自身の局所環も正則である。
+最後の三成分では複数の形式枝があり、さらに二つのSp型成分はpinch枝を持つ。
+excellentな正規局所環の完成は正規局所整域となるので、
+これらの成分は $q_0$ で非正規である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-zero-hilbert-samuel-fifteen}
+全Poissonスキームの $q_0$ におけるHilbert--Samuel重複度は十五であり、
+その被約化の重複度は十三である。
+\end{corollary}
+\begin{proof}
+十の形式枝は全て同じ次元十五を持つ。
+$J_\rho$ に沿う全スキームの一般長さは三、他の九枝では一である。
+前者は命題\ref{prop:fivefold-zero-b-open}の $e^3$、後者は各開分解の被約性、
+および定理\ref{thm:fivefold-zero-b-closed}の全一般重複度一による。
+被約枝の重複度は、七正則枝で一、三pinch枝で二である。
+十三正則因子はこの重複度を変えない。
+重複度の結合公式\cite[Lemma 43.15.3]{Stacks0AZX}により
+\[
+                    e(\mathcal O_{\mathcal P_5,q_0})
+                    =3\cdot1+6\cdot1+3\cdot2=15
+\]
+を得る。被約化では全一般長さが一になるので、重複度は $7+3\cdot2=13$ である。
+低次元の埋込構造の有無をこの計算の仮定にはしていない。
+\end{proof}
+
+\paragraph{検証資産と残る問題.}
+$b\ne0$ の全有理消去と四閉包は
+\path{scripts/verify_fivefold_zero_b_open.py}、
+六族の全Euler共役、部分群の作用、一般全接空間は
+\path{scripts/verify_fivefold_zero_exhaustion.py} で再構成する。
+閉部分 $b=d=0$ は\S\ref{sec:fivefold-zero-residual}の検証器を用いる。
+形式閉包の素性、全最小素の尽性、大域帰属と重複度への移行は本文の証明を併用する。
+本節により $q_0$ の被約枝の尽性は閉じた。
+全原点環のprimary分解、成分間のscheme-theoreticな交叉の厚み、
+表示族外の全特殊軌道は残る。

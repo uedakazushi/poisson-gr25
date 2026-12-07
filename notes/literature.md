@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-07 / v0.29。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-08 / v0.31。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 局所重複度と対数正準Poisson体の入力
+
+2026-12-08に [Stacks Project, Lemma 43.15.3, Tag 0AZX](https://stacks.math.columbia.edu/tag/0AZX) を確認した。Noether局所環の有限加群に対するHilbert–Samuel重複度の結合公式を、零共鳴点の十最小素に適用する。七正則・三pinch枝、rho一般長さ3・他1から全重複度15、被約化13を得る。十最小素の尽性と各一般長さは本稿の結果であり、この既知公式の主張に含めない。
+
+[Goodearl–Launois刊行版](https://www.numdam.org/item/BSMF_2011__139_1_1_0.pdf) Proposition 5.2(a), Corollary 5.3（印刷頁32–34）も一次本文を再確認した。log-canonical有理Poisson体で二有理関数の括弧が非零定数にならないという既知結果を、Sp型全非零表示パラメータへ適用する。具体的な有理座標変換・算術的中心・葉の分類は本稿の構成である。
 
 ## 線形切断に関する一次資料
 
@@ -9,7 +15,7 @@
 四様体の全56方向のJacobi零点集合の被約台を正確33成分へ分解する結果の正本は `fourfold-full-classification.tex` である。DKM24のvector group compactificationと群作用、KuznetsovのHankel開軌道上の同変Poisson直線を既知の入力とし、全幾何点の被約成分分解を本研究の成果として区別する。2026-12-07に [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf) Theorem 1.1・Corollary 3.14、および [Kuznetsov arXiv:2611.07079v1](https://arxiv.org/html/2611.07079v1) §3・Lemma 3.3・Corollary 3.5を一次本文で確認した。後者はスカラー倍を除く同変Poisson構造の一意性であり、全56方向の成分分解ではない。一次資料を対象とする今回の検索ではY4全Poisson成分の競合する尽性定理を確認できなかったが、不存在や包括的な新規性を保証しない。五様体の全成分尽性も、これらの文献からは得られない。
 
 
-五様体の新しい17・16・16次元成分の正本は `fivefold-radical-direction.tex` と `fivefold-kernel-boundary.tex`。全126方向の接上界と実族・軌道の次元下界から認証し、既存トーラス固定二成分との分離には全点G軌道≤12、二つの新16成分の分離にはEuler外積縮約階数32/28を使う。指定交点の全完成環、crs≠0での全同型条件J/(J,c⁴)と有限群μ3/S3、三次切断Casimirによる全中心C(f)も本稿の具体的構成として扱う。さらに `fivefold-affine-nonintegrable.tex` と `fivefold-cubic-thickness.tex` で、全有理中心C・稠密葉を持つ別の17次元成分と、一般重複度3の15次元成分を構成した。非可積分17成分の全Artin横断環・重複度15、指定開での全同型と安定化群、rho族の全同型と全接層、二共鳴点と負共鳴三枝の全完成環、四つの追加15成分、稠密四軌道の全有限群、十五次元五成分の全中心・有理な一般葉の閉包を現行本文で証明した。さらに二トーラス型の三成分と非正規な節点自己交叉、k=0とk=1の全局所次元15/17を証明した。新三成分の全中心・葉は未決である。全成分の現在の認証済み下界は十五（21,17×2,16×4,15×8）であり、尽性や包括的新規性を主張しない。2026-12-07に次の一次資料の適用範囲を再確認した。
+五様体の新しい17・16・16次元成分の正本は `fivefold-radical-direction.tex` と `fivefold-kernel-boundary.tex`。全126方向の接上界と実族・軌道の次元下界から認証し、既存トーラス固定二成分との分離には全点G軌道≤12、二つの新16成分の分離にはEuler外積縮約階数32/28を使う。指定交点の全完成環、crs≠0での全同型条件J/(J,c⁴)と有限群μ3/S3、三次切断Casimirによる全中心C(f)も本稿の具体的構成として扱う。さらに `fivefold-affine-nonintegrable.tex` と `fivefold-cubic-thickness.tex` で、全有理中心C・稠密葉を持つ別の17次元成分と、一般重複度3の15次元成分を構成した。非可積分17成分の全Artin横断環・重複度15、指定開での全同型と安定化群、rho族の全同型と全接層、二共鳴点と負共鳴三枝の全完成環、四つの追加15成分、稠密四軌道の全有限群、十五次元五成分の全中心・有理な一般葉の閉包を現行本文で証明した。さらに二トーラス型の三成分と非正規な節点自己交叉、k=0とk=1の全局所次元15/17を証明した。既存T型三成分と追加Sp型二成分の全表示族の中心・葉を決定し、零共鳴点の全被約十枝と六大域通過成分の尽性も得た。全成分の現在の認証済み下界は十七（21,17×2,16×4,15×10）であり、全空間の尽性や包括的新規性を主張しない。2026-12-07に次の一次資料の適用範囲を再確認した。
 
 - [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf)、Corollary 3.10、p.603：五様体の全自己同型群を与える既知入力であり、Poisson成分分類ではない。
 - [Mayanskiy arXiv:1303.5916](https://arxiv.org/pdf/1303.5916)、Theorem 3、および [LPT著者本文](https://w3.impa.br/~jvp/fano.pdf)、Theorem 7.1・§9：対象はFano三様体。quintic del Pezzo threefold V5の分類をY5へ流用しない。
