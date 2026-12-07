@@ -1,12 +1,22 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-07 / v0.22。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-07 / v0.23。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 線形切断に関する一次資料
 
 [線形切断の文献比較](linear_section_literature.md) に、MayanskiyのV5分類・Gaussian同型・21/23次元、Loray–Pereira–TouzetのRat/Aff分類、Ito–Kanemitsu–Takamatsu–TanakaのnetとV5埋込み、Dubouloz–Kishimoto–Monteroの四・五様体のambient共役について、一次本文の定理・節・書誌を記す。V5の全幾何点延長・二次冪零元の正確7次元・長さ4交叉・同変section不存在は、既知分類と本稿の計算からの帰結であり先行性未確認。四・五様体の零fiberとCartan族等の全非零fiberの具体的分類も、本稿で得た結果として文献の主張と区別する。四・五様体の全Poisson分類はこれらの文献からは得られない。
 
 四様体の全56方向のJacobi零点集合の被約台を正確33成分へ分解する結果の正本は `fourfold-full-classification.tex` である。DKM24のvector group compactificationと群作用、KuznetsovのHankel開軌道上の同変Poisson直線を既知の入力とし、全幾何点の被約成分分解を本研究の成果として区別する。2026-12-07に [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf) Theorem 1.1・Corollary 3.14、および [Kuznetsov arXiv:2611.07079v1](https://arxiv.org/html/2611.07079v1) §3・Lemma 3.3・Corollary 3.5を一次本文で確認した。後者はスカラー倍を除く同変Poisson構造の一意性であり、全56方向の成分分解ではない。一次資料を対象とする今回の検索ではY4全Poisson成分の競合する尽性定理を確認できなかったが、不存在や包括的な新規性を保証しない。五様体の全成分尽性も、これらの文献からは得られない。
+
+## 全安定化群と障害模型に用いる一次資料
+
+次の入力は2026-12-07に一次本文を確認した。
+
+- Dubouloz–Kishimoto–Montero, *Del Pezzo quintics as equivariant compactifications of vector groups*, Algebraic Geometry **11** (2024), no. 4, 593–619, DOI: 10.14231/AG-2024-018。 [刊行版 Corollary 3.14、p.606](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf) は四様体の自己同型群について、核が Ga⁴⋊Gm、商が PGL₂ の完全列を与える。従って複素数体上で全自己同型群は連結・次元8である。本稿の `eq:fourfold-affine-faithful-Levi` では、具体的な作用から忠実Levi群を `(SL₂×Gm)/〈(−I,−1)〉` と確認する。有限安定化群はこの実作用から計算し、引用文献の分裂という表現だけから有限中心を処理しない。
+- [Stacks Project, Tag 00SB, Lemma 10.135.3](https://stacks.math.columbia.edu/tag/00SB)：体k上の有限型k代数が局所完全交叉ならCohen–Macaulayである。五様体の三二次障害模型では、まず本文の一様階数評価により三式が正則列になることを示し、この補題を適用する。
+- [Stacks Project, Tag 031S, Lemma 10.157.4](https://stacks.math.columbia.edu/tag/031S)：Noether環の正規性はSerreの条件 `(R₁)` と `(S₂)` に同値である。同じ障害模型について、完全交叉のCohen–Macaulay性から `(S₂)`、特異点集合の余次元評価から `(R₁)` を確認して適用する。具体的な模型の正規性をStacksの補題そのものの主張とは扱わない。
+
+全安定化群・一般スカラー同型の具体的証明は [fourfold_affine_stabilizers.md](fourfold_affine_stabilizers.md) と主原稿 `sec:fourfold-affine-stabilizers`、三障害模型の証明は [fivefold_first_obstructions.md](fivefold_first_obstructions.md) と対応本文に置く。四様体の全33成分分類に加え、これらの具体的な安定化群・同型条件・障害模型の幾何は本研究で証明した結果であるが、先行研究との網羅的比較による新規性の徹底確認は未完了である。引用した標準的な自己同型群の結果、完全交叉のCohen–Macaulay性、Serreの判定法自体について新規性を主張しない。
 
 ## 次数二還元と射影空間の葉層
 

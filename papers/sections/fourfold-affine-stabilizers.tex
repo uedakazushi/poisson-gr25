@@ -1,0 +1,261 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.23
+\section{新アフィン二成分の全安定化群と一般同型}
+\label{sec:fourfold-affine-stabilizers}
+
+定理\ref{thm:fourfold-affine-two-new-components}で得た
+$\mathcal A_{7,\mathrm{mod2}},\mathcal A_{7,\mathrm{vert}}$ について、
+本節では有限部分を含む全安定化群と一般スカラー同型を決定する。
+前節の記号を
+\[
+ q_m=\beta_m+C_m,\qquad q_v=\beta_v+C_v,
+ \quad C_m=4\Theta_{44}-8\Theta_{45}+\Theta_{55},\quad C_v=\Theta_{42}
+\]
+と分ける。ここで
+\begin{align*}
+ \beta_m={}&8\Theta_{17}+\Theta_{19}+2\Theta_{20}+4\Theta_{32}
+       +5\Theta_{34}-8\Theta_{35}+9\Theta_{43}
+       +2\Theta_{48}-2\Theta_{50}+5\Theta_{51},\\
+ \beta_v={}&-\tfrac2{15}\Theta_{19}-\tfrac8{15}\Theta_{35}
+                    +\tfrac13\Theta_{43}-\tfrac4{15}\Theta_{48}
+\end{align*}
+である。以下の群作用は双ベクトルの pullback で書き、
+$\lambda q\simeq_G\mu q$ は $g^*(\lambda q)=\mu q$ を満たす $g\in G$ の存在を表す。
+
+\subsection{忠実な Levi 群と modular ベクトル}
+
+全自己同型群の連結性と次元八は
+\cite[Corollary~3.14]{DKM24} による。
+有限部分を数えるため、本稿で実際に用いている chart 作用を明示する。
+平行移動群を $U=\mathbb G_a^4$、座標の homothety を $\delta\in\mathbb G_m$ とすると
+\begin{equation}\label{eq:fourfold-affine-faithful-Levi}
+ G=U\rtimes L,\qquad
+ L=\bigl(\SL_2\times\mathbb G_m\bigr)/\langle(-I,-1)\rangle,
+ \qquad (g,\delta)\longmapsto\delta\operatorname{Sym}^3(g).
+\end{equation}
+この商は $\operatorname{GL}_2$ と同型である。
+実際、$\SL_2$ の中心 $-I$ は chart で $-\operatorname{id}$ と作用するので、
+これを homothety $-1$ と同時に取ると初めて恒等写像になる。
+射影三次対称冪が忠実であることから、この二元以外の核はない。
+この八次元連結部分群は実際の大域自己同型で構成され、
+全群の連結性・次元と合わせて全 $G$ に一致する。
+
+ここで $\delta$ は座標の実際の倍率である。
+既存の $z=5\sum x_i\partial_{x_i}$ を指数化した中心パラメータとは
+$\delta=t^5$ の関係にあるが、この表示の五乗根を安定化群へ加算しない。
+例えば $\operatorname{diag}(\delta,\delta,\delta,1,1)$ は、
+Hankel chart 上で座標の $\delta$ 倍を与える大域自己同型である。
+
+対角元 $\operatorname{diag}(r,r^{-1})\in\SL_2$ と homothety の合成を
+\[
+ B_{\delta,r}(a,b,c,d)
+       =(\delta r^3a,\delta rb,\delta r^{-1}c,\delta r^{-3}d)
+\]
+と書く。多項式次数 $d_j$、$h$ 重み $w_j$ の Euler 元には
+\begin{equation}\label{eq:fourfold-affine-Levi-weight}
+                  B_{\delta,r}^*\Theta_j
+                       =\delta^{d_j-2}r^{w_j}\Theta_j
+\end{equation}
+と作用する。
+
+modular ベクトルは $Dq_m=27\partial_b$、$Dq_v=\partial_b$ である。
+定数 Jacobian を持つアフィン自己同型について $D$ は同変なので、
+$g^*q=kq$ ならば Levi 部分は $\C\partial_b$ を保つ。
+この二項三次形式の根は重複度二と一の異なる二点である。
+その射影安定化群は二点を各別に固定する対角群であり、
+根を交換する Weyl 元や他の非対角元は含まれない。
+従って全ての可能な群元について、Levi 部分は上の $B_{\delta,r}$ と書ける。
+さらに modular ベクトル自体の倍率から
+\begin{equation}\label{eq:fourfold-affine-modular-multiplier}
+                         \delta^{-1}r^{-1}=k
+\end{equation}
+が必要である。これは安定化 Lie 代数だけでなく全群を捕捉する条件である。
+
+\subsection{二つの全安定化群}
+
+\begin{theorem}\label{thm:fourfold-affine-full-stabilizers}
+非零 $\lambda,\mu\in\C$ に対し、次が成り立つ。
+\begin{enumerate}
+ \item $q_m$ の全 $G$ 安定化群は
+ \[
+  T_{v,t}(a,b,c,d)=(a-t/8,b+v,c-t/2,d+t),\qquad (v,t)\in\A^2,
+ \]
+ からなる $\mathbb G_a^2$ である。有限の追加成分はなく、
+ \[
+                    \lambda q_m\simeq_G\mu q_m
+                       \quad\Longleftrightarrow\quad\lambda=\mu.
+ \]
+ \item $q_v$ の全 $G$ 安定化群は
+ \[
+  g_{v,\zeta}(a,b,c,d)=(\zeta a,b+v,\zeta^2c,\zeta d),
+                    \qquad v\in\C,\quad\zeta^3=1,
+ \]
+ からなる直積 $\mathbb G_a\times\mu_3$ である。
+ 全ての非零スカラー倍は同型であり、同型を与える全群元は
+ \begin{equation}\label{eq:fourfold-affine-vertical-all-isomorphisms}
+ g_{v,u}(a,b,c,d)=(u^4a,u^3b+v,u^2c,ud),\qquad
+                        u^3=\lambda/\mu,\quad v\in\C
+ \end{equation}
+ で尽くされる。
+\end{enumerate}
+一般点の全安定化群はそれぞれこれらの共役である。
+従って $\mathcal A_{7,\mathrm{mod2}}$ の稠密開 $H$ 軌道上の
+$G$ 同型類は $\mathbb G_m$ であり、$\mathcal A_{7,\mathrm{vert}}$ は稠密な一つの $G$ 軌道を持つ。
+\end{theorem}
+
+\begin{proof}
+まず $q_m$ を扱う。
+$\beta_m$ の非零係数の $h$ 重みは
+\[
+\begin{array}{c|rrrrrrrrrr}
+ j&17&19&20&32&34&35&43&48&50&51\\\hline
+ w_j&3&-1&1&1&-3&-1&-1&-1&-5&-3
+\end{array}
+\]
+である。式\eqref{eq:fourfold-affine-modular-multiplier}を
+一次部の全係数比較へ代入すると、$r^{w_j+1}=1$ を得る。
+これらの Laurent イデアルは正確に $(r^2-1)$ である。
+従って忠実な座標作用は単なる homothety $k^{-1}\operatorname{id}$ となる。
+$C_m$ には $k^2$ が掛かる。
+
+全群元の pullback を $T_s^*B^*$ と分解する。
+一次双ベクトルの平行移動は一回の Lie 微分で止まるので、
+残る定数条件は
+\begin{equation}\label{eq:fourfold-affine-mod2-constant-condition}
+                      \mathcal L_s\beta_m+(k-1)C_m=0.
+\end{equation}
+定数基底の座標を $c_j$ とし、線形汎関数
+\[
+                       \ell_m(C)=c_{55}-4c_{53}-2c_{42}
+\]
+を取る。これは全平行移動像を消し、$\ell_m(C_m)=1$ である。
+従って式\eqref{eq:fourfold-affine-mod2-constant-condition}から $k=1$ が必要である。
+平行移動の核は正確に
+\[
+ s_a=-s_d/8,\qquad s_c=-s_d/2,\qquad s_b\ \text{自由}
+\]
+である。対角被覆に残る $(\delta,r)=(1,1),(-1,-1)$ は
+式\eqref{eq:fourfold-affine-faithful-Levi}の同じ元であり、
+全安定化群は表示した加法群だけとなる。
+
+次に $q_v$ を扱う。$\beta_v$ の全係数の重みは $-1$ で、
+$C_v=\Theta_{42}$ の重みは四である。
+modular 条件を代入した後の定数条件は
+\begin{equation}\label{eq:fourfold-affine-vert-constant-condition}
+                      \mathcal L_s\beta_v+(kr^6-1)C_v=0.
+\end{equation}
+平行移動微分は
+\[
+ (\mathcal L_{\partial_a}\beta_v,
+   \mathcal L_{\partial_b}\beta_v,
+   \mathcal L_{\partial_c}\beta_v,
+   \mathcal L_{\partial_d}\beta_v)
+       =(\Theta_{55},0,\Theta_{44}/5,-\Theta_{45}/5).
+\]
+従って定数の $\Theta_{42}$ 座標を取れば $kr^6=1$、
+残りの三座標から $s_a=s_c=s_d=0$ となる。
+式\eqref{eq:fourfold-affine-modular-multiplier}と合わせると
+$\delta=r^5$、座標作用の倍率は $(r^8,r^6,r^4,r^2)$ である。
+被覆の二符号を除く $u=r^2$ を用いれば、
+表示した $g_{v,u}$ と倍率 $k=u^{-3}$ を得る。
+平行移動の順序を入れ替えても自由な $b$ 平行移動を再パラメータ化するだけなので、
+式\eqref{eq:fourfold-affine-vertical-all-isomorphisms}が全群元を尽くす。
+
+これらは必要条件だけではない。
+chart 上への直接代入により
+\[
+                 T_{v,t}^*q_m=q_m,\qquad g_{v,u}^*q_v=u^{-3}q_v
+\]
+を恒等的に確認できるので、全ての条件は十分でもある。
+特に固定条件は $u^3=1$ であり、$b$ 座標の倍率が一になるから
+有限三群は $\partial_b$ の平行移動と可換である。
+\end{proof}
+
+\paragraph{群法と $H$ 安定化群.}
+通常の自己同型の合成を積とすると、
+\begin{align*}
+ T_{v,t}T_{w,z}&=T_{v+w,t+z},\\
+ g_{v,u}g_{w,s}&=g_{v+u^3w,us},\qquad
+ g_{v,u}^{-1}=g_{-v/u^3,u^{-1}}.
+\end{align*}
+従って $q_v$ の直線の全安定化群は、重み三の半直積
+$\mathbb G_a\rtimes\mathbb G_m$ であり、その倍率指標は $u^{-3}$ である。
+その核が $\mathbb G_a\times\mu_3$ となる。
+$H=G\times\mathbb G_m$ の全点安定化群は
+\[
+ \Stab_H(q_m)=\{(T_{v,t},1)\}\simeq\mathbb G_a^2,\qquad
+ \Stab_H(q_v)=\{(g_{v,u},u^3)\}
+                    \simeq\mathbb G_a\rtimes\mathbb G_m.
+\]
+後者は連結であり、全 $G$ 安定化群の三つの連結成分と混同しない。
+また $Hq_m\simeq(G/\mathbb G_a^2)\times\mathbb G_m$、$Hq_v=Gq_v$ なので、
+定理の一般同型類の記述が幾何的にも従う。
+
+\subsection{固定一次部の全定数ファイバーと境界}
+
+\begin{proposition}\label{prop:fourfold-affine-fixed-leading-orbits}
+$\beta_m,\beta_v$ をそれぞれ固定した全定数補正は
+\[
+ \ker[\beta_m,-]|_{W_0}=\im(\mathcal L_{\C^4}\beta_m)\oplus\C C_m,
+ \qquad
+ \ker[\beta_v,-]|_{W_0}=\im(\mathcal L_{\C^4}\beta_v)\oplus\C C_v
+\]
+である。両核の次元は三と四、平行移動像の次元は二と三である。
+従って全点は平行移動を除いて一意に
+$\beta_m+\tau C_m$、$\beta_v+\tau C_v$ と書ける。
+前者の全 $G$ 同型条件は $\tau=\sigma$。
+後者は $\tau=0$ と $\tau\ne0$ の正確二軌道である。
+\end{proposition}
+
+\begin{proof}
+定数同士の括弧は零なので、このファイバーの全方程式は表示した線形核である。
+全六定数方向の計算で核の次元を得る。
+両 $C$ は核に入り、上で用いた汎関数が平行移動像からの独立性を示すため、
+直和分解が得られる。
+
+一次部 $\beta_m$ を保つ忠実 Levi 元は恒等元だけであるから、
+定数商の座標 $\tau$ は全 $G$ 同型不変量である。
+$\tau\ne0$ では
+\[
+             \beta_m+\tau C_m\simeq_G\tau^{-1}q_m
+\]
+となり、定理のスカラー変数と整合する。
+$\tau=0$ は $\mathcal A_{7,\mathrm{mod2}}$ に属する六次元 $H$ 軌道で、
+全 $G$ 安定化群はなお $\mathbb G_a^2$ である。
+
+$\beta_v$ を保つ全対角部分は
+\[
+              F_u(a,b,c,d)=(ua,b,u^{-1}c,u^{-2}d)
+\]
+であり、$F_u^*C_v=u^3C_v$ となる。
+従って定数商の全作用は $\tau\mapsto u^3\tau$ であり、
+複素数体上では零と非零の二軌道になる。
+純一次点 $\beta_v$ の全安定化群は $\mathbb G_a\times\mathbb G_m$ であり、
+非零定数補正を入れると第二因子が重み三の核 $\mu_3$ へ縮む。
+これが有限三群の幾何的な由来である。
+\end{proof}
+
+これらの正規形には
+\[
+ \Pf(\beta_m+\tau C_m)=27(2c+d)(4a-3c-d),\qquad
+ \Pf(\beta_v+\tau C_v)=a\tau
+\]
+が成り立つ。従って第一族の相異なる $G$ 同型類は、
+同じ chart 上で全く同じ Pfaffian と退化因子を持つ。
+第二族では $\tau=0$ が階数二の境界となる。
+
+この最後の命題は固定した最高一次部上の全分類である。
+modular 根型自体が変わる三重根・零型への退化や、成分境界全体の交叉スキームまでを
+同定するものではない。
+
+\paragraph{正確な再現.}
+\texttt{scripts/verify\_fourfold\_affine\_stabilizers.py} は全 Euler 係数と
+実際の chart pullback を独立に照合し、対角縮約後の元の全等式のイデアルが
+\[
+ (r^2-1,k-1,8s_a+s_d,2s_c+s_d),\qquad
+ (kr^6-1,s_a,s_c,s_d)
+\]
+とそれぞれ一致することを両包含で確認する。
+これらのイデアル自身が $rk\ne0$ を強制するので、分母を払った際の余分な解はない。
+中央核、群法、逆元、倍率指標、全固定定数核も同じ証明書に保持する。
+安定化 Lie 代数の一致から有限部分を推測する方法は用いない。

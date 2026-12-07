@@ -1,4 +1,4 @@
-% 2026-12-07 / v0.22
+% 2026-12-07 / v0.23
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -46,7 +46,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月7日\quad v0.22}
+\date{2026年12月7日\quad v0.23}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -73,6 +73,11 @@ $\C[[t_1,\ldots,t_7,x]]/(x^2)$ となり、
 10次元成分は六次元線形Poisson空間の飽和であり、
 一般全接次元12、一般横断Hilbert関数$(1,2,1)$、一般重複度4を持つ。
 その一般同型を二つの有理不変量で記述し、一般安定化群が自明であることを示す。
+三次最高項の九次元成分では、実群作用と商のパラメータを保持した全相対消去により、
+一般三法環のHilbert関数 $(1,3,3,3)$、一般重複度十を決定する。
+その一般商は $\A^1\times\mathbb G_m$、全安定化群は $\mathbb G_a$ である。
+一次の追加二成分の全安定化群は、それぞれ
+$\mathbb G_a^2$、$\mathbb G_a\times\mu_3$ となる。
 一般階数2ではGaussian錐$\operatorname{Cone}\Gr(3,8)$の全16次元成分、
 一般重複度5の11次元成分、および7次元成分二つを構成する。
 階数二以下の被約台は正確に六成分、次元は16、11、7が四つである。
@@ -114,6 +119,8 @@ Weyl群の二軌道と全方向の接空間計算により二つの全成分を�
 全成分が定数双ベクトルへ退化することを示し、
 階数4の指定定数点の全28法変数の有限局所模型を与え、
 Bianchi恒等式により生成式を正重み次数5以下の高々127本へ縮約する。
+重み零パラメータを零とした最初の三二次障害は、二十二変数の正規整完全交叉、
+次元十九・次数八を定める。全局所枝の既約分解はなお未解決である。
 定数空間の半単純水平成分の全同型条件と、その一般三パラメータ族の
 全接次元38から39への跳躍直線も決定する。
 
@@ -256,7 +263,13 @@ $R_1$全族は、全パラメータの明示Poisson変形により
 同成分の成分性は、実際の九族方向を除いた全三法の閉切片で
 $\mathfrak m^4\subset I+\mathfrak m^5$ を証明し、Nakayamaにより
 全局所次元九を得ることで認証する。
-この指定切片の長さ十を一般重複度とは扱わない。
+さらに実際の $H$ 軌道八方向と商の一パラメータを保った相対消去により、
+一般三法環のHilbert関数 $(1,3,3,3)$ と一般重複度十を決定する
+（第\ref{sec:fourfold-cubic-nine-local}節）。
+一般同型は二パラメータ $(r,\lambda)\in\A^1\times\mathbb G_m$ の一致で決まり、
+全安定化群は $\mathbb G_a$ である
+（第\ref{sec:fourfold-cubic-nine-orbits}節）。
+この商の定義域全体で局所環が一定であるとは主張しない。
 全四次開部分は、最高係数と四平行移動を除いて二十一変数・九十八全式で記述できる。
 最上位十四式を$\operatorname{Sym}^5\oplus\operatorname{Sym}^1$と
 $\operatorname{Sym}^6\oplus\operatorname{Sym}^2$のtransvectant恒等式へ移し、
@@ -275,6 +288,10 @@ Gaussianを除く一般階数四の全成分は、この開部分では正確七
 $\mathcal A_{7,\mathrm{mod2}}$、$\mathcal A_{7,\mathrm{vert}}$ を得る。
 一般重複度は三・十一であり、後者の全法環のHilbert関数は $(1,4,5,1)$ である
 （第\ref{sec:fourfold-affine-membership}、\ref{sec:fourfold-affine-cube-membership}節）。
+全安定化群はそれぞれ $\mathbb G_a^2$、$\mathbb G_a\times\mu_3$。
+前者の非零スカラー倍は倍率の一致で同型類が決まり、後者では全て同型である。
+前者の固定最高一次部上の一パラメータ族では、相異なる同型類のPfaffianが一致する
+（第\ref{sec:fourfold-affine-stabilizers}節）。
 全Gaussian三次最高項と非Gaussian三次最高項の補正を特殊値・境界まで解くと、
 新しい三次全成分は $\mathcal C^{(3)}_9$ と、八次元二つ・七次元二つの計五つとなる
 （第\ref{sec:fourfold-gaussian-cubic-fibers}、\ref{sec:fourfold-cubic-boundary}節）。
@@ -317,8 +334,9 @@ $\mathcal C_{11}$の一般同型には四つの有理不変量による一意な
 一般階数四の全成分は正確二十九個となり、四様体全体では正確三十三個で尽くされる。
 一般最高次数ごとの数は八・五・十六・四である。
 特に $\mathcal C_{11}$ の一般最高次数は二であり、アフィン閉部分の成分には数えない。
-残る課題は、$\mathcal C^{(3)}_9$ の一般横断環・全安定化群・一般商、
+残る課題は、$\mathcal C^{(3)}_9$ の一般局所環の計算から除外した境界、
 全成分間の交叉スキームと全特殊自己同型軌道である。
+特に商パラメータ $r=0$ では $\mathcal C_{10,4}$ との交叉が現れる。
 全二十二変数模型と全階数二模型は、これらの厚み・境界の解析に保持する。
 次数二以下の構造はHankel座標のコンパクト化により $\mathbb P^4$ へ正則延長する
 （補題\ref{lem:fourfold-quadratic-projectivization}）。
@@ -354,9 +372,16 @@ Gaussian錐$\operatorname{Cone}\Gr(4,9)$も全21次元成分である
 その稠密開部分は三変数$(\alpha,\beta,\gamma)$と
 $(\alpha,\beta,\gamma)\sim(\beta,\alpha,\gamma)$で分類される。
 全接次元は$\alpha=\beta=1$の直線上で39、それ以外で38である。
-明示基点の全局所模型はBianchi恒等式で高々127式へ縮約できるが、
-その全展開と既約分解、特殊な定数層の全局所問題は残る
+明示基点の全局所模型はBianchi恒等式で高々127式へ縮約できる
 （第\ref{sec:fivefold-constant-strata}節）。
+重み零パラメータを零とした最初の三二次障害は、二十二変数の正規整完全交叉を定め、
+次元十九・次数八となる（第\ref{sec:fivefold-first-obstructions}節）。
+三つのHessianの全非零線形結合の階数が七以上であることから、
+特異部分の次元を十七以下に抑え、完全交叉とSerreの判定法を用いる
+\cite[Tag 00SB]{Stacks00SB}\cite[Tag 031S]{Stacks031S}。
+これは全通常接錐や全Poisson局所環の既約性を意味しない。
+次はこの素ideal上の重み三の高々四十九式を計算し、重み四・五および重み零依存へ進む。
+全局所枝の既約分解と特殊な定数層の全局所問題は残る。
 
 全成分の捕捉には標準的なBorel固定点定理を用いる。
 その具体的な二固定点・Jacobi式・成分認証には本稿で証明と計算を与えるが、
@@ -1236,9 +1261,12 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fourfold-zero-covariant-corrections}
 \input{sections/fourfold-zero-branch-membership}
 \input{sections/fourfold-R1-membership}
+\input{sections/fourfold-cubic-nine-orbits}
+\input{sections/fourfold-cubic-nine-local}
 \input{sections/fourfold-affine-components}
 \input{sections/fourfold-affine-classification}
 \input{sections/fourfold-affine-membership}
+\input{sections/fourfold-affine-stabilizers}
 \input{sections/fourfold-affine-cube-membership}
 \input{sections/fourfold-rank-two-local}
 \input{sections/fourfold-residual}
@@ -1255,6 +1283,7 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fivefold-radical-fixed}
 \input{sections/fivefold-full-local}
 \input{sections/fivefold-constant-strata}
+\input{sections/fivefold-first-obstructions}
 \input{sections/linear-section-codim2-zero}
 \input{sections/linear-section-nonzero-fiber}
 \input{sections/linear-section-v5}
@@ -1643,14 +1672,16 @@ $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含�
 \item 四様体の被約全成分は正確三十三個と決定した。
 一般階数二は16、11、7、7次元の四成分、一般階数四は
 10次元一つ、9次元三つ、8次元十四個、7次元十一個である。
-次は三次九成分の一般パラメータにおける全三法模型、
-一般安定化群の有限部分と一般二次元商を決定する。
-指定閉切片の長さ十を一般重複度とは同一視しない。
-一次新二成分の全有限安定化・スカラー同型、
+三次九成分の一般全三法環・一般重複度十、全安定化群 $\mathbb G_a$、
+一般商 $\A^1\times\mathbb G_m$ は決定した。
+次は $r=0$ と十次元成分の交叉、正規形から除外した $sJ=0$ と最高次数低下の境界、
 三次八成分二つの共通七次元アフィン境界の交叉スキームを調べる。
+一次新二成分の全安定化と固定最高一次部上の同型は決定したが、
+modular根型が変わる境界の全軌道は残る。
 全階数二部分の非被約構造と全境界特殊軌道も未決である。
 五様体では定数空間全体の軌道・特別層を保って全局所成分を調べる。
-明示定数点の全28変数模型の重み2の八式から消去を始め、
+明示定数点の全28変数模型では、最初の三障害の正規整完全交叉を入力として、
+重み三の高々四十九式、続いて重み四・五および重み零依存を調べる。
 Gaussian成分・二つの16次元成分と新しい枝との対応を決定する。
 固定部分だけの方程式や二次障害錐の根基を、全高次局所枝の代用にしない。
 \item 第\ref{sec:classification-reduction}節の混合94変数問題の最小素成分を決定する。

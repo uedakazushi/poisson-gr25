@@ -1,0 +1,251 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.23
+\section{三次九次元成分の一般同型類と全安定化群}
+\label{sec:fourfold-cubic-nine-orbits}
+
+定理\ref{thm:fourfold-R1-cubic-nine}の成分
+$\mathcal C^{(3)}_9$ を考える。本節では被約成分の稠密開部分について、
+$G=\operatorname{Aut}(Y_4)$ による同型条件と幾何商を決定する。
+全安定化群の有限部分も含めて扱うが、除外する境界の全特殊軌道や
+全Poissonスキームの局所環を同時に分類したとは主張しない。
+
+\subsection{二つの不変量と正規形}
+
+前節の族を
+\[
+ \Psi(u,s,w,z)=\Theta_0+u\Theta_{10}+s\Theta_{22}
+ -\frac{s^2}{4}\Theta_{25}
+ +w\left(\frac12\Theta_{17}+\Theta_{41}+\frac{s}{2}\Theta_{45}\right)
+ +z\Theta_{42}
+\]
+と書き、
+\begin{equation}\label{eq:fourfold-cubic-nine-J}
+ J=(w-s^2)z+s(4w-s^2)u
+\end{equation}
+と置く。$sJ\ne0$ を満たす族の $G$ 飽和を $U_9$ とする。
+また
+\begin{equation}\label{eq:fourfold-cubic-nine-normal}
+ p_r=\Psi(1,1,r,-4)
+ =\Theta_0+\Theta_{10}+\Theta_{22}-\frac14\Theta_{25}
+ +r\left(\frac12\Theta_{17}+\Theta_{41}+\frac12\Theta_{45}\right)
+ -4\Theta_{42}
+\end{equation}
+と置く。
+
+\begin{theorem}\label{thm:fourfold-cubic-nine-orbits}
+$U_9$ は $\mathcal C^{(3)}_{9,\mathrm{red}}$ の稠密な $G$ 不変開部分である。
+その全点は、ある一意な
+\[
+                         (r,\lambda)\in\A^1\times\mathbb G_m
+\]
+について $\lambda p_r$ に $G$ 共役である。
+元の表示 $\Psi(u,s,w,z)$ 上で二つの不変量は
+\begin{equation}\label{eq:fourfold-cubic-nine-invariants}
+                 r=\frac{w}{s^2},\qquad
+                 \lambda=\frac{9s^{11}}{J^2}
+\end{equation}
+で与えられる。従って $sJ,s'J'\ne0$ のとき、
+\[
+ \Psi(u,s,w,z)\cong_G\Psi(u',s',w',z')
+ \quad\Longleftrightarrow\quad
+ \frac{w}{s^2}=\frac{w'}{s'^2},\qquad
+ \frac{9s^{11}}{J^2}=\frac{9s'^{11}}{J'^2}.
+\]
+幾何商および不変関数体は
+\[
+ U_9/G\simeq\A^1_r\times\mathbb G_{m,\lambda},\qquad
+ \C(\mathcal C^{(3)}_9)^G=\C(r,\lambda).
+\]
+スカラー倍も許す $H=G\times\mathbb G_m$ に関しては、
+$p_r\cong_Hp_{r'}$ と $r=r'$ は同値であり、
+$U_9/H\simeq\A^1_r$ となる。
+
+すべての $r\in\C$、$\lambda\ne0$ で
+\[
+ \operatorname{Stab}_G(\lambda p_r)
+ =\operatorname{Stab}_H(\lambda p_r)
+ =\{\exp(t\partial_d):t\in\C\}\simeq\mathbb G_a.
+\]
+特に成分群は自明であり、$r=0,1$ にも有限安定化の例外はない。
+全 $U_9$ 上の $G,H$ 軌道次元はそれぞれ七、八である。
+\end{theorem}
+
+\subsection{最高項安定化群と全並進の消去}
+
+\begin{lemma}\label{lem:fourfold-cubic-nine-residual-action}
+最高三次項 $\Theta_0$ を保ち、表示族のある点を別の表示点へ移す
+全 $G$ 作用は、次の二作用と自明な $d$ 並進で尽くされる。
+\begin{align}
+ R_\rho:(u,s,w,z)&\longmapsto
+                  (\rho^5u,\rho^2s,\rho^4w,\rho^7z),
+                  &&\rho\in\mathbb G_m,\label{eq:fourfold-cubic-nine-torus}\\
+ N_t:(u,s,w,z)&\longmapsto
+       \left(u+\frac{w-s^2}{2}t,\ s,\ w,
+                    z+\frac{s(s^2-4w)}2t\right),
+                  &&t\in\mathbb G_a.\label{eq:fourfold-cubic-nine-shear}
+\end{align}
+ここで $N_t$ は実際に
+\[
+       \exp(-2st\mathcal L_{\partial_c})\exp(t\mathcal L_f)\Psi(u,s,w,z)
+\]
+として得られる。
+\end{lemma}
+
+\begin{proof}
+Levi 作用を忠実な chart 表示
+$\delta\operatorname{Sym}^3(g)$、$g\in\operatorname{SL}_2$ で書く。
+核は $(\delta,g)=(1,1),(-1,-1)$ の二元だけである。
+$\Theta_0$ は $h$ 重み五の最高ウェイトベクトルであり、
+$\mathcal L_f\Theta_0=0$、$e$ による降下列は長さ六で終わる。
+従ってその生成表現は $\operatorname{Sym}^5\C^2$ で、
+対応する二項五次形式は純五乗である。
+その唯一の根を保つことから、射影最高項の全 $\operatorname{SL}_2$
+安定化群は $f$ と対角群からなる Borel 群である。
+ここには Weyl 元などの追加の非連結部分はない。
+
+対角パラメータを $\tau$ とすると、最高項の倍率は $\delta\tau^5$。
+これを一にする条件は $\delta=\tau^{-5}$ である。
+忠実作用の二符号を同一視して $\rho=\tau^2$ と置けば、
+最高項を固定する全対角群が一つの $\mathbb G_m$ となる。
+chart 上でこの群は
+\[
+       (a,b,c,d)\longmapsto
+       (\rho^{-1}a,\rho^{-2}b,\rho^{-3}c,\rho^{-4}d)
+\]
+であり、Euler 係数の作用は式\eqref{eq:fourfold-cubic-nine-torus}となる。
+
+最高項を保つ全自己同型は、$R_\rho$、$\exp(tf)$、
+四つの並進の積に書ける。
+$R_\rho$、$\exp(tf)$ の順に作用した後、
+$(a,b,c,d)$ 方向の並進を $(A,B,C,D)$ とすると、二次項は正確に
+\[
+ A(\Theta_5+\Theta_8+\Theta_{24})+B\Theta_9
+ +(\rho^2s-2B)\Theta_{22}+(C+2\rho^2st)\Theta_7
+\]
+となる。別の表示点の二次項は $s'\Theta_{22}$ だけなので、
+\[
+                    A=B=0,\qquad C=-2\rho^2st
+\]
+が必要である。
+$D$ は自由で、全表示族に自明に作用する。
+残る一次項・定数項まで全五十六係数を比較すれば
+式\eqref{eq:fourfold-cubic-nine-shear}を得る。
+これはLie代数の核だけの計算ではなく、全Borel群と全並進を扱うため、
+表示族の二点間の任意の $G$ 共役を捕捉している。
+\end{proof}
+
+\subsection{平方根を使わない正規化と商}
+
+\begin{proof}[定理\ref{thm:fourfold-cubic-nine-orbits}の証明]
+$h_0=4su+z$ と置く。
+残余作用に関して
+\[
+ \begin{array}{c|ccc}
+ &s&J&h_0\\\hline
+ R_\rho&\rho^2s&\rho^{11}J&\rho^7h_0\\
+ N_t&s&J&h_0-3s^3t/2
+ \end{array}
+\]
+である。
+従って $sJ\ne0$ の全域で、まず
+\[
+                         t_0=\frac{2(4su+z)}{3s^3}
+\]
+を作用させれば $h_0=0$ になる。この切片では
+\[
+                         u=\frac{J}{3s^3},\qquad
+                         z=-\frac{4J}{3s^2}.
+\]
+さらに
+\[
+                             \rho_0=\frac{3s^5}{J}
+\]
+を作用させると、全係数で
+\begin{equation}\label{eq:fourfold-cubic-nine-rational-normalization}
+ R_{\rho_0}N_{t_0}\Psi(u,s,w,z)
+       =\Psi(\lambda^2,\lambda,r\lambda^2,-4\lambda^3)
+\end{equation}
+となる。$r,\lambda$ は式\eqref{eq:fourfold-cubic-nine-invariants}である。
+この正規化は有理式だけを使い、平方根の選択を含まない。
+$w-s^2$ で割ることもないため、$r=1$ でも有効である。
+
+一様な座標拡大 $\delta$ は係数次数 $k$ の bivector に
+$\delta^{k-2}$ を掛ける。
+従って $\lambda p_r$ に実際の $G$ 作用 $\delta=\lambda^{-1}$ を施せば
+式\eqref{eq:fourfold-cubic-nine-rational-normalization}の右辺になる。
+これで正規形の存在を得る。
+$r,\lambda$ は補題の全残余作用で不変なので、必要十分条件も従う。
+特に $\lambda$ と $-\lambda$ の追加の同一視はない。
+
+開集合と商の主張を確認する。
+最高項 $\Theta_0$ の非零Levi軌道は、純五乗錐から原点を除いたものなので、
+その閉包における開部分である。
+定理\ref{thm:fourfold-gaussian-cubic-fibers}の固定最高項ファイバーでは、
+三つの並進を戻した $P_2$ 枝は $\A^3\times\A^4$ である。
+最高項安定化群は連結で、この枝を保つ。
+最高項軌道上でこの閉枝を群作用により貼り合わせると、
+$\mathcal C^{(3)}_{9,\mathrm{red}}$ の最高次数三の部分を得る。
+他の固定最高項の枝がその内部で新たに付加されることはない。
+$sJ\ne0$ は全残余作用に不変な開条件なので、その飽和 $U_9$ は稠密開部分である。
+
+より具体的に、表示族のこの開部分は
+$(t_0,\rho_0,r,\lambda)\in\A^1\times\mathbb G_m\times\A^1\times\mathbb G_m$
+と正則に同型である。
+逆写像は $\rho_0=k$、$t_0=t$ として
+\[
+ N_{-t}\Psi(\lambda^2/k^5,\lambda/k^2,
+                          r\lambda^2/k^4,-4\lambda^3/k^7)
+\]
+で与えられ、代入すると $t_0=t,\rho_0=k$ と二不変量が復元される。
+残余群の軌道は $(r,\lambda)$ を固定したファイバーであり、
+正則な切断 $\Psi(\lambda^2,\lambda,r\lambda^2,-4\lambda^3)$ を持つ。
+並進と最高項軌道による貼合せにも同じ商を降ろせるので、
+表示した幾何商と不変関数体を得る。
+
+$H$ には、外部スカラー $\chi$ と座標拡大 $\delta=\chi^{-1}$ の積で与えられる
+追加の作用
+\[
+       (u,s,w,z)\longmapsto(\chi^2u,\chi s,\chi^2w,\chi^3z)
+\]
+がある。これは $r$ を保ち、$\lambda$ を $\chi\lambda$ に移す。
+従って $H$ 商は $r$ だけで尽くされる。
+
+最後に全安定化群を決める。
+$G$ の固定条件から、$s,J\ne0$ を用いて
+$\rho^2=\rho^{11}=1$ を得る。
+$\gcd(2,11)=1$ なので $\rho=1$ であり、
+$h_0$ の式から $t=0$ となる。
+補題により他の並進も全て零で、$\partial_d$ だけが残る。
+$H$ の場合は $\alpha=\chi\rho^2$ と置くと
+$(s,J)\mapsto(\alpha s,\alpha^5\rho J)$ なので、
+同じ固定条件が $\alpha=\rho=1$、さらに $\chi=1$ と $t=0$ を与える。
+従って $H$ にも追加の有限元はない。
+すべての条件は $r$ に依存せず、$r=0,1$ も含む。
+群作用で一般点へ移す場合、安定化群は上記の加法群の共役となる。
+\end{proof}
+
+\subsection{適用範囲と独立な階数確認}
+
+\eqref{eq:fourfold-cubic-nine-normal}のPfaffianは
+\[
+ \Pf(p_r)=\frac{3a^2}{2}
+                 \left(r\left(ac-(b-\tfrac12)^2\right)-2a\right)
+\]
+であり、全 $r$ で非零である。
+検証器は全自己同型方向から $G,H$ 軌道次元七・八を再計算し、
+群作用にスカラー方向と $r$ 微分を加えた階数が全 $r$ で九となることも確認する。
+選んだ小行列式の最大公約数が $\Q[r]$ の単元となるため、
+有限個の標本からの一般化ではない。
+
+除外した層は、最高次数二以下の境界、および最高項正規化後の $s=0$ または $J=0$ である。
+それらの全軌道と全安定化群は本節では分類しない。
+一方 $r=0$ は除外していない。
+このとき $w=0$ で $P_2$ は $P_3$ と交わるため、対応する点は
+$\mathcal C_{10,4}$ にも属する。
+本節の被約成分の商と安定化群の一定性から、
+全Poissonスキームの局所環や交叉構造が全 $r$ で一定とは結論しない。
+
+再現コードは \path{scripts/verify_fourfold_cubic_nine_orbits.py}、
+証明書は \path{certificates/fourfold_cubic_nine_orbits.json} である。
+全百二十八Jacobi式、全並進、二つの残余作用、平方根を用いない正規化と逆写像、
+全パラメータの軌道階数を正確な有理式として検証する。

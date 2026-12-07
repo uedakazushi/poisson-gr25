@@ -1,0 +1,133 @@
+{
+  "version": "v0.23",
+  "date": "2026-12-07",
+  "field": "Q",
+  "base_parameters": [
+    0,
+    0,
+    0
+  ],
+  "all_intrinsic_directions": 126,
+  "normal_weight_one_dimension": 22,
+  "quadratic_equation_count": 3,
+  "normal_basis_sha256": "d2b18c9b797190a6f89ab5c94b1ce9fd9cc41b2ba2c27660f93a00a309f30ee5",
+  "quadrics_sha256": "8143785138efc89bf293b491a3bebd9e03aee51a187998884d30bdd6486c8353",
+  "individual_Hessian_ranks": [
+    18,
+    10,
+    10
+  ],
+  "common_Hessian_radical": [
+    [
+      "2",
+      "0",
+      "0",
+      "-1/2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/2",
+      "2",
+      "-1/2",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "Hessian_minors": [
+    {
+      "rows": [
+        15,
+        3,
+        20,
+        14,
+        12,
+        2,
+        10
+      ],
+      "columns": [
+        9,
+        6,
+        17,
+        10,
+        14,
+        5,
+        4
+      ],
+      "monic_determinant": "a**7 + 11692*a**6*b/3121 - 1203*a**6*c/3121 + 147023*a**5*b**2/31210 - 28976*a**5*b*c/15605 + 186*a**5*c**2/15605 + 14431*a**4*b**3/6242 - 41792*a**4*b**2*c/15605 + 696*a**4*b*c**2/15605 + 4467*a**3*b**4/15605 - 22963*a**3*b**3*c/15605 + 121*a**3*b**2*c**2/3121 - 1204*a**2*b**5/15605 - 3524*a**2*b**4*c/15605 - 298*a**2*b**3*c**2/15605 + 24*a*b**6/15605 + 771*a*b**5*c/15605 - 1039*a*b**4*c**2/31210 - 9*b**6*c/15605 - 49*b**5*c**2/31210"
+    },
+    {
+      "rows": [
+        6,
+        12,
+        3,
+        2,
+        5,
+        4,
+        10
+      ],
+      "columns": [
+        13,
+        10,
+        12,
+        4,
+        0,
+        14,
+        15
+      ],
+      "monic_determinant": "a**7 + 78443*a**6*b/10036 + 377217*a**5*b**2/20072 + 397885*a**4*b**3/20072 + 48515*a**3*b**4/5018 + 18247*a**2*b**5/10036 + 30*a*b**6/2509 - 18*b**7/2509"
+    },
+    {
+      "rows": [
+        8,
+        19,
+        12,
+        21,
+        16,
+        17,
+        18
+      ],
+      "columns": [
+        20,
+        11,
+        0,
+        15,
+        12,
+        21,
+        17
+      ],
+      "monic_determinant": "a**7 - 14223*a**6*c/5738 + 62195*a**5*c**2/22952 - 58565*a**4*c**3/22952 + 25609*a**3*c**4/11476 - 26485*a**2*c**5/22952 + 5865*a*c**6/22952 - 36*c**7/2869"
+    }
+  ],
+  "projective_chart_unit_ideals": [
+    {
+      "nonzero_coordinate": "a",
+      "ideal_is_unit": true
+    },
+    {
+      "nonzero_coordinate": "b",
+      "ideal_is_unit": true
+    },
+    {
+      "nonzero_coordinate": "c",
+      "ideal_is_unit": true
+    }
+  ],
+  "every_nonzero_Hessian_combination_rank_at_least": 7,
+  "Jacobian_degeneracy_locus_dimension_at_most": 17,
+  "first_obstruction_scheme_dimension": 19,
+  "normal_geometrically_integral_complete_intersection": true,
+  "Hilbert_series": "(1-t^2)^3/(1-t)^22",
+  "degree": 8,
+  "geometry_uses_manuscript_incidence_and_Serre_proof": true,
+  "full_higher_weight_ideal_not_classified": true
+}

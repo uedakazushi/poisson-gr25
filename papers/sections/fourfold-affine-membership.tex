@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-07 / v0.22
+% 2026-12-07 / v0.23
 \section{アフィン二十三族の全成分への帰属と二つの非被約成分}
 \label{sec:fourfold-affine-membership}
 
@@ -385,8 +385,16 @@ Euler 列を昇順に選んだ全像補空間と軌道補空間から、法接�
 \end{proof}
 
 以上、全アフィン二十三族の被約な帰属は完了した。
-この結論は特殊点での全成分の交叉スキーム、全特殊軌道の同型条件、
-各境界での冪零構造まで一括して決めるものではない。
+さらに定理\ref{thm:fourfold-affine-full-stabilizers}で、
+$q_m,q_v$ の全 $G$ 安定化群をそれぞれ
+$\mathbf G_a^2$、$\mathbf G_a\times\mu_3$ と決定する。
+非零スカラー倍について、$\lambda q_m\cong\mu q_m$ は $\lambda=\mu$ と同値であり、
+$q_v$ の非零スカラー倍は全て同型である。
+有限成分を含む証明と群法は\ref{sec:fourfold-affine-stabilizers}節に置き、
+固定最高一次部の全定数fiberと純一次境界は
+命題\ref{prop:fourfold-affine-fixed-leading-orbits}で分類する。
+一方、特殊点での全成分の交叉スキーム、これらのfiber以外の全特殊軌道の同型条件、
+各境界での冪零構造の決定は残る。
 本節の再現資産は
 \texttt{scripts/verify\_fourfold\_affine\_membership.py} と
 \texttt{certificates/fourfold\_affine\_membership.json} である。

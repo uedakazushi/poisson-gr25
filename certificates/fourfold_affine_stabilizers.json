@@ -1,0 +1,578 @@
+{
+  "date": "2026-12-07",
+  "version": "v0.23",
+  "field": "Q",
+  "coordinate_Levi": "(SL2 x Gm)/<(-I,-1)> acting by delta Sym^3",
+  "coordinate_homothety_not_the_original_weight_five_parameter": true,
+  "modular_double_root_forces_diagonal_Levi": true,
+  "components": [
+    {
+      "name": "A7_mod2",
+      "point": [
+        [
+          17,
+          "8"
+        ],
+        [
+          19,
+          "1"
+        ],
+        [
+          20,
+          "2"
+        ],
+        [
+          32,
+          "4"
+        ],
+        [
+          34,
+          "5"
+        ],
+        [
+          35,
+          "-8"
+        ],
+        [
+          43,
+          "9"
+        ],
+        [
+          44,
+          "4"
+        ],
+        [
+          45,
+          "-8"
+        ],
+        [
+          48,
+          "2"
+        ],
+        [
+          50,
+          "-2"
+        ],
+        [
+          51,
+          "5"
+        ],
+        [
+          55,
+          "1"
+        ]
+      ],
+      "linear_part": [
+        [
+          17,
+          "8"
+        ],
+        [
+          19,
+          "1"
+        ],
+        [
+          20,
+          "2"
+        ],
+        [
+          32,
+          "4"
+        ],
+        [
+          34,
+          "5"
+        ],
+        [
+          35,
+          "-8"
+        ],
+        [
+          43,
+          "9"
+        ],
+        [
+          48,
+          "2"
+        ],
+        [
+          50,
+          "-2"
+        ],
+        [
+          51,
+          "5"
+        ]
+      ],
+      "constant_part": [
+        [
+          44,
+          "4"
+        ],
+        [
+          45,
+          "-8"
+        ],
+        [
+          55,
+          "1"
+        ]
+      ],
+      "modular_vector": [
+        0,
+        27,
+        0,
+        0
+      ],
+      "linear_h_weights": [
+        [
+          17,
+          "3"
+        ],
+        [
+          19,
+          "-1"
+        ],
+        [
+          20,
+          "1"
+        ],
+        [
+          32,
+          "1"
+        ],
+        [
+          34,
+          "-3"
+        ],
+        [
+          35,
+          "-1"
+        ],
+        [
+          43,
+          "-1"
+        ],
+        [
+          48,
+          "-1"
+        ],
+        [
+          50,
+          "-5"
+        ],
+        [
+          51,
+          "-3"
+        ]
+      ],
+      "constant_h_weights": [
+        [
+          44,
+          "0"
+        ],
+        [
+          45,
+          "2"
+        ],
+        [
+          55,
+          "-4"
+        ]
+      ],
+      "translation_columns": [
+        [
+          [
+            53,
+            "4"
+          ],
+          [
+            54,
+            "-8"
+          ],
+          [
+            55,
+            "16"
+          ]
+        ],
+        [],
+        [
+          [
+            42,
+            "8"
+          ],
+          [
+            44,
+            "10"
+          ],
+          [
+            45,
+            "2"
+          ],
+          [
+            53,
+            "-5"
+          ],
+          [
+            54,
+            "12"
+          ],
+          [
+            55,
+            "-4"
+          ]
+        ],
+        [
+          [
+            42,
+            "4"
+          ],
+          [
+            44,
+            "5"
+          ],
+          [
+            45,
+            "1"
+          ],
+          [
+            53,
+            "-2"
+          ],
+          [
+            54,
+            "5"
+          ]
+        ]
+      ],
+      "translation_kernel": [
+        [
+          [
+            1,
+            "1"
+          ]
+        ],
+        [
+          [
+            0,
+            "-1/8"
+          ],
+          [
+            2,
+            "-1/2"
+          ],
+          [
+            3,
+            "1"
+          ]
+        ]
+      ],
+      "constant_quotient_witness": [
+        [
+          42,
+          "-2"
+        ],
+        [
+          53,
+          "-4"
+        ],
+        [
+          55,
+          "1"
+        ]
+      ],
+      "conformal_equations_after_delta_elimination": [
+        "r**2 - 1",
+        "k - 1",
+        "8*v_a + v_d",
+        "2*v_c + v_d"
+      ],
+      "original_affine_equation_Groebner_basis": [
+        "r**2 - 1",
+        "k - 1",
+        "v_a + v_d/8",
+        "v_c + v_d/2"
+      ],
+      "both_ideal_inclusions_checked": true,
+      "unit_parameters_forced_by_ideal": true,
+      "direct_coordinate_pullback_checked": true,
+      "G_H_orbit_dimensions": [
+        6,
+        7
+      ],
+      "full_G_stabilizer": "Ga^2",
+      "component_group_order": 1,
+      "full_H_stabilizer": "Ga^2",
+      "scalar_equivalence": "lambda=mu",
+      "generic_G_orbit_space": "Gm"
+    },
+    {
+      "name": "A7_vert",
+      "point": [
+        [
+          19,
+          "-2/15"
+        ],
+        [
+          35,
+          "-8/15"
+        ],
+        [
+          42,
+          "1"
+        ],
+        [
+          43,
+          "1/3"
+        ],
+        [
+          48,
+          "-4/15"
+        ]
+      ],
+      "linear_part": [
+        [
+          19,
+          "-2/15"
+        ],
+        [
+          35,
+          "-8/15"
+        ],
+        [
+          43,
+          "1/3"
+        ],
+        [
+          48,
+          "-4/15"
+        ]
+      ],
+      "constant_part": [
+        [
+          42,
+          "1"
+        ]
+      ],
+      "modular_vector": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "linear_h_weights": [
+        [
+          19,
+          "-1"
+        ],
+        [
+          35,
+          "-1"
+        ],
+        [
+          43,
+          "-1"
+        ],
+        [
+          48,
+          "-1"
+        ]
+      ],
+      "constant_h_weights": [
+        [
+          42,
+          "4"
+        ]
+      ],
+      "translation_columns": [
+        [
+          [
+            55,
+            "1"
+          ]
+        ],
+        [],
+        [
+          [
+            44,
+            "1/5"
+          ]
+        ],
+        [
+          [
+            45,
+            "-1/5"
+          ]
+        ]
+      ],
+      "translation_kernel": [
+        [
+          [
+            1,
+            "1"
+          ]
+        ]
+      ],
+      "constant_quotient_witness": [
+        [
+          42,
+          "1"
+        ]
+      ],
+      "conformal_equations_after_delta_elimination": [
+        "k*r**6 - 1",
+        "v_a",
+        "v_c",
+        "v_d"
+      ],
+      "original_affine_equation_Groebner_basis": [
+        "k*r**6 - 1",
+        "v_a",
+        "v_c",
+        "v_d"
+      ],
+      "both_ideal_inclusions_checked": true,
+      "unit_parameters_forced_by_ideal": true,
+      "direct_coordinate_pullback_checked": true,
+      "G_H_orbit_dimensions": [
+        7,
+        7
+      ],
+      "full_G_stabilizer": "Ga x mu3",
+      "component_group_order": 3,
+      "full_H_stabilizer": "Ga semidirect Gm (weight 3)",
+      "scalar_equivalence": "all nonzero lambda,mu",
+      "all_scalar_isomorphisms": "g_(v,u), u^3=lambda/mu, v arbitrary",
+      "generic_G_orbit_space": "point"
+    }
+  ],
+  "actual_group_laws": {
+    "faithful_Levi_cover_kernel": "((I,1),(-I,-1))",
+    "mod2_affine_group": [
+      "a-t/8",
+      "b+v",
+      "c-t/2",
+      "d+t"
+    ],
+    "mod2_group_law": "(v,t)*(w,z)=(v+w,t+z)",
+    "vertical_conformal_group": [
+      "a*u**4",
+      "b*u**3 + v",
+      "c*u**2",
+      "d*u"
+    ],
+    "vertical_group_law": "(v,u)*(w,s)=(v+u^3*w,u*s)",
+    "vertical_inverse": "(-v/u^3,1/u)",
+    "vertical_multiplier_character": "u^(-3)",
+    "vertical_finite_kernel": "u^3=1; diag(u,1,u^2,u)",
+    "vertical_H_stabilizer": "((g_(v,u),u^3)); Ga semidirect Gm with weight 3"
+  },
+  "fixed_leading_fibers": [
+    {
+      "name": "A7_mod2",
+      "whole_constant_fiber_dimension": 3,
+      "translation_image_dimension": 2,
+      "constant_fiber_is_translation_image_plus_C": true,
+      "normal_form": [
+        [
+          17,
+          "8"
+        ],
+        [
+          19,
+          "1"
+        ],
+        [
+          20,
+          "2"
+        ],
+        [
+          32,
+          "4"
+        ],
+        [
+          34,
+          "5"
+        ],
+        [
+          35,
+          "-8"
+        ],
+        [
+          43,
+          "9"
+        ],
+        [
+          44,
+          "4*tau"
+        ],
+        [
+          45,
+          "-8*tau"
+        ],
+        [
+          48,
+          "2"
+        ],
+        [
+          50,
+          "-2"
+        ],
+        [
+          51,
+          "5"
+        ],
+        [
+          55,
+          "tau"
+        ]
+      ],
+      "normal_form_Pfaffian": "27*(2*c + d)*(4*a - 3*c - d)",
+      "pure_linear_G_H_orbit_dimensions": [
+        6,
+        6
+      ],
+      "pure_linear_Poisson_rank": 4,
+      "pure_linear_full_G_stabilizer": "Ga^2",
+      "normal_form_isomorphism_condition": "tau=sigma"
+    },
+    {
+      "name": "A7_vert",
+      "whole_constant_fiber_dimension": 4,
+      "translation_image_dimension": 3,
+      "constant_fiber_is_translation_image_plus_C": true,
+      "normal_form": [
+        [
+          19,
+          "-2/15"
+        ],
+        [
+          35,
+          "-8/15"
+        ],
+        [
+          42,
+          "tau"
+        ],
+        [
+          43,
+          "1/3"
+        ],
+        [
+          48,
+          "-4/15"
+        ]
+      ],
+      "normal_form_Pfaffian": "a*tau",
+      "pure_linear_G_H_orbit_dimensions": [
+        6,
+        6
+      ],
+      "pure_linear_Poisson_rank": 2,
+      "pure_linear_full_G_stabilizer": "Ga x Gm",
+      "normal_form_isomorphism_condition": "(tau=0) iff (sigma=0)"
+    }
+  ],
+  "finite_group_computed_after_removing_ineffective_center": true,
+  "all_disconnected_stabilizer_elements_accounted_for": true
+}

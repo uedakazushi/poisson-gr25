@@ -1,0 +1,185 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.23
+\section{三次九次元成分の一般全局所環}
+\label{sec:fourfold-cubic-nine-local}
+
+定理\ref{thm:fourfold-R1-cubic-nine}の指定閉切片の長さだけでは、
+成分に沿う一般重複度は決まらない。
+本節では定理\ref{thm:fourfold-cubic-nine-orbits}の一般 $H$ 正規形
+\[
+                    p(r)=\Psi(1,1,r,-4)
+\]
+に沿って $r$ を残し、実際の群作用と合わせた全五十六方向の相対計算を行う。
+これにより、一般重複度と一般点での完成局所環を同時に決定する。
+
+\subsection{三つの法変数による有限表示}
+
+\begin{align*}
+ D(r)&=1692r^2-143r-1,& E(r)&=360r^2-223r-2,\\
+ a(r)&=\frac{2(7704r^3-1441r^2+28r-3)}{E(r)},&
+ b(r)&=-\frac{4320r^3-962r^2-253r-13}{E(r)},\\
+ c(r)&=\frac{1832r^2-528r-9}{E(r)}
+\end{align*}
+と置き、二変数三次形式
+\[
+ F_r(x,y)=D(r)x^3-3(9r-1)(40r+7)x^2y
+                  +(278r-33)xy^2-(90r-13)y^3
+\]
+を定める。$\mathfrak n=(x,y,z)$ とし、次の有限代数を用いる。
+\begin{equation}\label{eq:fourfold-cubic-nine-Artin-ring}
+ \mathcal A_r=
+ \frac{\Q(r)[x,y,z]}
+ {\bigl(F_r,\ xz+y^3,\ yz+a(r)x^2y+b(r)xy^2+c(r)y^3,\ z^2,
+                       \mathfrak n^4\bigr)}.
+\end{equation}
+ここで $\mathfrak n^4$ は次数四の十五単項式すべてを表す。
+
+\begin{theorem}\label{thm:fourfold-cubic-nine-local}
+非零多項式 $\Delta(r)\in\Q[r]$ が存在し、$\Delta(r_0)\ne0$ なら
+$p(r_0)$ における\emph{全} Poisson スキームの完成局所環は
+\begin{equation}\label{eq:fourfold-cubic-nine-relative-completion}
+ \widehat{\mathcal O}_{\mathcal P(Y_4),p(r_0)}
+ \simeq
+ \frac{\C[[h_1,\ldots,h_8,t]][x,y,z]}
+ {\bigl(F_{r_0+t},\ xz+y^3,\
+ yz+a(r_0+t)x^2y+b(r_0+t)xy^2+c(r_0+t)y^3,\ z^2,
+ (x,y,z)^4\bigr)}.
+\end{equation}
+同じ記述はその $H$ 軌道上でも成り立つ。
+$\Delta$ は、後述の全消去と座標変換で逆にした有限個の多項式の積として
+検証器が明示する。特に $r(2r-3)D(r)E(r)$ を因子に含むように取れる。
+
+従って $\mathcal C^{(3)}_9$ に沿う一般重複度は正確に十である。
+一般点で全局所環は Cohen--Macaulay、型は三であり、
+被約局所環は九次元正則環となる。
+冪零根基 $\mathfrak n$ は
+\[
+ \mathfrak n^4=0,\qquad \mathfrak n^3\ne0
+\]
+を満たす。一般法代数の Hilbert 関数は $(1,3,3,3)$ であり、
+$\Q(r)$ 上の socle は $\mathfrak n^3$、その次元は三である。
+\end{theorem}
+
+\begin{proof}
+まず全方向の相対座標を構成する。
+$K=\Q(r)$ 上で全百二十八個の Jacobi 二次式を微分すると、
+$p(r)$ での階数は四十四となる。
+七個の実際の $G$ 軌道方向、スカラー方向、
+\[
+                   p'(r)=\tfrac12\Theta_{17}+\Theta_{41}
+                                           +\tfrac12\Theta_{45}
+\]
+は九次元の空間 $T_r$ を張る。
+Jacobi 像を独立に張る四十四個の Euler 方向を $Y_r$、
+全 Jacobi 核の $T_r$ に対する三次元補空間を $N_r$ とすると、
+厳密な $K$ 線形代数によって
+\begin{equation}\label{eq:fourfold-cubic-nine-full-frame}
+ W_K=T_r\oplus Y_r\oplus N_r,
+ \qquad (\dim T_r,\dim Y_r,\dim N_r)=(9,44,3)
+\end{equation}
+を得る。選んだ全方向の Euler 係数は証明書に含まれる。
+
+$H$ の単位元を通り、安定化群の接方向に横断的な滑らかな八次元局所切片
+$S_H$ を選ぶ。実際の群作用を用いた写像
+\[
+ (h,r,v,n)\longmapsto h\cdot\bigl(p(r)+Y_rv+N_rn\bigr),
+ \qquad (h,r,v,n)\in S_H\times\A^1\times\A^{44}\times\A^3
+\]
+の微分は\eqref{eq:fourfold-cubic-nine-full-frame}により可逆である。
+有限個の分母と非零 minor を逆にした開集合では、この写像は対象点で
+\'{e}tale となる。Jacobi イデアルは実群作用で不変なので、
+引き戻した方程式のイデアルは $h$ に依存しない。
+従って八つの群方向は全形式環の滑らかな因子として戻せる。
+これは線形接空間だけを商にする操作ではない。
+
+残る四十七変数では、線形行基本変形により全百二十八式を
+\[
+            v_i+Q_i(v,n)=0\quad(1\le i\le44),
+            \qquad R_j(v,n)=0\quad(1\le j\le84)
+\]
+と書ける。$Q_i,R_j$ は二次式である。
+形式的陰関数定理により $v=v(r,n)$ は一意に定まり、$n$ の二次から始まる。
+全残余形式イデアルを $I\subset K[[n_0,n_1,n_2]]$ と書く。
+二次、三次、四次の順に陰関数を代入し、各次数以下の全単項式倍を含む
+厳密な線形代数を行うと
+\[
+ \dim_K K[[n]]/(I+(n)^3)=7,\qquad
+ \dim_K K[[n]]/(I+(n)^4)=10,\qquad
+ \dim_K K[[n]]/(I+(n)^5)=10
+\]
+を得る。さらに次数四の十五単項式それぞれについて、四次残余式の
+多項式結合であることを表す係数恒等式を証明書に保存する。従って
+\[
+                         (n)^4\subset I+(n)^5.
+\]
+
+この計算で用いた非零係数の分子、元から現れる分母、
+および後述の座標変換で逆にする係数をすべて $\Delta$ に含める。
+それらは非零な一変数多項式の有限集合なので、$\Delta\ne0$ である。
+すると $R=\Q[r,\Delta^{-1}]$ 上でも同じ係数恒等式が成立する。
+$r=r_0+t$ として相対完成環
+$B=\C[[t,n]]/I$ を取ると、上の包含は有限生成加群 $\mathfrak n_B^4$ に対して
+\[
+                 \mathfrak n_B^4=\mathfrak n_B\mathfrak n_B^4
+\]
+を与える。$\mathfrak n_B$ は Jacobson 根基に含まれるため、
+Nakayama の補題から $\mathfrak n_B^4=0$ となる。
+ここで消えるのは\emph{法イデアル}の四乗であり、
+パラメータ $t$ を含む全極大イデアルの四乗ではない。
+したがって未知の高次項は残らず、全相対形式環は三次以下の残余式と
+$(n)^4$ により正確に定まる。
+
+次に、証明書に示す可逆な線形変換と二次補正によって
+$(n_0,n_1,n_2)$ を $(x,y,z)$ に変換する。
+その線形部の行列式は
+\[
+                    -\frac{4r(2r-3)D(r)}{3E(r)}\ne0
+\]
+である。検証器は、変換した四つの式
+$F_r,\ xz+y^3,\ yz+a x^2y+bxy^2+cy^3,\ z^2$ と
+元の全八十四残余式が、$(n)^4$ を法として相互に生成し合うことを確認する。
+従ってこれは単なる Hilbert 関数の比較でなく、
+\eqref{eq:fourfold-cubic-nine-Artin-ring}そのものの同型である。
+群の八方向を戻せば\eqref{eq:fourfold-cubic-nine-relative-completion}を得る。
+
+$D,E$ を逆にした基底環上で、表示\eqref{eq:fourfold-cubic-nine-Artin-ring}は
+\begin{equation}\label{eq:fourfold-cubic-nine-free-basis}
+             1,x,y,z,x^2,xy,y^2,x^2y,xy^2,y^3
+\end{equation}
+を自由基底に持つ。実際、次数三以下の二十単項式のうち
+$xz,yz,z^2$、$z$ を含む六個の三次単項式、$x^3$ の計十個を
+与えられた式とその一次倍で一意に消去できる。
+この消去の対角係数は $1$ と $D$ だけであり、残る十単項式に関係はない。
+次数四以上は零なので、基底環上の階数は十である。
+これが相対完成環の有限自由性を与え、滑らかな九方向を局所化した
+一般点での長さ、すなわち成分の一般重複度が十と分かる。
+また九つの基底変数が正則列を成すため、全一般局所環は
+Cohen--Macaulay である。
+
+最後に socle を求める。
+$\mathfrak n^3$ は\eqref{eq:fourfold-cubic-nine-free-basis}の最後の三項を基底に持ち、
+socle に含まれる。それより低次の socle 元があれば、
+一次の $x,y$ 成分は二次独立性により消え、残りは
+$\alpha x^2+\beta xy+\gamma y^2+\delta z$ の形となる。
+$x,y$ を掛けた六条件から三係数を消去すると、非自明解の必要十分条件は
+次の三多項式が同時に零となることである。
+\begin{align*}
+ &-777600r^4+30888r^3-14361r^2+1777r-76,\\
+ &73260r^3+14843r^2-2426r+127,\\
+ &-64800r^3-2538r^2+749r-51.
+\end{align*}
+これらの $\Q[r]$ における最大公約数は $1$ である。
+従って socle は正確に $\mathfrak n^3$、その次元は三である。
+有限自由相対模型の各許された点でも同じ計算が成立し、型三が従う。
+\end{proof}
+
+\begin{remark}\label{rem:fourfold-cubic-nine-local-scope}
+完成環\eqref{eq:fourfold-cubic-nine-relative-completion}では
+$r_0+t$ を係数に残している。固定値 $r_0$ の Artin 環と
+九次元正則環との一定積であるとは主張していない。
+また $\Delta$ の零点はこの証明書の除外集合であり、
+全てが真の特異パラメータであるとは限らない。
+特に $r=0$ では $p(0)$ が別の既知成分にも属するため、
+一般模型をそのまま適用してはならない。
+本節はこの有限例外集合の全局所環を分類するものではない。
+\end{remark}
