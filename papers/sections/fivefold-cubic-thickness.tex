@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-07 / v0.29
+% 2026-12-08 / v0.35
 \section{根基曲線から出る十五次元成分と三重構造}
 \label{sec:fivefold-cubic-thickness}
 
@@ -101,7 +101,7 @@ $q_2$ でのLie次元一／二と上半連続性により、一般単位成分�
 定理\ref{thm:fivefold-seventh-component}の十七次元成分を加えた七成分は相異なる。
 本節の十五次元全成分は、それらすべてから次元により分離される。
 \end{proof}
-系\ref{cor:fivefold-fifteen-components}では、七つの共鳴由来全成分を加えてこの下界を十五へ強める。
+後続の共鳴点の構成を含む全成分数の下界は、系\ref{cor:fivefold-twenty-components}にまとめる。
 
 \begin{proposition}\label{prop:fivefold-rho-normal-representation}
 根基曲線の非零点は $q_{1/2}$ と $G$ 同型である。
@@ -160,7 +160,9 @@ $v\ne0,8$ において $q_*$ を $\widetilde P(0,v,1)$ へ移す。
 $v\to0$ の極限は根基点である。
 従ってこの深い境界では少なくとも四つの全成分が交わる。
 全局所次元十七と唯一の十七次元通過成分は第\ref{sec:fivefold-rho-one}節で決定する。
-下次元の全通過成分の尽性と全完成環は未決である。
+下次元を含む全被約形式枝と大域通過成分は、
+定理\ref{thm:fivefold-one-seven-passing}により正確七つで尽くされる。
+零基底への依存を保持した全primary構造と交叉の厚みは未決である。
 
 再現コードは \path{scripts/verify_fivefold_cubic_thickness.py}、
 証明書は \path{certificates/fivefold_cubic_thickness.json} に置く。

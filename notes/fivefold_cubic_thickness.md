@@ -1,6 +1,6 @@
 # 根基曲線から出る十五次元成分と三重構造
 
-2026-12-07 / v0.29。
+2026-12-08 / v0.35。
 証明の正本は `papers/sections/fivefold-cubic-thickness.tex`、
 `thm:fivefold-cubic-thickness` と `prop:fivefold-rho-normal-representation`。
 
@@ -76,8 +76,8 @@ v→0の極限がrho点なので、q*を含む第三成分もrho点を含む。
 lambda=1/2の全局所環を、lambda=2の三重環で代用しない。
 族の正確八接跳躍値と一般三重環の全成立域、lambda=1,3/2およびその反転対の
 全局所交叉は `notes/fivefold_rho_strata.md` に決定した。
-七つの共鳴由来15成分を加えた認証済み下界は15である。二トーラス型三成分は [全四軸環と大域同型](fivefold_rho_zero_torus.md) を参照。追加の平方零三重成分と全中心・葉は [負共鳴点の三重構造](fivefold_negative_point.md) を参照。
-負共鳴lambda=−1と−1/4の全環は [全三成分交叉](fivefold_negative_crossing.md) で決定済み。lambda=−1/2は [五次初期条件](fivefold_rho_zero_completion.md) により全局所次元15、lambda=1/2は [全十六法](fivefold_rho_one.md) により全局所次元17・HS重複度1・唯一17次元成分K17と決定した。両点の全通過成分と全厚みは未決。
+全成分数と各群の一般幾何は [五様体の現行整理](topics/fivefold.md) を参照。二トーラス型三成分は [全四軸環と大域同型](fivefold_rho_zero_torus.md)、平方零三重成分と全中心・葉は [負共鳴点の三重構造](fivefold_negative_point.md) を正本とする。
+負共鳴lambda=−1と−1/4の全環は [全三成分交叉](fivefold_negative_crossing.md) で決定済み。lambda=−1/2は全局所次元15で、[被約十形式枝と六大域成分](fivefold_zero_exhaustion.md) を決定した。lambda=1/2は全局所次元17・HS重複度1・唯一17次元成分K17を持ち、低次元枝も含む [全七形式枝・七大域成分](fivefold_one_positive.md) が決定済みである。零基底依存を戻した全相対primary構造と交叉の厚みは未決。
 
 ## 再現
 

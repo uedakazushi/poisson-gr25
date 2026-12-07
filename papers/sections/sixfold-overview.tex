@@ -1,0 +1,111 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.35
+\section{六様体の成分表と混合尽性の範囲}\label{sec:sixfold-overview}
+
+第\ref{part:common}部の基本成分を含め、全方向の成分性を認証した結果を述べる。
+以下の三十三という数は下界であり、固定部分や真に含まれる部分族の個数を加えたものではない。
+
+\begin{theorem}[三十三の相異なる既約成分]\label{thm:main-count}
+$\Pois(\Gr(2,5))$には次の33個の相異なる既約成分がある。
+\begin{enumerate}
+\item 表\ref{tab:bd}の17個の$r$型成分：27次元1個、25次元4個、24次元12個。
+\item $\Crat$、$\mathcal C_{\mathrm{ref}}=R(\Crat)$、$\mathcal C_+$、$\mathcal C_-$の四成分。
+いずれも26次元で、一般安定化群は有限。
+$\Crat$の一般階数は2、残る三成分の一般階数は6である。
+\item 種数4のBring曲線から得る26次元成分$\mathcal C_{\mathrm B}$。
+一般階数は6、一般安定化群は有限である。
+\item 可換冪零安定化群による26次元成分$C_{\mathrm{nil}}$。
+一般階数は6、一般軌道次元は20、安定化群の単位成分は$\mathbb G_a^4$である。
+\item 六パラメータ多項式族から得る26次元成分$C_4$。
+一般階数は4で、純20次元成分$\mathcal D_{20}$を$C_{\mathrm{nil}}$と共有する。
+\item 半中央正重み切片から得る26次元成分$C_{26,\mathbb G_a^3}$。
+一般階数は6、一般安定化群の単位成分は$\mathbb G_a^3$、一般$G/H$軌道次元は21/22である。
+四パラメータ有理族が指定点の全法方向を積分し、その完成局所環は$\C[[t_1,\ldots,t_{26}]]$となる。
+\item 特殊な三次元可換冪単群を固定する三次多項式族から得る26次元成分
+$C_{26,\mathbb G_a^3,2}^{(2,3)}$。
+一般階数6、一般$G/H$軌道次元21/22、一般安定化群の単位成分は$\mathbb G_a^3$である。
+安定化行列空間の総像次元2・共通核次元3により、直前の成分の型$(3,3)$と区別する。
+基点では全接27と二次障害による局所上界26を持ち、三次四変数族が下界26を与える。
+さらに、その全完成局所環は$\C[[u_1,\ldots,u_{26},d]]/(d^2)$であり、
+この点を通る成分は唯一で、一般重複度は2である。
+\item 第一境界点を通る正則有理四変数族から得る26次元成分
+$C_{26,\mathbb G_a^3,1}^{(2,3)}$。
+一般階数6、一般$G/H$軌道次元21/22、一般安定化群の単位成分は同じ型$(2,3)$の$\mathbb G_a^3$である。
+正規化群に安定な25次元線形空間を用いるproper incidenceにより、直前の成分と区別する。
+全四変数族上の第五接方向により、基点の全完成局所環も
+$\C[[u_1,\ldots,u_{26},d]]/(d^2)$、唯一成分・一般重複度2と決定する。
+\item 五パラメータ二次族から得る25次元成分$C_{25,4}$。
+一般階数は4で、$\mathcal D_{20}$を含み、軌道次元22の点を持つ。
+\item 五パラメータ有理族から得る25次元成分$C_{25,4}^{\mathrm{nl}}$。
+一般階数は4で、$\mathcal D_{20}$を含む。
+この成分と$C_{25,4}$の一般安定化群の単位成分は$\mathbb G_a^2$であり、一般軌道次元は22である。
+\item 次数6の一パラメータ族から得る25次元成分$C_{25,\mathrm{fin}}$。
+一般階数は4、一般安定化群は有限で、射影化は$G$の稠密開軌道を持つ。
+\item $(G\times\mathbb G_m)$軌道の閉包から得る23次元成分$C_{23,\mathrm{nr}}$。
+一般階数は4、一般$G$軌道次元は22で、射影化は$G$の稠密開軌道を持つ。
+全Poissonスキームはこの成分に沿って一般重複度8を持ち、一般に非被約である。
+その横断Artin環のHilbert関数は$(1,5,2)$である。
+\item 四パラメータ有理族と$H=G\times\mathbb G_m$作用から得る27次元成分$C_{27,6}$。
+一般階数6で、軌道次元22の滑らかな点を持ち、標準27次元成分と異なる。
+一般安定化群の単位成分は$\mathbb G_a$、一般$G$軌道次元は23である。
+\item 三パラメータ有理族と$H$作用から得る25次元成分$C_{25,6}$。
+一般階数6で、軌道次元22の点を持つ。四次障害による局所上界と有理族の次元下界が一致する。
+基点での完成局所環は$\C[[u_1,\ldots,u_{25},d]]/(d^4)$であり、
+全Poissonスキームはこの成分に沿って一般重複度4を持つ。
+\end{enumerate}
+$\Crat$と$R(\Crat)$は$\operatorname{Cone}\Gr(5,10)$に線形同型である。
+$\mathcal C_\pm$は二つの126次元既約表現内に含まれ、
+互いに負の行列転置で同型となる。
+次数5、階数$r=1,2,3,4$のstable bundleによるFO族の閉包は
+順に$\mathcal C_+,\mathcal C_{\mathrm{ref}},\Crat,\mathcal C_-$である
+（定理\ref{thm:all-stable-fo-components}）。
+任意の正の階数については、5を法とする剰余に従って同じ四成分へ還元する
+（系\ref{cor:all-positive-rank-fo}）。
+Cremmer--Gervais型の順向き・逆向きの点はそれぞれ$\mathcal C_-$、$\mathcal C_+$の滑らかな点であり、
+明示した三パラメータ族と$G$作用がそのZariski開近傍を覆う。
+\end{theorem}
+
+証明と明示式は第\ref{sec:bd}--\ref{sec:elliptic}節と
+第\ref{sec:heis-classification}節、第\ref{sec:nilpotent-component}節、
+第\ref{sec:rank-four-component}節、第\ref{sec:rank-four-twenty-five}節、
+第\ref{sec:nonlinear-rank-four}節、第\ref{sec:mixed-finite-stabilizer}節、
+第\ref{sec:nonreduced-component}節、
+第\ref{sec:mixed-rank-six-27}節、第\ref{sec:mixed-rank-six-25}節、
+第\ref{sec:pj-half-four-smooth}節、第\ref{sec:pj-half-two-component}節、
+第\ref{sec:pj-half-one-component}節に置く。
+
+\paragraph{純部分と固定部分。}
+定理\ref{thm:pure-exhaustiveness}により
+\[
+ (\Pois(X)\cap W_+)_{\mathrm{red}}=\mathcal C_+,
+ \qquad
+ (\Pois(X)\cap W_-)_{\mathrm{red}}=\mathcal C_-\cup\mathcal D_{20}
+\]
+と分類する。$\mathcal D_{20}$ は全空間の成分ではない。
+全トーラス固定部分は定理\ref{thm:torus-intro}、
+全Heisenberg固定部分は定理\ref{thm:heis-full}に従う。
+トーラス固定部分の十二成分はWeyl群で推移的に移り、その全群飽和は一つの標準成分となる。
+純部分の滑らかさ・被約性は全Poissonスキームの同じ性質とは区別する。
+
+\paragraph{混合成分を捕捉する有限問題。}
+第\ref{sec:classification-reduction}節の混合九十四変数問題に対し、
+第\ref{sec:mixed-fixed-atlas}節は実際の五つの一次元族と八点による捕捉を与える。
+第\ref{sec:mixed-positive-capture}節の正重み縮約と
+第\ref{sec:mixed-pj-relative}節の全相対模型は、全局所枝を有限方程式へ移す道具である。
+一般族を含む成分と、特殊パラメータだけを通る成分を区別し、
+全方程式の次数上限だけから最小素分解の完了を結論しない。
+中央閉切断の障害を全法錐の方向排除へ流用できない反例は
+第\ref{sec:mixed-isolated-borel}節、
+通常三次jetと分岐弧の違いは第\ref{sec:mixed-pj-cubic}節にある。
+
+\paragraph{全局所環と残る境界。}
+二つの型 $(2,3)$ 成分の一般二重構造と、両境界点の完成環
+\[
+ \C[[v_1,\ldots,v_{25},u,d,z]]/(uz,zd^2)
+\]
+は第\ref{sec:sixfold-local-completion}、\ref{sec:sixfold-boundary-completion}節で決定する。
+補助点 $q_{30}$ の全八法問題では、全五次初期条件を用いても
+局所次元が二十六か二十七かという問題が残る
+（第\ref{sec:sixfold-q30-completion}節）。
+これらの指定点での全局所解析と、混合成分全体の尽性は別の段階である。
+\par

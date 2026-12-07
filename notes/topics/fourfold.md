@@ -1,0 +1,43 @@
+# 四様体：全被約分類と残る交叉・軌道
+
+2026-12-08 / v0.35
+
+**全被約成分は正確33個であり、被約成分の探索をやり直す必要はない。** 個々の成分名・次元・一般階数・一般最高次数の表と尽性の依存先は [全分類ノート](../fourfold_full_classification.md) を正本とする。本書は残る研究の入口を整理する。
+
+## 次の具体的作業
+
+1. [C3_9 と C10 の交点](../fourfold_cubic_nine_intersection.md) で、全六法模型と既知二成分の局所 ideal を使い、交叉の厚み・他の通過成分を調べる。現在は指定点の全接14、局所次元10、`sJ≠0` 上の被約交叉が滑らかな H 軌道8であることまで決まる。七次初期台の二平面を完成環の二枝と同一視しない。
+2. `sJ=0` と最高次数低下の境界を解析する。[C3_9 の一般局所環](../fourfold_cubic_nine_local.md) が適用される非空開と、[商の定義域](../fourfold_cubic_nine_orbits.md) 全体を区別する。
+3. 三次八次元二成分が共有する三重根型七次元境界と、一次成分の modular 根型が変わる境界を調べる。[全アフィン帰属](../fourfold_affine_membership.md)、[三重根四族](../fourfold_affine_cube_membership.md)、[全安定化](../fourfold_affine_stabilizers.md) の具体族を使う。
+4. rank≤2 部分の厚み、成分交叉の全スキーム構造、全特殊軌道を決める。延長 fiber との関係は [制限と延長](extensions.md) の全核模型へ戻す。
+
+全33成分の被約尽性は、全スキームの厚み・全特殊軌道・各交叉の尽性を意味しない。固定最高項の fiber の長さを全成分の一般重複度と呼ばない。
+
+## 尽性の証明を確認するとき
+
+最初に [全分類ノート](../fourfold_full_classification.md) と主原稿 `thm:fourfold-full-reduced-classification` を読む。証明は一般点だけでなく、全最高次数の全点を有限個の閉全成分で覆う。
+
+| 必要な部分 | 個別ノート |
+| --- | --- |
+| 全56変数・開積・低次数補正 | [基礎模型](../intrinsic_fourfold.md)、[残余模型](../fourfold_residual.md)、[低次数補正](../fourfold_lt_corrections.md) |
+| 四次最高項の全八成分 | [四次分類](../fourfold_quartic_classification.md)、[成分認証](../fourfold_quartic_components.md)、[非零四次の尽性](../fourfold_quartic_nonzero.md)、[十次元成分](../fourfold_quartic_ten_component.md) |
+| 三次最高項の全 fiber・全境界 | [三次分類](../fourfold_cubic_classification.md)、[Gaussian の全チャート・五例外](../fourfold_gaussian_cubic_fibers.md)、[非Gaussian の全境界](../fourfold_cubic_boundary.md)、[G7 補正](../fourfold_g7_corrections.md) |
+| 二次最高項 | [半単純](../fourfold_quadratic_classification.md)、[冪零](../fourfold_nilpotent_corrections.md)、[零共変量](../fourfold_zero_covariant_corrections.md)、[零枝の帰属](../fourfold_zero_branch_membership.md)、[R1 全族の変形](../fourfold_R1_membership.md) |
+| 一次以下・rank4 の23部分の帰属 | [アフィン分類](../fourfold_affine_classification.md)、[成分認証](../fourfold_affine_components.md)、[全帰属](../fourfold_affine_membership.md)、[三重根四族](../fourfold_affine_cube_membership.md) |
+| rank≤2 | [全被約分類](../fourfold_rank_two_classification.md)、[次数](../fourfold_rank_two_degree.md)、[幾何](../fourfold_rank_two_geometry.md)、[二次](../fourfold_quadratic_rank_two.md)、[アフィン](../fourfold_affine_rank_two.md) |
+
+一般最高次数の別による個数は四次8・三次5・二次16・一次4であり、C11 の一般最高次数は二である。アフィン閉部分の23や rank≤2 部分の六つの被約成分を、全成分33へ加えない。
+
+## 局所環・同型・全安定化を使うとき
+
+| 研究対象 | 正本と適用範囲 |
+| --- | --- |
+| C3_9 の一般厚みと商 | [全三法局所環](../fourfold_cubic_nine_local.md)：Hilbert 関数 (1,3,3,3)、一般重複度10。[全同型](../fourfold_cubic_nine_orbits.md)：`sJ≠0` 上の商 A1×Gm と全安定化 Ga |
+| 一次新二成分 | [全安定化](../fourfold_affine_stabilizers.md)：Ga² と Ga×μ3。前者のスカラー同型は倍率一致、後者の非零スカラーは全て同型。一般重複度は3・11 |
+| 既存成分と境界の局所模型 | [開軌道](../fourfold_open_orbits.md)、[rank4 の全22変数 Pfaffian 開](../fourfold_rank_four_local.md)、[rank2 の全局所模型](../fourfold_rank_two_local.md) |
+
+全22変数模型を使う際も特殊定数層を除外しない。一般点での正則性・全安定化を除外境界へ自動的に延長しない。
+
+## 再現と確認範囲
+
+証明は [主原稿](../../papers/poisson-gr25.tex)、実行方法は [四様体の再現手順](../../docs/reproduction/fourfold.md)。各個別ノートの定理ラベル・スクリプト・証明書を入口にする。v0.35 は整理版であり、この整理によって各定理を改めて証明・再計算したとは扱わない。

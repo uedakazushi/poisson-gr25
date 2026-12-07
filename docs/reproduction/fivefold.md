@@ -1,0 +1,170 @@
+# 五様体の再現手順
+
+2026-12-08 / v0.35
+
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.35で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
+
+[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、L/Vの帰属が分かる全正fiber標本を入口にしたx19≠0チャートの分解である。全成分数の下界20とQ000の局所次元17〜24は既存の確定範囲であり、全尽性は未決。
+
+## Q000からの最短再開
+
+全127式を生成する計算と、標本・チャートの適合式を使う計算を選ぶ。これらの通常照合は既存証明書を上書きしない。
+
+```sh
+python3 scripts/verify_fivefold_positive_model.py
+python3 scripts/verify_fivefold_component_directions.py
+python3 scripts/verify_fivefold_linear_cover.py
+python3 scripts/verify_fivefold_global_syzygies.py
+```
+
+全idealの作業用出力は次で得る。`build/` は追跡しない。
+
+```sh
+mkdir -p build
+python3 scripts/verify_fivefold_positive_model.py --export build/q000-positive.sing
+```
+
+`component_directions` はL/Vの全25正法座標と像補正を再構成し、全Jacobiと独立再生成した127式への代入をQ(√7)上で確認する。両者ともx19=1/4、x4=0で、重み付き倍率ε=4によりx19=1へ移る。これは実在標本の確認であり、チャート全体の分解ではない。模型の再構成に必要な他スクリプトはPython importで呼ばれるので、先に全検証器を手動実行する必要はない。
+
+## 定数交叉と零基底の実標本
+
+`verify_fivefold_constant_intersection.py` は全原点安定化群の一般行列と一次jet、二元形式の全線形・shear変換、L/V標準形の全評価恒等式、四小行列式、全定数直線の包含と八次元稠密性を検証する。`verify_fivefold_constant_determinantal.py` は小行列式・Hilbert–Burchのsyzygy・全Segre正規化写像・三積式・六導手恒等式・局所根被覆・三単根標本の座標軸idealを有理数上で再構成する。整性・全正規化・導手・一般三単根領域の完成環には本文の証明を併用し、別担当も証明を読解監査した。両検証器は証明書生成と通常照合がPASSした。全正規化の積表・自由加群表示も生成・通常照合がPASSした。別担当も全正規化の証明とコードを独立監査し、通常検証を実行してPASSした。
+
+## x4軸の実点の全局所上界20
+
+`verify_fivefold_x4_point.py` は全126 Euler方向から微分階数97・全接29・G/H軌道11/12・全H法17を再構成する。14二次式、真正な追加35初期三次式、Q上の七閉集合による被覆を全包含と三乗所属で検証する。標数32003で各制限の完全な標準基底を計算し、先頭単項式からも次元8/8/8/6/6/6/7を独立確認する。全分母が同素数と互いに素であることと、各次数の関係行列の階数不等式により、標数零の法次元≤8、全局所次元≤20を得る。全方向からの通常照合を別担当も独立実行し、本文の局所積分解・三次初期式・Q被覆・Hilbert関数比較を読解監査した。通常全再計算・証明書照合はPASSした。七つの全形式枝や正標数と標数零の次元一致を主張しない。
+
+
+## 全syzygy加群と大域適合式
+
+`verify_fivefold_global_syzygies.py` は全重み三模型を有理数から再構成する。既存753次非零小行列で有理数上のsyzygy基底を定義し、303本の一次係数と103本の選択二次係数の生成性に使う6082次小行列式を標数32003で再計算する。剰余は10370である。303四次式の独立性に使う1081次小行列式の剰余は25127である。全分母は32003と互いに素。Q上の上界6082と生成次数2/3のTor論証を併用し、有限体の非零性をQ上の下界へ用いる。証明書生成・通常照合はPASS、別担当がTor・局所化ideal等式・大域根基一致・四次独立性を読解監査した。最小追加本数103や有限体での消失の標数零への持上げは主張しない。証明書は選択小行列の添字を保持し、巨大な有理係数展開を保存しない。Python・python-flintを使用し、Singularや探索キャッシュは不要。
+
+
+## 通常照合のコマンド
+
+着手課題に必要な検証器を選ぶ。これは一括実行を必須とする順序ではない。
+
+```sh
+python3 scripts/verify_intrinsic_fivefold.py
+python3 scripts/verify_fivefold_radical_fixed.py --singular Singular
+python3 scripts/verify_fivefold_full_local.py --singular Singular
+python3 scripts/verify_fivefold_constant_strata.py
+python3 scripts/verify_fivefold_first_obstructions.py --singular Singular
+python3 scripts/verify_fivefold_quadratic_obstructions.py --singular Singular
+python3 scripts/verify_fivefold_cubic_obstructions.py
+python3 scripts/verify_fivefold_radical_direction.py --singular Singular
+python3 scripts/verify_fivefold_rank_three.py
+python3 scripts/verify_fivefold_linear_cover.py
+python3 scripts/verify_fivefold_global_syzygies.py
+python3 scripts/verify_fivefold_compatibility_bound.py
+python3 scripts/verify_fivefold_positive_model.py
+python3 scripts/verify_fivefold_constant_core.py
+python3 scripts/verify_fivefold_constant_intersection.py
+python3 scripts/verify_fivefold_constant_determinantal.py
+python3 scripts/verify_fivefold_component_directions.py
+python3 scripts/verify_fivefold_x4_point.py --singular Singular
+python3 scripts/verify_fivefold_kernel_boundary.py --singular Singular
+python3 scripts/verify_fivefold_kernel_stabilizers.py
+python3 scripts/verify_fivefold_kernel_casimirs.py
+python3 scripts/verify_fivefold_kernel_moduli.py
+python3 scripts/verify_fivefold_casimir_field.py
+python3 scripts/verify_fivefold_affine_nonintegrable.py
+python3 scripts/verify_fivefold_cubic_thickness.py
+python3 scripts/verify_fivefold_affine_thickness.py
+python3 scripts/verify_fivefold_affine_moduli.py
+python3 scripts/verify_fivefold_rho_strata.py
+python3 scripts/verify_fivefold_rho_leaves.py
+python3 scripts/verify_fivefold_negative_point.py
+python3 scripts/verify_fivefold_negative_crossing.py
+python3 scripts/verify_fivefold_rho_stabilizers.py
+python3 scripts/verify_fivefold_rho_zero.py
+python3 scripts/verify_fivefold_rho_zero_completion.py
+python3 scripts/verify_fivefold_rho_zero_torus.py
+python3 scripts/verify_fivefold_rho_one.py
+python3 scripts/verify_fivefold_torus_geometry.py
+python3 scripts/verify_fivefold_torus_moduli.py
+python3 scripts/verify_fivefold_zero_decomposition.py
+python3 scripts/verify_fivefold_zero_global.py
+python3 scripts/verify_fivefold_one_branches.py
+python3 scripts/verify_fivefold_one_positive.py --singular Singular
+python3 scripts/verify_fivefold_one_moduli.py --check
+python3 scripts/verify_fivefold_one_stabilizers.py
+python3 scripts/verify_fivefold_one_m_leaves.py
+python3 scripts/verify_fivefold_one_leaves.py
+python3 scripts/verify_fivefold_zero_residual.py
+python3 scripts/verify_fivefold_zero_b_open.py
+python3 scripts/verify_fivefold_zero_exhaustion.py
+python3 scripts/verify_fivefold_sp_geometry.py
+```
+
+## 検証器の範囲
+
+| 検証器 | 厳密計算と本文の証明への入力 |
+| --- | --- |
+| `verify_fivefold_constant_strata.py` | 全126基底の別開座標、半単純水平定数の群作用、全パラメータの微分行列の単位操作と跳躍ideal(α−1,β−1)、全450括弧像上の次の微分と127次元障害商を検証。Bianchiの全重み帰納法で生成本数上限127を得る。高次生成式全展開・最小素分解は未実施 |
+| `verify_fivefold_first_obstructions.py` | 全126基底から22正重み法方向と最初の三二次障害を再生成。Hessian階数18/10/10、共通radical次元1、三つの7×7小行列式のP2上の共通零点不在を三chartのunit idealで検証。incidence次元とCI・Serreの証明を併用し、正規整完全交叉dim19・次数8を得る。全Poisson局所ideal・全通常接錐の既約性は主張しない |
+| `verify_fivefold_quadratic_obstructions.py` | 全126方向・全28法・全406偏極対から通常二次57式=3xx+48xy+6yyを再構成。零重み交叉81対の消滅、平方零nilradicalの余核表示、双対行列の二射影chartの加群等式から全M階数3/2/0と支持K≅A3を検証。二次障害環と全接錐を区別 |
+| `verify_fivefold_cubic_obstructions.py` | 全126方向から重み三の108係数、raw rank59、二次倍66、新49=48xy+純三次1を再構成しideal生成の両包含を検証。K制限ideal、rank3開の45適合minor、e12の第二jetと第三jet不整合、六次拡大minor値−58/3を確認。零重み復元の全接錐排除と局所上界31は本文の重み証明を併用 |
+| `verify_fivefold_radical_direction.py` | K上の全六法閉制限を全重み8まで計算し、h(h+rs)の二A3枝と原点支持の平方零nilradical長さ2を決定。実三族の全126接17/16・G15/H16・族込み17/16から新17/16全成分を認証。既存T固定成分の全点G≤12による分離は本文を併用。rho曲線の全Jacobi、全四法制限と自由因子不存在も検証 |
+| `verify_fivefold_rank_three.py` | 全重み三式をQ上で再構成。固定22×6線形切断、全Jacobian小行列式と45六次適合式について、次数10の選択3003次小行列式をmod32003で再計算。分母と非零値を確認し、本文の射影次元・Serre・全接錐の論証により必要CI18の正規整性と全局所次元≤29を得る |
+| `verify_fivefold_linear_cover.py` | 次数二759×1056行列の階数753を有理数上の上界と非零小行列式で証明し、十九個のBℓM=ℓ²IをQ上の全係数で照合。全チャートとnilmodule有限核の長さ17は本文の加群論を併用 |
+| `verify_fivefold_compatibility_bound.py` | 全重み三を再構成し、22×11切断の単射性、198次小行列式6599と次数五の3003次小行列式28518（mod32003）を再計算。有理定義の330一次syzygy、全非零切断点rank3、射影次元論と全接錐への持上げにより全局所上界24 |
+| `verify_fivefold_positive_model.py` | 零基底の全25正法方向と像88方向、全127生成式（重み別3/49/64/11）、全次微分の階数、五つの標本の直接Jacobiを再構成。全ideal生成性は本文のBianchi帰納。`--export build/q000-positive.sing`で全idealを任意出力。全相対零重み依存や最小生成本数は主張しない |
+| `verify_fivefold_constant_core.py` | 十七成分のEuler標本・評価写像の十次非零小行列式、Ga成分の全三パラメータ評価、L/Vの全係数変換とγ退化を確認。全A10/定数直線の含有と十九通過成分は本文の優越性・閉性・既存成分認証を併用 |
+| `verify_fivefold_kernel_boundary.py` | q*の全126固有方向、像107・軌道15・法4、全重み8までの有限像消去、全ideal=(XY,XZ,XT,YZ,ZT)をSymPy/Singularで確認。三枝の実標本の全接17/16/16、G/H15/16、Euler縮約階数22/32/28と対合を再計算。本文と併せ独立な16次元成分・正確三通過成分・滑らかな交叉を得る |
+| `verify_fivefold_kernel_stabilizers.py` | 全126方向からP17を再生成し、Q[r,s,c,c^-1]上のLie恒等式、実大域行列の交代形式保存、有理ODE・初期値・Jと正規化公式を確認。三標本では全チャート多項式の引戻しを照合。同型の十分条件と一パラメータH表示を検証し、必要性と全有限群は次の検証器・本文で扱う |
+| `verify_fivefold_kernel_casimirs.py` | 二既存証明書の完全Euler係数から全パラメータJacobiとPfaffianを再計算。三次切断125次元・微分写像rank124、全係数のG、alpha=F dG−3G dF、pi(alpha)=0を確認。三新成分の一般元の大域有理Casimirを本文のH飽和と組み合わせる |
+| `verify_fivefold_kernel_moduli.py` | 全126方向からの再構成、全テンソル変換、任意GL2・根基倍率の共変性、二元三次式と判別式、実際のS3生成行列・倍率±1・群関係を有理数上で確認。全同型の必要性・尽性は本文の順序付き二平面の内在的復元と併用し、crs≠0でH分類J、G分類(J,c⁴)、全群μ3/S3を得る |
+| `verify_fivefold_casimir_field.py` | 既存Casimir証明書を再生成して完全照合。三族のGの縦次数2、全パラメータの指定基底点での二次式、Q[t]上の非零行列式を確認。本文の幾何学的整性・相対代数閉性から全中心C(f)、一般Uファイバー一葉を得る |
+| `verify_fivefold_affine_nonintegrable.py` | 全126方向から五族を再構成、全Jacobi、Ga1固定、Q(p,q,s,t,γ)上のH＋族rank17、全六法方向の三次初期26式とGB・冪所属・Artin長15、Q(p,q)上の全Jacobi微分rank105を確認。本文と併せ新17全成分・一般重複度5≤m≤15を認証。全座標変換も検証し中心C・指数関数の稠密葉の証明を支える |
+| `verify_fivefold_cubic_thickness.py` | rhoの全126重み方向と16法表現、実qλ族、全接16・軌道14・族込み15、全パラメータの二次補正とt³可除性・非零三次障害を有理数上で確認。本文の相対陰関数定理と両包含から全完成環C[[14,z,t]]/(t³)、新15全成分・一般重複度3を得る |
+| `verify_fivefold_affine_thickness.py` | Q(p,q)上の全105像と4法を再構成。定数Artin環Aの全乗法・Hilbert(1,4,7,3)・長15・socle4、A係数の全Jacobi、全Euler係数の基点正則性と126微分同型を確認。本文の全射と全次数Hilbert上下界から全完成環C[[17]]⊗A、唯一成分・CM型4・一般重複度15を得る |
+| `verify_fivefold_affine_moduli.py` | 基底零因子、実大域行列、全十括弧の全パラメータ変換、正規形、H不変量(D,Z)とG不変量(D,A,B)、Gaと特殊反転有限商、t=0の多項式Casimir座標を確認。全同型の必要性は本文の全自己同型還元と併用 |
+| `verify_fivefold_rho_strata.py` | Q[lambda]の全重みSmith形から正確8接層。正常化群の全係数と反転、全lambda同型、二共鳴点の109像方程式の厳密消失と残余両包含、primary交叉、新15成分の全接・軌道と負共鳴のH Lie特性多項式を確認。rho由来の成分を認証（現在の下界20は他の認証結果と併合） |
+| `verify_fivefold_rho_leaves.py` | qlambda全族と二共鳴代表の多項式積表示・逆写像・全括弧、負共鳴代表の全PfaffianとCasimir・有理逆写像を確認。二次/三次切断表示と本文の有理座標体から四成分の全中心C(h)、指定開の全葉、一般閉包の有理性を得る |
+| `verify_fivefold_negative_point.py` | 全126方向の109像・15軌道・2法、全二次像商rank3と非零minor、Poisson直線と各軌道を確認。Nakayamaを併用して全環C[[15,x,y]]/(x,y)²、一般重複度3・CM型2・独立な15次元成分を認証。全多項式座標・中心・標準chart葉・一般有理閉包も確認 |
+| `verify_fivefold_negative_crossing.py` | 二トーラス全126重み、108像・14軌道・4法、zv/zwの全二次像商、正重み≤12の全消去・61項Eulerグラフと全95残余係数、ideal=(t³,t²w,v²w,tv)、primary交叉とHilbert/CM型3を検証。零重みの単元持上げを併用し全I=(zv,zw,tv,v²w,t²w,t³)、正確三枝・交叉長1/2/2を得る |
+| `verify_fivefold_rho_stabilizers.py` | 四点の全Lie核と全中央化群の126Euler係数を検証。重複固有値とp0の根基shearも保持し、有限部分を含む全G/H群μ3/Gm、μ4/(Gm×μ2)、1/Gm、1/Gmを得る。全非零スカラー同型とp3法方向のμ3作用も確認 |
+| `verify_fivefold_rho_zero.py` | 全126方向のT作用、13軌道・7法・106像、非零重み像90方向の消去、固定23変数の全246係数と72式の線形包一致、全二次/三次像消去・八二次と真正三次初期式、根基五線形空間を確認。有限型étale模型と中間評価15〜16・一般安定化Gm包含を本文と併せ証明。下記五次検証で局所次元15を確定し、全被約枝の尽性はzero_exhaustionの本文・検証器で扱う |
+| `verify_fivefold_rho_zero_completion.py` | 全106像を五次まで消去し、多項式倍を含む切断Macaulay閉包を再構成。元の残余係数の明示多項式線形結合でx2²x5³をm6を法として証明。必要初期ideal17本GB・法次元2、実二パラメータ族＋G軌道の階数15を確認し、全局所次元15を得る。全被約枝はzero_exhaustionで尽くし、全primary構造は未決 |
+| `verify_fivefold_rho_zero_torus.py` | 実eta曲線の全Jacobi、Sp4共役、全126方向とT²固定9方向、105非零重み像消去、全7変数10式から四軸idealへの両包含、全normalizerと原始指標・アンカー正規化、四軸の大域三クラス、一般全群・節点自己交叉を検証。一般15接と実15族により新三全成分を認証 |
+| `verify_fivefold_torus_geometry.py` | 三実直線の全Euler/Jacobi、全非零tの双方向有理逆変換と全十括弧、rank4の全Pfaffian、整数核と中心・葉の算術層を支える係数行列階数を確認。全中心・葉の完全性とvery generalへの移行は本文の格子証明、rho積型との双有理非同型はGoodearl--Launoisの一次資料を併用 |
+| `verify_fivefold_torus_moduli.py` | 全126Jacobi列・全15G方向のQ[t] Smith形から四軸全tの軌道13/14と全接跳躍を確定。外積Weyl作用・全32 transporter idealの両包含を検証。全同型・有理商・節点正規化の連結二重被覆と符号線束は本文を併用 |
+| `verify_fivefold_rho_one.py` | 全16法二次障害41式・225GB、唯一最大標準五座標空間と最高次元素点の一次生成証人を再構成。既知K17所属と併せ局所次元17・HS重複度1・唯一17通過成分を証明。零基底15変数18式と正像80の六ブロックを再構成し、全有限再帰を支える。全零依存を持つ相対残余idealは未展開・未分解。正13法zero fiberの全展開はone_branches検証器で扱う |
+| `verify_fivefold_zero_decomposition.py` | 全23変数72式を再構成し、dと原点単元だけを用いて16像を消去。全32残余の正確三枝分解・原点正則Euler族・全Jacobi・全接15・共通線全接19を確認。d=0側の二因子関係も七つの単元消去と明示所属恒等式で検証。飽和・pinch正規化とconductorは本文を併用 |
+| `verify_fivefold_zero_global.py` | Sp4最大トーラスへ共役した三直線・全126接・全15Lie方向・一般rank4を検証。W(C2)全8元×9比較の72 transporter idealを厳密に解き、二大域クラス・有理商・全一般安定化群を認証。全成分性と既知成分との分離は本文を併用 |
+| `verify_fivefold_zero_residual.py` | 全23変数72式をEuler模型から再構成し、d=b=0の全式をa≠0・a=0へ分け、三つの被約閉包と除外境界の包含を確認。全多項式Euler族、七法素ideal、pinch正規化と全一般重複度1を検証 |
+| `verify_fivefold_zero_b_open.py` | d=0,b≠0の全像9方向と法2方向を単元消去し、全idealを(gQ,eH)へ簡約。rho三重枝と三被約枝の分解、全Euler族、全126接・15Lieと族微分を検証 |
+| `verify_fivefold_zero_exhaustion.py` | 残余六族のH1PS同変性と、二Sp型・四T型代表族への全係数移送を確認。既存d開三枝と合わせた十形式枝・六大域成分、全HS重複度15への論証は本文を併用 |
+| `verify_fivefold_sp_geometry.py` | 三直線全非零パラメータのlog-canonical五トーラス、全10括弧・双方向逆写像・Pfaffian・整数核を検証。零パラメータの中心と非退化行列も別計算。全中心・葉は本文と既知のlog-canonical理論を併用 |
+| `verify_fivefold_one_branches.py` | 非零冪零曲線の全Jacobi・全接16/GH14/14・全二法と三次障害、真のSL2零部分表現を再構成。正13法の全像補正262単項式と全715残余を125独立式に圧縮、次数≤9・重み≤10を検証。`--export-singular`で全有限idealを出力。全(t³)と全被約枝帰着は同変性・重み・本文証明を併用 |
+| `verify_fivefold_one_positive.py` | 上記全125式を再構成し、重み3/4の根基、零Sym³上の二閉制限の全ideal等式、非零Sym³チャートの三所属証人と二グラフを有理数上で確認。全六枝への全式代入、全126接・15Lie・外積縮約とPoisson rank4の標本、M全族の安定化恒等式、L/Vの全Lie核を照合。SL2による全チャート捕捉・六正枝から七形式枝・七大域成分・新三成分の分離は本文の証明を併用。Singular 4.4.1を使用 |
+| `verify_fivefold_one_moduli.py --check` | M全模型・125式、shearとSL2同変性、全zでG/H/族14/15/16のSmith、全正規化群の列と比率の排除、四全係数ideal・z±1の全群関係を検証。全同型の必要性と一般商の降下は本文。通常照合は--check、無指定は証明書生成 |
+| `verify_fivefold_one_stabilizers.py` | L/V標本の全Euler共役、全正規化群の両成分、根基shearを含む必要十分条件、中央μ2商と全群の積法則・スカラー指標像を厳密検証 |
+| `verify_fivefold_one_m_leaves.py` | M全正規形のEuler復元、全Jacobi・五Pfaffian・中心微分・双方向有理逆写像・全六相対括弧・非退化PfaffianをQ(s,k)上で検証。対数部分体の全括弧と二次拡大式、s=0のDarboux対も検証。全中心・全fiber・拡大次数は本文を併用 |
+| `verify_fivefold_one_leaves.py` | L/Vの全126 Euler共役とJacobi、対数積型／有理fiber型の全括弧、双方向逆写像、相対行列式、VのDarboux対をQ(√2)上で確認。全中心・全fiberとLのDarboux不存在は本文を併用 |
+| `verify_fivefold_full_local.py` | 全126基底の次数分解10/35/45/31/5、指定定数点の全接38・軌道10、全像88のブロック行列と全28法、有限再帰の有理標本評価を検証。Ga4標本の37二次障害と三層の飽和・Hilbert計算から全局所次元≤24。全362式の単項式展開・最小素分解は未実行 |
+| `verify_intrinsic_fivefold.py` | 全126 Euler基底、全8001偏極括弧のrank450、Borelの8生成元の共通核2、全接79/68。全T固定ideal7式と8直線のscheme一致をHilbert級数と評価階数で検証。Weyl二軌道、二標本の全接16・軌道12・族込み16、Gaussian全接21、Ga4固定25方向と35二次式を検証 |
+| `verify_fivefold_radical_fixed.py` | Ga4固定全25方向、Sp4同変三次式座標、35/45式・Hessian表示、J0²⊂I、Veronese annihilator、144加群関係、正確Hilbert級数、scroll sliceの全ideal一致、全接35/48と非Gaussian rank2標本を再生成。素性・正規性・全次数module同定は本文の幾何証明を併用 |
+
+## 証明書と確認状態
+
+`verify_fivefold_one_moduli.py` だけは**通常照合に `--check` が必要**であり、無指定は証明書生成となる。ほかの五様体検証器は原則として無指定が通常照合、`--write` が再生成である。正13法の全idealは `python3 scripts/verify_fivefold_one_branches.py --export-singular build/k1-positive.sing` で出力できる。個別の引数はCLIの `--help` でも確認する。
+
+Q000の十九線形チャート、全適合条件、全正fiber、共通定数退化、上記の定数交叉・全正規化・実標本・大域syzygy・x4実点は生成と通常照合がPASSした。十九個のBℓM=ℓ²IはQ上の全57加群恒等式を確認する。nilmoduleの有限核の長さ17は次数二の一致と低次数生成性の証明を併用する。全正fiberは重み6/7の次微分の単射と重み8の標的零を確認し、Bianchi帰納で全idealの生成性を得る。十九チャート上の消去後次数2/3/5/8/9も確認済みである。全相対零重み依存の分解はこれらの計算に含まれない。
+
+適合条件の330一次syzygyはQ上の逆行列で定義し、分母が32003で可逆なことを確認する。198次・3003次の小行列式6599/28518から、全非零切断点のrank3と射影次元論を経て全局所上界24を得る。rank_three検証器の3003次小行列式30475/14038は必要CI18の正規整性と中間上界29を支える。有限体での消失を標数零の階数上界へ移さない。x4実点の上界20をQ000の上界24に置き換えない。
+
+K閉制限とq*の全完成環は、全126方向・重み8までの像消去と平方自由単項式idealの両包含を再計算する。Euler外積縮約階数22/32/28は別実装のQ上のRREFでも一致した。全相対積分解・三枝の大域帰属、K由来成分と既存T固定成分の全点G≤12による分離は本文を独立点検した。rhoへの閉制限の二重線は二被約枝が接する効果であり、一般重複度ではない。
+
+K由来成分の全同型では、基底幾何の復元とGL2共変性・有限群生成を併用する。Lieの有理正規化だけの検証器はJ一致の十分性を扱い、必要性と全有限群はkernel_moduliの本文で補う。Casimir計算は保存した全Euler係数を入力として全パラメータJacobi・Pfaffian・三次切断線形系を再計算し、全中心と一般葉への移行は幾何学的整性・相対代数閉性の証明を用いる。
+
+Ga1固定17成分は、affine_nonintegrableの二・三次障害による上下界と、affine_thicknessのArtin上の全Jacobi解・次数毎Hilbert上下界を区別する。後者で長さ15、唯一成分・一般重複度15が確定する。全同型、全群、t=0の中心と葉、rhoの全接層・共鳴交叉・中心と葉は、それぞれ全パラメータ恒等式、像消去の一意性、全自己同型への還元を独立に点検した。
+
+負共鳴・k=0では、全平方零環へのNakayama、二トーラスと単元による零重み復元、全中央化群（根基shearを含む）からの有限群排除を点検した。全23変数72式のd開、d=b=0、d=0かつb開を合わせた十形式枝・六大域成分は、全有限模型の恒等式と原点正則グラフに基づく。逆元を含む式を形式べき級数へ無条件に代入しない。全H1PS同変性、Sp二族・T四軸への全係数移送、十一段消去と五残余の短形を独立照合した。全primary構造・埋込素は未決。
+
+k=1の全125式は、全チャート・Veronese錐を含む閉制限idealの交叉、SL2同変形式模型の正重みによる代数化と完成後の整性を点検し、六正枝から七形式枝・七大域成分へ進む。M/L/Vで全接16/15/15、G14、H15、外積縮約36/30/26を全Euler標本から別計算した。全零基底への依存を持つ相対primary構造は未決であり、閉fiberの厚みを一般厚みへ移さない。
+
+Mの同型・全群・葉とL/Vの全群・葉は、生成と通常照合がPASSした。Mの四全係数idealと正規形は別のrho作用実装でも一致し、z=±1の異なるH群中心と商の降下を点検した。葉の計算は全有理括弧・双方向逆写像・非退化行列を確認し、全fiberの非空性・連結性は本文の証明による。Mの対数部分体の指数二を全関数体の対数表示と読み替えない。LのDarboux不存在はGoodearl–Launoisの一次結果と本文の定数項証明を併用する。
+
+五様体の固定schemeでは、全次数Schur/Borel–Weil全射、RRの次数上界による七値比較、144加群関係の全次数生成を独立点検した。計算の範囲表にある固定scheme・有限jet・閉制限の結論を全Poissonスキームへ拡張しない。形式証明器・外部査読・包括的新規性確認は未実施。

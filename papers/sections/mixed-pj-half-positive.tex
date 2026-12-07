@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-06 / v0.10
+% 2026-12-08 / v0.35
 \section{半方向の十八次元軌道を通る全成分と正重み九変数模型}
 \label{sec:mixed-pj-half-positive}
 
@@ -216,13 +216,16 @@ $\langle E_{13},E_{20},E_{23},E_{40}\rangle$をこの四次元部分代数へ共
 その指定標本は全Poissonスキームの滑らかな点である。
 $P_1,P_2$の指定標本も標準成分に属するが、全接28・局所次元27の特異点であり、
 命題\ref{prop:pj-half-boundary-lines}の実直線により別の全成分も通る。
-全族の標準成分への包含と、追加成分の同定は未決である。
+命題\ref{prop:pj-half-all-linear-standard}により $P_1,P_2$ の全族も標準成分に含まれる。
+指定標本 $r_1,r_2$ を通る追加成分は
+定理\ref{thm:pj-half-one-component}、\ref{thm:pj-half-two-component}で同定し、
+定理\ref{thm:sixfold-boundary-completion}で両点の全完成環を決定する。
 
 $P_4$の標本では全接空間26から$H$軌道22を除くと4法変数が残る。
 第\ref{sec:pj-half-four-smooth}節で全四方向を有理族へ積分し、
 その点が新しい26次元成分の滑らかな点であることを証明する。
 従って$P_4$の族全体もその成分に含まれる。
-残る$P_1,P_2$の全局所問題と、各枝の特殊部分を通る追加成分は未決である。
+指定標本の全局所環とは別に、各枝の残る特殊部分を通る全成分の尽性は未決である。
 計算資産は\path{scripts/verify_mixed_pj_half.py}と
 \path{certificates/mixed_pj_half.json}に置く。
 全有理数計算と多項式idealの照合であり、形式証明器による検証ではない。

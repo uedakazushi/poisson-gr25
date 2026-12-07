@@ -1,0 +1,78 @@
+# 五様体：全成分尽性の現行課題
+
+2026-12-08 / v0.35
+
+**全126方向で認証済みの全成分は少なくとも20個で、全尽性は未決である。** 次元分布は `21,17×2,16×5,15×12`。既知 rank4 の十九成分は Q000 を通るが、未知成分の一点捕捉は証明していない。全成分は非零定数空間 A10 と交わる。
+
+## 次の具体的作業
+
+最初に [全正 fiber](../fivefold_positive_model.md)、[十九線形チャート](../fivefold_linear_cover.md)、[L/V の定数交叉と実際の正法曲線](../fivefold_constant_intersection.md) を読む。第一着手先は **x19≠0** である。
+
+1. 保存された L/V 二曲線の正法座標 `x(ε)=εv, y(ε)=ε²w` を、`x19=1` のチャートへ入れる。両者は `x4=0, x19=ε/4` で、ε=4 の標本では `y_L=(−16,0,0), y_V=(−7,0,0)`。全127式と成分帰属を確認済みの具体標本として使う。
+2. `BℓM=ℓ²I` により y を消去し、**重み四・五を含む全127式**の局所 ideal を調べる。[大域 syzygy による410適合式](../fivefold_global_syzygies.md) は、K 外の重み三模型を共通に扱う道具として使う。
+3. 二標本の周囲で全局所枝・その次元・既知成分への帰属を決める。正法 fiber の枝と大域成分が一対一とは仮定せず、具体的な群共役と閉包を比較する。
+4. 他の十八チャートとの重なり、K 上を合わせ、零重み三方向の依存を戻す。Q000 の閉 fiber の分解だけで Y5 全体の尽性を結論しない。
+
+この順序は、L/V の所属が分かる標本が x19 非零開にあるためである。x4 開の一括分解は未完であり、同開全体を分解済みとしない。最初の達成基準は二標本を通る全枝と既知成分との対応で、最終目標は特殊定数層も含む全成分の捕捉・尽性である。
+
+## Q000 の現在の模型と限界
+
+| 対象 | 確定事項 | 正本・限界 |
+| --- | --- | --- |
+| 全相対法模型 | 軌道を除いた全28法、零重み三方向は H 同型でも消せない | [全局所模型](../fivefold_full_local.md)、[定数軌道と接層](../fivefold_constant_strata.md) |
+| 零基底の全正 fiber | 全25法、重み2/3/4/5の3/49/64/11式、計127式で全 Jacobi ideal を生成 | [全正 fiber](../fivefold_positive_model.md)。有限 jet ではないが零基底固定である |
+| K 外の線形消去 | 十九チャート、Q[x] 上で `BℓM=ℓ²I`。x のみ・次数≤9の式へ移す | [線形被覆](../fivefold_linear_cover.md) |
+| 重み三の大域適合 | 全 syzygy は303一次係数＋103選択二次係数で生成。共通式は3二次・1三次・303四次・103五次 | [大域 syzygy](../fivefold_global_syzygies.md)。103の最小性、K 上の scheme 同値、全正 fiber との同一視は主張しない |
+| 全局所次元 | `17≤dim_Q000 Pois(Y5)≤24` | [全適合閉集合の上界](../fivefold_compatibility_bound.md)。適合閉集合は dim≤11 |
+| 低次障害 | 三二次は正規整 CI19・次数8、純三次を加えると正規整 CI18・次数24。全通常二次57式、追加重み三49式、e12 の接錐からの排除 | [第一障害](../fivefold_first_obstructions.md)、[二次](../fivefold_quadratic_obstructions.md)、[三次](../fivefold_cubic_obstructions.md)、[CI18](../fivefold_rank_three.md) |
+
+二次模型の nilmodule は R/I_K への全射を持ち、核は原点支持で Hilbert 関数 `2+15t`、長さ17である。これは全 Poisson 環の一般重複度ではない。有限体の非零小行列式は標数零の階数下界へ使い、消失から上界を推論しない。
+
+### 定数交叉と別点の局所上界
+
+[共通定数退化](../fivefold_constant_core.md) により、L/V 以外の既知 rank4 十七成分は全定数 A10 とその13次元 G 飽和閉包を含む。L/V は定数直線 Q(0,0,γ) とその11次元飽和閉包を含み、Gaussian21 は Q000 を含まない。
+
+L/V の被約定数交叉は、二元二次式 U と三次式 T の可除性を閉包した同じ Ξ8 である（[定数交叉](../fivefold_constant_intersection.md)）。全定数 A10 は含まない。Ξ8 は既約8次元・次数6・Cohen–Macaulay・非正規で、被約特異集合は A7、全正規化は3×3階数一行列錐×A3、導手は U の三係数 ideal である（[行列式構造と全正規化](../fivefold_constant_determinantal.md)）。7変数の中核では正規化環を元の環で割った加群が、T の四係数環上の次数1・階数2の自由加群となる。Ξ8 全体ではさらに自由三変数を付加する。
+
+U=0 で T が三単根を持つ点の完成環は、七つの平滑変数と三座標軸の積である。U=T=0 の正規化 fiber は平方零の長さ3である。いずれも **被約定数交叉**の結果で、全 Poisson 環の枝数・重複度へ流用しない。全28法相対模型の L/V 由来部分は α=β=0 に支持される。
+
+別の実 Poisson 点 `p=Q000+E32+E67` では全接29、G/H 軌道11/12、安定化単位成分 Ga4、全 H 法17で、14二次と真正な追加35三次初期式から全局所次元≤20を得た（[x4 軸上の点](../fivefold_x4_point.md)）。七閉集合は二次障害の被覆であり全形式枝ではない。この上界は **p における上界**で、Q000 の上界24を変更しない。
+
+## 既知20成分と一般幾何への入口
+
+下表の個数は相異なる全成分として認証した群ごとの数である。全成分数の上界ではない。指定開や一般点の結果を、全特殊軌道・射影境界へ延長しない。
+
+| 成分群 | 個数・次元 | 現行結果の入口 |
+| --- | --- | --- |
+| Gaussian と基礎二成分 Z0/Z1 | 1×21、2×16 | [全126方向・基礎三成分](../intrinsic_fivefold.md) |
+| K 由来三成分 | 1×17、2×16 | [K 上の閉制限](../fivefold_radical_direction.md)、[q* の全完成環](../fivefold_kernel_boundary.md)、[17成分の全同型](../fivefold_kernel_moduli.md)、[全中心](../fivefold_kernel_casimirs.md) |
+| Ga 固定成分 | 1×17 | [非可積分族](../fivefold_affine_nonintegrable.md)、[一般厚み15](../fivefold_affine_thickness.md)、[全同型・t=0 の葉](../fivefold_affine_moduli.md) |
+| rho と正負共鳴由来 | 5×15 | [三重構造](../fivefold_cubic_thickness.md)、[共鳴層](../fivefold_rho_strata.md)、[負の平方零成分](../fivefold_negative_point.md)、[全群](../fivefold_rho_stabilizers.md)、[中心と葉](../fivefold_rho_leaves.md) |
+| 零共鳴の T 型 | 3×15 | [成分認証](../fivefold_rho_zero_torus.md)、[全同型と群](../fivefold_torus_moduli.md)、[中心・葉](../fivefold_torus_geometry.md) |
+| 零共鳴の Sp 型 | 2×15 | [二成分と同型](../fivefold_zero_global.md)、[全表示族の中心・葉](../fivefold_sp_geometry.md) |
+| k=1 の M/L/V | 1×16、2×15 | [全七枝・七成分](../fivefold_one_positive.md)、[M の同型](../fivefold_one_moduli.md)、[L/V の全群](../fivefold_one_stabilizers.md)、[M の葉](../fivefold_one_m_leaves.md)、[L/V の葉](../fivefold_one_leaves.md) |
+
+一般幾何を利用する際には、次の仮定・未解決部分を保持する。
+
+- **K 由来：** q* の全完成環は `C[[u1,…,u15,X,Y,Z,T]]/(XY,XZ,XT,YZ,ZT)`。三通過成分と各15次元二成分交叉は滑らか。17成分の `crs≠0` では H 同型は J 一致、G 同型は (J,c⁴) 一致、全群は μ3/S3。三成分の中心は C(G/F³)、表示チャート F≠0 の一般 fiber は一枚の滑らかな葉。`crs=0`、二16成分の全有限群、特殊 fiber・極上の葉とその有理性は残る（[安定化計算](../fivefold_kernel_stabilizers.md) も参照）。
+- **Ga17：** 一般 Artin 横断環は Hilbert (1,4,7,3)、長さ15、基点の全完成環は `C[[17]]⊗A` で CM 型4。`p q t(q−p)≠0` で H 不変量は D=(q−p)/t、Z=(p+q)²/t²、G 不変量は D、A=t(p+q)、B=t⁴。全 G 群は Ga、全 H 群は p+q=0 のときだけ Ga⋊μ2。t≠0 で中心 C・一般葉稠密、t=0 では多項式座標 f0=e−d+(q−p)ac+s b²/2+γb の各 chart fiber が A4 葉。除外境界の局所層は残る。
+- **rho 五成分：** 一般重複度は3/2/1/1/3。全 λ≠0 の同型は λ′=λ または1/(4λ)、完全不変量 k=(2λ+1)²/(8λ)、接跳躍は正確八値である。λ≠±1/2 の全 G/H 群は Gm/Gm²、稠密四軌道の有限群も決定済み。全中心 C(h) と有理な一般葉閉包を持つが、この結論を新 T/Sp 型へ一様に拡張しない。
+- **T/Sp 型：** 表示族の非零パラメータでは log-canonical な Gm5 開を持つ。有理値は中心 C(h)・Gm4 葉・一般葉閉包有理、非有理値は中心 C・葉稠密となる。非可積分性を一様な非空 Zariski 開の性質とはしない。T 型には有理 Darboux 対がなく rho 積型と双有理 Poisson 非同型。Sp 共通零点は中心 C(ac/b²)、指定開の fiber は Gm2×A2 葉。表示族外と射影境界は残る。
+- **M/L/V：** M の δ=h²+ei/2≠0 では正規形 αN(1/4,8z)、α²=16δ、z=(j−16ei)/(128δ)。H 同型は z′=z または zz′=1、G では α′²=α²を加える。z=±1 の有限群の跳躍と全 H 群の積法則も保持する。L/V は稠密 H 軌道、非零倍の G 同型は倍率の二乗一致。全中心は C(h)、指定開の fiber は一枚の有理葉。L は Darboux 対なし、V はあり。M の s≠0 の対数部分体は正確二次部分体で、全関数体の Darboux 不存在は意味しない。δ=0 と軌道境界は残る。
+
+## 共鳴点の被約尽性と残る厚み
+
+| 点・模型 | 確定した全局所結果 | 残る問題・再開先 |
+| --- | --- | --- |
+| k=0、q_-1/2 | 全23変数72式から正確十被約形式枝（七正則・三 pinch point）、正確六大域成分へ帰属。全 HS 重複度15・被約化13 | [全被約尽性](../fivefold_zero_exhaustion.md)。全 primary 構造・埋込素・交叉の厚みは未決 |
+| k=0 の d≠0 開 | 二正則曲面と `(1+4d)f²=8d²g`。pinch の正規化 f=dt、g=(1+4d)t²/8、導手 (d,f) | [開分解](../fivefold_zero_decomposition.md)、[全模型](../fivefold_rho_zero.md)、[次元15](../fivefold_rho_zero_completion.md)、[残余](../fivefold_zero_residual.md) |
+| k=1、q_1/2 | 正13法の全125式を六枝 T/B0/B1/M/L/V へ分解。零切断・12軌道因子を戻して正確七形式枝・七大域成分（17,16×3,15×3） | [被約尽性](../fivefold_one_positive.md)、[全十六法](../fivefold_rho_one.md)、[零基底の全非零点](../fivefold_one_branches.md)。相対 primary 構造は未決 |
+| 負共鳴 q_-1、q_-1/4 | 全完成環 `C[[14,z,t,v,w]]/(zv,zw,tv,v²w,t²w,t³)`、正確三成分、CM 型3、HS 重複度7 | [負共鳴交叉](../fivefold_negative_crossing.md)。これは初期 ideal だけの結果ではない |
+
+k=1 での HS 重複度1は正則性を意味せず、異なる次元の七枝が交わる。正13法の厚みを零基底依存を戻した全相対環へ流用しない。k=0 の T 型 node と Sp 型 pinch の大域同一性は、形式枝数だけでなく全正規化群の比較から決めている。
+
+## 失わずに保持する別の入口
+
+跳躍直線 α=β=1 は全29法として別に扱う。水平成分が非半単純・零の層、rank2、[Ga4 固定全 scheme](../fivefold_radical_fixed.md)、全接35標本の局所上界24も保持する。固定 Ga4 の唯一12次元正規被約台と平方零 nilradical は固定部分の結果であり、全成分の尽性とは異なる。これらの特殊定数層を Q000 の一般的な解析から除外しない。
+
+証明の正本は [主原稿](../../papers/poisson-gr25.tex)、実行手順と確認範囲は [五様体の再現手順](../../docs/reproduction/fivefold.md)。v0.35 は整理版であり、各個別証明・計算を新たに一括再検証したとの主張ではない。

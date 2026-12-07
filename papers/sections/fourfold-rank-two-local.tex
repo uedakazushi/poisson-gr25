@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-06 / v0.15
+% 2026-12-08 / v0.35
 \section{四様体の全成分を捕捉する一つの正重み模型}
 \label{sec:fourfold-rank-two-local}
 
@@ -169,8 +169,10 @@ $P_{\mathrm G}$は$J$の極小素idealである。
 の点で全Poisson接次元は16、模型の接次元は14となることも独立に確認する。
 \end{proof}
 
-従って被約全成分の残る分類は、例えば$J:P_{\mathrm G}^{\infty}$の極小素分解から再開できる。
-これはGaussian成分の除去であり、他の成分や全スキームの厚みを決定したという意味ではない。
-新たな有限化は31変数の全idealを与えた段階であり、全極小素分解は未実行である。
+飽和 $J:P_{\mathrm G}^{\infty}$ は、この模型からGaussian成分を除く。
+この操作だけで他の成分や全スキームの厚みを決定したという意味ではない。
+三十一変数イデアルの一括極小素分解は未実行だが、それを前提にせず、
+定理\ref{thm:fourfold-full-reduced-classification}で全被約三十三成分を尽くす。
+本模型は全スキームの厚みと交叉の解析にも用いる。
 再現資産は\path{scripts/verify_fourfold_rank_two_local.py}と
 \path{certificates/fourfold_rank_two_local.json}である。

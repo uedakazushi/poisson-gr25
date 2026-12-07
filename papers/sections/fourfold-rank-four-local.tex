@@ -1,4 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.35
 \section{四様体の全階数四開部分の二十二変数模型}
 \label{sec:fourfold-rank-four-local}
 
@@ -153,7 +154,10 @@ $C$ 自身に含まれる。逆の包含は零切断の定義から従う。
 
 このことは各成分が定数基底全体へ優越することを意味しない。
 特別な定数層だけに載る成分を、一般の定数標本の解析で排除してはならない。
-全階数四成分の尽性には、この相対全イデアルの一般層と特殊層を共に扱う必要がある。
+この相対イデアルを用いる場合も、一般層と特殊層を共に扱わなければならない。
+全階数四成分の被約尽性自体は、最高次数別の分類を合わせた
+定理\ref{thm:fourfold-full-reduced-classification}で決定する。
+本模型は、その成分の厚み・交叉・特殊層を調べるための全方程式として保持する。
 
 再現コードは \path{scripts/verify_fourfold_rank_four_local.py}、
 証明書は \path{certificates/fourfold_rank_four_local.json} である。

@@ -1,6 +1,6 @@
 # 根基族の全同型・接層と二つの全局所交叉
 
-2026-12-07 / v0.29。
+2026-12-08 / v0.35。
 証明の正本は `papers/sections/fivefold-rho-strata.tex` の
 `thm:fivefold-rho-strata`、`thm:fivefold-rho-resonant-completions`、
 `prop:fivefold-rho-negative-component`、`cor:fivefold-eleven-components`。
@@ -44,8 +44,7 @@ lambda≠±1/2の全G/H安定化は Gm/Gm² であり、有限拡大はない。
 
 既存 `C^rho_15` の一般軌道は14/14であり、三成分は相異なる。
 二新成分相互の分離には一般重複度1/2も使う。
-さらに下記の負共鳴成分を加え、この節の構成では11成分となり、[平方零三重成分](fivefold_negative_point.md) と [二トーラス三成分](fivefold_rho_zero_torus.md) を加えた現在の下界は15、次元 `21,17×2,16×4,15×8`。
-全成分の尽性を主張していない。
+下記の負共鳴成分、[平方零三重成分](fivefold_negative_point.md) などを含む全成分の一覧と現在の下界は [五様体の現行整理](topics/fivefold.md) にまとめる。本ノートの共鳴点の計算から Y5 全体の尽性は主張しない。
 
 全境界完成環は、z=lambda−lambda0、vが共鳴法方向として
 
