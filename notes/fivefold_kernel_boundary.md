@@ -1,6 +1,6 @@
 # 五様体の三成分交点：全完成環と第六の全成分
 
-2026-12-07 / v0.26。
+2026-12-07 / v0.27。
 証明の正本は `papers/sections/fivefold-kernel-boundary.tex`、
 `thm:fivefold-kernel-boundary-completion`。
 

@@ -1,0 +1,288 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.27
+\section{根基族の全同型、共鳴層と二つの全局所交叉}
+\label{sec:fivefold-rho-strata}
+
+式\eqref{eq:fivefold-rho-lambda-family}の族を全パラメータにわたって調べると、
+一般三重構造の成立域が決まり、さらに三つの十五次元全成分が現れる。
+以下の計算は全百二十六Euler方向を保持する。
+
+\begin{theorem}\label{thm:fivefold-rho-strata}
+$\lambda\in\mathbb C^*$ に対して
+\[
+ k(\lambda)=\frac{(2\lambda+1)^2}{8\lambda}
+\]
+とおく。二つの族の元 $q_\lambda,q_\mu$ が $G$ 同型であること、
+$H$ 同型であること、$k(\lambda)=k(\mu)$ であることは同値である。
+すなわち全同型条件は
+\[
+ \mu=\lambda\quad\text{または}\quad\mu=\frac1{4\lambda}
+\]
+である。$\lambda\ne\pm\frac12$ では全安定化群は
+$\operatorname{Stab}_G(q_\lambda)\simeq\mathbb G_m$、
+$\operatorname{Stab}_H(q_\lambda)\simeq\mathbb G_m^2$ である。
+全接空間と軌道の全層は次の通りである。
+\[
+\begin{array}{c|c|c|c}
+ k&\lambda&\dim T\Pois(Y_5)&\dim Gq_\lambda=\dim Hq_\lambda\\ \hline
+ 1&1/2&28&12\\
+ 0&-1/2&20&13\\
+ -1/8&-1,-1/4&18&14\\
+ 9/8&1,1/4&17&14\\
+ 4/3&3/2,1/6&17&14\\
+ \text{上記以外}&\text{上記八点以外}&16&14
+\end{array}
+\]
+最後の開集合の全点で
+\[
+ \widehat{\mathcal O}_{\Pois(Y_5),q_\lambda}
+ \simeq\mathbb C[[u_1,\ldots,u_{14},z,t]]/(t^3)
+\]
+である。従って、この開集合で $C^\rho_{15}$ が唯一の通過全成分となる。
+\end{theorem}
+
+\begin{proof}
+固定トーラス
+$T=\{\operatorname{diag}(s^{-1},s,1,s,s^{-1})\}$
+で線形化 $D_\lambda=[q_\lambda,-]$ を分割する。
+$\lambda D_\lambda$ の各ブロックに対し
+$\mathbb Q[\lambda]$ 上のSmith標準形を求める。
+$\mathbb Q[\lambda,\lambda^{-1}]$ の単元を除いた不変因子と一般階数は次の通りである。
+定数倍は省略する。
+\[
+\begin{array}{c|c|l}
+ T\text{重み}&\text{一般階数}&\text{非単元不変因子}\\ \hline
+ -4&3&\lambda-3/2\\
+ -3&8&(\lambda-1)(\lambda-1/2)\\
+ -2&14&\lambda-1/2,\ \lambda-1/2\\
+ -1&20&\lambda-1/2,\ (\lambda+1)(\lambda-1/2)^2(\lambda+1/4)\\
+ 0&20&\begin{gathered}\lambda+1/2,\ \lambda+1/2,\\
+ (\lambda-1/2)(\lambda+1/2),\ (\lambda-1/2)^2(\lambda+1/2)^2\end{gathered}\\
+ 1&20&\lambda-1/2,\ (\lambda+1)(\lambda-1/2)^2(\lambda+1/4)\\
+ 2&14&\lambda-1/2,\ \lambda-1/2\\
+ 3&8&(\lambda-1/2)(\lambda-1/4)\\
+ 4&3&\lambda-1/6
+\end{array}
+\]
+階数の和は百十である。各特殊値で消える不変因子の個数を数えれば全接の表が得られ、
+他の複素パラメータでの跳躍はない。
+$G$ 軌道、$H$ 軌道、族微分を加えた空間、さらに $\eta$ を加えた空間の
+一般階数はそれぞれ十四、十四、十五、十六であり、いずれの行列でも非単元不変因子は
+\[
+ \lambda-\tfrac12,\qquad
+ (\lambda-\tfrac12)(\lambda+\tfrac12)^2
+\]
+だけである。
+
+重み零ブロックへ $[\eta,E_{26}]$ の列を追加すると、
+一般階数は二十一となり、非単元不変因子は上表の重み零ブロックと全く同じになる。
+従ってこの三次係数の全像商への射影は、全 $\lambda\ne0$ で非零である。
+八例外値の補集合では軌道、族微分、$\eta$ が全核を張り、
+$\kappa(\lambda)=2048\lambda/(2\lambda-1)^2$ は正則かつ非零である。
+定理\ref{thm:fivefold-cubic-thickness}の相対形式逆関数定理と
+全族上の式\eqref{eq:fivefold-rho-cubic-obstruction}が各点に適用でき、全三重環が従う。
+
+次に全同型を求める。$\lambda\ne\pm\frac12$ では上の軌道計算と実際の $T$ 作用から
+安定化単位成分が $T$ となるので、同型を与える元は $T$ を正規化する。
+五次元表示の二つの非零重み空間は
+$\langle e_0,e_4\rangle$ と $\langle e_1,e_3\rangle$ である。
+両方を保つ元は、射影代表のスカラーと交代形式の倍率を正規化すると
+\[
+ g=\begin{pmatrix}
+ A&0&0&0&B\\
+ 0&A/\Delta&0&B/\Delta&0\\
+ 0&0&\rho&0&0\\
+ 0&C/\Delta&0&D/\Delta&0\\
+ C&0&0&0&D
+ \end{pmatrix},\qquad \Delta=AD-BC\ne0,\quad\rho\ne0
+\]
+と書ける。根基へのユニポテント写像は非零 $T$ 重みを持つため、ここには現れない。
+Euler四重外積の作用には $\rho^{-2}$ のねじりが入る。
+これは実際のLie作用とも全百二十六方向で一致する。
+$g^*q_\lambda$ の二係数は
+\[
+ (E_{26})=-\frac{8C^2}{\rho^2\Delta},\qquad
+ (E_{125})=\frac{BD^3(2\lambda+1)^2}{4\lambda\Delta^2}.
+\]
+従って $g^*q_\lambda$ が $q_\mu$ の非零倍になるなら、まず $C=0$、
+続いて $B=0$ となる。対角の場合、$E_{103}$ 以外は $(D/A)q_\lambda$ の係数であり、
+$E_{103}$ の係数だけにさらに $\rho^{-2}$ が掛かる。
+比較すると $\rho^2=1$、$\mu=\lambda$ となる。
+$\rho=-1$ は射影代表の変更により同じ連結トーラスに含まれるので、有限拡大は残らない。
+$G$ 安定化では $D=A$ が加わり $\mathbb G_m$、
+$H$ 安定化ではスカラーが $D/A$ を吸収して $\mathbb G_m^2$ となる。
+
+二つの重み空間を交換する場合は、実際の行列
+\[
+ w=\begin{pmatrix}
+ 0&1&0&0&0\\-1&0&0&0&0\\0&0&1&0&0\\
+ 0&0&0&0&1\\0&0&0&-1&0
+ \end{pmatrix}
+\]
+を先に作用させれば保存する場合へ帰着する。
+$w$ は交代形式を保ち、全Euler係数で
+$w^*q_\lambda=q_{1/(4\lambda)}$ が成り立つ。
+除外した二点 $\lambda=\pm1/2$ は軌道次元が互いに異なり、他の全パラメータとも異なる。
+従って全族の同型条件は同じ式で尽くされる。
+\end{proof}
+
+\subsection{共鳴点の全三法模型}
+
+二つの代表と共鳴方向を
+\[
+ \xi_4=E_{70},\qquad \xi_3=2E_{35}+E_{67},\qquad
+ p_4=q_{3/2}+\xi_4,\quad p_3=q_1+\xi_3
+\]
+とおく。添字は共鳴方向の $T$ 重みの絶対値である。
+成分の記号には一般重複度を用いる。
+
+\begin{theorem}\label{thm:fivefold-rho-resonant-completions}
+$z=\lambda-\lambda_0$ とし、$v$ を共鳴方向、$t$ を $\eta$ 方向とする。
+全完成局所環は
+\begin{align*}
+ \widehat{\mathcal O}_{\Pois(Y_5),q_{3/2}}
+  &\simeq\mathbb C[[u_1,\ldots,u_{14},z,t,v]]/(zv,tv,t^3),\\
+ \widehat{\mathcal O}_{\Pois(Y_5),q_1}
+  &\simeq\mathbb C[[u_1,\ldots,u_{14},z,t,v]]/(zv,t^2v,t^3).
+\end{align*}
+前者で $m=1$、後者で $m=2$ とすると、法イデアルのprimary分解は
+\[
+ (zv,t^mv,t^3)=(v,t^3)\cap(z,t^m).
+\]
+通過する全成分は正確に二つで、一方は $C^\rho_{15}$、他方は
+\[
+ C^{\rho,1}_{15}=\overline{G\cdot p_4},\qquad
+ C^{\rho,2}_{15}=\overline{G\cdot p_3}
+\]
+である。新成分の一般 $G/H$ 軌道次元はいずれも十五／十五、
+一般重複度はそれぞれ一、二である。
+各被約成分は交点でも滑らか十五次元で、被約交叉は滑らかな十四次元軌道である。
+二primary成分のスキーム論的交叉は
+$\mathbb C[[u_1,\ldots,u_{14},t]]/(t^m)$ となる。
+行列 $w$ により同じ結論がそれぞれ $q_{1/6}$、$q_{1/4}$ にも成り立つ。
+\end{theorem}
+
+\begin{proof}
+全パラメータ $\lambda$ を保った次の二つの有理写像を用いる。
+\begin{align*}
+ F_4(\lambda,t,v)&=q_\lambda+t\eta+\kappa(\lambda)t^2E_{26}+vE_{70},\\
+ F_3(\lambda,t,v)&=q_\lambda+t\eta+\kappa(\lambda)t^2E_{26}
+ +v\left(\frac{2\lambda}{2\lambda-1}E_{35}+E_{67}\right)\\
+ &\quad+tv\left(
+ \frac{8\lambda(4\lambda-3)}{(2\lambda-1)^2(3\lambda-1)}E_5
+ -\frac{8\lambda}{3\lambda-1}E_{31}\right)\\
+ &\quad+\frac{64\lambda(4\lambda-3)}
+ {5(2\lambda-1)^2(3\lambda-1)}t^2vE_2.
+\end{align*}
+$F_4$ は $\lambda=3/2$、$F_3$ は $\lambda=1$ の近傍で正則である。
+両基点で全線形化の像次元は百九である。
+十四軌道方向、$\partial_\lambda q_\lambda$、$\eta$、$\xi_i$、
+および百九個の選択Euler像補空間が全百二十六方向を張る。
+
+$[F_i,F_i]/2$ の百九個の選択像座標は恒等的に零である。
+これは有限jetの消失ではなく、$\mathbb Q(\lambda)[t,v]$ 上の全恒等式である。
+残る係数のイデアルは、$\lambda=\lambda_0$ の局所係数環で
+\[
+ I_4=((\lambda-3/2)v,tv,t^3),\qquad
+ I_3=((\lambda-1)v,t^2v,t^3)
+\]
+となる。具体的には、$F_4$ の残余は単項式
+$v,tv,t^2v,t^3$ に支持され、$v$ の係数は $(2\lambda-3)/2$、
+$tv$ の係数には $8$、$t^3$ の係数には
+$16384\lambda/(2\lambda-1)^2$ が現れる。
+$F_3$ の残余は $v,tv,t^2v,t^3v,t^3$ に支持され、
+$v,tv$ の全係数は $\lambda-1$ で割り切れる。
+$v/(\lambda-1)$、$t^2v$、$t^3$ の係数にはそれぞれ基点で単元となるものがある。
+異なる単項式は異なる二トーラス指標を持ち、同じJacobi座標では混ざらない。
+保存した全係数と単元の証人が、このイデアルの両包含を与える。
+
+実際の群作用と $F_i$ に百九像変数を加えた写像へ形式的逆関数定理を適用する。
+選択した像方程式は $F_i$ 上で厳密に零であり、像変数に関する微分は可逆だから、
+一意消去後の解は追加像変数零そのものである。
+従って上の残余イデアルが全完成環を与える。
+零重みの $z$ を保っており、固定切片だけから全模型を推測していない。
+
+表示されたprimary分解には埋込素がなく、二つの最小素は $(v,t)$ と $(z,t)$ である。
+$v=0$ 側は既存の族を含む $C^\rho_{15}$ に一致する。
+$z=t=0$ 側では $q_{\lambda_0}+v\xi_i$ が全 $v$ でPoissonである。
+$v\ne0$ は $T$ により同じ軌道に入り、$v=1$ で全 $G/H$ 軌道次元は十五／十五、
+全接次元は $p_4$ で十五、$p_3$ で十六となる。
+この枝は全十五次元成分であり、その開軌道における全完成環は
+$\mathbb C[[15,t]]/(t^m)$ である。
+直接にも、$p_4$ では接次元と軌道次元が一致して正則となる。
+$p_3$ では唯一の法方向
+$\eta+4E_5-4E_{31}$ の二次自己括弧の全像商が非零なので、
+一法の全残余イデアルは $(t^2)$ である。
+これより一般重複度、通過成分の正確性、および交叉の表示が従う。
+最後に $w^*E_{70}=E_{115}$、
+$w^*(2E_{35}+E_{67})=2E_{50}+E_{113}$ を全Euler係数で確認する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-ten-components}
+五様体の全被約Poissonスキームは少なくとも十個の相異なる既約成分を持つ。
+その次元は
+\[
+ 21,\quad17,17,\quad16,16,16,16,\quad15,15,15
+\]
+である。三つの十五次元成分の一般重複度はそれぞれ三、一、二である。
+\end{corollary}
+\begin{proof}
+系\ref{cor:fivefold-eight-components}の八成分へ、上の二成分を加える。
+既存七成分とは次元で分離する。
+$C^\rho_{15}$ とは一般 $G$ 軌道次元が十四と十五で異なり、
+新二成分は一般重複度が異なるので互いにも相異なる。
+\end{proof}
+
+\subsection{負の共鳴から出る別の滑らかな成分}
+
+\begin{proposition}\label{prop:fivefold-rho-negative-component}
+\[
+ \zeta=E_{91}-3E_{42}+\frac1{32}E_{75}-\frac1{16}E_{43}
+       +\frac1{16}E_{73},\qquad p_-=q_{-1}+\zeta
+\]
+とおく。このとき
+$C^{\rho,-}_{15}=\overline{G\cdot p_-}$ は一般に滑らかな十五次元全成分であり、
+既に構成した全十成分と相異なる。
+一般 $G/H$ 軌道次元は十五／十五、一般重複度は一である。
+この成分は $q_{-1}$ と、その反転対 $q_{-1/4}$ を含む。
+\end{proposition}
+\begin{proof}
+$[q_{-1},\zeta]=[\zeta,\zeta]=0$ なので $q_{-1}+v\zeta$ は全 $v$ でPoissonである。
+固定トーラス $T$ は $\zeta$ に重み一で作用し、非零 $v$ の全点は同じ $G$ 軌道に入る。
+$p_-$ の全接次元と $G/H$ 軌道次元は十五／十五／十五なので、全局所環は正則十五次元、
+軌道閉包は唯一の通過全成分となる。
+既存の次元十六以上の成分とは次元、$C^\rho_{15}$ とは一般 $G$ 軌道次元、
+$C^{\rho,2}_{15}$ とは一般重複度で分離する。
+
+残る $C^{\rho,1}_{15}$ との分離には、全 $H$ 安定化のLie直線を使う。
+$p_-$ と $p_4$ の双方で $G$ 安定化Lie代数は零だから、
+$H$ 安定化の生成元をスカラー成分が一となるよう一意に正規化できる。
+その $G$ 成分の跡零五次元行列はそれぞれ
+\[
+ \operatorname{diag}(2,-1,0,-2,1),\qquad
+ \operatorname{diag}(1/2,1/2,0,-1/2,-1/2)
+\]
+である。その特性多項式は
+$x(x^2-1)(x^2-4)$ と $x(x^2-1/4)^2$ であり、異なる。
+この正規化は $H$ 共役で保たれ、跡零代表の特性多項式は射影行列の共役不変量である。
+従って二点は $H$ 同型ではない。
+双方の十五次元成分が十五次元の開 $G$ 軌道を持つことから、成分も相異なる。
+族の極限 $v\to0$ と既存の反転同型により、二つの共鳴点への包含も従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-eleven-components}
+五様体の全被約Poissonスキームは少なくとも十一個の相異なる既約成分を持ち、
+その次元は $21,17,17,16,16,16,16,15,15,15,15$ である。
+四つの十五次元成分の一般重複度は三、一、二、一である。
+\end{corollary}
+\begin{proof}
+系\ref{cor:fivefold-ten-components}と命題\ref{prop:fivefold-rho-negative-component}を合わせる。
+\end{proof}
+
+$q_\lambda,p_3,p_4$ の有理中心と葉は、
+定理\ref{thm:fivefold-rho-leaves}と定理\ref{thm:fivefold-rho-extra-leaves}で扱う。
+$p_-$ の有理中心と有理な一般葉は定理\ref{thm:fivefold-rho-negative-leaves}で扱う。
+$q_{1/2}$、$q_{-1/2}$、$q_{-1}$ および $q_{-1/4}$ の全完成環は未決であり、
+上の接層や全同型分類で局所枝の分類を代用しない。
+再現資産は \texttt{verify\_fivefold\_rho\_strata.py} と
+\texttt{fivefold\_rho\_strata.json} である。

@@ -1,0 +1,142 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.27
+\section{加法安定化群を持つ十七次元成分の全厚み}
+\label{sec:fivefold-affine-thickness}
+
+前節の非可積分成分について、重複度の上下界を全局所環の決定へ強める。
+以下のArtin環はパラメータに依存しない。
+\begin{align}
+ A=\C[x,y,r,s]\big/\big(&x^2+2xy+\tfrac12y^2+rs,\ r^2,\ s^2,
+          \ xy^2+\tfrac3{10}y^3,\nonumber\\
+       &xyr+\tfrac14y^2r,\ xys+\tfrac14y^2s,\ xrs,\ yrs\big).
+ \label{eq:fivefold-affine-Artin-algebra}
+\end{align}
+
+\begin{theorem}\label{thm:fivefold-affine-thickness}
+$\pi_* =\pi(2,4,4,4,1)$ における全Poissonスキームの完成局所環は
+\[
+ \widehat{\mathcal O}_{\mathcal P_5,\pi_*}
+       \simeq\C[[u_1,\ldots,u_{17}]]\otimes_{\C} A
+\]
+である。環 $A$ のHilbert関数、長さ、socleはそれぞれ
+\[
+ (1,4,7,3),\qquad \dim_\C A=15,\qquad
+ \operatorname{Soc}(A)=\langle rs,y^3,y^2r,y^2s\rangle_\C
+\]
+であり、極大イデアルの冪零指数は四である。
+従って $\pi_*$ を通る全成分は $C^{\mathbb G_a}_{17}$ 一つであり、
+その被約台はこの点で滑らかである。
+全完成環はCohen--Macaulay、型四でありGorensteinではない。
+同じArtin横断環 $A$ がこの成分のある稠密開集合で得られ、
+一般重複度は正確に十五である。
+\end{theorem}
+
+\subsection{定数Artin環の計算}
+
+式\eqref{eq:fivefold-affine-Artin-algebra}の生成式に
+$y^4,y^3r,y^3s$ を加えた十一式は、変数順 $x,y,r,s$ の
+次数付き逆辞書式順序に関するGr\"obner基底である。
+後三式は最初の八式から従う。
+例えば $xy^2=-3y^3/10$ と $xyr=-y^2r/4$ の $r,y$ 倍を比べると
+$y^3r=0$ となり、$s$ についても同様である。
+二次式の $y^2$ 倍と三次式の $x,y$ 倍を組み合わせると $y^4=0$ となる。
+標準単項式は
+\[
+ 1;\quad x,y,r,s;\quad xy,xr,xs,y^2,yr,ys,rs;\quad y^3,y^2r,y^2s
+\]
+である。全四次単項式の剰余は零である。
+四つの乗法写像を重ねた行列の階数は十一で、表示した四つのsocle元は独立なので、
+長さ、Hilbert関数、冪零指数とsocleの主張が従う。
+
+\subsection{全方向を保ったArtin係数の実族}
+
+$K=\Q(p,q)$ とし、実際の二族 $\pi(p,q,4,4,1)$ を保つ。
+全百二十六Euler方向のJacobi微分から、百五次元の像とその右逆を再構成する。
+標本で選んだ百五Euler方向を使い、$K$ 上でも独立であることを確認する。
+残る四法方向 $n_0,n_1,n_2,n_3$ は、Euler番号 $88,97,104,118$ に対応する
+核関係から取る。全係数と選択は証明書に保持する。
+
+相対法座標 $z_0,z_1,z_2,z_3$ に対し、$A\otimes K$ 内で
+\begin{align*}
+ Z&=\frac{s}{32(q-p)},& W&=r+\frac Z2,\\
+ v_1&=y+12W+(8-4q)Z,&U&=x-(2p+10)W+(p+q)Z,\\
+ v_3&=(p+2)Z,&
+ a_0&=-\frac{8p+11}{2},\qquad
+ b_0=\frac{12p^2+47p-2q+50}{4(p+2)^2}
+\end{align*}
+および
+\[
+ (z_0,z_1,z_2,z_3)=
+ \left(U-\tfrac23a_0v_1W-\tfrac23b_0v_1v_3,\ v_1,W,v_3\right)
+\]
+と置く。ここで $r,s$ はArtin変数であり、元の族の固定パラメータ $s=4$ とは異なる。
+この座標変換の線形部分の行列式は $(p+2)/(32(q-p))$ であり、
+基点 $(p,q)=(2,4)$ で可逆である。
+
+$\pi(p,q,4,4,1)+\sum z_i n_i$ を出発点とし、
+$A$ の七つの二次標準単項式、三つの三次標準単項式について、
+Jacobi微分の全像を解いて補正する。
+各段階で像商への残余は零となる。
+得られる $A\otimes K$ 係数の双ベクトルを $\Pi_A(p,q)$ とすると、
+\[
+                         [\Pi_A,\Pi_A]=0
+\]
+が全係数について厳密に成立する。
+四次以上は $\mathfrak m_A^4=0$ により零であり、
+全Jacobi係数も独立に再計算している。
+従ってこれは単なる三次jetではなく、$\operatorname{Spec} A$ 上の実際のPoisson族である。
+その全係数をEuler空間へ戻し、大域正則性も確認する。
+
+像消去と座標変換で現れる分母について、最終的な全Euler係数の分母因子を列挙し、
+すべてが $(2,4)$ で非零であることを検証する。
+従ってこのArtin族は基点を含むある開集合で定義される。
+群の十五軌道方向、実族の二方向、四法方向、百五像方向は、
+基点で全百二十六方向の基底をなす。
+形式的逆関数定理をこの全方向の写像に適用することができる。
+
+\subsection{全完成環の同定}
+
+\begin{proof}[定理\ref{thm:fivefold-affine-thickness}の証明]
+$R=\widehat{\mathcal O}_{\mathcal P_5,\pi_*}$ とする。
+実際の $H$ の単位元近傍で、軌道に独立な十五方向を取る。
+上のArtin族にこの群作用と二つの実パラメータを合わせる。
+その接写像は全Poisson接空間の二十一次元を張るので、
+完備局所環の写像は全射
+\[
+ R\twoheadrightarrow
+ S:=\C[[u_1,\ldots,u_{17}]]\otimes_\C A
+\]
+となる。百五像方向を戻した微分同型は、この写像が全Poisson問題から得られることを保証する。
+
+定理\ref{thm:fivefold-seventh-component}で計算した全六法の三次初期イデアル $J$ は、
+自由二変数とHilbert関数 $(1,4,7,3)$ のArtin環の積である。
+十五軌道方向を戻すと、$\operatorname{gr}_{\mathfrak m}R$ の各次数の次元は
+Hilbert級数
+\[
+                         \frac{1+4T+7T^2+3T^3}{(1-T)^{17}}
+\]
+で上から押さえられる。一方、全射先 $S$ は斉次Artin環を使っているため、
+その随伴次数環のHilbert級数がまさにこの式である。
+従って $R/\mathfrak m_R^n\to S/\mathfrak m_S^n$ は各 $n$ について
+同次元の全射、すなわち同型となる。逆極限に移して $R\simeq S$ を得る。
+
+この比較では、有限次数の初期計算は上界にだけ使い、
+全次数の下界はArtin環上の厳密なJacobi解から得ている。
+二・三次jetの安定化だけから全完成環を推定していない。
+
+$S$ の被約環は正則十七次元で、最小素は一つである。
+既知の十七次元実族を含むので、唯一の通過成分は $C^{\mathbb G_a}_{17}$ である。
+$S$ は十七変数正則局所環上で自由階数十五であり、Cohen--Macaulayかつ型四となる。
+分母の非消滅と微分の非退化を保つ開集合で、全百二十六変数の座標写像は
+有限型のétale写像となる。その上で引き戻したJacobiイデアルを $I$、
+百五像変数の消滅と式\eqref{eq:fivefold-affine-Artin-algebra}で定める
+Artin族のイデアルを $I_A$ とすると、厳密解から $I\subset I_A$ である。
+基点での完成環の等式と完備化の忠実平坦性から、そこで $I=I_A$ となる。
+有限生成加群 $I_A/I$ の支持を除けば、一つの開集合で両イデアルが一致する。
+この実二族の $H$ 飽和は成分に稠密なので、一般のArtin横断環と重複度も従う。
+\end{proof}
+
+全同型と全安定化群は定理\ref{thm:fivefold-affine-full-moduli}の明示開上で決定する。
+その除外境界の同型、ここで指定した開集合の外の局所環、他成分との全交叉は未決である。
+再現コードは \path{scripts/verify_fivefold_affine_thickness.py}、
+全Artin係数と分母・階数の証明書は \path{certificates/fivefold_affine_thickness.json} に置く。

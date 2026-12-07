@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-07 / v0.26
+% 2026-12-07 / v0.27
 \section{五様体の稠密な一般葉を持つ十七次元成分}
 \label{sec:fivefold-affine-nonintegrable}
 
@@ -56,7 +56,10 @@ $C^{\mathbb G_a}_{17}$ と書く。
 \[
                          21,17,17,16,16,16,16
 \]
-である。全成分の尽性、正確な一般重複度、全有限安定化商は未決である。
+である。一般重複度の正確値十五と全局所環は
+定理\ref{thm:fivefold-affine-thickness}で決定する。
+明示した稠密開上の全同型と全安定化群は定理\ref{thm:fivefold-affine-full-moduli}で決定する。
+全成分の尽性と除外境界の同型は未決である。
 \end{theorem}
 
 \begin{proof}
@@ -177,4 +180,7 @@ $t\ne0$ の族の $H$ 飽和は成分に稠密な構成可能集合であり、�
 再現コードは \path{scripts/verify_fivefold_affine_nonintegrable.py}、
 全係数・法基底・三次初期式と冪所属の証明書は
 \path{certificates/fivefold_affine_nonintegrable.json} に置く。
-正確な一般重複度、全完成局所環、境界の全通過成分と全有限安定化商は未決である。
+定理\ref{thm:fivefold-affine-thickness}は、ここでの初期上界とArtin環上の厳密な族を組み合わせ、
+全完成局所環と一般重複度十五を決定する。
+明示開上の全同型・全安定化群は定理\ref{thm:fivefold-affine-full-moduli}で扱う。
+除外境界の同型と全通過成分は未決である。

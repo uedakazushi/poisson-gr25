@@ -1,0 +1,215 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.27
+\section{十五次元四成分の全有理中心と葉}
+\label{sec:fivefold-rho-leaves}
+
+式\eqref{eq:fivefold-rho-lambda-family}の族には、
+二次式による多項式座標変換で線形Poisson構造を分離できるという特徴がある。
+以下の分類は標準アフィンチャート $U_0\simeq\A^5$ 上でのものであり、
+射影境界上の全葉の分類は含めない。
+
+\begin{theorem}\label{thm:fivefold-rho-leaves}
+任意の $\lambda\in\C^\times$ に対し、
+\[
+ \alpha=\frac{2\lambda+1}{32},\qquad
+ \beta=\frac{2\lambda+1}{64\lambda},\qquad
+ k=\frac{(2\lambda+1)^2}{8\lambda}
+\]
+とおく。標準チャートの座標 $(a,b,c,d,e)$ から
+\[
+ A=a+\alpha d^2,\qquad B=b+\frac{de}{16},\qquad
+ C=c+\beta e^2
+\]
+への多項式座標変換によって、$q_\lambda$ の非零括弧は
+\begin{equation}\label{eq:fivefold-rho-product}
+ \{A,B\}=A,\qquad \{B,C\}=C,\qquad
+ \{A,C\}=2kB,\qquad \{d,e\}=-8
+\end{equation}
+となる。従って
+\[
+ h=AC-kB^2,\qquad
+ Z_{\mathrm{Pois}}(\C(Y_5),q_\lambda)=\C(h).
+\]
+$h$ は二次切断を線形切断の平方で割った大域有理関数である。
+各 $h=\tau\ne0$ のチャート内ファイバーは、
+一枚の滑らかな四次元symplectic leafであり、
+$\mathbb G_m\times\A^3$ を稠密開集合として持つ。
+従って $C^\rho_{15}$ の一般Poisson構造は全有理中心 $\C(h)$ を持ち、
+一般葉のZariski閉包は有理四次元多様体となる。
+\end{theorem}
+
+\begin{proof}
+全Euler表示から得られる元の非零括弧は
+\begin{align*}
+ \{a,b\}&=a,&\{a,c\}&=2kb,&\{a,e\}&=\frac{2\lambda+1}{2}d,\\
+ \{b,c\}&=c,&\{b,d\}&=-\frac d2,&\{b,e\}&=\frac e2,\\
+ \{c,d\}&=-\frac{2\lambda+1}{4\lambda}e,&\{d,e\}&=-8.
+\end{align*}
+表示した座標変換のJacobian行列式は一であり、逆変換も多項式である。
+直接代入して式\eqref{eq:fivefold-rho-product}を得る。
+この恒等式は $\Q(\lambda)$ 上で成り立ち、分母は $\lambda$ の冪だけなので、
+$\lambda\ne0$ の全てに適用できる。
+
+$h$ がCasimirであることはこの三次元線形括弧から直ちに従う。
+さらに $A\ne0$ 上で
+\[
+ C=\frac{h+kB^2}{A},\qquad
+ \C(Y_5)=\C(h)(A,B,d,e)
+\]
+であり、右辺の四変数は $\C(h)$ 上で代数的に独立である。
+この有理座標での非零括弧は $\{A,B\}=A$ と $\{d,e\}=-8$ だけである。
+任意の有理Casimirについて、これら四座標との括弧を取ると
+$A,B,d,e$ に関する偏微分が全て零となる。
+標数零なので、その有理関数は $\C(h)$ に属する。
+
+九線形切断を
+\[
+ (s_0,\ldots,s_8)
+ =(ac-b^2,ae-bd,a,be-cd,-c,b,-e,d,1)
+\]
+と表示すると、$\alpha+\beta=k/8$ により四次項が相殺し、
+\[
+ h=\frac{s_0s_8+(1-k)s_5^2-\alpha s_3s_7-\beta s_1s_6}{s_8^2}
+\]
+となる。分子は大域二次切断である。
+
+三次元因子の階数が零となるのは、$k\ne0$ では $A=B=C=0$、
+$k=0$ では $A=C=0$ のときだけである。
+従って $\tau\ne0$ では $AC-kB^2=\tau$ の全点で階数二となる。
+この二次曲面は滑らかで既約であり、$A\ne0$ 上では
+$(A,B)\in\mathbb G_m\times\A^1$ と同型である。
+定数symplecticな $(d,e)$ 因子を戻すと、ファイバー全体で階数四となる。
+複素位相で連結な滑らかなファイバーなので一枚の葉である。
+
+一般の大域葉に $h$ を制限すると、それは定数である。
+チャート内の四次元葉の閉包は $h$ の対応する有理ファイバーの既約成分であり、
+その稠密開 $\mathbb G_m\times\A^3$ から有理性を得る。
+族の $H$ 飽和は $C^\rho_{15}$ に稠密な構成可能集合なので、
+一般構造への主張も従う。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-rho-zero-leaves}
+零ファイバーのチャート内の葉は次の通りであり、これで全てである。
+\begin{enumerate}
+ \item $\lambda\ne-1/2$ のとき、二次錐 $AC-kB^2=0$ の頂点を除いた部分と
+ $\A^2_{d,e}$ の積が一枚の四次元葉となる。
+ 頂点と $\A^2_{d,e}$ の積は一枚の二次元葉である。
+ \item $\lambda=-1/2$ のとき、$h=AC$ となる。
+ $A=0,C\ne0$ と $C=0,A\ne0$ の二つの部分は、
+ それぞれ $\A^2_{d,e}$ との積として一枚の四次元葉をなす。
+ $A=C=0$ 上では、各 $B=b_0$ と $\A^2_{d,e}$ の積が二次元葉となる。
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:fivefold-rho-product}の三次元因子で、
+表示した各滑らかな連結部分上の階数はその次元に一致する。
+階数零の部分では各点が葉であり、定数symplecticな二次元因子を戻せばよい。
+これらの部分は零ファイバーを被覆する。
+\end{proof}
+
+\subsection{二つの共鳴成分の有理中心}
+
+\begin{theorem}\label{thm:fivefold-rho-extra-leaves}
+系\ref{cor:fivefold-ten-components}の二つの成分
+$C^{\rho,2}_{15}$、$C^{\rho,1}_{15}$ の代表
+\[
+ p_3=q_1+2E_{35}+E_{67},\qquad
+ p_4=q_{3/2}+E_{70}
+\]
+も、標準チャートの多項式座標変換で
+式\eqref{eq:fivefold-rho-product}に移る。
+$p_3$ では $k=9/8$ であり、座標は
+\begin{align*}
+ A&=a+\frac{3d^2}{32},\\
+ B&=b+\frac{de}{16}+\frac{ad}{4}+\frac{d^3}{64},\\
+ C&=c+\frac{3e^2}{64}+\frac{ae}{8}+\frac{3Bd}{8}
+       -\frac{3Ad^2}{64}+\frac{3d^4}{4096}+\frac{A^2}{12}.
+\end{align*}
+$p_4$ では $k=4/3$ であり、座標は
+\[
+ A=a+\frac{d^2}{8},\qquad B=b+\frac{de}{16},\qquad
+ C=c-\frac a2+\frac{e^2}{24}
+\]
+である。各々 $h_i=AC-kB^2$ とおくと全有理中心は $\C(h_i)$ であり、
+$h_i$ は三次切断を線形切断の三乗で割った大域有理関数となる。
+非零ファイバーと零ファイバーのチャート内の全葉は、
+定理\ref{thm:fivefold-rho-leaves}と命題\ref{prop:fivefold-rho-zero-leaves}の
+$k\ne0$ の場合に一致する。
+従って両成分の一般葉の閉包も有理四次元多様体である。
+\end{theorem}
+
+\begin{proof}
+両座標変換は、$d,e$ を固定して $a,b,c$ を順に解ける三角形の多項式変換であり、
+Jacobian行列式は一である。全Euler係数から括弧を再構成し、
+全十係数を直接変換すると式\eqref{eq:fivefold-rho-product}を得る。
+元の $q_\lambda$ のCasimirを $h_\lambda$ と書くと、
+新しい二つのCasimirは元の座標で
+\[
+ h_3=h_1+\frac{a^3}{12}+\frac{a^2e}{8}-\frac{3abd}{16},\qquad
+ h_4=h_{3/2}-\frac{a^2}{2}-\frac{ad^2}{16}
+\]
+となる。右辺を九線形切断で斉次化すれば三次切断／$s_8^3$ の表示を得る。
+全中心とチャート内の葉は、既に証明した積表示の議論で決まる。
+両成分の代表の $G$ 軌道は稠密開であるため、一般構造への移行も従う。
+\end{proof}
+
+三つの十五次元成分のここで扱った構造は、いずれも有理座標
+\[
+ x_1=A,\quad y_1=B/A,\quad x_2=d,\quad y_2=-e/8,\quad h
+\]
+で $\{x_1,y_1\}=\{x_2,y_2\}=1$、$h$ が中心となる。
+従ってそのPoisson関数体は二つの標準symplectic平面と一つの中心変数の積に同型である。
+この有理同型は射影五様体上の大域自己同型による同型分類とは異なる。
+
+\subsection{負の共鳴から出る成分}
+
+\begin{theorem}\label{thm:fivefold-rho-negative-leaves}
+命題\ref{prop:fivefold-rho-negative-component}の代表
+\[
+ p_-=q_{-1}+E_{91}-3E_{42}+\frac1{32}E_{75}
+                   -\frac1{16}E_{43}+\frac1{16}E_{73}
+\]
+に対して
+\[
+ F=be-cd+8,\qquad L=c+\frac{e^2}{64},\qquad
+ h_-=
+ \frac{ac+b^2/8-cd^2/32+ae^2/64+bde/64}{F^2}
+\]
+とおく。このとき全有理中心は $\C(h_-)$ である。
+$F L\ne0$ の開部分の各ファイバー $h_-=\tau$ は一枚の滑らかな四次元葉であり、
+$\A^4_{b,c,d,e}$ の開部分 $F L\ne0$ と同型である。
+従って $C^{\rho,-}_{15}$ の一般葉の閉包も有理四次元多様体となる。
+$h_-$ は二次切断を線形切断の平方で割った大域有理関数である。
+\end{theorem}
+
+\begin{proof}
+標準体積形式に関する $p_-$ のPfaffian一形式を $\omega$ とすると、
+全Euler係数からの計算で
+\[
+ \omega=-\frac{F^4}{8}\,dh_-,\qquad p_-(dh_-)=0
+\]
+を得る。特に $F L\ne0$ 上では $\partial h_-/\partial a=L/F^2\ne0$ であり、
+$p_-$ は階数四である。
+\[
+ a=\frac{h_-F^2-b^2/8-bde/64+cd^2/32}{L}
+\]
+により、この開部分は $\A^1_{h_-}$ と $\A^4$ の開部分 $F L\ne0$ の積となる。
+従って $\C(Y_5)=\C(h_-)(b,c,d,e)$ である。
+後四変数上のPoisson行列は可逆なので、Casimir条件からその四偏微分が零となり、
+全中心が $\C(h_-)$ と分かる。
+各ファイバーは滑らかで連結、全点で階数四なので一枚の葉であり、有理である。
+
+定理\ref{thm:fivefold-rho-leaves}の二次切断を $Q_\lambda$ と書くと
+\[
+ h_- = \frac{Q_{-1}}{(s_3+8s_8)^2}
+\]
+である。従って大域有理関数であり、稠密 $G$ 軌道への移行から一般構造への主張を得る。
+\end{proof}
+
+前の三成分については $U_0$ 内の全葉を分類した。
+負の共鳴成分については $F L\ne0$ 上の全葉を決定したが、その補集合は未分類である。
+同じ零ファイバーの別々のチャート内の葉が射影境界を介して接続するかどうか、
+および境界に含まれる葉の全分類は未決である。
+再現コードは \path{scripts/verify_fivefold_rho_leaves.py}、
+証明書は \path{certificates/fivefold_rho_leaves.json} に置く。

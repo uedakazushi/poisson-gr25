@@ -1,0 +1,213 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-07 / v0.27
+\section{加法群固定成分の全同型条件と特殊な有限商}
+\label{sec:fivefold-affine-moduli}
+
+式\eqref{eq:fivefold-affine-exponential-family}の五パラメータ族について、
+明示した稠密開集合上の全自己同型を決定する。
+以下では $G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
+一般安定化群の単位成分だけでなく、その有限商も尽くす。
+
+\begin{theorem}\label{thm:fivefold-affine-full-moduli}
+$\kappa=q-p$ とし、$pqt\kappa\ne0$ と仮定する。
+この範囲の二つの構造 $\pi(p,q,s,t,\gamma)$ について、
+$H$ 同型の必要十分条件は
+\[
+ D=\frac{q-p}{t},\qquad Z=\frac{(p+q)^2}{t^2}
+\]
+の一致である。各点は実際の大域自己同型と非零スカラー倍により
+\[
+                    \pi(P,Q,0,1,0),\qquad P=p/t,\quad Q=q/t
+\]
+へ移り、この二パラメータ表示の同型重複は正確に
+\[
+                         (P,Q)\longmapsto(-Q,-P)
+\]
+である。従って同型類の集合は
+$\{(D,Z)\in\A^2:D\ne0,\ Z\ne D^2\}$ でパラメータ化される。
+
+$G$ 同型の必要十分条件は三つの量
+\[
+                 D=\frac{q-p}{t},\qquad A=t(p+q),\qquad B=t^4
+\]
+の一致である。その同型類の集合は
+$\{(D,A,B):DB\ne0,\ A^2\ne D^2B\}$ でパラメータ化される。
+
+この開集合の全点で $\operatorname{Stab}_G=U\simeq\mathbb G_a$ である。
+全 $H$ 安定化群は
+\[
+ \operatorname{Stab}_H\simeq
+ \begin{cases}
+  \mathbb G_a,&p+q\ne0,\\
+  \mathbb G_a\rtimes\boldsymbol\mu_2,&p+q=0,
+ \end{cases}
+\]
+となり、後者の $\boldsymbol\mu_2$ は $\mathbb G_a$ に反転で作用する。
+そのスカラー因子への射影は $\{1,-1\}$ であり、一般点では自明である。
+ここでの同型分類は $pqt(q-p)=0$ の除外境界を含まない。
+また、全Poissonスキームの局所環がこの開集合の全点で同じになるとは主張しない。
+\end{theorem}
+
+\subsection{基底の零因子による全自己同型の還元}
+
+\ref{sec:fivefold-kernel-moduli}節と同じ根基への射影
+$Y_5\dashrightarrow Q^3=\operatorname{LG}(2,V/R)$ は全 $G$ 同変である。
+根基と交わらない二平面の開部分は $Q^3$ 上の階数二のベクトル束であり、
+基底関数の括弧がファイバー変数に依存しないので、基底の括弧は大域正則である。
+本族の基底Poisson構造は、全パラメータで
+\[
+                            \sigma=\partial_a\wedge\partial_c
+\]
+となる。$Q^3$ の斉次座標を $[F:A:B:C:Z]$、方程式を
+$FZ=AC-B^2$ とし、$Z\ne0$ 上では $(a,b,c)=(A/Z,B/Z,C/Z)$ とする。
+$A\ne0$ の座標
+\[
+       (u,v,w)=(B/A,Z/A,F/A)=(b/a,1/a,c-b^2/a)
+\]
+では
+\[
+               \sigma=-v(u\partial_u+v\partial_v)\wedge\partial_w
+\]
+である。従って $Z=0$ は一次の零因子である。
+$Z\ne0$ で $\sigma$ は零にならず、$Z=0$ は既約な接超平面切断なので、
+これが唯一の零因子である。
+この因子は $\sigma$ 自身から復元されるから、全 $H$ 同型は標準big cellを保つ。
+
+全自己同型群が交代形式の直線を保つ射影行列群であること
+\cite[Corollary~3.10]{DKM24}を用いる。
+基底の上記big cellを保つ部分群の作用は
+\[
+ S'=PSP^{\mathsf T}+R_0,\qquad
+ v'=\rho vP^{\mathsf T}+\eta S'+\zeta,
+ \quad S=\begin{pmatrix}a&b\\b&c\end{pmatrix},\quad v=(d,e),
+\]
+と書ける。ここで $P\in\operatorname{GL}_2$、$\rho\ne0$、
+$R_0$ は対称行列、$\eta,\zeta$ は行ベクトルである。
+これは実際の大域行列作用であり、局所座標変換の任意の拡大ではない。
+
+$\sigma$ の有理Casimir体は $\C(b)$ である。
+従って $b'$ がCasimirとなる条件は
+\[
+ P_{11}P_{21}=P_{12}P_{22}=0
+\]
+であり、$P$ は対角または反対角行列となる。
+対角値を $x,y$ とすると、基底のPoisson倍率はそれぞれ
+$x^2y^2$、$-x^2y^2$ である。
+一方、$\{b',d'\}=\rho x^2y$、$\{b',e'\}=\rho xy^2$ なので、
+両者を同じ倍率に一致させる条件は
+\[
+ x=y,\qquad \rho=x\ \text{または}\ \rho=-x
+\]
+となる。$h=x^2$ とおく。
+残る $a,c$ の平行移動とファイバーの線形平行移動を含めて、
+$\{a',d'\}$ と $\{c',e'\}$ の定数項を比較すると、
+$pq\ne0$ により $a,c$ の平行移動が消える。
+続く $\{a',e'\}$ と $\{c',d'\}$ の比較でファイバーの線形平行移動も消える。
+従って全同型候補は正確に次の二種類となる。
+\begin{align*}
+ \Phi_+&:(a,b,c,d,e)\longmapsto
+       (ha,hb+\beta,hc,hd+\delta,he+\epsilon),\\
+ \Phi_-&:(a,b,c,d,e)\longmapsto
+       (hc,hb+\beta,ha,-he+\delta,-hd+\epsilon),\qquad h\ne0.
+\end{align*}
+この議論は $U$ が安定化群の単位成分となる一般性を仮定せず、
+表示した開集合の全点に適用できる。
+
+\subsection{正規形と不変量}
+
+上の変換は、それぞれ実際の五次元行列
+\[
+ g_+=\begin{pmatrix}
+ h&0&0&0&\beta\\0&h&0&\beta&0\\
+ 0&0&h&\delta&\epsilon\\0&0&0&1&0\\0&0&0&0&1
+ \end{pmatrix},\qquad
+ g_-=\begin{pmatrix}
+ 0&h&0&\beta&0\\h&0&0&0&\beta\\
+ 0&0&-h&\epsilon&\delta\\0&0&0&0&1\\0&0&0&1&0
+ \end{pmatrix}
+\]
+から生じ、両者とも定義交代形式を $h$ 倍する。
+$\Phi_+$、$\Phi_-$ のPoisson倍率はそれぞれ $h^2$、$-h^2$ である。
+押し出しを座標で書いた恒等式は
+\[
+ D\Phi_\pm\,\pi(p,q,s,t,\gamma)\,D\Phi_\pm^{\mathsf T}
+       =\pm h^2\pi(p',q',s',t',\gamma')\big|_{\Phi_\pm}
+\]
+となる。ここで
+\[
+ (p',q')=
+ \begin{cases}(p/h,q/h),&\Phi_+,\\(-q/h,-p/h),&\Phi_-,\end{cases}
+ \qquad t'=t/h,
+\]
+および
+\[
+ s'=\frac{s}{h}+\frac{2t\kappa\beta}{h^2},\qquad
+ \gamma'=\gamma-\frac{s\beta}{h}-\frac{t\kappa\beta^2}{h^2}
+                        -\frac{t(\epsilon-\delta)}h
+\]
+である。全十係数の有理恒等式を検証器で独立に照合する。
+
+$\Phi_+$ において
+\[
+ h=t,\qquad \beta=-\frac{s}{2\kappa},\qquad
+ \delta=0,\qquad \epsilon=\gamma+\frac{s^2}{4\kappa t}
+\]
+と取ると、$H$ 正規形 $\pi(p/t,q/t,0,1,0)$ を得る。
+二つの正規形の間では $t'=1$ から $h=1$、
+$s'=0$ から $\beta=0$、$\gamma'=0$ から $\epsilon=\delta$ が必要である。
+残る作用は $U$ と $(P,Q)\mapsto(-Q,-P)$ だけである。
+差 $D=Q-P$ は固定され、和 $P+Q$ は符号を変えるので、
+$D$ と $Z=(P+Q)^2$ が完全不変量となる。
+
+$G$ のみを使う場合には
+\[
+ h=1,\qquad \beta=-\frac{s}{2t\kappa},\qquad
+ \delta=0,\qquad \epsilon=\frac\gamma t+\frac{s^2}{4\kappa t^2}
+\]
+により $\pi(p,q,0,t,0)$ へ移る。
+二つのこの正規形を結ぶ $G$ 作用では、
+$\Phi_+$ に対して $h^2=1$、$\Phi_-$ に対して $h^2=-1$ が必要である。
+従って残余作用は、次の位数四の作用で尽くされる。
+\[
+                   (p,q,t)\longmapsto(iq,ip,-it).
+\]
+$D,A,B$ はこの作用で固定される。
+逆に $D,A,B$ が一致すれば $t'/t=\zeta\in\boldsymbol\mu_4$ であり、
+$q'-p'=\zeta(q-p)$、$p'+q'=\zeta^{-1}(p+q)$ だから、
+二点は表示した位数四の作用で結ばれる。これで必要十分性を得る。
+条件 $pq\ne0$ は $A^2\ne D^2B$ と同値である。
+
+最後に同一点を固定する条件を考えると、$t\ne0$ により $h=1$ であり、
+続いて $\beta=0$、$\epsilon=\delta$ となる。
+$\Phi_+$ は正確に $U$ であり、$\Phi_-$ が残る条件は $p+q=0$ である。
+その代表
+\[
+                     (a,b,c,d,e)\longmapsto(c,b,a,-e,-d)
+\]
+は位数二で、$U$ のパラメータを符号反転させ、Poisson倍率は $-1$ である。
+従って $G$ 安定化群には入らず、$H$ の有限商だけを増やす。
+以上で定理の全安定化群の主張も従う。
+
+\subsection{\texorpdfstring{$t=0$}{t=0} 境界の全有理中心}
+
+\begin{proposition}\label{prop:fivefold-affine-zero-t-center}
+$t=0$ の全パラメータ $p,q,s,\gamma$ について
+\[
+ f_0=e-d+(q-p)ac+\frac{s}{2}b^2+\gamma b
+\]
+はCasimirであり、全有理中心は $\C(f_0)$ である。
+標準チャート上の各ファイバー $f_0=\lambda$ は $\A^4$ と同型で、
+制限Poisson構造の一枚の四次元葉である。
+\end{proposition}
+
+\begin{proof}
+$D=d+pac$ とおくと、$(a,c,b,D,f_0)$ は多項式逆写像を持つチャート座標である。
+その非零括弧は $\{a,c\}=\{b,D\}=1$ だけとなる。
+従ってCasimirは $f_0$ の有理関数に限り、ファイバーは標準定数シンプレクティック構造を持つ。
+この主張は $pq(q-p)=0$ も含むが、その境界の大域同型分類を与えるものではない。
+\end{proof}
+
+証明書は \path{certificates/fivefold_affine_moduli.json}、
+通常照合コードは \path{scripts/verify_fivefold_affine_moduli.py} に置く。
+大域行列、基底の零因子を検出するチャート計算、全括弧の変換、
+正規形・不変量・特殊有限商、および $t=0$ の多項式座標変換を厳密に再計算する。

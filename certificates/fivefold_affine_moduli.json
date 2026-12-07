@@ -1,0 +1,142 @@
+{
+  "version": "v0.27",
+  "date": "2026-12-07",
+  "field": "Q",
+  "open_condition": "p*q*t*(q-p) != 0",
+  "base_Poisson_tensor": "partial_a wedge partial_c",
+  "base_unique_zero_divisor": "Z=0 in Q3: FZ=AC-B^2",
+  "base_tensor_on_A_nonzero_chart": "-v*(u*partial_u+v*partial_v) wedge partial_w",
+  "all_isomorphisms_exhaustion_uses_manuscript_proof": true,
+  "mixed_translation_residuals": [
+    "alpha*h*p",
+    "-chi*h*q",
+    "alpha*h*q + h*m",
+    "-chi*h*p - ell*h"
+  ],
+  "mixed_translation_residuals_exchange": [
+    "alpha*h*q",
+    "-chi*h*p",
+    "alpha*h*p - h*m",
+    "-chi*h*q + ell*h"
+  ],
+  "full_covariance_maps": [
+    {
+      "exchange": false,
+      "matrix": [
+        [
+          "h",
+          "0",
+          "0",
+          "0",
+          "beta"
+        ],
+        [
+          "0",
+          "h",
+          "0",
+          "beta",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "h",
+          "delta",
+          "epsilon"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "multiplier": "h**2",
+      "target_parameters": [
+        "p/h",
+        "q/h",
+        "-(2*beta*p*t - 2*beta*q*t - h*s)/h**2",
+        "t/h",
+        "(beta**2*p*t - beta**2*q*t - beta*h*s + delta*h*t - epsilon*h*t + gamma*h**2)/h**2"
+      ]
+    },
+    {
+      "exchange": true,
+      "matrix": [
+        [
+          "0",
+          "h",
+          "0",
+          "beta",
+          "0"
+        ],
+        [
+          "h",
+          "0",
+          "0",
+          "0",
+          "beta"
+        ],
+        [
+          "0",
+          "0",
+          "-h",
+          "epsilon",
+          "delta"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "multiplier": "-h**2",
+      "target_parameters": [
+        "-q/h",
+        "-p/h",
+        "-(2*beta*p*t - 2*beta*q*t - h*s)/h**2",
+        "t/h",
+        "(beta**2*p*t - beta**2*q*t - beta*h*s + delta*h*t - epsilon*h*t + gamma*h**2)/h**2"
+      ]
+    }
+  ],
+  "H_normal_form": "pi(p/t,q/t,0,1,0)",
+  "H_complete_invariants": [
+    "(-p + q)/t",
+    "(p + q)**2/t**2"
+  ],
+  "H_normal_form_involution": "(P,Q) -> (-Q,-P)",
+  "G_normal_form": "pi(p,q,0,t,0)",
+  "G_normal_form_order_four_action": "(p,q,t) -> (i*q,i*p,-i*t)",
+  "G_complete_invariants": [
+    "(-p + q)/t",
+    "t*(p + q)",
+    "t**4"
+  ],
+  "all_G_stabilizers_on_open": "Ga",
+  "H_stabilizer_when_p_plus_q_nonzero": "Ga",
+  "H_stabilizer_when_p_plus_q_zero": "Ga semidirect mu2; inversion action",
+  "exceptional_H_scalar_projection": "{1,-1}",
+  "t_zero_Casimir": "a*c*(-p + q) + b**2*s/2 + b*gamma - d + e",
+  "t_zero_polynomial_coordinate_Jacobian": "-1",
+  "t_zero_complete_center_uses_coordinate_proof": "C(f0)",
+  "t_zero_chart_fibers": "A4, single leaves of restricted Poisson structure",
+  "excluded_p_q_q_minus_p_zero_isomorphisms_not_classified": true
+}

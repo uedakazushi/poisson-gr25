@@ -1,0 +1,561 @@
+{
+  "version": "v0.27",
+  "date": "2026-12-07",
+  "field": "Q and Q(lambda)",
+  "all_126_directions_used": true,
+  "Jacobi_Smith_blocks": {
+    "-4": {
+      "generic_rank": 3,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 3)/2"
+      ]
+    },
+    "-3": {
+      "generic_rank": 8,
+      "nonunit_invariant_factors": [
+        "(lambda - 1)*(2*lambda - 1)/2"
+      ]
+    },
+    "-2": {
+      "generic_rank": 14,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 1)/2",
+        "(2*lambda - 1)/2"
+      ]
+    },
+    "-1": {
+      "generic_rank": 20,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 1)/2",
+        "(lambda + 1)*(2*lambda - 1)**2*(4*lambda + 1)/16"
+      ]
+    },
+    "0": {
+      "generic_rank": 20,
+      "nonunit_invariant_factors": [
+        "(2*lambda + 1)/2",
+        "(2*lambda + 1)/2",
+        "(2*lambda - 1)*(2*lambda + 1)/4",
+        "(2*lambda - 1)**2*(2*lambda + 1)**2/16"
+      ]
+    },
+    "1": {
+      "generic_rank": 20,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 1)/2",
+        "(lambda + 1)*(2*lambda - 1)**2*(4*lambda + 1)/16"
+      ]
+    },
+    "2": {
+      "generic_rank": 14,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 1)/2",
+        "(2*lambda - 1)/2"
+      ]
+    },
+    "3": {
+      "generic_rank": 8,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 1)*(4*lambda - 1)/8"
+      ]
+    },
+    "4": {
+      "generic_rank": 3,
+      "nonunit_invariant_factors": [
+        "(6*lambda - 1)/6"
+      ]
+    }
+  },
+  "orbit_and_family_Smith_blocks": {
+    "15": {
+      "generic_rank": 14,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 1)/2",
+        "(2*lambda - 1)*(2*lambda + 1)**2/8"
+      ]
+    },
+    "16": {
+      "generic_rank": 14,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 1)/2",
+        "(2*lambda - 1)*(2*lambda + 1)**2/8"
+      ]
+    },
+    "17": {
+      "generic_rank": 15,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 1)/2",
+        "(2*lambda - 1)*(2*lambda + 1)**2/8"
+      ]
+    },
+    "18": {
+      "generic_rank": 16,
+      "nonunit_invariant_factors": [
+        "(2*lambda - 1)/2",
+        "(2*lambda - 1)*(2*lambda + 1)**2/8"
+      ]
+    }
+  },
+  "exact_parameter_strata": [
+    {
+      "lambda": "1/2",
+      "full_tangent": 28,
+      "G_orbit": 12,
+      "H_orbit": 12,
+      "family_plus_orbit": 13
+    },
+    {
+      "lambda": "-1/2",
+      "full_tangent": 20,
+      "G_orbit": 13,
+      "H_orbit": 13,
+      "family_plus_orbit": 14
+    },
+    {
+      "lambda": "-1",
+      "full_tangent": 18,
+      "G_orbit": 14,
+      "H_orbit": 14,
+      "family_plus_orbit": 15
+    },
+    {
+      "lambda": "-1/4",
+      "full_tangent": 18,
+      "G_orbit": 14,
+      "H_orbit": 14,
+      "family_plus_orbit": 15
+    },
+    {
+      "lambda": "1",
+      "full_tangent": 17,
+      "G_orbit": 14,
+      "H_orbit": 14,
+      "family_plus_orbit": 15
+    },
+    {
+      "lambda": "1/4",
+      "full_tangent": 17,
+      "G_orbit": 14,
+      "H_orbit": 14,
+      "family_plus_orbit": 15
+    },
+    {
+      "lambda": "3/2",
+      "full_tangent": 17,
+      "G_orbit": 14,
+      "H_orbit": 14,
+      "family_plus_orbit": 15
+    },
+    {
+      "lambda": "1/6",
+      "full_tangent": 17,
+      "G_orbit": 14,
+      "H_orbit": 14,
+      "family_plus_orbit": 15
+    },
+    {
+      "lambda": "2",
+      "full_tangent": 16,
+      "G_orbit": 14,
+      "H_orbit": 14,
+      "family_plus_orbit": 15
+    }
+  ],
+  "cubic_cokernel_nonzero_for_all_nonzero_lambda": true,
+  "full_triple_completion_on_complement_of_eight_parameters": true,
+  "actual_Sp4_involution_matrix": [
+    [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      -1,
+      0
+    ]
+  ],
+  "lambda_involution": "1/(4*lambda)",
+  "full_G_H_isomorphism_condition": "lambda2=lambda1 or lambda2=1/(4*lambda1)",
+  "complete_parameter_invariant": "(2*lambda+1)^2/(8*lambda)",
+  "full_G_H_stabilizers_away_from_plus_minus_half": [
+    "Gm",
+    "Gm^2"
+  ],
+  "normalizer_forced_coefficients": {
+    "E26": "-8*C**2/(rho**2*(A*D - B*C))",
+    "E125": "B*D**3*(2*lambda + 1)**2/(4*lambda*(A*D - B*C)**2)"
+  },
+  "normalizer_radical_scaling_twist_checked_on_all_126_directions": true,
+  "complete_resonant_boundaries": [
+    {
+      "lambda": "3/2",
+      "multiplicity_of_second_branch": 1,
+      "full_image_rank": 109,
+      "full_coordinate_differential_rank": 126,
+      "all_image_equations_vanish_identically": true,
+      "normal_ideal": "(z*u,t^3,t^1*u)",
+      "ideal_equality_unit_witnesses": {
+        "z*u": [
+          [
+            11,
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "1"
+        ],
+        "t^m*u": [
+          [
+            16,
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          "8"
+        ],
+        "t^3": [
+          [
+            16,
+            [
+              1,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          "-16384*lambda/(2*lambda - 1)**2"
+        ]
+      },
+      "nonzero_line_point_Euler_coordinates": [
+        [
+          55,
+          "-1/2"
+        ],
+        [
+          70,
+          "1"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          88,
+          "-1/6"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "8"
+        ],
+        [
+          119,
+          "3/2"
+        ]
+      ],
+      "nonzero_line_point_tangent": 15,
+      "G_H_orbits": [
+        15,
+        15
+      ],
+      "direct_one_normal_quadratic_obstruction": null,
+      "nonzero_line_point_flattening_rank": 16
+    },
+    {
+      "lambda": "1",
+      "multiplicity_of_second_branch": 2,
+      "full_image_rank": 109,
+      "full_coordinate_differential_rank": 126,
+      "all_image_equations_vanish_identically": true,
+      "normal_ideal": "(z*u,t^3,t^2*u)",
+      "ideal_equality_unit_witnesses": {
+        "z*u": [
+          [
+            16,
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "(2*lambda + 1)/(2*lambda - 1)"
+        ],
+        "t^m*u": [
+          [
+            16,
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "-384*lambda*(4*lambda - 3)/(5*(2*lambda - 1)**2*(3*lambda - 1))"
+        ],
+        "t^3": [
+          [
+            16,
+            [
+              1,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          "-16384*lambda/(2*lambda - 1)**2"
+        ]
+      },
+      "nonzero_line_point_Euler_coordinates": [
+        [
+          35,
+          "2"
+        ],
+        [
+          55,
+          "-1/2"
+        ],
+        [
+          67,
+          "1"
+        ],
+        [
+          86,
+          "1/2"
+        ],
+        [
+          88,
+          "-1/4"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "8"
+        ],
+        [
+          119,
+          "1"
+        ]
+      ],
+      "nonzero_line_point_tangent": 16,
+      "G_H_orbits": [
+        15,
+        15
+      ],
+      "direct_one_normal_quadratic_obstruction": {
+        "normal_Euler_coordinates": [
+          [
+            5,
+            "4"
+          ],
+          [
+            19,
+            "1"
+          ],
+          [
+            29,
+            "-32"
+          ],
+          [
+            31,
+            "-4"
+          ],
+          [
+            45,
+            "-1"
+          ],
+          [
+            52,
+            "-2"
+          ],
+          [
+            62,
+            "-1"
+          ],
+          [
+            77,
+            "-2"
+          ],
+          [
+            93,
+            "1"
+          ]
+        ],
+        "nonzero_full_cokernel_coefficients": 23
+      },
+      "nonzero_line_point_flattening_rank": 16
+    }
+  ],
+  "negative_resonance_smooth_component": {
+    "representative_Euler_coordinates": [
+      [
+        42,
+        "-3"
+      ],
+      [
+        43,
+        "-1/16"
+      ],
+      [
+        55,
+        "-1/2"
+      ],
+      [
+        73,
+        "1/16"
+      ],
+      [
+        75,
+        "1/32"
+      ],
+      [
+        86,
+        "1/2"
+      ],
+      [
+        88,
+        "1/4"
+      ],
+      [
+        91,
+        "1"
+      ],
+      [
+        99,
+        "-1/2"
+      ],
+      [
+        103,
+        "8"
+      ],
+      [
+        119,
+        "-1"
+      ]
+    ],
+    "direction_Euler_coordinates": [
+      [
+        42,
+        "-3"
+      ],
+      [
+        43,
+        "-1/16"
+      ],
+      [
+        73,
+        "1/16"
+      ],
+      [
+        75,
+        "1/32"
+      ],
+      [
+        91,
+        "1"
+      ]
+    ],
+    "full_tangent": 15,
+    "G_H_orbits": [
+      15,
+      15
+    ],
+    "generic_multiplicity": 1,
+    "H_stabilizer_relation": [
+      [
+        12,
+        "2"
+      ],
+      [
+        13,
+        "-1"
+      ],
+      [
+        15,
+        "1"
+      ]
+    ],
+    "normalized_tracefree_G_characteristic_polynomial": "x*(x - 2)*(x - 1)*(x + 1)*(x + 2)",
+    "other_smooth_component_characteristic_polynomial": "x*(2*x - 1)**2*(2*x + 1)**2/16"
+  },
+  "three_new_full_component_dimensions": [
+    15,
+    15,
+    15
+  ],
+  "generic_multiplicities": [
+    1,
+    2,
+    1
+  ],
+  "fivefold_full_component_lower_bound": 11,
+  "unclassified_negative_resonance_line": {
+    "direction_Euler_coordinates": [
+      [
+        90,
+        "1/32"
+      ],
+      [
+        106,
+        "1"
+      ]
+    ],
+    "nonzero_point_full_tangent": 17,
+    "G_H_orbits": [
+      15,
+      15
+    ],
+    "component_status_not_claimed": true
+  },
+  "full_rho_point_and_negative_resonance_completions_not_determined": true
+}
