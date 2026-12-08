@@ -3,8 +3,11 @@
 
 All eight displayed three-planes are read from their sole definition.  Seven
 families have explicit algebraic Poisson torus charts on the stated parameter
-opens.  The remaining family, and the beta=0 stratum of family 6, have an
-additive/logarithmic product chart.  Every inverse, all ten brackets, ranks,
+opens.  The remaining family, and the beta=0 strata of families 6 and 7,
+have an additive/logarithmic product chart.  The exact full-Euler identity
+Q7(u,2w,w)=Q6(u,2w,w)=Q1(-2u,u,w) transfers every remaining stratum of
+family 6 to family 7, including the rank-two and zero tensors.
+Every inverse, all ten brackets, ranks,
 kernel vectors and rational Darboux identities are checked symbolically.
 Completeness of rational centres, analytic leaves and the obstruction to
 rational Darboux pairs use the accompanying proofs, not finite searches.
@@ -223,6 +226,30 @@ def compute():
         middle_matrices[number] = (middle_jacobian*original*middle_jacobian.T).applyfunc(
             lambda value: S.factor(value.subs(middle_inverse, simultaneous=True)))
 
+    # Equality of the full projective tensors, with no localization or group
+    # transformation. This includes every u,w, in particular the zero tensor.
+    common_boundary = {
+        6: {i: S.expand(value.subs(v, 2*w)) for i, value in curves[6].items()},
+        7: {i: S.expand(value.subs(v, 2*w)) for i, value in curves[7].items()},
+        1: {i: S.expand(value.subs({u: -2*u, v: u}, simultaneous=True))
+            for i, value in curves[1].items()},
+    }
+    expected_boundary = {11: -2*u, 19: w, 21: u, 45: -2*w, 52: -5*w,
+                         62: -w, 77: -w, 82: -3*w, 93: 2*w, 95: w}
+    assert all(S.expand(row.get(i, 0)-expected_boundary.get(i, 0)) == 0
+               for row in common_boundary.values() for i in range(126))
+    boundary_certificate = {
+        'identity': 'Q7(u,2*w,w)=Q6(u,2*w,w)=Q1(-2*u,u,w)',
+        'coefficient_ring': 'Q[u,w]',
+        'parameter_order': ['u', 'w'],
+        'common_full_Euler_coordinates': [[i, str(value)]
+                                           for i, value in sorted(expected_boundary.items())],
+        'all_126_Euler_coordinates_verified_for_each_of_three_families': True,
+        'no_parameter_inverted': True,
+        'no_group_action_or_scalar_rescaling_required': True,
+        'includes_u_w_both_zero': True,
+    }
+
     charts = []
     for number in range(2, 9):
         coordinates, inverse, log_matrix, kernel, domain, record = torus_chart(
@@ -314,6 +341,7 @@ def compute():
         'three_original_rational_Casimirs': {str(j): str(value) for j, value in casimirs.items()},
         'three_original_Casimirs_checked_in_all_five_directions': True,
         'additive_logarithmic_charts': additive,
+        'families_6_7_common_boundary_full_Euler_identity': boundary_certificate,
         'family_6_rank_two_stratum': {
             'parameters': 'u=0, v=2*w, w != 0',
             'domain': 'a*b*c*d*e != 0',
@@ -330,9 +358,13 @@ def compute():
             'full_rational_centre': 'C(a,b,c,d,e)', 'leaves': 'points',
         },
         'family_6_all_parameters_covered_for_rational_centre_and_Darboux_existence': True,
+        'family_7_all_parameters_covered_for_rational_centre_and_Darboux_existence': True,
+        'family_7_beta_zero_geometry_equals_family_6_for_all_u_w': True,
+        'families_with_all_parameter_strata_covered': [6, 7],
         'centres_leaves_and_Darboux_completeness_use_manuscript_proofs': True,
         'projective_boundary_leaves_not_classified': True,
         'excluded_parameter_strata_of_other_families_not_classified': True,
+        'families_with_remaining_excluded_parameter_strata': [1, 2, 3, 4, 5, 8],
         'formal_proof_assistant_not_used': True,
     }
 
@@ -346,4 +378,4 @@ if __name__ == '__main__':
         CERTIFICATE.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n')
     else:
         assert result == json.loads(CERTIFICATE.read_text())
-    print('PASS: eight skew-torus geometries; seven log torus charts; additive charts and all family-6 strata.')
+    print('PASS: eight skew-torus geometries; seven log charts; full Euler boundary identity and all parameter strata of families 6 and 7.')

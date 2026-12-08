@@ -3,7 +3,7 @@
   "version": "v0.43",
   "field": "Q(u,v,w)",
   "direct_source_sha256": {
-    "scripts/verify_fivefold_skew_geometry.py": "30c5dd6daef8c8c57b1f13d50a6be797c013085af0595075ae035eec3b22d2ee",
+    "scripts/verify_fivefold_skew_geometry.py": "98e4cba33d176e878a670f5945128572d4699bc2f0e37b81a011f16fd450b217",
     "scripts/verify_fivefold_skew_torus.py": "54551e4d09223ed8c8f202fe29a7452b146c40da1dd2ec54789dab951a65de87",
     "scripts/verify_fivefold_rho_leaves.py": "eeed7f6b39f95282ec8769b74728ccf2db9ba4f00e1311d49da8b945debec0c5",
     "scripts/verify_fivefold_constant_strata.py": "76ad929e785a053b75022378af8e2927149b51fcb321e9a61aee0aaf46344a05"
@@ -1086,6 +1086,60 @@
       "rank_four_minor": "4*B**2*S**2*u**4"
     }
   ],
+  "families_6_7_common_boundary_full_Euler_identity": {
+    "identity": "Q7(u,2*w,w)=Q6(u,2*w,w)=Q1(-2*u,u,w)",
+    "coefficient_ring": "Q[u,w]",
+    "parameter_order": [
+      "u",
+      "w"
+    ],
+    "common_full_Euler_coordinates": [
+      [
+        11,
+        "-2*u"
+      ],
+      [
+        19,
+        "w"
+      ],
+      [
+        21,
+        "u"
+      ],
+      [
+        45,
+        "-2*w"
+      ],
+      [
+        52,
+        "-5*w"
+      ],
+      [
+        62,
+        "-w"
+      ],
+      [
+        77,
+        "-w"
+      ],
+      [
+        82,
+        "-3*w"
+      ],
+      [
+        93,
+        "2*w"
+      ],
+      [
+        95,
+        "w"
+      ]
+    ],
+    "all_126_Euler_coordinates_verified_for_each_of_three_families": true,
+    "no_parameter_inverted": true,
+    "no_group_action_or_scalar_rescaling_required": true,
+    "includes_u_w_both_zero": true
+  },
   "family_6_rank_two_stratum": {
     "parameters": "u=0, v=2*w, w != 0",
     "domain": "a*b*c*d*e != 0",
@@ -1152,8 +1206,22 @@
     "leaves": "points"
   },
   "family_6_all_parameters_covered_for_rational_centre_and_Darboux_existence": true,
+  "family_7_all_parameters_covered_for_rational_centre_and_Darboux_existence": true,
+  "family_7_beta_zero_geometry_equals_family_6_for_all_u_w": true,
+  "families_with_all_parameter_strata_covered": [
+    6,
+    7
+  ],
   "centres_leaves_and_Darboux_completeness_use_manuscript_proofs": true,
   "projective_boundary_leaves_not_classified": true,
   "excluded_parameter_strata_of_other_families_not_classified": true,
+  "families_with_remaining_excluded_parameter_strata": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+  ],
   "formal_proof_assistant_not_used": true
 }

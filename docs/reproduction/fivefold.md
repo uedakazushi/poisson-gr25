@@ -13,9 +13,17 @@ python3 scripts/verify_fivefold_skew_moduli.py
 python3 scripts/verify_fivefold_skew_geometry.py
 ```
 
-前者は全15Lie方向の重みブロック・全パラメータrank条件、全Weyl作用、純χ冪単群、零χ有限跳躍、族間交叉を検証する。全transporterの尽性にはMilne Theorem17.10と本文の最大トーラス・正規化群の証明を併用する。後者は七log開と混合型の双方向逆写像・全十括弧・核・階数・全Casimir・Darboux対を確認する。全有理中心と葉の尽性は本文の整数格子・指数関数・定数項の論証による。第6族の全パラメータ以外は各定理の指定開に限る。
+前者は全15Lie方向の重みブロック・全パラメータrank条件、全Weyl作用、純χ冪単群、零χ有限跳躍、族間交叉を検証する。全transporterの尽性にはMilne Theorem17.10と本文の最大トーラス・正規化群の証明を併用する。後者は七log開と混合型の双方向逆写像・全十括弧・核・階数・全Casimir・Darboux対を確認する。全有理中心と葉の尽性は本文の整数格子・指数関数・定数項の論証による。第6・7族の全パラメータ以外は各定理の指定開に限る。
 
 両検証器はPython・SymPy・python-flintのみを使い、`--write`で生成、引数なしで通常照合する。探索キャッシュを要しない。
+
+## T*型第1/6/7三重交点の全環
+
+```sh
+python3 scripts/verify_fivefold_skew_triple_local.py
+```
+
+全126 Eulerの重みとJacobi微分、12根軌道＋11固定＋103非零重み像の直和、全固定21式を入力ソースから再構成する。新pivot64による五像変数の全有理消去、単元操作と形式平方根、三表示族の同座標制限、primary交叉とnilのannihilatorを照合する。全環へ戻す同変陰関数定理と大域枝の尽性は本文の証明を併用する。指定点と共通平面uw≠0のH軌道に適用し、uw=0へ延長しない。Python・SymPy・python-flintで再現し、`--write`が生成、引数なしが通常照合である。
 
 ## F零定数負共鳴の全三枝環
 

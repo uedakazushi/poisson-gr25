@@ -7,7 +7,8 @@
 七成分では指定した稠密開が対数型Poissonトーラスとなる。
 そのうち三成分は常に非自明な有理中心を持ち、四成分ではパラメータの算術により中心が変わる。
 一般に二重な第一成分では、加法座標を含む別の標準形と指数関数型の葉が現れる。
-さらに第六成分については、例外パラメータも含めて有理中心とDarboux対の有無を決定する。
+さらに第六・第七族については、例外パラメータも含めた全表示パラメータで
+有理中心とDarboux対の有無、および指定開の葉を決定する。
 以下の葉の分類は表示する開上のものであり、射影境界の全葉を扱うものではない。
 
 \subsection{七つの対数型トーラス開}
@@ -339,7 +340,7 @@ $(L,Y,B,S)$ を自由にして $X=\lambda\exp(-4wL/\eta)$ と書ける。
 $w\ne0$ のときのZariski稠密性は指数関数の多項式係数に関する独立性による。
 \end{proof}
 
-\subsection{第六族の残る全パラメータ}
+\subsection{第六・第七族の全パラメータ}
 
 \begin{theorem}\label{thm:fivefold-skew-six-all-parameters}
 $Q_6(u,v,w)$ の全有理中心、一般Poisson階数、有理Darboux対の有無は、
@@ -373,12 +374,41 @@ $Q_6(u,v,w)$ の全有理中心、一般Poisson階数、有理Darboux対の有�
 最後の場合は三平面の線形性から零テンソルである。
 \end{proof}
 
+\begin{corollary}\label{cor:fivefold-skew-seven-all-parameters}
+第七族 $Q_7(u,v,w)$ についても、全有理中心、一般Poisson階数、有理Darboux対の有無、
+指定開の葉は全複素パラメータで決定される。
+$\beta\ne0$ では第七族の対数座標と
+定理\ref{thm:fivefold-skew-log-centres-leaves}を用い、
+$\beta=0$ では定理\ref{thm:fivefold-skew-six-all-parameters}の第六族の分類が
+同じ $(u,w)$ と同じアフィン座標のまま適用される。
+後者は混合型、階数二、零Poisson構造の全場合を含む。
+\end{corollary}
+
+\begin{proof}
+全Eulerテンソルとして、全ての $u,w$ について
+\begin{equation}\label{eq:fivefold-skew-six-seven-common-boundary}
+                Q_7(u,2w,w)=Q_6(u,2w,w)=Q_1(-2u,u,w)
+\end{equation}
+が成り立つ。実際、三者の共通の係数表示は
+\[
+ u(-2E_{11}+E_{21})+
+ w(E_{19}-2E_{45}-5E_{52}-E_{62}-E_{77}-3E_{82}+2E_{93}+E_{95})
+\]
+である。検証器は全百二十六係数を $\Q[u,w]$ 上で比較し、
+この等式にはパラメータの除外もスカラー補正もない。
+従って $\beta=0$ の全場合で、中心、葉、Darboux対について既に得た第六族の結果を移せる。
+$\beta\ne0$ の既存の対数分類と合わせて第七族の全パラメータを尽くす。
+\end{proof}
+
 \paragraph{再現と適用範囲}
 \texttt{verify\_fivefold\_skew\_geometry.py} は全八族の唯一のEuler定義を読み、
 全十括弧、全逆写像、定数対数行列の階数と核、三つの有理Casimir、
 加法模型の第一積分と二組のDarboux対を $\Q(u,v,w)$ 上で確認する。
+第六・第七族の共通境界については、
+式\eqref{eq:fivefold-skew-six-seven-common-boundary}を全Euler係数で恒等的に検証する。
 中心の尽性・指数葉・有理Darboux対の不存在には上記の証明を用いる。
-第六族以外の除外パラメータと、各開の外にある全葉は未分類である。
+第六・第七族以外の六族では除外パラメータの全分類が残り、
+各開の外にある全葉も未分類である。
 各結論は大域自己同型で移した開と非零定数倍にも移るが、
 非零定数倍では括弧表の係数もその倍率で変わる。
 全大域同型条件、全境界の群や局所厚みを、この有理幾何から結論しない。
