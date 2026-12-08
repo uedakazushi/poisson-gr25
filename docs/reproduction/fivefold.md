@@ -1,10 +1,10 @@
 # 五様体の再現手順
 
-2026-12-08 / v0.37
+2026-12-08 / v0.38
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下は現行資産の確認範囲であり、全検証器を一括再実行したという意味ではない。v0.37ではL/V成分・交叉・全評価fiberの二検証器を生成・照合し、既存の局所環検証と区別する。コマンドはリポジトリ直下で実行する。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下は現行資産の確認範囲であり、全検証器を一括再実行したという意味ではない。v0.38では全交叉・大域境界軌道・頂点・七座標全閉制限の四検証器を生成・照合する。各実行の確認状態は入口に記す。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、L/Vの明示交叉と五二次式の被約和集合を用い、全P+の局所構造と残る成分を分解することである。全成分数の下界20とQ000の局所次元17〜24は既存の確定範囲であり、全尽性は未決。
+[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、一般交叉の全node・頂点の最高次元三枝を踏まえ、三次元二成分E/Fの大域帰属と特殊層の全局所構造を調べることである。全成分数の下界20とQ000の局所次元17〜24は既存の確定範囲であり、全尽性は未決。
 
 ## Q000からの最短再開
 
@@ -53,6 +53,31 @@ python3 scripts/verify_fivefold_lv_evaluation_fibers.py
 `lv_evaluation_fibers` は元標本からcanonical全126係数への共役を再計算し、原点・評価を固定する全群、gammaの全残留作用不変性、両標準形の全十評価係数、Lのb=0除外とprimitive gcd、Vの二次式の一般非退化性、chart境界上のgood非零gamma点を確認する。有理評価点表示の補助恒等式も保持する。全chart外を含む整性・根順序有限étale被覆・連結torsor・全安定化群商の忠実平坦下降は [本文](../../papers/sections/fivefold-lv-evaluation-fibers.tex) の証明による。
 
 両検証器はv0.37で `--write` と通常照合がPASSし、別担当が本文とコードを独立監査した。Python・SymPy・python-flintのみを使い、Singular、探索キャッシュ、旧ノートを必要としない。全P+の成分尽性・primary構造、全軌道閉包の境界fiberの尽性は証明していない。
+
+## 交叉の全node・境界軌道・頂点・七座標閉制限
+
+```sh
+python scripts/verify_fivefold_lv_intersection.py
+python scripts/verify_fivefold_lv_orbit_boundary.py
+python scripts/verify_fivefold_lv_vertex.py --singular Singular
+python scripts/verify_fivefold_lv_graph.py --singular Singular
+```
+
+いずれも `--write` が証明書生成、無指定が再構成後の通常照合である。前二つはSingularを使わない。
+後二つではPATH上のSingularか実行ファイルの絶対パスを指定する。探索キャッシュは再現入力にしない。
+
+| 検証器 | 実際に再構成する内容 | 全結果へ必要な本文の論証 |
+| --- | --- | --- |
+| `lv_intersection` | 全127式と交叉被覆の127×25多項式Jacobian、全例外標本、非零20minor、cokernel mixed Hessian、グラフ外接方向、E/F四点の全所属と非零22minor | 閉nodeのidealへの所属から全idealを決める認証補題。E/Fの三次元閉像と全正則標本による成分同定 |
+| `lv_orbit_boundary` | 全126 Euler方向、二実曲線の全接、軌道14・全接16・評価rank8、全136二次括弧の余核像、九項標準形と全normalizerの必要十分条件、E/F六標本の全接・軌道・評価 | 実際の群作用族の形式像から全Poisson nodeを決定、Γの既約性・次元による稠密軌道、全群の正規化の尽性。補助E/F標本から大域帰属は推定しない |
+| `lv_vertex` | 全127式、全Jacobian rank10と接核15、41二次初期式、Q上177本のGröbner基底、最高標準座標空間・局所長さ1/4/1、根基曲線と全Euler共役 | 二次模型からdim≤4/e≤6、既知L/VとC^K_17固定fiberによる下界、加法式による最高次元三枝と第三枝の正則性。低次元枝は未決 |
+| `lv_graph` | 全127制限と16生成元の相互所属、四素idealの交叉、nilradicalのannihilator・平方零、六項primary交叉、t/hによるideal商、Hilbert級数、E/Fの線形・非退化二次形式 | p-primary性、次数付きnilmoduleの直和、全P+成分性にはintersectionのrank22証明書を併用。全閉制限と全P+の厚みを区別 |
+
+数学的証明の正本は [交叉](../../papers/sections/fivefold-lv-intersection.tex)、
+[大域境界](../../papers/sections/fivefold-lv-orbit-boundary.tex)、
+[頂点](../../papers/sections/fivefold-lv-vertex.tex)、
+[七座標閉制限](../../papers/sections/fivefold-lv-graph.tex)。
+各新証明を別担当が読解監査した。全方向の理論を有限体や数値近似で置き換えていない。
 
 ## 定数交叉と零基底の実標本
 

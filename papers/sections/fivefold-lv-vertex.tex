@@ -1,0 +1,200 @@
+% !TeX root = ../poisson-gr25.tex
+\section{L/V頂点直線の最高次元三枝と重複度}
+\label{sec:fivefold-lv-vertex}
+
+式\eqref{eq:fivefold-LV-seven-coordinate-embedding}の頂点直線を
+\[
+ Z=\{t=s=j=z=\ell=n=0\},\qquad v_k\in Z
+\]
+と書く。$k$ はこの直線の座標であり、共鳴族の不変量を表す別の記号とは区別する。
+本節は $k\ne0$ における全正ファイバー $\mathcal P_+$ の局所構造を扱う。
+原点 $v_0$ に同じ結論を延長しない。
+
+\begin{theorem}\label{thm:fivefold-LV-vertex-top-branches}
+$k\ne0$ とし、$R=\widehat{\mathcal O}_{\mathcal P_+,v_k}$ と置く。このとき
+\begin{equation}\label{eq:fivefold-LV-vertex-dimension-multiplicity}
+ \dim R=4,\qquad \operatorname{edim}R=15,\qquad e(R)=6.
+\end{equation}
+四次元の被約形式枝は正確に三つである。そのうち二つは既知の $D_L,D_V$ であり、
+残る一つを $D_K$ と書くと、各枝の完成環と重複度は
+\[
+\begin{array}{c|c|c}
+ \text{枝}&\text{被約完成環}&\text{Hilbert--Samuel重複度}\\ \hline
+ D_L&\C[[r_1,r_2,r_3,r_4]]&1\\
+ D_V&\C[[A,B,C,k-k_0]]^{\{\pm1\}}&4\\
+ D_K&\C[[q_1,q_2,q_3,q_4]]&1
+\end{array}
+\]
+となる。中央の符号作用は $(A,B,C)$ の同時符号反転で、$k-k_0$ を固定する。
+三つの最小素点における $R$ の長さはいずれも一である。
+$D_K$ は既知の大域成分 $\mathcal C^K_{17}$ の固定評価ファイバーに由来し、
+その正ファイバー成分の $H$ 飽和閉包は $\mathcal C^K_{17}$ に等しい。
+
+この主張は四次元枝を尽くすが、三次元以下の最小枝、埋込素、交叉に支持された冪零構造を
+排除するものではない。従って $R$ の全primary分解を与えたとは主張しない。
+\end{theorem}
+
+\subsection{根基曲線との一致}
+
+\begin{lemma}\label{lem:fivefold-LV-vertex-rho}
+正ファイバーから全Euler族への復元写像を $\Phi$ とする。
+頂点直線の像は、命題\ref{prop:fivefold-radical-polynomial-curve}の根基曲線 $p$ に対し
+\begin{equation}\label{eq:fivefold-LV-vertex-rho}
+                 \Phi(v_k)=p(k/2)
+\end{equation}
+である。従って $k\ne0$ の全点は $q_{1/2}$ と $H$ 同型である。
+全Poissonスキームでは、定理\ref{thm:fivefold-one-seven-passing}の七つの大域成分が正確に通る。
+\end{lemma}
+
+\begin{proof}
+共通七座標の式を頂点直線へ制限すると
+\[
+ (x_0,x_3,x_{11},x_{12},x_{13},x_{15})
+   =(k,-k/4,k/4,k,-k/4,k/2),\qquad y_0=-k^2/8,
+\]
+他の法座標は零となる。一方、既存の根基方向は
+\[
+ \rho=2e_0-\frac12e_3+\frac12e_{11}+2e_{12}-\frac12e_{13}+e_{15}.
+\]
+従って重み一座標は $(k/2)\rho$、重み二座標は $(-(k/2)^2/2,0,0)$ である。
+像方向の重み順復元は一意なので、全Euler族も一致する。
+全百二十六係数による独立な代入照合も、検証器で $k=2,4$ において行う。
+各係数の既知の重み斉次性により、これは上の全パラメータ恒等式と整合する。
+
+命題\ref{prop:fivefold-rho-normal-representation}の具体的共役は $p(1)$ を $q_{1/2}$ に移す。
+正重み作用が $p(1)$ を全ての $p(k/2)$、$k\ne0$ へ移すので、後半が従う。
+七大域成分という結論は全Poissonスキームの既存結果を移したものであり、
+正ファイバーにも七成分があると推論してはいない。
+\end{proof}
+
+\subsection{全二次初期条件による上界}
+
+\begin{lemma}\label{lem:fivefold-LV-vertex-quadratic-bound}
+$v_4$ における全百二十七式のJacobian階数は十である。
+その十個の一次方向を形式的に消去した十五変数環において、
+全二次初期条件の線形包は四十一個の独立な二次式で生成される。
+これらが生成する斉次idealを $J_2$ とすると
+\begin{equation}\label{eq:fivefold-LV-vertex-quadratic-Hilbert}
+ \dim\C[u_0,\ldots,u_{14}]/J_2=4,\qquad
+ H_{\C[u]/J_2}(T)
+ =\frac{1+11T+25T^2-59T^3+27T^4+4T^5-3T^6}{(1-T)^4}.
+\end{equation}
+特に、この環の次数は六である。
+\end{lemma}
+
+\begin{proof}
+式の番号は全正ファイバー検証器の重み二・三・四・五の順を用い、ここでは一始まりとする。
+Jacobianの行
+\[
+                  4,5,6,8,9,10,11,12,13,14
+\]
+と列
+\[
+                x_4,x_6,x_8,x_{10},x_{16},x_{17},x_{18},x_{21},y_1,y_2
+\]
+の小行列式は $-1743783748992$ である。
+全百二十七行を有理数上で簡約すると階数は十であり、
+自由な接座標を順に
+\begin{equation}\label{eq:fivefold-LV-vertex-tangent-order}
+ x_0,x_1,x_2,x_3,x_5,x_7,x_9,x_{11},x_{12},x_{13},x_{14},x_{15},x_{19},x_{20},y_0
+\end{equation}
+と取る。対応する接基底上の座標を $u_0,\ldots,u_{14}$ とする。
+
+十行十列の小行列を $B$、全Jacobianの対応する十列を $J_{\mathrm{piv}}$ とする。
+各生成式をその接核へ制限した二次項を $q_i$、選択十行の二次項の列を $q_{\mathrm{sel}}$ とすれば、
+形式的像消去後の全二次項は
+\begin{equation}\label{eq:fivefold-LV-vertex-quadratic-recipe}
+            q_i-(J_{\mathrm{piv}})_{i,\bullet}B^{-1}q_{\mathrm{sel}}
+\end{equation}
+である。式は全百二十七本から計算するので、高重み生成式も保持される。
+係数行列の有理数上の階数は四十一である。
+
+検証器 \texttt{verify\_fivefold\_lv\_vertex.py} は
+\eqref{eq:fivefold-LV-vertex-quadratic-recipe}の係数行列を再構成し、
+$u_0>\cdots>u_{14}$ の次数逆辞書式順序に対する有理数Gr\"obner基底を計算する。
+標準基底は百七十七本で、Hilbert級数は
+\eqref{eq:fivefold-LV-vertex-quadratic-Hilbert}となる。
+次元と次数は、先頭単項式だけからも独立に次のように確認できる。
+最大の標準座標空間は次の三つであり、五変数からなる標準座標空間はない。
+\[
+\begin{array}{c|c|c}
+ \text{可逆化する四座標}&\text{局所化後の標準単項式}&\text{長さ}\\ \hline
+ (u_0,u_3,u_7,u_{14})&1&1\\
+ (u_0,u_4,u_{12},u_{14})&1,u_3,u_9,u_3u_9&4\\
+ (u_4,u_9,u_{12},u_{14})&1&1
+\end{array}
+\]
+従って次元四、最高次元部分の次数 $1+4+1=6$ を得る。
+この単項式の三成分を、そのまま元の全局所環の三枝と同一視してはいない。
+後者は以下の幾何的下界と重複度の加法式で決める。
+\end{proof}
+
+\subsection{既知大域成分を使う下界と枝の確定}
+
+\begin{proof}[定理\ref{thm:fivefold-LV-vertex-top-branches}の証明]
+正重み作用により $k=4$ を調べればよい。
+十個の一次方向の形式的消去後の全idealを $I\subset\C[[u_0,\ldots,u_{14}]]$ と書く。
+前補題から $J_2\subset\operatorname{in}_{\mathfrak m}(I)$ なので $\dim R\le4$ である。
+一方、$D_L,D_V$ の四次元枝を含むので $\dim R=4$ となり、Hilbert関数の比較から $e(R)\le6$ を得る。
+
+既知の十七次元成分を $\mathcal C^K_{17}$ と書く。
+根基曲線はこの成分に属する。十次元定数空間への評価を $Q_{000}$ に固定すると、
+局所的に十本の関数を課すため、そのファイバーの各局所成分の次元は少なくとも七である。
+命題\ref{prop:fivefold-fixed-evaluation-product}の
+$\mathcal F_q\simeq\mathbb G_a^3\times\mathcal P_+$ の分解は、
+$G$ 不変な閉成分 $\mathcal C^K_{17}$ の固定評価ファイバーにも制限できる。
+従ってその正スライスの各局所成分は少なくとも四次元である。
+
+この正スライスは $D_L,D_V$ のいずれの形式枝も含まない。
+仮に含めば、完成の忠実平坦性から対応する被約局所germを含み、
+既約な $D_L$ または $D_V$ 全体を含む。
+$H$ 飽和閉包を取ると、相異なる全Poisson成分
+$C^{1,L}_{15}$ または $C^{1,V}_{15}$ が $\mathcal C^K_{17}$ に含まれてしまう。
+これは既約成分の極大性に反する。
+よって $R$ には $D_L,D_V$ と異なる四次元形式枝が少なくとも一つある。
+
+$D_L$ の局所重複度は一であり、$D_V$ の局所重複度は
+Veronese三次元錐の次数四である。
+重複度の加法式 \cite{Stacks0AZX} を完成環 $R$ に適用すると
+\[
+       6\ \ge\ e(R)
+       =\sum_{\dim(R/\mathfrak p)=4}
+          \operatorname{length}(R_{\mathfrak p})e(R/\mathfrak p)
+       \ \ge\ 1+4+1=6.
+\]
+従って全て等号であり、四次元最小素点は正確三つ、
+それぞれの一般長さは一、第三の被約形式枝の重複度も一となる。
+
+第三の枝の完備局所整域を $B$ とする。
+重複度一から正則性が従う理由を明示する。
+無限剰余体 $\C$ 上で、極大idealの最小還元を与える一般の一次パラメータを選ぶと、
+有限なNoether正規化 $A=\C[[q_1,q_2,q_3,q_4]]\subset B$ を取れ、
+このとき $\operatorname{rank}_A B=e(B)=1$ である。
+従って両環の商体は同じである。$A$ は正規で $B$ は $A$ 上整なので $B=A$ となる。
+この議論は第三の被約形式枝に適用しており、埋込成分を持つ可能性のある全環 $R$ に
+重複度一の正則性判定を適用してはいない。
+
+有限型複素代数の優秀性と完成の忠実平坦性により、第三の四次元形式最小素は
+四次元局所成分へ収縮する。$D_L,D_V$ の完成は整なので、それらと異なる正ファイバー成分を与える。
+四次元形式枝の一意性から、この第三成分の完成は上の正則枝に等しい。
+最後にその大域帰属を確認する。
+命題\ref{prop:fivefold-kernel-full-restriction}と定理\ref{thm:fivefold-kernel-components}の既知の多項式族
+$P_{17}(a,b,c)$ は、重み一座標 $a k_0+b k_1+c k_2$ と
+重み二座標 $(-c^2/2,0,0)$ を持ち、$H$ 飽和閉包は $\mathcal C^K_{17}$ である。
+$v_k$ は $(a,b,c)=(-k/4,k/4,k/2)$ に対応する。
+従ってこの族のgermは、上で唯一となった第三の正スライス枝に入る。
+この族は既約であり、非空な局所germの包含は族全体の包含へ延びる。
+よって第三の正ファイバー成分の $H$ 飽和閉包も $\mathcal C^K_{17}$ に等しい。
+下次元の素点は上の最高次元の加法式に寄与しないため、冒頭の留保を残す。
+\end{proof}
+
+\subsection{検証範囲}
+
+検証器と \texttt{fivefold\_lv\_vertex.json} は、
+全百二十七式の再構成・既存証明書との一致、全Jacobian、選択小行列式と接核、
+全二次初期式の係数階数、標数零のGr\"obner基底と先頭単項式の次元・長さ、
+根基曲線との一致と $q_{1/2}$ への全Euler共役を照合する。
+次元の下界と第三の枝の帰属には、既存成分と上の幾何的論証を併用する。
+有限体の消失や有限jetだけから全局所環を同定してはいない。
+$J_2=\operatorname{in}_{\mathfrak m}(I)$、全環の被約性・Cohen--Macaulay性、
+全primary分解はこの検証の結論に含めない。

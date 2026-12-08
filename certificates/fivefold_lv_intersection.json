@@ -1,0 +1,1107 @@
+{
+  "version": "v0.38",
+  "date": "2026-12-08",
+  "field": "Q",
+  "source_positive_model_sha256": "71d55ab4136b8fc0d9346ca35a44657610b9c2382bcf3858132c4e9d9c1354ee",
+  "source_LV_component_certificate_sha256": "0d7dd485e7ca959f9021ab0d6744f798ef5ccad811d928d011a19ef13e124710",
+  "intersection_cover_variables": [
+    "A",
+    "B",
+    "k"
+  ],
+  "intersection_cover_t_s_z_j_ell_n": [
+    "A^2",
+    "A*B",
+    "B^2",
+    "3*A*(A-B)",
+    "3*B*(A-B)",
+    "9*(A-B)^2"
+  ],
+  "intersection_all_127_equations_vanish_identically": true,
+  "full_Jacobian_shape": [
+    127,
+    25
+  ],
+  "intersection_Jacobian_polynomial_terms": 22955,
+  "intersection_Jacobian_sha256": "69602048753884200d5736935af07620900e6669bf719ea6a8b0e598d6bbf6d1",
+  "exact_sample_ranks": [
+    {
+      "name": "node",
+      "cover_parameters": [
+        1,
+        2,
+        0
+      ],
+      "full_positive_coordinates": [
+        "0",
+        "4",
+        "-4",
+        "-6",
+        "0",
+        "4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-3",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "4",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        20,
+        20,
+        20
+      ],
+      "full_positive_tangent_dimension": 5
+    },
+    {
+      "name": "equal_roots_extra_tangent",
+      "cover_parameters": [
+        1,
+        1,
+        0
+      ],
+      "full_positive_coordinates": [
+        "-4",
+        "2",
+        "-2",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        2,
+        19,
+        19,
+        19
+      ],
+      "full_positive_tangent_dimension": 6
+    },
+    {
+      "name": "opposite_roots_extra_tangent",
+      "cover_parameters": [
+        1,
+        -1,
+        0
+      ],
+      "full_positive_coordinates": [
+        "36",
+        "-2",
+        "2",
+        "-6",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "6",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        19,
+        19,
+        19
+      ],
+      "full_positive_tangent_dimension": 6
+    },
+    {
+      "name": "first_axis",
+      "cover_parameters": [
+        1,
+        0,
+        0
+      ],
+      "full_positive_coordinates": [
+        "8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        16,
+        16,
+        16
+      ],
+      "full_positive_tangent_dimension": 9
+    },
+    {
+      "name": "second_axis",
+      "cover_parameters": [
+        0,
+        1,
+        0
+      ],
+      "full_positive_coordinates": [
+        "8",
+        "0",
+        "0",
+        "-3",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        16,
+        16,
+        16
+      ],
+      "full_positive_tangent_dimension": 9
+    },
+    {
+      "name": "first_axis_nonzero_k",
+      "cover_parameters": [
+        1,
+        0,
+        1
+      ],
+      "full_positive_coordinates": [
+        "9",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13/4",
+        "1",
+        "-1/4",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        20,
+        20,
+        20
+      ],
+      "full_positive_tangent_dimension": 5
+    },
+    {
+      "name": "second_axis_nonzero_k",
+      "cover_parameters": [
+        0,
+        1,
+        1
+      ],
+      "full_positive_coordinates": [
+        "9",
+        "0",
+        "0",
+        "-13/4",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "1",
+        "-1/4",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        20,
+        20,
+        20
+      ],
+      "full_positive_tangent_dimension": 5
+    },
+    {
+      "name": "x13_zero_general_sample",
+      "cover_parameters": [
+        1,
+        2,
+        8
+      ],
+      "full_positive_coordinates": [
+        "8",
+        "4",
+        "-4",
+        "-8",
+        "0",
+        "4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "8",
+        "0",
+        "0",
+        "4",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-4",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        19,
+        19,
+        19
+      ],
+      "full_positive_tangent_dimension": 6
+    },
+    {
+      "name": "x13_zero_equal_sample",
+      "cover_parameters": [
+        1,
+        1,
+        4
+      ],
+      "full_positive_coordinates": [
+        "0",
+        "2",
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "4",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        2,
+        17,
+        17,
+        17
+      ],
+      "full_positive_tangent_dimension": 8
+    },
+    {
+      "name": "x13_zero_opposite_sample",
+      "cover_parameters": [
+        1,
+        -1,
+        -4
+      ],
+      "full_positive_coordinates": [
+        "32",
+        "-2",
+        "2",
+        "-5",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "-4",
+        "0",
+        "0",
+        "-2",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        18,
+        18,
+        18
+      ],
+      "full_positive_tangent_dimension": 7
+    }
+  ],
+  "exact_extra_graph_point_ranks": [
+    {
+      "name": "E_special",
+      "common_coordinates_t_s_j_z_ell_n_k": [
+        "-1",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0"
+      ],
+      "full_positive_coordinates": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "all_127_equations_vanish": true,
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        21,
+        21,
+        21
+      ],
+      "Jacobian_minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "Jacobian_minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24
+      ],
+      "Jacobian_minor": "10654327212804669440/9",
+      "full_positive_tangent_dimension": 4
+    },
+    {
+      "name": "F_first",
+      "common_coordinates_t_s_j_z_ell_n_k": [
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "3",
+        "0"
+      ],
+      "full_positive_coordinates": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "all_127_equations_vanish": true,
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        22,
+        22,
+        22
+      ],
+      "Jacobian_minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "Jacobian_minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24
+      ],
+      "Jacobian_minor": "-11656263283042958888/3",
+      "full_positive_tangent_dimension": 3
+    },
+    {
+      "name": "E_general",
+      "common_coordinates_t_s_j_z_ell_n_k": [
+        "4",
+        "1",
+        "-3",
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "full_positive_coordinates": [
+        "0",
+        "2",
+        "-2",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-2",
+        "4",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "4",
+        "0",
+        "0",
+        "-12",
+        "0",
+        "0"
+      ],
+      "all_127_equations_vanish": true,
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        22,
+        22,
+        22
+      ],
+      "Jacobian_minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "Jacobian_minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24
+      ],
+      "Jacobian_minor": "-8345657866815079347228309980813721600",
+      "full_positive_tangent_dimension": 3
+    },
+    {
+      "name": "F_general",
+      "common_coordinates_t_s_j_z_ell_n_k": [
+        "3",
+        "1",
+        "-1",
+        "3",
+        "1",
+        "17/3",
+        "4"
+      ],
+      "full_positive_coordinates": [
+        "5/3",
+        "2",
+        "-2",
+        "0",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "3",
+        "0",
+        "0",
+        "-9",
+        "0",
+        "0"
+      ],
+      "all_127_equations_vanish": true,
+      "Jacobian_ranks_through_weights_2_to_5": [
+        3,
+        22,
+        22,
+        22
+      ],
+      "Jacobian_minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "Jacobian_minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24
+      ],
+      "Jacobian_minor": "13814396843093584607199689301462488640",
+      "full_positive_tangent_dimension": 3
+    }
+  ],
+  "node_witness": {
+    "cover_parameters": [
+      1,
+      2,
+      0
+    ],
+    "common_coordinates_t_s_j_z_ell_n_k": [
+      1,
+      2,
+      -3,
+      4,
+      -6,
+      9,
+      0
+    ],
+    "full_positive_coordinates": [
+      "0",
+      "4",
+      "-4",
+      "-6",
+      "0",
+      "4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3",
+      "0",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "4",
+      "0",
+      "0"
+    ],
+    "Jacobian_rank": 20,
+    "Jacobian_minor_rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "Jacobian_minor_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      16,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24
+    ],
+    "Jacobian_minor": "7482123969036110948648402026496/27",
+    "L_transverse_tangent": [
+      [
+        0,
+        8
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        22,
+        -1
+      ]
+    ],
+    "V_transverse_tangent": [
+      [
+        0,
+        -6
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "Hessian_witness_equation_index": 20,
+    "gradient_dependency_coefficients": [
+      [
+        0,
+        "22811748128655046586706504/445969341339833196917081"
+      ],
+      [
+        1,
+        "-9244043817723350514244304/445969341339833196917081"
+      ],
+      [
+        2,
+        "218066031148899325826587424/445969341339833196917081"
+      ],
+      [
+        3,
+        "2439408911610282176686120/445969341339833196917081"
+      ],
+      [
+        4,
+        "556616403041950951531847/445969341339833196917081"
+      ],
+      [
+        5,
+        "8752520023062443903297536/445969341339833196917081"
+      ],
+      [
+        6,
+        "-16837058666280084526572136/445969341339833196917081"
+      ],
+      [
+        7,
+        "-4079131871501970368083012/445969341339833196917081"
+      ],
+      [
+        8,
+        "1195422342832932823133760/445969341339833196917081"
+      ],
+      [
+        9,
+        "-664910733705202416440144/445969341339833196917081"
+      ],
+      [
+        10,
+        "-4935769337248776034769252/445969341339833196917081"
+      ],
+      [
+        11,
+        "-10050789449384600524959744/445969341339833196917081"
+      ],
+      [
+        12,
+        "33466730044136656681442864/445969341339833196917081"
+      ],
+      [
+        13,
+        "-13997142897301873048261788/445969341339833196917081"
+      ],
+      [
+        14,
+        "2243975078367775343431116/445969341339833196917081"
+      ],
+      [
+        15,
+        "92065429896636744061607568/445969341339833196917081"
+      ],
+      [
+        16,
+        "-840711227128869377082392/445969341339833196917081"
+      ],
+      [
+        17,
+        "4533417131588204249331088/445969341339833196917081"
+      ],
+      [
+        18,
+        "1480790491376382026664096/445969341339833196917081"
+      ],
+      [
+        19,
+        "1593620663148214435795978/445969341339833196917081"
+      ]
+    ],
+    "gradient_dependency_checked_in_all_25_columns": true,
+    "mixed_Hessian_mod_Jacobian_image": "-68354707142899811536799552/445969341339833196917081",
+    "augmented_21_by_21_determinant": "-1146801686353173004512178032607232/27",
+    "full_completed_positive_local_ring": "C[[r1,r2,r3,q,a]]/(q*a)",
+    "scheme_equality_to_known_reduced_union_uses_formal_node_recognition": true,
+    "nonempty_Zariski_open_of_intersection_with_same_full_node_type": true
+  },
+  "specified_equal_point_extra_tangent": {
+    "cover_parameters": [
+      1,
+      1,
+      0
+    ],
+    "full_tangent_dimension": 6,
+    "known_reduced_union_tangent_dimension": 5,
+    "extra_vector": [
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        -6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        -1
+      ],
+      [
+        12,
+        -4
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        18,
+        1
+      ]
+    ],
+    "outside_common_graph_because_x18": 1,
+    "integrability_or_additional_component_not_inferred": true
+  },
+  "generic_full_Jacobian_rank_on_nonvertex_intersection": 20,
+  "generic_upper_bound_uses_known_closed_node_tangent_space": true,
+  "complete_Jacobian_rank_stratification_not_claimed": true,
+  "special_point_reducedness_and_component_classification_not_claimed": true,
+  "full_relative_zero_weight_directions_not_included": true,
+  "finite_field_or_numerical_rank_not_used": true,
+  "formal_proof_assistant_not_used": true
+}

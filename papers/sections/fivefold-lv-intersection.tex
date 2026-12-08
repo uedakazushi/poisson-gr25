@@ -1,0 +1,202 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.38
+\section{\texorpdfstring{$L,V$}{L,V}交叉の一般点における全正ファイバー}
+\label{sec:fivefold-lv-intersection}
+
+第\ref{sec:fivefold-lv-positive-local}節で求めた被約和集合を
+$Y=D_L\cup D_V\subset\mathcal P_+$ と書く。
+本節では全二十五方向を戻し、交叉のある非空開部分で
+$Y$ が全正ファイバーそのものを与えることを証明する。
+一方、同じ交叉上の明示点では全接空間がさらに大きくなり、
+被約和集合だけでは局所スキームを記述できない。
+零重み三方向を戻した全相対環は、本節の対象に含めない。
+
+\subsection{混合二次障害による全局所環の認証}
+
+\begin{lemma}\label{lem:fivefold-full-node-recognition}
+複素数体上の滑らかな $N$ 次元多様体内で、
+$p\in Y\subset X$ を有限型閉部分スキームとする。
+$Y$ の完成局所環が
+\[
+             \widehat{\mathcal O}_{Y,p}
+               \simeq \C[[z_1,\ldots,z_r,u,v]]/(uv)
+\]
+であり、$T_pX=T_pY$ と仮定する。
+$X$ の局所定義式を $F_1,\ldots,F_m$、そのJacobianを $J$ とする。
+それぞれ異なる二枝に沿い、その交叉に横断的な接ベクトル $\xi,\eta\in T_pY$ に対し
+\begin{equation}\label{eq:fivefold-node-cokernel-Hessian}
+ \left[
+ \bigl(\operatorname{Hess}_p(F_i)(\xi,\eta)\bigr)_{i=1}^m
+ \right]\ne0\quad\text{in }\operatorname{coker}J
+\end{equation}
+ならば、$X$ と $Y$ の完成局所環は等しい。
+さらに $p$ のあるZariski近傍で $X=Y$ がスキームとして成り立つ。
+\end{lemma}
+
+\begin{proof}
+$\operatorname{rank}J=N-r-2$ である。
+一次項が独立な $N-r-2$ 個の定義式を選び、これらだけで定まる完成局所環を
+$S$ とすれば、形式的陰関数定理により $S$ は $r+2$ 次元正則局所環である。
+$S\to\widehat{\mathcal O}_{Y,p}$ は余接空間の同型を誘導するので、
+$Y$ の形式座標 $z_1,\ldots,z_r,u,v$ の持上げを $S$ の正則座標に取れる。
+この座標では $Y$ のidealは正確に $(uv)$ となる。
+
+残りの $X$ の定義式は全て $Y$ 上で消えるため、$S$ 内で $uvh_i$ と書ける。
+選択した独立式による陰関数消去が二次項に与える補正は、
+元のJacobianの像に入る。
+従って \eqref{eq:fivefold-node-cokernel-Hessian} は、ある $i$ について
+$h_i(p)\ne0$ であることを意味する。
+実際、二枝に横断的な $\xi,\eta$ の混合微分では $uv$ の二次項が非零となる。
+その $h_i$ は単元なので、残るidealは $(uv)$ と一致する。
+これで完成局所環の等式を得る。
+完成の忠実平坦性から元の局所idealも等しく、有限生成性により
+あるZariski近傍へ等式が延長される。
+\end{proof}
+
+この補題は有限jetから全環を推定するものではない。
+既知の閉部分スキーム $Y$ への所属により、消去後の全idealが
+主ideal $(uv)$ の中に入ることを先に使い、二次項でその生成元の単元倍を検出する。
+
+\subsection{全正ファイバーが通常二重点となる非空開部分}
+
+共通七座標は式\eqref{eq:fivefold-LV-seven-coordinate-embedding}を用いる。
+交叉の被覆を
+\begin{equation}\label{eq:fivefold-LV-intersection-cover}
+ \begin{aligned}
+ t&=A^2,&s&=AB,&z&=B^2,\\
+ j&=3A(A-B),&\ell&=3B(A-B),&n&=9(A-B)^2
+ \end{aligned}
+\end{equation}
+とし、$k$ は自由とする。
+$A,B$ の同時符号反転を割ると、交叉そのものになる。
+$(A,B,k)=(1,2,0)$ に対応する点を $p_*$ と書く。すなわち
+\[
+ (t,s,j,z,\ell,n,k)(p_*)=(1,2,-3,4,-6,9,0).
+\]
+
+\begin{theorem}\label{thm:fivefold-LV-full-positive-node}
+$p_*$ のあるZariski近傍で
+\[
+                         \mathcal P_+=D_L\cup D_V
+\]
+がスキームとして成り立つ。特に
+\begin{equation}\label{eq:fivefold-LV-full-positive-node}
+ \widehat{\mathcal O}_{\mathcal P_+,p_*}
+       \simeq\C[[r_1,r_2,r_3,Q,\omega]]/(Q\omega)
+\end{equation}
+である。
+交叉 $D_L\cap D_V$ のある非空Zariski開部分では、各点で同じ通常二重点の
+完成局所環を持つ。この開部分では全正ファイバーは被約であり、
+通過する成分は $D_L,D_V$ の二つだけである。
+\end{theorem}
+
+\begin{proof}
+式\eqref{eq:fivefold-LV-union-t-open-node}より、$t\ne0$ 上の $Y$ は
+\[
+ \Spec\frac{\C[t,t^{-1},s,k,Q,\omega]}{(Q\omega)},
+ \qquad Q=tz-s^2,\quad\omega=j-3(t-s)
+\]
+である。従って $p_*$ での接次元は五である。
+全百二十七式の二十五変数Jacobianを $J$ とする。
+$Y\subset\mathcal P_+$ なので $\operatorname{rank}J(p_*)\le20$ である。
+次の厳密計算が等号と非零二次障害を与える。
+
+行添字を $R=(0,\ldots,19)$、列添字を
+\[
+ C=(0,1,2,3,4,5,6,7,8,9,10,12,14,16,17,18,20,21,23,24)
+\]
+とする。方程式と変数の順序は全正模型の検証器と同じであり、添字は零始まりである。
+$M=J_{R,C}(p_*)$ に対して
+\[
+       \det M=\frac{7482123969036110948648402026496}{27}\ne0.
+\]
+従って全接空間は $T_{p_*}Y$ に等しい。
+
+$Q$ と $\omega$ の二つの枝横断方向は、全二十五座標で
+\[
+ \xi=8\partial_{x_0}-3\partial_{x_3}+\partial_{x_5}-\partial_{y_0},
+ \qquad
+ \eta=-6\partial_{x_0}+2\partial_{x_3}+\partial_{x_{11}}
+\]
+となる。いずれも $J(p_*)$ の核に入る。
+$h_i=\operatorname{Hess}_{p_*}(F_i)(\xi,\eta)$ とし、
+$\lambda=J_{20,C}(p_*)M^{-1}$ と置くと、全二十五列で
+\[
+ J_{20,*}(p_*)=\lambda J_{R,*}(p_*),
+\]
+かつ
+\[
+ h_{20}-\lambda h_R
+       =-\frac{68354707142899811536799552}{445969341339833196917081}\ne0
+\]
+である。これは \eqref{eq:fivefold-node-cokernel-Hessian} の非零性を証明する。
+計算は全百二十七式を再構成し、標数零の有理数係数で実行する。
+
+補題\ref{lem:fivefold-full-node-recognition}を $Y\subset\mathcal P_+$ に適用すると、
+完成局所環およびZariski近傍でのスキーム等式が従う。
+その近傍を $t\ne0$ の中に取り直せば、交叉との共通部分は非空開となり、
+そこで全正ファイバーは表示した被約通常二重点である。
+\end{proof}
+
+\subsection{同じ交叉上の接空間の跳躍}
+
+全二十五方向を残す必要は、次の点ですでに現れる。
+$(A,B,k)=(1,1,0)$ に対応する点を $p_\diamond$ とすると、
+\[
+          (t,s,j,z,\ell,n,k)(p_\diamond)=(1,1,0,1,0,0,0).
+\]
+
+\begin{proposition}\label{prop:fivefold-LV-intersection-extra-tangent}
+$p_\diamond$ における全正ファイバーの接次元は六であり、
+既知の被約和集合の接次元五より大きい。
+従って、この点の局所スキームでは
+$\mathcal P_+=D_L\cup D_V$ は成り立たない。
+共通七座標グラフの外を向く追加接ベクトルとして
+\[
+ \begin{aligned}
+ \nu={}&12\partial_{x_0}-6\partial_{x_1}+6\partial_{x_2}
+       +8\partial_{x_3}+4\partial_{x_4}+\partial_{x_6}-\partial_{x_7}\\
+      &-4\partial_{x_{12}}+\partial_{x_{14}}
+       +4\partial_{x_{17}}+\partial_{x_{18}}
+ \end{aligned}
+\]
+を取れる。
+\end{proposition}
+
+\begin{proof}
+全Jacobianの厳密階数は十九である。
+重み二、三、四、五の式を順に追加した階数は $2,19,19,19$ となる。
+表示した $\nu$ は全百二十七行を零にする。
+一方、共通グラフでは $x_{18}$ が恒等的に零であるが、
+$\nu(x_{18})=1$ なので、この方向はそのグラフの接空間に入らない。
+$t=1$ 上の被約和集合は通常二重点で接次元五だから、残る主張が従う。
+\end{proof}
+
+追加接ベクトルが新しい被約枝へ積分されるか、局所的な厚みを表すかは、
+この接計算だけでは決まらない。次の表も全Jacobianによる厳密な指定点の結果であり、
+交叉の完全な階数層別や各点の全局所環の分類とは区別する。
+\[
+ \begin{array}{c|c|c}
+ (A,B,k)&\operatorname{rank}J&\dim T\mathcal P_+\\ \hline
+ (1,2,0)&20&5\\
+ (1,1,0),(1,-1,0)&19&6\\
+ (1,0,0),(0,1,0)&16&9\\
+ (1,0,1),(0,1,1)&20&5\\
+ (1,2,8)&19&6\\
+ (1,1,4)&17&8\\
+ (1,-1,-4)&18&7
+ \end{array}
+\]
+最後の三例は $x_{13}=s-k/4=0$ 上にある。
+定理\ref{thm:fivefold-LV-full-positive-node}は非空開部分の全スキームを決定するが、
+このような例外層や $t=0$ 全体への延長は主張しない。
+
+\paragraph{検証と適用範囲}
+\path{scripts/verify_fivefold_lv_intersection.py} は全正模型の百二十七式を再構成して
+元の証明書と比較し、交叉被覆への恒等代入、全 $127\times25$ Jacobianの多項式制限、
+表の階数、非零二十次小行列式、全列での行依存関係、
+cokernelでの混合Hessian、および $\nu$ を正確に再計算する。
+結果は \path{certificates/fivefold_lv_intersection.json} に収録する。
+一般点の階数上界と全局所idealの等式には、既知の閉和集合と
+補題\ref{lem:fivefold-full-node-recognition}を併用する。
+有限体での消失や数値近似は使わず、形式証明器による検証は行っていない。

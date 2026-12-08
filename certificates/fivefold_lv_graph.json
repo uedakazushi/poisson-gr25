@@ -1,0 +1,269 @@
+{
+  "version": "v0.38",
+  "date": "2026-12-08",
+  "source_positive_model_sha256": "71d55ab4136b8fc0d9346ca35a44657610b9c2382bcf3858132c4e9d9c1354ee",
+  "all_127_equations_reconstructed_or_supplied_and_source_compared": true,
+  "graph_variables": [
+    "t",
+    "s",
+    "j",
+    "z",
+    "ell",
+    "n",
+    "k"
+  ],
+  "graph_normal_coordinates": [
+    "-t - 2*s - z + n + k",
+    "2*s",
+    "-2*s",
+    "ell - 1/4*k",
+    "0",
+    "z",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "j + 1/4*k",
+    "k",
+    "s - 1/4*k",
+    "0",
+    "1/2*k",
+    "0",
+    "0",
+    "0",
+    "t",
+    "0",
+    "0",
+    "-t*z + 2*s^2 - 1/8*k^2",
+    "0",
+    "0"
+  ],
+  "nonzero_restrictions_by_weight": [
+    1,
+    46,
+    60,
+    11
+  ],
+  "restriction_terms_by_weight": [
+    4,
+    1037,
+    3565,
+    1030
+  ],
+  "all_restrictions_sha256": "c203423104812bef5e26beeb3ded7b8748dac0ffae6043079682492551770580",
+  "named_polynomials": {
+    "Q": "-s**2 + t*z",
+    "A": "ell**2 - j**2 + n*t - n*z",
+    "B": "ell*s - ell*t + j*s - j*z",
+    "C": "-ell**2 + 2*ell*s - 2*j*z + n*z + 3*s**2 - 3*t*z",
+    "h": "-k + 4*s",
+    "U": "ell*t - j*s - 3*s**2 + 3*t*z",
+    "V": "-ell*j + n*s + 9*s**2 - 9*t*z"
+  },
+  "compact_ideal_generators": [
+    "ell**2 - j**2 + n*t - n*z",
+    "t*(ell*s - ell*t + j*s - j*z)",
+    "s*(ell*s - ell*t + j*s - j*z)",
+    "j*(ell*s - ell*t + j*s - j*z)",
+    "z*(ell*s - ell*t + j*s - j*z)",
+    "ell*(ell*s - ell*t + j*s - j*z)",
+    "n*(ell*s - ell*t + j*s - j*z)",
+    "k*(ell*s - ell*t + j*s - j*z)",
+    "t*(-ell**2 + 2*ell*s - 2*j*z + n*z + 3*s**2 - 3*t*z)",
+    "s*(-ell**2 + 2*ell*s - 2*j*z + n*z + 3*s**2 - 3*t*z)",
+    "j*(-ell**2 + 2*ell*s - 2*j*z + n*z + 3*s**2 - 3*t*z)",
+    "z*(-ell**2 + 2*ell*s - 2*j*z + n*z + 3*s**2 - 3*t*z)",
+    "ell*(-ell**2 + 2*ell*s - 2*j*z + n*z + 3*s**2 - 3*t*z)",
+    "k*(-ell**2 + 2*ell*s - 2*j*z + n*z + 3*s**2 - 3*t*z)",
+    "(-k + 4*s)*(ell*t - j*s - 3*s**2 + 3*t*z)",
+    "n*(-ell**2 + 2*ell*s - 2*j*z + n*z + 3*s**2 - 3*t*z)/3 + (-k + 4*s)*(-ell*j + n*s + 9*s**2 - 9*t*z)"
+  ],
+  "compact_generator_degrees": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "maximal_ideal": "(t,s,j,z,ell,n,k)",
+  "axis_prime": "(t,s,j,z,ell,k)",
+  "reduced_supports": {
+    "L": [
+      "j + 3*s - 3*t",
+      "ell - 3*s + 3*z",
+      "n + 18*s - 9*t - 9*z"
+    ],
+    "V": [
+      "-s**2 + t*z",
+      "ell*t - j*s",
+      "-j**2 + n*t",
+      "ell*s - j*z",
+      "-ell*j + n*s",
+      "-ell**2 + n*z"
+    ],
+    "E": [
+      "-ell + j + n",
+      "ell - n - s + t",
+      "-ell - s + z",
+      "-k + 4*s"
+    ],
+    "F": [
+      "t - z",
+      "ell + j",
+      "ell**2 - 2*ell*s - 2*ell*z - n*z - 3*s**2 + 3*z**2",
+      "-k + 4*s"
+    ]
+  },
+  "reduced_support_dimensions": [
+    4,
+    4,
+    3,
+    3
+  ],
+  "nilradical": "(B,C)/I; square zero",
+  "nilradical_module": "(R/m)(-2) direct_sum (R/p)(-2)",
+  "embedded_primary_components": {
+    "axis": "(I+p^3):n",
+    "origin": "I+m^3"
+  },
+  "associated_primes": [
+    "P_L",
+    "P_V",
+    "P_E",
+    "P_F",
+    "p",
+    "m"
+  ],
+  "graph_t_nonzero_is_reduced_with_all_four_supports": true,
+  "graph_h_nonzero_equals_known_reduced_LV_union": true,
+  "exact_ideal_checks": {
+    "field": "Q",
+    "term_order": "degree reverse lexicographic; t>s>j>z>ell>n>k",
+    "full_restricted_ideal_equals_compact_ideal": true,
+    "weights_two_three_already_generate_full_restriction": true,
+    "radical_equals_four_explicit_prime_intersection": true,
+    "annihilators_and_square_zero_products_checked": true,
+    "six_primary_component_intersection_checked": true,
+    "embedded_primary_components_irredundant_checked": true,
+    "axis_primary_support_and_n_saturation_checked": true,
+    "Hilbert_numerator_over_denominator_power_7": [
+      1,
+      0,
+      -1,
+      -15,
+      44,
+      -58,
+      48,
+      -26,
+      8,
+      -1,
+      0
+    ],
+    "radical_Hilbert_numerator_over_denominator_power_7": [
+      1,
+      0,
+      -3,
+      -2,
+      8,
+      -3,
+      -2,
+      1,
+      0
+    ],
+    "nilradical_Hilbert_series": "T^2 + T^2/(1-T)",
+    "t_colon_equals_radical": true,
+    "h_squared_colon_equals_LV_union": true,
+    "h_colon_is_strictly_smaller_than_LV_union": true,
+    "success_marker_and_absence_of_errors_checked": true
+  },
+  "extra_support_geometry": {
+    "E_dimension": 3,
+    "E_is_linear_affine_three_space": true,
+    "F_dimension": 3,
+    "F_quadric_variables": [
+      "s",
+      "z",
+      "ell",
+      "n"
+    ],
+    "F_quadric_matrix": [
+      [
+        "-3",
+        "0",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "3",
+        "-1",
+        "-1/2"
+      ],
+      [
+        "-1",
+        "-1",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "-1/2",
+        "0",
+        "0"
+      ]
+    ],
+    "F_quadric_determinant": "1",
+    "F_quadric_rank": 4,
+    "F_is_integral_normal_rational_threefold_quadric_cone": true,
+    "F_singular_locus": "origin",
+    "B_C_independent_mod_A_in_degree_two_checked": true,
+    "component_identification_samples": [
+      {
+        "support": "E",
+        "seven_coordinates": [
+          "4",
+          "1",
+          "-3",
+          "3",
+          "2",
+          "5",
+          "4"
+        ],
+        "outside_other_extra_support_and_LV_union_checked": true,
+        "full_Jacobian_rank_22_dependency_point_matched": true
+      },
+      {
+        "support": "F",
+        "seven_coordinates": [
+          "3",
+          "1",
+          "-1",
+          "3",
+          "1",
+          "17/3",
+          "4"
+        ],
+        "outside_other_extra_support_and_LV_union_checked": true,
+        "full_Jacobian_rank_22_dependency_point_matched": true
+      }
+    ],
+    "full_positive_fibre_regular_threefold_point_dependency": "fivefold_lv_intersection.json:exact_extra_graph_point_ranks",
+    "full_Jacobian_dependency_certificate_sha256": "da8958c77167eff1ca76a0dbbf680f131f0aec7a66ef2eaef4ac49ec94770dd4",
+    "global_Poisson_component_assignment_not_inferred_from_graph": true
+  },
+  "closed_graph_is_not_the_entire_positive_fibre": true,
+  "full_positive_fibre_primary_decomposition_not_claimed": true,
+  "formal_proof_assistant_not_used": true
+}

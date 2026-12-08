@@ -29,6 +29,13 @@ Winfried Bruns and Udo Vetter, *Determinantal Rings*, Lecture Notes in Mathemati
 
 ## 全安定化群と障害模型に用いる一次資料
 
+2026-12-08に [Stacks Project, Tag 0AZX, Lemma 43.15.3](https://stacks.math.columbia.edu/tag/0AZX) の本文を再確認した。
+Noether局所環の有限加群と定義idealに対し、最高次元素点での長さを係数とするHilbert–Samuel重複度の加法式である。
+L/V頂点の全P+の二次初期模型による上界6と、L/VおよびC^K_17の固定評価fiberからの下界1+4+1を比較する。
+低次元枝や埋込素はこの最高次元加法式に寄与せず、それらの不在は結論しない。
+重複度一の第三の被約完備整域の正則性は、本文で有限Noether正規化・階数一・正規性から証明する。
+BibTeXキーは既存の `Stacks0AZX` を用いる。具体的な頂点・交叉・閉制限の同定と包括的新規性は区別する。
+
 次の入力は2026-12-07に一次本文を確認した。
 
 - Dubouloz–Kishimoto–Montero, *Del Pezzo quintics as equivariant compactifications of vector groups*, Algebraic Geometry **11** (2024), no. 4, 593–619, DOI: 10.14231/AG-2024-018。 [刊行版 Corollary 3.14、p.606](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf) は四様体の自己同型群について、核が Ga⁴⋊Gm、商が PGL₂ の完全列を与える。従って複素数体上で全自己同型群は連結・次元8である。本稿の `eq:fourfold-affine-faithful-Levi` では、具体的な作用から忠実Levi群を `(SL₂×Gm)/〈(−I,−1)〉` と確認する。有限安定化群はこの実作用から計算し、引用文献の分裂という表現だけから有限中心を処理しない。

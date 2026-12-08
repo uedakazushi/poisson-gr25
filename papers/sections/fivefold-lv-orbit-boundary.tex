@@ -1,0 +1,252 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.38
+\section{\texorpdfstring{$L,V$}{L,V}の共通境界軌道と全内在的通常二重点}
+\label{sec:fivefold-lv-orbit-boundary}
+
+本節では全百二十六方向を戻し、二つの十五次元成分の共通境界にある
+十四次元稠密軌道と、その全Poissonスキームの局所環を決定する。
+第\ref{sec:fivefold-lv-intersection}節の正ファイバーの結果とは、
+零重み方向も含む全局所環を扱う点が異なる。
+$C_L=C^{1,L}_{15}$、$C_V=C^{1,V}_{15}$、$S=D_L\cap D_V$ と書く。
+式\eqref{eq:fivefold-LV-intersection-cover}で $(A,B,k)=(1,2,1)$ とした点を
+$p_\dagger$ とする。共通七座標では
+\begin{equation}\label{eq:fivefold-LV-boundary-point}
+ (t,s,j,z,\ell,n,k)(p_\dagger)=(1,2,-3,4,-6,9,1).
+\end{equation}
+これは前節の $k=0$ の標本 $p_*$ とは別の点である。
+
+\begin{theorem}\label{thm:fivefold-LV-full-orbit-boundary}
+$\Gamma=\overline{H\cdot S}_{\rm red}$ と置く。
+これは $C_L\cap C_V$ の十四次元既約成分で、
+$H\cdot p_\dagger=G\cdot p_\dagger$ がその稠密開軌道である。
+特に $S$ のある非空開部分はこの一つの軌道に含まれる。
+
+$p\in H\cdot p_\dagger$ における全Poissonスキームの完成局所環は
+\begin{equation}\label{eq:fivefold-LV-full-boundary-node}
+ \widehat{\mathcal O}_{\mathcal P_5,p}
+     \simeq \C[[r_1,\ldots,r_{14},u,v]]/(uv)
+\end{equation}
+である。二つの形式枝はそれぞれ $C_L,C_V$ に属する。
+従ってこの軌道を通る大域Poisson成分は、この二つだけである。
+両成分は軌道上で滑らかであり、そのスキーム交叉も滑らかな十四次元である。
+
+全安定化群は
+\[
+ \operatorname{Stab}_G(p_\dagger)\simeq
+       \mathbb G_a\times\boldsymbol\mu_2,
+ \qquad
+ \operatorname{Stab}_H(p_\dagger)\simeq
+       (\mathbb G_a\rtimes\mathbb G_m)\times\boldsymbol\mu_2,
+\]
+ここでトーラスは加法群に重み一で作用する。
+\end{theorem}
+
+$\Gamma=C_L\cap C_V$ という大域的な等式や、$\Gamma$ の全境界軌道分類は主張しない。
+以下の一標本の計算を交叉の一般点へ延長する際には、
+$S$ の既約性と $H$ 飽和の次元を使う。
+
+\subsection{二つの実際の曲線と全接・二次障害}
+
+式\eqref{eq:fivefold-LV-seven-coordinate-embedding}による
+$p_\dagger$ の非零正座標は
+\[
+ \begin{array}{c|rrrrrrrrrrr}
+ \text{座標}&x_0&x_1&x_2&x_3&x_5&x_{11}&x_{12}&x_{13}&x_{15}&x_{19}&y_0\\ \hline
+ \text{値}&1&4&-4&-25/4&4&-11/4&1&7/4&1/2&1&31/8
+ \end{array}
+\]
+であり、その他の座標は零である。
+$D_L$ では $t,s,k$ を固定して $z$ を動かし、
+$D_V$ では被覆座標 $(A,B,C,k)=(1,2,-3,1)$ の $C$ を動かす。
+これらの正座標における接ベクトルは
+\begin{align*}
+ \xi_+&=8\partial_{x_0}-3\partial_{x_3}+\partial_{x_5}-\partial_{y_0},\\
+ \eta_+&=-6\partial_{x_0}+2\partial_{x_3}+\partial_{x_{11}}.
+\end{align*}
+像方向を消去する全有限再帰を微分して得た、全Euler空間内の接を
+$\xi,\eta$ と書く。各曲線そのものが全Jacobi条件を満たすので、
+これらは有限jetだけを満たす仮想的な方向ではない。
+
+全Jacobi微分 $D=[p_\dagger,-]$ と全十五Lie方向、Poissonスカラーについて、
+有理数上の厳密計算は次を与える。
+\begin{equation}\label{eq:fivefold-LV-boundary-ranks}
+ \begin{gathered}
+ \operatorname{rank}D=110,\qquad
+ \dim T_{p_\dagger}\mathcal P_5=16,\qquad
+ \dim G\cdot p_\dagger=\dim H\cdot p_\dagger=14,\\
+ \dim(T_{p_\dagger}(H\cdot p_\dagger)+\C\xi)=15,\qquad
+ \dim(T_{p_\dagger}(H\cdot p_\dagger)+\C\eta)=15,\\
+ T_{p_\dagger}\mathcal P_5
+   =T_{p_\dagger}(H\cdot p_\dagger)+\C\xi+\C\eta.
+ \end{gathered}
+\end{equation}
+余核への射影では
+\begin{equation}\label{eq:fivefold-LV-boundary-mixed-obstruction}
+ [\xi,\xi]=[\eta,\eta]=0,
+       \qquad [\xi,\eta]\ne0\quad\text{in }\operatorname{coker}D.
+\end{equation}
+固定したGaussian射影の余核代表で、
+$ab\,\partial_a\wedge\partial_d\wedge\partial_e$ の係数は $-28$ である。
+全十六接方向の百三十六個の二次括弧も計算し、余核像の次元が正確に一であることを確認する。
+
+\begin{proof}[全完成局所環の決定]
+一次項が独立な百十Jacobi式を選ぶと、それらだけで定まる完成局所環 $R_0$ は
+形式的陰関数定理により十六次元正則局所環である。
+$H$ の単位元を通り、軌道への微分が同型となる滑らかな十四次元局所切片を選ぶ。
+この切片と上の $L$ 曲線、$V$ 曲線を組み合わせた二つの群作用写像は、
+いずれも微分の階数が十五である。
+従って $R_0$ 内の形式像は滑らかな十五次元形式超曲面となる。
+式\eqref{eq:fivefold-LV-boundary-ranks}よりその接超平面は相異なるため、
+正則座標を選んで二つのidealを $(u)$ と $(v)$ にできる。
+
+残る全Jacobi式は両方の実際の族上で消えるので、$R_0$ 内の残余ideal $I$ は
+\[
+                         I\subset (u)\cap(v)=(uv)
+\]
+を満たす。
+式\eqref{eq:fivefold-LV-boundary-mixed-obstruction}と
+補題\ref{lem:fivefold-full-node-recognition}の完成環での議論により、
+ある残余式は $uv$ の単元倍である。従って $I=(uv)$ であり、
+式\eqref{eq:fivefold-LV-full-boundary-node}を得る。
+
+各形式像はそれぞれ $C_L,C_V$ に含まれる。
+全完成環には二つの被約形式枝しかなく、大域成分 $C_L,C_V$ は相異なるため、
+各々が正確に一枝を持つ。
+実際、一方の大域成分が両形式枝を含めば、完成の忠実平坦性により
+他方の大域成分の非空開部分も含み、成分の相異性に反する。
+これにより両成分の滑らかさ、通過成分の尽性、および交叉の滑らかさが従う。
+群作用は全スキームを保存するので、同じ結論が軌道全体で成立する。
+\end{proof}
+
+\subsection{九項標準形と全安定化群}
+
+同じ正確計算で、$G$ 安定化Lie代数は一次元、
+$H$ 安定化Lie代数は $(N,0),(T,1)$ で張られ、
+\[
+ N^2=0,\quad\operatorname{rank}N=2,\qquad
+ T^3=T,\quad\operatorname{rank}T=2,\qquad[T,N]=N
+\]
+を満たす。
+次の有理行列は定義交代形式を保ち、行列式一である。
+\[
+ Q_\dagger=\begin{pmatrix}
+ 4&1/7&0&-7/96&1/24\\
+ 8&26/7&0&-5/48&-1/12\\
+ 8&50/7&1&-25/112&1/4\\
+ 2&-83/14&0&31/192&-13/48\\
+ 1&97/28&0&5/384&13/96
+ \end{pmatrix}.
+\]
+全百二十六Euler係数による変換は
+\begin{equation}\label{eq:fivefold-LV-boundary-canonical}
+ \Theta=Q_\dagger^*p_\dagger
+ =3(E_{44}+E_{92}+2E_{112})-\frac16E_{103}
+   +\frac7{384}(-E_{55}+E_{86}-E_{88}-E_{99}+E_{119})
+\end{equation}
+となる。この座標では
+\[
+             N=E_{01}-E_{43},\qquad
+             T=\operatorname{diag}(1,0,0,-1,0)
+\]
+である。ここだけ $E_{ij}$ は五次行列の行列単位を表し、
+一添字の $E_i$ は従来通りEuler基底を表す。
+
+\begin{proof}[全安定化群の決定]
+全 $H$ 安定化群の元は、安定化Lie代数の導来直線 $\C(N,0)$ を保存する。
+Poissonスカラー方向は中心なので、$(T,1)$ は $(T+cN,1)$ へ移る。
+既知の加法部分群 $I+\tau N$ を掛ければ $c=0$ とできる。
+従って残る全元は $T$ を中央化し、$\C N$ を正規化する。
+
+$T$ の三つの固有空間、根基 $\C e_2$、および
+$\operatorname{im}N\cap\ker T=\C e_4$ を保存する条件から、
+定義交代形式を保つ代表の全形は
+\[
+ g=\begin{pmatrix}
+ a&0&0&0&0\\0&d&0&0&0\\0&x&\rho&0&0\\
+ 0&0&0&a^{-1}&0\\0&z&0&0&d^{-1}
+ \end{pmatrix},\qquad ad\rho\ne0.
+\]
+特に根基へのshear $x$ と対称shear $z$ も落としていない。
+$g^*\Theta=\kappa\Theta$ を全Euler係数で解く。
+変換後の $E_{49},E_{83}$ 係数は
+\[
+             \frac{7z}{384a},\qquad\frac{7x}{192ad\rho}
+\]
+なので $z=x=0$ が強制される。
+$E_{55},E_{103}$ から $ad\kappa=1$、$\rho^2=1$、
+さらに $E_{44}$ から $a\kappa=d$、従って $d^2=1$ となる。
+逆に $d,\rho\in\{1,-1\}$、$x=z=0$、$\kappa=d/a$ を
+全係数へ戻すと恒等式が成立する。
+
+同時符号の商により $\rho=1$ とできる。
+全群の生成元は
+\[
+ U(\tau)=I+\tau N,\qquad
+ D(u)=\operatorname{diag}(u,1,1,u^{-1},1),\qquad
+ Z=\operatorname{diag}(-1,-1,1,-1,-1)
+\]
+であり、$H$ の元としてはそれぞれ $(U(\tau),1),(D(u),u),(Z,1)$ を取る。
+全Euler作用と行列積から
+\[
+ U(\tau)^*\Theta=Z^*\Theta=\Theta,\quad
+ D(u)^*\Theta=u^{-1}\Theta,\quad
+ D(u)U(\tau)D(u)^{-1}=U(u\tau)
+\]
+となり、$Z$ は両部分群と可換な非自明対合である。
+従って定理の全 $G,H$ 安定化群を得る。
+トーラスのスカラー指標は全 $\mathbb G_m$ なので、
+$G\cdot p_\dagger=H\cdot p_\dagger$ も従う。
+\end{proof}
+
+\subsection{交叉一般点を一つの軌道で捕捉すること}
+
+\begin{proof}[定理\ref{thm:fivefold-LV-full-orbit-boundary}の残りの主張]
+$S\simeq\Spec\C[t,s,z,k]/(tz-s^2)$ は被約かつ既約であり、$H$ は連結である。
+従って $\Gamma=\overline{H\cdot S}_{\rm red}$ は既約である。
+$D_L\subset C_L$、$D_V\subset C_V$ と両大域成分の $H$ 不変性から
+$\Gamma\subset C_L\cap C_V$ である。
+相異なる十五次元既約成分の交叉は高々十四次元なので、$\dim\Gamma\le14$。
+一方、$p_\dagger\in S$ の $H$ 軌道次元は十四だから
+\[
+                      \Gamma=\overline{H\cdot p_\dagger}.
+\]
+従ってこの軌道は $\Gamma$ で稠密かつ開であり、
+$S\cap(H\cdot p_\dagger)$ は $S$ の非空開部分となる。
+また $\Gamma$ は交叉の十四次元既約成分である。
+これが、一標本の結論を交叉一般点へ適用できる根拠である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-LV-boundary-fixed-fibre-node}
+$p_\dagger$ における固定評価ファイバーと全正ファイバーの完成局所環は
+\begin{align*}
+ \widehat{\mathcal O}_{\operatorname{ev}_o^{-1}(q),p_\dagger}
+    &\simeq\C[[r_1,\ldots,r_6,u,v]]/(uv),\\
+ \widehat{\mathcal O}_{\mathcal P_+,p_\dagger}
+    &\simeq\C[[r_1,r_2,r_3,u,v]]/(uv).
+\end{align*}
+である。
+\end{corollary}
+
+\begin{proof}
+全 $H$ 軌道接空間上の定数評価微分は、正確計算で階数八である。
+一方、二成分の評価像は $\Xi_8$ に入り、$q=Q_{000}$ はその滑らかな点である。
+全局所スキームが既にこの二成分の被約和と分かったので、
+評価写像も局所スキームとして $\Xi_8$ に因子化する。
+式\eqref{eq:fivefold-LV-full-boundary-node}の十四滑らかな座標のうち八つを、
+$\Xi_8$ の評価座標の持上げに置き換えられる。
+それらを固定すれば最初の式を得る。
+命題\ref{prop:fivefold-fixed-evaluation-product}の全 $\mathbb G_a^3$ 分解により、
+そのうち三つはgaugeの滑らかな方向であり、第二式が従う。
+\end{proof}
+
+\subsection{再現と主張の範囲}
+
+\texttt{scripts/verify\_fivefold\_lv\_orbit\_boundary.py} は、
+保存済みの二つの全成分埋込みから同じ標本を再構成し、
+像消去を微分して二曲線の全Euler接を得る。
+全百二十六Jacobi方向、全群方向、全二次括弧の余核像、評価階数八、
+九項標準形への変換および全正規化群の係数を、有理数と有理関数体上で検証する。
+証明書は \texttt{certificates/fivefold\_lv\_orbit\_boundary.json} である。
+全局所環の結論には、実際の二族の形式像への所属を使った上の証明が必要であり、
+二次障害だけを全idealへ読み替えていない。
+形式証明器による検証は行っていない。

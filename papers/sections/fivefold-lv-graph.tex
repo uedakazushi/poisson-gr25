@@ -1,0 +1,207 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.38
+\section{七座標グラフの全方程式と二つの三次元成分}
+\label{sec:fivefold-lv-graph}
+
+\eqref{eq:fivefold-LV-seven-coordinate-embedding} の閉グラフを $\mathcal G\simeq\A^7$ とし、
+$\mathcal X=\mathcal G\cap\mathcal P_+$ をスキームとして取る。
+本節では全百二十七式をこのグラフへ制限したidealを決定する。
+その被約台には $D_L,D_V$ に加えて二つの三次元支持があり、
+全正ファイバーのJacobianを併用すると、これらも全 $\mathcal P_+$ の被約成分となる。
+一方、$\mathcal X$ の冪零構造は全 $\mathcal P_+$ の冪零構造と区別する。
+
+\subsection{全制限idealの短い表示}
+
+$R=\C[t,s,j,z,\ell,n,k]$ とし、すべての変数に次数一を与える。
+本節では次の二次式と一次式を用いる：
+\begin{align}
+ Q&=tz-s^2,&h&=4s-k,\notag\\
+ A&=tn-j^2-zn+\ell^2,&
+ B&=sj-jz-t\ell+s\ell,\notag\\
+ C&=3s^2-3tz-2jz+2s\ell-\ell^2+zn,&
+ U&=t\ell-sj+3Q,\notag\\
+ V&=sn-j\ell-9Q.&&\label{eq:fivefold-graph-named-polynomials}
+\end{align}
+ここで $A,B,C$ は多項式の名称であり、第\ref{sec:fivefold-lv-positive-local}節のVeroneseパラメータではない。
+さらに
+\[
+ \mathfrak m=(t,s,j,z,\ell,n,k),\qquad
+ \mathfrak p=(t,s,j,z,\ell,k)
+\]
+と置く。$V(\mathfrak p)$ は $n$ 軸であり、$D_V$ の頂点直線である $k$ 軸とは異なる。
+
+\begin{theorem}\label{thm:fivefold-lv-graph-ideal}
+$\mathcal X=\Spec(R/I_{\mathcal G})$ の全idealは
+\begin{equation}\label{eq:fivefold-lv-graph-compact-ideal}
+ I_{\mathcal G}=(A)+\mathfrak m B+\mathfrak p C+
+                    (hU,\ hV+nC/3)
+\end{equation}
+である。従って一つの二次式と十五個の三次式で生成される。
+全百二十七式のうち、重み二・三の制限だけでこのidealを生成する。
+
+その根基は
+\begin{equation}\label{eq:fivefold-lv-graph-radical}
+ K=I_{\mathcal G}+(B,C)=(A,B,C,hU,hV)
+   =P_L\cap P_V\cap P_E\cap P_F,
+\end{equation}
+ここで $P_L,P_V$ は第\ref{sec:fivefold-lv-positive-local}節の二成分の素idealであり、
+\begin{align}
+ P_E&=(j-\ell+n,\ t+\ell-n-s,\ z-\ell-s,\ h),\label{eq:fivefold-lv-graph-E}\\
+ P_F&=(t-z,\ j+\ell,\ h,\ 3z^2-2z\ell+\ell^2-zn-2s\ell-3s^2).
+ \label{eq:fivefold-lv-graph-F}
+\end{align}
+この四素idealはすべて極小で、対応する支持の次元は順に $4,4,3,3$ である。
+\end{theorem}
+
+\begin{proof}
+全百二十六Euler方向から再構成した百二十七式へ
+\eqref{eq:fivefold-LV-seven-coordinate-embedding} を代入する。
+重み二・三・四・五の非零制限の本数はそれぞれ $1,46,60,11$ である。
+有理数上の標準基底計算により、すべての制限が
+\eqref{eq:fivefold-lv-graph-compact-ideal} に属することと、
+表示した十六生成元が重み二・三の制限idealに属することを両方向に確認する。
+これは重み四・五を含めた全idealの一致である。
+
+同じ厳密計算で
+\[
+ (A,B,C,hU,hV)=I_{\mathcal G}+(B,C)
+              =P_L\cap P_V\cap P_E\cap P_F
+\]
+を両方向に確認する。$P_E$ は独立な四一次式で定まる。
+$P_F$ では $t=z,j=-\ell,k=4s$ と消去した後に、
+四変数 $(s,z,\ell,n)$ の二次式が一つ残る。
+その対称行列は階数四、行列式一なので、この二次式は既約である。
+従って $P_E,P_F$ はそれぞれ三次元の素idealである。
+$P_L,P_V$ の素性は第\ref{sec:fivefold-lv-positive-local}節で証明済みである。
+後掲の二標本は $P_E,P_F$ の支持が互いにも $D_L\cup D_V$ にも含まれないことを示す。
+
+最後に $B^2,BC,C^2\in I_{\mathcal G}$ である。
+実際、$B,C\in\mathfrak m$ かつ $C\in\mathfrak p$ なので、
+\eqref{eq:fivefold-lv-graph-compact-ideal} から直ちに従う。
+従って右辺の根基idealは厳密に $\sqrt{I_{\mathcal G}}$ である。
+以上のideal一致・所属・素性に用いる行列式は
+\texttt{verify\_fivefold\_lv\_graph.py} で再現する。
+\end{proof}
+
+\subsection{平方零の厚みと埋込まれた成分}
+
+\begin{proposition}\label{prop:fivefold-lv-graph-nilradical}
+$\mathcal X$ の冪零根基 $N=K/I_{\mathcal G}$ は平方零であり、次数付き $R$ 加群として
+\begin{equation}\label{eq:fivefold-lv-graph-nilmodule}
+ N\simeq (R/\mathfrak m)(-2)\oplus(R/\mathfrak p)(-2)
+\end{equation}
+である。二つの直和因子はそれぞれ $B,C$ の剰余類で生成される。
+特に非被約部分の台は $n$ 軸である。
+
+埋込まれたprimary idealを
+\[
+ Q_{\mathfrak p}=(I_{\mathcal G}+\mathfrak p^3):n,
+ \qquad Q_{\mathfrak m}=I_{\mathcal G}+\mathfrak m^3
+\]
+と取ると、冗長でないprimary分解
+\begin{equation}\label{eq:fivefold-lv-graph-primary}
+ I_{\mathcal G}=P_L\cap P_V\cap P_E\cap P_F
+                   \cap Q_{\mathfrak p}\cap Q_{\mathfrak m}
+\end{equation}
+を得る。従って随伴素idealはこの四極小素idealと $\mathfrak p,\mathfrak m$ の六個である。
+\end{proposition}
+
+\begin{proof}
+厳密なideal商により
+\[
+ (I_{\mathcal G}:B)=\mathfrak m,\qquad
+ (I_{\mathcal G}:C)=\mathfrak p
+\]
+を得る。$A,B,C$ は二次式として線形独立であり、$I_{\mathcal G}$ の二次部分は $\C A$ である。
+従って $B,C$ の剰余類は二次部分で独立である。
+$RB$ は二次の一次元空間、$RC\simeq\C[n](-2)$ だから、その共通部分は零である。
+これが \eqref{eq:fivefold-lv-graph-nilmodule} を与える。
+
+分解 \eqref{eq:fivefold-lv-graph-primary} はidealの両包含で確認する。
+$\mathfrak p^3\subset Q_{\mathfrak p}\subset\mathfrak p$ かつ
+$(Q_{\mathfrak p}:n)=Q_{\mathfrak p}$ も同時に確認する。
+$R/Q_{\mathfrak p}$ は有限次数付き $\C[n]$ 加群であり、$n$ の乗法が単射である。
+一次元多項式環上の有限次数付き加群の捩れは $n$ の冪で消えるので、
+この加群は自由である。$f\notin\mathfrak p$ を取ると、$f$ の乗法は
+この自由 $\C[n]$ 加群上で $f_0(n)\operatorname{id}+N_f$ と書ける。
+ここで $f_0(n)\ne0$ であり、$\mathfrak p^3=0$ より $N_f$ は冪零である。
+その行列式は $f_0(n)$ の正の冪で非零だから、$f$ の乗法は単射である。
+従って $Q_{\mathfrak p}$ は $\mathfrak p$-primaryである。
+$\mathfrak m^3\subset Q_{\mathfrak m}\subset\mathfrak m$ から
+$Q_{\mathfrak m}$ は $\mathfrak m$-primaryである。
+前者を除くと $nC$、後者を除くと $B$ が交叉idealに入るが、いずれも $I_{\mathcal G}$ に入らない。
+極小四成分も相異なるので、分解は冗長でない。
+\end{proof}
+
+検証用にHilbert級数も記す：
+\[
+ H_{R/K}(T)=\frac{1+3T+3T^2-T^3-T^4}{(1-T)^4},\qquad
+ H_{R/I_{\mathcal G}}(T)-H_{R/K}(T)=T^2+\frac{T^2}{1-T}.
+\]
+四次元部分の次数は五のままであるが、三次元の追加支持と平方零の厚みがある。
+被約和集合 $D_L\cup D_V$ のHilbert級数とは区別する。
+
+\begin{corollary}\label{cor:fivefold-lv-graph-localizations}
+$J=P_L\cap P_V$ とすると
+\[
+ (I_{\mathcal G}:t)=K,\qquad (I_{\mathcal G}:h^2)=J,
+ \qquad (I_{\mathcal G}:h)\ne J.
+\]
+従って $t\ne0$ のグラフ制限は被約で四支持を持ち、
+$h\ne0$ では既知の被約和集合と全スキームとして一致する。
+特に $th\ne0$ では \eqref{eq:fivefold-LV-union-t-open-node} の二枝交差模型である。
+\end{corollary}
+
+\begin{proof}
+$t$ は $N$ を消し、四極小素idealのどれにも属さないので $(I_{\mathcal G}:t)=K$。
+$h$ は $P_E,P_F$ に属し、$R/J$ 上では非零因子である。
+\eqref{eq:fivefold-LV-five-quadrics} の生成元を順に $g_2,\ldots,g_6$ と書くと、
+$U=g_2,V=g_5,A=g_3-g_6,B=g_4-g_2,C=2g_4+g_6$ であり、
+逆にも $J=(A,B,C,U,V)$ である。
+$hB=hC=hU=0$ および $hV=-nC/3$ が $R/I_{\mathcal G}$ で成立するため、
+$h^2J\subset I_{\mathcal G}$ となる。
+逆包含は $I_{\mathcal G}\subset K$ と $(K:h^2)=J$ から従う。
+$nC\ne0$ より $hV\notin I_{\mathcal G}$ なので、一回のideal商では $J$ にならない。
+\end{proof}
+
+\subsection{全正ファイバーの二つの三次元成分}
+
+\begin{theorem}\label{thm:fivefold-lv-graph-extra-components}
+上記の $P_E,P_F$ に対応する閉部分多様体を、それぞれ $D_E,D_F\subset\mathcal P_+$ とする。
+両者は全 $\mathcal P_+$ の相異なる被約既約成分であり、
+\[
+ D_E\simeq\A^3,\qquad
+ D_F\simeq
+ \Spec\C[s,z,\ell,n]/(3z^2-2z\ell+\ell^2-zn-2s\ell-3s^2).
+\]
+$D_F$ は正規有理な三次元二次錐で、特異点は原点のみである。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:fivefold-lv-graph-ideal} により、両者は全百二十七式を満たす閉既約三次元部分多様体である。
+次の有理点を取る：
+\[
+ p_E=(4,1,-3,3,2,5,4),\qquad
+ p_F=(3,1,-1,3,1,17/3,4),
+\]
+座標順は $(t,s,j,z,\ell,n,k)$ とする。
+両点で全二十五法方向のJacobianは階数二十二であり、
+非零二十二次小行列式と全列の階数計算を
+\texttt{verify\_fivefold\_lv\_intersection.py} が確認する。
+従って全 $\mathcal P_+$ の局所次元と埋込み次元はともに三であり、局所環は正則である。
+閉像の次元と通過成分の一意性から、閉像全体が被約成分に等しい。
+両点は $D_L\cup D_V$ と他方の追加支持に属さない。
+
+$D_E$ のアフィン空間表示は一次消去から明らかである。
+$D_F$ の二次形式は階数四なので原点外で滑らかであり、
+超曲面のCohen--Macaulay性と余次元三の特異点集合から正規である。
+$z\ne0$ では $n$ を有理消去できるので有理性も従う。
+\end{proof}
+
+\begin{remark}
+$D_E$ 上の点 $(-1,0,1,1,1,0,0)$ では、全 $\mathcal P_+$ の接空間次元は四となる。
+$D_E$ 自体の滑らかさから全 $\mathcal P_+$ の滑らかさを推論することはできない。
+また、本節の四支持は七座標グラフの全被約支持であるが、
+グラフ外の全正ファイバー成分を尽くした結果ではない。
+$D_E,D_F$ の大域Poisson成分への帰属を別途確認せずに、既知の大域成分数へ加算しない。
+\end{remark}
