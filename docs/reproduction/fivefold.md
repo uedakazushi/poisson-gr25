@@ -2,9 +2,29 @@
 
 2026-12-08 / v0.44
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はT*型八表示族の全同型・群・幾何、F零定数負共鳴の全三枝環と正側次元15、E/F交点の三既知形式枝と閉制限の全primary構造である。以下は必要課題から選ぶ手順であり、全検証器の一括再実行を再開条件にしない。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はT*型八表示族の全同型・群・幾何、F零定数の両共鳴の全環、E/F交点の全三枝・埋込構造である。以下は必要課題から選ぶ手順であり、全検証器の一括再実行を再開条件にしない。
 
 [課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、既知33成分と解決済みの全局所環を踏まえ、特殊層の全局所環と残る全正fiber成分を調べることである。全成分数の下界は33、Q000の局所次元は17〜24であり、全尽性は未決。
+
+## 元E/F交点の全完成環・三枝尽性・埋込構造
+
+```sh
+python3 scripts/verify_fivefold_ef_full_local.py
+```
+
+既存の全81変数303二次式と零重み族Ψを全Eulerチャートから再構成する。重み二272行と重み四142行を第二トーラスで圧縮し、原点で非零のpivotだけで全28像・9像を消去する。dの指数が常に非負となることも確認し、dを逆にした計算へ置き換えない。全重み六17行のminor9/4と重み八の恒等零、十生成idealへの両包含、wを平滑化する座標変換、準素交叉・nilの階数3とannihilatorを照合する。形式消去の一意性、準素性・depth14、三大域成分Z1/E/Fの尽性と各成分の正則性は本文の証明を併用する。有限jet、c=d=0閉制限、探索pickleを全環の代用にしない。
+
+Python・SymPy・python-flintのみを用い、`--write`が証明書生成、引数なしが通常照合である。全演算は有理数係数で行い、Singularを必要としない。
+
+## F零定数正共鳴の全五枝Gorenstein環
+
+```sh
+python3 scripts/verify_fivefold_f_positive_zero.py
+```
+
+全126方向で13軌道・5法・108像の共通直和を再構成し、五実Poisson曲面と平方零ribbon、軌道補正の可逆行列、全法座標、非線形座標変換、旧法との関係と全二次余核を照合する。分母が原点で単元であることもassertする。L′/Lへの帰属はQ(i,2^(1/4))上の明示的な交代形式保存行列で全126 Euler係数を比較する。全idealの認識は実族・ribbonからの包含とNakayamaによる逆包含の証明を併用する。
+
+五primary idealの交叉、nil=(bd)とannihilator、全被約・primary交叉、5×5交代行列のPfaffian・非主を含む全25個の四次小行列式、長さ6のArtin商を再計算する。最小自由解像・CM・Gorenstein性は本文とBuchsbaum–Eisenbudの完全性判定から導く。Python・SymPy・python-flintを用い、探索キャッシュとSingularには依存しない。`--write`が生成、引数なしが通常照合である。
 
 ## T*型八表示族の全同型・全群・有理幾何
 
@@ -39,7 +59,7 @@ python3 scripts/verify_fivefold_skew_pair_local.py
 python3 scripts/verify_fivefold_f_zero_resonance.py
 ```
 
-全126 Jacobi列、H軌道13・四法・109像の直和、二次idealと三線形primeの交叉、三実曲面の全Jacobi・共有軸・法微分、第三曲面の全正則標本を有理数上で確認する。全環の決定は本文の同時平坦化とNakayamaを併用する。第三曲面からVへの明示共役はQ(i,√2,√13)上で全126 Eulerを確認する。正共鳴u=0側は四次までの初期障害と既知F枝により全局所次元15を与えるが、全idealは決定していない。探索pickleやSingularは不要。
+全126 Jacobi列、H軌道13・四法・109像の直和、二次idealと三線形primeの交叉、三実曲面の全Jacobi・共有軸・法微分、第三曲面の全正則標本を有理数上で確認する。全環の決定は本文の同時平坦化とNakayamaを併用する。第三曲面からVへの明示共役はQ(i,√2,√13)上で全126 Eulerを確認する。この検証器の正共鳴u=0側は四次までの初期障害と次元15を扱う。全ideal・五枝尽性は上記の専用検証器で決定する。探索pickleやSingularは不要。
 
 ## E/F交点の二つの低次元枝・共通交叉・閉制限
 
@@ -47,7 +67,7 @@ python3 scripts/verify_fivefold_f_zero_resonance.py
 python3 scripts/verify_fivefold_ef_lower_branches.py
 ```
 
-全七法模型のc=d=0を全Jacobiから有理消去し、重み2/4の28/9像行列・非零定数行列式・全残余idealとprimary分解を照合する。二つの実三族では全Jacobi・原点rank15・正則標本を再計算し、Q(√3,√6)上の明示群元で既知E/Fへの全126 Euler共役を確認する。三形式素の最小性は本文の次元論と唯一の最高次元Z1枝を併用し、共通交叉は同じ七法座標でidealの和を比較する。全七法idealの尽性・厚み、E/F全完備化の単枝性は未決であり、閉制限のnilを全環へ延長しない。
+全七法模型のc=d=0を全Jacobiから有理消去し、重み2/4の28/9像行列・非零定数行列式・全残余idealとprimary分解を照合する。二つの実三族では全Jacobi・原点rank15・正則標本を再計算し、Q(√3,√6)上の明示群元で既知E/Fへの全126 Euler共役を確認する。三形式素の最小性は本文の次元論と唯一の最高次元Z1枝を併用し、共通交叉は同じ七法座標でidealの和を比較する。全七法ideal・三枝尽性・E/F単枝性は上記の全環検証器と本文で決定する。閉制限のnilをそのまま全環のnilmoduleと同一視しない。
 
 Python・SymPy・python-flintを使い、`--write`で生成、引数なしで通常照合する。有限jetの延長推測や探索キャッシュを要しない。
 
@@ -67,7 +87,7 @@ python3 scripts/verify_fivefold_ef_component.py
 | `skew_torus` | 全126重みと固定11方向、全Jacobi21式、8個A3と既知8個A4の根基交叉、全接とG/H/族微分、二重成分の全固定消去と非零重み直和、全8の評価rank10 | 全方向の正則性・同変陰関数定理から15次元8成分。全normalizer T3と埋め込まれたトーラス型から相互・既知25成分との分離。7一般正則＋1一般二重。全A10包含は収縮補題を併用 |
 | `f_positive_resonance` | 次数4の79係数実曲線の全Jacobiと法射影、全109像・14軌道・3法の直和、全二次余核、F+の全ribbon恒等式、第三枝の正則標本と全評価 | 三独立実曲線とribbonの閉埋込み、二次初期空間とNakayamaから全環(UV,W(U+V))。全u≠0へH移送。第三枝は新T*型第6成分に含めて数える。u=0には適用しない |
 | `f_plus_geometry` | 全tでのEuler Jacobi、元の全十括弧、線形座標変換と有理Darboux変換の両逆、全Pfaffian・退化ideal、解析的第一積分、スカラー正規化 | 全t≠0,1の標準A5を扱い、有理導分の固有多項式から全中心C、Hamilton分布と指数多項式独立性から全アフィン葉。射影境界・全大域同型は未分類 |
-| `ef_component` | 実四族の全Jacobi、全接16標本、群行列と逆元の全126Euler作用、Cartan外積とL1への完全一致 | 全空間の正則点の成分唯一性でH飽和=Z1。excellentな局所整域の被約等次元完備化から元交点のZ1自体の正則性。低次元全枝・primary構造は未決 |
+| `ef_component` | 実四族の全Jacobi、全接16標本、群行列と逆元の全126Euler作用、Cartan外積とL1への完全一致 | 全空間の正則点の成分唯一性でH飽和=Z1。excellentな局所整域の被約等次元完備化から元交点のZ1自体の正則性。低次元枝の尽性・全primary構造は `ef_full_local` とその本文で決定する |
 
 本文は `sec:fivefold-skew-torus`、`sec:fivefold-f-positive-resonance`、`sec:fivefold-f-plus-geometry`、`sec:fivefold-ef-component`。各証明書・現行ノートは同じ接尾語のファイルである。全8の評価優越性により全定数A10を含む成分数は26、既知rank4のQ000通過成分数は32、全成分下界は33となる。
 
@@ -119,7 +139,7 @@ python scripts/verify_fivefold_ef_intersection_local.py
 python scripts/verify_fivefold_ef_intersection_local.py --export build/ef-intersection-full.sing
 ```
 
-通常照合とexportはSingularを要しない。全126方向を12軌道・7法・107像へ分け、二トーラスの重みにより負33像を正確に除く。残る81変数の全954係数式の線形spanは303二次式、線形階数74である。二次・真正三次初期式と三平面の根基に加え、全Jacobiを満たす実四パラメータ有理族から局所次元16を得る。全補正の像補空間所属と形式逆写像により正則四法枝を構成し、初期idealの一般長さ1から唯一の最高次元枝と全HS重複度1を証明する。全idealをexportするが、最小七法の全分解・低次元全枝・埋込構造は未決である。G/H階数証人は独立コピーとし、後続の族方向追加によって証明書が変化しないことも検査する。
+通常照合とexportはSingularを要しない。全126方向を12軌道・7法・107像へ分け、二トーラスの重みにより負33像を正確に除く。残る81変数の全954係数式の線形spanは303二次式、線形階数74である。二次・真正三次初期式と三平面の根基に加え、全Jacobiを満たす実四パラメータ有理族から局所次元16を得る。全補正の像補空間所属と形式逆写像により正則四法枝を構成し、初期idealの一般長さ1から唯一の最高次元枝と全HS重複度1を証明する。この検証器は全81変数模型をexportする。最小七法の全分解・全枝尽性・埋込構造は専用の `ef_full_local` と本文で決定する。G/H階数証人は独立コピーとし、後続の族方向追加によって証明書が変化しないことも検査する。
 
 正本は `sec:fivefold-ef-moduli`、`sec:fivefold-f-jordan-local`、`sec:fivefold-f-minus-component`、`sec:fivefold-lv-jump-local`、`sec:fivefold-ef-intersection-local`、証明書は同じ接尾語の `certificates/fivefold_*.json`。以下の既存計算を入力・比較に用いる。
 

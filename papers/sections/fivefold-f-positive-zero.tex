@@ -1,0 +1,480 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.44
+\section{F零定数正共鳴の五枝とGorenstein全完成環}
+\label{sec:fivefold-f-positive-zero}
+
+正共鳴線の非零定数部分は三枝の完全交叉であるが、
+零定数点 $q_0=\Pi_F(0,-3/2)$ では二つの正則枝が加わる。
+本節では、五つの実Poisson曲面と一つの平方零ribbonを
+同じ線形切片へ置き、全完成環と各枝の大域帰属を決定する。
+全idealは五生成元を持つ余次元三のGorenstein idealである。
+四次の初期障害はその標準基底に現れるが、全idealの独立な第四次生成元ではない。
+
+\begin{theorem}\label{thm:fivefold-F-positive-zero-entire}
+$q_0=\Pi_F(0,-3/2)$ における全Poissonスキームの完成局所環は
+\begin{equation}\label{eq:fivefold-F-positive-zero-entire}
+ \widehat{\mathcal O}_{\mathcal P_5,q_0}
+ \simeq \C[[s_1,\ldots,s_{13},a,b,c,d,e]]/J,
+ \qquad
+ J=(ac-bd,ad,ae,bd-bce,d^2+de)
+\end{equation}
+である。全環は次元十五、埋込み次元十八、
+Hilbert--Samuel重複度六のCohen--MacaulayかつGorenstein環で、
+完全交叉ではない。冗長でないprimary分解は
+\begin{align}
+ J={}&(c,d,e)\cap(a,c,d)\cap(a,b,d)\cap(a,b,d+e)
+       \cap(a-be,d-ce,e^2).
+ \label{eq:fivefold-F-positive-zero-primary}
+\end{align}
+五つの被約形式枝は正則十五次元である。
+式\eqref{eq:fivefold-F-positive-zero-primary}の順に、それらの大域成分は
+\begin{equation}\label{eq:fivefold-F-positive-zero-components}
+ C^F_{15},\quad C^{*,6}_{15},\quad C^{L'}_{15},\quad C^{1,L}_{15},\quad C^{F,+}_{15}
+\end{equation}
+となり、一般重複度は $1,1,1,1,2$ である。
+これらが $q_0$ を通る全大域成分を尽くす。
+したがって既知成分下界三十三は変わらない。
+
+埋込随伴素はない。nilradicalは平方零の巡回加群 $(bd)$ であり、
+そのannihilatorは $(a,d,e)$ である。
+従って十三平滑因子を除いたnilradicalは
+$\C[[b,c]]$ 上自由階数一で、F+被約枝全体に支持される。
+\end{theorem}
+
+定理の証明を、実族、共通切片、全idealの認識、大域帰属、可換環論の順に与える。
+全百二十六Euler方向を保持しており、固定部分や有限jetを全環の代わりにはしない。
+
+\subsection{五つの実Poisson曲面とribbon}
+
+全Euler基底 $E_i$ のアフィン係数次数を $\deg_i$ とする。
+第\ref{sec:fivefold-f-positive-resonance}節の多項式曲線を $q_T(t)$、
+F+の有理曲線と追加kernelを $q_+(t),N_+(t)$ と書く。
+後二者は第\ref{sec:fivefold-f-plus-local}節で全Euler係数を定めている。
+次の三曲面と一つのkernel族を置く：
+\begin{align}
+ \Sigma_F(v,u)&=\Pi_F(u,-3/2+v),\notag\\
+ \Sigma_+(u,t)&=\sum_i u^{1-\deg_i}(q_+(t))_iE_i,\notag\\
+ \Sigma_T(u,z)&=\sum_i u^{1-\deg_i}(q_T(uz))_iE_i,\notag\\
+ \mathcal K(u,t)&=\sum_i u^{2-\deg_i}(N_+(t))_iE_i.
+ \label{eq:fivefold-F-positive-zero-scaled-families}
+\end{align}
+これらは $u=0$ でも正則である。
+特に $\Sigma_T$ の見かけの負冪は全て消え、$u,z$ の多項式になる。
+$\Sigma_+,\mathcal K$ の分母は定数倍を除き、それぞれ $t-1,(t-1)^2$ の約数である。
+
+さらに $h=t-1$ とし、係数次数一の部分が
+$q_+(t)$ の次数一の部分に等しいテンソル
+\[
+ Q(t,\delta,\eta)= (q_+(t))_{\deg=1}+Q_2+Q_3+Q_4
+\]
+を次の表で定める。表にない係数次数二以上のEuler係数は零とする。
+
+\begin{center}\small
+\begin{tabular}{c|l@{\qquad}c|l}
+$i$ & $(Q_{2})_i$ & $i$ & $(Q_{2})_i$\\\hline
+5 & $- \frac{\delta h}{6} + \frac{\eta}{2}$ & 44 & $\frac{\delta}{3}$\\
+14 & $- \frac{\delta}{3}$ & 46 & $\frac{2 \delta h - \eta}{2 h^{2}}$\\
+17 & $\frac{\delta h + 3 \eta}{6 h}$ & 47 & $- \frac{4 \delta h - 3 \eta}{6 h}$\\
+20 & $- \frac{\delta h}{3} + \eta$ & 49 & $\frac{4 \delta h - 3 \eta}{3 h}$\\
+25 & $\frac{4 \delta h - 3 \eta}{6 h}$ & 60 & $\frac{4 \delta h}{3} - \eta$\\
+26 & $\frac{\delta h^{2} - 5 \delta h - 3 \eta h + 9 \eta}{12 h^{2}}$ & 61 & $- \frac{5 \delta h - 9 \eta}{6 h}$\\
+27 & $\frac{\delta}{2}$ & 63 & $\delta h$\\
+28 & $\frac{\delta}{2}$ & 65 & $2 \delta h - 3 \eta$\\
+30 & $\frac{4 \delta h - 9 \eta}{6 h}$ & 74 & $- \frac{2 \delta}{3}$\\
+31 & $\delta h - \frac{\eta}{2}$ & 81 & $\frac{2 \left(\delta h - \eta\right)}{h}$\\
+33 & $\frac{2 \delta h}{3}$ & 91 & $\frac{\delta h - 3 \eta}{6 h}$\\
+39 & $\frac{\delta}{6 h}$ & 92 & $\delta$\\
+42 & $- \frac{5 \delta h - 3 \eta}{6 h}$ & 96 & $\eta$\\
+\end{tabular}
+\end{center}
+
+\begin{center}\small
+\begin{tabular}{c|l@{\qquad}c|l}
+$i$ & $(Q_{3})_i$ & $i$ & $(Q_{3})_i$\\\hline
+1 & $\frac{\eta \left(4 \delta h - 3 \eta\right)}{6 h^{2}}$ & 22 & $\frac{2 \delta^{2} h^{2} - 39 \delta \eta h + 36 \eta^{2}}{36 h^{2}}$\\
+2 & $\frac{\eta \left(4 \delta h - 3 \eta\right)}{6 h}$ & 24 & $- \frac{26 \delta^{2} h^{2} + 9 \delta \eta h - 36 \eta^{2}}{36 h}$\\
+3 & $\frac{\eta \left(4 \delta h - 3 \eta\right)}{3 h}$ & 36 & $\frac{\delta \left(2 \delta h - \eta\right)}{6 h^{2}}$\\
+11 & $\frac{26 \delta^{2} h^{2} - 39 \delta \eta h + 18 \eta^{2}}{36 h^{2}}$ & 38 & $- \frac{\delta \left(2 \delta h - \eta\right)}{3 h}$\\
+12 & $- \frac{34 \delta^{2} h^{2} - 51 \delta \eta h + 18 \eta^{2}}{18 h^{2}}$ & 40 & $- \frac{\delta \left(22 \delta h - 9 \eta\right)}{18 h}$\\
+16 & $- \frac{26 \delta^{2} h^{2} + 33 \delta \eta h - 36 \eta^{2}}{36 h}$ & 57 & $\frac{\left(2 \delta h - 3 \eta\right) \left(13 \delta h - 12 \eta\right)}{36 h}$\\
+21 & $- \frac{\delta \left(22 \delta h - 9 \eta\right)}{72 h}$ & 71 & $- \frac{\delta \left(2 \delta h - 3 \eta\right)}{9 h}$\\
+\end{tabular}
+\end{center}
+
+\[
+ Q_4=-\frac{\delta\eta(26\delta h-15\eta)}{36h}E_0
+       +\frac{\delta\eta(26\delta h-15\eta)}{36h^2}E_6.
+\]
+残る二曲面を
+\begin{equation}\label{eq:fivefold-F-positive-zero-two-extra-surfaces}
+ \Sigma_A(t,\eta)=Q(t,0,\eta),\qquad
+ \Sigma_D(t,\eta)=Q\left(t,\frac{3\eta}{2(t-1)},\eta\right)
+\end{equation}
+で定める。
+
+\begin{proposition}\label{prop:fivefold-F-positive-zero-five-surfaces}
+上の五曲面は全内在的Jacobi恒等式を満たし、原点を $q_0$ へ写す。
+また全Euler座標で
+\begin{align*}
+ \Sigma_+(u,0)&=\Sigma_T(u,0)=\Sigma_F(0,u),\\
+ \Sigma_A(t,0)&=\Sigma_D(t,0)=\Sigma_+(0,t),\\
+ \Sigma_T(0,z)&=\Sigma_A(0,z)
+\end{align*}
+が成り立つ。
+さらに $[\Sigma_+(u,t),\mathcal K(u,t)]=0$ であり、
+\begin{equation}\label{eq:fivefold-F-positive-zero-ribbon-actual}
+ \Sigma_+(u,t)+\epsilon\mathcal K(u,t),\qquad\epsilon^2=0
+\end{equation}
+は実際のPoisson族である。
+\end{proposition}
+
+\begin{proof}
+$u\ne0$ では式\eqref{eq:fivefold-F-positive-zero-scaled-families}は
+既存の曲線とkernelをアフィン次数に従って対角作用とスカラー作用で移したものである。
+各係数は $u=0$ まで正則なので恒等式が延長する。
+専用検証器はこれとは別に、分母を払った全Jacobi係数を
+対応する有理多項式環上で再計算する。
+$Q(t,\delta,\eta)$ のJacobi係数を表から展開すると、
+全て $\delta\{2(t-1)\delta-3\eta\}$ の倍数になる。
+従って式\eqref{eq:fivefold-F-positive-zero-two-extra-surfaces}の二代入は
+全Jacobi式を満たす。共有軸の等式とribbonのkernel恒等式も、
+全百二十六Euler係数および全内在的Schouten係数の等式として確認する。
+\end{proof}
+
+\subsection{五曲面を同時に含む線形切片}
+
+$q_0$ で全Jacobi微分 $D$ は階数108、$H$ 軌道接空間は次元13である。
+法接空間の基底を $N_0,\ldots,N_4$ とすると、
+$N_0=L_F,N_1=C_F$ であり、アフィン係数次数は
+\[
+                         1,0,1,2,2
+\]
+である。具体的な全Euler係数は
+\texttt{fivefold\_f\_positive\_zero.json}に固定する。
+全十五個の偏極括弧 $[N_i,N_j]$ を $\operatorname{im}D$ で割った
+二次障害の線形包は、次の五式で生成される：
+\begin{equation}\label{eq:fivefold-F-positive-zero-quadratic-old}
+ x_0x_2,\quad x_0x_3,\quad x_1x_3,\quad
+ x_3^2+\tfrac32x_3x_4,\quad x_0x_4.
+\end{equation}
+
+曲面ごとに別の形式座標を取ると、共有軸だけから五曲面とribbonを
+同時に標準化することは保証されない。
+ここでは全曲面を含む一つのアフィン線形切片を明示する。
+\[
+ \widetilde N_2=\partial_t\Sigma_+(0,0),\qquad
+ \mathcal N=(N_0,N_1,\widetilde N_2,N_3,N_4)
+\]
+と置く。$\widetilde N_2$ の軌道接による剰余は $-N_2/2$ である。
+より正確には、証明書と同じ零始まりのLie作用ベクトルを $O_j$ とすると
+$\widetilde N_2=-N_2/2+O_{13}/2$ である。
+曲面から $q_0$ を引き、全係数の最小公倍分母を掛けた
+多項式の係数ベクトルを用いる。
+パラメータの順序と分母は次の通りである：
+\[
+\begin{array}{c|c|c}
+ \text{族}&\text{順序}&\text{分母}\\\hline
+ \Sigma_F&(v,u)&1\\
+ \Sigma_+&(t,u)&2(t-1)\\
+ \Sigma_T&(u,z)&8\\
+ \Sigma_A&(\eta,t)&4(t-1)^2\\
+ \Sigma_D&(\eta,t)&8(t-1)^3
+\end{array}
+\]
+像補空間の最初の十七ベクトルとして、次の単項式の係数をこの順に取る：
+\begin{equation}\label{eq:fivefold-F-positive-zero-slice-seeds}
+\begin{array}{c|l}
+ \Sigma_+&(2,0),(2,1)\\
+ \Sigma_T&(1,2),(1,1),(1,3),(0,2),(1,4)\\
+ \Sigma_A&(1,2),(1,1),(2,1)\\
+ \Sigma_D&(1,2),(1,1),(2,1),(2,0),(2,2),(3,1),(3,0).
+\end{array}
+\end{equation}
+括弧内は直前のパラメータ順序に関する単項式指数である。
+これらの $D$ 像は一次独立である。
+元のEuler基底から順に像を独立にする列を加え、108本の像補空間基底を得る。
+追加九十一本の添字を証明書へ記録する。
+十三軌道ベクトル、$\mathcal N$、この108本は全Euler空間の基底となる。
+証明書の行・列順序における全126次小行列式は
+$-1187472557998080\ne0$ である。
+
+この基底の法座標を $(a_0,b_0,c_0,d_0,e_0)$ とすると、
+各曲面の十三軌道座標は恒等的に零で、法座標は次表となる。
+\begin{equation}\label{eq:fivefold-F-positive-zero-normal-surface-table}
+\begin{array}{c|ccccc}
+ &a_0&b_0&c_0&d_0&e_0\\\hline
+ \Sigma_F&v&u&0&0&0\\
+ \Sigma_+&0&u&-t/(t-1)&0&0\\
+ \Sigma_T&0&u&0&0&z\\
+ \Sigma_A&0&0&-t/(t-1)&0&\eta/(t-1)^2\\
+ \Sigma_D&0&0&-t/(t-1)&-3\eta(t^2+t+1)/(2(t-1)^2)
+                                  &\eta(t^2+t+1)/(t-1)^2.
+\end{array}
+\end{equation}
+これらは曲面の接平面だけの等式ではなく、全パラメータの恒等式である。
+各二変数から表示平面への写像は原点で\'etaleであり、
+形式完備化では平面全体を与える。
+
+選択した十三軌道方向に接する $H$ 内の形式部分多様体を取り、
+その作用と上の線形切片の積を考える。
+全基底の可逆性により、その作用写像は $q_0$ で形式同型である。
+Poisson条件は $H$ 不変なので十三正則因子が分離する。
+切片内では108像変数に対して可逆なJacobi微分を持つ108式を
+形式的陰関数定理で解く。
+残る全idealを
+\[
+ I\subset R_0=\C[[a_0,b_0,c_0,d_0,e_0]],\qquad I\subset\mathfrak m^2
+\]
+とする。この全次数の消去の後も、実曲面の法座標は表のままである。
+従って $I$ は表示された五平面のidealに含まれる。
+
+\subsection{ribbonの射影と全idealの認識}
+
+実ribbonも同じ線形切片へ移す。
+$\Sigma_+(u,t)$ における選択十三Lie作用の、十三軌道座標への射影行列を
+$M(u,t)$ とすると $M(0,0)=I_{13}$ である。
+したがって $\mathcal K(u,t)$ の軌道座標を消す一意な十三成分の形式係数を解ける。
+そのLie作用を引いて得るkernelの五法座標は
+\begin{equation}\label{eq:fivefold-F-positive-zero-ribbon-normal}
+\begin{aligned}
+ \nu_a&=-\frac{u(2t-1)}{6(t-1)},&
+ \nu_b&=\frac{u^2(7t^2-8t+2)}{12(t-1)},\\
+ \nu_c&=\frac{u(5t-4)}{6(t-1)},&
+ \nu_d&=\frac{t(t^2+t+1)}{4(t-1)^2},\\
+ \nu_e&=-\frac{t^3+t^2+2t-2}{6(t-1)^2}.&&
+\end{aligned}
+\end{equation}
+これはdual number上の実際の群作用であり、Jacobi恒等式を保つ。
+特に $\nu_e(0,0)=1/3$ は単元である。
+このribbonの法への接写像は階数三なので、
+$R_0/I\to\C[[u,t,\epsilon]]/(\epsilon^2)$ は余接空間上全射であり、
+完備性により全射となる。従って得られたribbonは閉形式部分スキームである。
+
+$r=-t/(t-1)$ の逆は $t=r/(r+1)$ である。
+基底の二パラメータを $b_0,c_0$ に取り直し、
+平方零パラメータを $e_0=\epsilon\nu_e$ に取り替えると、
+ribbonのidealは
+\begin{equation}\label{eq:fivefold-F-positive-zero-ribbon-unnormalized}
+ (a_0-b_0\alpha(c_0)e_0,\ d_0-\delta(c_0)e_0,\ e_0^2)
+\end{equation}
+となる。$b_0,c_0$ の平方零補正は、さらに $e_0$ を掛ける式では
+$\epsilon^2=0$ により消えるため、このidealに影響しない。ここで
+\begin{equation}\label{eq:fivefold-F-positive-zero-normalizing-functions}
+ \alpha(r)=-\frac{(r-1)(r+1)}{2r^3-r^2-4r-2},\qquad
+ \delta(r)=-\frac{3r(3r^2+3r+1)}{2(2r^3-r^2-4r-2)}.
+\end{equation}
+$\alpha(0)=-1/2,\delta'(0)=3/4$ だから
+\begin{equation}\label{eq:fivefold-F-positive-zero-final-change}
+ a=\frac{a_0}{\alpha(c_0)},\qquad b=b_0,\qquad
+ c=\frac23\delta(c_0),\qquad d=\frac23d_0,\qquad e=e_0
+\end{equation}
+は形式座標変換である。
+これは表の五つの被約平面を保存しながら、ribbonを
+\[
+                          (a-be,d-ce,e^2)
+\]
+へ移す。四つの他の平面は順に
+$(c,d,e),(a,c,d),(a,b,d),(a,b,d+e)$ となる。
+
+従って、この最終座標で全残余idealは
+\begin{align*}
+ I&\subset(c,d,e)\cap(a,c,d)\cap(a,b,d)\cap(a,b,d+e)
+                  \cap(a-be,d-ce,e^2)\\
+  &= (ac-bd,ad,ae,bd-bce,d^2+de)=J.
+\end{align*}
+最後の交叉等式は多項式環内で成立する。
+各交叉を消去変数一つで逐次求める厳密計算と、
+両辺の同じGr\"obner基底への簡約を検証器に含める。
+完備化の平坦性により、同じ等式が形式冪級数環でも成り立つ。
+
+五生成元の二次初期形式
+\[
+                         ac-bd,\ ad,\ ae,\ bd,\ d^2+de
+\]
+は一次独立である。
+旧法座標から最終座標への一次部分は
+\[
+ (x_0,x_1,x_2,x_3,x_4)=(-a/2,b,-c,3d/2,e)
+\]
+となる。法ベクトルへ軌道接を加えた際の偏極括弧の差は、
+Lie作用の同変性により $\operatorname{im}D$ に入る。
+従って式\eqref{eq:fivefold-F-positive-zero-quadratic-old}の全二次障害も
+正確にこの五次元空間となる。
+従って $I$ の二次初期部分は $J$ のそれに等しい。
+五生成元の初期形式の独立性から
+$J\cap\mathfrak m^3=\mathfrak mJ$ であり、
+$I$ の適当な五元は $J/\mathfrak mJ$ を生成する。
+Nakayamaの補題を有限生成加群 $J/I$ に適用すれば $I=J$ を得る。
+これで式\eqref{eq:fivefold-F-positive-zero-entire}が証明された。
+
+この論証で全idealの包含を与えるものは、実曲面と実ribbonである。
+二次障害は、その包含が等号になることだけに用いた。
+四次までの初期idealや有限jetの安定性から全idealを結論していない。
+例えば $bd-bce$ を二次項 $bd$ に取り替えると、
+ribbonの非自明な埋込みを失い、同じ全完成環を得られない。
+
+\subsection{二つの追加曲面の大域帰属}
+
+$\Sigma_F,\Sigma_+,\Sigma_T$ は、非零 $u$ でそれぞれ既知の
+F、F+、第六T*型成分の族とH同型である。
+正則な延長と成分の閉性により、$u=0$ の部分も同じ成分に属する。
+残る二曲面は、単なる安定化型の比較ではなく、全Euler共役で同定する。
+
+\begin{proposition}\label{prop:fivefold-F-positive-zero-extra-identifications}
+$\Sigma_A,\Sigma_D$ のH飽和閉包は、それぞれ
+$C^{L'}_{15},C^{1,L}_{15}$ である。
+両曲面の標本 $(t,\eta)=(1/2,1)$ は全接次元15、G軌道次元14、
+H軌道次元15を持つ。
+\end{proposition}
+
+\begin{proof}
+$s=\sqrt2,\alpha=2^{1/4}$ とする。
+式\eqref{eq:fivefold-Lprime-canonical-row}と
+式\eqref{eq:fivefold-one-L-canonical-row}の標準Euler代表を
+$L'_{\mathrm{can}},L_{\mathrm{can}}$ と記す。
+以下の行列を置く：
+\[
+ P_A=\begin{pmatrix}
+ -s/2&-1/2&0&-1/2&-s/2\\
+ -1/2&s/4&0&s/4&-1/2\\
+ -1/2+s/4&1/8+s/8&1&1/4+s/4&-1/4+s/8\\
+ 1&0&0&-s/2&0\\
+ 0&1&0&0&s
+ \end{pmatrix},
+\]
+\[
+ \rho_A=\frac1{8\alpha},\qquad B_A=-25\alpha(s+1),\qquad
+ g_A=P_A\operatorname{diag}(1,B_A,\rho_A,1,B_A^{-1}),
+\]
+\[
+ g_D=\begin{pmatrix}
+ si/8&1/8&0&-2/3&-2si/3\\
+ -1/8&-si/16&0&-si/3&-2/3\\
+ 1/8+si/16&-1/16-si/16&-\alpha i/8&1/3-si/3&2/3-si/3\\
+ 1/2&-si/8&0&-2si/3&8/3\\
+ -si/2&1/4&0&-4/3&8si/3
+ \end{pmatrix},\qquad \rho_D=-\frac{\alpha i}{8}.
+\]
+交代形式を $\Omega_{14}=\Omega_{25}=1$ と正規化すると、
+$g_A^T\Omega g_A=g_D^T\Omega g_D=\Omega$ かつ
+$\det g_A=\rho_A,\det g_D=\rho_D$ である。
+全百二十六Euler座標において
+\[
+ g_A^*\Sigma_A(1/2,1)=-\frac{\sqrt2}{4}L'_{\mathrm{can}},\qquad
+ g_D^*\Sigma_D(1/2,1)=-3iL_{\mathrm{can}}
+\]
+が成立する。
+検証器は $\Q(i,2^{1/4})$ 上の等式と交代形式保存を直接照合する。
+
+両標本で全Jacobi微分の階数は111、G/H作用の階数は14/15である。
+したがって各標本は全Poissonスキームの正則十五次元点であり、
+そのH軌道は既知成分の開部分になる。
+各曲面のH飽和閉包は既約でこの点を含むため、既知成分と一致する。
+
+五つの大域成分は既に互いに分離されている。
+式\eqref{eq:fivefold-F-positive-zero-primary}には極小素が五つしかないので、
+各形式枝はこれらの別の大域成分に属する。
+完備化の忠実平坦性により、同点を通る別の大域成分が
+形式枝を持たずに現れることはない。
+従って式\eqref{eq:fivefold-F-positive-zero-components}は通過成分を尽くす。
+\end{proof}
+
+\subsection{Pfaffian表示、厚み、および枝の交叉}
+
+$R=\C[[a,b,c,d,e]]$ とし、生成元を次の順に並べる：
+\[
+ F=(ac-bd,ad,bd-bce,d^2+de,ae)^T,\qquad \tau=1+c.
+\]
+交代行列
+\begin{equation}\label{eq:fivefold-F-positive-zero-pfaffian}
+ M=\begin{pmatrix}
+ 0&e\tau&0&0&-d\tau\\
+ -e\tau&0&d&-b&c\tau\\
+ 0&-d&0&a&-d\\
+ 0&b&-a&0&-bc\\
+ d\tau&-c\tau&d&bc&0
+ \end{pmatrix}
+\end{equation}
+の符号付き主四次Pfaffianは、正確に $\tau F$ である。
+$\tau$ は単元なので、それらは $J$ を生成する。
+さらに全四次小行列式のidealは $\tau^2J^2$ であり、
+$MF=0$ と $F^TM=0$ が成り立つ。
+primary分解から $\operatorname{height}J=3$ である。
+Buchsbaum--Eisenbudの完全性判定
+\cite[\S1, Theorem and Corollary~1]{BuchsbaumEisenbud1973}を
+\begin{equation}\label{eq:fivefold-F-positive-zero-resolution}
+ 0\longrightarrow R\xrightarrow{F}R^5
+  \xrightarrow{M}R^5\xrightarrow{F^T}R
+  \longrightarrow R/J\longrightarrow0
+\end{equation}
+へ適用する。
+必要な階数は $1,4,1$ であり、対応する小行列式idealのgradeは
+いずれも三だから、これは完全複体である。
+全ての行列成分が極大idealに属するので分解は最小で、Betti数は
+$(1,5,5,1)$ となる。従って $R/J$ は深さ二のCohen--Macaulay環である。
+さらにこの分解は符号を除き自己双対で、
+$\operatorname{Ext}^3_R(R/J,R)\simeq R/J$ となるからGorensteinである。
+高さ三に対して最小生成元が五つあるため完全交叉ではない。
+
+有限長の独立な検算として、パラメータ $b+c,a+c+e$ によるArtin商は
+基底 $1,c,d,e,e^2,e^3$ を持ち、そのsocleは $\C e^3$ である。
+$e^3$ の係数を取る積対は行列式一なので非退化であり、
+長さ六とtype一を直接にも確認できる。
+
+四つの素idealと一つのprimary idealを用いた
+式\eqref{eq:fivefold-F-positive-zero-primary}は冗長でない。
+最後のprimary商は $\C[[b,c,e]]/(e^2)$ であり、
+その根基は $(a,d,e)$ である。従って一般長は $1,1,1,1,2$、
+全ての被約枝は正則で、重複度の結合公式\cite{Stacks0AZX}から全重複度は六となる。
+このprimary分解には極小素以外の素idealがないので、埋込素はない。
+
+被約idealとcolon idealは
+\[
+ \sqrt J=J+(bd),\qquad J:(bd)=(a,d,e).
+\]
+実際、$a(bd),d(bd),e(bd),(bd)^2$ は全て $J$ に属する。
+最後のprimary商において $bd$ は $bce$ へ写る。
+$\C[[b,c]]$ は整域だから、そのannihilatorは正確に $(a,d,e)$ となる。
+これが定理のnilradicalの記述を与える。
+
+被約枝を $F,T,A,D,+$ と略記すると、二枝交叉の次元は
+\[
+\begin{array}{c|ccccc}
+ &F&T&A&D&+\\\hline
+ F&15&14&13&13&14\\
+ T&&15&14&13&14\\
+ A&&&15&14&14\\
+ D&&&&15&14\\
+ +&&&&&15
+\end{array}
+\]
+で、全て被約で正則である。
+これは被約枝同士の交叉の主張であり、primary部分スキームの交叉とは区別する。
+後者のうち $T$ と $+$、$A$ と $+$ の交叉は、十三平滑因子を除きそれぞれ
+\[
+ \C[[b,e]]/(be,e^2),\qquad \C[[c,e]]/(ce,e^2)
+\]
+となる。他の八組のprimary交叉は被約である。
+従って全環に埋込素がなくても、この二つの部分スキームの交叉には
+十三次元共通軌道に支持された平方零成分が現れる。
+
+\paragraph{全環と初期idealの区別。}
+前の零定数共鳴計算で得た四次初期式は、この全環と整合する。
+例えば $bce^2$ は
+\[
+ e(bce-bd)+\{c(ae)-e(ac-bd)\}
+\]
+として $J$ に属する。
+局所標準基底にはこの四次式が現れるが、全idealは表示した五元で生成される。
+二次項だけに置き換える操作は、実ribbonの埋込みを変える。
+
+\paragraph{再現と適用範囲。}
+\texttt{verify\_fivefold\_f\_positive\_zero.py} は
+全Jacobi微分、全二次障害、五実曲面の全係数恒等式、
+一つの線形切片による全126方向の分解、実ribbonの十三軌道補正、
+五primaryの交叉、Pfaffianとnilradical、および二つの全Euler共役を再計算する。
+全完成環の認識には、本節の形式的陰関数定理、実部分スキームへの包含、
+五二次初期形式とNakayamaの論証を併用する。
+本結果は指定点 $\Pi_F(0,-3/2)$ の全環であり、
+Eの残る共鳴層や全Poisson成分の大域的尽性を解決したものではない。
+形式証明器、外部査読、具体的五枝型についての包括的先行性確認は未実施である。

@@ -14,7 +14,7 @@
 | 制限・Poisson 延長 | [制限と延長](topics/extensions.md) | 全核を保持した fiber、V5 の幾何点と族の違い |
 | 共通の分類方法・誤った還元を避ける | [内在的分類の方法](intrinsic_classification.md) | 全 Jacobi、Borel 捕捉、成分性の判定、P4 射影に極が生じる実例 |
 
-[F零定数負共鳴](fivefold_f_zero_resonance.md)の全被約三枝環、[T*型全表示族の同型・群・商](fivefold_skew_moduli.md)、[八成分の中心と葉](fivefold_skew_geometry.md)、[第1/6/7三重交点の全環](fivefold_skew_triple_local.md)、[残る四二枝交点の全環と埋込成分](fivefold_skew_pair_local.md)を確定した。第6・7族では全表示パラメータの有理幾何を被覆している。[E/F交点の低次元二枝](fivefold_ef_lower_branches.md) と三既知枝の共通14次元交叉も決定した。現在の最優先計算は、同交点の全枝尽性・厚み、残る接跳躍層と全正fiberの分解である。[T*型8成分](fivefold_skew_torus.md) を全方向で認証し、下界は33となった。全A10包含は26成分、Q000通過は既知rank4の32成分。[F正共鳴u≠0](fivefold_f_positive_resonance.md) の全環はC[[14,U,V,W]]/(UV,W(U+V))で、第三枝は新8成分の一つである。[F+の共通アフィンPoisson模型](fivefold_f_plus_geometry.md) から全有理中心・全アフィン葉・退化スキームを決定し、[E/F交点の最高次元枝](fivefold_ef_component.md) は既知Z1へ同定した。残る問題と着手順序は [五様体](topics/fivefold.md#次の具体的作業) に記す。
+[元E/F交点の全完成環](fivefold_ef_full_local.md) により、Z1/E/Fの三枝尽性・各成分の正則性と共通14次元支持の埋込構造を決定した。[F正零点の全五枝環](fivefold_f_positive_zero.md) はF/T*第6/L′/L/F+のGorenstein交叉であり、[T*四二枝交点](fivefold_skew_pair_local.md) には超曲面型と埋込型の二種類がある。[F負零点](fivefold_f_zero_resonance.md)、[T*全同型・群・商](fivefold_skew_moduli.md)・[中心と葉](fivefold_skew_geometry.md)・[三重交点](fivefold_skew_triple_local.md)、[F正共鳴u≠0](fivefold_f_positive_resonance.md)、[F+幾何](fivefold_f_plus_geometry.md) も保持する。全成分下界33・Q000通過32・全A10包含26は変わらない。次はE例外層と全正fiberの未分解部分を優先し、詳細は [五様体](topics/fivefold.md#次の具体的作業) を読む。
 
 ## 証明・文献・再現資産の役割
 

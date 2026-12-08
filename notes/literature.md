@@ -448,9 +448,15 @@ GSSV12のTheorem 1.1（§4のTheorem 4.3）も[一次PDF](https://arxiv.org/pdf/
 
 本稿のA_2,A_3は6次元可換radicalの外積、N_{2,4},N_{1,3}は2次元中心Zを持つ二段冪零radical nに対するZ∧nから作る。これらがCYBEを満たすことは既知のLie代数構成に属し、直接にも[Z,n]=0、[n,n]⊂Z、dim Z=2から従う。本稿の具体的な成果は、各G飽和の次元21・一般Poisson階数・一般軌道次元、安定化Lie代数の交換子からの二つの旗型の区別、そして法錐の固定方向から実際の線形Poisson族への縮約である。四族の存在そのものの新規性は主張せず、これらと同等の具体的な尽性還元の先行性についても最終確認は未了。
 
-## 18. 対数標準Poisson関数体と二トーラス三成分
+## 18. 局所環の可換環論と対数Poisson幾何
 
-二トーラス型二枝交叉の可換環論では、[Stacks Project, Section 10.72, Tag 00LE](https://stacks.math.columbia.edu/tag/00LE) のLemma 10.72.5（depthとExtの最小次数）・10.72.7（非零因子で割るとdepthが一つ減る）、[Section 47.21, Tag 0DW6](https://stacks.math.columbia.edu/tag/0DW6) のLemmas 47.21.2・47.21.3・47.21.7（Gorenstein⇒CM、正則局所環はGorenstein、非零因子商のGorenstein性）を用いる。一次本文を2026-12-08に確認した。超曲面型 C[[14,r,y]]/(ry²) のGorenstein性、および埋込型 C[[14,r,y,z]]/(rz,yz,z²,ry²) のdepth14という帰結のための標準的入力である。具体的な全Poisson完成環と準素分解は本稿の全Jacobi消去から証明し、これら一般論だけから導くものではない。具体的四交叉の包括的な先行性確認は未了である。
+### 全局所環・depth・Gorenstein性
+
+F零定数正共鳴の五枝環には、D. A. Buchsbaum and D. Eisenbud, *What Makes a Complex Exact?*, Journal of Algebra **25** (1973), no. 2, 259–268, DOI [10.1016/0021-8693(73)90044-6](https://doi.org/10.1016/0021-8693(73)90044-6) の§1 Theorem・Corollary 1、pp.260–261を用いる。[一次PDF](https://people.math.sc.edu/kustin/teaching/746/Buchsbaum-Eisenbud-What-makes-a-complex-exact.pdf) の定理・仮定を2026-12-08にrootと独立担当が確認した。可換Noether環上の有限自由複体について、隣接微分の階数和と、各最大非零minor idealのgradeが次数以上であることを完全性の判定に使う。本稿では正則局所環C[[a,b,c,d,e]]、高さ3の具体的Jacobi ideal、5×5交代行列と全4次minorを明示する。完全性の一般判定は既知であり、五Poisson枝・全ideal・具体的行列・Gorenstein性への適用が本研究の計算と証明である。
+
+二トーラス型二枝交叉の可換環論では、[Stacks Project, Section 10.72, Tag 00LE](https://stacks.math.columbia.edu/tag/00LE) のLemma 10.72.5（depthとExtの最小次数）・10.72.7（非零因子で割るとdepthが一つ減る）・10.72.9（随伴素の次元によるdepth上界）、[Section 47.21, Tag 0DW6](https://stacks.math.columbia.edu/tag/0DW6) のLemmas 47.21.2・47.21.3・47.21.7（Gorenstein⇒CM、正則局所環はGorenstein、非零因子商のGorenstein性）を用いる。一次本文を2026-12-08に確認した。超曲面型 C[[14,r,y]]/(ry²) のGorenstein性、および埋込型 C[[14,r,y,z]]/(rz,yz,z²,ry²) のdepth14という帰結のための標準的入力である。具体的な全Poisson完成環と準素分解は本稿の全Jacobi消去から証明し、これら一般論だけから導くものではない。元E/F交点では、同じ深さ上界を共通二次元基底に支持される埋込随伴素へ適用し、二つの正則係数パラメータと合わせて全depth14を得る。Hilbert–Samuel重複度には既出のTag 0AZX、Lemma43.15.3を用い、F正零点で一般長1/1/1/1/2から6、元E/F交点で唯一の最高次元正則枝から1を得る。同補題を2026-12-08に再確認した。具体的四交叉および新二局所型の包括的な先行性確認は未了である。
+
+### 対数Poisson体・正規化と特殊枝
 
 K. R. Goodearl and S. Launois, *The Dixmier--Moeglin equivalence and a Gelfand--Kirillov problem for Poisson polynomial algebras*, Bull. Soc. Math. France **139** (2011), no. 1, 1--39。[一次PDF](https://www.numdam.org/item/BSMF_2011__139_1_1_0.pdf)のpp.32--34、Proposition 5.2(a)とCorollary 5.3を2026-12-07に確認した。標数零の対数標準Poisson関数体には、括弧が非零定数となる有理関数対が存在しない。これは既知の入力であり、本稿の新しい一般定理とはしない。
 

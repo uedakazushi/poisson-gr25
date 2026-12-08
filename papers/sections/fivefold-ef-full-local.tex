@@ -1,0 +1,305 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.44
+\section{元E/F交点の全七法イデアルと全primary分解}
+\label{sec:fivefold-ef-full-local}
+
+第\ref{sec:fivefold-ef-lower-branches}節の元E/F交点を $q$ とする。
+既知の四変数族 $\Psi(a,c,d,w)$ と二つの実三変数族は、
+それぞれ $Z_1,E,F$ に属する正則形式枝を与えていた。
+本節では四つの零重みパラメータを全て残し、重み二の二十八像変数と
+重み四の九像変数を正確に消去する。
+これにより全枝の尽性、両十五次元成分の単枝性、全非被約構造を決定する。
+
+\begin{theorem}\label{thm:fivefold-ef-entire-completion}
+元E/F交点 $q$ の全完成局所環は
+\begin{equation}\label{eq:fivefold-ef-full-normal-form}
+ \widehat{\mathcal O}_{\mathcal P_5,q}
+ \simeq \mathbb C[[s_1,\ldots,s_{12},w,a,c,d,u,v,t]]/J,
+\end{equation}
+ただし
+\begin{equation}\label{eq:fivefold-ef-full-ten-generators}
+ \begin{split}
+ J=(\,&cu-av,\ cv,\ dv,\ d^2u,\ v^2,\\
+      &uv-du^2,\ dt-du^2,\ ct,\ ut,\ vt\,).
+ \end{split}
+\end{equation}
+特に $w$ は追加の平滑因子である。
+三つの最小素イデアルは
+\[
+ P_Z=(u,v,t),\qquad P_E=(c,d,v,t),\qquad P_F=(c,d,u,v)
+\]
+で尽くされる。それぞれ全大域成分 $Z_1,E,F$ に属し、
+被約完成局所環は順に正則十六次元、十五次元、十五次元である。
+$E,F$ の被約完成局所環はこの点で単枝である。
+この三つ以外に $q$ を通る大域成分はない。
+
+全primary分解は
+\begin{equation}\label{eq:fivefold-ef-full-primary}
+ J=P_Z\cap P_E\cap P_F\cap Q,
+ \qquad Q=J+(c^2,cd,d^2,u^3,t^2).
+\end{equation}
+$Q$ は $P=(c,d,u,v,t)$ 準素であり、埋込随伴素は $P$ 一つである。
+十二平滑因子を除いた法環のnilradicalは $(v,du)$、その二乗は零であり、
+$B=\mathbb C[[a,w]]$ 上の自由基底は
+\[
+                              v,\quad du,\quad du^2
+\]
+である。十二軌道因子を戻した支持は、三被約枝の共通の正則十四次元交叉である。
+全環の次元は十六、接次元は十九、Hilbert--Samuel重複度は一、深さは十四である。
+従って全環は非被約かつ非Cohen--Macaulayである。
+\end{theorem}
+
+\subsection{二トーラスを保つ全像変数の消去}
+
+まず本小節では、$a,c,d,w,u,v,t$ を最終正規化\emph{前}の法座標とする。
+既知の全八十一変数・三百三二次式の模型では、十二軌道変数が平滑因子として分離され、
+七法の第一重みは $0,0,0,0,2,2,4$ である。
+像方向は第一重み $0,2,4$ に従って三十七、二十八、九に分かれる。
+零重みの全三十七像変数は既知の実際のPoisson族 $\Psi$ により消去できる。
+この族の旧法座標 $b$ は
+\[
+ b=w\left(3c+4-\frac{3ad}{(c+1)w+2}\right),\qquad
+ \frac{\partial b}{\partial w}(0)=4
+\]
+であるから、$w$ への置換は原点で可逆である。
+零重み像に関するJacobianの可逆性と形式解の一意性により、
+$\Psi$ は全完成環のこの消去段階を与える。
+正重み変数は零重み像の形式解に現れない。
+同じ第一重みにより、重み二像の解は $u,v$ に線形、
+重み四像の解は $t$ に線形かつ $u,v$ に二次である。
+従って以下の有限な段階別消去は、形式解の有限次数近似ではなく全形式解を決める。
+
+\begin{lemma}\label{lem:fivefold-ef-full-weighted-elimination}
+零重みを $\Psi$ で消去した後、重み二の全残余イデアルは
+\begin{equation}\label{eq:fivefold-ef-full-weight-two}
+ I_2=\left(
+ cu-\frac{adu}{w+2}-\frac{av}{w-2},\ cv,\ dv,\ d^2u
+ \right).
+\end{equation}
+このイデアルを法とした重み四の全残余は
+\begin{equation}\label{eq:fivefold-ef-full-weight-four}
+ v^2,\qquad uv-kdu^2,\qquad dt-\ell du^2,\qquad ct-ma du^2,
+\end{equation}
+ただし
+\[
+ k=-\frac{2(w-2)}{3(w-3)(w+2)},\quad
+ \ell=-\frac{w-2}{12(w-1)},\quad
+ m=\frac{w-2}{12(w-3)(w-1)(w+2)}.
+\]
+さらに重み六の全残余は $ut,vt,du^3$ を生成し、重み八は恒等的に零である。
+ここで $du^3$ は $dt-\ell du^2$ と $ut$ から従う。
+以上は全式の局所イデアルの等式であり、有限jetの主張ではない。
+\end{lemma}
+
+\begin{proof}
+第二トーラスの重みは
+\[
+ \operatorname{wt}_{\mu}(a,c,d,w,u,v,t)=(-1,0,1,0,1,2,2)
+\]
+である。全Jacobiの各チャート係数行もこの重みに関して同次である。
+係数を整理するため $h=ad$ と記すと、第二重み $r$ の行の、
+重み $r_j$ の未知変数に掛かる項は
+\[
+       h^ic^jw^k\longleftrightarrow a^ic^jd^{\,i+r-r_j}w^k
+\]
+と一意に復元できる。検証器は復元後の $d$ の指数が常に非負であることを確認する。
+従ってこれは係数の圧縮であり、$d$ を逆にする操作ではない。
+
+全Jacobiの重み二の二百七十二係数行を保持し、像変数に関する消去を行う。
+pivotは行と列の第二重みが等しく、$h=c=w=0$ で非零となるものだけから選ぶ。
+共通因子を除く場合も原点で非零の因子だけを除く。
+これにより全二十八像変数が消え、八十四残余行を得る。
+その中には $dv$ と $(ad-c((c+1)w+2))v$ があり、従って $cv$ も得られる。
+別の行は、$dv=0$ の下で単元倍の $d^2u$ となる。
+続いて $cdu$、$c^2u$ を単元倍の残余から取り出すと、残る唯一の関係は
+\[
+              (w^2-4)cu+(2-w)adu-(w+2)av=0
+\]
+になる。逆にこの一関係と $cv,dv,d^2u$ から $cdu,c^2u$ が従う。
+従って式\eqref{eq:fivefold-ef-full-weight-two}を得る。
+各抽出行と非零単元値は証明書に記録され、全係数行への逆代入も確認される。
+
+この重み二加群は $\mathbb C[[a,w]]$ 上の基底 $u,du,v$ を持つ。
+$c,d$ の作用は
+\[
+ c\cdot u=\frac{a}{w+2}du+\frac{a}{w-2}v,\qquad
+ d\cdot u=du,
+\]
+であり、$c,d$ は $du,v$ を消す。
+従って像行列の逆代入で大きな四変数有理式を展開する必要はなく、
+任意の単元係数の作用とその逆作用がこの三つの基底で有限に計算できる。
+その結果、重み二テンソルを
+\[
+                         P_2=uU+vV+duW
+\]
+と取れる。$L=w-2$、$M=w+2$ と略記すると、$U,V,W$ の非零Euler係数は次の表である。
+\[
+\begin{array}{c|ccc}
+ i&U_i&V_i&W_i\\\hline
+97&1&0&0\\
+34&-1/2&a/2&0\\
+29&1&-a(3w^2-13w+20)/(8L)&aL/(2M)\\
+54&(w-3)/2&aw/(2L)&0\\
+65&0&1&0\\
+20&0&-1/2&0\\
+25&0&(3w^2-13w+12)/(4L)&-(w-1)/(2M)\\
+17&0&(3w^2-9w+4)/(4L)&-(w^2-7w+11)/(2M)\\
+61,28&0&-(3w^2-13w+16)/(4L)&(2w-3)/(2M)\\
+26&0&7-3w&4(w-1)/M\\
+63&0&-1/(2L)&-1/M\\
+30&0&(w^2-3w+4)/(2L)&(w-1)/M\\
+64&0&-a/(2L)&a(w-6)/(8M)\\
+106&a/8&0&0
+\end{array}
+\]
+この表示は $I_2$ を法としたものであり、その範囲で全二十八像方程式と
+全二百七十二係数行を満たす。
+
+重み四では
+$[\Psi,P_4]+\frac12[P_2,P_2]$ の全百四十二係数行を用いる。
+同じ単元消去で九像変数を取り除くと六十四残余行を得る。
+$v^2,d^2t,cdt,c^2t$ をこの順に抽出した後、
+第二重み三の二行から $dt=\ell du^2$、$uv=kdu^2$ を、
+第二重み二の一行から $ct=ma du^2$ を得る。
+全残余への逆代入で逆包含を確認するので、式\eqref{eq:fivefold-ef-full-weight-four}は
+部分的な必要条件ではなく、この段階の全イデアルである。
+重み四テンソルは
+\begin{align*}
+ P_4={}&tN_6-wtE_{32}-\frac{w-5}{8}u^2E_{32}\\
+ &+du^2\left(\lambda_5E_5+\lambda_{31}E_{31}
+                    +a\lambda_{32}E_{32}+a\lambda_{35}E_{35}\right),
+\end{align*}
+ただし
+\begin{align*}
+ \lambda_5&=\frac{(w-2)^2(5w-7)}{24(w-3)(w-1)(w+2)},&
+ \lambda_{31}&=\frac{(w-2)(3w-4)}{12(w-1)(w+2)},\\
+ \lambda_{32}&=\frac{w^2-4w+17}{48(w-3)(w+2)},&
+ \lambda_{35}&=\frac{2-w}{24(w-3)(w+2)}
+\end{align*}
+と取れる。
+
+残る重み六 $[P_2,P_4]$ の全十七係数行は、既得関係を使うと
+$ut,vt,du^3$ の線形結合になる。
+この三項への係数行列は原点で非零小行列式 $9/4$ を持つので、
+三項が全て全残余イデアルに入り、逆包含も成立する。
+重み八 $[P_4,P_4]$ は全係数が恒等的に零である。
+第一重みは最大四でSchouten条件は二次だから、これより高い重みの式はない。
+最後に
+\[
+ \ell du^3=d(ut)-u(dt-\ell du^2),\qquad \ell(0)=-1/6\ne0
+\]
+より、$du^3$ は十生成式に追加する必要がない。
+これで全七法イデアルが決まる。
+\end{proof}
+
+\subsection{定数係数への正規化と埋込成分}
+
+\begin{proof}[定理\ref{thm:fivefold-ef-entire-completion}の証明]
+補題の座標を一時的に旧座標と呼び、
+\[
+ A=\frac1{w+2},\quad B=\frac1{w-2},\quad
+ \gamma=\frac m\ell=-\frac1{(w-3)(w+2)},\quad
+ \delta=\frac{A-\gamma}{B}=\frac{(w-2)^2}{(w-3)(w+2)},
+\]
+\[
+ K=k+\delta=\frac{(w-2)(3w-8)}{3(w-3)(w+2)}
+\]
+と置く。$K(0)=-8/9$ である。
+\begin{equation}\label{eq:fivefold-ef-full-coordinate-change}
+ a_{\mathrm{new}}=BKa,\quad
+ c_{\mathrm{new}}=c-\gamma ad,\quad
+ v_{\mathrm{new}}=\frac{v+\delta du}{K},\quad
+ t_{\mathrm{new}}=\frac t\ell
+\end{equation}
+とし、$d,u,w$ を保つ。この変換の原点Jacobian行列式は三で、形式座標変換である。
+式\eqref{eq:fivefold-ef-full-weight-two}--\eqref{eq:fivefold-ef-full-weight-four}と
+$ut=vt=0$ を代入すると、新座標では正確に
+式\eqref{eq:fivefold-ef-full-ten-generators}を得る。
+例えば $c_{\mathrm{new}}u=a_{\mathrm{new}}v_{\mathrm{new}}$、
+$uv_{\mathrm{new}}=du^2$、$dt_{\mathrm{new}}=du^2$、
+$c_{\mathrm{new}}t_{\mathrm{new}}=0$ となる。
+逆変換の分母も全て原点で単元である。
+計算上は変換後の十生成式の $J$ への包含と $w=0$ での生成性を照合できる。
+$J$ は $w$ を含まず $J\cap(w)=wJ$ だから、これもNakayamaにより全局所イデアルの一致を与える。
+以下では新座標の添字を省略し、十二軌道因子を除いた法環で計算する。
+
+辞書式順序 $c>t>v>d>u>a$ について、$J$ のGr\"obner基底は
+\[
+ ct,\ cv,\ cu-av,\ tv,\ dt-du^2,\ tu,\ v^2,\ dv,\ uv-du^2,\ d^2u,\ du^3
+\]
+である。根基は
+\[
+ \sqrt J=(v,cu,du,ct,dt,ut)=P_Z\cap P_E\cap P_F.
+\]
+この基底から $\sqrt J/J$ は $B=\mathbb C[[a,w]]$ 上
+$v,du,du^2$ を自由基底に持ち、その二乗は零と分かる。
+より詳しく、$c,d,t,v$ はこの加群を消し、
+\[
+ u\cdot v=du^2=u\cdot du,\qquad u\cdot du^2=0
+\]
+なので
+\begin{equation}\label{eq:fivefold-ef-full-nil-module}
+ \sqrt J/J\simeq
+ B[u]/(u^2)\cdot(du)\ \oplus\ B\cdot(v-du).
+\end{equation}
+特に
+\[
+ \operatorname{Ann}(v)=\operatorname{Ann}(du)=(c,d,t,v,u^2),\qquad
+ \operatorname{Ann}(du^2)=(c,d,t,v,u).
+\]
+従ってnilの支持は正確に $P=(c,d,u,v,t)$ である。
+
+$Q=J+(c^2,cd,d^2,u^3,t^2)$ の商は $B$ 上
+\[
+                    1,c,d,u,u^2,t,v,du,du^2
+\]
+を自由基底に持つ。従って $Q$ の根基は $P$ であり、$Q$ は $P$ 準素である。
+実際、$f\notin P$ の乗法はこの有限自由加群上で
+非零の基底係数 $f_0\in B$ と冪零行列の和になり、行列式は $f_0^9\ne0$ となるため単射である。
+また $\sqrt J/J$ の上記三基底は商 $\mathbb C[[a,w,c,d,u,v,t]]/Q$ でも独立である。
+従って $\sqrt J\cap Q=J$ となり、式\eqref{eq:fivefold-ef-full-primary}を得る。
+三つの最小素とこの埋込素以外に随伴素イデアルはない。
+
+三被約枝の任意の二つの素イデアルの和は $P$ である。
+したがって二枝交叉と三枝交叉は同じ正則十四次元部分である。
+唯一の最高次元枝は正則十六次元の $P_Z$ で、一般重複度一だから、
+重複度の結合公式\cite{Stacks0AZX}により全HS重複度は一である。
+一方、全法環には $a,w$ を係数とする一意な標準単項式展開がある。
+これは無限個の単項式を許す位相的な自由性であり、特に $a,w$ は正則列をなす。
+埋込随伴素 $P$ の法環における次元は二なので深さは二以下である
+\cite[Lemma~10.72.9]{Stacks00LE}。
+従って法環の深さは正確に二、十二平滑因子を戻した深さは十四となる。
+線形方程式はなく、全接次元は $12+7=19$ である。
+
+最後に大域成分への帰属を確認する。
+座標変換\eqref{eq:fivefold-ef-full-coordinate-change}は
+三つの既知形式枝の素イデアル $P_Z,P_E,P_F$ をそれぞれ保つ。
+既存の全Euler共役と正則標本により、これらは $Z_1,E,F$ に属している。
+今や全完成環の最小素がこの三つで尽くされたため、忠実平坦性から全通過大域成分も尽くされる。
+実際、完備化の各最小素の収縮は元局所環の最小素である。
+既知三族の $H$ 飽和閉包は順に $Z_1,E,F$ なので、
+$P_Z,P_E,P_F$ の収縮はこれら相異なる大域成分の局所素である。
+従って $E$ の完備化に $P_F$ が残ることはなく、$F$ についても同様である。
+ここで $E,F$ は被約大域成分として取る。
+有限型複素数体上の被約局所環はexcellentで、完備化も被約かつ各成分の次元に純である。
+従って $E$ の完備化に残り得る十五次元最小素は $P_E$ のみであり、
+その完備化は正確に上記の正則十五次元枝となる。$F$ についても同様である。
+これは以前に特定の形式枝を同定した段階を越えて、両成分の被約完成全体の単枝性・正則性を証明する。
+\end{proof}
+
+\begin{remark}
+$d^2u=0$ と $du\ne0$ は、枝尽性を用いずに全環の非被約性を示す。
+後者は $du$ が全二次障害空間に含まれないことからも確認できる。
+一方、既知の二・三次初期生成式だけを全イデアルとすると
+$E$ の一般点に二重構造が残る誤った模型になる。
+ここで得た $dt-du^2$ と $ut$ は $du^3$ を生み、$u$ 可逆では $d=0$ を強制する。
+従って一般 $E$ は被約・正則であり、nilは共通交叉だけに支持される。
+この相乗的な消去が、初期形式の線形包や有限jetの安定化では代用できなかった部分である。
+\end{remark}
+
+\paragraph{再現資産}
+\texttt{scripts/verify\_fivefold\_ef\_full\_local.py} は全Eulerチャートから
+零重み族、二百七十二／百四十二係数行、全単元消去、重み六／八、正規化とprimary交叉を再計算する。
+証明書は \texttt{certificates/fivefold\_ef\_full\_local.json} である。
+探索pickleや外部CAS出力を入力にせず、全演算は有理数係数で行う。
+形式的な一意消去、Nakayama、primary性と大域帰属は上記の数学的証明による。

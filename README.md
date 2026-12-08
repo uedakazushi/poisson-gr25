@@ -12,7 +12,7 @@
 | 対象 | 確定している範囲 | 残る核心・課題別の入口 |
 | --- | --- | --- |
 | 四様体 | 全Poisson空間の**被約成分は正確33個**。一般階数2が4個、階数4が29個 | 全スキームの厚み、交叉、特殊軌道。[四様体](notes/topics/fourfold.md) |
-| 五様体 | 相異なる全成分を**少なくとも33個**認証。F零定数負共鳴の全被約三枝環、T*型八表示族の全同型・全群・一般幾何、三重交点と残る四二枝交点の全環・埋込構造、F正共鳴u≠0の全三枝環、F+の共通アフィン幾何、E/F交点の三既知形式枝Z1/E/Fと共通14次元交叉を決定。一般rank4の32成分がQ000を通り、26成分が全定数A10を含む | **E/F交点の全枝尽性と厚み、残る接跳躍層、全正fiber分解を優先**。全尽性は未決。[五様体](notes/topics/fivefold.md)・[新8成分](notes/fivefold_skew_torus.md)・[正共鳴](notes/fivefold_f_positive_resonance.md) |
+| 五様体 | 相異なる全成分を**少なくとも33個**認証。元E/F交点の全三枝と埋込構造、F零定数正共鳴の全五枝Gorenstein環、T*型三重・四二枝交叉の全環を決定。既存の全同型・群・中心・葉を保持。rank4の32成分がQ000を通り、26成分が全定数A10を含む | **E例外層と全正fiberの未分解部分、境界・定数交叉を優先**。全尽性は未決。[五様体](notes/topics/fivefold.md)・[E/F全環](notes/fivefold_ef_full_local.md)・[F正零点](notes/fivefold_f_positive_zero.md) |
 | 六様体 Gr(2,5) | 相異なる全成分を**少なくとも33個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
 | 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長など | 四・五様体の全Poisson延長可能性等。[制限・延長](notes/topics/extensions.md) |
 
@@ -48,6 +48,6 @@ latexmk
 必要な環境と並行実行時のキャッシュ分離は [再現手順](REPRODUCIBILITY.md) を参照する。
 `.latexmkrc` と `.vscode/` はLaTeX Workshopにも対応する。
 
-主要な新結果は [F零定数負共鳴の全三枝環](notes/fivefold_f_zero_resonance.md)、[T*型の全同型・群・商](notes/fivefold_skew_moduli.md)、[八成分の中心と葉](notes/fivefold_skew_geometry.md)、[第1/6/7三重交点](notes/fivefold_skew_triple_local.md)、[四二枝交点の全環と埋込成分](notes/fivefold_skew_pair_local.md)、[F正共鳴の全三枝環](notes/fivefold_f_positive_resonance.md)、[F+のアフィン幾何](notes/fivefold_f_plus_geometry.md)、[E/F交点の三既知枝と閉制限](notes/fivefold_ef_lower_branches.md) を参照する。既存の全局所環・成分・葉の適用範囲は各課題別ノートに保持する。
+主要な新結果は [元E/F交点の全環・三枝・埋込構造](notes/fivefold_ef_full_local.md)、[F正零点の全五枝Gorenstein環](notes/fivefold_f_positive_zero.md)、[T*四二枝交点の全環](notes/fivefold_skew_pair_local.md) を参照する。[F負零点](notes/fivefold_f_zero_resonance.md)、[T*の全同型・群・商](notes/fivefold_skew_moduli.md)・[中心と葉](notes/fivefold_skew_geometry.md)・[三重交点](notes/fivefold_skew_triple_local.md)、[F正共鳴u≠0](notes/fivefold_f_positive_resonance.md) と [F+幾何](notes/fivefold_f_plus_geometry.md) も保持する。詳細な範囲・証明・未解決点は各ノートを正本とする。
 
 実際の証明書生成・通常照合、独立点検、組版、保存の確認範囲は [REPRODUCIBILITY.md](REPRODUCIBILITY.md) に記す。全既存証明の一括再監査・形式証明器・包括的な新規性確認・外部査読は完了していない。
