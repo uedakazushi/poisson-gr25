@@ -63,7 +63,7 @@ D_L≅A4、D_V≅(A3/±1)×A1、その被約Gorenstein和集合・Vの二重切�
 
 ### 定数交叉と別点の局所上界
 
-[共通定数退化](../fivefold_constant_core.md) により、既存rank4十七成分・F+・T*型八成分の計二十六成分は全定数A10とその13次元G飽和閉包を含む。L/Vは定数直線Q(0,0,γ)とその11次元飽和閉包を含み、Gaussian21と新16二成分はQ000を含まない。新二成分の定数交叉はΞ6⊂Ω8で、ともにq*を含む。E/F/E′/L′四成分はQ000を含むが、全A10包含・正確な定数交叉は未決である。
+[共通定数退化](../fivefold_constant_core.md) により、既存rank4十七成分・F+・T*型八成分の計二十六成分は全定数A10とその13次元G飽和閉包を含む。L/Vは定数直線Q(0,0,γ)とその11次元飽和閉包を含み、Gaussian21と新16二成分はQ000を含まない。新二成分の定数交叉はΞ6⊂Ω8で、ともにq*を含む。E/F/E′/L′四成分はQ000を含む。L′の通常の定数交叉は正確Ξ8であり、E/F/E′三成分の全A10包含・正確な定数交叉が未決である。
 
 L/V の被約定数交叉は、二元二次式 U と三次式 T の可除性を閉包した同じ Ξ8 である（[定数交叉](../fivefold_constant_intersection.md)）。全定数 A10 は含まない。Ξ8 は既約8次元・次数6・Cohen–Macaulay・非正規で、被約特異集合は A7、全正規化は3×3階数一行列錐×A3、導手は U の三係数 ideal である（[行列式構造と全正規化](../fivefold_constant_determinantal.md)）。7変数の中核では正規化環を元の環で割った加群が、T の四係数環上の次数1・階数2の自由加群となる。Ξ8 全体ではさらに自由三変数を付加する。
 
@@ -79,7 +79,7 @@ U=0 で T が三単根を持つ点の完成環は、七つの平滑変数と三�
 | --- | --- | --- |
 | E型θ=0からの新16二成分 | 2×16 | [全成分認証と捕捉障害](../fivefold_e_zero_components.md)。一般G/H14/15と13/14、一般正則・rank4。第一はQ000と全A10を含まない |
 | Gaussian と基礎二成分 Z0/Z1 | 1×21、2×16 | [全126方向・基礎三成分](../intrinsic_fivefold.md) |
-| K 由来三成分 | 1×17、2×16 | [K 上の閉制限](../fivefold_radical_direction.md)、[q* の全完成環](../fivefold_kernel_boundary.md)、[17成分の全同型](../fivefold_kernel_moduli.md)、[全中心](../fivefold_kernel_casimirs.md) |
+| K 由来三成分 | 1×17、2×16 | [K 上の閉制限](../fivefold_radical_direction.md)、[K境界基点の全完成環](../fivefold_kernel_boundary.md)、[17成分の全同型](../fivefold_kernel_moduli.md)、[全中心](../fivefold_kernel_casimirs.md) |
 | Ga 固定成分 | 1×17 | [非可積分族](../fivefold_affine_nonintegrable.md)、[一般厚み15](../fivefold_affine_thickness.md)、[全同型・t=0 の葉](../fivefold_affine_moduli.md) |
 | rho と正負共鳴由来 | 5×15 | [三重構造](../fivefold_cubic_thickness.md)、[共鳴層](../fivefold_rho_strata.md)、[負の平方零成分](../fivefold_negative_point.md)、[全群](../fivefold_rho_stabilizers.md)、[中心と葉](../fivefold_rho_leaves.md) |
 | 零共鳴の T 型 | 3×15 | [成分認証](../fivefold_rho_zero_torus.md)、[全同型と群](../fivefold_torus_moduli.md)、[中心・葉](../fivefold_torus_geometry.md) |
@@ -95,7 +95,7 @@ U=0 で T が三単根を持つ点の完成環は、七つの平滑変数と三�
 
 - **E/F：** 二平面Π_i(u,v)の対角表示でθ_E=√3(v+24)/12、θ_F=4v+7。θ∈Qでは有理中心C(h)、指定開の各fiberはA2×Gm2の葉。非有理値では中心C・葉稠密。Fのθ=0は非自明Jordan型で中心C・葉稠密となり、対角公式へ代入しない。両成分は有理Darboux対を持つ。全二平面のH同型はuの零・非零と、Eで(v+24)²、Fでvにより分類できる。全群も決定済みだが、表示族外の特殊軌道と全境界の葉は未決。FのJordan値の全完成環はC[[14,x,y]]/(xy,y²)である。
 
-- **K 由来：** q* の全完成環は `C[[u1,…,u15,X,Y,Z,T]]/(XY,XZ,XT,YZ,ZT)`。三通過成分と各15次元二成分交叉は滑らか。17成分の `crs≠0` では H 同型は J 一致、G 同型は (J,c⁴) 一致、全群は μ3/S3。三成分の中心は C(G/F³)、表示チャート F≠0 の一般 fiber は一枚の滑らかな葉。`crs=0`、二16成分の全有限群、特殊 fiber・極上の葉とその有理性は残る（[安定化計算](../fivefold_kernel_stabilizers.md) も参照）。
+- **K 由来：** 当該節の境界基点（定数q*とは別点）の全完成環は `C[[u1,…,u15,X,Y,Z,T]]/(XY,XZ,XT,YZ,ZT)`。三通過成分と各15次元二成分交叉は滑らか。17成分の `crs≠0` では H 同型は J 一致、G 同型は (J,c⁴) 一致、全群は μ3/S3。三成分の中心は C(G/F³)、表示チャート F≠0 の一般 fiber は一枚の滑らかな葉。`crs=0`、二16成分の全有限群、特殊 fiber・極上の葉とその有理性は残る（[安定化計算](../fivefold_kernel_stabilizers.md) も参照）。
 - **Ga17：** 一般 Artin 横断環は Hilbert (1,4,7,3)、長さ15、基点の全完成環は `C[[17]]⊗A` で CM 型4。`p q t(q−p)≠0` で H 不変量は D=(q−p)/t、Z=(p+q)²/t²、G 不変量は D、A=t(p+q)、B=t⁴。全 G 群は Ga、全 H 群は p+q=0 のときだけ Ga⋊μ2。t≠0 で中心 C・一般葉稠密、t=0 では多項式座標 f0=e−d+(q−p)ac+s b²/2+γb の各 chart fiber が A4 葉。除外境界の局所層は残る。
 - **rho 五成分：** 一般重複度は3/2/1/1/3。全 λ≠0 の同型は λ′=λ または1/(4λ)、完全不変量 k=(2λ+1)²/(8λ)、接跳躍は正確八値である。λ≠±1/2 の全 G/H 群は Gm/Gm²、稠密四軌道の有限群も決定済み。全中心 C(h) と有理な一般葉閉包を持つが、この結論を新 T/Sp 型へ一様に拡張しない。
 - **T/Sp 型：** 表示族の非零パラメータでは log-canonical な Gm5 開を持つ。有理値は中心 C(h)・Gm4 葉・一般葉閉包有理、非有理値は中心 C・葉稠密となる。非可積分性を一様な非空 Zariski 開の性質とはしない。T 型には有理 Darboux 対がなく rho 積型と双有理 Poisson 非同型。Sp 共通零点は中心 C(ac/b²)、指定開の fiber は Gm2×A2 葉。表示族外と射影境界は残る。

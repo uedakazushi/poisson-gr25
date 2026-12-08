@@ -1,6 +1,6 @@
 # 五様体の E/F 族と共鳴境界：大域成分・局所環・幾何
 
-2026-12-08 / v0.45。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$、対応する二平面族、およびFの負共鳴値から現れる別成分 $C^{E'}_{15}$ の現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[元の二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[E/F二平面の中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordan・負共鳴の全局所環](../papers/sections/fivefold-f-jordan-local.tex)、[新成分と定数退化](../papers/sections/fivefold-f-minus-component.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
+2026-12-09 / v0.47。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$、対応する二平面族、およびFの負共鳴値から現れる別成分 $C^{E'}_{15}$ の現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[元の二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[E/F二平面の中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordan・負共鳴の全局所環](../papers/sections/fivefold-f-jordan-local.tex)、[新成分と定数退化](../papers/sections/fivefold-f-minus-component.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
 
 ## 1. 現在の結論と根拠
 
@@ -243,7 +243,7 @@ python3 scripts/verify_fivefold_f_minus_component.py
 次の課題は、確定した全局所環と有限模型を区別して進める。
 
 - **解決済みの局所環を入力にする**：元E/F交点は全三枝・全primary構造・nil・depthまで、F正零点は全五枝Gorenstein環まで決定済みである。他の境界点と全正fiberの未分解部分を調べる際には、これらの全環と実族を用いる。
-- **未決の共鳴値**：Eの$\theta=0,\pm1$で$u=0/1$の全局所環を求める。既知の反射で$\theta=1,-1$を同一視でき、非零$u$は一に正規化できる。まず$\theta=0$、すなわち$v=-24$から全Jacobi核・H作用・実族を調べる。FのJordan全$u$、正負共鳴全$u$は解決済みであり、零・非零定数点では異なる局所型を用いる。
+- **全例外層の結果を使う**：Eのθ=0,±1は全uで全局所環と通過成分を決定済みである。[E零固有値](fivefold_e_zero_local.md)・[E非零共鳴](fivefold_e_resonance.md) を入力とし、q*の全相対模型と成分境界の未分解部分へ進む。FのJordan・正負共鳴も全uで解決済みとして用いる。
 - **新成分E′とF+**：公開曲線と全Euler群作用を入力に、全有限安定化群、完全G/H同型条件、境界軌道を求める。E′の有理中心・葉・定数交叉は未決。F+の全t≠0,1の共通アフィン模型・全有理中心・全アフィン葉・退化スキームと全A10包含は解決済みで、射影境界の葉が残る。元E/F二平面の全群・葉の結果をそのまま移さない。
 - **表示族外と全尽性**：元の一次化の除外因子上の構造、射影境界の葉、表示族外の特殊軌道、他成分との交叉、全大域成分の尽性を調べる。包括的な先行性確認も未了である。
 
