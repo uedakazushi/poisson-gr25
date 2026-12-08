@@ -85,7 +85,7 @@ $12,73,134,105,39,3$ 本、合計三百六十六本の係数で表示できる�
  \widehat{\OO}_{\Pois(Y_5),q_*}\simeq
  \C[[t_1,\ldots,t_9,\boldsymbol z,u_0,\ldots,u_{21},v_0,\ldots,v_6]]/(I)
 \end{equation}
-が成り立つ。さらに $I$ は、重み $2,3,4,5$ の順に
+が成り立つ。さらに完成環内では $I$ は、重み $2,3,4,5$ の順に
 $7,49,66,15$ 本、合計百三十七本の指定した係数で生成される。
 これは全相対完成環の表示であり、有限jetの表示ではない。
 百三十七が最小生成本数であるとは主張しない。
@@ -145,14 +145,41 @@ Bianchi恒等式は全係数環で
 保持した式は全Jacobi係数の線形結合だから逆包含も明らかであり、全イデアルが一致する。
 \end{proof}
 
+\begin{corollary}\label{cor:fivefold-qstar-nonreduced-noncm}
+$A=\OO_{\Pois(Y_5),q_*}$ とその完成環 $\widehat A$ は、
+ともに非被約かつ非Cohen--Macaulayである。
+従ってGorenstein環でも完全交叉環でもない。
+\end{corollary}
+
+\begin{proof}
+全Poissonスキームのnilradical $\mathcal N$ はcoherentである。
+定理\ref{thm:fivefold-F-plus-generic-entire-local}の全二重環と、
+有限型複素局所環のexcellence・被約性の完備化不変性により、
+$\mathcal N$ は $C^{F,+}_{15}$ の稠密部分で非零である
+\cite{Stacks07QS,Stacks07NU}。ここでは表示族の非空開の $H$ 飽和を使う。
+$\operatorname{Supp}\mathcal N$ は閉なので $C^{F,+}_{15}$ 全体を含む。
+定理\ref{thm:fivefold-F-plus-new-component}の
+$q_*\in W_0\subset C^{F,+}_{15}$ より $A$ は非被約であり、
+完成の忠実平坦性から $\widehat A$ も非被約である。
+
+定理\ref{thm:fivefold-qstar-known-components}の真正の十七・十六・十五次元成分は、
+$A$ の最小素 $\mathfrak p_d$ で $\dim A/\mathfrak p_d=d$ を満たすものを与える。
+$q_*$ は有限型複素スキームの閉点なので、ここで商の局所次元は各成分の次元に等しい。
+CM局所環なら最小素について $\dim A=\dim A/\mathfrak p_d$ となるので矛盾する
+\cite[Lemma~10.104.4]{Stacks00N7}。
+従って $A$ は非CMであり、完備化に関するCM性の同値により $\widehat A$ も非CMである
+\cite[Lemma~15.44.3]{Stacks07NU}。
+Gorenstein局所環と完全交叉局所環はCMなので、残る結論も従う。
+\end{proof}
+
 \begin{remark}
 この表示の $\boldsymbol z=0$ への閉制限が
 第\ref{sec:fivefold-qstar-positive}節の全二十九正法方向の模型である。
 基底の選び方によって百三十七個の生成元は変わり得るが、
 全Jacobiイデアルと正重みごとの本数は上の構成で定まる。
-式\eqref{eq:fivefold-qstar-full-completion}だけから
-局所次元、枝数、被約性、Cohen--Macaulay性を推定してはならない。
-全相対イデアルの準素分解は未解決である。
+上の非被約性・非CM性は既知の成分幾何を併用した結論であり、
+閉制限のnilや式の本数から推定したものではない。
+全相対イデアルの準素分解、nilradicalの具体形、正確な局所次元と深さは未解決である。
 \end{remark}
 
 検証器 \path{scripts/verify_fivefold_qstar_full.py} は全百二十六方向の直和、

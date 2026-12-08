@@ -6,7 +6,7 @@
 
 E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成分・下界35は `sec:fivefold-e-zero-components`、両被約成分の正確な定数交叉Ξ6⊂Ω8・定数軌道・q*の全接と全群は `sec:fivefold-e-zero-constants`、θ_E=±1の全uの完成環とE/E′/V帰属は `sec:fivefold-e-resonance` にある。全実族・初期idealの両包含・同時平坦化・全Euler共役・全群不変閉条件を併用する。
 
-`sec:fivefold-qstar-geometry` では既知34rank4成分のq*通過、L/V/L′の通常の定数交叉Ξ8、全定数接層を証明する。`sec:fivefold-qstar-full-local` は零重み4方向を保つ全33法137式の完成環表示、`sec:fivefold-qstar-positive` は全29正模型・7二次CI・三次延長障害・純重み2閉cutの全準素分解を与える。全相対準素分解と未知成分捕捉は未決である。
+`sec:fivefold-qstar-geometry` では既知34rank4成分のq*通過、L/V/L′の通常の定数交叉Ξ8、全定数接層を証明する。`sec:fivefold-qstar-full-local` は零重み4方向を保つ全33法137式の完成環表示と非被約・非CM性、`sec:fivefold-qstar-positive` は全29正模型・7二次CI・三次延長障害・純重み2閉cutの全準素分解を与える。全相対準素分解と未知成分捕捉は未決である。
 
 ## 五部の役割
 
