@@ -213,9 +213,66 @@ Eの $(t,z,s)=(4,3,1)$、Fの $(w,\gamma,\delta)=(1,-1,1)$ では、
 特にE側の零条件は七座標では $n=2\ell$ であり、$D_E\cap D_F$ の平面に一致する。
 この式と全群作用の検証を保持するが、Lie代数の重みだけから大域成分の帰属を決めない。
 
+\subsection{アフィンLie同型が大域同型を与えない具体例}
+
+\begin{proposition}\label{prop:fivefold-ef-affine-not-global}
+七座標の点 $p=(2,1,-1,2,1,2,4)\in D_E\cap D_F$ に対し、
+$\pi=\Phi(p)$ と置く。また、式\eqref{eq:fivefold-EF-affine-planes}の二平面から
+$\widehat\pi=\Pi_F(0,-5/4)$ を取る。
+これらは適切なアフィン開上で、同じ線形Lie--Poisson構造に同型となる。
+しかし、全Poissonスキームの接と軌道の次元は
+\[
+\begin{array}{c|ccc}
+ &\dim T\mathcal P_5&\dim G\pi&\dim H\pi\\\hline
+ \pi&19&12&12\\
+ \widehat\pi&15&13&13
+\end{array}
+\]
+となり、両者は大域的に $G$ 共役でも $H$ 共役でもない。
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:fivefold-ef-E-parameters}と\eqref{eq:fivefold-ef-F-parameters}への代入により、
+$p$ は両成分に属し、F側のパラメータは $(w,\gamma,\delta)=(2,0,4)$ となる。
+$Q(2,2,0)$ による大域共役で $\pi$ を一次化する。
+一次化した後の標準アフィンチャートで $L=a+c$、$A=a$、$D=d-2b$ とし、
+\[
+ (X_1,X_2,Y_1,Y_2,Y_3)
+ =\left(\frac A2,\frac{D-A}{8},L+2b,d-e,L-2b\right)
+\]
+を取る。この線形変換の行列式は $1/4$ であり、十括弧への代入から
+\[
+ \{X_1,X_2\}=0,\qquad \{Y_j,Y_k\}=0,\qquad
+ \{X_i,Y_j\}=W_{ij}Y_j,\qquad
+ W=\begin{pmatrix}2&0&2\\-3/2&1&1/2\end{pmatrix}
+\]
+を得る。
+
+一方、$\widehat\pi$ のチャートで
+\[
+ (\widehat X_1,\widehat X_2,\widehat Y_1,\widehat Y_2,\widehat Y_3)
+ =\left(\frac{a-2c}{3},d-\frac{5b}{12},a+2b+c,b-d+e,
+              \frac34(a+c)-\frac b2\right)
+\]
+を取る。行列式は $-2$ であり、その全十括弧は同じ行列 $W$ の表示に一致する。
+従って、これら二組の線形座標を対応させる写像がPoisson同型を与える。
+両方の定数二cocycleは零である。
+
+最後に、$p$ の全二十五正法座標から全Euler係数を復元し、
+全百二十六方向のJacobi微分を有理数上で計算すると階数107となる。
+$\widehat\pi$ では同じ全微分の階数が111である。
+全十五Lie列の階数と、スカラー列を加えた階数は、それぞれ十二／十二、十三／十三となる。
+選択した非零小行列式と全列の依存関係を
+\texttt{fivefold\_ef\_linear\_family.json}に記録し、通常再計算で照合する。
+これが表の各次元を与える。
+$H$ の作用は全Poissonスキームの自己同型なので、全接次元を保つ。
+従って二点は $H$ 共役でなく、特に $G$ 共役でもない。
+\end{proof}
+
 \paragraph{検証と適用範囲}
 \texttt{scripts/verify\_fivefold\_ef\_linear\_family.py}は、
 全パラメータのEuler復元、全Jacobi、群元と逆元の全作用、十括弧、
 半直積座標、二つの重み表示、Jordan層、二次元加法群の全作用を厳密計算する。
+命題\ref{prop:fivefold-ef-affine-not-global}の同型、全接・軌道の比較も同じ検証器に含める。
 証明書は\texttt{certificates/fivefold\_ef\_linear\_family.json}である。
 Eの $t=0$、Fの $z(7s-\ell+z)=0$ の全局所構造や全軌道は、この表示の結論に含めない。

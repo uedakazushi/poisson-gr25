@@ -20,7 +20,7 @@ python3 scripts/verify_fivefold_lv_strata.py --singular /path/to/Singular
 
 | 検証器 | 厳密計算 | 本文で併用する論証と限界 |
 | --- | --- | --- |
-| `ef_linear_family` | Eのt≠0、Fのz(7s−ℓ+z)≠0で全Euler往復・Jacobi・分裂Lie作用・同時重み・F Jordan層・全Ga²作用 | 稠密開の一次化。Lie中心と有理Poisson中心を区別し、除外境界や全同型を扱わない |
+| `ef_linear_family` | Eのt≠0、Fのz(7s−ℓ+z)≠0で全Euler往復・Jacobi・分裂Lie作用・同時重み・F Jordan層・全Ga²作用、同じアフィンLie型を持つ二点の全接19/15・軌道比較 | 稠密開の一次化。Lie中心と有理Poisson中心を区別し、除外境界や全同型を扱わない |
 | `ef_global` | 全二平面の偏極Jacobi、全126接とG/H・族rank、実Ga²、等方不変量、正fiber出発点 | 全正則点と優越性から二大域成分、一般安定化型で既存20成分および互いを分離。D_E/D_Fの既約性から全体包含、22下界と21 rank4成分のQ000所属 |
 | `ef_leaves` | 全(u,v)の十括弧・逆座標・重み核・Pfaffian・Darboux・F Jordan・dilation | Hamilton分布と整数核による全中心・葉、指数多項式独立性、RosenlichtとLürothによるH有理商曲線。全G/H同型条件は未決 |
 | `ef_strata` | u=0/1の全Jacobi・G/H・族のSmith形、QとQ(√3)の直接特殊化 | dilationにより全u、Smith因子により全複素vを尽くす。接跳躍だけから枝数・全primaryを推定しない |

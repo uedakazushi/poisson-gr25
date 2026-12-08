@@ -16,6 +16,7 @@ import flint
 import sympy as S
 import verify_fivefold_lv_orbit_boundary as O
 import verify_fivefold_rho_leaves as R
+import verify_fivefold_ef_global as G
 
 ROOT = Path(__file__).resolve().parents[1]
 CERTIFICATE = ROOT/'certificates/fivefold_ef_linear_family.json'
@@ -179,6 +180,73 @@ def lie_normal_form(family, pars, variables, matrix):
     return report
 
 
+def affine_isomorphism_counterexample(E,weights,bases,D0,N1,N2,lie,variables,coordinates):
+    """Same linear Lie--Poisson chart, distinct global Poisson tangent spaces."""
+    seven = list(map(F,[2,1,-1,2,1,2,4]))
+    point = G.positive_values(seven)
+    tensor,_ = O.reconstruct_with_derivative(
+        point,[F(0)]*25,E,weights,bases[0],D0,N1,N2)
+    assert not any(P.linearized(tensor,tensor))
+    remainder,source = coordinates.solve(P.sparse_column(tensor))
+    assert not remainder
+    t,s,j,z,ell,n,k = seven
+    assert seven == [t,s,s-t,z,z-s,t+z-2*s,4*s]
+    w,gamma,delta = S.Integer(2),S.Integer(0),S.Integer(4)
+    alpha,beta = (gamma+delta)/8,1+(7*gamma-delta)/8
+    nu = 3-2*beta+beta*beta-2*alpha*beta-3*alpha*alpha
+    assert seven == [F(str(value)) for value in
+                     [w,w*alpha,-w*beta,w,w*beta,w*nu,4*w*alpha]]
+    change = S.Matrix([[1,0,0,0,0],[0,1,0,0,-S.Rational(1,4)],
+                       [0,0,1,0,0],[2,0,0,1,0],[0,2,0,0,S.Rational(1,2)]])
+    canonical = A.pullback(change,{i:S.Rational(str(value)) for i,value in source.items()},S.Integer(1))
+    matrix = R.chart_matrix(canonical,E,variables)
+    equal_matrix(matrix,linear_matrix('F',(w,gamma,delta),variables))
+    a,b,c,d,e = variables
+    LL,AA,DD = a+c,a,d-2*b
+    source_coordinates = S.Matrix([AA/2,(DD-AA)/8,LL+2*b,d-e,LL-2*b])
+    weights_matrix = S.Matrix([[2,0,2],[-S.Rational(3,2),1,S.Rational(1,2)]])
+    jj = source_coordinates.jacobian(variables)
+    assert jj.det() == S.Rational(1,4)
+    equal_matrix(jj*matrix*jj.T,diagonal_matrix(source_coordinates,weights_matrix))
+    plane_row = G.family('F',0,-S.Rational(5,4))
+    plane = V.combine({i:F(str(value)) for i,value in plane_row.items()},E)
+    plane_matrix = R.chart_matrix(plane_row,E,variables)
+    plane_coordinates = S.Matrix([(a-2*c)/3,d-S.Rational(5,12)*b,
+                                 a+2*b+c,b-d+e,S.Rational(3,4)*(a+c)-b/2])
+    kk = plane_coordinates.jacobian(variables)
+    assert kk.det() == -2
+    equal_matrix(kk*plane_matrix*kk.T,diagonal_matrix(plane_coordinates,weights_matrix))
+    witnesses = {}
+    for name,q,expected in [('intersection_point',tensor,(19,12,12)),
+                            ('F_plane_u0_v_minus5over4',plane,(15,13,13))]:
+        assert not any(P.linearized(q,q))
+        jacobian = [P.sparse_column(P.linearized(q,e)) for e in E]
+        orbit = [P.sparse_column(P.lie_derivative(field,q)) for field in lie]
+        derivative,dc = G.rank_witness(jacobian)
+        gg,gc = G.rank_witness(orbit)
+        hh,hc = G.rank_witness(orbit+[P.sparse_column(q)])
+        observed = (126-len(derivative),len(gg),len(hh))
+        assert observed == expected
+        witnesses[name] = {'full_tangent_G_H_dimensions':list(observed),
+                           'full_Jacobi_rank_certificate':dc,
+                           'G_orbit_rank_certificate':gc,'H_orbit_rank_certificate':hc}
+    return {'common_t_s_j_z_ell_n_k':list(map(str,seven)),
+            'point_lies_in_both_E_and_F':True,
+            'F_parameters_w_gamma_delta':['2','0','4'],
+            'source_full_Euler_coordinates':G.encode(source),
+            'source_symplectic_change':matrix_encode(change),
+            'source_linear_Euler_coordinates':A.encode(canonical),
+            'source_linear_chart_coordinates':list(map(str,source_coordinates)),
+            'comparison_plane_parameters_u_v':['0','-5/4'],
+            'comparison_plane_full_Euler_coordinates':A.encode(plane_row),
+            'comparison_plane_linear_chart_coordinates':list(map(str,plane_coordinates)),
+            'joint_weight_matrix':matrix_encode(weights_matrix),
+            'both_constant_cocycles_zero':True,
+            'both_invertible_linear_chart_bracket_identities_checked':True,
+            'exact_rank_witnesses':witnesses,
+            'global_G_and_H_nonconjugacy_from_full_tangent_dimension':True}
+
+
 def compute():
     E,weights,bases,D0,N1,N2 = C.local_basis()
     _,_,_,lie = C.C.chart_model()
@@ -284,8 +352,10 @@ def compute():
             'contraction_defined_on':'t*z != 0' if family == 'E' else 'w != 0',
             'full_finite_stabilizer_not_computed':True,
         }
+    counterexample = affine_isomorphism_counterexample(
+        E,weights,bases,D0,N1,N2,lie,variables,rational_coordinates)
     dependencies = [Path(__file__),Path(O.__file__),Path(C.__file__),
-                    Path(A.__file__),Path(R.__file__)]
+                    Path(A.__file__),Path(R.__file__),Path(G.__file__)]
     return {
         'date':'2026-12-08','version':'v0.39',
         'field':'Q; the E diagonalization adjoins q with q^2=t*z',
@@ -295,6 +365,7 @@ def compute():
             str(path.relative_to(ROOT)):sha256(path.read_bytes()).hexdigest()
             for path in dependencies},
         'families':reports,
+        'affine_Lie_isomorphism_not_global_isomorphism':counterexample,
         'global_component_assignment_not_claimed_by_this_verifier':True,
         'excluded_boundary_strata_not_classified':True,
         'formal_proof_assistant_not_used':True,
@@ -310,4 +381,4 @@ if __name__ == '__main__':
         CERTIFICATE.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     else:
         assert result == json.loads(CERTIFICATE.read_text())
-    print('PASS: full E/F rational linearization, split Lie forms, Jordan divisor, and generic Ga2 generators.')
+    print('PASS: full E/F linearization, Lie forms, Jordan divisor, Ga2, and affine/global isomorphism counterexample.')

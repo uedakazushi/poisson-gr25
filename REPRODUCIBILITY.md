@@ -68,11 +68,11 @@ v0.39では次の五検証器と対応する本文を対象とする。証明書
 
 | 検証器 | 生成・照合と確認内容 |
 | --- | --- |
-| [E/F全族一次化](scripts/verify_fivefold_ef_linear_family.py) | `--write` と通常照合PASS。全Euler復元・全Jacobi、有理な群元と逆元の全作用、分裂Lie表示・重み・F Jordan層・全Ga²作用。別担当も通常照合PASS |
+| [E/F全族一次化](scripts/verify_fivefold_ef_linear_family.py) | `--write` と通常照合PASS。全Euler復元・全Jacobi、有理な群元と逆元の全作用、分裂Lie表示・重み・F Jordan層・全Ga²作用。同一Lie–Poisson開を持つが大域非同型となる二点の全接19/15・G/H軌道を比較。別担当も通常照合と反例の独立再計算PASS |
 | [E/F大域成分](scripts/verify_fivefold_ef_global.py) | `--write` と通常照合PASS。二平面の全偏極Jacobi、全126接・G/H軌道・族のrank、Ga²全作用、内在的等方不変量、全正fiberの出発点との対応。別担当も本文・コードを監査して通常照合PASS |
 | [E/F中心・葉](scripts/verify_fivefold_ef_leaves.py) | `--write` と通常照合PASS。全二平面の座標変換と逆写像、全十括弧、重み核、Pfaffian、Darboux対、Jordan層、dilation。別担当も本文を監査し通常照合PASS |
 | [L/V全接層別](scripts/verify_fivefold_lv_strata.py) | `--write` と通常照合PASS。全127式・全25方向、定数minorを持つ核、全行加群、余核のannihilatorと根基、全Smith、二チャートの混合Hessian。別担当も通常照合PASS |
-| [E/F全接層別](scripts/verify_fivefold_ef_strata.py) | 全二平面をu=0/1へ還元し、全Jacobi・G/H・族の一変数Smith形で全複素特殊化を扱う。`--write` PASS、通常照合の最終実行中 |
+| [E/F全接層別](scripts/verify_fivefold_ef_strata.py) | 全二平面をu=0/1へ還元し、全Jacobi・G/H・族の一変数Smith形で全複素特殊化を扱う。`--write` と通常照合PASS。別担当が次数ブロックの行支持・特殊化・軌道rankの論理を独立点検 |
 
 新二成分の全成分性と分離には、全正則点・実際の族・一般Ga²安定化の内在的等方性を併用する。閉正fiberの枝数を大域成分数へそのまま加えていない。L/Vの正確node開では、余核の支持と混合Hessianに加えて、既知の閉nodeと全ideal認証補題を用いる。
 
@@ -84,4 +84,8 @@ v0.39では次の五検証器と対応する本文を対象とする。証明書
 
 特殊層の全完成環、頂点の低次元枝・埋込素、E/F全有限群・全同型条件・定数交叉、全x19開・全正fiberの尽性、全零重み相対primary構造は未決である。全Poissonの一般nodeを、P+の正確node開全体へ延長したとは主張しない。包括的新規性確認・外部査読・VS Code UIでの操作も未実施である。
 
-v0.39のLuaLaTeX・latexmk組版と、PDF・参照・旧証明本文の保持の最終確認は進行中である。生成、数学的点検、計算、組版、GitHub保存、hub反映は別々に確認する。
+v0.39のLuaLaTeX・latexmk組版は成功し、PDFは500頁、SyncTeXも生成した。参照・引用の未解決、文字欠落、overfull/underfullはなく、既存のnameref警告一件が残る。概要・導入・第三部の入口、追加四節の本文・重み表・接層別表・Jordanと有理商を画像で点検した。追記した非同型例と次節への接続も最終PDFの通し320–322頁で確認し、数式や表の欠け・重なりは見つからなかった。
+
+TeXの1062ラベル・138入力、691相対リンクと全126ノートへの到達性を検査し、未定義・重複参照、欠落ファイルはない。作業開始時のmainにあった433個のproof本文が現行448個の中に保持されることを、空白と同値な字体指定の差を除いて機械照合した。これは全既存証明の数学的な再監査を意味しない。`git diff --check` も通過した。
+
+生成、数学的点検、計算、組版、GitHub保存、hub反映は別々に確認する。

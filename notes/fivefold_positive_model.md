@@ -69,7 +69,7 @@ python scripts/verify_fivefold_positive_model.py --export build/q000-positive.si
 
 同ノートには頂点の最高次元三枝・重複度6、七座標全閉制限の平方零nilradicalとprimary分解も整理する。
 全閉制限から得る三次元正fiber成分E/Fは、それぞれ相異なる新しい十五次元大域成分に含まれる。
-稠密開の全パラメータ一次Lie–Poisson表示、大域成分を与える実二平面の全接層別・中心・葉は
+稠密開の全パラメータ一次Lie–Poisson表示、大域成分を与えるアフィン二平面の全接層別・中心・葉は
 [E/Fの幾何](fivefold_ef_geometry.md) を参照する。
 L/Vの接跳躍層の全局所環、頂点の低次元枝・埋込素、グラフ外の成分を含む全P+の尽性は残る。
 
