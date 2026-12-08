@@ -1,0 +1,250 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.40
+\section{E/F共通点の全局所有限模型と三次障害}
+\label{sec:fivefold-ef-intersection-local}
+
+命題\ref{prop:fivefold-ef-affine-not-global}の点
+\[
+ p=(2,1,-1,2,1,2,4)\in D_E\cap D_F,\qquad \pi=\Phi(p)
+\]
+における全百二十六方向の局所構造を扱う。
+全接次元十九、$G/H$軌道次元十二／十二という値から、
+$H$軌道を除く最小形式模型の変数は七つとなる。
+以下ではこの全形式模型の有限表示を与え、
+二次障害に含まれない三次初期式と局所次元の上下界を証明する。
+全形式枝の分解と厚みの決定は残る。
+
+\subsection{二つのトーラスと七つの法方向}
+
+式\eqref{eq:fivefold-ef-Q}の $Q(2,2,0)$ と
+\[
+ g=
+ \begin{pmatrix}
+ 1&1&0&0&0\\
+ 1&-1&0&0&0\\
+ 0&0&1&0&0\\
+ 0&0&0&1/2&1/2\\
+ 0&0&0&1/2&-1/2
+ \end{pmatrix}
+\]
+はいずれも交代形式 $\Omega$ を保ち、行列式は一である。
+全Euler表示で $q=g^*Q(2,2,0)^*\pi$ と置くと、
+\begin{equation}\label{eq:fivefold-ef-intersection-base}
+ q=-2E_{51}-6E_{53}-4E_{83}+2E_{94}-E_{86}
+       +E_{88}-E_{99}+E_{119}+2E_{101}+E_{104}.
+\end{equation}
+$G$ 内のトーラス
+\[
+ \lambda(t)=\operatorname{diag}(t,t^{-1},t^{-1},t^{-1},t)
+\]
+と、$H$ 内のトーラス
+\[
+ \mu(t)=
+ \bigl(\operatorname{diag}(t,1,1,t^{-1},1),\,t\bigr)
+\]
+はいずれも $q$ を固定する。
+
+\begin{proposition}\label{prop:fivefold-ef-intersection-seven-normals}
+$T_q\mathcal P_5/T_q(Hq)$ の基底を、次のEuler係数で取れる：
+\begin{align*}
+ N_0={}&E_{105},&
+ N_1={}&E_{53},\\
+ N_2={}&E_{104}-E_{99}+E_{88}-\tfrac12E_{55},\\
+ N_3={}&E_{93}-E_{62}-2E_{77}+E_{19}-2E_{52}-E_{45},\\
+ N_4={}&E_{97}-\tfrac12E_{34}+E_{29}-\tfrac32E_{54},\\
+ N_5={}&E_{65}-\tfrac12E_{20}-\tfrac32E_{25}-\tfrac12E_{17}
+            +2E_{61}+2E_{28}+7E_{26}+\tfrac14E_{63}-E_{30},\\
+ N_6={}&E_{67}+\tfrac12E_{35}+4E_{32}.
+\end{align*}
+$(\lambda,\mu)$ に関する同時重みは
+\[
+\begin{array}{c|rrrrrrr}
+ j&0&1&2&3&4&5&6\\\hline
+ \lambda&0&0&0&0&2&2&4\\
+ \mu&-1&0&0&1&1&2&2
+\end{array}
+\]
+である。
+\end{proposition}
+
+\begin{proof}
+元の点を全二十五正法座標から復元して全Euler係数へ移し、
+上の二つの群元を作用させると式\eqref{eq:fivefold-ef-intersection-base}を得る。
+全微分
+\[
+ D:W_5\longrightarrow H^0(Y_5,\wedge^3T_{Y_5}),
+ \qquad b\longmapsto[q,b]
+\]
+の階数は107、全十五Lie方向とスカラー方向の像の階数は十二である。
+非零小行列式と全列の依存関係を有理数上で確認する。
+各 $N_j$ が $\ker D$ に入り、軌道接との和の階数が十九であることも確認できる。
+従って七本は法空間の基底である。
+
+第一トーラスではEuler作用の行列式指標による補正が二であり、
+第二トーラスでは $H$ のスカラー指標が一である。
+九つのPl\"ucker切断の重みから全126本のEuler重みを計算し、
+チャート上のLie微分とも全て照合すると表を得る。
+\end{proof}
+
+\subsection{全完成環の八十一変数による有限表示}
+
+$E_0,\ldots,E_{125}$ をこの順に調べ、
+$D(E_i)$ が先行する選択列の線形包に入らないときに $i$ を採用する。
+得られる107個の添字集合を $\mathcal B$ と書く。
+この選択は全Jacobi係数上の有理数消去で定まり、
+部分チャートの接条件で代用しない。
+$\mathcal B_{\ge0}$ を第一トーラス重みが非負の部分とし、
+\begin{equation}\label{eq:fivefold-ef-intersection-finite-tensor}
+ \mathcal Q(x,y)=q+\sum_{j=0}^6x_jN_j+
+                    \sum_{i\in\mathcal B_{\ge0}}y_iE_i
+\end{equation}
+と置く。
+$I_{\mathrm{fin}}$ は $\frac12[\mathcal Q,\mathcal Q]$ の
+標準チャートの全係数で生成するidealとする。
+
+\begin{theorem}\label{thm:fivefold-ef-intersection-finite-germ}
+$\#\mathcal B_{\ge0}=74$ であり、
+$I_{\mathrm{fin}}\subset\C[x_0,\ldots,x_6,y_i:i\in\mathcal B_{\ge0}]$
+は次数二以下の303本の式で生成される。
+全Poissonスキームの完成局所環には同型
+\[
+ \widehat{\mathcal O}_{\mathcal P_5,\pi}
+ \cong
+ \frac{\C[[s_1,\ldots,s_{12},x_0,\ldots,x_6,
+                 y_i\ (i\in\mathcal B_{\ge0})]]}
+      {I_{\mathrm{fin}}}
+\]
+がある。$I_{\mathrm{fin}}$ の一次部分の階数は74であるから、
+$y$ を形式的に一意に消去すると七変数の最小形式模型を得る。
+この表示は全完成環の表示であり、有限jetだけの表示ではない。
+\end{theorem}
+
+\begin{proof}
+全Euler空間と $\mathcal B$ の第一重み別の次元は
+\[
+\begin{array}{c|rrrrr}
+ \text{重み}&-4&-2&0&2&4\\\hline
+ W_5&5&31&45&35&10\\
+ \langle E_i:i\in\mathcal B\rangle&5&28&37&28&9
+\end{array}
+\]
+となる。軌道接十二方向、法七方向、像の補空間107方向の直和は
+全126次元を与える。従って $H$ 内で $q$ の安定化群に横断する十二次元の局所切片を選ぶと、
+作用写像の微分はこの全直和と同型になる。
+形式逆写像定理により、全完成環から十二個の正則な軌道変数を分離できる。
+
+まず107個全ての像変数を残す。
+$D$ の像への重みを保つ射影を全Jacobi式に適用した107本は、
+像変数に関するJacobianが単位行列である。
+従ってこれらを解いた像変数 $y_i=f_i(x)$ は一意であり、
+トーラス作用と両立する。
+七つの $x_j$ は第一重みが全て非負であるから、
+負重みを持つ形式級数 $f_i(x)$ は零でなければならない。
+よって負重みの $5+28=33$ 像方向は全形式解から消える。
+これにより残る変数は法七方向と像 $37+28+9=74$ 方向の計81個である。
+この議論は、先に閉切片を取って全空間の枝を推測する議論ではない。
+
+式\eqref{eq:fivefold-ef-intersection-finite-tensor}の全Jacobi括弧には
+954本の非零係数式が現れ、その有理数線形包の次元は303である。
+選択した303本によって全954本が生成されることを線形消去で確認する。
+その一次部分の階数が74であることも全係数上で検証する。
+以上が表示と最後の消去の主張を与える。
+\end{proof}
+
+\subsection{真正な三次初期式と全局所次元の上界}
+
+上の107像方向を全て形式的に消去した最小idealを
+$I_{\min}\subset\C[[x_0,\ldots,x_6]]$ と書く。
+ここではその全生成元を有限個の低次式と同一視しない。
+
+\begin{proposition}\label{prop:fivefold-ef-intersection-cubic-bound}
+$I_{\min}$ の初期idealは、次の斉次ideal $J$ を含む：
+\begin{align*}
+ J=(&x_0x_5+2x_2x_4,\ x_2x_5,\ x_2x_6,\
+      x_3x_5,\ x_3x_6,\ x_4x_5,\ x_4x_6,\\
+    &x_5^2,\ x_5x_6,\ x_3^2x_4).
+\end{align*}
+最後の三次式は、先行する九つの二次式のidealに属さない。
+また
+\[
+\sqrt J=
+ (x_4,x_5,x_6)\cap
+ (x_2,x_3,x_5,x_6)\cap
+ (x_2,x_3,x_4,x_5).
+\]
+従って
+\[
+                 15\le\dim_\pi\mathcal P_5\le16.
+\]
+\end{proposition}
+
+\begin{proof}
+一次項を $\sum_jx_jN_j$ とする。
+各パラメータ単項式ごとに $\frac12[\mathcal Q,\mathcal Q]$ の二次部分を作り、
+全微分 $D$ の像成分を一意に持ち上げて打ち消す。
+残る余核係数の二次部分は、表示した九つの二次式で生成される。
+この補正を代入して三次部分を同様に計算する。
+二次の先頭部分を有理数線形消去で取り除いた係数から三次初期式を得る。
+それらと二次式のGr\"obner基底は、表示した $J$ の基底と一致する。
+二次idealで $x_3^2x_4$ を割った剰余が非零なので、
+この三次式は二次障害からは従わない。
+
+$\sqrt J$ の生成元は
+\[
+ x_5,\quad x_2x_4,\quad x_3x_4,\quad
+ x_2x_6,\quad x_3x_6,\quad x_4x_6
+\]
+と取れる。各生成元の一乗または二乗が $J$ に入ることを直接確認でき、
+逆包含も明らかである。
+この平方因子を持たない単項式idealの最小素は表示した三つであり、
+それぞれの次元は四、三、三である。
+従って $\dim\C[x]/J=4$ である。
+$J\subset\operatorname{in}(I_{\min})$ と十二個の軌道変数から、
+全局所次元は高々十六となる。
+点 $p$ は $D_E,D_F$ の両方に入り、
+定理\ref{thm:fivefold-EF-global-components}により
+相異なる十五次元大域成分二つがこの点を通るので、下界十五を得る。
+\end{proof}
+
+三つの線形空間は、ここで計算した初期ideal $J$ の被約成分である。
+これらを全形式枝と同一視したり、$x_5^2\in J$ だけから
+全完成環に平方零元があると結論したりしてはならない。
+十六次元の枝の存在、十五次元二成分の完成交叉ideal、全primary構造は未決である。
+
+\subsection{全恒等式を満たす三変数閉族}
+
+\begin{proposition}\label{prop:fivefold-ef-intersection-closed-family}
+\[
+ K=\tfrac14E_{55}-\tfrac12E_{88}+\tfrac12E_{99},\qquad
+ \Xi(a,c,d)=q+aN_0+cN_2+dN_3+adK
+\]
+は全 $a,c,d\in\C$ でPoisson構造を与え、$\Xi(0,0,0)=q$ である。
+標本 $\Xi(1,1,1)$ では、全Poisson接、$G/H$軌道、
+$H$作用と族を合わせた微分の次元はそれぞれ
+\[
+                       16,\qquad12/13,\qquad15
+\]
+である。
+\end{proposition}
+
+\begin{proof}
+表示した全Euler係数を用いると $[\Xi,\Xi]=0$ が
+$\Q[a,c,d]$ 上の全係数恒等式として成り立つ。
+標本について全126 Jacobi微分列、全十五Lie列、スカラー列、
+三つの族微分列を再構成し、有理数上の非零小行列式と全列関係から各階数を得る。
+\end{proof}
+
+この閉族は零重み方向の高次補正を実際に積分するが、
+最後の微分階数は十五である。
+従って、この標本の接次元十六だけでは局所次元十六の下界を与えない。
+
+\noindent\textbf{検証と再開先}\quad
+\texttt{scripts/verify\_fivefold\_ef\_intersection\_local.py} は
+元の正評価点からの全Euler復元、二つの群共役、全接と軌道、全重み、
+七つの法方向、81変数303式の全有限模型、二・三次初期式、
+上記閉族と標本の全階数を再計算する。
+\texttt{--export} により全81変数idealを任意の作業ファイルへ書き出せる。
+証明書は \texttt{certificates/fivefold\_ef\_intersection\_local.json}。
+Python、SymPy、python-flintで再現し、通常照合にSingularを必要としない。
+全式の局所分解と高次厚みの計算は、この有限表示から再開する。
+形式証明器による確認は行っていない。

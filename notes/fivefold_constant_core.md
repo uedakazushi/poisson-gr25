@@ -1,6 +1,6 @@
 # 五様体の既知十九成分の共通定数退化
 
-2026-12-08 / v0.39
+2026-12-08 / v0.40
 
 ## 確定した結論と適用範囲
 
@@ -37,7 +37,7 @@ Q_{\alpha,\beta,\gamma}
 17\le\dim_{Q_{0,0,0}}\mathcal P_5\le24
 \]
 
-を得る。さらに [E/F新二成分](fivefold_ef_geometry.md) もQ000を通るため、現在の全成分数は **下界二十二**、既知rank4通過成分は二十一である。E/Fの全W0包含・定数交叉は未決である。未知成分が全て \(Q_{0,0,0}\) を通ること、通過成分が正確二十一個であること、\(L,V\) が \(W_0\) 全体を含むことはいずれも主張しない。
+を得る。さらに [E/F/E′三成分](fivefold_ef_geometry.md) と [L′成分](fivefold_lv_boundary.md) もQ000を通るため、現在の全成分数は **下界二十四**、既知rank4通過成分は二十三である。E′には全126係数の有理退化、L′には正fiberの原点への閉包を用いる。E/F/E′/L′の全W0包含・定数交叉は未決である。未知成分が全て \(Q_{0,0,0}\) を通ること、通過成分が正確二十三個であること、\(L,V\) が \(W_0\) 全体を含むことはいずれも主張しない。
 
 証明は主原稿の `thm:fivefold-constant-common-core`、`lem:fivefold-constant-evaluation-dominance`、`prop:fivefold-constant-zero-base-obstruction`。再現資産は [検証器](../scripts/verify_fivefold_constant_core.py) と [証明書](../certificates/fivefold_constant_core.json)。原稿に証明があり、全係数恒等式・非零小行列式を厳密有理数演算または \(\mathbb Q(\sqrt2)\) 上で確認した。形式証明器による検証と包括的新規性確認は行っていない。
 

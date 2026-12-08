@@ -1,6 +1,6 @@
 % !TeX root = ../poisson-gr25.tex
 % 2026-12-08 / v0.40
-\section{F型Jordan因子の全局所環と埋込冪零構造}
+\section{F型のJordan因子と共鳴点の全局所環}
 \label{sec:fivefold-f-jordan-local}
 
 命題\ref{prop:fivefold-EF-complete-tangent-strata}のJordan値
@@ -121,8 +121,10 @@ $u_0\ne0$ では埋込構造の支持は局所的に十四次元H軌道である
 $u_0=0$ ではその軌道次元は十三に下がるが、
 定数cocycle方向を加えたJordan族のH飽和が十四次元の支持を与える。
 したがって、接次元十六を十五次元成分の二枝交叉と解釈することはできない。
-この結論はJordan因子上の全局所環についてのものであり、
-他の例外値 $\theta_F=\pm1$ の全局所環を決定するものではない。
+これはJordan因子上の全局所環の結論である。
+$\theta_F=-1$、$u\ne0$ の全環は後述の
+定理\ref{thm:fivefold-F-minus-entire-node}で決定する。
+$\theta_F=1$ の全環は未決である。
 \end{remark}
 
 \subsection{残る二つのF型共鳴値の全局所次元}
@@ -152,4 +154,59 @@ $x_0$ を実際の族方向 $L_F$ とした法で表示のidealを得る。
 全初期idealはこれら二次式を含むので、全局所次元は十四足す一以下である。
 既知の成分 $C^F_{15}$ が両点を通るから、下界も十五である。
 非零 $u$ は拡大作用で一に移せる。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-F-minus-entire-node}
+$u\ne0$、$q=\Pi_F(u,-2)$ とすると、全Poisson完成局所環は
+\[
+ \widehat{\mathcal O}_{\mathcal P_5,q}
+ \simeq\C[[s_1,\ldots,s_{14},x,y]]/(xy)
+\]
+である。従って全環は被約で、二つの正則十五次元形式枝が
+十四次元で横断的に交わる。
+一方の枝は表示族 $\Pi_F(u,v)$ のH飽和から得られる。
+他方は次の実際の有理曲線のH飽和から得られる。
+第二枝の大域成分は後続の定理\ref{thm:fivefold-F-minus-new-component}で同定する。
+\end{theorem}
+
+\begin{proof}
+非零 $u$ は一に正規化できる。
+$w^2\ne1$、$\eta^2=(w-1)^2/(w+1)^2$ とし、全Eulerテンソルを
+\begin{align*}
+ Q(w)={}&\tfrac14(w^2+2w+4)E_{29}
+ +\frac{w(w-1)(w+2)}{4(w+1)}E_{32}
+ +\frac{(w-1)(w+2)}{2(w+1)}E_{34}\\
+ &+\frac{w(w+1)(w+2)}{4(w-1)}E_{48}
+ -\frac{w(w+1)}{2(w-1)}E_{50}-E_{51}
+ -wE_{53}+(w-1)E_{64}\\
+ &+w\eta^2E_{67}
+ +\eta^2(E_{69}+E_{89}-E_{107}-E_{108}-E_{109})+wE_{83}\\
+ &+E_{94}+E_{116}-E_{118}+E_{121}+E_{122}+E_{123}
+\end{align*}
+と定める。全内在的Schouten係数への代入で $[Q(w),Q(w)]=0$ が恒等的に成り立つ。
+また $Q(0)=\Pi_F(1,-2)$ である。
+
+命題\ref{prop:fivefold-F-other-resonance-dimension}で選んだ二法を
+$(L_F,N)$ と書く。全Euler座標において
+\[
+ Q(w)=q+\frac{4w}{(1+w)^2}N+\sum_{i\in\mathcal I}c_i(w)E_i
+\]
+が成り立つ。ここで $\mathcal I$ は選択した110個のJacobi像方向の添字で、
+全ての $c_i$ は $w=0$ で二位以上に消える。
+この恒等式、$N$ の全係数、$c_i(w)$ は検証器から再構成し、証明書に保持する。
+特にH軌道方向および $L_F$ 方向への成分はない。
+
+十四個の軌道方向を分離し、110個の像方向を一意に消去する。
+得られる全形式残余idealを $I\subset\C[[x,y]]$ とする。
+実族 $q+xL_F$ により $I\subset(y)$ である。
+上の恒等式と $4w/(1+w)^2=4w+O(w^2)$ により、
+有理曲線 $Q(w)$ は残余座標で $x=0$ の全形式軸を与える。
+従って $I\subset(x)$ でもあり、$I\subset(xy)$ を得る。
+二次障害は非零な $xy$ だから、$I$ は $xy$ 掛ける単元を含む。
+ゆえに $I=(xy)$ である。
+
+表示した二つの実族のH飽和は、それぞれの形式枝を与える。
+なお $Q(1/2)$ は全接次元十五、G/H軌道次元十三／十四の正則点であることも
+全百二十六方向で確認できるが、同じ軌道次元や安定化単位成分の型だけでは
+その大域成分を同定しない。
 \end{proof}

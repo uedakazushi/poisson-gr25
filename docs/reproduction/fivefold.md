@@ -2,22 +2,43 @@
 
 2026-12-08 / v0.40
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下は現行資産の確認範囲であり、全検証器を一括再実行したという意味ではない。v0.40ではE/F全二平面の完全同型・全群・商体とFの全Jordan完成環を生成・照合する。各実行の確認状態は入口に記す。コマンドはリポジトリ直下で実行する。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下は現行資産の確認範囲であり、全検証器を一括再実行したという意味ではない。v0.40ではE/F全二平面の完全同型・全群・商体、F Jordanと負共鳴の全局所環、L/Vのh=0全P+環、新E′/L′二成分、元E/F交点の全有限模型を生成・照合する。各実行の確認状態は入口に記す。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、E/F新二大域成分と正確な接跳躍集合を踏まえ、特殊層の全局所環と残る全正fiber成分を調べることである。全成分数の下界は22、Q000の局所次元は17〜24であり、全尽性は未決。
+[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、既知24成分と解決済みの全局所環を踏まえ、特殊層の全局所環と残る全正fiber成分を調べることである。全成分数の下界は24、Q000の局所次元は17〜24であり、全尽性は未決。
 
-## E/F二大域成分とL/V全接層別
+## 全二平面の同型・全局所環・新二成分
 
-全同型条件・全安定化群とJordanの全完成環は次で再現する。
+全同型条件・全安定化群、FのJordanと負共鳴の全環、新E′成分は次で再現する。
 
 ```sh
 python scripts/verify_fivefold_ef_moduli.py
 python scripts/verify_fivefold_f_jordan_local.py
+python scripts/verify_fivefold_f_minus_component.py
 ```
 
-両者ともPython、SymPy、python-flintを用い、Singularは不要である。`--write`は証明書を再生成する。`ef_moduli`は全normalizerのEuler作用から必要十分なtransporter条件と有限群の全生成元を検査し、本文のnormalizer尽性・一般有限写像の次数論と併用する。`f_jordan_local`は全126方向の二次余核・全法補空間・全二平面・拡大作用を再計算し、実族と直線上の接階数から全idealを決める本文のNakayama論証と併用する。Fの残る二共鳴値u=1の法・二次障害・局所次元15も保持するが、これら二点の全idealは未決である。
+Python、SymPy、python-flintを用い、Singularは不要。いずれも `--write` が証明書再生成である。`ef_moduli`は全normalizerの126 Euler作用から必要十分なtransporter条件・有限元を検査し、本文のnormalizer尽性と一般有限写像の次数論を併用する。`f_jordan_local`は全126方向・全二次余核・実族・全Jordan直線の接階数を扱う。負共鳴の曲線は `f_minus_component.curve` を共有し、110像方向だけの補正という全Euler分解により全残余idealを(xy)と認識する。正共鳴u≠0では局所次元15を確定するが、全idealは未決である。
 
-正本は `sec:fivefold-ef-moduli`、`sec:fivefold-f-jordan-local`、証明書は同名の `certificates/fivefold_*.json`。以下の既存計算を入力・比較に用いる。
+`f_minus_component`は曲線全Jacobi、全接15・G/H13/14・Hと曲線のrank15、全Ga²作用、E normalizerの両成分に対する非零線形係数障害、Q000への退化の全126係数を再計算する。新C^{E′}_15の成分性と他の全既知成分との分離には、本文の稠密構成可能像と全安定化normalizerの議論を併用する。
+
+L/Vのh=0一般部分と第三枝は次で再現する。
+
+```sh
+python scripts/verify_fivefold_lv_jump_local.py --singular /path/to/Singular
+python scripts/verify_fivefold_lv_jump_local.py --singular /path/to/Singular --export-uniform build/lv-jump-uniform.sing
+```
+
+全127式を再構成し、19像・6法の三次消去、真正三次式、三つの実枝、二次元交叉上の一様な二次階数、全環のprimary分解、第三正fiber枝の全126方向での正則標本・G/H14/15を検証する。Singular 4.4.1を用いる。一様階数はQ(B)上の全行簡約と非零minor、重み作用により証明し、有限標本の一致だけで済ませない。実三枝のidealへの包含・一様階数・Nakayamaから全P+環(ab,rw,a²r,ar²)を得る。新C^{L′}_15の大域分離には、既知成分の一般軌道次元とL/Vの稠密軌道評価fiber成分唯一性を併用する。L′とE′を加えた下界は24、既知階数4でQ000を通る成分は23である。
+
+元D_E∩D_Fの全接19の交点は次で扱う。
+
+```sh
+python scripts/verify_fivefold_ef_intersection_local.py
+python scripts/verify_fivefold_ef_intersection_local.py --export build/ef-intersection-full.sing
+```
+
+通常照合とexportはSingularを要しない。全126方向を12軌道・7法・107像へ分け、二トーラスの重みにより負33像を正確に除く。残る81変数の全954係数式の線形spanは303二次式、線形階数74である。二次・真正三次初期式と三平面の根基、全Jacobiを満たす実三パラメータ族から局所次元15〜16を得る。全idealをexportするが、最小七法の全分解と全形式枝は未決である。G/H階数証人は独立コピーとし、後続の族方向追加によって証明書が変化しないことも検査する。
+
+正本は `sec:fivefold-ef-moduli`、`sec:fivefold-f-jordan-local`、`sec:fivefold-f-minus-component`、`sec:fivefold-lv-jump-local`、`sec:fivefold-ef-intersection-local`、証明書は同じ接尾語の `certificates/fivefold_*.json`。以下の既存計算を入力・比較に用いる。
 
 ```sh
 python3 scripts/verify_fivefold_ef_linear_family.py
@@ -219,7 +240,7 @@ python3 scripts/verify_fivefold_sp_geometry.py
 | `verify_fivefold_cubic_thickness.py` | rhoの全126重み方向と16法表現、実qλ族、全接16・軌道14・族込み15、全パラメータの二次補正とt³可除性・非零三次障害を有理数上で確認。本文の相対陰関数定理と両包含から全完成環C[[14,z,t]]/(t³)、新15全成分・一般重複度3を得る |
 | `verify_fivefold_affine_thickness.py` | Q(p,q)上の全105像と4法を再構成。定数Artin環Aの全乗法・Hilbert(1,4,7,3)・長15・socle4、A係数の全Jacobi、全Euler係数の基点正則性と126微分同型を確認。本文の全射と全次数Hilbert上下界から全完成環C[[17]]⊗A、唯一成分・CM型4・一般重複度15を得る |
 | `verify_fivefold_affine_moduli.py` | 基底零因子、実大域行列、全十括弧の全パラメータ変換、正規形、H不変量(D,Z)とG不変量(D,A,B)、Gaと特殊反転有限商、t=0の多項式Casimir座標を確認。全同型の必要性は本文の全自己同型還元と併用 |
-| `verify_fivefold_rho_strata.py` | Q[lambda]の全重みSmith形から正確8接層。正常化群の全係数と反転、全lambda同型、二共鳴点の109像方程式の厳密消失と残余両包含、primary交叉、新15成分の全接・軌道と負共鳴のH Lie特性多項式を確認。rho由来の成分を認証（現在の下界22は他の認証結果と併合） |
+| `verify_fivefold_rho_strata.py` | Q[lambda]の全重みSmith形から正確8接層。正常化群の全係数と反転、全lambda同型、二共鳴点の109像方程式の厳密消失と残余両包含、primary交叉、新15成分の全接・軌道と負共鳴のH Lie特性多項式を確認。rho由来の成分を認証（現在の下界24は他の認証結果と併合） |
 | `verify_fivefold_rho_leaves.py` | qlambda全族と二共鳴代表の多項式積表示・逆写像・全括弧、負共鳴代表の全PfaffianとCasimir・有理逆写像を確認。二次/三次切断表示と本文の有理座標体から四成分の全中心C(h)、指定開の全葉、一般閉包の有理性を得る |
 | `verify_fivefold_negative_point.py` | 全126方向の109像・15軌道・2法、全二次像商rank3と非零minor、Poisson直線と各軌道を確認。Nakayamaを併用して全環C[[15,x,y]]/(x,y)²、一般重複度3・CM型2・独立な15次元成分を認証。全多項式座標・中心・標準chart葉・一般有理閉包も確認 |
 | `verify_fivefold_negative_crossing.py` | 二トーラス全126重み、108像・14軌道・4法、zv/zwの全二次像商、正重み≤12の全消去・61項Eulerグラフと全95残余係数、ideal=(t³,t²w,v²w,tv)、primary交叉とHilbert/CM型3を検証。零重みの単元持上げを併用し全I=(zv,zw,tv,v²w,t²w,t³)、正確三枝・交叉長1/2/2を得る |

@@ -1,0 +1,199 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.40
+\section{F型負共鳴値から現れる別の加法群型大域成分}
+\label{sec:fivefold-f-minus-component}
+
+定理\ref{thm:fivefold-F-minus-entire-node}の有理曲線 $Q(w)$ を用いる。
+この曲線は $Q(0)=\Pi_F(1,-2)$ を通り、F二平面とは異なる局所枝を与える。
+一般点の安定化pencilはE型と同じ非等方型であるが、
+それだけでは大域成分を同定できない。
+本節では全normalizerの二つの連結成分を調べ、
+$Q(w)$ のH飽和が $C^E_{15}$ とも異なることを証明する。
+
+\subsection{非等方pencilの正規化と全normalizerの障害}
+
+\begin{proposition}\label{prop:fivefold-F-minus-not-E}
+$w\notin\{0,1,-1\}$ とし、
+\[
+ \eta=\frac{1-w}{1+w},\qquad
+ N(w)=\mathsf e_{03}-\eta^2\mathsf e_{14},\qquad
+ M=\mathsf e_{23}+\mathsf e_{24}
+\]
+と置く。二次元加法群
+\[
+ U(w)=\{I+\tau N(w)+\zeta M:\tau,\zeta\in\C\}
+\]
+は $Q(w)$ を固定し、一般 $w$ では $G$ 安定化群の単位成分に等しい。
+一般 $Q(w)$ はE二平面のいずれの点とも $H$ 同型でない。
+\end{proposition}
+
+\begin{proof}
+全Euler係数で $U(w)^*Q(w)=Q(w)$ を確認する。
+$N(w)^2=M^2=N(w)M=MN(w)=0$ であり、$U(w)$ は交代形式を保つ。
+$w=1/2$ では全十五Lie列の階数が十三なので、
+一般安定化群の次元は二であり、その単位成分は表示した加法群である。
+その対称形式と根基共変ベクトルは
+\[
+ S(w)=\operatorname{diag}(1,-\eta^2),\qquad r=(1,1),\qquad
+ rS(w)^{-1}r^T=-\frac{4w}{(w-1)^2}\ne0
+\]
+を満たす。従ってpencilは非等方型である。
+
+同じ型である $U_E$ へ埋込みそのものを正規化するため、
+\[
+ T_E=\begin{pmatrix}3&1\\4&1\end{pmatrix},\qquad
+ T_w=\begin{pmatrix}1&1\\1&\eta^2\end{pmatrix},\qquad
+ A_w=T_w\operatorname{diag}(2\sqrt3\eta,1)T_E^{-1}
+\]
+とし、$g_w=\operatorname{diag}(A_w,1,A_w^{-T})$ と置く。
+$g_w$ は交代形式を保ち、行列式は一であり、
+\[
+ g_wN_Eg_w^{-1}=4(1-\eta^2)N(w),\qquad
+ g_wM_Eg_w^{-1}=\frac{\sqrt3\eta}{2}M
+\]
+が成り立つ。従って $\widetilde Q(w)=g_w^*Q(w)$ の一般単位安定化群は $U_E$ である。
+
+もし $\widetilde Q(w)$ がE二平面の点とH同型なら、そのG部分は
+$U_E$ の全normalizerに入る。
+式\eqref{eq:fivefold-EF-flag-normalizer}、
+\eqref{eq:fivefold-EF-normalizer-equations}の全表示と加法群による正規化を適用する。
+すなわち、$\epsilon=\pm1$、$a,\rho\ne0$ と任意の $h,k,l,m$ を保持して
+\[
+ A=T_E\operatorname{diag}(a,\epsilon a)T_E^{-1},\quad
+ S=\begin{pmatrix}0&k\\k&l\end{pmatrix},\quad
+ c^T=h r_EA^{-T}Q_E^{-1},\quad d^T=(0,m)
+\]
+とした行列 $n$ を調べれば尽くされる。
+ここで $Q_E=\operatorname{diag}(1,-4/3)$、$r_E=(3/4,1)$ であり、
+曲線 $Q(w)$ と行列ブロック $Q_E$ を区別する。
+
+Euler係数を $c_j$ と書くと、E二平面全体で
+\[
+                         3c_{97}+4c_{83}=0
+\]
+が成り立つ。一方、全Euler作用による $n^*\widetilde Q(w)$ の同じ係数は
+\begin{equation}\label{eq:fivefold-F-minus-E-normalizer-obstruction}
+ 3c_{97}+4c_{83}
+ =\frac{(97\epsilon-56\sqrt3)(w+1)^2}{4a\rho w^2}
+\end{equation}
+となる。この恒等式では $h,k,l,m$ は任意のままであり、
+normalizerの両連結成分を含む。
+$(97-56\sqrt3)(97+56\sqrt3)=1$ なので右辺は非零である。
+Hの追加の非零スカラーも、この零・非零の不一致を変えない。
+従って一般 $Q(w)$ はE二平面のどの点ともH同型でない。
+\end{proof}
+
+\subsection{新しい十五次元成分と二十三成分の下界}
+
+\begin{theorem}\label{thm:fivefold-F-minus-new-component}
+$W=\A^1\setminus\{1,-1\}$ と置くと、被約閉包
+\[
+                    C^{E'}_{15}=\overline{H\cdot Q(W)}_{\mathrm{red}}
+\]
+は全Poissonスキームの十五次元既約成分であり、
+系\ref{cor:fivefold-twenty-two-components}の二十二成分のいずれとも異なる。
+一般Poisson階数は四、一般重複度は一、一般G/H軌道次元は十三／十四で、
+両安定化群の単位成分は $\mathbb G_a^2$ である。
+全ての $u\ne0$ において、$\Pi_F(u,-2)$ の二つの形式枝は
+$C^F_{15}$ と $C^{E'}_{15}$ に属する。
+\end{theorem}
+
+\begin{proof}
+有理曲線は $W$ 全体で全Jacobi方程式を満たす。
+$q_*=Q(1/2)$ の全百二十六方向Jacobi微分の階数は111、
+G/H軌道次元は十三／十四であり、H軌道に $Q'(1/2)$ を加えた階数は十五である。
+従って作用族は $q_*$ で少なくとも十五次元を張り、
+全接次元十五が局所次元の上界を与える。
+よって $q_*$ は全スキームの正則十五次元点である。
+$H\times W$ の既約性から、その像の閉包は $q_*$ を通る唯一の成分に一致する。
+正則点があるので一般重複度は一である。
+標準チャート点 $(a,b,c,d,e)=(1,1,1,1,1)$ で、
+$q_*$ の最初四座標のPoisson小行列式は $30976/729\ne0$ となり、一般階数は四である。
+一般安定化単位成分の主張は、命題\ref{prop:fivefold-F-minus-not-E}と
+H軌道次元十四から従う。
+
+既知の二十二成分のうち、次元が十五でないものとは次元で区別される。
+根基由来五成分とL/Vでは一般G安定化群の次元が高々一であり、
+三つのT型と二つのSp型では一般単位安定化群がトーラスである。
+これらの区別には定理\ref{thm:fivefold-EF-global-components}で引用した
+既知成分の全安定化結果を用いる。
+$C^F_{15}$ とはpencilの等方性により異なる。
+
+$C^E_{15}$ との分離には、同じ非等方pencil型であるという情報だけでは足りない。
+もし二成分が等しければ、一般 $w$ のH飽和とE二平面の一般部分のH飽和は、
+同じ成分に稠密な構成可能集合である。
+それぞれが含む非空開部分は交わるため、
+ある一般曲線点がE二平面の点とH同型になる。
+これは式\eqref{eq:fivefold-F-minus-E-normalizer-obstruction}に反する。
+従って二成分は異なる。
+
+$Q(0)=\Pi_F(1,-2)$ であるから、この点は両成分に属する。
+定理\ref{thm:fivefold-F-minus-entire-node}により、通過する形式枝は正確に二本であり、
+F二平面と曲線がそれぞれを与える。
+二つの大域成分が異なることが今証明されたので、その帰属も確定する。
+非零 $u$ はH作用で一に移せる。
+\end{proof}
+
+\subsection{定数点への全Euler退化}
+
+\begin{proposition}\label{prop:fivefold-F-minus-Q000}
+$C^{E'}_{15}$ は $Q_{000}$ を含む。
+\end{proposition}
+
+\begin{proof}
+$z\ne0$ に対し
+\[
+ g(z)=\begin{pmatrix}
+ -9/16&-1/8&0&-18/z&1/z\\
+ -1/16&-1/8&0&-2/z&1/z\\
+ -9/16&1/4&-3/16&-48/z&24/z\\
+ 0&0&0&-2&1\\
+ 0&0&0&2&-9
+ \end{pmatrix},\qquad \kappa=\frac9{4096}
+\]
+と置く。直接の行列積から $g(z)^T\omega g(z)=\omega$、
+$\det g(z)=-3/16$ である。
+ある固定Eulerテンソル $q'$ に対し、全百二十六係数の恒等式
+\begin{equation}\label{eq:fivefold-F-minus-Q000-degeneration}
+                \kappa z\,g(z)^*Q(1/2)=Q_{000}+zq'
+\end{equation}
+が成り立つ。ここで $Q_{000}=E_{125}+E_{105}+E_{106}$ である。
+
+この恒等式は次の二段階で再計算できる。
+$U(z)=I+(10\mathsf e_{03}+\mathsf e_{04}+\mathsf e_{13}
+                +24\mathsf e_{23})/z$ とし、$T=g(z)$ の $1/z$ の項を零にした行列とすると、
+$g(z)=U(z)T$ である。
+$zU(z)^*Q(1/2)=c_*+zQ(1/2)$ となる固定定数テンソル $c_*$ を全Euler係数で求め、
+$\kappa T^*c_*=Q_{000}$、$q'=\kappa T^*Q(1/2)$ を確認すればよい。
+必要な全係数は証明書に保持する。
+式\eqref{eq:fivefold-F-minus-Q000-degeneration}の右辺は $z=0$ に正則に延長し、
+左辺は $z\ne0$ で $q_*$ のH軌道に属する。
+従ってその軌道閉包、ひいては $C^{E'}_{15}$ が $Q_{000}$ を含む。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-twenty-three-components}
+五様体の全Poissonスキームには少なくとも二十三個の相異なる既約成分があり、
+認証した次元分布は
+\[
+                     21,\quad17^{\times2},\quad16^{\times5},\quad15^{\times15}
+\]
+である。一般rank四の二十二成分はすべて $Q_{000}$ を通る。
+全定数空間を含むことが証明された既存十七成分の数は、この命題によって増えない。
+全成分の尽性はなお未証明である。
+\end{corollary}
+
+\begin{proof}
+系\ref{cor:fivefold-twenty-two-components}、
+定理\ref{thm:fivefold-F-minus-new-component}、
+命題\ref{prop:fivefold-F-minus-Q000}を合わせる。
+\end{proof}
+
+\paragraph{検証と適用範囲}
+\texttt{scripts/verify\_fivefold\_f\_minus\_component.py}の公開関数
+\texttt{curve(w)}を曲線の唯一の計算用定義とする。
+全パラメータのJacobi恒等式、全加法群作用、pencilの埋込みの共役、
+任意shearを含むnormalizer二成分の障害、全正則点・H族の階数、
+$Q_{000}$ への全Euler退化を厳密に再計算する。
+normalizerの障害係数は第四複合行列から求め、独立な全Euler作用の標本でも照合する。
+有理数および $\Q(\sqrt3)$ の恒等式を用い、有限体や探索キャッシュを入力としない。
+新成分の全有限安定化群、完全同型条件、全定数交叉はここでは未決である。

@@ -190,7 +190,7 @@ SymPyの有理数Gröbner基底とSingularの両方向ideal包含で等式を検
 非零曲線点は `fivefold-cubic-thickness.tex` の明示共役でq_(1/2)に移り、
 [共鳴点の被約尽性](fivefold_one_positive.md) により全被約形式枝・大域通過成分は正確七つである。
 さらにこの曲線はL/Vの正fiber成分の共通頂点直線と `Φ(v_k)=p(k/2)` で一致する。
-[頂点の解析](fivefold_lv_boundary.md#3-頂点直線の全p最高次元三枝) で、
+[頂点の解析](fivefold_lv_boundary.md#4-頂点直線の全p最高次元三枝) で、
 非零点の全P+の次元4・重複度6・最高次元三枝を決定した。
 正fiberの低次元枝・埋込素・全交叉の厚みは未決である。
 

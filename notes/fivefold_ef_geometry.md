@@ -1,12 +1,14 @@
-# 五様体の E/F 族：一次化、大域成分、中心と葉
+# 五様体の E/F 族と共鳴境界：大域成分・局所環・幾何
 
-2026-12-08 / v0.40。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$ から得られる現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordanの全局所環](../papers/sections/fivefold-f-jordan-local.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
+2026-12-08 / v0.40。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$、対応する二平面族、およびFの負共鳴値から現れる別成分 $C^{E'}_{15}$ の現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[元の二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[E/F二平面の中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordan・負共鳴の全局所環](../papers/sections/fivefold-f-jordan-local.tex)、[新成分と定数退化](../papers/sections/fivefold-f-minus-component.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
 
 ## 1. 現在の結論と根拠
 
-全 Poisson スキームに、相異なる十五次元成分 $C^E_{15},C^F_{15}$ を認証した。両者は一般階数四、一般長さ一、一般 $G/H$ 軌道次元 $13/14$、一般安定化群の単位成分 $\mathbb G_a^2$ を持つ。全成分数の認証済み下界は **22**、次元分布は $21,17\times2,16\times5,15\times14$ である。階数四の既知21成分は共通点 $Q_{000}$ を通る。
+全研究の認証済み下界は **24成分**、次元分布は $21,17\times2,16\times5,15\times16$ である。一般階数四の既知23成分は共通点 $Q_{000}$ を通る。全定数空間を含むことを証明した既存17成分の数は増やしていない。L/V交叉の第三枝から得る追加成分の正本は [L/V交叉・境界ノート](fivefold_lv_boundary.md) と [L/V跳躍点の原稿](../papers/sections/fivefold-lv-jump-local.tex) に置く。
 
-構成は全 Euler 空間内の二つのアフィン平面
+本ノートで扱う加法群二次元型は、元の二成分 $C^E_{15},C^F_{15}$ と、新しい $C^{E'}_{15}$ の**相異なる三成分**である。三者とも一般階数四、一般長さ一、一般 $G/H$ 軌道次元 $13/14$、一般安定化群の単位成分 $\mathbb G_a^2$ を持つ。E/Fはpencilの非等方・等方性で区別される。EとE′は同じ非等方型だが、全normalizerのEuler係数障害によって別成分と証明した。
+
+元のE/F二成分の構成は、全 Euler 空間内の二つのアフィン平面
 
 \[
 \Pi_i(u,v)=\Theta_i+uC_i+vL_i,\qquad i=E,F
@@ -14,7 +16,9 @@
 
 の $H$ 飽和の閉包である。各平面の六つの偏極 Jacobi 括弧が恒等的に零であり、指定点で全126方向の接次元15と作用・族の微分階数15が一致する。既知成分との分離は一般安定化群と次元を使い、E/F 相互の分離には下記の埋め込まれた $\mathbb G_a^2$ の等方性を使う。両 $D_i$ の像全体も対応する $C^i_{15}$ に入る。根拠は `thm:fivefold-EF-global-components`、`cor:fivefold-twenty-two-components`。
 
-全成分の尽性、定数空間 $\mathbb A^{10}$ 全体の各成分への包含、または $\overline{H\cdot\Phi(D_i)}=C^i_{15}$ は、この結論に含めない。成分を構成する平面には定数二 cocycle 方向 $uC_i$ が必要である。
+E′は、$Q(0)=\Pi_F(1,-2)$ を通る実際の有理Poisson曲線 $Q(w)$、$w^2\ne1$ の $H$ 飽和閉包である。$w=1/2$ で全接15、G/H軌道13/14、H軌道と曲線微分の和15を認証し、全成分性を証明した。E二平面との一般H非共役により $C^{E'}_{15}\ne C^E_{15}$ を示し、F負共鳴nodeの第二枝をこの成分へ同定した。根拠は `prop:fivefold-F-minus-not-E`、`thm:fivefold-F-minus-new-component`。
+
+全成分の尽性、三成分の定数空間 $\mathbb A^{10}$ 全体の包含、または $\overline{H\cdot\Phi(D_i)}=C^i_{15}$ は、この結論に含めない。元の二平面には定数二 cocycle 方向 $uC_i$ が必要である。以下の全群・完全同型条件・中心と葉の結果は元のE/F二平面についてのものであり、E′の全群・完全同型条件・中心と葉は未決である。
 
 ## 2. 正評価 fiber の全三次元族を稠密開で一次化する
 
@@ -71,6 +75,26 @@ N_F=E_{03}-E_{14},\quad M=E_{23}+E_{24}
 
 大域成分を構成する二平面では、この不変量は E で $-3/16$、F で零である。一般安定化群の共役型が一致しないことから二成分が分離する。単位成分の抽象群がともに $\mathbb G_a^2$ であることだけでは分離できない。根拠は `prop:fivefold-ef-generic-Ga2` と `lem:fivefold-square-zero-pencil-isotropy`。全二平面の安定化単位成分が同じ埋込みのGa²であることを使い、その全normalizerを解くと下記の全群・同型条件を得る。Lie 重みの一致だけから射影五様体の共役を結論しない。
 
+### 同じ非等方pencilでも大域成分は一致しない
+
+曲線 $Q(w)$ の一般単位安定化群は、$\eta=(1-w)/(1+w)$ として
+
+\[
+N(w)=E_{03}-\eta^2E_{14},\qquad M=E_{23}+E_{24},\qquad
+rS(w)^{-1}r^T=-\frac{4w}{(w-1)^2}
+\]
+
+で与えられる。$w\ne0,\pm1$ では非等方的で、埋め込まれたpencilを $U_E$ へ共役できる。しかし、それからPoissonテンソルのE二平面への共役は従わない。
+
+正規化したテンソルにEの全normalizerを作用させ、任意の四shearと二つの連結成分 $\epsilon=\pm1$ を保持すると、全Euler係数の線形結合は
+
+\[
+3c_{97}+4c_{83}
+=\frac{(97\epsilon-56\sqrt3)(w+1)^2}{4a\rho w^2}\ne0
+\]
+
+となる。ここで $a,\rho\ne0$ は群パラメータである。一方、E二平面ではこの線形結合が恒等的に零となる。$(97-56\sqrt3)(97+56\sqrt3)=1$ なので、非零スカラーを含めたH作用でも障害は消えない。一般曲線とE二平面のH飽和が同じ成分に稠密なら、その構成可能な開部分が交わって共役点を持つはずであり、矛盾する。この議論が成分E′とEの分離を与える。単一標本の非共役や抽象的な安定化群の型だけによる推論ではない。正規化行列と全係数は `eq:fivefold-F-minus-E-normalizer-obstruction` および [曲線検証器](../scripts/verify_fivefold_f_minus_component.py) を参照。
+
 ### アフィン開の同型から大域同型を判定できない具体例
 
 七座標の点 $p=(2,1,-1,2,1,2,4)\in D_E\cap D_F$ を取る。$Q(2,2,0)$ による大域共役で一次化した後の標準アフィンチャートと、$\Pi_F(0,-5/4)$ の標準チャートは、同じ線形 Lie–Poisson 括弧へ移る。共通の重み行列は
@@ -81,7 +105,7 @@ W=\begin{pmatrix}2&0&2\\-3/2&1&1/2\end{pmatrix},\qquad c=0.
 
 一方、全Poisson接次元とG/H軌道次元は、前者が $(19,12,12)$、後者が $(15,13,13)$ である。全Poisson接次元はH作用で不変なので、非零スカラー倍を許しても大域同型ではない。両方の線形座標の行列式 $1/4,-2$ と全126方向の階数を厳密計算した。証明は `prop:fivefold-ef-affine-not-global`、再現は `verify_fivefold_ef_linear_family.py`。したがって重みの一致は、大域の完全同型条件を求める際の十分条件として使えない。
 
-## 4. 全アフィン二平面の有理中心と葉
+## 4. 元のE/F全アフィン二平面の有理中心と葉
 
 以下の $u,v$ は大域成分を構成する二平面の座標であり、前節の $(t,z,s)$、$(w,\gamma,\delta)$ と混同しない。明示座標 $x_1,x_2,y_1,y_2,y_3$ で
 
@@ -113,7 +137,7 @@ F の Jordan 値 $v=-7/4$ では別の有理座標 $(x,D,y,w,\zeta)$ で、非�
 
 となる。全有理中心は $\mathbb C$。$yw\ne0$ 上の葉は正則解析関数 $e^{8\zeta/7}/w$ の各非零 fiber であり、解析的に $\mathbb A^3\times\mathbb G_m$ と同型で、Zariski 稠密である。対角形の $\theta_F=0$ への単純な代入で中心を求めてはならない。根拠は `lem:fivefold-affine-weight-centre`、`thm:fivefold-EF-centres-leaves`、`prop:fivefold-F-Jordan-leaves`。
 
-## 5. 成分の有理商と特殊接層
+## 5. 元のE/F二平面の有理商と共鳴境界
 
 全 Euler 作用の恒等式
 
@@ -133,7 +157,7 @@ g_\tau=\operatorname{diag}(\tau,\tau,\tau,\tau^{-1},\tau^{-1})
 
 全G安定化群はEの$v\ne-24$でGa²、Eの$v=-24$とF全点でGa²×μ2である。Eの有限元は$v\mapsto-v-48$の反射、Fの有限元は全二平面を固定する。いずれもGa²を点ごとに中心化する。$u\ne0$ではH安定化はGと一致し、$u=0$ではGa²をGa²⋊Gmに置き換え、同じ有限直積因子を保持する。Gmは加法二座標へ重み1で作用する。Fの行列代表の平方は−Iだが、射影群での位数は2である。根拠は `cor:fivefold-EF-full-stabilizers`。
 
-各成分の very general な構造は中心 $\mathbb C$ と Zariski 稠密な一般葉を持つ。一方、中心が一変数有理関数体になる構造も Zariski 稠密に存在する。これは $\theta_i\in\mathbb Q$ の可算稠密集合と、その $H$ 飽和による。根拠は `cor:fivefold-EF-rational-quotients`。
+元の二成分 $C^E_{15},C^F_{15}$ の very general な構造は中心 $\mathbb C$ と Zariski 稠密な一般葉を持つ。一方、中心が一変数有理関数体になる構造も両成分に Zariski 稠密に存在する。これは $\theta_i\in\mathbb Q$ の可算稠密集合と、その $H$ 飽和による。E′にはこの結論を適用していない。根拠は `cor:fivefold-EF-rational-quotients`。
 
 全126方向の Jacobi 微分を $\mathbb Q[v]$ 上の Smith 標準形で調べると、全有限パラメータの接次元は次で尽くされる。
 
@@ -160,7 +184,34 @@ g_\tau=\operatorname{diag}(\tau,\tau,\tau,\tau^{-1},\tau^{-1})
 
 全126方向の二次余核が$(xy,y^2)$であることに加え、実際の族から全残余$I\subset(y)$、Jordan直線上の接階数恒等式から$I\subset y(x,y)$を得る。$y$で割ってNakayamaを用いることで**全ideal**が決まり、有限jetの安定性には依存しない。根拠は `lem:fivefold-divisible-obstruction`、`thm:fivefold-F-Jordan-entire-local`。
 
-Fの残る二共鳴値は、$u\ne0$で全局所次元が共に15である。$u=1,v=-2$では二法の二次障害が$(x_0x_1)$、$v=-3/2$では三法の二次障害が$(18x_0x_1-3x_1x_2+2x_2^2,3x_0x_2-x_2^2)$となる。後者は正則列であり、全局所次元の上界15を与える。既知$C^F_{15}$による下界と一致するが、全idealと枝数は未決である。法の全Euler係数をJordan検証器・証明書に保持し、実枝の構成へ再利用する。根拠は `prop:fivefold-F-other-resonance-dimension`。
+### Fの負共鳴nodeと新成分E′
+
+Fの二つの非Jordan共鳴値は、$u\ne0$で全局所次元が共に15である。$u=1,v=-2$では二法の二次障害が$(x_0x_1)$、$v=-3/2$では三法の二次障害が$(18x_0x_1-3x_1x_2+2x_2^2,3x_0x_2-x_2^2)$となる。後者は正則列であり、全局所次元の上界15を与える。既知$C^F_{15}$による下界と一致する。法の全Euler係数をJordan検証器・証明書に保持する。根拠は `prop:fivefold-F-other-resonance-dimension`。
+
+全Euler係数が有理関数である実曲線$Q(w)$は全Jacobi恒等式を満たし、$Q(0)=\Pi_F(1,-2)$、$Q'(0)=4N$となる。$N$はもう一つの法方向である。全110像方向を一意に消去すると、$Q(w)$と既知の$v$方向が二つの形式軸を与えるため、全idealは$(xy)$となる。従って全ての$v=-2,u\ne0$で全完成環は
+
+\[
+\mathbb C[[s_1,\ldots,s_{14},x,y]]/(xy)
+\]
+
+であり、二つの正則15次元形式枝が14次元で横断的に交わる。その大域帰属は **$C^F_{15}$ と $C^{E'}_{15}$** に確定した。後者を $C^E_{15}$ と取り違えない。曲線の定義は `verify_fivefold_f_minus_component.py` の公開関数 `curve(w)` に一本化し、局所環の検証器もこれをimportする。根拠は `thm:fivefold-F-minus-entire-node`、`thm:fivefold-F-minus-new-component`。$v=-3/2$と、$v=-2,u=0$の全環は未決である。
+
+### E′から定数点への退化
+
+$q_*=Q(1/2)$ に対し、交代形式を保ち行列式が$-3/16$の明示有理行列$g(z)$と固定Eulerテンソル$q'$により
+
+\[
+\frac{9z}{4096}\,g(z)^*q_*=Q_{000}+zq',\qquad
+Q_{000}=E_{125}+E_{105}+E_{106}
+\]
+
+が全126係数で成り立つ。$z\ne0$の左辺は$q_*$のH軌道に属し、右辺は$z=0$へ正則に延長するので、$Q_{000}\in C^{E'}_{15}$である。行列・中間の定数テンソル・$q'$は同じ曲線証明書に保持する。元の定数項がrank2であることだけからの退化推論ではなく、チャート並進を含む全群作用の恒等式である。根拠は `prop:fivefold-F-minus-Q000`、`eq:fivefold-F-minus-Q000-degeneration`。全定数空間の包含までは主張しない。
+
+### 元の正評価族の交点の全有限模型
+
+点$p=(2,1,-1,2,1,2,4)\in D_E\cap D_F$は、二平面間の共役点ではない。全接19、G/H軌道12/12を持ち、全完成環は12滑らかな変数と、81変数303式の次数二以下の有限模型の積である。全107像方向のうち負トーラス重みの33方向を同変な形式陰関数定理で消し、法7方向と像74方向を保持する。303式は全954 Jacobi係数式を生成し、一次階数74なので最小形式模型は7変数となる。
+
+二次障害に追加される真正な三次初期式$x_3^2x_4$を認証した。計算した初期部分idealの被約成分は4/3/3次元の三平面で、全局所次元は15以上16以下である。これらの平面を全形式枝と同一視しない。さらに、$q+aN_0+cN_2+dN_3+adK$という全3変数Poisson族を構成したが、その作用・族微分は15次元なので、16次元枝の存在は未確定である。証明と明示基底は [交点の有限模型](../papers/sections/fivefold-ef-intersection-local.tex)、`thm:fivefold-ef-intersection-finite-germ`、`prop:fivefold-ef-intersection-cubic-bound`。
 
 ## 6. 再現と残る範囲
 
@@ -171,8 +222,23 @@ Fの残る二共鳴値は、$u\ne0$で全局所次元が共に15である。$u=1
 | 対角形・Jordan 形・座標逆写像・全拡大作用 | [verify_fivefold_ef_leaves.py](../scripts/verify_fivefold_ef_leaves.py) | [fivefold_ef_leaves.json](../certificates/fivefold_ef_leaves.json) |
 | 全有限パラメータの接層・軌道階数 | [verify_fivefold_ef_strata.py](../scripts/verify_fivefold_ef_strata.py) | [fivefold_ef_strata.json](../certificates/fivefold_ef_strata.json) |
 | 全normalizer・同型・全群・商体 | [verify_fivefold_ef_moduli.py](../scripts/verify_fivefold_ef_moduli.py) | [fivefold_ef_moduli.json](../certificates/fivefold_ef_moduli.json) |
-| 全Jordan完成環と残るF共鳴の二次障害 | [verify_fivefold_f_jordan_local.py](../scripts/verify_fivefold_f_jordan_local.py) | [fivefold_f_jordan_local.json](../certificates/fivefold_f_jordan_local.json) |
+| Jordan・負共鳴の全完成環と正共鳴の二次障害 | [verify_fivefold_f_jordan_local.py](../scripts/verify_fivefold_f_jordan_local.py) | [fivefold_f_jordan_local.json](../certificates/fivefold_f_jordan_local.json) |
+| 実曲線・E′成分・全normalizer非共役・Q000退化 | [verify_fivefold_f_minus_component.py](../scripts/verify_fivefold_f_minus_component.py) | [fivefold_f_minus_component.json](../certificates/fivefold_f_minus_component.json) |
+| 元のE/F交点の全有限模型・三次障害 | [verify_fivefold_ef_intersection_local.py](../scripts/verify_fivefold_ef_intersection_local.py) | [fivefold_ef_intersection_local.json](../certificates/fivefold_ef_intersection_local.json) |
 
-リポジトリ直下で、表の検証器を `python scripts/` に続けて一つ指定し実行する。Python、SymPy、python-flint を用いる。全 Euler 恒等式と厳密階数の照合に、本文の開性・既約性・群共役不変量・中心と葉の完全性の証明を併用する。形式証明器による検証ではない。
+リポジトリ直下で、表の検証器を `python3 scripts/` に続けて一つ指定し実行する。実曲線・新成分・定数退化の通常再計算は次の一行である。
 
-次に必要なのはEの$\theta=0,\pm1$、Fの$\theta=\pm1$、$D_E\cap D_F$の全完成局所環、射影境界の葉、一次化の除外因子上の構造、表示族外の特殊軌道と定数交叉である。全大域成分の尽性と包括的な先行性確認は引き続き未了。標本の共役、全族の開集合上の恒等式、成分への全体包含、全二平面上の計算は、それぞれ上記の異なる根拠による。
+```bash
+python3 scripts/verify_fivefold_f_minus_component.py
+```
+
+通常実行は保存済み証明書との照合、`--write` は証明書の生成であり、両者を区別する。この曲線検証器は生成・通常照合・独立通常照合を実行済みである。Python、SymPy、python-flintを用い、E′のnormalizer障害では$\mathbb Q(\sqrt3)$上の厳密恒等式を扱う。全Euler恒等式と階数の照合に、本文の開性・既約性・構成可能像・群共役不変量・中心と葉の完全性の証明を併用する。形式証明器による検証ではない。
+
+次の課題は、確定した全局所環と有限模型を区別して進める。
+
+- **元E/F交点**：上記81変数303式の全模型から、局所次元15/16、全枝、大域帰属、厚みを決める。三次初期部分idealの三平面を全形式枝と同一視しない。
+- **未決の共鳴値**：Eの$\theta=0,\pm1$、Fの$\theta=1$、Fの$\theta=-1,u=0$の全局所環を求める。Eでは既知の反射で$\theta=1,-1$を同一視でき、非零$u$は一に正規化できる。Fの$\theta=1,u\ne0$は全局所次元15まで確定し、全ideal・枝・埋込構造は残る。FのJordan全$u$と負共鳴$u\ne0$は解決済みである。
+- **新成分E′**：公開曲線と全Euler群作用を入力に、全有限安定化群、完全G/H同型条件、有理中心、葉、境界軌道、定数交叉を求める。元E/F二平面の全群・葉の結果をそのまま移さない。
+- **表示族外と全尽性**：元の一次化の除外因子上の構造、射影境界の葉、表示族外の特殊軌道、他成分との交叉、全大域成分の尽性を調べる。包括的な先行性確認も未了である。
+
+標本の共役、全族の開集合上の恒等式、成分への全体包含、二平面の全パラメータ計算、曲線のH飽和による新成分性は、それぞれ上記の異なる根拠による。

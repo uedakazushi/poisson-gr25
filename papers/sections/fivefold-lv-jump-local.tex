@@ -1,0 +1,281 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.40
+\section{L/V交叉の接跳躍点の三枝と平方零埋込構造}
+\label{sec:fivefold-lv-jump-local}
+
+全接層別で $h=4AB-k=0$ の一般部分は接次元六を持つ。
+本節ではその点 $(A,B,k)=(1,2,8)$ を扱い、
+全二十五方向・百二十七式から第三の実際の四次元枝を構成する。
+二次障害には四つの接平面が現れるが、三次障害と交叉上の一様計算によって、
+全完成環は三枝と二次元台の平方零埋込構造を持つと決定する。
+
+\begin{theorem}\label{thm:fivefold-LV-jump-three-top-branches}
+$\mathcal P_+$ の点 $p$ を交叉被覆の $(A,B,k)=(1,2,8)$ で定める。
+七座標では $(t,s,j,z,\ell,n,k)=(1,2,-3,4,-6,9,8)$ である。
+この点の全局所環について
+\[
+ \dim\mathcal O_{\mathcal P_+,p}=4,\qquad
+ \operatorname{edim}\mathcal O_{\mathcal P_+,p}=6,\qquad
+ e(\mathcal O_{\mathcal P_+,p})=3
+\]
+が成り立つ。四次元の被約形式枝は正確に三つであり、
+既知の $D_L,D_V$ と、次の閉埋込みの像 $D_{L'}\simeq\A^4$ である：
+\begin{equation}\label{eq:fivefold-LV-extra-L-branch}
+\begin{aligned}
+ x_0&=8z-8v-48r+8t,& x_1=-x_2&=v+6r,\\
+ x_3&=-3z+v+5r,&x_5&=z,&x_8&=-6r,\\
+ x_{11}&=3t-v-r,&x_{12}&=2v+12r,\\
+ x_{13}&=r,&x_{15}&=v,&x_{16}&=r,&x_{19}&=t,\\
+ y_0&=-tz-6r^2.
+\end{aligned}
+\end{equation}
+表示しない座標は零とし、$(t,z,v,r)$ を自由変数とする。
+$p$ は $(t,z,v,r)=(1,4,4,0)$ に対応する。
+三枝はすべて $p$ で正則で、各枝に沿う全局所環の一般長さは一である。
+$D_{L'}$ は全正ファイバーの既約成分でもある。
+さらに全完成局所環は
+\begin{equation}\label{eq:fivefold-LV-jump-full-local-ring}
+ \widehat{\mathcal O}_{\mathcal P_+,p}
+ \simeq
+ \C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)
+\end{equation}
+である。nilradicalは $ar$ の像で生成され、平方零で、
+加群として $\C[[s,\tau]]$ に同型である。
+その支持は三枝の共通の二次元交叉であり、埋込素は $(a,b,r,w)$ の一つだけである。
+低次元の追加最小枝は存在しない。
+同じ完成局所型は、$h=0$ の交叉の $p$ を含むある非空Zariski開の各点で成立する。
+そのH飽和の大域成分性と新規性は、定理\ref{thm:fivefold-Lprime-global-component}で決定する。
+\end{theorem}
+
+\begin{proof}
+まず全百二十七式へ\eqref{eq:fivefold-LV-extra-L-branch}を代入すると、
+有理数上の四変数多項式としてすべて恒等的に零になる。
+座標 $(x_{19},x_5,x_{15},x_{16})$ が逆写像を与えるので、像は閉じた正則四次元空間である。
+$r\ne0$ では $x_{16}\ne0$ だから、全体で $x_{16}=0$ である既知の $D_L,D_V$ と異なる。
+$r=0$ の切断は $D_L$ の $h=0$ 部分である。
+
+全百二十七式のJacobianを $p$ で計算すると階数は十九である。
+先頭十九行は独立であり、自由な接座標を
+\[
+ (u_0,u_1,u_2,u_3,u_4,u_5)
+ = (\delta x_{11},\delta x_{13},\delta x_{15},
+       \delta x_{16},\delta x_{19},\delta y_0)
+\]
+と取れる。対応する十九変数の小行列式が非零なので、
+先頭十九式によって形式的に消去すると、残りの全式は六変数正則形式環内のidealを定める。
+
+この消去を三次まで行う。具体的には、接核への制限で得る二次項を
+十九行の逆行列で打ち消し、その二次補正を全Hessianへ代入して三次項を求める。
+二次障害は独立二本である。全残余からその二本の定数係数結合を差し引けば、
+二次項が零である実際の残余式が得られるため、その三次項は全idealの初期idealに属する。
+次の可逆な線形座標を使う：
+\begin{align*}
+ a&=u_0+3u_1+u_2-3u_4-2u_3,&
+ b&=4u_1-2u_2-u_5-\tfrac{40}{3}u_3,\\
+ r&=u_3,&w&=u_1-u_3,&s&=u_2,&\tau&=u_4.
+\end{align*}
+全二次項の空間は $\langle ab,rw\rangle$ となり、
+上記の三次項を $(ab,rw)$ で簡約した空間は
+$\langle a^2r,ar^2\rangle$ に等しい。
+従って全接錐idealは
+\begin{equation}\label{eq:fivefold-LV-jump-cubic-initial-bound}
+ B=(ab,rw,a^2r,ar^2)\subset\Q[a,b,r,w,s,\tau]
+\end{equation}
+を含む。二次項を持つ任意の式の三次部分を初期式とみなしているのではなく、
+二次生成元間の全定数係数関係を先に差し引いている点が必要である。
+
+この単項式idealには厳密な分解
+\[
+ B=(a,r)\cap(a,w)\cap(b,r)\cap(b,w,a^2,r^2)
+\]
+がある。被約化は $(ab,ar,rw)$、nilradicalは $ar$ の像であり、
+そのannihilatorは $(a,b,r,w)$ である。
+従って $\Q[a,b,r,w,s,\tau]/B$ の次元は四、次数は三である。
+最後のprimary項は二次元台に支持され、最高次元の三極小素での長さはすべて一となる。
+これにより、全局所環の次元は高々四、次元が四なら重複度は高々三である。
+
+一方、$D_L,D_V,D_{L'}$ は相異なる正則四次元閉枝を与える。
+$D_V$ も $p$ がVeronese頂点の外にあるため正則である。
+従って全局所次元は四であり、重複度の加法式から重複度は少なくとも三となる。
+上下界が一致するので、他の四次元形式枝は存在せず、三枝の一般長さはすべて一である。
+また $D_{L'}$ を真に含む全正ファイバーの既約成分が存在すれば、
+$p$ での局所次元が四を超えるため、$D_{L'}$ 自身が既約成分となる。
+
+\par\smallskip\noindent\textbf{既知三枝の和集合の最小表示}\par\nobreak
+全環を決めるため、自由座標を
+\[
+ (j,u,v,r,t,y)=(x_{11},x_{13},x_{15},x_{16},x_{19},y_0)
+\]
+とし、$F=j+3u+v-3t$、$G=u^2+uv-v^2/4-y$ と置く。
+$t\ne0$ では三枝の形式idealがそれぞれ
+\[
+ (r,F),\qquad(r,G),\qquad(u-r,F-2r)
+\]
+となる。これは各枝の明示表示から求められる。
+三枝の接空間の和が六次元であるため、これらの自由座標は和集合の完成環を生成する。
+従って十九式の陰関数消去後の全ideal $I$ は三idealの交叉に含まれる。
+今度は実際の局所座標として
+\[
+ a=F-2r,\qquad b=G-\tfrac{40}{3}r,\qquad w=u-r,
+ \qquad s=v-4,\quad\tau=t-1
+\]
+を取る。三枝の和集合のidealは厳密に
+\begin{equation}\label{eq:fivefold-LV-jump-reduced-union}
+ J=(a,r)\cap(b,r)\cap(a,w)=(ab,ar,rw)
+\end{equation}
+であり、$I\subset J$ である。
+その共通交叉を $\Sigma=V(P)$、$P=(a,b,r,w)$ と書く。
+これは被覆上の $h=0$ の交叉に対応する滑らかな二次元部分である。
+
+\par\smallskip\noindent\textbf{共通交叉に沿う一様な二次障害}\par\nobreak
+$\Sigma$ の $A=1$ 切断は $(A,B,k)=(1,B,4B)$ である。
+この全パラメータ上で六本の多項式接核ベクトルを構成し、
+自由座標の小行列式が一、全百二十七Jacobian行との積が零であることを確認する。
+$J$ の三二次生成元 $ab,ar,rw$ の係数を読む三つの混合Hessian列を、
+独立な十九Jacobian列に加えた $127\times22$ 行列を作る。
+$\Q(B)$ 上でその全行加群の標準基底は二十一本であり、
+全百二十七行がその基底で零に簡約される。
+$B=2$ での階数も二十一である。
+従って $p$ のある開近傍のこの切断全体で、Jacobianの像を除いた二次障害の階数は二である。
+
+これは二次元の $\Sigma$ 全体での条件を与える。
+実際、全式の正重み斉次性から
+\[
+ (A,B,k)\longmapsto(\lambda A,\lambda B,\lambda^2 k),
+ \qquad x\longmapsto\lambda^2x,\quad y\longmapsto\lambda^4y
+\]
+は全正ファイバーの自己同型を与え、二次障害の階数を保つ。
+$A\ne0$ なら $A=1$ に正規化できる。
+この被覆での $(A,B/A)$ と $(t,v)=(A^2,2AB)$ の座標変換も $A\ne0$ でエタールである。
+よって、単一曲線の標本ではなく、$\Sigma$ の $p$ 近傍全体で二次障害の階数が二と分かる。
+
+\par\smallskip\noindent\textbf{全idealの認識}\par\nobreak
+以下のidealの所属と係数選択は、十九式で定まる滑らかな六次元空間の
+エタール局所環で行い、その後に完備化してよい。
+式\eqref{eq:fivefold-LV-jump-reduced-union}と二次障害の計算により、
+$I$ の二つの元の $(ab,rw)$ に対する係数行列は可逆である。
+その行列を反転すると、実際の二つの元を
+\[
+ f=ab+\alpha ar,\qquad g=rw+\beta ar,
+ \qquad\alpha,\beta\in\mathfrak m
+\]
+と取れる。$b'=b+\alpha r$、$w'=w+\beta a$ は
+$\mathfrak m^2$ を法として恒等な形式座標変更であり、
+$J=(ab',ar,rw')$ と $P=(a,b',r,w')$ を保つ。
+以後 $b',w'$ を $b,w$ と書けば
+\[
+ I=(ab,rw)+arK,\qquad K=(I:ar)
+\]
+となり、$b,w\in K$ は自動的に成り立つ。
+
+一様な二次階数二の条件から $K\subset P$ である。
+実際、$K$ のある元の $\Sigma$ への制限が非零なら、
+$\Sigma$ の一般点で $ar$ が $ab,rw$ と独立な第三の二次障害となる。
+係数は座標変更前のエタール局所環で選べるので、
+$\Q(B)$ 上の恒等的な階数と上記の拡大作用による稠密な二次元族での消失は、
+被約な $\Sigma$ 上の恒等消失を意味する。
+この包含は $P$ を保つ形式座標変更後にも成立する。
+
+座標変更は一次部分で恒等なので、二次項を零にした残余式の三次初期式は変わらない。
+三次計算で得た $a^2r,ar^2$ は、$K$ の一次部分が $b,w$ に加えて $a,r$ を張ることを意味する。
+従って $K+\mathfrak mP=P$ であり、Nakayamaの補題から $K=P$ となる。
+これで式\eqref{eq:fivefold-LV-jump-full-local-ring}が得られる。
+先の単項式primary分解は、この段階では全完成環のprimary分解そのものとなり、
+nilradical、全随伴素、低次元最小枝の不在も従う。
+用いたJacobian・二次係数行列・$K$ の一次係数行列の非零小行列式は開条件であり、
+一様二次階数の上界は恒等式であるため、同じ認識は $\Sigma$ の $p$ を含む非空Zariski開で成立する。
+\end{proof}
+
+\subsection{第三の正ファイバー枝から得る新しい大域成分}
+
+\begin{theorem}\label{thm:fivefold-Lprime-global-component}
+被約閉包
+\[
+ C^{L'}_{15}=\overline{H\cdot\Phi(D_{L'})}_{\mathrm{red}}
+\]
+は全Poissonスキームの十五次元既約成分であり、
+系\ref{cor:fivefold-twenty-two-components}の二十二成分、および
+定理\ref{thm:fivefold-F-minus-new-component}の $C^{E'}_{15}$ のいずれとも異なる。
+一般Poisson階数は四、一般重複度は一、一般G/H軌道次元は十四／十五であり、
+稠密な開H軌道を持つ。また $Q_{000}\in C^{L'}_{15}$ である。
+\end{theorem}
+
+\begin{proof}
+$D_{L'}$ の $(t,z,v,r)=(1,4,4,1)$ を全Euler空間へ復元した点を $q'$ とする。
+全百二十六方向のJacobi微分の階数は111、G/H軌道次元は十四／十五となる。
+各階数について全列の有理依存関係と非零小行列式を証明書に保存する。
+実際の十五次元H軌道が局所次元の下界を与え、全接次元十五と一致するので、
+$q'$ は全Poissonスキームの正則十五次元点である。
+$H\times D_{L'}$ は既約であり、その像の閉包は $q'$ を通る唯一の全成分に一致する。
+従って表示した閉包は十五次元既約成分で、$H\cdot q'$ が稠密開軌道となる。
+正則点があるので一般重複度は一である。
+GはHの正規部分群であり、一般G/H軌道次元も標本と同じ十四／十五となる。
+全正ファイバーの原点での定数評価は階数四の $Q_{000}$ に固定されているため、
+$q'$ のPoisson階数は四であり、この性質は飽和の一般点でも保たれる。
+また $D_{L'}$ の自由パラメータ原点は正ファイバー原点なので、
+$\Phi(0)=Q_{000}$ から $Q_{000}\in C^{L'}_{15}$ が従う。
+
+既知成分との分離を確認する。次元が十五でない成分とは次元で区別される。
+特に $C^{1,M}_{16}$ の一般G/H軌道次元も十四／十五だが、
+定理\ref{thm:fivefold-one-three-new-components}により次元は十六である。
+根基由来五成分のうち、$C^\rho_{15}$ の一般G/H軌道次元は十四／十四
+（定理\ref{thm:fivefold-cubic-thickness}）であり、
+残る四成分は十五／十五
+（定理\ref{thm:fivefold-rho-resonant-completions}、
+命題\ref{prop:fivefold-rho-negative-component}、定理\ref{thm:fivefold-negative-point}）である。
+三つのT型と二つのSp型は十三／十四
+（定理\ref{thm:fivefold-rho-zero-torus-global}、\ref{thm:fivefold-zero-two-global}）、
+E/Fおよび $E'$ も十三／十四
+（定理\ref{thm:fivefold-EF-global-components}、\ref{thm:fivefold-F-minus-new-component}）である。
+従って残る比較対象は $C^{1,L}_{15},C^{1,V}_{15}$ だけである。
+
+もし $C^{L'}_{15}=C^{1,L}_{15}$ なら、同じ既約成分にある二つの稠密開H軌道は一致する。
+従って $q'$ は既知の稠密軌道 $\mathcal O_L$ に属する。
+ところが定理\ref{thm:fivefold-LV-orbit-evaluation-integral}は、
+$\mathcal O_L$ と交わる正ファイバー成分が $D_L$ の一つだけであることを証明している。
+今回の $D_{L'}$ は全正ファイバーの既約成分であり、$x_{16}\ne0$ の点を持つため $D_L$ と異なる。
+これは矛盾である。Vについても同じ論証を適用できる。
+ここでは $q'$ 自身が十五次元の開H軌道上にあるので、
+軌道閉包の境界だけに追加評価ファイバー成分が現れる可能性とは混同していない。
+これで全既知成分との相違が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-twenty-four-components}
+五様体の全Poissonスキームには少なくとも二十四個の相異なる既約成分があり、
+認証した次元分布は
+\[
+ 21,\qquad17^{\times2},\qquad16^{\times5},\qquad15^{\times16}
+\]
+である。一般rank四の二十三成分はすべて $Q_{000}$ を通る。
+全成分の尽性、および未知成分まで $Q_{000}$ が捕捉することは未証明である。
+全定数空間の包含を証明した既存十七成分の数は、この系によって増えない。
+\end{corollary}
+
+\begin{proof}
+系\ref{cor:fivefold-twenty-two-components}に、
+定理\ref{thm:fivefold-F-minus-new-component}、
+命題\ref{prop:fivefold-F-minus-Q000}、
+定理\ref{thm:fivefold-Lprime-global-component}を合わせる。
+\end{proof}
+
+\paragraph{二次障害と全局所環の区別}
+二次ideal $(ab,rw)$ は四つの四次元線形空間の被約和集合である。
+式\eqref{eq:fivefold-LV-jump-cubic-initial-bound}の三次式は、そのうち $(b,w)$ の平面を除く。
+この例では二次障害から四枝を数える推論は成り立たない。
+本節ではさらに、実際の三閉枝の和集合への包含と、共通交叉に沿う一様な二次障害を使い、
+三次初期idealから全完成環を認識した。
+二次・三次jetだけを無条件に全環と同一視したものではない。
+
+\paragraph{再現と確認範囲}
+\texttt{scripts/verify\_fivefold\_lv\_jump\_local.py} は、
+全正モデルを再構成し、保存済み生成系の証明書と照合する。
+全Jacobian、全Hessianの接核への収縮、二次陰関数補正、
+全百二十七式の三次残余、単項式idealへの線形変換、追加枝への全恒等代入を有理数上で確認する。
+一様な二次階数には $\Q(B)$ 上のSingular標準基底を使い、
+成功標識とエラー出力の不在、全行の簡約、特殊化での下界を別々に確認する。
+\texttt{--export-uniform} は再構成した全入力のSingularスクリプトを書き出す。
+Python、SymPy、python-flint、Singularを用い、探索用キャッシュや有限体を入力としない。
+証明書は\texttt{certificates/fivefold\_lv\_jump\_local.json}である。
+全環の認識には上記の三枝の包含・一様な二次階数・Nakayamaの論証を併用する。
+大域成分の新規性と下界二十四には、既知成分の軌道次元と全固定評価ファイバーの整性を併用する。
+形式証明器は用いていない。

@@ -12,7 +12,7 @@
 | 対象 | 確定している範囲 | 残る核心・課題別の入口 |
 | --- | --- | --- |
 | 四様体 | 全Poisson空間の**被約成分は正確33個**。一般階数2が4個、階数4が29個 | 全スキームの厚み、交叉、特殊軌道。[四様体](notes/topics/fourfold.md) |
-| 五様体 | 相異なる全成分を**少なくとも22個**認証。E/F全二平面の同型条件・全安定化群・明示G/H商体を決定。F型Jordan直線の全完成環はC[[14,x,y]]/(xy,y²)、滑らかな被約15次元と14次元支持の埋込冪零構造。全接層別・中心・葉、L/Vの正確node開、頂点の最高次元三枝・重複度6を保持。Q000の全局所次元17〜24 | **残る接跳躍層の全局所環と全正fiber成分の分解を最優先**とする。表示族外の特殊軌道、E/F定数交叉、頂点の低次元枝・厚み、零重み依存・全尽性は未決。[五様体](notes/topics/fivefold.md)・[E/Fの幾何](notes/fivefold_ef_geometry.md) |
+| 五様体 | 相異なる全成分を**少なくとも24個**認証。新E′/L′の二成分を分離し、既知階数4の23成分がQ000を通る。E/F全二平面の同型・全群・商体、F Jordanの平方零埋込環と負共鳴u≠0の全node、L/Vのh=0一般部分の全P+三枝環を決定。元E/F交点の全81変数模型と局所次元15〜16。Q000は17〜24 | **残る接跳躍層・元E/F交点の全枝と全正fiber分解を最優先**とする。新成分の全群・葉・定数交叉、頂点の低次元枝・厚み、零重み依存・全尽性は未決。[五様体](notes/topics/fivefold.md)・[E/Fの幾何](notes/fivefold_ef_geometry.md) |
 | 六様体 Gr(2,5) | 相異なる全成分を**少なくとも33個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
 | 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長など | 四・五様体の全Poisson延長可能性等。[制限・延長](notes/topics/extensions.md) |
 
@@ -48,7 +48,7 @@ latexmk
 必要な環境と並行実行時のキャッシュ分離は [再現手順](REPRODUCIBILITY.md) を参照する。
 `.latexmkrc` と `.vscode/` はLaTeX Workshopにも対応する。
 
-L/Vの [全成分・評価fiber](notes/fivefold_lv_positive_local.md)、[全接層別・頂点・七座標閉制限](notes/fivefold_lv_boundary.md)、[E/F大域成分と幾何](notes/fivefold_ef_geometry.md) を参照する。P+の正確node開と全Poissonの一般node、頂点の最高次元三枝、閉制限の四成分は適用範囲が異なる。証明の記載、今回の論理点検・計算・組版と未実施の確認は [再現手順](REPRODUCIBILITY.md) に記す。
+L/Vの [全成分・評価fiber](notes/fivefold_lv_positive_local.md)、[全接層別・頂点・七座標閉制限](notes/fivefold_lv_boundary.md)、[E/F大域成分と幾何](notes/fivefold_ef_geometry.md) を参照する。P+の正確node開・h=0の全三枝環と全Poissonの一般node、頂点の最高次元三枝、七座標閉制限の四成分は適用範囲が異なる。証明の記載、今回の論理点検・計算・組版と未実施の確認は [再現手順](REPRODUCIBILITY.md) に記す。
 
 研究全体の入口は [research-hub](https://github.com/uedakazushi/research-hub)。
 研究の区切りでは本repoを先に保存し、hubには主要到達点・核心・次の一手と再開先を反映する。

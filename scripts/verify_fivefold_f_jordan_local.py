@@ -16,6 +16,7 @@ from pathlib import Path
 import json
 import sympy as S
 import verify_fivefold_ef_global as G
+import verify_fivefold_f_minus_component as FM
 
 ROOT = Path(__file__).resolve().parents[1]
 CERTIFICATE = ROOT/'certificates/fivefold_f_jordan_local.json'
@@ -26,8 +27,11 @@ def encode_monomials(row):
     return [[list(m),str(c)] for m,c in sorted(row.items())]
 
 
+f_minus_curve = FM.curve
+
+
 def remaining_resonance_probes(E,lie,euler,linear):
-    """Retain the full quadratic starting data at the two unresolved F values."""
+    """A full node at theta=-1, and quadratic starting data at theta=+1."""
     reports = []
     for v in (S.Integer(-2),S.Rational(-3,2)):
         row = {i:F(str(c)) for i,c in G.family('F',1,v).items()}
@@ -75,12 +79,51 @@ def remaining_resonance_probes(E,lie,euler,linear):
             all(set(cut)&support for support in supports)
             for cut in combinations(range(len(x)),k)))
         assert len(x)-codimension == 1
-        reports.append({'u':1,'v':str(v),'full_tangent_dimension':126-len(derivative),
-                        'H_orbit_dimension':14,'normal_Euler_coordinates':list(map(G.encode,normals)),
-                        'quadratic_obstruction_generators':list(map(str,expected)),
-                        'quadratic_initial_cone_dimension':1,
-                        'full_local_dimension':15,
-                        'full_formal_ideal_and_branch_structure_not_determined':True})
+        report = {'u':1,'v':str(v),'full_tangent_dimension':126-len(derivative),
+                  'H_orbit_dimension':14,'normal_Euler_coordinates':list(map(G.encode,normals)),
+                  'quadratic_obstruction_generators':list(map(str,expected)),
+                  'quadratic_initial_cone_dimension':1,'full_local_dimension':15}
+        if v == -2:
+            w = S.Symbol('w')
+            curve = f_minus_curve(w)
+            G.A.equal({i:c.subs(w,0) for i,c in curve.items()},G.family('F',1,-2))
+            G.A.equal({i:S.diff(c,w).subs(w,0) for i,c in curve.items()},
+                      {i:4*S.Rational(str(c)) for i,c in normals[1].items()})
+            actual = P.sparse_column(P.linearized(V.combine(curve,E),V.combine(curve,E)))
+            assert all(S.cancel(c) == 0 for c in actual.values())
+            parameter = 4*w/(1+w)**2
+            image_correction = {i:S.factor(curve.get(i,0)-S.Rational(str(row.get(i,0)))
+                                      -parameter*S.Rational(str(normals[1].get(i,0))))
+                                for i in range(126)}
+            image_correction = {i:c for i,c in image_correction.items() if c != 0}
+            assert set(image_correction) <= set(derivative.selected)
+            assert all(c.subs(w,0) == 0 and S.diff(c,w).subs(w,0) == 0
+                       for c in image_correction.values())
+            sample = {i:F(str(c.subs(w,S.Rational(1,2)))) for i,c in curve.items()}
+            tensor = V.combine(sample,E)
+            _,jacobi_certificate = G.rank_witness([
+                P.sparse_column(P.linearized(tensor,e)) for e in E])
+            orbits = [euler(P.lie_derivative(field,tensor)) for field in lie]
+            _,g_certificate = G.rank_witness(orbits)
+            _,h_certificate = G.rank_witness(orbits+[sample])
+            assert (jacobi_certificate['rank'],g_certificate['rank'],h_certificate['rank']) == (111,13,14)
+            report.update({'second_curve_Euler_coefficients':G.encode(curve),
+                           'second_curve_parameter':'w, w^2 != 1',
+                           'normal_parameter_y':str(parameter),
+                           'all_full_Jacobi_coefficients_identically_zero':True,
+                           'full_image_correction':G.encode(image_correction),
+                           'image_correction_has_no_orbit_or_x_component':True,
+                           'second_curve_half_Jacobi_rank_certificate':jacobi_certificate,
+                           'second_curve_half_G_rank_certificate':g_certificate,
+                           'second_curve_half_H_rank_certificate':h_certificate,
+                           'entire_completion_for_all_u_nonzero':'C[[s1,...,s14,x,y]]/(x*y)',
+                           'full_formal_ideal_proof':'two actual transverse smooth branches and nonzero quadratic obstruction',
+                           'two_reduced_formal_branches':True,
+                           'second_branch_global_component':'C_Eprime_15',
+                           'global_identification_uses_f_minus_component_verifier_and_manuscript':True})
+        else:
+            report['full_formal_ideal_and_branch_structure_not_determined'] = True
+        reports.append(report)
     return reports
 
 
@@ -186,7 +229,7 @@ def compute():
     intersection = [p.as_expr() for p in gb.polys if not p.as_expr().has(t)]
     assert S.groebner(intersection,x,y).polys == S.groebner([x*y,y*y],x,y).polys
     probes = remaining_resonance_probes(E,lie,euler,base_rows[2])
-    deps = [Path(__file__),Path(G.__file__),Path(G.C.C.__file__)]
+    deps = [Path(__file__),Path(G.__file__),Path(G.C.C.__file__),Path(FM.__file__)]
     return {
         'date':'2026-12-08','version':'v0.40','field':'Q, completed over C',
         'source_sha256':{str(p.relative_to(ROOT)):sha256(p.read_bytes()).hexdigest() for p in deps},
@@ -219,4 +262,4 @@ if __name__ == '__main__':
         CERTIFICATE.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     else:
         assert result == json.loads(CERTIFICATE.read_text())
-    print('PASS: every F Jordan point has the entire completion C[[14,x,y]]/(xy,y^2).')
+    print('PASS: F Jordan all-u completion (xy,y^2), negative resonance u!=0 node (xy), positive resonance dimension15.')
