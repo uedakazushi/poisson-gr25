@@ -1,6 +1,6 @@
 # 五様体の既知十九成分の共通定数退化
 
-2026-12-08 / v0.34
+2026-12-08 / v0.39
 
 ## 確定した結論と適用範囲
 
@@ -13,7 +13,7 @@ Q_{\alpha,\beta,\gamma}
 +\beta\partial_c\wedge\partial_e+\gamma\partial_d\wedge\partial_e.
 \]
 
-既知二十成分のうち、一般階数四の **十九成分全てが \(Q_{0,0,0}\) を通る**。より強く、\(L,V\) の二つの十五次元成分を除く十七成分は \(W_0\) 全体を含み、\(L,V\) の稠密 \(H\) 軌道の閉包も定数直線 \(\ell_0=\{Q_{0,0,\gamma}\}\) 全体を含む。
+本ノートで扱う既存二十成分のうち、一般階数四の **十九成分全てが \(Q_{0,0,0}\) を通る**。より強く、\(L,V\) の二つの十五次元成分を除く十七成分は \(W_0\) 全体を含み、\(L,V\) の稠密 \(H\) 軌道の閉包も定数直線 \(\ell_0=\{Q_{0,0,\gamma}\}\) 全体を含む。
 
 従って
 
@@ -37,7 +37,7 @@ Q_{\alpha,\beta,\gamma}
 17\le\dim_{Q_{0,0,0}}\mathcal P_5\le24
 \]
 
-を得る。全成分数は依然 **下界二十** である。未知成分が全て \(Q_{0,0,0}\) を通ること、通過成分が正確十九個であること、\(L,V\) が \(W_0\) 全体を含むことはいずれも主張しない。
+を得る。さらに [E/F新二成分](fivefold_ef_geometry.md) もQ000を通るため、現在の全成分数は **下界二十二**、既知rank4通過成分は二十一である。E/Fの全W0包含・定数交叉は未決である。未知成分が全て \(Q_{0,0,0}\) を通ること、通過成分が正確二十一個であること、\(L,V\) が \(W_0\) 全体を含むことはいずれも主張しない。
 
 証明は主原稿の `thm:fivefold-constant-common-core`、`lem:fivefold-constant-evaluation-dominance`、`prop:fivefold-constant-zero-base-obstruction`。再現資産は [検証器](../scripts/verify_fivefold_constant_core.py) と [証明書](../certificates/fivefold_constant_core.json)。原稿に証明があり、全係数恒等式・非零小行列式を厳密有理数演算または \(\mathbb Q(\sqrt2)\) 上で確認した。形式証明器による検証と包括的新規性確認は行っていない。
 

@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.39",
+  "field": "Q[v], with exact Q(sqrt(3)) specializations",
+  "direct_source_sha256": {
+    "scripts/verify_fivefold_ef_strata.py": "2ea47ecbf92ef04ea964f7431956f9b75f805bc974c3b82b614dd9f4d3d34a7b",
+    "scripts/verify_fivefold_ef_global.py": "a302a4ff84483c045974b801334c9571cb9075bb6b7699b40b504ba2c509e246",
+    "scripts/verify_fivefold_constant_strata.py": "76ad929e785a053b75022378af8e2927149b51fcb321e9a61aee0aaf46344a05"
+  },
+  "all_126_Jacobi_and_all_15_G_directions_retained": true,
+  "families": {
+    "E": {
+      "arithmetic_parameter_theta": "sqrt(3)*(v+24)/12",
+      "grading_conjugation": [
+        [
+          "t",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "t",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "t",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/t",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/t"
+        ]
+      ],
+      "grading_rho": "t",
+      "grading_H_scalar": "t^2",
+      "transformed_parameters": [
+        "u/t^2",
+        "v"
+      ],
+      "all_u_reduced_to_zero_or_one_over_C": true,
+      "normalized_parameter_tables": [
+        {
+          "normalized_u": 0,
+          "Jacobi_blocks": [
+            {
+              "full_matrix_shape": [
+                10,
+                10
+              ],
+              "generic_rank": 6,
+              "nonunit_invariant_factors": [],
+              "degree": 0
+            },
+            {
+              "full_matrix_shape": [
+                50,
+                35
+              ],
+              "generic_rank": 27,
+              "nonunit_invariant_factors": [
+                "v**2 + 48*v + 528"
+              ],
+              "degree": 1
+            },
+            {
+              "full_matrix_shape": [
+                137,
+                45
+              ],
+              "generic_rank": 42,
+              "nonunit_invariant_factors": [
+                "v + 24",
+                "v + 24",
+                "(v + 24)*(v**2 + 48*v + 528)"
+              ],
+              "degree": 2
+            },
+            {
+              "full_matrix_shape": [
+                275,
+                31
+              ],
+              "generic_rank": 31,
+              "nonunit_invariant_factors": [],
+              "degree": 3
+            },
+            {
+              "full_matrix_shape": [
+                314,
+                5
+              ],
+              "generic_rank": 5,
+              "nonunit_invariant_factors": [],
+              "degree": 4
+            }
+          ],
+          "specialized_exact_rank_checks": [
+            {
+              "theta": "0",
+              "v": "-24",
+              "full_tangent_dimension": 18,
+              "independent_exact_rank": 108
+            },
+            {
+              "theta": "+1",
+              "v": "-24 + 4*sqrt(3)",
+              "full_tangent_dimension": 17,
+              "independent_exact_rank": 109
+            },
+            {
+              "theta": "-1",
+              "v": "-24 - 4*sqrt(3)",
+              "full_tangent_dimension": 17,
+              "independent_exact_rank": 109
+            }
+          ],
+          "all_v_orbit_and_family_Smith": [
+            {
+              "full_matrix_shape": [
+                101,
+                15
+              ],
+              "generic_rank": 13,
+              "nonunit_invariant_factors": [],
+              "type": "G"
+            },
+            {
+              "full_matrix_shape": [
+                101,
+                16
+              ],
+              "generic_rank": 13,
+              "nonunit_invariant_factors": [],
+              "type": "H"
+            },
+            {
+              "full_matrix_shape": [
+                101,
+                18
+              ],
+              "generic_rank": 15,
+              "nonunit_invariant_factors": [],
+              "type": "H plus two-plane"
+            }
+          ]
+        },
+        {
+          "normalized_u": 1,
+          "Jacobi_blocks": [
+            {
+              "full_matrix_shape": [
+                786,
+                126
+              ],
+              "generic_rank": 111,
+              "nonunit_invariant_factors": [
+                "v + 24",
+                "v + 24",
+                "(v + 24)*(v**2 + 48*v + 528)"
+              ],
+              "degree": "all"
+            }
+          ],
+          "specialized_exact_rank_checks": [
+            {
+              "theta": "0",
+              "v": "-24",
+              "full_tangent_dimension": 18,
+              "independent_exact_rank": 108
+            },
+            {
+              "theta": "+1",
+              "v": "-24 + 4*sqrt(3)",
+              "full_tangent_dimension": 16,
+              "independent_exact_rank": 110
+            },
+            {
+              "theta": "-1",
+              "v": "-24 - 4*sqrt(3)",
+              "full_tangent_dimension": 16,
+              "independent_exact_rank": 110
+            }
+          ],
+          "all_v_orbit_and_family_Smith": [
+            {
+              "full_matrix_shape": [
+                101,
+                15
+              ],
+              "generic_rank": 13,
+              "nonunit_invariant_factors": [],
+              "type": "G"
+            },
+            {
+              "full_matrix_shape": [
+                101,
+                16
+              ],
+              "generic_rank": 14,
+              "nonunit_invariant_factors": [],
+              "type": "H"
+            },
+            {
+              "full_matrix_shape": [
+                101,
+                18
+              ],
+              "generic_rank": 15,
+              "nonunit_invariant_factors": [],
+              "type": "H plus two-plane"
+            }
+          ]
+        }
+      ],
+      "full_tangent_dimension_off_theta_0_plus_minus_1": 15,
+      "off_exceptional_set_full_regular_uses_component_dimension": true,
+      "all_parameter_G_orbit_dimension": 13,
+      "H_orbit_dimension_u_zero_nonzero": [
+        13,
+        14
+      ],
+      "all_parameter_H_plus_plane_rank": 15,
+      "jump_values_do_not_determine_additional_branches_or_thickness": true
+    },
+    "F": {
+      "arithmetic_parameter_theta": "4*v+7",
+      "grading_conjugation": [
+        [
+          "t",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "t",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "t",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/t",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/t"
+        ]
+      ],
+      "grading_rho": "t",
+      "grading_H_scalar": "t^2",
+      "transformed_parameters": [
+        "u/t^2",
+        "v"
+      ],
+      "all_u_reduced_to_zero_or_one_over_C": true,
+      "normalized_parameter_tables": [
+        {
+          "normalized_u": 0,
+          "Jacobi_blocks": [
+            {
+              "full_matrix_shape": [
+                10,
+                10
+              ],
+              "generic_rank": 6,
+              "nonunit_invariant_factors": [],
+              "degree": 0
+            },
+            {
+              "full_matrix_shape": [
+                50,
+                35
+              ],
+              "generic_rank": 27,
+              "nonunit_invariant_factors": [
+                "(v + 2)*(2*v + 3)/2"
+              ],
+              "degree": 1
+            },
+            {
+              "full_matrix_shape": [
+                137,
+                45
+              ],
+              "generic_rank": 42,
+              "nonunit_invariant_factors": [
+                "(2*v + 3)/2",
+                "(v + 2)*(2*v + 3)*(4*v + 7)/8"
+              ],
+              "degree": 2
+            },
+            {
+              "full_matrix_shape": [
+                275,
+                31
+              ],
+              "generic_rank": 31,
+              "nonunit_invariant_factors": [],
+              "degree": 3
+            },
+            {
+              "full_matrix_shape": [
+                337,
+                5
+              ],
+              "generic_rank": 5,
+              "nonunit_invariant_factors": [],
+              "degree": 4
+            }
+          ],
+          "specialized_exact_rank_checks": [
+            {
+              "theta": "-1",
+              "v": "-2",
+              "full_tangent_dimension": 17,
+              "independent_exact_rank": 109
+            },
+            {
+              "theta": "0",
+              "v": "-7/4",
+              "full_tangent_dimension": 16,
+              "independent_exact_rank": 110
+            },
+            {
+              "theta": "+1",
+              "v": "-3/2",
+              "full_tangent_dimension": 18,
+              "independent_exact_rank": 108
+            }
+          ],
+          "all_v_orbit_and_family_Smith": [
+            {
+              "full_matrix_shape": [
+                105,
+                15
+              ],
+              "generic_rank": 13,
+              "nonunit_invariant_factors": [],
+              "type": "G"
+            },
+            {
+              "full_matrix_shape": [
+                105,
+                16
+              ],
+              "generic_rank": 13,
+              "nonunit_invariant_factors": [],
+              "type": "H"
+            },
+            {
+              "full_matrix_shape": [
+                105,
+                18
+              ],
+              "generic_rank": 15,
+              "nonunit_invariant_factors": [],
+              "type": "H plus two-plane"
+            }
+          ]
+        },
+        {
+          "normalized_u": 1,
+          "Jacobi_blocks": [
+            {
+              "full_matrix_shape": [
+                809,
+                126
+              ],
+              "generic_rank": 111,
+              "nonunit_invariant_factors": [
+                "(2*v + 3)/2",
+                "(v + 2)*(2*v + 3)*(4*v + 7)/8"
+              ],
+              "degree": "all"
+            }
+          ],
+          "specialized_exact_rank_checks": [
+            {
+              "theta": "-1",
+              "v": "-2",
+              "full_tangent_dimension": 16,
+              "independent_exact_rank": 110
+            },
+            {
+              "theta": "0",
+              "v": "-7/4",
+              "full_tangent_dimension": 16,
+              "independent_exact_rank": 110
+            },
+            {
+              "theta": "+1",
+              "v": "-3/2",
+              "full_tangent_dimension": 17,
+              "independent_exact_rank": 109
+            }
+          ],
+          "all_v_orbit_and_family_Smith": [
+            {
+              "full_matrix_shape": [
+                105,
+                15
+              ],
+              "generic_rank": 13,
+              "nonunit_invariant_factors": [],
+              "type": "G"
+            },
+            {
+              "full_matrix_shape": [
+                105,
+                16
+              ],
+              "generic_rank": 14,
+              "nonunit_invariant_factors": [],
+              "type": "H"
+            },
+            {
+              "full_matrix_shape": [
+                105,
+                18
+              ],
+              "generic_rank": 15,
+              "nonunit_invariant_factors": [],
+              "type": "H plus two-plane"
+            }
+          ]
+        }
+      ],
+      "full_tangent_dimension_off_theta_0_plus_minus_1": 15,
+      "off_exceptional_set_full_regular_uses_component_dimension": true,
+      "all_parameter_G_orbit_dimension": 13,
+      "H_orbit_dimension_u_zero_nonzero": [
+        13,
+        14
+      ],
+      "all_parameter_H_plus_plane_rank": 15,
+      "jump_values_do_not_determine_additional_branches_or_thickness": true
+    }
+  },
+  "Singular_required": false,
+  "finite_fields_used": false,
+  "formal_proof_assistant_used": false
+}

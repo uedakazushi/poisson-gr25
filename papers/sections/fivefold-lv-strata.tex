@@ -1,0 +1,184 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.39
+\section{\texorpdfstring{$L,V$}{L,V}交叉の全接階数層別と通常二重交叉領域}
+\label{sec:fivefold-lv-strata}
+
+本節では交叉 $S=D_L\cap D_V$ の被覆
+\eqref{eq:fivefold-LV-intersection-cover}を用い、
+全正ファイバーの接階数が跳躍する集合を完全に決定する。
+さらに、接次元が五である全ての点で混合二次障害を認証し、
+定理\ref{thm:fivefold-LV-full-positive-node}の通常二重交叉領域を明示する。
+以下の全Jacobianとは、全二十五変数における百二十七式の微分を意味する。
+零重み三方向を戻した相対環の層別は扱わない。
+
+\begin{theorem}\label{thm:fivefold-LV-complete-tangent-strata}
+$h=4AB-k$ と置く。
+交叉被覆の全ての点 $(A,B,k)$ における全Jacobian $J$ の階数は、
+次の互いに素な場合分けで尽くされる。
+\begin{equation}\label{eq:fivefold-LV-complete-rank-table}
+\begin{array}{c|c|c}
+\text{条件}&\operatorname{rank}J&\dim T\mathcal P_+\\ \hline
+A=B=k=0&0&25\\
+A=B=0,\ k\ne0&10&15\\
+AB=0,\ (A,B)\ne(0,0),\ k=0&16&9\\
+A=B\ne0,\ k=4A^2&17&8\\
+A=-B\ne0,\ k=-4A^2&18&7\\
+h=0,\ AB(A-B)(A+B)\ne0&19&6\\
+k=0,\ A^2=B^2\ne0&19&6\\
+\text{上記以外}&20&5
+\end{array}
+\end{equation}
+特に通常二重交叉の全領域は
+\begin{equation}\label{eq:fivefold-LV-explicit-node-open}
+\mathcal U=
+\left\{(A,B)\ne(0,0),\quad h\ne0,\quad
+                 (k,A^2-B^2)\ne(0,0)\right\}/\{\pm1\}
+\subset S
+\end{equation}
+である。ここで符号反転は $A,B$ の両方に作用し、$k$ を固定する。
+各 $p\in\mathcal U$ のあるZariski近傍で
+$\mathcal P_+=D_L\cup D_V$ がスキームとして成り立ち、
+\[
+\widehat{\mathcal O}_{\mathcal P_+,p}
+       \simeq\C[[r_1,r_2,r_3,u,v]]/(uv).
+\]
+$S\setminus\mathcal U$ では、この完成局所環との同型は成立しない。
+\end{theorem}
+
+\begin{proof}
+三段階で示す。
+\par\smallskip\noindent\textbf{二変数の余核と階数跳躍の支持。}
+
+被覆上の重み付き拡大
+\[
+              (A,B,k)\longmapsto(\lambda A,\lambda B,\lambda^2k)
+\]
+は、正法座標 $x_i,y_j$ でそれぞれ重み二、四の拡大となる。
+方程式の重みを $d_i\in\{2,3,4,5\}$、正法座標の元の重みを
+$e_j\in\{1,2\}$ とすると、Jacobianの $(i,j)$ 成分は
+上の拡大で $\lambda^{2(d_i-e_j)}$ 倍となる。
+従って $\lambda\ne0$ による拡大は階数を変えない。
+$A\ne0$ では
+\[
+             b=B/A,\qquad c=k/A^2
+\]
+を用いて $(A,B,k)=(1,b,c)$ に正規化できる。
+
+このチャートで、被約和集合の五つの接方向を
+$(t,s,k,Q,\omega)$ の微分として取る。ただし
+\[
+ z=\frac{Q+s^2}{t},\quad j=\omega+3(t-s),\quad
+ \ell=\frac{sj-3Q}{t},\quad n=\frac{j^2+9Q}{t}
+\]
+を全正法座標への埋込みに代入し、$t=1,s=b,Q=\omega=0,k=c$ で微分する。
+五本の接ベクトルを列に持つ $25\times5$ 行列を $K$ とすると、
+\begin{equation}\label{eq:fivefold-LV-strata-kernel}
+ JK=0,\qquad
+ \det K_{(x_{19},x_1,x_{12},x_5,x_{11}),*}=2.
+\end{equation}
+これらは $\mathbf Q[b,c]$ 上の恒等式である。
+従って、この五列を $J$ から除いた $127\times20$ 行列 $J_0$ は、
+全ての特殊化において $J$ と同じ階数を持つ。
+実際、式\eqref{eq:fivefold-LV-strata-kernel}により、除いた五列は
+残る二十列の多項式係数の一次結合で表される。
+
+$R=\mathbf Q[b,c]$ とし、$J_0$ の行が生成する部分加群を
+$M\subset R^{20}$、余核を $N=R^{20}/M$ と置く。
+全式から再構成した行加群の標準基底と、元の全行の零簡約を用い、
+次のideal等式を標数零で検証する。
+\begin{equation}\label{eq:fivefold-LV-strata-annihilator}
+ \sqrt{\operatorname{Ann}_R N}
+      =\bigl((4b-c)c,\ (4b-c)(b^2-1)\bigr).
+\end{equation}
+右辺は
+\[
+              (4b-c)\cap(c,b-1)\cap(c,b+1)
+\]
+に等しい。直線 $c=4b$ と二点 $(b,c)=(\pm1,0)$ は互いに交わらない。
+
+有限生成余核 $N$ の点 $p$ での特殊化が零であることは、Nakayamaの補題により
+$N_p=0$ と同値である。従って階数が二十より小さくなる集合は
+$\operatorname{Supp}N=V(\operatorname{Ann}_R N)$ であり、
+式\eqref{eq:fivefold-LV-strata-annihilator}はこのチャートの階数跳躍集合を尽くす。
+これは有限個の標本から零集合を推定したものではない。
+
+\par\smallskip\noindent\textbf{境界直線と残る軸のSmith標準形。}
+
+跳躍集合上の正確な階数、および $A=0$ に残る点は、
+一変数多項式環上の全Smith標準形から決定する。
+零対角成分を除き、単元因子は一に正規化すると、結果は次の通りである。
+\begin{equation}\label{eq:fivefold-LV-strata-Smith}
+\begin{array}{c|c|l}
+(A,B,k)&\text{単元の本数}&\text{非単元因子}\\ \hline
+(1,v,4v)&16&v,\ v(v-1),\ v^2(v-1)^2(v+1)\\
+(1,v,0)&16&v,\ v,\ v,\ v^2(v-1)^2(v+1)\\
+(0,1,v)&16&v,\ v,\ v,\ v^2\\
+(0,0,v)&0&v,\ v,\ \underbrace{v^2,\ldots,v^2}_{8\text{本}}
+\end{array}
+\end{equation}
+いずれも全百二十七行・二十五列から得た行加群を使う。
+多項式環上の可逆な行列で対角化しているため、全ての複素数 $v$ への特殊化で
+非零対角成分の本数が全階数を与える。
+
+第一行は $h=0$ 上の階数を、第二行は二点 $(b,c)=(\pm1,0)$ の階数を与える。
+$A=0,B\ne0$ は重み付き拡大で第三行へ移り、残る頂点直線は第四行で尽くされる。
+これと式\eqref{eq:fivefold-LV-strata-annihilator}を合わせると、
+表\eqref{eq:fivefold-LV-complete-rank-table}が従う。
+Smith因子の冪はこの一変数族の微分加群の情報であり、
+全正ファイバーの局所primary構造を与えるものではない。
+
+\par\smallskip\noindent\textbf{階数二十の全領域での混合障害。}
+
+$A=1$ では、L枝の $Q$ 方向とV枝の $\omega$ 方向の接ベクトルを
+\[
+ \xi=8\partial_{x_0}-3\partial_{x_3}+\partial_{x_5}-\partial_{y_0},
+ \qquad
+ \eta=6(1-b)\partial_{x_0}+b\partial_{x_3}+\partial_{x_{11}}
+\]
+と取れる。全方程式を $F_i$ とし、
+$\mathcal H_i=\operatorname{Hess}(F_i)(\xi,\eta)$ と置く。
+$J_0$ に $\mathcal H$ を一列加えた行列の行加群から、
+$N^{\mathrm{aug}}=R^{21}/M^{\mathrm{aug}}$ を作る。
+全係数の計算はさらに
+\begin{equation}\label{eq:fivefold-LV-strata-augmented-annihilator}
+       \operatorname{Ann}_R N^{\mathrm{aug}}
+                    =\operatorname{Ann}_R N
+\end{equation}
+を与える。
+従って $J$ の階数が二十である全ての点で拡大行列の階数は二十一であり、
+混合Hessianの像は $\operatorname{coker}J$ で非零となる。
+既知の閉和集合は $t=1$ 上で通常二重交叉なので、
+補題\ref{lem:fivefold-full-node-recognition}により全局所idealが一致する。
+
+$A=0,B\ne0$ では $(A,B,k)=(0,1,v)$ に正規化する。
+$z\ne0$ の被約和集合は
+\[
+ t=\frac{Q+s^2}{z},\quad \ell=\omega'+3(s-z),\quad
+ j=\frac{s\ell+3Q}{z},\quad n=\frac{\ell^2+9Q}{z},\quad Q\omega'=0
+\]
+と書ける。このチャートの横断方向は
+\[
+ \xi'=8\partial_{x_0}+3\partial_{x_{11}}+\partial_{x_{19}}-\partial_{y_0},
+ \qquad \eta'=-6\partial_{x_0}+\partial_{x_3}
+\]
+である。五つの接方向の座標小行列式は
+$(x_5,x_1,x_{12},x_{19},x_3)$ の座標選択で再び二となる。
+対応する二十列と混合Hessianを合わせた行列のSmith形は、
+単元十七本と非単元因子 $v,v,v,v^2$ を持つ。
+従って $v\ne0$ の全ての点で混合障害が非零となり、同じ認証補題を適用できる。
+
+以上で $\mathcal U$ 上の全nodeを得る。
+補集合では表\eqref{eq:fivefold-LV-complete-rank-table}により接次元が五ではないので、
+表示した完成局所環との同型は不可能である。
+これは各特殊層の全完成環や、そこで追加される枝と厚みを決定した結果ではない。
+\end{proof}
+
+\paragraph{検証と適用範囲}
+\path{scripts/verify_fivefold_lv_strata.py} は全百二十七式とJacobianを再構成し、
+既存証明書との一致、重み付き拡大、二つの多項式核と定数小行列式、
+先頭五十二行の標準基底による全百二十七行の零簡約、余核のannihilatorと根基、
+Smith形、全混合Hessianを厳密計算する。
+証明書は \path{certificates/fivefold_lv_strata.json} である。
+計算は有理数係数で行い、有限体・浮動小数点・形式証明器は用いない。
+全局所環への移行には、既知の閉和集合と
+補題\ref{lem:fivefold-full-node-recognition}の証明を併用する。

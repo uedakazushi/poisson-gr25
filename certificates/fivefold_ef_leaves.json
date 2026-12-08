@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.39",
+  "field": "Q(sqrt(3))(u,v) for E, Q(u,v) for F",
+  "direct_source_sha256": {
+    "scripts/verify_fivefold_ef_leaves.py": "88455ee03dc3c16335d3595c00efcba019719031d0dd4528b5694fc6eb204621",
+    "scripts/verify_fivefold_ef_global.py": "a302a4ff84483c045974b801334c9571cb9075bb6b7699b40b504ba2c509e246",
+    "scripts/verify_fivefold_rho_leaves.py": "eeed7f6b39f95282ec8769b74728ccf2db9ba4f00e1311d49da8b945debec0c5",
+    "scripts/verify_fivefold_constant_strata.py": "76ad929e785a053b75022378af8e2927149b51fcb321e9a61aee0aaf46344a05"
+  },
+  "families": {
+    "E": {
+      "parameter_scope": "all u,v in C",
+      "H_dilation_verified": "tau^2 * diag(tau,tau,tau,tau^-1,tau^-1)^* Pi(u,v) = Pi(u/tau^2,v)",
+      "Euler_family": [
+        [
+          34,
+          "v + 16"
+        ],
+        [
+          35,
+          "4*(v + 24)/3"
+        ],
+        [
+          50,
+          "3*(v + 24)/4"
+        ],
+        [
+          51,
+          "v + 18"
+        ],
+        [
+          53,
+          "6"
+        ],
+        [
+          54,
+          "-8"
+        ],
+        [
+          64,
+          "-8"
+        ],
+        [
+          69,
+          "48"
+        ],
+        [
+          83,
+          "-12"
+        ],
+        [
+          89,
+          "48"
+        ],
+        [
+          94,
+          "6"
+        ],
+        [
+          97,
+          "16"
+        ],
+        [
+          101,
+          "6"
+        ],
+        [
+          102,
+          "8"
+        ],
+        [
+          107,
+          "-48"
+        ],
+        [
+          108,
+          "-u"
+        ],
+        [
+          109,
+          "-4*u/3"
+        ],
+        [
+          116,
+          "36"
+        ],
+        [
+          118,
+          "-36"
+        ],
+        [
+          121,
+          "36"
+        ],
+        [
+          122,
+          "3*u/4"
+        ],
+        [
+          123,
+          "u"
+        ]
+      ],
+      "coordinates": [
+        "a/2 - 3*c/8",
+        "d",
+        "d - 3*e/4",
+        "a + sqrt(3)*b + 3*c/4",
+        "a - sqrt(3)*b + 3*c/4"
+      ],
+      "coordinate_Jacobian_determinant": "-9*sqrt(3)/8",
+      "inverse": {
+        "a": "(4*x1 + y2 + y3)/4",
+        "b": "sqrt(3)*(y2 - y3)/6",
+        "c": "-(4*x1 - y2 - y3)/3",
+        "d": "x2",
+        "e": "4*(x2 - y1)/3"
+      },
+      "all_coordinate_inverses_verified": true,
+      "all_ten_brackets_verified": true,
+      "quotient_bracket_x1_x2": "3*u/4",
+      "weight_matrix": [
+        [
+          "0",
+          "72",
+          "72"
+        ],
+        [
+          "24",
+          "-sqrt(3)*(v + 24)",
+          "sqrt(3)*(v + 24)"
+        ]
+      ],
+      "arithmetic_parameter_theta": "sqrt(3)*(v + 24)/12",
+      "kernel_exponents": [
+        "-sqrt(3)*(v + 24)/12",
+        "-1",
+        "1"
+      ],
+      "rank_four_pfaffian_on_y1_y2_nonzero": "1728*y1*y2",
+      "rational_Darboux_pair": [
+        "x1/(72*y2)",
+        "y2"
+      ],
+      "full_rational_centre_uses_manuscript_proof": {
+        "theta_not_rational": "C",
+        "theta=m/n_in_lowest_terms_n_positive": "C(y3^n/(y1^m*y2^n))"
+      },
+      "leaf_open": "A2_(x1,x2) x Gm3_(y1,y2,y3)",
+      "rational_theta_leaves_uses_proof": "each Casimir fibre is A2 x Gm2",
+      "irrational_theta_leaves_uses_proof": "all leaves meeting the displayed open are Zariski dense"
+    },
+    "F": {
+      "parameter_scope": "all u in C and v != -7/4; Jordan parameter treated separately",
+      "H_dilation_verified": "tau^2 * diag(tau,tau,tau,tau^-1,tau^-1)^* Pi(u,v) = Pi(u/tau^2,v)",
+      "Euler_family": [
+        [
+          29,
+          "1"
+        ],
+        [
+          32,
+          "-v - 2"
+        ],
+        [
+          34,
+          "v + 1"
+        ],
+        [
+          35,
+          "v + 2"
+        ],
+        [
+          48,
+          "-v - 2"
+        ],
+        [
+          50,
+          "v + 2"
+        ],
+        [
+          51,
+          "v + 1"
+        ],
+        [
+          64,
+          "-1"
+        ],
+        [
+          69,
+          "1"
+        ],
+        [
+          89,
+          "1"
+        ],
+        [
+          94,
+          "1"
+        ],
+        [
+          107,
+          "-1"
+        ],
+        [
+          108,
+          "-u"
+        ],
+        [
+          109,
+          "-u"
+        ],
+        [
+          116,
+          "1"
+        ],
+        [
+          118,
+          "-1"
+        ],
+        [
+          121,
+          "1"
+        ],
+        [
+          122,
+          "u"
+        ],
+        [
+          123,
+          "u"
+        ]
+      ],
+      "coordinates": [
+        "a/3 - 2*c/3",
+        "b*v/3 + d",
+        "a + 2*b + c",
+        "b - d + e",
+        "-b*(2*v + 3) + (a + c)*(v + 2)"
+      ],
+      "coordinate_Jacobian_determinant": "-4*v - 7",
+      "inverse": {
+        "a": "(12*v*x1 + 4*v*y1 + 21*x1 + 6*y1 + 4*y3)/(3*(4*v + 7))",
+        "b": "(v*y1 + 2*y1 - y3)/(4*v + 7)",
+        "c": "-(12*v*x1 - 2*v*y1 + 21*x1 - 3*y1 - 2*y3)/(3*(4*v + 7))",
+        "d": "(-v**2*y1 + 12*v*x2 - 2*v*y1 + v*y3 + 21*x2)/(3*(4*v + 7))",
+        "e": "(-v**2*y1 + 12*v*x2 - 5*v*y1 + 12*v*y2 + v*y3 + 21*x2 - 6*y1 + 21*y2 + 3*y3)/(3*(4*v + 7))"
+      },
+      "all_coordinate_inverses_verified": true,
+      "all_ten_brackets_verified": true,
+      "quotient_bracket_x1_x2": "u",
+      "weight_matrix": [
+        [
+          "2",
+          "0",
+          "2"
+        ],
+        [
+          "-2*(v + 2)",
+          "1",
+          "2*v + 3"
+        ]
+      ],
+      "arithmetic_parameter_theta": "4*v + 7",
+      "kernel_exponents": [
+        "-1",
+        "-4*v - 7",
+        "1"
+      ],
+      "rank_four_pfaffian_on_y1_y2_nonzero": "-2*y1*y2",
+      "rational_Darboux_pair": [
+        "x1/(2*y1)",
+        "y1"
+      ],
+      "full_rational_centre_uses_manuscript_proof": {
+        "theta_not_rational": "C",
+        "theta=m/n_in_lowest_terms_n_positive": "C(y3^n/(y1^n*y2^m))"
+      },
+      "leaf_open": "A2_(x1,x2) x Gm3_(y1,y2,y3)",
+      "rational_theta_leaves_uses_proof": "each Casimir fibre is A2 x Gm2",
+      "irrational_theta_leaves_uses_proof": "all leaves meeting the displayed open are Zariski dense"
+    },
+    "F_Jordan": {
+      "parameter_v": "-7/4",
+      "parameter_u": "arbitrary complex number",
+      "coordinates": [
+        "a/3 - 2*c/3",
+        "-7*b/12 + d",
+        "a + 2*b + c",
+        "b - d + e",
+        "(a - 3*b/2 + c)/(a + 2*b + c)"
+      ],
+      "inverse": {
+        "a": "(21*x + 8*y*zeta + 6*y)/21",
+        "b": "-2*y*(zeta - 1)/7",
+        "c": "-(21*x - 4*y*zeta - 3*y)/21",
+        "d": "-(-6*D + y*zeta - y)/6",
+        "e": "(42*D + 42*w + 5*y*zeta - 5*y)/42"
+      },
+      "all_coordinate_inverses_verified": true,
+      "all_ten_brackets_verified": true,
+      "Poisson_matrix": [
+        [
+          "0",
+          "u",
+          "2*y",
+          "0",
+          "0"
+        ],
+        [
+          "-u",
+          "0",
+          "-y/2",
+          "w",
+          "7/8"
+        ],
+        [
+          "-2*y",
+          "y/2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-w",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-7/8",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "rank_four_pfaffian_on_y_w_nonzero": "-2*w*y",
+      "kernel_one_form": "d zeta - (7/8) d w/w",
+      "holomorphic_first_integral": "exp(8*zeta/7)/w",
+      "full_rational_centre_uses_manuscript_proof": "C",
+      "leaf_open": "A2_(x,D) x Gm2_(y,w) x A1_zeta",
+      "all_open_leaves_uses_proof": "connected holomorphic fibres, analytically A3 x Gm, Zariski dense",
+      "rational_Darboux_pair": [
+        "x/(2*y)",
+        "y"
+      ]
+    }
+  },
+  "whole_dense_affine_planes_not_only_samples": true,
+  "all_finite_parameters_covered_with_Jordan_specialization": true,
+  "full_projective_boundary_leaf_classification_not_claimed": true,
+  "formal_proof_assistant_not_used": true
+}

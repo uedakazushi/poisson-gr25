@@ -1,0 +1,221 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.39
+\section{三次元成分E/Fの稠密開の一次Lie--Poisson表示}
+\label{sec:fivefold-ef-linear-family}
+
+定理\ref{thm:fivefold-lv-graph-extra-components}の二成分 $D_E,D_F$ について、
+指定標本だけでなく、稠密開全体の全Euler係数を有理な群元で一次斉次にする。
+ここで得るLie代数の同型と、射影五様体の自己同型による大域Poisson構造の同型は区別する。
+
+\subsection{有理な群元と全パラメータの十括弧}
+
+$D_E$ には自由座標 $(t,z,s)$ を取り、七座標への埋込みを
+\begin{equation}\label{eq:fivefold-ef-E-parameters}
+ (t,s,j,z,\ell,n,k)=(t,s,s-t,z,z-s,t+z-2s,4s)
+\end{equation}
+と書く。一方、$D_F$ の $z\ne0$ では
+\[
+ w=z,\qquad \gamma=\frac{s+\ell-z}{z},\qquad
+ \delta=\frac{7s-\ell+z}{z}
+\]
+を座標とする。
+\[
+ \alpha=\frac{\gamma+\delta}{8},\qquad
+ \beta=1+\frac{7\gamma-\delta}{8},\qquad
+ \nu=3-2\beta+\beta^2-2\alpha\beta-3\alpha^2
+\]
+と置けば、その逆表示は
+\begin{equation}\label{eq:fivefold-ef-F-parameters}
+ (t,s,j,z,\ell,n,k)=(w,w\alpha,-w\beta,w,w\beta,w\nu,4w\alpha)
+\end{equation}
+である。これらの点から全Euler空間へ復元したPoisson構造を、それぞれ
+$\Pi_E(t,z,s),\Pi_F(w,\gamma,\delta)$ と書く。
+
+\begin{theorem}\label{thm:fivefold-ef-rational-linearization}
+固定の階数四交代形式 $\Omega$ に対し、
+\begin{equation}\label{eq:fivefold-ef-Q}
+ Q(t,z,r)=
+ \begin{pmatrix}
+ 1&0&0&0&0\\
+ 0&1&0&0&-1/(2t)\\
+ 0&0&1&r&0\\
+ z&0&0&1&0\\
+ 0&t&0&0&1/2
+ \end{pmatrix}
+\end{equation}
+は $Q^T\Omega Q=\Omega$、$\det Q=1$ を満たし、根基ベクトル $e_2$ を固定する。
+従って五様体の自己同型を定める。
+
+$D_E$ では $t\ne0$ 上で $Q_E=Q(t,z,0)$ とすると、
+$Q_E^*\Pi_E$ は標準チャート $(a,b,c,d,e)$ で一次斉次となる。
+$L=za+tc$ と書くと、その十括弧は
+\begin{equation}\label{eq:fivefold-ef-E-linear-brackets}
+\begin{aligned}
+ \{a,b\}&=2tb,& \{a,c\}&=2L,& \{b,c\}&=2zb,\\
+ \{a,d\}=\{a,e\}&=4tb,&
+ \{b,d\}=\{b,e\}&=2L,&
+ \{c,d\}=\{c,e\}&=4zb,\\
+ \{d,e\}&=8s(e-d).&&&
+\end{aligned}
+\end{equation}
+
+$D_F$ では $w\delta\ne0$ 上で
+$Q_F=Q(w,w,\gamma/(w\delta))$ とすると、同様に一次斉次となる。
+今度は $L=a+c$ と書き、十括弧は
+\begin{equation}\label{eq:fivefold-ef-F-linear-brackets}
+\begin{aligned}
+ \{a,b\}=\{b,c\}&=2wb,&\{a,c\}&=2wL,\\
+ \{a,d\}=\{c,e\}&=4wb,&
+ \{a,e\}=\{c,d\}&=2w(\gamma+2)b,\\
+ \{b,d\}=\{b,e\}&=w(2L-\gamma b),&&\\
+ \{d,e\}&=-w\bigl(\gamma(\delta-\gamma)b+2\gamma L+\delta(d-e)\bigr).&&
+\end{aligned}
+\end{equation}
+で与えられる。
+\end{theorem}
+
+\begin{proof}
+行列\eqref{eq:fivefold-ef-Q}の三恒等式は直接の行列積で確認できる。
+七座標の表示\eqref{eq:fivefold-ef-E-parameters}、
+\eqref{eq:fivefold-ef-F-parameters}を、全二十五正法座標の埋込み
+\eqref{eq:fivefold-LV-seven-coordinate-embedding}へ代入する。
+全百二十六方向の三角的な像消去をパラメータ多項式環上で行うと、
+元のEuler係数はEでは四十八個、Fでは五十二個の非零多項式となる。
+その全Jacobi係数が恒等的に零となることも直接確認する。
+
+これに $Q_E,Q_F$ の全Euler引戻しを施すと、それぞれ十八個、二十一個の非零係数が残り、
+すべて一次の重みを持つ。
+標準チャートへ制限した全十係数は
+\eqref{eq:fivefold-ef-E-linear-brackets}、\eqref{eq:fivefold-ef-F-linear-brackets}
+に一致する。逆行列の全Euler作用でも元の係数を復元する。
+これは $\Q(t,z,s)$、$\Q(w,\gamma,\delta)$ 上での恒等式計算であり、
+数値標本からの補間ではない。
+必要な分母はそれぞれ $t$、$w\delta$ の冪だけなので、記載した開全体で成立する。
+再現可能な全係数と恒等式は
+\texttt{verify\_fivefold\_ef\_linear\_family.py}で生成・照合する。
+\end{proof}
+
+\subsection{分裂した五次元Lie代数と重み}
+
+一次関数の空間をPoisson括弧でLie代数 $\mathfrak g$ とみなす。
+以下で $\C^2\ltimes\C^3$ は、両因子が可換である半直積を表す。
+
+\begin{proposition}\label{prop:fivefold-ef-split-Lie}
+上記の一次化の開では、両族とも有理な線形座標で
+$\mathfrak g\simeq\C^2\ltimes\C^3$ と表示できる。
+可換商の可換な持ち上げは共通して
+\[
+ A=a,\qquad D=d-2b
+\]
+である。
+Eでは可換idealの基底を $(b,L,d-e)$、Fでは $(b,L,d-e+\gamma b)$ と取ると、
+商の作用行列はそれぞれ
+\begin{align}
+ E:\quad
+ T_A&=\operatorname{diag}(2t,2t,0),&
+ T_D&=\begin{pmatrix}0&-8tz&0\\-2&0&0\\0&0&8s\end{pmatrix},
+ \label{eq:fivefold-ef-E-actions}\\
+ F:\quad
+ T_A&=\operatorname{diag}(2w,2w,0),&
+ T_D&=w\begin{pmatrix}\gamma&-2(\gamma+4)&0\\-2&0&0\\0&0&\delta\end{pmatrix}.
+ \label{eq:fivefold-ef-F-actions}
+\end{align}
+従ってEでは $s\ne0$ のとき導来代数は三次元、中心は零であり、
+$s=0$ では導来代数は二次元、中心は $\C(d-e)$ である。
+Fではこの開全体で導来代数は三次元、中心は零である。
+\end{proposition}
+
+\begin{proof}
+表示した五つの一次関数の座標変換の行列式は、Eでは $-t$、Fでは $-1$ である。
+十括弧へ代入すると、idealの三基底は互いに可換、$\{A,D\}=0$ となり、
+残る作用は\eqref{eq:fivefold-ef-E-actions}、\eqref{eq:fivefold-ef-F-actions}に等しい。
+第一作用は最初の二基底で可逆、第二作用は第三基底にそれぞれ $8s,w\delta$ で作用する。
+これが導来代数の次元を与える。
+中心元の商成分は、二つの作用行列の線形独立性から零である。
+ideal内の共通核を取ると、記載した中心を得る。
+\end{proof}
+
+Eで $tz\ne0$ とし、$q^2=tz$ を選ぶ。
+\[
+ (Y_0,Y_-,Y_+)=(d-e,L+2qb,L-2qb)
+\]
+はidealの同時固有基底となり、$\{A,Y_i\},\{D,Y_i\}$ の重み行列は
+\begin{equation}\label{eq:fivefold-ef-E-weights}
+ W_E=\begin{pmatrix}0&2t&2t\\8s&-4q&4q\end{pmatrix}.
+\end{equation}
+この座標変換の行列式は $-4qt$ である。
+$s\ne0$ なら列の唯一の関係は $(-q/s,-1,1)$ によって生成される。
+有理な群元による一次化および半直積への分裂と、
+この二次拡大上での同時対角化を区別する。
+
+Fで $\gamma+8\ne0$ なら
+\[
+ (Y_-,Y_0,Y_+)=
+ \left(L+2b,\ d-e+\gamma b,\ L-\frac{\gamma+4}{2}b\right)
+\]
+を取り、
+\begin{equation}\label{eq:fivefold-ef-F-weights}
+ W_F=\begin{pmatrix}2w&0&2w\\-4w&w\delta&w(\gamma+4)\end{pmatrix}
+\end{equation}
+を得る。座標変換の行列式は $(\gamma+8)/2$ であり、列の関係は
+$(-1,-(\gamma+8)/\delta,1)$ で生成される。
+いずれの重み表示も、\eqref{eq:fivefold-ef-E-actions}、
+\eqref{eq:fivefold-ef-F-actions}の二次行列の固有ベクトルを代入して直接確認できる。
+
+除いた因子 $\gamma+8$ は実際のJordan退化を表す。
+$\gamma=-8$ では $(Y,Z,Y_0)=(L+2b,b,d-e-8b)$ がidealの基底であり、
+$A$ は $Y,Z$ に $2w$、$Y_0$ に零で作用する。
+$D$ の $Y,Z$ 上の作用は
+\begin{equation}\label{eq:fivefold-ef-F-Jordan}
+ w\begin{pmatrix}-4&-2\\0&-4\end{pmatrix},
+\end{equation}
+$Y_0$ 上の作用は $w\delta$ である。
+$w\ne0$ なので非自明なJordanブロックが残り、同時対角化はできない。
+これは一次化から除かれた $\delta=0$ の層とは異なる。
+
+\subsection{一般安定化群の連結成分に現れる二次元加法群}
+
+\begin{proposition}\label{prop:fivefold-ef-generic-Ga2}
+上記の一次表示で
+\[
+ N_E=E_{03}-\frac ztE_{14},\qquad N_F=E_{03}-E_{14},\qquad
+ M=E_{23}+E_{24}
+\]
+と置く。ここで $E_{ij}$ は五次行列の行列単位である。
+各族の全安定化群は
+\[
+ U(u,v)=I+uN+vM\qquad (u,v\in\C)
+\]
+という二次元加法群を含み、一般点ではその単位成分がこの群に等しい。
+有限成分の尽性はここでは主張しない。
+\end{proposition}
+
+\begin{proof}
+$N^2=M^2=NM=MN=0$ であり、$U(u,v)$ は $\Omega$ と根基を保存する。
+全Euler係数の恒等式 $U(u,v)^*\Pi=\Pi$ を両族について確認する。
+従って一般 $G$ 軌道の次元は高々十三である。
+Eの $(t,z,s)=(4,3,1)$、Fの $(w,\gamma,\delta)=(1,-1,1)$ では、
+全十五Lie方向から計算した軌道次元が十三となる。
+よって各既約パラメータ空間の稠密開で安定化群の次元は二となる。
+包含された連結二次元群 $\mathbf G_a^2$ は、その単位成分に一致する。
+\end{proof}
+
+後の群型比較に使う行列も記す。
+根基を除いた四次元空間で、$N$ の対称ブロックと $M$ の根基への共変ベクトルは
+\[
+ S_E=\operatorname{diag}(1,-z/t),\qquad S_F=\operatorname{diag}(1,-1),
+ \qquad r=(1,1)
+\]
+である。Eの $tz\ne0$ 上では
+\begin{equation}\label{eq:fivefold-ef-Ga2-contraction}
+ rS_E^{-1}r^T=\frac{z-t}{z},\qquad rS_F^{-1}r^T=0.
+\end{equation}
+特にE側の零条件は七座標では $n=2\ell$ であり、$D_E\cap D_F$ の平面に一致する。
+この式と全群作用の検証を保持するが、Lie代数の重みだけから大域成分の帰属を決めない。
+
+\paragraph{検証と適用範囲}
+\texttt{scripts/verify\_fivefold\_ef\_linear\_family.py}は、
+全パラメータのEuler復元、全Jacobi、群元と逆元の全作用、十括弧、
+半直積座標、二つの重み表示、Jordan層、二次元加法群の全作用を厳密計算する。
+証明書は\texttt{certificates/fivefold\_ef\_linear\_family.json}である。
+Eの $t=0$、Fの $z(7s-\ell+z)=0$ の全局所構造や全軌道は、この表示の結論に含めない。

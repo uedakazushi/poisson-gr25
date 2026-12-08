@@ -1,0 +1,1180 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.39",
+  "field": "Q; the E diagonalization adjoins q with q^2=t*z",
+  "whole_parameter_identities_not_sample_interpolation": true,
+  "all_126_intrinsic_Euler_directions_retained": true,
+  "direct_source_sha256": {
+    "scripts/verify_fivefold_ef_linear_family.py": "17123facbc86265fa8bf2d2e979fde3481f4af54ef9fb50aa42e12ad2c18788f",
+    "scripts/verify_fivefold_lv_orbit_boundary.py": "c81346808fbee33ade0e11391d9ad3f1df645b6bc2dc2044570516693e01eb14",
+    "scripts/verify_fivefold_cubic_obstructions.py": "1d1a8ba8cda96988a6b696b00375c1a6a8ea838e388d9f2efcb9db7bed52ca94",
+    "scripts/verify_fivefold_rho_stabilizers.py": "4682e6e2c5de14dc27d9d630dd5faf9e52685ff0ea6340a7bb8bd8cdb7bc73ce",
+    "scripts/verify_fivefold_rho_leaves.py": "eeed7f6b39f95282ec8769b74728ccf2db9ba4f00e1311d49da8b945debec0c5"
+  },
+  "families": {
+    "E": {
+      "parameter_names": [
+        "t",
+        "z",
+        "s"
+      ],
+      "common_t_s_j_z_ell_n_k": [
+        "t",
+        "s",
+        "-t + s",
+        "z",
+        "z - s",
+        "t + z - 2*s",
+        "4*s"
+      ],
+      "positive_25_coordinates": [
+        "0",
+        "2*s",
+        "-2*s",
+        "z - 2*s",
+        "0",
+        "z",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-t + 2*s",
+        "4*s",
+        "0",
+        "0",
+        "2*s",
+        "0",
+        "0",
+        "0",
+        "t",
+        "0",
+        "0",
+        "-t*z",
+        "0",
+        "0"
+      ],
+      "source_full_Euler_coordinates": [
+        [
+          1,
+          "-3*t*z**2"
+        ],
+        [
+          5,
+          "-z**2"
+        ],
+        [
+          7,
+          "3*t**2*z**2"
+        ],
+        [
+          12,
+          "-t**2*z"
+        ],
+        [
+          14,
+          "-2*s*t - t*z"
+        ],
+        [
+          16,
+          "-2*t*z**2"
+        ],
+        [
+          17,
+          "2*s*z"
+        ],
+        [
+          19,
+          "t*z"
+        ],
+        [
+          21,
+          "3*t**2*z"
+        ],
+        [
+          24,
+          "t*z**2"
+        ],
+        [
+          25,
+          "2*s*z + t*z"
+        ],
+        [
+          27,
+          "2*s*t - 3*t*z"
+        ],
+        [
+          28,
+          "2*s*z - 3*t*z"
+        ],
+        [
+          30,
+          "-4*s*z"
+        ],
+        [
+          34,
+          "-2*s + z"
+        ],
+        [
+          35,
+          "z"
+        ],
+        [
+          39,
+          "-t**2"
+        ],
+        [
+          40,
+          "2*t**2*z"
+        ],
+        [
+          42,
+          "-2*s*t"
+        ],
+        [
+          45,
+          "-t*z"
+        ],
+        [
+          47,
+          "-4*s*t"
+        ],
+        [
+          50,
+          "t"
+        ],
+        [
+          51,
+          "-2*s + t"
+        ],
+        [
+          52,
+          "t*z"
+        ],
+        [
+          53,
+          "2*s"
+        ],
+        [
+          54,
+          "-2*s"
+        ],
+        [
+          57,
+          "2*t*z**2"
+        ],
+        [
+          61,
+          "2*s*z"
+        ],
+        [
+          62,
+          "-t*z"
+        ],
+        [
+          64,
+          "-2*s + z"
+        ],
+        [
+          66,
+          "-z**2"
+        ],
+        [
+          69,
+          "z"
+        ],
+        [
+          71,
+          "2*t**2*z"
+        ],
+        [
+          77,
+          "-t*z"
+        ],
+        [
+          82,
+          "t*z"
+        ],
+        [
+          83,
+          "-4*s"
+        ],
+        [
+          91,
+          "-2*s*t"
+        ],
+        [
+          93,
+          "t*z"
+        ],
+        [
+          94,
+          "2*s - t"
+        ],
+        [
+          95,
+          "-t*z"
+        ],
+        [
+          97,
+          "4*s"
+        ],
+        [
+          101,
+          "2*s"
+        ],
+        [
+          102,
+          "2*s"
+        ],
+        [
+          105,
+          "1"
+        ],
+        [
+          106,
+          "1"
+        ],
+        [
+          111,
+          "-t**2"
+        ],
+        [
+          116,
+          "t"
+        ],
+        [
+          125,
+          "1"
+        ]
+      ],
+      "all_intrinsic_Jacobi_coefficients_zero_as_polynomials": true,
+      "symplectic_change": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1/(2*t)"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "z",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "t",
+          "0",
+          "0",
+          "1/2"
+        ]
+      ],
+      "change_preserves_rank_four_form_radical_and_determinant_one": true,
+      "canonical_full_Euler_coordinates": [
+        [
+          34,
+          "2*(-s + z)"
+        ],
+        [
+          35,
+          "2*z"
+        ],
+        [
+          50,
+          "2*t"
+        ],
+        [
+          51,
+          "-2*(s - t)"
+        ],
+        [
+          53,
+          "2*s"
+        ],
+        [
+          54,
+          "-2*s"
+        ],
+        [
+          64,
+          "-2*s"
+        ],
+        [
+          69,
+          "z"
+        ],
+        [
+          83,
+          "-4*s"
+        ],
+        [
+          89,
+          "z"
+        ],
+        [
+          94,
+          "2*s"
+        ],
+        [
+          97,
+          "4*s"
+        ],
+        [
+          101,
+          "2*s"
+        ],
+        [
+          102,
+          "2*s"
+        ],
+        [
+          107,
+          "-z"
+        ],
+        [
+          116,
+          "t"
+        ],
+        [
+          118,
+          "-t"
+        ],
+        [
+          121,
+          "t"
+        ]
+      ],
+      "full_Euler_pullback_and_inverse_checked": true,
+      "canonical_only_weight_one": true,
+      "linear_Poisson_upper": {
+        "ab": "2*b*t",
+        "ac": "2*(a*z + c*t)",
+        "ad": "4*b*t",
+        "ae": "4*b*t",
+        "bc": "2*b*z",
+        "bd": "2*(a*z + c*t)",
+        "be": "2*(a*z + c*t)",
+        "cd": "4*b*z",
+        "ce": "4*b*z",
+        "de": "-8*s*(d - e)"
+      },
+      "Lie_normal_form": {
+        "linearization_open": "t != 0",
+        "diagonalization_open": "t*z != 0; q^2=t*z",
+        "actual_derived_ideal_has_dimension_three_on": "s*t != 0",
+        "derived_dimension_on_s_zero_t_nonzero": 2,
+        "center_on_t_nonzero": "C*(d-e) if s=0; zero otherwise",
+        "square_root_extension": "Q(t,z,s)[q]/(q^2-t*z)",
+        "joint_weight_relation_on_s_nonzero": [
+          "-q/s",
+          "-1",
+          "1"
+        ],
+        "rational_split_coordinates": [
+          "a",
+          "-2*b + d",
+          "b",
+          "a*z + c*t",
+          "d - e"
+        ],
+        "rational_split_change_determinant": "-t",
+        "two_quotient_actions": [
+          [
+            [
+              "2*t",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2*t",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          [
+            [
+              "0",
+              "-8*t*z",
+              "0"
+            ],
+            [
+              "-2",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "8*s"
+            ]
+          ]
+        ],
+        "diagonal_coordinates": [
+          "a",
+          "-2*b + d",
+          "d - e",
+          "a*z + 2*b*q + c*t",
+          "a*z - 2*b*q + c*t"
+        ],
+        "diagonal_change_determinant": "-4*q*t",
+        "joint_weight_matrix": [
+          [
+            "0",
+            "2*t",
+            "2*t"
+          ],
+          [
+            "8*s",
+            "-4*q",
+            "4*q"
+          ]
+        ],
+        "all_linear_coordinate_bracket_identities_checked": true
+      },
+      "two_Ga_generators": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-z/t"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "whole_two_parameter_unipotent_action_checked": true,
+      "generic_G_orbit_dimension": 13,
+      "generic_G_stabilizer_identity_component": "Ga2",
+      "rank13_witness_parameters": {
+        "t": "4",
+        "z": "3",
+        "s": "1"
+      },
+      "rank13_witness_selected_G_columns": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "symmetric_block": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "-z/t"
+        ]
+      ],
+      "radical_covector": [
+        "1",
+        "1"
+      ],
+      "radical_covector_inverse_symmetric_contraction": "(-t + z)/z",
+      "contraction_defined_on": "t*z != 0",
+      "full_finite_stabilizer_not_computed": true
+    },
+    "F": {
+      "parameter_names": [
+        "w",
+        "gamma",
+        "delta"
+      ],
+      "common_t_s_j_z_ell_n_k": [
+        "w",
+        "1/8*w*gamma + 1/8*w*delta",
+        "-7/8*w*gamma + 1/8*w*delta - w",
+        "w",
+        "7/8*w*gamma - 1/8*w*delta + w",
+        "1/2*w*gamma^2 - 1/2*w*gamma*delta - 1/4*w*gamma - 1/4*w*delta + 2*w",
+        "1/2*w*gamma + 1/2*w*delta"
+      ],
+      "positive_25_coordinates": [
+        "1/2*w*gamma^2 - 1/2*w*gamma*delta",
+        "1/4*w*gamma + 1/4*w*delta",
+        "-1/4*w*gamma - 1/4*w*delta",
+        "3/4*w*gamma - 1/4*w*delta + w",
+        "0",
+        "w",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-3/4*w*gamma + 1/4*w*delta - w",
+        "1/2*w*gamma + 1/2*w*delta",
+        "0",
+        "0",
+        "1/4*w*gamma + 1/4*w*delta",
+        "0",
+        "0",
+        "0",
+        "w",
+        "0",
+        "0",
+        "-w^2",
+        "0",
+        "0"
+      ],
+      "source_full_Euler_coordinates": [
+        [
+          1,
+          "-3*w**3"
+        ],
+        [
+          5,
+          "-w**2"
+        ],
+        [
+          7,
+          "3*w**4"
+        ],
+        [
+          12,
+          "-w**3"
+        ],
+        [
+          14,
+          "-delta*w**2/4 + 3*gamma*w**2/4 - w**2"
+        ],
+        [
+          16,
+          "-2*w**3"
+        ],
+        [
+          17,
+          "delta*w**2/4 + gamma*w**2/4"
+        ],
+        [
+          19,
+          "w**2"
+        ],
+        [
+          21,
+          "3*w**3"
+        ],
+        [
+          24,
+          "w**3"
+        ],
+        [
+          25,
+          "delta*w**2/4 - 3*gamma*w**2/4 + w**2"
+        ],
+        [
+          26,
+          "-4*gamma*w**2"
+        ],
+        [
+          27,
+          "delta*w**2/4 - 3*gamma*w**2/4 - 3*w**2"
+        ],
+        [
+          28,
+          "delta*w**2/4 - 3*gamma*w**2/4 - 3*w**2"
+        ],
+        [
+          29,
+          "-delta*gamma*w/2 + gamma**2*w/2"
+        ],
+        [
+          30,
+          "-delta*w**2/2 - gamma*w**2/2"
+        ],
+        [
+          32,
+          "2*gamma*w"
+        ],
+        [
+          34,
+          "-delta*w/4 + 3*gamma*w/4 + w"
+        ],
+        [
+          35,
+          "w"
+        ],
+        [
+          39,
+          "-w**2"
+        ],
+        [
+          40,
+          "2*w**3"
+        ],
+        [
+          42,
+          "-delta*w**2/4 - gamma*w**2/4"
+        ],
+        [
+          45,
+          "-w**2"
+        ],
+        [
+          47,
+          "-delta*w**2/2 - gamma*w**2/2"
+        ],
+        [
+          48,
+          "2*gamma*w"
+        ],
+        [
+          50,
+          "w"
+        ],
+        [
+          51,
+          "-delta*w/4 + 3*gamma*w/4 + w"
+        ],
+        [
+          52,
+          "w**2"
+        ],
+        [
+          53,
+          "delta*w/4 + gamma*w/4"
+        ],
+        [
+          54,
+          "-delta*w/4 - gamma*w/4"
+        ],
+        [
+          57,
+          "2*w**3"
+        ],
+        [
+          61,
+          "delta*w**2/4 + gamma*w**2/4"
+        ],
+        [
+          62,
+          "-w**2"
+        ],
+        [
+          64,
+          "-delta*w/4 + 3*gamma*w/4 + w"
+        ],
+        [
+          66,
+          "-w**2"
+        ],
+        [
+          69,
+          "w"
+        ],
+        [
+          71,
+          "2*w**3"
+        ],
+        [
+          77,
+          "-w**2"
+        ],
+        [
+          82,
+          "w**2"
+        ],
+        [
+          83,
+          "-delta*w/2 - gamma*w/2"
+        ],
+        [
+          91,
+          "-delta*w**2/4 - gamma*w**2/4"
+        ],
+        [
+          93,
+          "w**2"
+        ],
+        [
+          94,
+          "delta*w/4 - 3*gamma*w/4 - w"
+        ],
+        [
+          95,
+          "-w**2"
+        ],
+        [
+          97,
+          "delta*w/2 + gamma*w/2"
+        ],
+        [
+          101,
+          "delta*w/4 + gamma*w/4"
+        ],
+        [
+          102,
+          "delta*w/4 + gamma*w/4"
+        ],
+        [
+          105,
+          "1"
+        ],
+        [
+          106,
+          "1"
+        ],
+        [
+          111,
+          "-w**2"
+        ],
+        [
+          116,
+          "w"
+        ],
+        [
+          125,
+          "1"
+        ]
+      ],
+      "all_intrinsic_Jacobi_coefficients_zero_as_polynomials": true,
+      "symplectic_change": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1/(2*w)"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "gamma/(delta*w)",
+          "0"
+        ],
+        [
+          "w",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "w",
+          "0",
+          "0",
+          "1/2"
+        ]
+      ],
+      "change_preserves_rank_four_form_radical_and_determinant_one": true,
+      "canonical_full_Euler_coordinates": [
+        [
+          29,
+          "-gamma*w*(delta - gamma)/2"
+        ],
+        [
+          32,
+          "2*gamma*w"
+        ],
+        [
+          34,
+          "-w*(delta - 3*gamma - 8)/4"
+        ],
+        [
+          35,
+          "2*w"
+        ],
+        [
+          48,
+          "2*gamma*w"
+        ],
+        [
+          50,
+          "2*w"
+        ],
+        [
+          51,
+          "-w*(delta - 3*gamma - 8)/4"
+        ],
+        [
+          53,
+          "w*(delta + gamma)/4"
+        ],
+        [
+          54,
+          "-w*(delta + gamma)/4"
+        ],
+        [
+          64,
+          "-w*(delta - 3*gamma)/4"
+        ],
+        [
+          69,
+          "w"
+        ],
+        [
+          83,
+          "-w*(delta + gamma)/2"
+        ],
+        [
+          89,
+          "w"
+        ],
+        [
+          94,
+          "w*(delta - 3*gamma)/4"
+        ],
+        [
+          97,
+          "w*(delta + gamma)/2"
+        ],
+        [
+          101,
+          "w*(delta + gamma)/4"
+        ],
+        [
+          102,
+          "w*(delta + gamma)/4"
+        ],
+        [
+          107,
+          "-w"
+        ],
+        [
+          116,
+          "w"
+        ],
+        [
+          118,
+          "-w"
+        ],
+        [
+          121,
+          "w"
+        ]
+      ],
+      "full_Euler_pullback_and_inverse_checked": true,
+      "canonical_only_weight_one": true,
+      "linear_Poisson_upper": {
+        "ab": "2*b*w",
+        "ac": "2*w*(a + c)",
+        "ad": "4*b*w",
+        "ae": "2*b*w*(gamma + 2)",
+        "bc": "2*b*w",
+        "bd": "w*(2*a - b*gamma + 2*c)",
+        "be": "w*(2*a - b*gamma + 2*c)",
+        "cd": "2*b*w*(gamma + 2)",
+        "ce": "4*b*w",
+        "de": "-w*(2*a*gamma + b*delta*gamma - b*gamma**2 + 2*c*gamma + d*delta - delta*e)"
+      },
+      "Lie_normal_form": {
+        "linearization_open": "w*delta != 0",
+        "diagonalization_open": "w*delta*(gamma+8) != 0",
+        "actual_derived_ideal_has_dimension_three_on": "w*delta != 0",
+        "center_on_linearization_open": "zero",
+        "joint_weight_relation": [
+          "-1",
+          "(-gamma - 8)/delta",
+          "1"
+        ],
+        "Jordan_divisor": "gamma=-8; w*delta != 0",
+        "Jordan_coordinates": [
+          "a",
+          "-2*b + d",
+          "a + 2*b + c",
+          "b",
+          "-8*b + d - e"
+        ],
+        "Jordan_quotient_action_on_first_two_ideal_vectors": [
+          [
+            "-4*w",
+            "-2*w"
+          ],
+          [
+            "0",
+            "-4*w"
+          ]
+        ],
+        "Jordan_identity_checked": true,
+        "rational_split_coordinates": [
+          "a",
+          "-2*b + d",
+          "b",
+          "a + c",
+          "b*gamma + d - e"
+        ],
+        "rational_split_change_determinant": "-1",
+        "two_quotient_actions": [
+          [
+            [
+              "2*w",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2*w",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          [
+            [
+              "gamma*w",
+              "-2*w*(gamma + 4)",
+              "0"
+            ],
+            [
+              "-2*w",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "delta*w"
+            ]
+          ]
+        ],
+        "diagonal_coordinates": [
+          "a",
+          "-2*b + d",
+          "a + 2*b + c",
+          "b*gamma + d - e",
+          "a - b*(gamma + 4)/2 + c"
+        ],
+        "diagonal_change_determinant": "(gamma + 8)/2",
+        "joint_weight_matrix": [
+          [
+            "2*w",
+            "0",
+            "2*w"
+          ],
+          [
+            "-4*w",
+            "delta*w",
+            "w*(gamma + 4)"
+          ]
+        ],
+        "all_linear_coordinate_bracket_identities_checked": true
+      },
+      "two_Ga_generators": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "whole_two_parameter_unipotent_action_checked": true,
+      "generic_G_orbit_dimension": 13,
+      "generic_G_stabilizer_identity_component": "Ga2",
+      "rank13_witness_parameters": {
+        "w": "1",
+        "gamma": "-1",
+        "delta": "1"
+      },
+      "rank13_witness_selected_G_columns": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "symmetric_block": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "-1"
+        ]
+      ],
+      "radical_covector": [
+        "1",
+        "1"
+      ],
+      "radical_covector_inverse_symmetric_contraction": "0",
+      "contraction_defined_on": "w != 0",
+      "full_finite_stabilizer_not_computed": true
+    }
+  },
+  "global_component_assignment_not_claimed_by_this_verifier": true,
+  "excluded_boundary_strata_not_classified": true,
+  "formal_proof_assistant_not_used": true
+}

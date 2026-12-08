@@ -1,0 +1,248 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.39
+\section{加法群二次元型の全アフィン族の中心と葉}
+\label{sec:fivefold-ef-leaves}
+
+式\eqref{eq:fivefold-EF-affine-planes}の二平面を、全有限パラメータで解析する。
+中心と葉を決めるのは三つの一次固有関数の重みであり、定数二cocycleの係数 $u$ は
+葉の集合を変えない。F型の一つのパラメータでは作用がJordan型になり、
+対角形の形式的な極限とは異なる中心を持つ。
+
+\subsection{対角的なアフィンLie--Poisson表示}
+
+標準チャートの座標を $(a,b,c,d,e)$ とする。
+E型では、全 $u,v\in\C$ に対して
+\begin{equation}\label{eq:fivefold-E-affine-leaf-coordinates}
+\begin{gathered}
+ x_1=(4a-3c)/8,\qquad x_2=d,\qquad y_1=d-3e/4,\\
+ y_2=a+\sqrt3 b+3c/4,\qquad
+ y_3=a-\sqrt3 b+3c/4
+\end{gathered}
+\end{equation}
+を用いる。F型では $4v+7\ne0$ のとき
+\begin{equation}\label{eq:fivefold-F-affine-leaf-coordinates}
+\begin{gathered}
+ x_1=(a-2c)/3,\qquad x_2=d+vb/3,\\
+ y_1=a+2b+c,\qquad y_2=b-d+e,\\
+ y_3=(v+2)(a+c)-(2v+3)b
+\end{gathered}
+\end{equation}
+と置く。
+
+\begin{proposition}\label{prop:fivefold-EF-affine-normal-forms}
+各座標変換はアフィン五空間の線形同型であり、Poisson括弧は
+\begin{equation}\label{eq:fivefold-EF-affine-weight-brackets}
+ \{x_1,x_2\}=c_i,\qquad
+ \{x_r,y_j\}=(W_i)_{rj}y_j,\qquad
+ \{y_j,y_k\}=0
+\end{equation}
+となる。ここで
+\[
+\begin{array}{c|c|c}
+ i&c_i&W_i\\\hline
+ E&3u/4&
+ \begin{pmatrix}0&72&72\\24&-\sqrt3(v+24)&\sqrt3(v+24)\end{pmatrix}\\[3pt]
+ F&u&
+ \begin{pmatrix}2&0&2\\-2(v+2)&1&2v+3\end{pmatrix}
+\end{array}
+\]
+である。$U_i=\{y_1y_2y_3\ne0\}$ は
+$\A^2\times\mathbb G_m^3$ と同型で、Poisson階数は至る所四である。
+\end{proposition}
+
+\begin{proof}
+二つの座標Jacobianの行列式はそれぞれ
+$-9\sqrt3/8$ と $-(4v+7)$ である。
+従って指定した範囲で線形逆写像が存在する。
+全Euler表示の $\Pi_i(u,v)$ をチャートへ制限し、このJacobianの左右から作用させると
+式\eqref{eq:fivefold-EF-affine-weight-brackets}を得る。
+これは $\Q(\sqrt3)(u,v)$ または $\Q(u,v)$ 上の全十括弧の恒等式であり、
+標本だけの一致ではない。
+最初四座標のPfaffianはE型では $1728y_1y_2$、F型では $-2y_1y_2$ となる。
+従って $U_i$ 上では階数が四である。
+\end{proof}
+
+\subsection{整数核による全有理中心と葉の認識}
+
+\begin{lemma}\label{lem:fivefold-affine-weight-centre}
+$W\in\operatorname{Mat}_{2\times3}(\C)$ の階数を二とし、
+$\A^2\times\mathbb G_m^3$ 上に
+\[
+ \{x_1,x_2\}=c,\qquad\{x_i,y_j\}=W_{ij}y_j,
+ \qquad\{y_j,y_k\}=0
+\]
+を入れる。$c\in\C$ は任意でよい。
+$\Lambda=\ker(W)\cap\Z^3$ とすると、有理関数体のPoisson中心は
+\[
+ \begin{cases}
+ \C,&\Lambda=0,\\
+ \C(y^m),&\Lambda=\Z m\ne0,
+ \end{cases}
+\]
+である。後者では $m$ を原始整数ベクトルに取る。
+後者の各ファイバー $y^m=\lambda$、$\lambda\ne0$ は一枚の葉で、
+$\A^2\times\mathbb G_m^2$ と同型である。
+前者では、この開集合を通る全ての葉が五次元空間にZariski稠密である。
+葉の集合は $c$ に依存しない。
+\end{lemma}
+
+\begin{proof}
+$y_j$ のHamiltonベクトル場は、階数二の仮定により
+$\partial_{x_1},\partial_{x_2}$ を張る。
+従って中心に属する有理関数は $x_1,x_2$ に依存しない。
+残る条件は、$\C(y_1,y_2,y_3)$ 上の二つの可換導分
+\[
+ D_i=\sum_{j=1}^3 W_{ij}y_j\partial_{y_j}
+\]
+による不変性である。
+二つの行で張られる部分空間を指数写像で移した連結解析的部分群を
+$T_W\subset(\C^*)^3$ と書く。
+そのZariski閉包を切り出す指標関係は正確に $m\in\Lambda$ である。
+実際、Laurent単項式を指数写像へ代入すると指数が $Wm$ の指数関数になる。
+相異なる指数を持つ有限個の指数関数は線形独立なので、
+消滅するLaurent多項式は同じ $Wm$ を持つ項の差から生成される。
+
+$\ker_\C W$ が一次元なので $\Lambda$ の階数は零または一である。
+零なら $\overline{T_W}=(\C^*)^3$ であり、不変有理関数は定数である。
+非零なら $\Lambda=\Z m$ と原始的に取れ、
+$\overline{T_W}=\ker(y^m)$ は連結二次元トーラスである。
+両者のLie代数は同じ二次元空間なので、解析的部分群 $T_W$ はこのトーラス全体に一致する。
+原始ベクトル $m$ を整数基底へ延長する単項式座標変換により、
+不変体は $\C(y^m)$、各ファイバーは二次元トーラスと分かる。
+
+Hamilton分布は
+\[
+ \langle\partial_{x_1},\partial_{x_2},D_1,D_2\rangle
+\]
+であり、その葉は $\A^2\times yT_W$ である。
+$c$ の項は $x$ 方向の中に含まれるため、この分布を変えない。
+以上から葉の連結性、ファイバーの完全性、Zariski稠密性が従う。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-EF-centres-leaves}
+\[
+ \theta_E=\frac{\sqrt3(v+24)}{12},\qquad\theta_F=4v+7
+\]
+と置く。E型の全 $u,v$、およびF型の $v\ne-7/4$ において、
+全有理Poisson中心と $U_i$ 内の葉は次で尽くされる。
+\begin{enumerate}
+\item $\theta_i\notin\Q$ なら中心は $\C$ であり、
+      $U_i$ を通る全ての葉は $Y_5$ にZariski稠密である。
+\item $\theta_i=m/n\in\Q$、$\gcd(m,n)=1$、$n>0$ なら
+\[
+ \begin{array}{c|c|c}
+ i&h_i&Z_{\mathrm{Pois}}\C(Y_5)\\\hline
+ E&y_3^n/(y_1^m y_2^n)&\C(h_E)\\
+ F&y_3^n/(y_1^n y_2^m)&\C(h_F)
+ \end{array}
+\]
+      であり、$U_i$ 内の各 $h_i=\lambda\ne0$ は一枚の
+      $\A^2\times\mathbb G_m^2$ 葉である。
+\end{enumerate}
+いずれの場合も有理Darboux対が存在し、E型では
+$(x_1/(72y_2),y_2)$、F型では $(x_1/(2y_1),y_1)$ を取れる。
+\end{theorem}
+
+\begin{proof}
+$W_E,W_F$ の核はそれぞれ
+$(-\theta_E,-1,1)$ と $(-1,-\theta_F,1)$ で生成される。
+従って整数核の非零性は $\theta_i\in\Q$ と同値であり、
+そのとき表示した指数は原始的である。
+補題\ref{lem:fivefold-affine-weight-centre}を適用すれば中心と葉が得られる。
+開集合は $Y_5$ に稠密なので、有理関数体の中心は全 $\C(Y_5)$ の中心であり、
+開集合内で稠密な葉は $Y_5$ にも稠密である。
+Darboux対の括弧が一となることは
+式\eqref{eq:fivefold-EF-affine-weight-brackets}から直ちに従う。
+\end{proof}
+
+\subsection{F型のJordanパラメータ}
+
+\begin{proposition}\label{prop:fivefold-F-Jordan-leaves}
+$v=-7/4$、$u\in\C$ とする。
+\[
+ x=(a-2c)/3,\quad D=d-7b/12,\quad
+ y=a+2b+c,\quad w=b-d+e,\quad
+ \zeta=\frac{a-3b/2+c}{a+2b+c}
+\]
+は $y\ne0$ 上の有理座標であり、$yw\ne0$ 上では
+\begin{equation}\label{eq:fivefold-F-Jordan-brackets}
+ \{x,D\}=u,\quad \{x,y\}=2y,\quad
+ \{D,y\}=-y/2,\quad\{D,w\}=w,\quad\{D,\zeta\}=7/8
+\end{equation}
+以外の基本括弧は零である。
+全有理中心は $\C$ である。
+この開集合内の葉は正則解析関数
+\[
+                   \frac{\exp(8\zeta/7)}w
+\]
+の各非零ファイバーであり、解析空間として $\A^3\times\mathbb G_m$ と同型、
+かつ $Y_5$ にZariski稠密である。
+有理Darboux対は $(x/(2y),y)$ で与えられる。
+\end{proposition}
+
+\begin{proof}
+最初四座標と $y\zeta=a-3b/2+c$ は線形独立である。
+従って表示は $y\ne0$ 上で双方向の正則な座標変換を与える。
+全Euler括弧の代入で式\eqref{eq:fivefold-F-Jordan-brackets}を得る。
+最初四座標のPfaffianは $-2yw$ であり、階数は四である。
+中心の元は $w,y$ との括弧から $D,x$ に依存せず、
+次に $x$ との括弧から $y$ にも依存しない。
+残る導分は
+\[
+                       w\partial_w+\tfrac78\partial_\zeta
+\]
+である。その各流線
+$(w,\zeta)=(w_0e^t,\zeta_0+7t/8)$ は $\mathbb G_m\times\A^1$ にZariski稠密である。
+このことは、異なる整数 $m$ に対する指数多項式 $p_m(t)e^{mt}$ の線形独立性から従う。
+ゆえに不変有理関数は定数だけである。
+
+Poisson核の一形式は $d\zeta-7\,dw/(8w)$ であり、
+表示した正則解析関数の対数微分に比例する。
+そのファイバーでは $w$ が $\zeta$ の指数関数として一意に決まり、
+$(x,D,\zeta,y)$ を自由に取れるので、ファイバーは連結で
+解析的に $\A^3\times\mathbb G_m$ となる。
+階数四から各ファイバーが一枚の葉であり、上の指数多項式の議論からZariski稠密である。
+Darboux対は基本括弧から確認できる。
+\end{proof}
+
+\subsection{成分の有理商と算術的な可積分層}
+
+\begin{corollary}\label{cor:fivefold-EF-rational-quotients}
+各成分 $C^E_{15},C^F_{15}$ の $H$ による有理商は有理曲線である。
+両成分のvery generalな構造は有理中心 $\C$ を持ち、
+その一般葉は $Y_5$ にZariski稠密である。
+一方、中心が一変数有理関数体である構造も各成分にZariski稠密に存在する。
+\end{corollary}
+
+\begin{proof}
+$g_\tau=\operatorname{diag}(\tau,\tau,\tau,\tau^{-1},\tau^{-1})$ とすると
+全Euler作用の恒等式は
+\[
+             \tau^2 g_\tau^*\Pi_i(u,v)=\Pi_i(u/\tau^2,v)
+\]
+である。従って $u\ne0$ を $H$ 作用で一に正規化できる。
+命題\ref{prop:fivefold-EF-exact-planes}の $H$ 軌道と $\partial_v$ の階数十五も、
+$v\mapsto\Pi_i(1,v)$ の $H$ 飽和が成分に稠密であることを直接示す。
+一般 $H$ 軌道は十四次元なので、Rosenlichtの有理商
+（\cite[Theorem~1.1]{BGR17}で再掲される古典定理）は一次元である。
+この有理商は上のアフィン直線に支配されるので、その関数体は
+$\C\subsetneq\C(C^i_{15})^H\subset\C(v)$ と埋め込まれる。
+L\"urothの定理\cite[Theorem~9.19]{MilneFT2022}から有理性が従う。
+これは有理商の関数体の存在と有理性の主張であり、$v$ 自体が完全不変量であるとは主張しない。
+
+有理な $\theta_i$ を与える $v$ は可算で、アフィン直線にZariski稠密である。
+F型のJordan値は一つだけ除けばよい。
+その各値の $H$ 軌道の閉包は高々十四次元であり、
+これら可算個の真閉部分集合と、稠密な構成可能飽和像が含む開部分の補集合を除くと、
+残る構造の中心は $\C$ である。
+有理な $\theta_i$ の族の飽和も、パラメータ直線の稠密性から成分に稠密である。
+葉については定理\ref{thm:fivefold-EF-centres-leaves}を用いる。
+\end{proof}
+
+\paragraph{適用範囲と再現}
+本節は実二平面の全有限パラメータと、各テンソルの明示した稠密開集合上の全葉を扱う。
+射影境界の全葉、表示族外の全特殊軌道、$H$ 商への有限同一視や全有限安定化群は未決である。
+\texttt{scripts/verify\_fivefold\_ef\_leaves.py} は全Euler二平面から、
+双方向の座標変換・全十括弧・Pfaffian・整数核の指数方向・Darboux対・Jordan特殊化・
+全パラメータの拡大作用を再計算する。
+有理中心と葉の完全性には本節の証明を併用し、形式証明器は用いていない。
