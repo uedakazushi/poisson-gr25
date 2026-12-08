@@ -41,7 +41,7 @@ D_L≅A4、D_V≅(A3/±1)×A1、その被約Gorenstein和集合・Vの二重切�
 | F正共鳴u≠0 | 全C[[14,U,V,W]]/(UV,W(U+V))、三正則被約枝F/T*第6/F+、一般重複度1/1/2、HS4、埋込素なし | [正共鳴](../fivefold_f_positive_resonance.md)。u=0には適用しない |
 | 新F+一般点とアフィン幾何 | 全C[[15,y]]/(y²)、一般Ga²・G/H13/14・全A10包含。全t≠0,1で共通A5模型・全中心C・二Darboux対・全アフィン葉・退化スキーム | [局所環](../fivefold_f_plus_local.md)・[幾何](../fivefold_f_plus_geometry.md)。全大域同型・全有限群・射影境界の葉は未決 |
 | F Jordanと負共鳴 | Jordanは全uでC[[14,x,y]]/(xy,y²)。負共鳴v=−2,u≠0はC[[14,x,y]]/(xy)、F/E′二枝 | [E/Fの幾何](../fivefold_ef_geometry.md)・[零定数共鳴](../fivefold_f_zero_resonance.md)。u=0負側はF/E′/Vの全被約三枝、正側は次元15・全ideal未決 |
-| 元E/F交点 | 全81変数303式、最小七法。全局所次元16、唯一の正則最高次元枝Z1、HS重複度1。E/Fの正則15次元二枝、三既知枝の共通14次元交叉、c=d=0の全一次分解 | [交点](../fivefold_ef_intersection_local.md)・[低次元二枝](../fivefold_ef_lower_branches.md)。全形式枝の尽性・全primary構造は未決 |
+| 元E/F交点 | 全81変数303式、最小七法。全局所次元16、唯一の正則最高次元枝Z1、HS重複度1。E/Fの正則15次元二枝、三既知枝の共通14次元交叉、c=d=0の全準素分解 | [交点](../fivefold_ef_intersection_local.md)・[低次元二枝](../fivefold_ef_lower_branches.md)。全形式枝の尽性・全primary構造は未決 |
 | E/F二成分の大域帰属 | 全P+三次元成分を新しい十五次元大域二成分に包含。一般G/H単位安定化Ga²、等方性で分離、一般被約・rank4 | [E/Fの幾何](../fivefold_ef_geometry.md)。全二平面の同型・全群・商体は決定済み。表示族外の特殊軌道と定数交叉は未決 |
 | 共通頂点の非零点 | P+の次元4・接15・HS重複度6、最高次元三枝L/V/D_K。第三はC^K_17由来の正則枝 | 低次元枝・埋込素・全primaryは未決。全Poissonでは既知q_(1/2)に同型 |
 | 七座標の全閉制限 | 1二次＋15三次の全ideal、L/V/E/F四被約成分、平方零nilradical `C(−2)⊕C[n](−2)` | E/Fは全P+の三次元成分。全P+の尽性・厚みと閉制限を区別 |

@@ -71,7 +71,7 @@ TEXMFVAR="$PWD/build/texmf-var" TEXMFCACHE="$PWD/build/tex-cache" latexmk
 | [T*型全表示族の同型・群・商](scripts/verify_fivefold_skew_moduli.py) | `--write`・通常照合・rootによる独立通常照合PASS。最大開の全重みブロック、純χ全Lie核と指数群、零χ全56Weyl比較と有限持上げ、全族間交叉を確認。極大トーラスによる全transporter還元と商体の証明をroot・別担当で独立点検 |
 | [T*型の有理幾何](scripts/verify_fivefold_skew_geometry.py) | `--write`・通常照合・root独立通常照合PASS。七log開・第1混合型・第6・7全パラメータの双方向逆写像、全十括弧、核・階数・Casimir・Darboux対、第6/7共通境界の全126係数恒等式を検証。中心・葉・不存在と第7への移送の証明をrootで独立点検 |
 | [F零定数共鳴](scripts/verify_fivefold_f_zero_resonance.py) | `--write`・通常照合PASS。負側は全126方向と三実曲面・共有軸・二次障害を再構成し、全三枝環は本文の同時平坦化とNakayamaを併用する。Vへの全Euler共役を追加し、正側は四次までの真の初期障害と既知F枝から全局所次元15を確定。別担当による三曲面認識・全環・大域帰属・次元上下限の点検PASS。V共役と正側ideal比較も別担当が独立再計算PASS |
-| [E/F交点の低次元二枝](scripts/verify_fivefold_ef_lower_branches.py) | `--write`・通常照合・root独立通常照合PASS。二実三族・全Jacobi・正則標本・E/Fへの全Euler共役、三形式素の共通交叉、閉制限の全有理消去・primary分解を検証。形式素の最小性、全基底との区別、一次分解とnil支持を別担当も独立点検・通常照合PASS |
+| [E/F交点の低次元二枝](scripts/verify_fivefold_ef_lower_branches.py) | `--write`・通常照合・root独立通常照合PASS。二実三族・全Jacobi・正則標本・E/Fへの全Euler共役、三形式素の共通交叉、閉制限の全有理消去・primary分解を検証。形式素の最小性、全基底との区別、準素分解とnil支持を別担当も独立点検・通常照合PASS |
 | [T*型第1/6/7三重交点](scripts/verify_fivefold_skew_triple_local.py) | `--write`・通常照合・root独立通常照合PASS。全126方向の12+11+103直和、固定全21式、新pivot64の全消去、primary交叉・nilのannihilator、三実枝帰属、共通平面uw≠0のH正規化を検証。同変陰関数・全次数認識・大域尽性を別担当が独立読解し通常照合PASS |
 | [T*型8成分](scripts/verify_fivefold_skew_torus.py) | `--write`・通常照合・独立通常照合PASS。全126重み、固定11方向・21二次式、16線形primeの交叉と37根基生成元の二乗所属、7全正則標本、第一成分の固定全消去と12+11+103直和、全8の評価rank10。全normalizerと大域分離・全一般G/H群S・同変全消去を独立点検 |
 | [F正共鳴の全三枝環](scripts/verify_fivefold_f_positive_resonance.py) | `--write`・通常照合・独立通常照合PASS。次数4・79係数の第三実曲線、全Jacobiと法射影(1,−2,3)、実ribbonとN(0)=N0/6+N2、二次余核、全方向消去を確認。三曲線・ribbon認識と全primary分解を独立点検。全u≠0へ適用し、第三枝はT*型第6に含める |
