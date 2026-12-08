@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-08 / v0.42。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-08 / v0.43。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## T*型表示族の全同型判定に用いる極大トーラスの共役性
+
+J. S. Milne, *Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field*, Cambridge University Press, corrected reprint 2022（初版2017）。2026-12-08に [著者公開の訂正版](https://www.jmilne.org/math/Books/iAG2022.pdf) の §17.b、Theorem 17.10（印刷頁355）と直前の仮定を確認した。代数閉体上の連結代数群の任意の二極大トーラスは群の点により共役である。[著者の書誌ページ](https://www.jmilne.org/math/Books/iag.html) で2022訂正版の位置付けも確認した。BibTeXキーは MilneAG2022。
+
+本研究では複素安定化群の単位成分に適用する。T*固定で非零χ成分を持つ点では、C_G(T*)=T3 と非T3固定性から T* がその安定化群の極大トーラスとなる。したがって任意の同型を与える群元を、到着点の安定化群の元で補正して N_G(T*)=T3 へ移せる。χ成分が零なら T3 自身を使い、同型判定を N_G(T3) の有限Weyl作用へ帰着する。これは安定化群が跳ぶ境界にも適用できる。具体的な全群・軌道条件は本研究の行列計算と証明であり、Milneの一般定理の一部とは扱わない。T*型8成分についての包括的な新規性確認は未了である。
 
 ## E/F交点のZ1完成枝を同定するための既知入力
 

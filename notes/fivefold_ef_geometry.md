@@ -1,6 +1,6 @@
 # 五様体の E/F 族と共鳴境界：大域成分・局所環・幾何
 
-2026-12-08 / v0.42。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$、対応する二平面族、およびFの負共鳴値から現れる別成分 $C^{E'}_{15}$ の現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[元の二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[E/F二平面の中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordan・負共鳴の全局所環](../papers/sections/fivefold-f-jordan-local.tex)、[新成分と定数退化](../papers/sections/fivefold-f-minus-component.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
+2026-12-08 / v0.43。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$、対応する二平面族、およびFの負共鳴値から現れる別成分 $C^{E'}_{15}$ の現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[元の二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[E/F二平面の中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordan・負共鳴の全局所環](../papers/sections/fivefold-f-jordan-local.tex)、[新成分と定数退化](../papers/sections/fivefold-f-minus-component.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
 
 ## 1. 現在の結論と根拠
 
@@ -195,7 +195,7 @@ Fの二つの非Jordan共鳴値は、$u\ne0$で全局所次元が共に15であ�
 \mathbb C[[s_1,\ldots,s_{14},x,y]]/(xy)
 \]
 
-であり、二つの正則15次元形式枝が14次元で横断的に交わる。その大域帰属は **$C^F_{15}$ と $C^{E'}_{15}$** に確定した。後者を $C^E_{15}$ と取り違えない。曲線の定義は `verify_fivefold_f_minus_component.py` の公開関数 `curve(w)` に一本化し、局所環の検証器もこれをimportする。根拠は `thm:fivefold-F-minus-entire-node`、`thm:fivefold-F-minus-new-component`。$v=-3/2,u\ne0$の全三枝環は [正共鳴](fivefold_f_positive_resonance.md) で決定した。$u=0$の共鳴層の全環は未決である。
+であり、二つの正則15次元形式枝が14次元で横断的に交わる。その大域帰属は **$C^F_{15}$ と $C^{E'}_{15}$** に確定した。後者を $C^E_{15}$ と取り違えない。曲線の定義は `verify_fivefold_f_minus_component.py` の公開関数 `curve(w)` に一本化し、局所環の検証器もこれをimportする。根拠は `thm:fivefold-F-minus-entire-node`、`thm:fivefold-F-minus-new-component`。$v=-3/2,u\ne0$の全三枝環は [正共鳴](fivefold_f_positive_resonance.md) で決定した。$u=0,v=-2$の全環は [零定数共鳴](fivefold_f_zero_resonance.md) で被約三枝環C[[13,x0..3]]/(x0x2,x0x3,x1x3)と決定した。$u=0,v=-3/2$は四次の新障害まで確定し、全環は未決である。
 
 ### E′から定数点への退化
 
@@ -243,7 +243,7 @@ python3 scripts/verify_fivefold_f_minus_component.py
 次の課題は、確定した全局所環と有限模型を区別して進める。
 
 - **元E/F交点**：全81変数303式の模型から既知Z1の16次元枝を分離し、残る低次元全枝、その大域帰属と厚みを決める。三次初期部分idealの残る二つの三平面を全形式枝と同一視しない。
-- **未決の共鳴値**：Eの$\theta=0,\pm1$とFの$\theta=\pm1,u=0$の全局所環を求める。Eでは既知の反射で$\theta=1,-1$を同一視でき、非零$u$は一に正規化できる。Fの$\theta=1,u\ne0$は全環C[[14,U,V,W]]/(UV,W(U+V))と三枝F/T*第6/F+、埋込素なしまで確定済みである。FのJordan全$u$と負共鳴$u\ne0$も解決済みである。
+- **未決の共鳴値**：Eの$\theta=0,\pm1$とFの$\theta=1,u=0$の全局所環を求める。Eでは既知の反射で$\theta=1,-1$を同一視でき、非零$u$は一に正規化できる。Fの$\theta=1,u\ne0$は全環C[[14,U,V,W]]/(UV,W(U+V))と三枝F/T*第6/F+、埋込素なしまで確定済みである。FのJordan全$u$と負共鳴全$u$も解決済みである。
 - **新成分E′とF+**：公開曲線と全Euler群作用を入力に、全有限安定化群、完全G/H同型条件、境界軌道を求める。E′の有理中心・葉・定数交叉は未決。F+の全t≠0,1の共通アフィン模型・全有理中心・全アフィン葉・退化スキームと全A10包含は解決済みで、射影境界の葉が残る。元E/F二平面の全群・葉の結果をそのまま移さない。
 - **表示族外と全尽性**：元の一次化の除外因子上の構造、射影境界の葉、表示族外の特殊軌道、他成分との交叉、全大域成分の尽性を調べる。包括的な先行性確認も未了である。
 

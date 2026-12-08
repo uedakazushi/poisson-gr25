@@ -1,4 +1,4 @@
-% 2026-12-08 / v0.42
+% 2026-12-08 / v0.43
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月8日\quad v0.42}
+\date{2026年12月8日\quad v0.43}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -76,8 +76,11 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、内在的なJacobi方程式によっ
 全二平面の大域同型条件と有限部分を含む安定化群を求め、有理商の関数体を明示する。
 F型の全Jordan直線では全完成局所環が十四滑らかな変数と
 $\C[[x,y]]/(xy,y^2)$ の積となり、滑らかな被約成分に沿う埋込冪零構造を検出する。
-F型の負共鳴層では二つの滑らかな十五次元枝の通常交叉を得て、
+F型の非零定数負共鳴層では二つの滑らかな十五次元枝の通常交叉を得て、
 第二枝から新しい大域成分を構成し、全normalizerの係数障害で既知E型から分離する。
+零定数負共鳴点では、全環は十三平滑因子と
+$\C[[x_0,x_1,x_2,x_3]]/(x_0x_2,x_0x_3,x_1x_3)$ の積となり、
+滑らかな三枝・重複度三・Cohen--Macaulay性を決定する。
 L/V交叉では、全接階数層別と通常二重交叉の正確な開集合に加え、
 接跳躍因子の一般部分で三枝と平方零の埋込構造を持つ全正ファイバー環を決定する。
 その第三枝から別の新大域成分を認証し、稠密軌道の全群・スカラー同型条件・
@@ -1089,6 +1092,7 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-ef-moduli}
 \input{sections/fivefold-f-jordan-local}
 \input{sections/fivefold-f-minus-component}
+\input{sections/fivefold-f-zero-resonance}
 \input{sections/fivefold-f-plus-local}
 \input{sections/fivefold-f-plus-geometry}
 \input{sections/fivefold-f-positive-resonance}

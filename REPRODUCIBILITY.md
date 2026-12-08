@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-08 / v0.42
+2026-12-08 / v0.43
 
 研究の再開は [研究方針](00_research_plan.md) → [課題別ノート](notes/research_notes.md) → 必要な計算の順に進む。本書は環境と実行規則の入口であり、全検証器の一括再実行を再開条件にしない。
 
@@ -68,6 +68,7 @@ TEXMFVAR="$PWD/build/texmf-var" TEXMFCACHE="$PWD/build/tex-cache" latexmk
 
 | 検証器 | 生成・照合と確認内容 |
 | --- | --- |
+| [F零定数共鳴](scripts/verify_fivefold_f_zero_resonance.py) | `--write`・通常照合PASS。負側は全126方向と三実曲面・共有軸・二次障害を再構成し、全三枝環は本文の同時平坦化とNakayamaを併用する。正側は四次までの有限初期障害。別担当による三曲面認識と全環・交叉・重複度の証明点検PASS。現版の最終組版は進行中 |
 | [T*型8成分](scripts/verify_fivefold_skew_torus.py) | `--write`・通常照合・独立通常照合PASS。全126重み、固定11方向・21二次式、16線形primeの交叉と37根基生成元の二乗所属、7全正則標本、第一成分の固定全消去と12+11+103直和、全8の評価rank10。全normalizerと大域分離・全一般G/H群S・同変全消去を独立点検 |
 | [F正共鳴の全三枝環](scripts/verify_fivefold_f_positive_resonance.py) | `--write`・通常照合・独立通常照合PASS。次数4・79係数の第三実曲線、全Jacobiと法射影(1,−2,3)、実ribbonとN(0)=N0/6+N2、二次余核、全方向消去を確認。三曲線・ribbon認識と全primary分解を独立点検。全u≠0へ適用し、第三枝はT*型第6に含める |
 | [F+のアフィン幾何](scripts/verify_fivefold_f_plus_geometry.py) | `--write`・通常照合・独立通常照合PASS。全パラメータEuler Jacobi、全十括弧、線形・Darboux座標と両逆、Pfaffian・退化ideal、全第一積分・scalar正規化。全中心・葉・稠密性・一般H商次元の証明を独立点検 |
