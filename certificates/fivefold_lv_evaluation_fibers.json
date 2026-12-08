@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.37",
+  "field": "Q(sqrt(2)) and rational function fields",
+  "source_certificate": "fivefold_one_stabilizers.json",
+  "canonical_changes_rechecked_in_all_126_Euler_coefficients": true,
+  "origin_evaluation_stabilizer": {
+    "horizontal_forcing_coefficients": [
+      "p*q*sigma*(p*s - q*r)",
+      "sigma*(p*s - q*r)*(p*s + q*r)",
+      "r*s*sigma*(p*s - q*r)"
+    ],
+    "mixed_forcing_diagonal": [
+      "p**2*s*sigma*w",
+      "-p*s**2*sigma*v"
+    ],
+    "mixed_forcing_antidiagonal": [
+      "-q**2*r*sigma*v",
+      "q*r**2*sigma*w"
+    ],
+    "diagonal_solution": "A=t I2, lambda=t, sigma=t^-4; t and -t identified",
+    "antidiagonal_solution": "A=t [[0,1],[1,0]], lambda=-t, sigma=-t^-4",
+    "full_origin_q_stabilizer": "Ga3 semidirect (Gm times mu2)",
+    "identity_component_derivative": "u I5, Poisson scalar u^-2, u=t^2",
+    "other_component_derivative": "u R, Poisson scalar -u^-2",
+    "R": [
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0"
+      ]
+    ],
+    "symmetric_B_conjugation": [
+      "B -> u^-1 B",
+      "B -> P B P"
+    ],
+    "gamma": "H/(Y Z)",
+    "gamma_invariance_and_normalization_all_coefficients_checked": true
+  },
+  "L": {
+    "canonical_chart_coefficients": {
+      "ab": "2*a*b",
+      "ac": "2*a*(2*a + c)",
+      "ad": "0",
+      "ae": "0",
+      "bc": "4*a*b",
+      "bd": "-b*d",
+      "be": "-b*e",
+      "cd": "-2*(2*a*d - b*e + c*d)",
+      "ce": "-4*b*d",
+      "de": "-sqrt(2)*(32*a + sqrt(2)*d*e)/2"
+    },
+    "horizontal_form": "2*a*(2*a*eta*xi + 2*b*eta**2 + b*xi**2 + c*eta*xi)",
+    "b_zero_normalized_coefficients": {
+      "ab": "0",
+      "ac": "1",
+      "ad": "0",
+      "ae": "0",
+      "bc": "0",
+      "bd": "0",
+      "be": "0",
+      "cd": "0",
+      "ce": "0",
+      "de": "-sqrt(2)*(32*a + sqrt(2)*d*e)/(4*a*(2*a + c))"
+    },
+    "ordered_root_substitution": "c=b*(r+2/r)-2*a",
+    "open": "a*b*r*(r^2-2)*(-2*d+e*r)*(d*r-e) != 0",
+    "normalizer_GL2": [
+      [
+        "-2/(r**2 - 2)",
+        "r/(r**2 - 2)"
+      ],
+      [
+        "r**2/(r**2 - 2)",
+        "-r/(r**2 - 2)"
+      ]
+    ],
+    "normalizer_scalar": "(2 - r**2)/(2*a*b*r)",
+    "normalized_YZH": [
+      "(-2*d + e*r)/(2*a*(r**2 - 2))",
+      "-r*(d*r - e)/(2*a*(r**2 - 2))",
+      "(-a*(r**2 - 2)**2*(16*sqrt(2)*a + d*e) + b*(d*(r**2 + 2) - 2*e*r)**2)/(2*a**2*b*(r**2 - 2)**2)"
+    ],
+    "incidence_equation": "a*(r**2 - 2)**2*(16*sqrt(2)*a + d*e) - b*(d*(r**2 + 2) - 2*e*r)**2",
+    "root_free_equation": "a*(-8*b**2 + (2*a + c)**2)*(16*sqrt(2)*a + d*e) - b*(-2*b*e + d*(2*a + c))**2",
+    "root_free_substitution_identity": "root_free_L = (b^2/r^2)*F_L",
+    "primitive_linear_equation_gcd": "1",
+    "T_nonzero_not_required": true,
+    "boundary_symmetry_K": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "K_pullback_minus_tensor_all_Euler_coefficients_checked": true,
+    "source_boundary_point": [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "boundary_YZHgamma": [
+      "1",
+      "1/2",
+      "-(-9 + 16*sqrt(2))/2",
+      "9 - 16*sqrt(2)"
+    ]
+  },
+  "V": {
+    "canonical_chart_coefficients": {
+      "ab": "-a*(c + 1)",
+      "ac": "0",
+      "ad": "-a*e",
+      "ae": "a - c*d",
+      "bc": "c*(c + 1)",
+      "bd": "-(a - c*d)/2",
+      "be": "c*e/2",
+      "cd": "0",
+      "ce": "0",
+      "de": "-(2*a - 16*c + 2*d + e**2 - 16)/2"
+    },
+    "horizontal_form": "-(c + 1)*(a*xi**2 - c*eta**2)",
+    "horizontal_discriminant": "4*a*c*(c + 1)**2",
+    "ordered_root_substitution": "a=c*r^2; v=(d-r^2)/r",
+    "open": "c*(c+1)*r*(e^2-v^2) != 0",
+    "normalizer_GL2": [
+      [
+        "1/(2*r)",
+        "-1/2"
+      ],
+      [
+        "1/(2*r)",
+        "1/2"
+      ]
+    ],
+    "normalizer_scalar": "-2*r/(c*(c + 1))",
+    "normalized_YZH": [
+      "(e*r - u)/(4*r*(c + 1))",
+      "(e*r + u)/(4*r*(c + 1))",
+      "(-c*u**2 + e**2*r**2*(c + 1) + r**2*u*(2*c + 2) + 2*r**2*(c + 1)**2*(r**2 - 8))/(2*c*r**2*(c + 1)**2)"
+    ],
+    "ordered_quadric": "-c*v**2 + e**2*(c + 1) + r*v*(2*c + 2) + 2*(c + 1)**2*(r**2 - 8)",
+    "homogenized_quadric_matrix": [
+      [
+        "-c",
+        "c + 1",
+        "0",
+        "0"
+      ],
+      [
+        "c + 1",
+        "2*(c + 1)**2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "c + 1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-16*(c + 1)**2"
+      ]
+    ],
+    "homogenized_quadric_determinant": "16*(c + 1)**5*(2*c + 1)",
+    "rank_at_c_minus_half": 3,
+    "ordered_rational_projection": {
+      "ell": "(8*c + 8)*(-c*p + c + z*(c + 1) + 1)",
+      "denominator": "-c*p**2 + p*(2*c + 2) + z**2*(c + 1) + 2*(c + 1)**2",
+      "r": "-(8*c + 8)*(-c*p + c + z*(c + 1) + 1)/(-c*p**2 + p*(2*c + 2) + z**2*(c + 1) + 2*(c + 1)**2)",
+      "v": "4*c - p*(8*c + 8)*(-c*p + c + z*(c + 1) + 1)/(-c*p**2 + p*(2*c + 2) + z**2*(c + 1) + 2*(c + 1)**2) + 4",
+      "e": "4*c - z*(8*c + 8)*(-c*p + c + z*(c + 1) + 1)/(-c*p**2 + p*(2*c + 2) + z**2*(c + 1) + 2*(c + 1)**2) + 4",
+      "inverse": [
+        "p=(v-4*(c+1))/r",
+        "z=(e-4*(c+1))/r"
+      ],
+      "line_intersection_identity": "G_V(4*(c+1)+p*tau,tau,4*(c+1)+z*tau) = tau*(ell+denominator*tau)"
+    },
+    "root_exchange_quotient": {
+      "invariants": [
+        "R=r^2",
+        "T=v/r"
+      ],
+      "numerator": "(c + 1)*(16*c - e**2 + 16)",
+      "denominator": "-T**2*c + T*(2*c + 2) + 2*(c + 1)**2",
+      "R": "(c + 1)*(16*c - e**2 + 16)/(-T**2*c + T*(2*c + 2) + 2*(c + 1)**2)",
+      "a": "c*(c + 1)*(16*c - e**2 + 16)/(-T**2*c + T*(2*c + 2) + 2*(c + 1)**2)",
+      "d": "(T + 1)*(c + 1)*(16*c - e**2 + 16)/(-T**2*c + T*(2*c + 2) + 2*(c + 1)**2)",
+      "identity": "F_V/R = R*denominator-numerator"
+    },
+    "opposite_chart_W": [
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "opposite_Euler_coefficients": [
+      [
+        13,
+        "-1/2"
+      ],
+      [
+        14,
+        "-1/2"
+      ],
+      [
+        15,
+        "-1/2"
+      ],
+      [
+        23,
+        "-1/2"
+      ],
+      [
+        26,
+        "-8"
+      ],
+      [
+        32,
+        "8"
+      ],
+      [
+        33,
+        "1/2"
+      ],
+      [
+        41,
+        "-1/2"
+      ],
+      [
+        42,
+        "-1"
+      ],
+      [
+        47,
+        "-1"
+      ],
+      [
+        48,
+        "-1"
+      ],
+      [
+        56,
+        "1/2"
+      ],
+      [
+        60,
+        "1/2"
+      ],
+      [
+        63,
+        "-1/2"
+      ],
+      [
+        65,
+        "-1/2"
+      ],
+      [
+        96,
+        "-1/2"
+      ]
+    ],
+    "opposite_abc111_normalized_YZH": [
+      "d/4 - e/4",
+      "-d/4 - e/4 - 1/2",
+      "-d**2 + d*e - 2*d + 2*e + 7"
+    ],
+    "source_boundary_point": [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "boundary_YZHgamma": [
+      "1/4",
+      "-3/4",
+      "4",
+      "-64/3"
+    ]
+  },
+  "boundary_coordinate_identity_for_K_and_W": "p34(image)=a*c-b^2",
+  "global_integrality_uses_manuscript_Cartier_torsor_and_descent_proof": true,
+  "scope": "entire fixed evaluation fibre within each dense H orbit; orbit-closure boundary excluded",
+  "formal_proof_assistant_not_used": true
+}

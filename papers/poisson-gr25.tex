@@ -1,4 +1,4 @@
-% 2026-12-08 / v0.36
+% 2026-12-08 / v0.37
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月8日\quad v0.36}
+\date{2026年12月8日\quad v0.37}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -64,6 +64,9 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、内在的なJacobi方程式によっ
 行列式表示、全正規化、導手を明示する。
 定数評価ファイバーの軌道分離により、この二成分の指定標本で
 全正ファイバーが滑らかな四次元であることと、局所的な低重み生成系を決定する。
+対応する被約二成分は、それぞれアフィン四空間、Veronese三次元錐と直線の積であり、
+その交叉、五二次式のGorenstein被約和集合、境界の二重切断を明示する。
+各稠密軌道内の固定評価ファイバーは、元のチャート外も含めて整である。
 六様体では純二表現内の被約分類を完了し、未解決の混合成分の尽性を
 実際の固定族と有限次数の相対多項式イデアルへ帰着する。
 また、線形切断への双ベクトルのEuler延長とPoisson延長の関係を調べ、
@@ -901,7 +904,8 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 第\ref{sec:fivefold-positive-model}節の二十五変数・百二十七式。
 第\ref{sec:fivefold-linear-cover}、\ref{sec:fivefold-global-syzygies}節で
 $K$ 外十九チャートと共通の重み三適合式を与える。
-第\ref{sec:fivefold-lv-positive-local}節では $L/V$ 標本の正則四次元局所環を決定する。\\[3pt]
+第\ref{sec:fivefold-lv-positive-local}節で $L/V$ 成分全体・交叉・二重切断を、
+第\ref{sec:fivefold-lv-evaluation-fibers}節で各稠密軌道内の全評価fiberを決定する。\\[3pt]
 共鳴点の被約枝 &
 第\ref{sec:fivefold-zero-exhaustion}、\ref{sec:fivefold-one-positive}節。
 $k=0$ は十形式枝・六大域成分、$k=1$ は七形式枝・七大域成分。
@@ -922,7 +926,10 @@ $L/V$ の交叉は同じ $\Xi_8$ であり、全正規化・導手を決定す�
 $L/V$ に所属する全正法の実曲線は $x_4=0$、$x_{19}\ne0$ のチャートに入り、
 各標本を通る全正ファイバーは正則四次元で、$x_{19}=1$ の切断は正則三次元となる。
 対応する相異なる四次元成分を認証し、各標本の近傍では重み三以下の二十一式が
-全idealを生成する。全チャートの分解と両成分の境界は残る。
+全idealを生成する。二成分全体は $\A^4$ と $(\A^3/\boldsymbol\mu_2)\times\A^1$ で、
+被約和集合は五二次式の四次元Gorenstein環となる。
+各稠密軌道と交わる正fiber成分は各一つだが、軌道閉包の境界だけにある追加成分と
+全正fiberのprimary構造・全尽性は残る。
 別点 $p=Q_{000}+E_{32}+E_{67}$ の局所上界二十
 （第\ref{sec:fivefold-x4-point}節）は、$Q_{000}$ の上界二十四を置き換えない。
 零重み三方向への依存、特殊定数層、各表示域の補集合と射影境界を保持する。
@@ -974,6 +981,7 @@ $L/V$ に所属する全正法の実曲線は $x_4=0$、$x_{19}\ne0$ のチャ�
 \input{sections/fivefold-constant-intersection}
 \input{sections/fivefold-constant-determinantal}
 \input{sections/fivefold-lv-positive-local}
+\input{sections/fivefold-lv-evaluation-fibers}
 \input{sections/fivefold-rho-leaves}
 \clearpage
 \part{制限・延長のファイバーと低次元切断}\label{part:restriction}
@@ -1402,7 +1410,11 @@ $\alpha=\beta=0$ への被約支持を得た。
 両成分からの実曲線は $x_{19}\ne0$ の全正ファイバーに正規化でき、
 非零点での全局所環は正則四次元と決定した。
 各標本の近傍では重み三以下の二十一式が全idealを生成する。
-次は対応する四次元成分の表示・境界と、同じ開に残る全成分を分解する。
+対応する二成分の全表示、被約交叉、五二次式のGorenstein被約和集合、
+$V$ の $x_{19}=0$ 切断の一般二重性を決定した。
+各稠密軌道内の全固定評価fiberは整である。
+次はこの明示交叉における全Poisson局所環と他成分の通過、
+軌道閉包境界だけの追加fiber成分、全正fiberの残る成分を分解する。
 指定交点の全三枝、一般重複度十五の非可積分十七次元成分、
 一般重複度三・二・一・一・三の十五次元五成分、
 負共鳴点の全三枝と交叉の厚み、四稠密軌道の全有限安定化群を得た。

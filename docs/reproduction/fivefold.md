@@ -1,10 +1,10 @@
 # 五様体の再現手順
 
-2026-12-08 / v0.36
+2026-12-08 / v0.37
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下は現行資産の確認範囲を記し、全検証器を一括再実行したという意味ではない。L/V局所環の検証器はv0.36の対象であり、他の計算の既存確認とは区別する。コマンドはリポジトリ直下で実行する。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下は現行資産の確認範囲であり、全検証器を一括再実行したという意味ではない。v0.37ではL/V成分・交叉・全評価fiberの二検証器を生成・照合し、既存の局所環検証と区別する。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、L/Vの認証した正則四次元枝と小さい共通消去チャートを用い、x19≠0の残る成分と境界を分解することである。全成分数の下界20とQ000の局所次元17〜24は既存の確定範囲であり、全尽性は未決。
+[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、L/Vの明示交叉と五二次式の被約和集合を用い、全P+の局所構造と残る成分を分解することである。全成分数の下界20とQ000の局所次元17〜24は既存の確定範囲であり、全尽性は未決。
 
 ## Q000からの最短再開
 
@@ -14,6 +14,8 @@
 python3 scripts/verify_fivefold_positive_model.py
 python3 scripts/verify_fivefold_component_directions.py
 python3 scripts/verify_fivefold_lv_positive_local.py
+python3 scripts/verify_fivefold_lv_components.py
+python3 scripts/verify_fivefold_lv_evaluation_fibers.py
 python3 scripts/verify_fivefold_linear_cover.py
 python3 scripts/verify_fivefold_global_syzygies.py
 ```
@@ -37,7 +39,20 @@ python3 scripts/verify_fivefold_lv_positive_local.py
 
 同じ検証器は重み三模型の48×3行列Mから0始まり行(1,3,30)を選び、3×3行列AとΔ=det AをQ上で再構成する。adjugateの全恒等式、5次の3分子、両標本でのΔ=−192とy復元を確認する。全127式の巨大な代入展開を実行したという意味ではない。D(Δ)で全方程式を移す際、残る適合式は高々6次、高重み式をΔ²で払うと高々10次・11次になる。既存のB19による8次・9次より次数は上がる一方、行列と係数は小さい。D(Δ)はx19開全体の被覆ではない。
 
-v0.36の証明書生成と通常照合は、ともに全再計算を実行してPASSした。小pivotは別実装のSymPy行列式・adjugateでも独立照合し、本文の全スキーム積分解・局所ideal一致・形式枝の論証も別担当が読解監査した。`--write` はこの小さい証明書の再生成であり、再生成後に上の通常照合を行う。Python・SymPy・python-flintを使い、Singularと探索キャッシュは不要である。大きい分子や展開idealは保存せず、選択行、A、Δ、次数・項数・ハッシュを保持する。全x19開の分解、全L/V由来枝の尽性、零重みの全相対依存は未実施である。
+既存の証明書生成と通常照合は、ともに全再計算を実行してPASSした。小pivotは別実装のSymPy行列式・adjugateでも独立照合し、本文の全スキーム積分解・局所ideal一致・形式枝の論証も別担当が読解監査した。`--write` はこの小さい証明書の再生成であり、再生成後に上の通常照合を行う。Python・SymPy・python-flintを使い、Singularと探索キャッシュは不要である。大きい分子や展開idealは保存せず、選択行、A、Δ、次数・項数・ハッシュを保持する。全x19開の分解、零重みの全相対依存は未実施である。
+
+## L/Vの全成分表示・交叉・稠密軌道の全評価fiber
+
+```sh
+python3 scripts/verify_fivefold_lv_components.py
+python3 scripts/verify_fivefold_lv_evaluation_fibers.py
+```
+
+`lv_components` は全127式を一度再構成し、LのA4多項式グラフとVのVeronese錐の有限多項式表示へ恒等代入する。全25標本座標、七座標の復元、Veronese写像の核と六小行列式の相互ideal簡約、三対角開、Vのt=0の平方零nilradical、L/V交叉を厳密確認する。さらに被約和集合の五二次式・三所属恒等式、t非零でのQw=0への双方向表示、Artin商の三次以上の消失と乗法対を確認する。閉像の成分性、正規性、CM・Gorenstein性、nodeと全P+の区別には [本文](../../papers/sections/fivefold-lv-positive-local.tex) を併用する。
+
+`lv_evaluation_fibers` は元標本からcanonical全126係数への共役を再計算し、原点・評価を固定する全群、gammaの全残留作用不変性、両標準形の全十評価係数、Lのb=0除外とprimitive gcd、Vの二次式の一般非退化性、chart境界上のgood非零gamma点を確認する。有理評価点表示の補助恒等式も保持する。全chart外を含む整性・根順序有限étale被覆・連結torsor・全安定化群商の忠実平坦下降は [本文](../../papers/sections/fivefold-lv-evaluation-fibers.tex) の証明による。
+
+両検証器はv0.37で `--write` と通常照合がPASSし、別担当が本文とコードを独立監査した。Python・SymPy・python-flintのみを使い、Singular、探索キャッシュ、旧ノートを必要としない。全P+の成分尽性・primary構造、全軌道閉包の境界fiberの尽性は証明していない。
 
 ## 定数交叉と零基底の実標本
 

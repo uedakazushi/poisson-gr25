@@ -1,0 +1,377 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.37
+\section{\texorpdfstring{$L,V$}{L,V}の稠密軌道における全固定評価ファイバー}
+\label{sec:fivefold-lv-evaluation-fibers}
+
+本節では、第\ref{sec:fivefold-lv-positive-local}節の標本の近傍から進み、
+二つの稠密軌道の\emph{全体}で評価を $Q_{000}$ に固定したファイバーを扱う。
+表示チャートの補集合も含めて既約性と被約性を証明する。
+第\ref{sec:fivefold-one-leaves}節で定義した標準形 $\Pi_L,\Pi_V$ を用い、
+$q=Q_{000}$、$\mathcal O_L=H\cdot\Pi_L$、$\mathcal O_V=H\cdot\Pi_V$ と置く。
+これらは全Poissonスキームの滑らかな十五次元開軌道である。
+実際、既知の全接空間次元と軌道次元がともに十五であり、
+各軌道の全点が全Poissonスキームの正則点である。
+軌道はその唯一の成分で開なので、全Poissonスキームでも開になる。
+
+\begin{theorem}\label{thm:fivefold-LV-orbit-evaluation-integral}
+各 $\bullet\in\{L,V\}$ について、スキームファイバー
+\[
+ F^\circ_\bullet
+   =\operatorname{ev}_o^{-1}(q)\cap\mathcal O_\bullet
+\]
+は被約かつ既約な七次元スキームである。
+命題\ref{prop:fivefold-fixed-evaluation-product}の同型を制限すると
+\[
+ F^\circ_\bullet\simeq\mathbb G_a^3\times S_\bullet
+\]
+となり、$S_\bullet$ は全正ファイバー $\mathcal P_+$ の
+被約かつ既約な四次元開部分である。
+その閉包は系\ref{cor:fivefold-LV-positive-components}の $D_\bullet$ に一致する。
+従って $\mathcal O_L$、$\mathcal O_V$ と交わる正ファイバー成分は、それぞれ一つだけである。
+\end{theorem}
+
+この主張は、$\overline{\mathcal O_\bullet}\setminus\mathcal O_\bullet$ の中だけに
+現れる固定評価ファイバー成分の不存在を含まない。
+従って $\overline{\mathcal O_\bullet}\cap\operatorname{ev}_o^{-1}(q)
+=\mathbb G_a^3\times D_\bullet$ という等式は、ここでは主張しない。
+
+\subsection{原点と評価を同時に固定する全群}
+
+$P=H_o$ とする。式\eqref{eq:fivefold-full-point-stabilizer}により、
+自己同型の一次jetとPoissonスカラーを併せた準同型の核は、
+対称 $2\times2$ 行列 $B_0$ で添字付けられる $\mathbb G_a^3$ である。
+その像には $GL_2$、垂直倍率、mixed shear、およびPoissonスカラーがある。
+
+\begin{lemma}\label{lem:fivefold-origin-q-full-stabilizer}
+評価双ベクトル $q$ の $P$ における全安定化群は
+\[
+ P_q\simeq\mathbb G_a^3\rtimes
+            (\mathbb G_m\times\boldsymbol\mu_2).
+\]
+その単位成分は $\mathbb G_a^3\rtimes\mathbb G_m$ である。
+$\mathbb G_m$ の一次jetとPoissonスカラーはそれぞれ $uI_5,u^{-2}$、
+非自明な有限成分は
+\[
+ R(a,b,c,d,e)=(c,b,a,-e,-d)
+\]
+とPoissonスカラー $-1$ の組で表される。
+有限成分は水平二次形式の二根を交換し、単位成分は各根を保存する。
+\end{lemma}
+
+\begin{proof}
+$A_0=\left(\begin{smallmatrix}p&q_0\\r&s\end{smallmatrix}\right)$、
+垂直倍率 $\lambda$、mixed shear の係数を $v,w$、Poissonスカラーを $\sigma$ とする。
+$q$ の水平三係数は変換後に
+\[
+ \sigma pq_0\det A_0,\qquad
+ \sigma(ps+q_0r)\det A_0,\qquad
+ \sigma rs\det A_0
+\]
+となる。従って $A_0$ は対角または反対角である。
+対角の場合、$P_{ae},P_{cd}$ は
+$p^2s\sigma w,-ps^2\sigma v$ なので $v=w=0$。
+残る非零三係数は
+\[
+ \sigma p^2s^2,\qquad
+ \sigma\lambda p^2s,\qquad
+ \sigma\lambda ps^2.
+\]
+これらがすべて一である必要十分条件は
+$p=s=\lambda=t$、$\sigma=t^{-4}$ である。
+反対角の場合も mixed shear は零となり、同じ三係数は
+\[
+ -\sigma q_0^2r^2,\qquad
+ \sigma\lambda q_0^2r,\qquad
+ \sigma\lambda q_0r^2
+\]
+なので $q_0=r=t$、$\lambda=-t$、$\sigma=-t^{-4}$ となる。
+全十係数への代入で十分性も確認できる。
+
+全群表示の同時符号の商では $t$ と $-t$ が同じ元なので、$u=t^2$ を使う。
+対角liftは $\operatorname{diag}(t,t,t,t^{-1},t^{-1})$ で、
+一次jet零の対称行列には $B_0\mapsto u^{-1}B_0$ と共役作用する。
+反対角liftは $\operatorname{diag}(P_2,-1,P_2)$、
+$P_2=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ と取れ、
+$B_0\mapsto P_2B_0P_2$ と作用する。
+両liftは可換であり、反対角liftの二乗は一である。
+これで全群、単位成分および二根への作用が決まる。
+\end{proof}
+
+\subsection{定数型の開集合と正則不変量}
+
+定理\ref{thm:fivefold-LV-constant-intersection}の $\Xi_8$ を用いる。
+水平二次形式 $U$ の判別式が非零なら、二根を順序付ける有限エタール二重被覆上で、
+局所的に $GL_2$ と非零Poissonスカラーにより $U=\xi\eta$ とできる。
+さらに唯一の mixed shear で $P_{ae}=P_{cd}=0$ とする。
+$U\mid T$ であるから、結果は
+\begin{equation}\label{eq:fivefold-good-evaluation-normal}
+ q(Y,Z,J)=\partial_a\wedge\partial_c+
+       Y\partial_b\wedge\partial_d+
+       Z\partial_b\wedge\partial_e+
+       J\partial_d\wedge\partial_e
+\end{equation}
+となる。$YZ\ne0$ という条件は正規化の選び方によらない。
+水平判別式と $YZ$ がともに非零である群不変開集合を $\Xi_8^{\mathrm{good}}$ と書く。
+
+\begin{lemma}\label{lem:fivefold-evaluation-gamma-quotient}
+式\eqref{eq:fivefold-good-evaluation-normal}の
+\[
+                         \gamma=J/(YZ)
+\]
+は $\Xi_8^{\mathrm{good}}$ 上の正則な $P$ 不変関数を定める。
+その各ファイバーは $P$ 軌道であり、特に $\gamma^{-1}(0)=P\cdot q$ が
+スキームとして成り立つ。このファイバーは滑らかな七次元多様体である。
+\end{lemma}
+
+\begin{proof}
+正規化を保つ $GL_2$ の元はmonomial行列であり、mixed shear は零である。
+対角行列 $A_0=\operatorname{diag}(s,t)$ の場合には
+\[
+ \sigma s^2t^2=1,\qquad
+ (Y,Z,J)\longmapsto
+ (\sigma\lambda s^2tY,\sigma\lambda st^2Z,
+       \sigma\lambda^2stJ).
+\]
+反対角の場合には $\sigma s^2t^2=-1$ となり、$Y,Z$ が交換され、
+$J$ の変換にさらに負号が付く。いずれも $J/(YZ)$ は不変である。
+根とその局所基底を選ぶエタール被覆上で正規化は正則に行え、
+この不変性により $\gamma$ は元の開集合へ下降する。
+さらに
+\[
+ A_0=\operatorname{diag}(Z/Y,1),\qquad
+ \lambda=1/Y,\qquad \sigma=(Y/Z)^2
+\]
+で $q(Y,Z,J)$ は $Q_{00\gamma}$ となる。
+
+スキームについては、水平形式の三係数、mixed shear の二係数、
+$Y,Z,J$ が上のエタール局所座標を与える。
+$YZ$ を可逆にして $J$ を $\gamma$ に置き換えられるので、
+$\gamma$ のファイバーは局所的に滑らかな被約七次元スキームである。
+上の軌道表示と合わせて、幾何点だけでなくスキームとしての等式を得る。
+\end{proof}
+
+\subsection{評価点の全空間とチャート境界}
+
+$K=\C e_2$ を定義交代形式の根基、
+$W=\langle e_0,e_1,e_3,e_4\rangle$ をその補空間とし、$X=G\cdot o$ と置く。
+$X$ は $K$ を含まない等方二平面の集合である。
+各二平面は射影 $\C^5\to W$ によりLagrange二平面 $L\subset W$ へ同型に移り、
+逆像の選択は線形写像 $L\to K$ の選択である。従って
+\[
+ X\simeq\operatorname{Tot}(\mathcal S^*)\longrightarrow LG(2,4),
+\]
+ここで $\mathcal S$ はtautological二階束である。
+$Sp(W)$ の推移性と根基へのshearにより、これが全 $G$ 開軌道であることも分かる。
+
+元の表示チャートを $\mathcal U=\{p_{34}\ne0\}\subset X$ とする。
+$LG(2,4)$ のPl\"ucker方程式は
+\[
+ q_{01}q_{34}+q_{03}^2+q_{04}q_{13}=0
+\]
+なので、$\mathcal B=X\setminus\mathcal U$ は
+$\mathbf P^3$ 内の既約被約quadric cone
+$q_{03}^2+q_{04}q_{13}=0$ 上の二階束である。
+特に $\mathcal B$ は既約な四次元因子である。
+根基を含む閉 $G$ 軌道は $g(o)$ に現れない。
+
+補題\ref{lem:fivefold-evaluation-gamma-quotient}の条件を
+$\Pi_\bullet$ の各点での評価に適用すると、
+$X_\bullet^{\mathrm{good}}\subset X$ とその上の正則関数 $\gamma_\bullet$ が定まる。
+実際、$G\to X$ の局所フレームの変更は原点安定化群に属し、
+既知の全群評価は $\Xi_8$ に属するので、この構成は大域的に一致する。
+\begin{equation}\label{eq:fivefold-global-evaluation-incidence}
+ E_\bullet=V(\gamma_\bullet)\subset X_\bullet^{\mathrm{good}}
+\end{equation}
+が、評価を $q$ へ移せる点の全スキームである。
+以下では各 $\gamma_\bullet$ が非零であることも示すので、
+$E_\bullet$ は滑らかな五次元多様体内の有効Cartier因子となる。
+
+\subsection{二つのチャート内評価条件の全既約性}
+
+まず $\kappa=16\sqrt2$ とする。全Euler標準形から、$L$ の水平形式は
+\[
+ U_L=2a\{b\xi^2+(c+2a)\xi\eta+2b\eta^2\}.
+\]
+$a=0$ は水平零である。$b=0$ かつ水平判別式が非零の場合には、
+水平係数を一としてmixed shearを施した結果は
+\[
+ \partial_a\wedge\partial_c-
+ \frac{\kappa a+de}{2a(c+2a)}\partial_d\wedge\partial_e
+\]
+であり、$Y=Z=0$ なのでgood開の外にある。
+従って $E_L\cap\mathcal U$ の根順序被覆全体を
+\[
+ c=b(r+2/r)-2a,\qquad D_r=r^2-2,\qquad
+ a b rD_r\ne0
+\]
+で表示できる。$GL_2$ 行列とPoissonスカラー
+\[
+ A_L=\frac1{D_r}\begin{pmatrix}-2&r\\r^2&-r\end{pmatrix},
+ \qquad \sigma_L=-\frac{D_r}{2abr}
+\]
+の後にmixed shearを施すと、全十係数で
+\begin{align}
+ Y_L&=\frac{-2d+er}{2aD_r},&
+ Z_L&=-\frac{r(dr-e)}{2aD_r},&
+ J_L&=-\frac{F_L}{2a^2bD_r^2},\label{eq:fivefold-L-evaluation-normal}\\
+ F_L&=a(\kappa a+de)D_r^2-bT_r^2,&
+ T_r&=d(r^2+2)-2er.\notag
+\end{align}
+従って根順序被覆全体は
+\[
+ F_L=0,\qquad a b rD_r(-2d+er)(dr-e)\ne0
+\]
+である。ここでは $T_r\ne0$ を仮定しない。
+
+$R_L=\C[a,d,e,r,(arD_r)^{-1}]$ は一意分解整域で、
+$\kappa a+de$ はその素元である。また $\gcd(\kappa a+de,T_r)=1$ である。
+実際、$\kappa a+de$ で割ると $a=-de/\kappa$ となるが、$T_r$ は依然非零である。
+従って $F_L$ は $R_L[b]$ でprimitiveな一次多項式であり、
+$\operatorname{Frac}(R_L)[b]$ で既約なので $R_L[b]$ で素元である。
+残りの開条件を局所化しても非零整域となる。
+これで $T_r=0$ 上を含む根順序被覆全体が被約かつ既約な四次元スキームと分かる。
+
+次に $V$ では
+\[
+ U_V=-(c+1)a\xi^2+(c+1)c\eta^2,
+ \qquad \operatorname{disc}(U_V)=4ac(c+1)^2.
+\]
+従って根順序被覆全体を $a=cr^2$、$c(c+1)r\ne0$ で表示できる。
+\[
+ A_V=\begin{pmatrix}1/(2r)&-1/2\\1/(2r)&1/2\end{pmatrix},
+ \qquad\sigma_V=-\frac{2r}{c(c+1)}
+\]
+とmixed shearにより、$u=d-r^2$ と置いた正規形の係数は
+\begin{equation}\label{eq:fivefold-V-evaluation-normal}
+ Y_V=\frac{-u+er}{4r(c+1)},\qquad
+ Z_V=\frac{u+er}{4r(c+1)},\qquad
+ J_V=\frac{F_V}{2cr^2(c+1)^2},
+\end{equation}
+\[
+\begin{aligned}
+ F_V&=-cu^2+2(c+1)r^2u\\
+    &\quad +(c+1)r^2e^2+2(c+1)^2r^2(r^2-8).
+\end{aligned}
+\]
+さらに $v=u/r$ と置くと、全評価条件は
+\begin{equation}\label{eq:fivefold-V-evaluation-quadric}
+ -cv^2+2(c+1)rv+(c+1)e^2+2(c+1)^2(r^2-8)=0,
+ \quad c(c+1)r(e^2-v^2)\ne0
+\end{equation}
+となり、$b$ は自由である。
+左辺を $(v,r,e,z)$ で斉次化した対称行列は
+\[
+ \begin{pmatrix}
+ -c&c+1&0&0\\c+1&2(c+1)^2&0&0\\
+ 0&0&c+1&0\\0&0&0&-16(c+1)^2
+ \end{pmatrix},
+ \qquad \det=16(c+1)^5(2c+1).
+\]
+従って $\C(c)$ 上の二次式は幾何的既約である。
+$\C[c,(c(c+1))^{-1}]$ 上では $v^2$ 係数 $-c$ が単元なのでprimitiveであり、
+Gaussの補題から全多項式環でも素元となる。
+開条件の局所化と自由な変数 $b$ の付加により、
+こちらの根順序被覆全体も被約かつ既約な四次元スキームである。
+
+\subsection{チャート外だけにある成分の排除}
+
+各 $E_\bullet$ がCartier因子であることと、唯一のチャート境界
+$\mathcal B$ の既約性を使う。そのために $\mathcal B$ 上で
+good条件を満たし、$\gamma_\bullet\ne0$ となる点を各一つ与える。
+
+$L$ については元チャートの $x=(1,1,1,1,0)$ を取る。
+$ac-b^2=0$ であり、式\eqref{eq:fivefold-L-evaluation-normal}で $r=1$ を取ると
+\[
+             (Y_L,Z_L,J_L,\gamma_L)
+       =\left(1,\frac12,\frac{9-\kappa}{2},9-\kappa\right).
+\]
+定理\ref{thm:fivefold-one-full-stabilizers}の生成元
+\[
+ K_L=\begin{pmatrix}
+ 0&0&0&0&1\\0&0&0&-1&0\\0&0&1&0&0\\
+ 0&-1&0&0&0\\1&0&0&0&0
+ \end{pmatrix}
+\]
+は $K_L^*\Pi_L=-\Pi_L$ を満たし、$p_{34}(K_Lx)=ac-b^2=0$ である。
+$\gamma$ のフレームとスカラーに関する不変性から、
+$K_Lx\in\mathcal B\cap X_L^{\mathrm{good}}$ かつ
+$\gamma_L(K_Lx)=9-\kappa\ne0$ を得る。
+
+$V$ については
+\[
+ W_0=\begin{pmatrix}0&0&I_2\\0&1&0\\-I_2&0&0\end{pmatrix}
+\]
+による反対チャートを使う。
+$W_0^*\Pi_V$ の全Euler係数を評価すると、$(a,b,c)=(1,1,1)$ 上の水平形式は
+$-\xi^2+\eta^2$ となる。
+$A_0=\frac12\left(\begin{smallmatrix}1&-1\\1&1\end{smallmatrix}\right)$、
+Poissonスカラー $-2$ とmixed shearを施した後は
+\[
+ Y=\frac{d-e}{4},\qquad Z=-\frac{d+e+2}{4},\qquad
+ J=-d^2+de-2d+2e+7.
+\]
+従って $x=(1,1,1,1,0)$ で $p_{34}(W_0x)=ac-b^2=0$、かつ
+\[
+                 (Y,Z,J,\gamma)=(1/4,-3/4,4,-64/3)
+\]
+となる。これは $\mathcal B\cap X_V^{\mathrm{good}}$ の必要な点を与える。
+
+以上により $\gamma_\bullet$ は非零正則関数であり、$E_\bullet$ はCartier因子である。
+全既約成分は四次元なので、チャート外だけの成分があれば
+既約四次元集合 $\mathcal B\cap X_\bullet^{\mathrm{good}}$ 全体が
+$E_\bullet$ に含まれる。しかし上の点がこれを否定する。
+従って全成分が元チャートと交わり、チャート内の既約性から
+$E_\bullet$ 全体が既約かつ生成点で被約である。
+滑らかな多様体内のCartier因子はCohen--Macaulayで埋め込み素点を持たないので、
+生成点での被約性から全体の被約性が従う。
+
+\subsection{根順序被覆から全軌道ファイバーへの下降}
+
+\begin{proof}[定理\ref{thm:fivefold-LV-orbit-evaluation-integral}の証明]
+$E_\bullet$ 上の水平二根を順序付ける有限エタール被覆を
+$\widetilde E_\bullet\to E_\bullet$ とする。
+有限平坦性により、その各既約成分は被約既約な底を支配し、元チャートと交わる。
+元チャートの逆像は上で被約かつ既約と証明したので、
+$\widetilde E_\bullet$ 全体も被約かつ既約な四次元スキームである。
+
+\[
+ Z_\bullet=\{(g,s)\in H:
+             \operatorname{ev}_o(sg^*\Pi_\bullet)=q\}
+\]
+を考える。$(g,s)\mapsto g(o)$ は $Z_\bullet\to E_\bullet$ を定める。
+$q$ の固定された根順序を輸送すれば
+$Z_\bullet\to\widetilde E_\bullet$ に持ち上がる。
+その各ファイバーは補題\ref{lem:fivefold-origin-q-full-stabilizer}の連結群
+$P_q^0=\mathbb G_a^3\rtimes\mathbb G_m$ のtorsorである。
+$G\to X$ の局所フレームと、補題\ref{lem:fivefold-evaluation-gamma-quotient}の
+エタール局所正規化を用いれば、これはスキームとしての滑らかな全射torsorとなる。
+底と幾何学的ファイバーが被約かつ既約であるから、
+$Z_\bullet$ も被約かつ既約で、次元は $4+4=8$ である。
+
+定理\ref{thm:fivefold-one-full-stabilizers}の全安定化群は
+$L$ では $(\mathbb G_m\rtimes\boldsymbol\mu_2)\times\boldsymbol\mu_2$、
+$V$ では $\mathbb G_a\rtimes\boldsymbol\mu_2$ であり、いずれも滑らかな一次元群である。
+従って $H\to\mathcal O_\bullet$ は滑らかな全射で、
+$Z_\bullet\to F^\circ_\bullet$ はその基底変換である。
+既約性は全射の像へ下降し、被約性は忠実平坦性により下降する。
+よって $F^\circ_\bullet$ は被約かつ既約で、次元は $8-1=7$ である。
+ここでは全安定化群の有限成分も商に含めている。
+
+最後に、固定評価ファイバーの $\mathbb G_a^3$ 分解は群作用によるgaugeなので、
+$H$ 軌道を保存する。従って $F^\circ_\bullet=\mathbb G_a^3\times S_\bullet$ と分解し、
+$S_\bullet$ は $\mathcal P_+$ の被約かつ既約な四次元開部分となる。
+既知の正則標本を通るので、その閉包は $D_\bullet$ である。
+開部分 $S_\bullet$ の既約性から、これと交わる $\mathcal P_+$ の成分は一つだけである。
+\end{proof}
+
+\subsection{正確計算と証明の分担}
+
+\texttt{scripts/verify\_fivefold\_lv\_evaluation\_fibers.py} は、
+標準形への基底変換を全百二十六Euler係数で再確認し、
+原点と評価の全安定化係数、残留変換による $\gamma$ の不変性、
+両根順序正規化の全十係数、$L$ の $b=0$ とprimitive条件、
+$V$ の二次形式の行列式、および両チャート境界の点を正確計算で検証する。
+結果は \texttt{certificates/fivefold\_lv\_evaluation\_fibers.json} に収録する。
+係数体は $\Q(\sqrt2)$ と有理関数体であり、有限体や数値近似は使わない。
+全既約性・被約性は、上記のCartier因子、有限エタール被覆、torsor、
+忠実平坦下降の証明に依存する。形式証明器による検証は行っていない。

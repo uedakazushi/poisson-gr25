@@ -1,0 +1,347 @@
+{
+  "version": "v0.37",
+  "date": "2026-12-08",
+  "full_positive_model_source": "fivefold_positive_model.json",
+  "source_reconstructed_once_and_certificate_matched": true,
+  "all_126_intrinsic_Euler_directions_in_source": true,
+  "full_equations_by_weight": [
+    3,
+    49,
+    64,
+    11
+  ],
+  "full_equation_count": 127,
+  "known_point_source": "fivefold_component_directions.json",
+  "component_identification_dependency": "thm:fivefold-LV-positive-regular; cor:fivefold-LV-positive-components",
+  "components": [
+    {
+      "component": "D_L",
+      "parameter_names": [
+        "z",
+        "u",
+        "v",
+        "t"
+      ],
+      "x_coordinates": [
+        "8*z - 20*u - 8*v + 8*t",
+        "2*u + v",
+        "-2*u - v",
+        "-3*z + 3*u + v",
+        "0",
+        "z",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-3*u - v + 3*t",
+        "2*v",
+        "u",
+        "0",
+        "v",
+        "0",
+        "0",
+        "0",
+        "t",
+        "0",
+        "0"
+      ],
+      "y_coordinates": [
+        "-z*t + 2*u^2 + 2*u*v",
+        "0",
+        "0"
+      ],
+      "known_point_parameters": [
+        "0",
+        "2",
+        "-6",
+        "1"
+      ],
+      "all_127_full_equations_vanish_as_polynomials_over_Q": true,
+      "known_normalized_point_matched_exactly": true,
+      "closed_graph_inverse_coordinate_indices": [
+        5,
+        13,
+        15,
+        19
+      ],
+      "reduced_component": "A4",
+      "x19_nonzero_locus": "A3 times Gm",
+      "x19_zero_Cartier_divisor": "reduced A3"
+    },
+    {
+      "component": "D_V",
+      "parameter_names": [
+        "A",
+        "B",
+        "C",
+        "k"
+      ],
+      "x_coordinates": [
+        "-A^2 - 2*A*B - B^2 + C^2 + k",
+        "2*A*B",
+        "-2*A*B",
+        "B*C - 1/4*k",
+        "0",
+        "B^2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "A*C + 1/4*k",
+        "k",
+        "A*B - 1/4*k",
+        "0",
+        "1/2*k",
+        "0",
+        "0",
+        "0",
+        "A^2",
+        "0",
+        "0"
+      ],
+      "y_coordinates": [
+        "A^2*B^2 - 1/8*k^2",
+        "0",
+        "0"
+      ],
+      "known_point_parameters": [
+        "1",
+        "1",
+        "-8*sqrt(7)/7",
+        "8"
+      ],
+      "all_127_full_equations_vanish_as_polynomials_over_Q": true,
+      "known_normalized_point_matched_exactly": true,
+      "invariant_coordinate_names": [
+        "t",
+        "s",
+        "j",
+        "z",
+        "ell",
+        "n",
+        "k"
+      ],
+      "invariant_coordinate_formulae": [
+        "x19",
+        "x1/2",
+        "x11-x12/4",
+        "x5",
+        "x3+x12/4",
+        "x0+x19-x12+x1+x5",
+        "x12"
+      ],
+      "invariant_generators_recovered_from_x_coordinates": true,
+      "reduced_component": "(A3/{+1,-1}) times A1",
+      "x19_nonzero_locus": "A3 times Gm"
+    }
+  ],
+  "V_cone_and_boundary": {
+    "rank_one_symmetric_matrix": [
+      [
+        "t",
+        "s",
+        "j"
+      ],
+      [
+        "s",
+        "z",
+        "ell"
+      ],
+      [
+        "j",
+        "ell",
+        "n"
+      ]
+    ],
+    "defining_quadrics": [
+      "-s**2 + t*z",
+      "ell*t - j*s",
+      "-j**2 + n*t",
+      "ell*s - j*z",
+      "-ell*j + n*s",
+      "-ell**2 + n*z"
+    ],
+    "parametrization_kernel_equals_six_minors_by_exact_elimination": true,
+    "image_ring": "Q[A^2,A*B,A*C,B^2,B*C,C^2,k]",
+    "sign_involution": "(A,B,C,k) -> (-A,-B,-C,k)",
+    "t_nonzero_coordinate_inverse": {
+      "z": "s**2/t",
+      "ell": "j*s/t",
+      "n": "j**2/t"
+    },
+    "three_diagonal_charts_checked": true,
+    "singular_locus": "t=s=j=z=ell=n=0; k arbitrary",
+    "singular_locus_component_tangent_dimension": 7,
+    "boundary_Cartier_equation": "t=x19=0",
+    "boundary_radical_generators": [
+      "t",
+      "s",
+      "j",
+      "-ell**2 + n*z"
+    ],
+    "boundary_nilradical_generators_mod_t": [
+      "s",
+      "j"
+    ],
+    "boundary_nilradical_square_zero_products_checked": [
+      "s^2",
+      "s*j",
+      "j^2"
+    ],
+    "boundary_on_z_nonzero": {
+      "t": "s^2/z",
+      "j": "s*ell/z",
+      "n": "ell^2/z"
+    },
+    "boundary_generic_multiplicity": 2,
+    "reduced_boundary": "Spec Q[z,ell,n,k]/(z*n-ell^2)"
+  },
+  "intersection_and_union": {
+    "common_linear_coordinates": [
+      "t",
+      "s",
+      "j",
+      "z",
+      "ell",
+      "n",
+      "k"
+    ],
+    "common_x_coordinates": [
+      "k + n - 2*s - t - z",
+      "2*s",
+      "-2*s",
+      "ell - k/4",
+      "0",
+      "z",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "j + k/4",
+      "k",
+      "-k/4 + s",
+      "0",
+      "k/2",
+      "0",
+      "0",
+      "0",
+      "t",
+      "0",
+      "0"
+    ],
+    "common_y_coordinates": [
+      "-k**2/8 + 2*s**2 - t*z",
+      "0",
+      "0"
+    ],
+    "L_equations": [
+      "j-3*(t-s)",
+      "ell-3*(s-z)",
+      "n-9*(t-2*s+z)"
+    ],
+    "V_minors_restricted_to_L_are_quadric_times": [
+      1,
+      -3,
+      9,
+      -3,
+      9,
+      9
+    ],
+    "scheme_intersection_equation_in_L": "-s**2 + t*z",
+    "intersection_singular_locus": "t=s=z=0; k arbitrary",
+    "intersection_Hilbert_series": "(1 - T**2)/(1 - T)**4",
+    "reduced_union_five_quadratic_generators": [
+      "ell*t - j*s - 3*s**2 + 3*t*z",
+      "-j**2 + n*t + 9*s**2 - 9*t*z",
+      "ell*s - j*z - 3*s**2 + 3*t*z",
+      "-ell*j + n*s + 9*s**2 - 9*t*z",
+      "-ell**2 + n*z + 9*s**2 - 9*t*z"
+    ],
+    "L_ideal_times_quadric_in_union_generators_three_identities_checked": true,
+    "union_Hilbert_series": "(T**2 + 3*T + 1)/(T - 1)**4",
+    "union_vertex_line_tangent_dimension": 7,
+    "union_vertex_line_Hilbert_Samuel_multiplicity": 5,
+    "union_Cohen_Macaulay_uses_depth_lemma_and_Veronese_free_basis": true,
+    "Veronese_free_basis_over_Q_t_z_n_k": [
+      "1",
+      "s",
+      "j",
+      "ell"
+    ],
+    "Artinian_reduction_linear_parameters": [
+      "k",
+      "t",
+      "z",
+      "n"
+    ],
+    "Artinian_reduction_quadrics": [
+      "-j*s - 3*s**2",
+      "-j**2 + 9*s**2",
+      "ell*s - 3*s**2",
+      "-ell*j + 9*s**2",
+      "-ell**2 + 9*s**2"
+    ],
+    "Artinian_reduction_Hilbert_function": [
+      1,
+      3,
+      1
+    ],
+    "Artinian_reduction_multiplication_basis": [
+      "s",
+      "j",
+      "ell"
+    ],
+    "Artinian_reduction_multiplication_top_basis": "s^2",
+    "Artinian_reduction_multiplication_matrix": [
+      [
+        1,
+        -3,
+        3
+      ],
+      [
+        -3,
+        9,
+        9
+      ],
+      [
+        3,
+        9,
+        9
+      ]
+    ],
+    "Artinian_reduction_multiplication_determinant": -324,
+    "Artinian_reduction_socle_dimension": 1,
+    "reduced_union_Gorenstein_uses_Cohen_Macaulay_regular_sequence": true,
+    "x19_nonzero_union_model": "A2_(s,k) times Gm_t times Spec Q[q,a]/(q*a)",
+    "x19_nonzero_union_forward": {
+      "q": "t*z-s^2",
+      "a": "j-3*(t-s)"
+    },
+    "x19_nonzero_union_inverse": {
+      "z": "(q + s**2)/t",
+      "j": "a - 3*s + 3*t",
+      "ell": "(-3*q + s*(a - 3*s + 3*t))/t",
+      "n": "(9*q + (a - 3*s + 3*t)**2)/t"
+    },
+    "x19_nonzero_union_generator_remainders": [
+      "0",
+      "0",
+      "-a*q/t",
+      "3*a*q/t",
+      "a*q*(a + 6*t)/t**2"
+    ],
+    "x19_nonzero_union_inverse_and_ideal_checked": true,
+    "x19_nonzero_union_L_equation": "a=0",
+    "x19_nonzero_union_V_equation": "q=0",
+    "nonvertex_intersection_completed_union": "C[[r1,r2,r3,a,b]]/(a*b)",
+    "completed_union_statement_uses_smooth_divisor_fiber_product_argument": true,
+    "full_ambient_positive_fibre_local_type_not_claimed": true
+  },
+  "exact_characteristic_zero_computation": true,
+  "formal_proof_assistant_not_used": true,
+  "full_positive_fibre_exhaustiveness_not_claimed": true,
+  "ambient_scheme_reducedness_not_claimed": true
+}

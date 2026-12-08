@@ -1,12 +1,14 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-08 / v0.36
-\section{\texorpdfstring{$L,V$}{L,V}標本を通る正ファイバーの四次元成分}
+% 2026-12-08 / v0.37
+\section{正ファイバーの\texorpdfstring{$L,V$}{L,V}成分の全表示と交叉}
 \label{sec:fivefold-lv-positive-local}
 
 第\ref{sec:fivefold-constant-intersection}節の二曲線は、
 零重み三変数を厳密に零に保ち、$L,V$ の稠密 $H$ 軌道から
 第\ref{sec:fivefold-positive-model}節の全正ファイバーへ入る。
-本節では両曲線の非零点を通る局所環を決定する。
+本節では両曲線の非零点を通る局所環を決定し、対応する被約成分を
+アフィン四空間、およびVeronese三次元錐と直線の積として全域で表示する。
+さらに二成分の交叉、被約和集合、$x_{19}=0$ の切断を決定する。
 定数評価の全ファイバーを三つの軌道方向と分離することが、
 閉正ファイバーと全Poissonスキームの局所幾何を比較する鍵となる。
 
@@ -278,13 +280,266 @@ $V$ も同様である。像はそれぞれの稠密 $H$ 軌道の点を含む�
 これで表示した二つの被約形式枝を得る。
 \end{proof}
 
-この結果は、指定した二標本を通る全局所環と、その標本を持つ正ファイバー成分を決定する。
-$x_{19}\ne0$ 全体の既約分解、$L,V$ に由来する正ファイバー成分が
-それぞれ一つだけであること、または $Q_{000}$ での全相対環の枝の尽性は主張しない。
-特に零重み $\gamma$ の復元、$\alpha,\beta$ を含む他成分との交叉、
-既知成分の境界に支持される追加のファイバー成分は、別に調べる必要がある。
-重み四・五の冗長性も両標本のある近傍での結論であり、
-$x_{19}\ne0$ の全チャートから高重み式を除いてよいとは主張しない。
+\subsection{二成分に共通する七座標と全閉表示}
+
+七変数 $(t,s,j,z,\ell,n,k)$ を全て重み一とし、
+次の多項式閉埋込み $\iota:\A^7\to\A^{25}$ を定める。
+\begin{equation}\label{eq:fivefold-LV-seven-coordinate-embedding}
+\begin{aligned}
+ x_0&=n-t+k-2s-z,&x_1&=2s,&x_2&=-2s,\\
+ x_3&=\ell-\tfrac14k,&x_5&=z,&x_{11}&=j+\tfrac14k,\\
+ x_{12}&=k,&x_{13}&=s-\tfrac14k,&x_{15}&=\tfrac12k,\\
+ x_{19}&=t,&y_0&=2s^2-tz-\tfrac18k^2,&y_1&=y_2=0.
+\end{aligned}
+\end{equation}
+ここに表示しない $x_i$ は全て零である。
+逆の七座標は
+\[
+\begin{aligned}
+ t&=x_{19},&s&=\tfrac12x_1,&j&=x_{11}-\tfrac14x_{12},\\
+ z&=x_5,&\ell&=x_3+\tfrac14x_{12},&k&=x_{12},\\
+ n&=x_0+x_{19}-x_{12}+x_1+x_5.
+\end{aligned}
+\]
+である。$\iota(\A^7)$ 全体がPoissonであるとは主張せず、
+以下の二つの閉部分だけを全正ファイバーへ入れる。
+
+\begin{theorem}\label{thm:fivefold-LV-positive-global-models}
+被約構造を入れた二成分 $D_L,D_V$ は、
+\eqref{eq:fivefold-LV-seven-coordinate-embedding} の中でそれぞれ
+\begin{align}
+ D_L:&\quad j=3(t-s),\quad\ell=3(s-z),\quad
+                         n=9(t-2s+z),\label{eq:fivefold-L-affine-four}\\
+ D_V:&\quad\operatorname{rank}
+ B\le1,\qquad
+ B=\begin{pmatrix}t&s&j\\s&z&\ell\\j&\ell&n\end{pmatrix}
+                                      \label{eq:fivefold-V-veronese-four}
+\end{align}
+で与えられる。従って全域で
+\[
+             D_L\simeq\A^4,\qquad
+             D_V\simeq(\A^3/\boldsymbol\mu_2)\times\A^1,
+\]
+となる。$\boldsymbol\mu_2$ は $\A^3$ の三座標を同時に符号反転し、
+最後の $\A^1_k$ には自明に作用する。
+$D_V$ は正規で、その被約特異集合は $B=0$ の直線 $\A^1_k$ である。
+これらは指定開だけの表示ではなく、原点と $x_{19}=0$ を含む成分全体の表示である。
+\end{theorem}
+
+\begin{proof}
+まず \eqref{eq:fivefold-L-affine-four} を
+\eqref{eq:fivefold-LV-seven-coordinate-embedding} へ代入する。
+独立な四座標は $(t,s,z,k)$ である。
+全百二十七生成式を入力から再構成して代入すると、
+全てが $\Q[t,s,z,k]$ の零多項式となる。
+従って像は $\mathcal P_+$ の被約既約な四次元閉部分スキームである。
+$(t,s,z,k)=(1,-1,0,-12)$ は保存済みの $p_L$ の全二十五座標と一致する。
+定理\ref{thm:fivefold-LV-positive-regular}より、この点を通る成分は一意で四次元である。
+従ってこの閉像は $D_L$ と一致する。
+
+$V$ については
+\begin{equation}\label{eq:fivefold-V-veronese-parametrization}
+ (t,s,j,z,\ell,n)=(A^2,AB,AC,B^2,BC,C^2)
+\end{equation}
+を用いる。この代入では $y_0=A^2B^2-k^2/8$ となる。
+全百二十七式が $\Q[A,B,C,k]$ で恒等的に消えることを同様に確認する。
+対称行列 $B$ の二次小行列式が定める環は
+\[
+ \C[A^2,AB,AC,B^2,BC,C^2,k]
+              =\C[A,B,C,k]^{\boldsymbol\mu_2}
+\]
+である。実際、全ての偶数次数単項式は六つの二次単項式の積であり、
+二次小行列式によるstraighteningで同じ指数を持つ積を同一視できる。
+従って表示した小行列式idealはこの写像の核であり、素idealである。
+その四次元閉像は $\mathcal P_+$ に含まれる。
+$(A,B,C,k)=(1,1,-8\sqrt7/7,8)$ は保存済みの $p_V$ と一致するから、
+同じ一意性・次元の議論により閉像は $D_V$ である。
+
+有限群による多項式整域の不変環は正規である。
+この場合は不変な分数の整性を元の正規環で判定するだけでもよい。
+非零の階数一対称行列は少なくとも一つの対角成分が非零であり、
+例えば $t\ne0$ では $z=s^2/t,\ell=sj/t,n=j^2/t$ と消去できる。
+従って錐の頂点以外は滑らかである。
+頂点では六変数に二次式しか課さないので、三次元錐の接次元は六である。
+自由な $k$ を加えると被約特異集合は表示した直線となる。
+\end{proof}
+
+$L$ の四座標を元の法座標で使う場合は
+\[
+                  (z,u,v,t)=(x_5,x_{13},x_{15},x_{19}),\qquad
+                  s=u+\tfrac12v,\quad k=2v
+\]
+と置けばよい。このとき
+\[
+                         y_0=-tz+2u^2+2uv.
+\]
+両成分の正重み作用は七座標の通常の同次スカラー作用であり、
+$D_L$ の原点完成環は $\C[[t,s,z,k]]$、$D_V$ の原点完成環は
+$\C[[A,B,C,k]]^{\boldsymbol\mu_2}$ である。
+前者の被約枝は滑らかであり、後者の被約枝は頂点直線に沿って特異である。
+これはその点での全 $\mathcal P_+$ の正則性や被約性とは別の主張である。
+
+\subsection{スキーム交叉と五二次式による被約和集合}
+
+\begin{theorem}\label{thm:fivefold-LV-positive-intersection-union}
+二つの被約成分のスキーム論的交叉は被約であり、
+\begin{equation}\label{eq:fivefold-LV-positive-intersection}
+             D_L\cap D_V\simeq
+             \Spec\C[t,s,z,k]/(tz-s^2)
+\end{equation}
+となる。これは二次錐と $\A^1$ の積であり、
+被約特異集合は $D_V$ の頂点直線と一致する。
+
+被約和集合 $D_L\cup D_V$ は共通七座標の中で、$Q=tz-s^2$ として
+\begin{equation}\label{eq:fivefold-LV-five-quadrics}
+\begin{aligned}
+ g_2&=t\ell-sj+3Q,&g_3&=tn-j^2-9Q,\\
+ g_4&=s\ell-zj+3Q,&g_5&=sn-j\ell-9Q,\\
+ g_6&=zn-\ell^2-9Q
+\end{aligned}
+\end{equation}
+の五二次式でスキームとして与えられる。
+その座標環は四次元Gorenstein環で、Hilbert級数は
+\begin{equation}\label{eq:fivefold-LV-union-Hilbert}
+                       \frac{1+3T+T^2}{(1-T)^4}
+\end{equation}
+である。原点の接次元は七、Hilbert--Samuel重複度は五である。
+$t=x_{19}\ne0$ の開部分では、$\omega=j-3(t-s)$ として全域で
+\begin{equation}\label{eq:fivefold-LV-union-t-open-node}
+\begin{aligned}
+ (D_L\cup D_V)\cap D(t)
+ &\simeq\Spec\frac{\C[t,t^{-1},s,k,Q,\omega]}{(Q\omega)}\\
+ &\simeq\A^2\times\mathbb G_m\times\Spec\C[Q,\omega]/(Q\omega)
+\end{aligned}
+\end{equation}
+となる。二成分はそれぞれ $\omega=0$ と $Q=0$ に対応する。
+頂点直線を除いた交叉の各点では、この和集合の完成局所環は
+\[
+                         \C[[r_1,r_2,r_3,a,b]]/(ab)
+\]
+となる。
+\end{theorem}
+
+\begin{proof}
+対称行列の六つの小行列式を順に
+\[
+ (f_1,\ldots,f_6)=(tz-s^2,t\ell-sj,tn-j^2,
+                             s\ell-zj,sn-j\ell,zn-\ell^2)
+\]
+とする。$D_L$ への制限は
+\[
+                          (1,-3,9,-3,9,9)Q
+\]
+である。共通の閉埋込みの中でidealの和を取れるため、
+交叉idealは厳密に $(Q)$ となる。
+$tz-s^2$ は素な二次式なので交叉は被約である。
+偏微分 $(z,-2s,t)$ により、その被約特異集合も分かる。
+
+$J_L,J_V$ をそれぞれの成分idealとし、
+\[
+ a_1=j-3t+3s,\quad a_2=\ell-3s+3z,\quad
+ a_3=n-9t+18s-9z
+\]
+と置く。$J_L=(a_1,a_2,a_3)$、$J_V=(Q,g_2,g_3,g_4,g_5,g_6)$ である。
+$J_L$ を法とした $Q$ は非零因子だから、
+$J_L\cap J_V$ の生成に追加して必要なのは $QJ_L$ だけである。
+次の多項式恒等式が、その追加も不要であることを示す。
+\begin{align*}
+ Qa_1&=s g_2-t g_4,\\
+ Qa_2&=z g_2-s g_4,\\
+ Qa_3&=(\ell-3z)g_2+3s g_4-s g_5+t g_6.
+\end{align*}
+従って \eqref{eq:fivefold-LV-five-quadrics} は全交叉ideal
+$J_L\cap J_V$ を生成する。これは根基を取った後だけの等式ではない。
+
+$t\ne0$ では $g_2,g_3$ から
+\[
+ \ell=\frac{sj-3Q}{t},\qquad n=\frac{j^2+9Q}{t},\qquad
+ z=\frac{Q+s^2}{t},\qquad j=\omega+3(t-s)
+\]
+と消去できる。残る三式は
+\[
+ g_4=-\frac{Q\omega}{t},\qquad g_5=\frac{3Q\omega}{t},\qquad
+ g_6=\frac{Q\omega(j+3s+3t)}{t^2}
+\]
+となるので、局所化した全idealは厳密に $(Q\omega)$ である。
+これが \eqref{eq:fivefold-LV-union-t-open-node} を証明する。
+
+$D_V$ の環は $\C[t,z,n,k]$ 上、基底 $1,s,j,\ell$ を持つ自由加群である。
+従ってCohen--Macaulayであり、そのHilbert級数は
+$(1+3T)/(1-T)^4$ となる。$D_L$ は多項式環、交叉は三次元の二次超曲面である。
+和集合・二成分・交叉の座標環の完全列から、depth lemmaにより和集合も
+Cohen--Macaulayであり、Hilbert級数は
+\[
+ \frac{1}{(1-T)^4}+\frac{1+3T}{(1-T)^4}
+                   -\frac{1-T^2}{(1-T)^4}
+ =\frac{1+3T+T^2}{(1-T)^4}
+\]
+となる。
+
+四元 $(k,t,z,n)$ は和集合の斉次パラメータ系である。
+そのArtin商は
+\[
+ \frac{\C[s,j,\ell]}{(sj+3s^2,\ j^2-9s^2,\ s\ell-3s^2,
+                                  \ j\ell-9s^2,\ \ell^2-9s^2)}.
+\]
+三次以上は零、Hilbert関数は $(1,3,1)$ であり、
+次数一の基底 $(s,j,\ell)$ の積を次数二の基底 $s^2$ で表した行列は
+\[
+ \begin{pmatrix}1&-3&3\\-3&9&9\\3&9&9\end{pmatrix},\qquad
+                              \det=-324\ne0
+\]
+となる。従ってsocleは次数二の一次元だけで、Artin商はGorensteinである。
+正則列を戻せば和集合の環もGorensteinとなる。
+標準次数付き表示には一次関係がなく、Hilbert分子の $T=1$ での値が五なので、
+接次元と重複度の主張も従う。
+
+頂点直線以外の交叉は滑らかな三次元で、両成分もそこで滑らかな四次元である。
+各成分内で交叉は滑らかなCartier因子だから、
+二つの完成環を共通の三変数形式冪級数環上でfiber productにすれば、
+表示した通常二重点の完成環を得る。
+\end{proof}
+
+\subsection{\texorpdfstring{$x_{19}=0$}{x19=0}の被約境界と二重切断}
+
+\begin{proposition}\label{prop:fivefold-LV-x19-boundary}
+$D_L$ の $x_{19}=0$ 切断はスキームとして $\A^3$ である。
+$D_V$ の同じ切断は被約ではなく、その環は
+\begin{equation}\label{eq:fivefold-V-x19-double-boundary}
+ \frac{\C[z,\ell,n,k,s,j]}{
+ (s^2,sj,j^2,\ s\ell-zj,\ sn-j\ell,\ zn-\ell^2)}.
+\end{equation}
+nilradicalは $(s,j)$ で、その平方は零である。
+被約台は二次錐 $zn=\ell^2$ と $\A^1_k$ の積であり、
+この切断の一般重複度は二である。
+$D_L\cap D(x_{19})$ と $D_V\cap D(x_{19})$ はともに
+$\A^3\times\mathbb G_m$、各 $x_{19}=1$ 切断は $\A^3$ となる。
+\end{proposition}
+
+\begin{proof}
+$L$ は独立座標 $t=x_{19}$ を零とするだけである。
+$V$ は六小行列式に $t=0$ を課すと
+\eqref{eq:fivefold-V-x19-double-boundary} を得る。
+$(s,j)$ で割った環は整域であり、$s^2=sj=j^2=0$ だから、
+このidealは正確にnilradicalである。
+$z\ne0$ では $j=s\ell/z,n=\ell^2/z$ と消去でき、環は
+\[
+                         \C[k,z,z^{-1},\ell,s]/(s^2)
+\]
+となる。従って一般重複度は二である。
+$t\ne0$ では $V$ の $z,\ell,n$ を先の式で消去できるので、
+独立座標は $(t,s,j,k)$ で $t$ のみが可逆である。
+$L$ も同様で、最後の二つの主張を得る。
+\end{proof}
+
+ここで求めた五二次式は被約和集合 $D_L\cup D_V$ の全idealである。
+全 $\mathcal P_+$ のidealや、その二成分に沿うprimary構造とは同一視しない。
+また $D_V$ の被約性と、そのCartier切断 $x_{19}=0$ の二重性は両立する。
+第\ref{sec:fivefold-lv-evaluation-fibers}節では、稠密な各 $H$ 軌道と交わる
+正ファイバー成分が各一つであることを、元のチャート外も含めて証明する。
+軌道閉包の境界だけに支持される追加ファイバー成分、他の既知成分との交叉、
+零重み三方向を戻した全相対環と全尽性は残る。
+重み四・五の冗長性も全 $x_{19}$ チャートへは延長しない。
 
 \paragraph{検証資産}
 \path{scripts/verify_fivefold_lv_positive_local.py} は既存の全正模型を再構成し、
@@ -294,4 +549,9 @@ $x_{19}\ne0$ の全チャートから高重み式を除いてよいとは主張�
 三行の行列 $A$、随伴行列の恒等式と両標本での $\Delta$ の値も再計算する。
 証明書は \path{certificates/fivefold_lv_positive_local.json} に置く。
 直積分解と評価写像の滑らかさ、全成分への帰属には上の幾何的証明を併用する。
+全閉表示と交叉の新しい検証器は
+\path{scripts/verify_fivefold_lv_components.py} であり、
+全百二十七式への二つの多項式代入、標本の一致、小行列式と交叉ideal、
+五二次式の所属恒等式、Artin商と境界の関係を厳密に照合する。
+証明書は \path{certificates/fivefold_lv_components.json} に置く。
 形式証明器による検証ではない。
