@@ -1,4 +1,4 @@
-% 2026-12-08 / v0.35
+% 2026-12-08 / v0.36
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月8日\quad v0.35}
+\date{2026年12月8日\quad v0.36}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -62,6 +62,8 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、内在的なJacobi方程式によっ
 共鳴点の全被約枝、安定化群、同型条件、有理中心と葉を決定する。
 五様体の二成分に共通する被約定数交叉については、
 行列式表示、全正規化、導手を明示する。
+定数評価ファイバーの軌道分離により、この二成分の指定標本で
+全正ファイバーが滑らかな四次元であることと、局所的な低重み生成系を決定する。
 六様体では純二表現内の被約分類を完了し、未解決の混合成分の尽性を
 実際の固定族と有限次数の相対多項式イデアルへ帰着する。
 また、線形切断への双ベクトルのEuler延長とPoisson延長の関係を調べ、
@@ -153,7 +155,7 @@ $27^{\times2},26^{\times10},25^{\times8},24^{\times12},23$。
 各部の冒頭に主定理と依存関係への参照を置く。
 四様体の被約分類から読む場合は第\ref{sec:fourfold-full-classification}節、
 五様体の定数点の問題から読む場合は第\ref{sec:fivefold-positive-model}節と
-第\ref{sec:fivefold-constant-intersection}節、
+第\ref{sec:fivefold-constant-intersection}、\ref{sec:fivefold-lv-positive-local}節、
 六様体の混合尽性から読む場合は第\ref{sec:mixed-fixed-atlas}節を入口とできる。
 全延長可能性を内在的分類の前提とはしない。
 特に四様体の標準的な双有理射影 $Y_4\dashrightarrow\PP^4$ は
@@ -898,7 +900,8 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 全正法ファイバー &
 第\ref{sec:fivefold-positive-model}節の二十五変数・百二十七式。
 第\ref{sec:fivefold-linear-cover}、\ref{sec:fivefold-global-syzygies}節で
-$K$ 外十九チャートと共通の重み三適合式を与える。\\[3pt]
+$K$ 外十九チャートと共通の重み三適合式を与える。
+第\ref{sec:fivefold-lv-positive-local}節では $L/V$ 標本の正則四次元局所環を決定する。\\[3pt]
 共鳴点の被約枝 &
 第\ref{sec:fivefold-zero-exhaustion}、\ref{sec:fivefold-one-positive}節。
 $k=0$ は十形式枝・六大域成分、$k=1$ は七形式枝・七大域成分。
@@ -917,7 +920,9 @@ $L/V$ の交叉は同じ $\Xi_8$ であり、全正規化・導手を決定す�
 既知の一般階数四の十九成分は全て $Q_{000}$ を通る。
 十七成分は定数十次元空間全体を含み、$L/V$ はそれぞれ被約交叉 $\Xi_8$ を持つ。
 $L/V$ に所属する全正法の実曲線は $x_4=0$、$x_{19}\ne0$ のチャートに入り、
-全ファイバーの分解に具体的な標本を与える。
+各標本を通る全正ファイバーは正則四次元で、$x_{19}=1$ の切断は正則三次元となる。
+対応する相異なる四次元成分を認証し、各標本の近傍では重み三以下の二十一式が
+全idealを生成する。全チャートの分解と両成分の境界は残る。
 別点 $p=Q_{000}+E_{32}+E_{67}$ の局所上界二十
 （第\ref{sec:fivefold-x4-point}節）は、$Q_{000}$ の上界二十四を置き換えない。
 零重み三方向への依存、特殊定数層、各表示域の補集合と射影境界を保持する。
@@ -968,6 +973,7 @@ $L/V$ に所属する全正法の実曲線は $x_4=0$、$x_{19}\ne0$ のチャ�
 \input{sections/fivefold-constant-core}
 \input{sections/fivefold-constant-intersection}
 \input{sections/fivefold-constant-determinantal}
+\input{sections/fivefold-lv-positive-local}
 \input{sections/fivefold-rho-leaves}
 \clearpage
 \part{制限・延長のファイバーと低次元切断}\label{part:restriction}
@@ -1393,8 +1399,10 @@ modular根型が変わる境界の全軌道は残る。
 零重み三変数への依存を戻して未知成分の捕捉を調べる。
 $L,V$ の定数交叉は同じ $\Xi_8$ と決定し、全相対模型で
 $\alpha=\beta=0$ への被約支持を得た。
-両成分からの実曲線は $x_{19}\ne0$ の全正ファイバーに正規化できるため、
-この二標本の周囲で全方程式を分解することを優先する。
+両成分からの実曲線は $x_{19}\ne0$ の全正ファイバーに正規化でき、
+非零点での全局所環は正則四次元と決定した。
+各標本の近傍では重み三以下の二十一式が全idealを生成する。
+次は対応する四次元成分の表示・境界と、同じ開に残る全成分を分解する。
 指定交点の全三枝、一般重複度十五の非可積分十七次元成分、
 一般重複度三・二・一・一・三の十五次元五成分、
 負共鳴点の全三枝と交叉の厚み、四稠密軌道の全有限安定化群を得た。

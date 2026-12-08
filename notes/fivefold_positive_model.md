@@ -1,6 +1,6 @@
 # Q000の全正重みファイバー：127本の明示生成系
 
-2026-12-08 / v0.34
+2026-12-08 / v0.36
 
 ## 対象と到達点
 
@@ -58,6 +58,8 @@ python scripts/verify_fivefold_positive_model.py --export build/q000-positive.si
 形式証明器による確認ではない。証明の正本は主原稿 `sec:fivefold-positive-model`。
 
 [L/Vからの正規化曲線](fivefold_constant_intersection.md) は全25法座標で構成済みであり、この全127式への厳密な代入でPoisson性を確認した。両者ともx19≠0に入り、ここを成分分解の最初のチャートとする。[大域syzygy](fivefold_global_syzygies.md) の410式は重み三段階を共通に記述するが、全127式を置き換えない。
+
+[L/V標本の局所環](fivefold_lv_positive_local.md) は全正fiberで正則4次元、x19=1切断で正則3次元と決定した。各標本の近傍では重み三以下の選択21式が全idealを生成するが、高重み式を全チャートから除いてよいとは主張しない。
 
 次は [19個の線形チャート](fivefold_linear_cover.md) の有理消去をこの全生成系へ代入し、
 重み三で可解な基底のうち重み四・五を満たすものを分ける。

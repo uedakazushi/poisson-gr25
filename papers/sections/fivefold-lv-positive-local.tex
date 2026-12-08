@@ -1,0 +1,297 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.36
+\section{\texorpdfstring{$L,V$}{L,V}標本を通る正ファイバーの四次元成分}
+\label{sec:fivefold-lv-positive-local}
+
+第\ref{sec:fivefold-constant-intersection}節の二曲線は、
+零重み三変数を厳密に零に保ち、$L,V$ の稠密 $H$ 軌道から
+第\ref{sec:fivefold-positive-model}節の全正ファイバーへ入る。
+本節では両曲線の非零点を通る局所環を決定する。
+定数評価の全ファイバーを三つの軌道方向と分離することが、
+閉正ファイバーと全Poissonスキームの局所幾何を比較する鍵となる。
+
+$q=Q_{000}$、$W=H^0(Y_5,\wedge^2T_{Y_5})$ とし、
+チャート原点 $o$ における定数評価を $\operatorname{ev}_o:W\to W_0$ と書く。
+全Poissonスキームを $\mathcal P_5$ とし、
+\[
+ \mathcal F_q=\mathcal P_5\mathbin{\times}_{W_0}\{q\},\qquad
+ \mathcal P_+=\Spec\C[x_0,\ldots,x_{21},y_0,y_1,y_2]/I_+
+\]
+と置く。$I_+$ は定理\ref{thm:fivefold-positive-model}の全百二十七式である。
+像方向を消去して得る双ベクトルを $\Phi(x,y)$ と書く。
+
+\subsection{定数評価ファイバーの代数的な軌道分離}
+
+\begin{proposition}\label{prop:fivefold-fixed-evaluation-product}
+一次jetが恒等な原点安定化部分群
+\[
+ U_2=\left\{
+ \begin{pmatrix}I_2&0&0\\0&1&0\\B&0&I_2\end{pmatrix}
+ :B=B^{\mathsf t}\right\}\simeq\mathbb G_a^3
+\]
+により、スキームとしての同型
+\begin{equation}\label{eq:fivefold-fixed-evaluation-product}
+                         \mathcal F_q\simeq U_2\times\mathcal P_+
+\end{equation}
+が得られる。これは原点の完成環だけの分離ではなく、
+定数項を厳密に $q$ に固定した全ファイバーにおける代数的同型である。
+\end{proposition}
+
+\begin{proof}
+$U_2$ は\eqref{eq:fivefold-full-point-stabilizer}で
+$A_0=I_2,v=0,\lambda=1$ とした部分群である。
+対称行列 $B$ の加法により群法則が与えられ、
+そのLie代数は既存の全十五Lie場のうち $Z_5,Z_6,Z_7$ で張られる。
+これらはチャート座標の二次式を係数とする。
+従って定数項を変えず、係数次数一の部分に対しては
+\[
+       \pi_1\longmapsto\pi_1+[Z,q],\qquad Z\in\operatorname{Lie}U_2
+\]
+と作用する。符号は作用とLie微分の規約に合わせて取る。
+それより高い反復は係数次数二以上である。
+
+全Jacobi方程式の最小重み部分は $[q,\pi_1]=0$ である。
+この核は二十五次元であり、全一次接空間の分解
+\[
+ \ker([q,-]|_{W_1})=
+ \langle[Z_5,q],[Z_6,q],[Z_7,q]\rangle\oplus N_1,
+                         \qquad\dim N_1=22
+\]
+を用いる。三つの軌道ベクトルは独立なので、
+任意の $\pi\in\mathcal F_q$ に対し、その軌道三係数を消す $U_2$ の元が一意にある。
+三係数は $\pi_1$ の線形関数であり、
+作用は有限次元の全Euler空間上のユニポテント作用なので、
+この正規化と逆写像はいずれも多項式写像である。
+この議論は任意の複素係数代数上でも成立し、被約点だけの分離ではない。
+
+軌道三係数が零となる閉切片では、
+一次の自由座標は $N_1$ の二十二個である。
+二次では三つの法座標 $y_0,y_1,y_2$ を残す。
+残る像八十八方向は、定理\ref{thm:fivefold-positive-model}の
+固定定数係数による重み順の消去で一意に復元される。
+残余idealそのものが $I_+$ であるから、閉切片は $\mathcal P_+$ と同型である。
+以上により表示した全スキームの直積分解を得る。
+\end{proof}
+
+\subsection{二標本に共通する三行の有理消去}
+
+第\ref{sec:fivefold-linear-cover}節の $48\times3$ 行列 $M$ と三次列 $c$ に対し、
+その第 $2,4,31$ 行を取った行列を $A$、対応する $c$ の三成分を $c_A$ とする。
+行番号は検証器の四十八式の順序を一始まりで数えたものである。
+この行列は、次の五つの一次式を用いて短く表示できる。
+\begin{align*}
+ a_{22}&=3x_7-2x_{17}-\tfrac16x_{18}-12x_{19}-3x_{20}-\tfrac{15}{2}x_{21},\\
+ a_{23}&=x_7+\tfrac32x_{18}-12x_{19}-5x_{20}-\tfrac{11}{2}x_{21},\\
+ a_{31}&=2x_7-4x_{19}-4x_{20}+27x_{21},\\
+ a_{32}&=2x_1-\tfrac{37}{3}x_7-2x_8-9x_{10}-16x_{11}+x_{13}-2x_{15}\\
+       &\hspace{8mm}+11x_{16}+x_{17}-8x_{18}+\tfrac{80}{3}x_{19}
+                                      +10x_{20}-\tfrac{136}{3}x_{21},\\
+ a_{33}&=-3x_7-4x_8-19x_{10}-4x_{11}-4x_{12}+23x_{13}+4x_{15}\\
+       &\hspace{8mm}-23x_{16}-x_{17}-2x_{18}+24x_{19}+6x_{20}-52x_{21}.
+\end{align*}
+\begin{equation}\label{eq:fivefold-LV-small-pivot}
+ A=\begin{pmatrix}
+ 0&x_{18}-4x_{19}&-2x_7+x_{18}+2x_{21}\\
+ 2x_{18}&a_{22}&a_{23}\\
+ a_{31}&a_{32}&a_{33}
+ \end{pmatrix},\qquad
+ \Delta=\det A,\qquad N=-\operatorname{adj}(A)c_A.
+\end{equation}
+
+\begin{lemma}\label{lem:fivefold-LV-small-pivot}
+第\ref{sec:fivefold-constant-intersection}節のL/V標本を $x_{19}=1$ に正規化すると、
+両点で $\Delta=-192$ となる。$D(\Delta)$ 上では、
+重み二法変数は $y=N/\Delta$ と一意に復元される。
+全正ファイバーのidealは、局所化した $x$ の多項式環上で
+\[
+ q_0,q_1,q_2,p,\qquad
+ \Delta c+MN,\qquad
+ \Delta^2F\bigl(x,N/\Delta\bigr)
+ \quad\text{（全重み四・五の生成元 $F$）}
+\]
+により与えられる。中央の列の選択三成分は恒等的に零である。
+$N$ の三成分は五次式であり、残り四十五適合式は六次斉次式、
+高重みの分母払いはそれぞれ十次・十一次斉次式となる（零式を除く）。
+\end{lemma}
+
+\begin{proof}
+全係数を再構成すると表示した行列を得る。
+$A\operatorname{adj}(A)=\Delta I_3$ と
+$AN+\Delta c_A=0$ は有理数係数の多項式恒等式である。
+従って $\Delta$ を可逆化した環では、三式 $Ay+c_A=0$ が $y=N/\Delta$ と同値である。
+残る四十五式への代入が $\Delta c+MN=0$ を与える。
+重み四・五の式の $y$ 次数は高々二なので、$\Delta^2$ で分母を払える。
+可逆元だけを掛けているため、これはスキームとして同じidealである。
+次数は $\deg\Delta=3$、$\deg N=5$ と各式の正重みから従う。
+両標本への代入による $\Delta=-192$ も厳密に確認する。
+\end{proof}
+
+この三行は二標本の共通近傍での計算に使えるが、$x_{19}\ne0$ 全体を覆うとは限らない。
+十九個の線形左逆による被覆は引き続き保持し、
+$D(\Delta)$ の外を省くことで全成分の尽性を結論しない。
+展開した七十四項の三次式は $\det A$ の形で保持できる。
+
+\subsection{二標本の完成環}
+
+第\ref{sec:fivefold-constant-intersection}節の二十五座標を
+$(v_L,w_L),(v_V,w_V)$ とする。$x_{19}=1$ に正規化した点を
+\[
+ p_L=(4v_L,16w_L),\qquad p_V=(4v_V,16w_V)
+\]
+と定める。従って $p_L$ の $y$ 座標は $(-16,0,0)$、
+$p_V$ の $y$ 座標は $(-7,0,0)$ である。
+
+\begin{theorem}\label{thm:fivefold-LV-positive-regular}
+両点 $p_L,p_V$ における全正ファイバー $\mathcal P_+$ は滑らかな四次元であり、
+\begin{equation}\label{eq:fivefold-LV-positive-completions}
+ \widehat{\mathcal O}_{\mathcal P_+,p_L}\simeq\C[[u_1,u_2,u_3,u_4]],\qquad
+ \widehat{\mathcal O}_{\mathcal P_+,p_V}\simeq\C[[u_1,u_2,u_3,u_4]]
+\end{equation}
+となる。$x_{19}=1$ の閉切片における両点の完成環は
+$\C[[u_1,u_2,u_3]]$ である。
+同じ結論は、二つの正重み曲線の任意の非零点で成立する。
+\end{theorem}
+
+\begin{proof}
+$\Phi(p_L),\Phi(p_V)$ は、それぞれ
+$C^{1,L}_{15},C^{1,V}_{15}$ の稠密 $H$ 軌道上にある。
+定理\ref{thm:fivefold-one-three-new-components}の全接・軌道計算より、
+この軌道の各点では全Poissonスキームが滑らかな十五次元である。
+従って各点の近傍では、全Poissonスキームをこの開軌道で置き換えられる。
+
+評価像は定理\ref{thm:fivefold-LV-constant-intersection}の $\Xi_8$ に入る。
+開 $H$ 軌道は被約なので、全閉点で消える四つの三次式はその座標環でも零となり、
+評価写像はスキームとして $\Xi_8$ を経由する。
+$q$ は $\Xi_8$ の滑らかな点である。
+実際、水平二次形式 $U=\xi\eta$ は非零であり、
+$U\mid T$ の開表示では $U$ の三係数、商一次式の二係数、
+残る自由三係数が局所座標を与える。
+
+開軌道から $\Xi_8$ への評価の微分が階数八であることを確認する。
+全定数係数の順を
+\[
+       (P_{ab},P_{ac},P_{ad},P_{ae},P_{bc},
+                            P_{bd},P_{be},P_{cd},P_{ce},P_{de})
+\]
+とする。七つの線形Lie場の評価微分は階数七であり、
+この像を零にする余ベクトルの一つは
+\[
+ \eta=2\,dP_{ab}-dP_{ae}+2\,dP_{bc}-dP_{cd}+dP_{de}
+\]
+である。$\gamma$ 方向に対する値は一である。
+正規化前の $(v_L,w_L),(v_V,w_V)$ で、並進場 $Z_2=\partial_b$ の
+Lie微分の定数項に $\eta$ を適用すると、それぞれ
+\[
+                              18,\qquad \frac{32}{7}
+\]
+を得る。これは全Euler係数からの厳密計算であり、いずれも非零である。
+定数評価に寄与する並進微分は一次係数だけに依存するため、
+$x_{19}=1$ への正重み正規化ではこれらは四倍される。
+よって評価微分は階数八であり、滑らかな十五次元開軌道から
+滑らかな八次元 $\Xi_8$ への評価は、両点で滑らかな相対次元七の写像である。
+従って定数評価ファイバー $\mathcal F_q$ は両点で正則七次元となる。
+命題\ref{prop:fivefold-fixed-evaluation-product}から、
+$\mathcal P_+$ は両点で正則四次元である。
+
+独立な全方程式の照合として、百二十七式の二十五変数Jacobianは両点で階数二十一、
+$x_{19}-1$ を加えたJacobianは階数二十二となる。
+全百二十六方向でのJacobi微分の階数も百十一であり、
+$G,H$ 軌道の微分の階数は十四、十五である。
+これらは $\Q$ または $\Q(\sqrt7)$ 上の正確な線形代数で確認する。
+
+最後に、正重み作用によりスキームとして
+\[
+ D(x_{19})\simeq\mathbb G_m\times\{x_{19}=1\},\qquad
+ (x,y)\longmapsto
+       \left(x_{19},\left(\frac{x_i}{x_{19}}\right)_i,
+                             \left(\frac{y_j}{x_{19}^2}\right)_j\right)
+\]
+が成り立つ。したがって閉切片は両点で正則三次元である。
+同じ作用が二曲線の非零点を移し合うため、全非零点での結論も従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-LV-positive-low-weight}
+各標本のあるZariski近傍では、全百二十七式のidealは、
+重み三以下の五十二式から選んだ二十一式だけで生成される。
+従ってこの近傍では、全重み三模型と全正ファイバーがスキームとして一致する。
+重み四・五の生成元はそこで冗長となる。
+
+それぞれの標本値からの差を取ると、
+\[
+ \begin{array}{c|c}
+  p_L&(x_{13},x_{15},x_{19},y_0)\\
+  p_V&(x_{11},x_{15},x_{19},y_0)
+ \end{array}
+\]
+はエタール局所座標、従って完成環の正則パラメータとなる。
+$x_{19}=1$ の切片では、各行から $x_{19}$ を除いた三座標が正則パラメータとなる。
+\end{corollary}
+
+\begin{proof}
+重み二、三、四、五の順に方程式を追加したJacobianの階数は、
+両標本で順に $3,21,21,21$ となる。
+重み三以下から選んだ二十一行と、表の四座標以外の二十一変数との
+小行列式が非零であることを、同じ係数体上で確認する。
+選んだ二十一式で定まる局所環 $A$ は、Jacobian基準により正則四次元である。
+全百二十七式の局所環は $A$ の商であり、
+定理\ref{thm:fivefold-LV-positive-regular}によりこれも正則四次元である。
+もし商の核が非零なら、正則局所整域の完成 $\C[[u_1,u_2,u_3,u_4]]$ に
+非零idealを課すことで次元が四より小さくなる。これは矛盾である。
+従って局所idealは等しい。
+有限生成性により、各標本のあるZariski近傍でも等式が成立する。
+非零小行列式は表示四座標への射影がエタールであることも示す。
+最後の主張は $x_{19}-1$ を零とすることで従う。
+\end{proof}
+
+\subsection{正ファイバーの成分と大域成分への帰属}
+
+\begin{corollary}\label{cor:fivefold-LV-positive-components}
+$\mathcal P_+$ は、$p_L,p_V$ をそれぞれ通る相異なる四次元既約成分
+$D_L,D_V$ を持つ。各標本を通る成分はただ一つであり、
+\[
+ \Phi(D_L)\subset C^{1,L}_{15},\qquad
+ \Phi(D_V)\subset C^{1,V}_{15},\qquad
+ \overline{H\cdot\Phi(D_L)}=C^{1,L}_{15},\qquad
+ \overline{H\cdot\Phi(D_V)}=C^{1,V}_{15}
+\]
+となる。両成分は正重み作用で不変で原点を含む。
+各成分の原点での被約完成環は整域であり、
+全正ファイバーの原点に相異なる四次元被約形式枝を与える。
+\end{corollary}
+
+\begin{proof}
+両標本の局所環は正則四次元なので、各標本を通る既約成分は一意で四次元である。
+全Poissonスキームの対応する点でも通過成分が一意なので、
+$D_L$ の非空開部分は $\Phi$ により $C^{1,L}_{15}$ に入る。
+逆像の閉性と $D_L$ の既約性から $\Phi(D_L)\subset C^{1,L}_{15}$ を得る。
+$V$ も同様である。像はそれぞれの稠密 $H$ 軌道の点を含むので、飽和閉包の等式も従う。
+もし $D_L=D_V$ なら、その像は相異なる二つの全成分に含まれる一方、
+標本は全Poissonスキームの滑らかな点である。これは矛盾である。
+
+連結群 $\mathbb G_m$ は有限個の既約成分を各々保つ。
+正重み縮小の極限は原点だから、両成分は原点を含む。
+各被約座標環は正次数付き整域であり、
+原点完成の非零級数には最低重みの非零同次項がある。
+その二項の積は零でないため、完成も整域となる。
+正重み濾過と極大ideal進濾過は同値であり、
+完成の忠実平坦性により二つの相異なる最小素は合流しない。
+これで表示した二つの被約形式枝を得る。
+\end{proof}
+
+この結果は、指定した二標本を通る全局所環と、その標本を持つ正ファイバー成分を決定する。
+$x_{19}\ne0$ 全体の既約分解、$L,V$ に由来する正ファイバー成分が
+それぞれ一つだけであること、または $Q_{000}$ での全相対環の枝の尽性は主張しない。
+特に零重み $\gamma$ の復元、$\alpha,\beta$ を含む他成分との交叉、
+既知成分の境界に支持される追加のファイバー成分は、別に調べる必要がある。
+重み四・五の冗長性も両標本のある近傍での結論であり、
+$x_{19}\ne0$ の全チャートから高重み式を除いてよいとは主張しない。
+
+\paragraph{検証資産}
+\path{scripts/verify_fivefold_lv_positive_local.py} は既存の全正模型を再構成し、
+二標本の全百二十七式への所属、二十五変数Jacobian、
+全百二十六方向での接空間と軌道、定数評価の微分を厳密に計算する。
+重み三以下の選択二十一式と表示四座標に対応する非零小行列式も記録する。
+三行の行列 $A$、随伴行列の恒等式と両標本での $\Delta$ の値も再計算する。
+証明書は \path{certificates/fivefold_lv_positive_local.json} に置く。
+直積分解と評価写像の滑らかさ、全成分への帰属には上の幾何的証明を併用する。
+形式証明器による検証ではない。
