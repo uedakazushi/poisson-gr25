@@ -1,6 +1,6 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-08 / v0.43。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-08 / v0.44。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## T*型表示族の全同型判定に用いる極大トーラスの共役性
 
@@ -449,6 +449,8 @@ GSSV12のTheorem 1.1（§4のTheorem 4.3）も[一次PDF](https://arxiv.org/pdf/
 本稿のA_2,A_3は6次元可換radicalの外積、N_{2,4},N_{1,3}は2次元中心Zを持つ二段冪零radical nに対するZ∧nから作る。これらがCYBEを満たすことは既知のLie代数構成に属し、直接にも[Z,n]=0、[n,n]⊂Z、dim Z=2から従う。本稿の具体的な成果は、各G飽和の次元21・一般Poisson階数・一般軌道次元、安定化Lie代数の交換子からの二つの旗型の区別、そして法錐の固定方向から実際の線形Poisson族への縮約である。四族の存在そのものの新規性は主張せず、これらと同等の具体的な尽性還元の先行性についても最終確認は未了。
 
 ## 18. 対数標準Poisson関数体と二トーラス三成分
+
+二トーラス型二枝交叉の可換環論では、[Stacks Project, Section 10.72, Tag 00LE](https://stacks.math.columbia.edu/tag/00LE) のLemma 10.72.5（depthとExtの最小次数）・10.72.7（非零因子で割るとdepthが一つ減る）、[Section 47.21, Tag 0DW6](https://stacks.math.columbia.edu/tag/0DW6) のLemmas 47.21.2・47.21.3・47.21.7（Gorenstein⇒CM、正則局所環はGorenstein、非零因子商のGorenstein性）を用いる。一次本文を2026-12-08に確認した。超曲面型 C[[14,r,y]]/(ry²) のGorenstein性、および埋込型 C[[14,r,y,z]]/(rz,yz,z²,ry²) のdepth14という帰結のための標準的入力である。具体的な全Poisson完成環と準素分解は本稿の全Jacobi消去から証明し、これら一般論だけから導くものではない。具体的四交叉の包括的な先行性確認は未了である。
 
 K. R. Goodearl and S. Launois, *The Dixmier--Moeglin equivalence and a Gelfand--Kirillov problem for Poisson polynomial algebras*, Bull. Soc. Math. France **139** (2011), no. 1, 1--39。[一次PDF](https://www.numdam.org/item/BSMF_2011__139_1_1_0.pdf)のpp.32--34、Proposition 5.2(a)とCorollary 5.3を2026-12-07に確認した。標数零の対数標準Poisson関数体には、括弧が非零定数となる有理関数対が存在しない。これは既知の入力であり、本稿の新しい一般定理とはしない。
 

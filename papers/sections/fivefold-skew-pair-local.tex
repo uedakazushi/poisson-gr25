@@ -1,0 +1,217 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.44
+\section{二トーラス型二成分の交叉と埋込成分}
+\label{sec:fivefold-skew-pair-local}
+
+第\ref{sec:fivefold-skew-moduli}節の族間交叉のうち、
+第\ref{sec:fivefold-skew-triple-local}節の三重交叉以外の四つを扱う。
+いずれも被約枝は二つで、一方の一般重複度は二であるが、
+交叉の全局所環は二種類に分かれる。
+以下では $\mathbb C[[14]]$ を十四個の独立な平滑変数の形式冪級数環の略記とする。
+
+\begin{theorem}\label{thm:fivefold-skew-pair-full-completions}
+次の四つの点を考える。
+\[
+\begin{array}{c|c|c}
+j&q_j\text{ の }D_1\text{ 表示}&q_j\text{ の }D_j\text{ 表示}\\\hline
+2&Q_1(1,0,1)&Q_2(1,-3,1)\\
+3&Q_1(-1,1,1)&Q_3(1,2,1)\\
+4&Q_1(-4,1,1)&Q_4(1,2,1)\\
+5&Q_1(0,1,1)&Q_5(1,2,1)
+\end{array}
+\]
+全Poissonスキームの完成局所環は
+\begin{align}
+ \widehat{\mathcal O}_{\mathcal P_5,q_j}
+  &\simeq\mathbb C[[14,r,y]]/(ry^2), &&j=3,4,
+       \label{eq:fivefold-skew-pair-hypersurface}\\
+ \widehat{\mathcal O}_{\mathcal P_5,q_j}
+  &\simeq\mathbb C[[14,r,y,z]]/(rz,yz,z^2,ry^2), &&j=2,5.
+       \label{eq:fivefold-skew-pair-embedded}
+\end{align}
+いずれも全次元十五、Hilbert--Samuel重複度三である。
+被約形式枝は正確に二つで、双方とも正則十五次元であり、
+順に $C^{*,1}_{15}$ と $C^{*,j}_{15}$ に属する。
+これらが $q_j$ を通る全大域成分であり、一般重複度は二／一である。
+被約枝のスキーム論的交叉は正則十四次元で、$Hq_j$ の完成に一致する。
+
+$j=3,4$ の環は接次元十六の超曲面であり、
+Cohen--MacaulayかつGorensteinで、埋込素イデアルを持たない。
+$j=2,5$ の環は接次元十七、depth十四であり、
+共通十四次元軌道に支持された埋込素イデアルを持つ。
+従って後者はCohen--Macaulayでも完全交叉でもGorensteinでもない。
+\end{theorem}
+
+\begin{proof}
+全固定イデアル $I_S$ とその十一変数 $x_0,\ldots,x_{10}$ は
+第\ref{sec:fivefold-skew-torus}節のものとする。
+全百二十六方向のJacobi微分、全十五Lie作用とスカラー作用を再構成すると、
+\[
+\begin{array}{c|c|c|c|c}
+j&\dim T\mathcal P_5&\dim Gq_j&\dim Hq_j&\dim T\mathcal P_5^S\\\hline
+2,5&17&13&14&5\\
+3,4&16&13&14&4
+\end{array}
+\]
+を得る。全四点で、十二根軌道方向、十一固定方向、
+百三の非零重みJacobi像方向からなる座標行列の行列式は $115200$ である。
+全列関係も計算しているため、これらは階数の下界だけではない。
+定理\ref{thm:fivefold-skew-triple-full-completion}の証明と同じ
+$S$ 同変陰関数の議論により、非零重み像変数は全て消去でき、
+全完成環は十二平滑因子と固定全完成環の積となる。
+
+$a=x_0$、$b=x_2$、$\xi=x_{10}$ と置く。
+全固定二十一式から $ax_8,bx_8\in I_S$ が従う。
+各点では $a,b$ の少なくとも一方が単元なので、$x_8=0$ としてよい。
+八中性変数 $(x_1,x_3,x_4,x_5,x_6,x_7,x_9,\xi)$ に関する線形式から
+原点で可逆な小行列を選び、有理的に消去する。
+用いる小行列式と残る変数は次のとおりである。
+\[
+\begin{array}{c|c|c}
+j&\text{小行列式}&\text{残る変数}\\\hline
+2&-4a^2(a-2b)(a-b)(a+2b)&a,b,x_6,x_7,\xi\\
+3,4&16a^2b^2(a-2b)(a+2b)&a,b,x_9,\xi\\
+5&8b(a-2b)(a+b)(a+2b)(3a-4b)&a,b,x_7,x_9,\xi
+\end{array}
+\]
+以下の消去は全二十一式を対象とし、分母は全て各基点で非零である。
+
+$j=3,4$ では、消去後の分子イデアルは一つの式
+\[
+                   2a(a+b)(a+4b)(x_9-2\xi)^2
+\]
+で生成される。
+$y=x_9-2\xi$ とし、$j=3$ では $r=a/b+1$、
+$j=4$ では $r=a/b+4$ と取る。
+$b,\xi$ は基点でいずれも一であり、
+上式は単元を除いてそれぞれ
+\[
+ 2(r-1)(r+3)ry^2,\qquad 2(r-4)(r-3)ry^2
+\]
+になる。括弧内は単元なので、全イデアルは $(ry^2)$ である。
+
+$j=2,5$ では、次の正確な有理座標を用いる。
+\begin{align*}
+ j=2:\quad&s=a,\quad r=b/a,\quad
+            y=x_7+3\xi,\quad z=x_6+\xi,\\
+ j=5:\quad&s=b,\quad r=a/b,\quad
+            y=x_9-2\xi,\quad z=x_7+3\xi-r y.
+\end{align*}
+両方とも基点は $(s,\xi,r,y,z)=(1,1,0,0,0)$ であり、
+基点で座標Jacobianは可逆である。
+全残余分子は $s$ の単元冪を除けば $r,y,z$ の多項式となり、
+全て
+\[
+                         J=(ry^2,rz,yz,z^2)
+\]
+に属する。逆包含も有限jetによらず確かめられる。
+これら四生成元の順序を固定して全残余を線形結合で書くと、
+選択した四行の係数行列の定数項は、それぞれ
+\[
+ M_2(0)=
+ \begin{pmatrix}
+ 0&0&-3&-6\\0&0&-2&-2\\2&0&-2&-2\\0&-4&0&0
+ \end{pmatrix},\qquad
+ M_5(0)=
+ \begin{pmatrix}
+ 0&0&-32&-32\\512&0&0&0\\0&0&64&40\\0&-4&0&0
+ \end{pmatrix}.
+\]
+行列式は $48$ と $1572864$ である。
+全係数行列の行列式も正確に
+\begin{align*}
+ \det M_2(r)&=48(r-1)^2(r+1)(2r+1)^2(4r+1),\\
+ \det M_5(r)&=6144(r+1)^3(r+2)^2(r+4)(3r-4)^2
+\end{align*}
+と計算され、基点で可逆である。
+従って局所環で四生成元を全残余の線形結合として解け、全イデアルは $J$ に一致する。
+全係数・選択行・有理解は検証器と証明書に収める。
+
+残る $s-1,\xi-1$ または $b-1,\xi-1$ の二因子と十二根軌道因子を戻せば、
+式\eqref{eq:fivefold-skew-pair-hypersurface}、
+\eqref{eq:fivefold-skew-pair-embedded}を得る。
+同じ座標で $D_1$ は $y=0$、または $y=z=0$ により定まり、
+$D_j$ は $r=0$、または $r=z=0$ により定まる。
+両者の十二根軌道飽和は十五次元で、
+既知の相異なる大域成分 $C^{*,1}_{15},C^{*,j}_{15}$ の形式枝と一致する。
+後述の準素分解により他の最小素はない。
+完備化の忠実平坦性から、通過大域成分もこの二つで尽きる。
+残りの局所不変量は次の命題で直接計算する。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-skew-pair-primary-nil}
+二種類の横断イデアルの冗長でない準素分解は
+\begin{align}
+ (ry^2)&=(y^2)\cap(r),
+       \label{eq:fivefold-skew-pair-primary-hyper}\\
+ (rz,yz,z^2,ry^2)&=(y^2,z)\cap(r,z)\cap(r,y,z^2).
+       \label{eq:fivefold-skew-pair-primary-embedded}
+\end{align}
+両環のnilradicalは平方零である。
+第一の環では $(ry)$ で生成され、零化イデアルは $(y)$ である。
+第二の環では $(ry,z)$ で生成され、
+\[
+ \operatorname{Ann}(ry)=(y,z),\qquad
+ \operatorname{Ann}(z)=(r,y,z),\qquad
+ \sqrt{0}=\mathbb C[[r]]\,\overline{ry}\ \oplus\ \mathbb C\,\bar z
+\]
+と加群として記述できる。
+従って、十四平滑因子を戻したとき、後者のnilradicalは
+十五次元の二重枝上の自由階数一の部分と、共通十四次元交叉上の部分を持つ。
+\end{proposition}
+
+\begin{proof}
+いずれの等式も単項式イデアルの交叉として直ちに計算できる。
+式\eqref{eq:fivefold-skew-pair-primary-embedded}の第一・第三因子の商は
+それぞれ $\mathbb C[[r,y]]/(y^2)$、$\mathbb C[[z]]/(z^2)$ であり、
+対応する根基に関して準素である。第二因子は素である。
+第三因子を除くと $z$ が交叉に入り、第一因子を除くと $r$、
+第二因子を除くと $y^2$ が入るので、分解は冗長でない。
+根基はそれぞれ $(ry)$ と $(ry,z)$ である。
+表示した生成元の積は全て元のイデアルに入り、
+零化イデアルも単項式の除算で求められる。
+第二のnilradicalの二つの直和成分は異なる標準単項式で張られるため、
+表示は一意である。
+
+第一の横断環のHilbert級数は $(1+t+t^2)/(1-t)$ であり、
+非零一元による正則局所環の商だからCohen--MacaulayかつGorensteinである
+\cite[Lemmas 47.21.2, 47.21.3, 47.21.7]{Stacks0DW6}。
+第二の横断環の標準単項式は
+\[
+ 1,\quad z,\quad r^n\ (n\ge1),\quad y^n\ (n\ge1),\quad r^n y\ (n\ge1)
+\]
+である。従ってHilbert級数は $(1+2t)/(1-t)$ であり、
+いずれの場合も一次元横断環の重複度は三である。
+第二の環では $0\ne\bar z$ が極大イデアルに殺されるのでdepthは零であり、
+十四平滑変数を戻すとdepthは十四になる\cite{Stacks00LE}。
+二つの被約素イデアルの和は、それぞれ $(r,y)$、$(r,y,z)$ である。
+全 $H$ 軌道次元は十四で、軌道は両枝に含まれるので、
+交叉の正則十四次元完成は $Hq_j$ の完成と一致する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-skew-pair-open-orbits}
+定理\ref{thm:fivefold-skew-pair-full-completions}は、各共通平面
+\begin{align*}
+ Q_1(u,0,w)&=Q_2(u,-3w,w),\\
+ Q_1(-u,u,w)&=Q_3(u,2w,w),\\
+ Q_1(-4u,u,w)&=Q_4(u,2w,w),\\
+ Q_1(0,u,w)&=Q_5(u,2w,w)
+\end{align*}
+の $uw\ne0$ 全体とその $H$ 飽和に成立する。
+\end{corollary}
+\begin{proof}
+全十一固定係数のうち、$u$ に依存する部分は指標 $\chi$、
+$w$ に依存する部分は零指標を持つ。
+従ってスカラー $1/w$ と指標値 $\chi=w/u$ により、
+各点はそれぞれ $q_j$ に移る。
+これは表示した全十一係数の恒等式であり、軌道次元だけからの推論ではない。
+\end{proof}
+
+\paragraph{範囲と再現}
+$u=0$ または $w=0$ の境界は上の正規化の対象外である。
+本節は既知大域成分の交叉を決定したもので、成分下界三十三は変わらない。
+
+\texttt{scripts/verify\_fivefold\_skew\_pair\_local.py} は、
+全Euler重み、全Jacobi微分、全固定二十一式、単元消去の両包含、
+準素交叉、nilradicalの零化イデアル、族への制限と共通平面の正規化を再計算する。
+証明書は \texttt{certificates/fivefold\_skew\_pair\_local.json} である。
