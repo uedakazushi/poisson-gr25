@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-08 / v0.39
+% 2026-12-08 / v0.40
 \section{三次元正ファイバーから得る二つの加法群型大域成分}
 \label{sec:fivefold-ef-global}
 
@@ -303,8 +303,8 @@ $\Q[v]$ 上のSmith標準形を求めると、主張した階数の全非零因�
 \paragraph{適用範囲と再現}
 $\overline{H\cdot\Phi(D_i)}$ 自体を十五次元成分と同一視していない。
 大域成分は定数二cocycleを含む代数的二平面から構成したものである。
-全有限安定化群、全同型条件、表示族外の全境界、定数空間 $\A^{10}$ 全体の包含は
-本節の結論に含めない。
+全二平面の有限安定化群と完全同型条件は第\ref{sec:fivefold-ef-moduli}節で決定する。
+表示族外の全境界と定数空間 $\A^{10}$ 全体の包含は未決である。
 \texttt{scripts/verify\_fivefold\_ef\_global.py} は全正モデルからの標本再構成、
 全Euler共役、六偏極Jacobi恒等式、全接・軌道・族の非零小行列式、
 加法群の全係数固定とpencil不変量を有理数上で再計算する。
@@ -312,5 +312,6 @@ $\overline{H\cdot\Phi(D_i)}$ 自体を十五次元成分と同一視していな
 \texttt{scripts/verify\_fivefold\_ef\_strata.py}で再構成する。
 Python、SymPy、python-flintを用い、Singularや有限体を用いない。
 接次元の跳躍は追加枝や冪零構造の存在をそれだけで決定せず、
-例外層の全局所環は別の課題として残る。
+F型Jordan直線の全局所環には第\ref{sec:fivefold-f-jordan-local}節の
+実族とNakayamaを併用する。他の例外層の全局所環は残る。
 生成と通常照合を区別し、形式証明器による確認は行っていない。

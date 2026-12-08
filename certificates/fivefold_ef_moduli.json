@@ -1,0 +1,1423 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.40",
+  "field": "C; exact Q and Q(i) identities",
+  "input_and_direct_source_sha256": {
+    "scripts/verify_fivefold_ef_moduli.py": "1ffa095864f62bfc8664a8a681ceaa91f59f301f3d1367a4c8f3e4760d8ad689",
+    "scripts/verify_fivefold_ef_global.py": "a302a4ff84483c045974b801334c9571cb9075bb6b7699b40b504ba2c509e246",
+    "scripts/verify_fivefold_rho_stabilizers.py": "4682e6e2c5de14dc27d9d630dd5faf9e52685ff0ea6340a7bb8bd8cdb7bc73ce",
+    "certificates/fivefold_ef_strata.json": "d2f3a81c9c8c4c09ff2b3a9a840899865fcfb21c61014cf5d9c99180fee83ddd"
+  },
+  "projective_identification": "omega-preserving representatives modulo simultaneous -I",
+  "all_126_Euler_coordinates_used": true,
+  "normalizer_exhaustion_uses_constant_full_G_identity_stabilizer_Ga2": true,
+  "no_parameter_u_or_v_factor_inverted": true,
+  "normalizer_slices": {
+    "E_plus": {
+      "complete_normalizer_slice_matrix": [
+        [
+          "a",
+          "0",
+          "0",
+          "0",
+          "a*k"
+        ],
+        [
+          "0",
+          "a",
+          "0",
+          "a*k",
+          "a*l"
+        ],
+        [
+          "3*h/(4*a)",
+          "-3*h/(4*a)",
+          "rho",
+          "0",
+          "m"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/a",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/a"
+        ]
+      ],
+      "Ga2_slice_gauge": [
+        [
+          "1",
+          "0",
+          "0",
+          "-a**2*s0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "4*a**2*s0/3"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "-a*d0",
+          "-4*a*d0/3"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "all_nonzero_Euler_coefficients": [
+        [
+          29,
+          "-3*h*(2*a**2*v + 20*a**2 - 63*h)/(4*a**4*rho**2)"
+        ],
+        [
+          32,
+          "-h*(7*a**2*v + 72*a**2 - 216*h)/(4*a**4*rho**2)"
+        ],
+        [
+          34,
+          "(a**2*v + 16*a**2 - 36*h)/(a**3*rho)"
+        ],
+        [
+          35,
+          "4*(v + 24)/(3*a*rho)"
+        ],
+        [
+          48,
+          "-3*h*(7*a**2*v + 72*a**2 - 216*h)/(16*a**4*rho**2)"
+        ],
+        [
+          50,
+          "3*(v + 24)/(4*a*rho)"
+        ],
+        [
+          51,
+          "(a**2*v + 18*a**2 - 27*h)/(a**3*rho)"
+        ],
+        [
+          53,
+          "3*(2*a**2 + 9*h)/(a**3*rho)"
+        ],
+        [
+          54,
+          "-4*(2*a**2 + 9*h)/(a**3*rho)"
+        ],
+        [
+          64,
+          "-4*(2*a**2 + 9*h)/(a**3*rho)"
+        ],
+        [
+          67,
+          "-72*h/(a**3*rho)"
+        ],
+        [
+          69,
+          "48/a**2"
+        ],
+        [
+          83,
+          "-12/(a*rho)"
+        ],
+        [
+          89,
+          "48/a**2"
+        ],
+        [
+          94,
+          "3*(2*a**2 + 9*h)/(a**3*rho)"
+        ],
+        [
+          97,
+          "16/(a*rho)"
+        ],
+        [
+          101,
+          "3*(2*a**2 - 9*h)/(a**3*rho)"
+        ],
+        [
+          102,
+          "4*(2*a**2 - 9*h)/(a**3*rho)"
+        ],
+        [
+          103,
+          "3*(-128*a**3*m + 16*a**2*h*k*v + 384*a**2*h*k - 7*a**2*h*l*v - 168*a**2*h*l - 504*h**2*k + 216*h**2*l)/(16*a**4*rho**2)"
+        ],
+        [
+          105,
+          "3*(a**2*l*v + 24*a**2*l + 72*h*k)/(4*a**3*rho)"
+        ],
+        [
+          106,
+          "(a**2*l*v + 24*a**2*l + 72*h*k)/(a**3*rho)"
+        ],
+        [
+          107,
+          "-48/a**2"
+        ],
+        [
+          108,
+          "-(-2*a**2*k*v - 48*a**2*k + 72*h*k - 54*h*l + u)/(a**3*rho)"
+        ],
+        [
+          109,
+          "-4*(-2*a**2*k*v - 48*a**2*k - 54*h*k + u)/(3*a**3*rho)"
+        ],
+        [
+          110,
+          "-96*k/a**2"
+        ],
+        [
+          113,
+          "-54*h/(a**3*rho)"
+        ],
+        [
+          116,
+          "36/a**2"
+        ],
+        [
+          118,
+          "-36/a**2"
+        ],
+        [
+          121,
+          "36/a**2"
+        ],
+        [
+          122,
+          "3*(2*a**2*k*v + 48*a**2*k + 72*h*k + u)/(4*a**3*rho)"
+        ],
+        [
+          123,
+          "(2*a**2*k*v + 48*a**2*k - 54*h*k + 54*h*l + u)/(a**3*rho)"
+        ],
+        [
+          124,
+          "72*k/a**2"
+        ],
+        [
+          125,
+          "72*l/a**2"
+        ]
+      ],
+      "all_transporter_equations": [
+        [
+          29,
+          "-3*h*scalar*(2*a**2*v + 20*a**2 - 63*h)/(4*a**4*rho**2)"
+        ],
+        [
+          32,
+          "-h*scalar*(7*a**2*v + 72*a**2 - 216*h)/(4*a**4*rho**2)"
+        ],
+        [
+          34,
+          "(-a**3*rho*vp - 16*a**3*rho + a**2*scalar*v + 16*a**2*scalar - 36*h*scalar)/(a**3*rho)"
+        ],
+        [
+          35,
+          "4*(-a*rho*vp - 24*a*rho + scalar*v + 24*scalar)/(3*a*rho)"
+        ],
+        [
+          48,
+          "-3*h*scalar*(7*a**2*v + 72*a**2 - 216*h)/(16*a**4*rho**2)"
+        ],
+        [
+          50,
+          "3*(-a*rho*vp - 24*a*rho + scalar*v + 24*scalar)/(4*a*rho)"
+        ],
+        [
+          51,
+          "(-a**3*rho*vp - 18*a**3*rho + a**2*scalar*v + 18*a**2*scalar - 27*h*scalar)/(a**3*rho)"
+        ],
+        [
+          53,
+          "-3*(2*a**3*rho - 2*a**2*scalar - 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          54,
+          "4*(2*a**3*rho - 2*a**2*scalar - 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          64,
+          "4*(2*a**3*rho - 2*a**2*scalar - 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          67,
+          "-72*h*scalar/(a**3*rho)"
+        ],
+        [
+          69,
+          "-48*(a**2 - scalar)/a**2"
+        ],
+        [
+          83,
+          "12*(a*rho - scalar)/(a*rho)"
+        ],
+        [
+          89,
+          "-48*(a**2 - scalar)/a**2"
+        ],
+        [
+          94,
+          "-3*(2*a**3*rho - 2*a**2*scalar - 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          97,
+          "-16*(a*rho - scalar)/(a*rho)"
+        ],
+        [
+          101,
+          "-3*(2*a**3*rho - 2*a**2*scalar + 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          102,
+          "-4*(2*a**3*rho - 2*a**2*scalar + 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          103,
+          "3*scalar*(-128*a**3*m + 16*a**2*h*k*v + 384*a**2*h*k - 7*a**2*h*l*v - 168*a**2*h*l - 504*h**2*k + 216*h**2*l)/(16*a**4*rho**2)"
+        ],
+        [
+          105,
+          "3*scalar*(a**2*l*v + 24*a**2*l + 72*h*k)/(4*a**3*rho)"
+        ],
+        [
+          106,
+          "scalar*(a**2*l*v + 24*a**2*l + 72*h*k)/(a**3*rho)"
+        ],
+        [
+          107,
+          "48*(a**2 - scalar)/a**2"
+        ],
+        [
+          108,
+          "-(-a**3*rho*up - 2*a**2*k*scalar*v - 48*a**2*k*scalar + 72*h*k*scalar - 54*h*l*scalar + scalar*u)/(a**3*rho)"
+        ],
+        [
+          109,
+          "-4*(-a**3*rho*up - 2*a**2*k*scalar*v - 48*a**2*k*scalar - 54*h*k*scalar + scalar*u)/(3*a**3*rho)"
+        ],
+        [
+          110,
+          "-96*k*scalar/a**2"
+        ],
+        [
+          113,
+          "-54*h*scalar/(a**3*rho)"
+        ],
+        [
+          116,
+          "-36*(a**2 - scalar)/a**2"
+        ],
+        [
+          118,
+          "36*(a**2 - scalar)/a**2"
+        ],
+        [
+          121,
+          "-36*(a**2 - scalar)/a**2"
+        ],
+        [
+          122,
+          "3*(-a**3*rho*up + 2*a**2*k*scalar*v + 48*a**2*k*scalar + 72*h*k*scalar + scalar*u)/(4*a**3*rho)"
+        ],
+        [
+          123,
+          "(-a**3*rho*up + 2*a**2*k*scalar*v + 48*a**2*k*scalar - 54*h*k*scalar + 54*h*l*scalar + scalar*u)/(a**3*rho)"
+        ],
+        [
+          124,
+          "72*k*scalar/a**2"
+        ],
+        [
+          125,
+          "72*l*scalar/a**2"
+        ]
+      ],
+      "successive_forcing_coefficients": [
+        [
+          67,
+          "-72*h*scalar/(a**3*rho)"
+        ],
+        [
+          110,
+          "-96*k*scalar/a**2"
+        ],
+        [
+          125,
+          "72*l*scalar/a**2"
+        ]
+      ],
+      "E103_after_h_k_l_zero": "-24*m*scalar/(a*rho**2)",
+      "four_slice_parameters_forced_zero_for_every_u_v": [
+        "h",
+        "k",
+        "l",
+        "m"
+      ],
+      "solved_branches": [
+        {
+          "epsilon": 1,
+          "matrix": [
+            [
+              "a",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "a",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "a",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/a",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/a"
+            ]
+          ],
+          "rho": "a",
+          "H_scalar": "a**2",
+          "target_u": "u/a**2",
+          "target_v": "v",
+          "all_126_equations_after_substitution_zero": true,
+          "Ga2_conjugation_weight_equals_H_scalar": true
+        }
+      ]
+    },
+    "E_minus": {
+      "complete_normalizer_slice_matrix": [
+        [
+          "-7*a",
+          "6*a",
+          "0",
+          "6*a*k",
+          "-7*a*k + 6*a*l"
+        ],
+        [
+          "-8*a",
+          "7*a",
+          "0",
+          "7*a*k",
+          "-8*a*k + 7*a*l"
+        ],
+        [
+          "3*h/(4*a)",
+          "-3*h/(4*a)",
+          "rho",
+          "0",
+          "m"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-7/a",
+          "-8/a"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "6/a",
+          "7/a"
+        ]
+      ],
+      "Ga2_slice_gauge": [
+        [
+          "1",
+          "0",
+          "0",
+          "-a**2*s0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "4*a**2*s0/3"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "-a*d0",
+          "-4*a*d0/3"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "all_nonzero_Euler_coefficients": [
+        [
+          29,
+          "3*h*(2*a**2*v + 76*a**2 + 63*h)/(4*a**4*rho**2)"
+        ],
+        [
+          32,
+          "h*(7*a**2*v + 264*a**2 + 216*h)/(4*a**4*rho**2)"
+        ],
+        [
+          34,
+          "-(a**2*v + 32*a**2 + 36*h)/(a**3*rho)"
+        ],
+        [
+          35,
+          "-4*(v + 24)/(3*a*rho)"
+        ],
+        [
+          48,
+          "3*h*(7*a**2*v + 264*a**2 + 216*h)/(16*a**4*rho**2)"
+        ],
+        [
+          50,
+          "-3*(v + 24)/(4*a*rho)"
+        ],
+        [
+          51,
+          "-(a**2*v + 30*a**2 + 27*h)/(a**3*rho)"
+        ],
+        [
+          53,
+          "3*(2*a**2 + 9*h)/(a**3*rho)"
+        ],
+        [
+          54,
+          "-4*(2*a**2 + 9*h)/(a**3*rho)"
+        ],
+        [
+          64,
+          "-4*(2*a**2 + 9*h)/(a**3*rho)"
+        ],
+        [
+          67,
+          "-72*h/(a**3*rho)"
+        ],
+        [
+          69,
+          "48/a**2"
+        ],
+        [
+          83,
+          "-12/(a*rho)"
+        ],
+        [
+          89,
+          "48/a**2"
+        ],
+        [
+          94,
+          "3*(2*a**2 + 9*h)/(a**3*rho)"
+        ],
+        [
+          97,
+          "16/(a*rho)"
+        ],
+        [
+          101,
+          "3*(2*a**2 - 9*h)/(a**3*rho)"
+        ],
+        [
+          102,
+          "4*(2*a**2 - 9*h)/(a**3*rho)"
+        ],
+        [
+          103,
+          "-3*(128*a**3*m + 16*a**2*h*k*v + 384*a**2*h*k - 7*a**2*h*l*v - 168*a**2*h*l + 504*h**2*k - 216*h**2*l)/(16*a**4*rho**2)"
+        ],
+        [
+          105,
+          "-3*(a**2*l*v + 24*a**2*l - 72*h*k)/(4*a**3*rho)"
+        ],
+        [
+          106,
+          "-(a**2*l*v + 24*a**2*l - 72*h*k)/(a**3*rho)"
+        ],
+        [
+          107,
+          "-48/a**2"
+        ],
+        [
+          108,
+          "-(2*a**2*k*v + 48*a**2*k + 72*h*k - 54*h*l + u)/(a**3*rho)"
+        ],
+        [
+          109,
+          "-4*(2*a**2*k*v + 48*a**2*k - 54*h*k + u)/(3*a**3*rho)"
+        ],
+        [
+          110,
+          "-96*k/a**2"
+        ],
+        [
+          113,
+          "-54*h/(a**3*rho)"
+        ],
+        [
+          116,
+          "36/a**2"
+        ],
+        [
+          118,
+          "-36/a**2"
+        ],
+        [
+          121,
+          "36/a**2"
+        ],
+        [
+          122,
+          "3*(-2*a**2*k*v - 48*a**2*k + 72*h*k + u)/(4*a**3*rho)"
+        ],
+        [
+          123,
+          "(-2*a**2*k*v - 48*a**2*k - 54*h*k + 54*h*l + u)/(a**3*rho)"
+        ],
+        [
+          124,
+          "72*k/a**2"
+        ],
+        [
+          125,
+          "72*l/a**2"
+        ]
+      ],
+      "all_transporter_equations": [
+        [
+          29,
+          "3*h*scalar*(2*a**2*v + 76*a**2 + 63*h)/(4*a**4*rho**2)"
+        ],
+        [
+          32,
+          "h*scalar*(7*a**2*v + 264*a**2 + 216*h)/(4*a**4*rho**2)"
+        ],
+        [
+          34,
+          "-(a**3*rho*vp + 16*a**3*rho + a**2*scalar*v + 32*a**2*scalar + 36*h*scalar)/(a**3*rho)"
+        ],
+        [
+          35,
+          "-4*(a*rho*vp + 24*a*rho + scalar*v + 24*scalar)/(3*a*rho)"
+        ],
+        [
+          48,
+          "3*h*scalar*(7*a**2*v + 264*a**2 + 216*h)/(16*a**4*rho**2)"
+        ],
+        [
+          50,
+          "-3*(a*rho*vp + 24*a*rho + scalar*v + 24*scalar)/(4*a*rho)"
+        ],
+        [
+          51,
+          "-(a**3*rho*vp + 18*a**3*rho + a**2*scalar*v + 30*a**2*scalar + 27*h*scalar)/(a**3*rho)"
+        ],
+        [
+          53,
+          "-3*(2*a**3*rho - 2*a**2*scalar - 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          54,
+          "4*(2*a**3*rho - 2*a**2*scalar - 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          64,
+          "4*(2*a**3*rho - 2*a**2*scalar - 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          67,
+          "-72*h*scalar/(a**3*rho)"
+        ],
+        [
+          69,
+          "-48*(a**2 - scalar)/a**2"
+        ],
+        [
+          83,
+          "12*(a*rho - scalar)/(a*rho)"
+        ],
+        [
+          89,
+          "-48*(a**2 - scalar)/a**2"
+        ],
+        [
+          94,
+          "-3*(2*a**3*rho - 2*a**2*scalar - 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          97,
+          "-16*(a*rho - scalar)/(a*rho)"
+        ],
+        [
+          101,
+          "-3*(2*a**3*rho - 2*a**2*scalar + 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          102,
+          "-4*(2*a**3*rho - 2*a**2*scalar + 9*h*scalar)/(a**3*rho)"
+        ],
+        [
+          103,
+          "-3*scalar*(128*a**3*m + 16*a**2*h*k*v + 384*a**2*h*k - 7*a**2*h*l*v - 168*a**2*h*l + 504*h**2*k - 216*h**2*l)/(16*a**4*rho**2)"
+        ],
+        [
+          105,
+          "-3*scalar*(a**2*l*v + 24*a**2*l - 72*h*k)/(4*a**3*rho)"
+        ],
+        [
+          106,
+          "-scalar*(a**2*l*v + 24*a**2*l - 72*h*k)/(a**3*rho)"
+        ],
+        [
+          107,
+          "48*(a**2 - scalar)/a**2"
+        ],
+        [
+          108,
+          "-(-a**3*rho*up + 2*a**2*k*scalar*v + 48*a**2*k*scalar + 72*h*k*scalar - 54*h*l*scalar + scalar*u)/(a**3*rho)"
+        ],
+        [
+          109,
+          "-4*(-a**3*rho*up + 2*a**2*k*scalar*v + 48*a**2*k*scalar - 54*h*k*scalar + scalar*u)/(3*a**3*rho)"
+        ],
+        [
+          110,
+          "-96*k*scalar/a**2"
+        ],
+        [
+          113,
+          "-54*h*scalar/(a**3*rho)"
+        ],
+        [
+          116,
+          "-36*(a**2 - scalar)/a**2"
+        ],
+        [
+          118,
+          "36*(a**2 - scalar)/a**2"
+        ],
+        [
+          121,
+          "-36*(a**2 - scalar)/a**2"
+        ],
+        [
+          122,
+          "3*(-a**3*rho*up - 2*a**2*k*scalar*v - 48*a**2*k*scalar + 72*h*k*scalar + scalar*u)/(4*a**3*rho)"
+        ],
+        [
+          123,
+          "(-a**3*rho*up - 2*a**2*k*scalar*v - 48*a**2*k*scalar - 54*h*k*scalar + 54*h*l*scalar + scalar*u)/(a**3*rho)"
+        ],
+        [
+          124,
+          "72*k*scalar/a**2"
+        ],
+        [
+          125,
+          "72*l*scalar/a**2"
+        ]
+      ],
+      "successive_forcing_coefficients": [
+        [
+          67,
+          "-72*h*scalar/(a**3*rho)"
+        ],
+        [
+          110,
+          "-96*k*scalar/a**2"
+        ],
+        [
+          125,
+          "72*l*scalar/a**2"
+        ]
+      ],
+      "E103_after_h_k_l_zero": "-24*m*scalar/(a*rho**2)",
+      "four_slice_parameters_forced_zero_for_every_u_v": [
+        "h",
+        "k",
+        "l",
+        "m"
+      ],
+      "solved_branches": [
+        {
+          "epsilon": -1,
+          "matrix": [
+            [
+              "-7*a",
+              "6*a",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-8*a",
+              "7*a",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "a",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-7/a",
+              "-8/a"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "6/a",
+              "7/a"
+            ]
+          ],
+          "rho": "a",
+          "H_scalar": "a**2",
+          "target_u": "u/a**2",
+          "target_v": "-v - 48",
+          "all_126_equations_after_substitution_zero": true,
+          "Ga2_conjugation_weight_equals_H_scalar": true
+        }
+      ]
+    },
+    "F_plus": {
+      "complete_normalizer_slice_matrix": [
+        [
+          "(a + b)/2",
+          "(a - b)/2",
+          "0",
+          "k*(a - b)/2",
+          "k*(a + b)/2 + l*(a - b)/2"
+        ],
+        [
+          "(a - b)/2",
+          "(a + b)/2",
+          "0",
+          "k*(a + b)/2",
+          "k*(a - b)/2 + l*(a + b)/2"
+        ],
+        [
+          "h/a",
+          "-h/a",
+          "rho",
+          "0",
+          "m"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "(a + b)/(2*a*b)",
+          "(-a + b)/(2*a*b)"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "(-a + b)/(2*a*b)",
+          "(a + b)/(2*a*b)"
+        ]
+      ],
+      "Ga2_slice_gauge": [
+        [
+          "1",
+          "0",
+          "0",
+          "-a*b*s0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "a*b*s0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "-a*d0",
+          "-a*d0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "all_nonzero_Euler_coefficients": [
+        [
+          29,
+          "(a**4*b*v + 3*a**4*b + 3*a**3*h - a**2*b**3*v - a**2*b**3 - 4*a*b**2*h*v - 3*a*b**2*h + 4*b*h**2)/(2*a**3*b**2*rho**2)"
+        ],
+        [
+          32,
+          "-(a**4*b*v + 3*a**4*b + 3*a**3*h + a**2*b**3*v + a**2*b**3 + 4*a*b**2*h*v + 3*a*b**2*h - 4*b*h**2)/(2*a**3*b**2*rho**2)"
+        ],
+        [
+          34,
+          "(-a**3 + 4*a*b**2*v + 5*a*b**2 - 4*b*h)/(4*a**2*b**2*rho)"
+        ],
+        [
+          35,
+          "(a**2 + 4*b**2*v + 7*b**2)/(4*a*b**2*rho)"
+        ],
+        [
+          48,
+          "-(a**4*b*v + 3*a**4*b + 3*a**3*h + a**2*b**3*v + a**2*b**3 + 4*a*b**2*h*v + 3*a*b**2*h - 4*b*h**2)/(2*a**3*b**2*rho**2)"
+        ],
+        [
+          50,
+          "(a**2 + 4*b**2*v + 7*b**2)/(4*a*b**2*rho)"
+        ],
+        [
+          51,
+          "(-a**3 + 4*a*b**2*v + 5*a*b**2 - 4*b*h)/(4*a**2*b**2*rho)"
+        ],
+        [
+          53,
+          "-(a**3 - a*b**2 - 2*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          54,
+          "(a**3 - a*b**2 - 2*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          64,
+          "-(a**3 + a*b**2 + 2*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          67,
+          "(a**3 - a*b**2 - 4*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          69,
+          "1/(a*b)"
+        ],
+        [
+          83,
+          "(a - b)*(a + b)/(2*a*b**2*rho)"
+        ],
+        [
+          89,
+          "1/(a*b)"
+        ],
+        [
+          94,
+          "(a**3 + a*b**2 + 2*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          97,
+          "-(a - b)*(a + b)/(2*a*b**2*rho)"
+        ],
+        [
+          101,
+          "-h/(a**2*b*rho)"
+        ],
+        [
+          102,
+          "-h/(a**2*b*rho)"
+        ],
+        [
+          103,
+          "-(2*a**4*b*k*v + 6*a**4*b*k + a**4*b*l*v + 3*a**4*b*l + 6*a**3*h*k + 3*a**3*h*l - 2*a**2*b**3*k*v - 2*a**2*b**3*k + a**2*b**3*l*v + a**2*b**3*l + 2*a**2*b**2*m - 8*a*b**2*h*k*v - 10*a*b**2*h*k + 4*a*b**2*h*l*v + 5*a*b**2*h*l + 8*b*h**2*k - 4*b*h**2*l)/(2*a**3*b**2*rho**2)"
+        ],
+        [
+          105,
+          "(2*a**3*k + a**3*l + 2*a*b**2*k + 4*a*b**2*l*v + 7*a*b**2*l + 8*b*h*k)/(4*a**2*b**2*rho)"
+        ],
+        [
+          106,
+          "(2*a**3*k + a**3*l + 2*a*b**2*k + 4*a*b**2*l*v + 7*a*b**2*l + 8*b*h*k)/(4*a**2*b**2*rho)"
+        ],
+        [
+          107,
+          "-1/(a*b)"
+        ],
+        [
+          108,
+          "-(2*a**3*k + a**3*l - 4*a*b**2*k*v - 6*a*b**2*k - a*b**2*l + 4*b*h*k - 4*b*h*l + 2*b*u)/(2*a**2*b**2*rho)"
+        ],
+        [
+          109,
+          "-(-2*a*b*k*v - 4*a*b*k - 2*h*k + u)/(a**2*b*rho)"
+        ],
+        [
+          110,
+          "-2*k/(a*b)"
+        ],
+        [
+          113,
+          "(a**3 - a*b**2 - 4*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          116,
+          "1/(a*b)"
+        ],
+        [
+          118,
+          "-1/(a*b)"
+        ],
+        [
+          121,
+          "1/(a*b)"
+        ],
+        [
+          122,
+          "(2*a*b*k*v + 4*a*b*k + 2*h*k + u)/(a**2*b*rho)"
+        ],
+        [
+          123,
+          "(-2*a**3*k - a**3*l + 4*a*b**2*k*v + 6*a*b**2*k + a*b**2*l - 4*b*h*k + 4*b*h*l + 2*b*u)/(2*a**2*b**2*rho)"
+        ],
+        [
+          124,
+          "2*k/(a*b)"
+        ],
+        [
+          125,
+          "2*l/(a*b)"
+        ]
+      ],
+      "all_transporter_equations": [
+        [
+          29,
+          "(a**4*b*scalar*v + 3*a**4*b*scalar - 2*a**3*b**2*rho**2 + 3*a**3*h*scalar - a**2*b**3*scalar*v - a**2*b**3*scalar - 4*a*b**2*h*scalar*v - 3*a*b**2*h*scalar + 4*b*h**2*scalar)/(2*a**3*b**2*rho**2)"
+        ],
+        [
+          32,
+          "-(a**4*b*scalar*v + 3*a**4*b*scalar - 2*a**3*b**2*rho**2*vp - 4*a**3*b**2*rho**2 + 3*a**3*h*scalar + a**2*b**3*scalar*v + a**2*b**3*scalar + 4*a*b**2*h*scalar*v + 3*a*b**2*h*scalar - 4*b*h**2*scalar)/(2*a**3*b**2*rho**2)"
+        ],
+        [
+          34,
+          "(-a**3*scalar - 4*a**2*b**2*rho*vp - 4*a**2*b**2*rho + 4*a*b**2*scalar*v + 5*a*b**2*scalar - 4*b*h*scalar)/(4*a**2*b**2*rho)"
+        ],
+        [
+          35,
+          "(a**2*scalar - 4*a*b**2*rho*vp - 8*a*b**2*rho + 4*b**2*scalar*v + 7*b**2*scalar)/(4*a*b**2*rho)"
+        ],
+        [
+          48,
+          "-(a**4*b*scalar*v + 3*a**4*b*scalar - 2*a**3*b**2*rho**2*vp - 4*a**3*b**2*rho**2 + 3*a**3*h*scalar + a**2*b**3*scalar*v + a**2*b**3*scalar + 4*a*b**2*h*scalar*v + 3*a*b**2*h*scalar - 4*b*h**2*scalar)/(2*a**3*b**2*rho**2)"
+        ],
+        [
+          50,
+          "(a**2*scalar - 4*a*b**2*rho*vp - 8*a*b**2*rho + 4*b**2*scalar*v + 7*b**2*scalar)/(4*a*b**2*rho)"
+        ],
+        [
+          51,
+          "(-a**3*scalar - 4*a**2*b**2*rho*vp - 4*a**2*b**2*rho + 4*a*b**2*scalar*v + 5*a*b**2*scalar - 4*b*h*scalar)/(4*a**2*b**2*rho)"
+        ],
+        [
+          53,
+          "-scalar*(a**3 - a*b**2 - 2*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          54,
+          "scalar*(a**3 - a*b**2 - 2*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          64,
+          "-(a**3*scalar - 2*a**2*b**2*rho + a*b**2*scalar + 2*b*h*scalar)/(2*a**2*b**2*rho)"
+        ],
+        [
+          67,
+          "scalar*(a**3 - a*b**2 - 4*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          69,
+          "-(a*b - scalar)/(a*b)"
+        ],
+        [
+          83,
+          "scalar*(a - b)*(a + b)/(2*a*b**2*rho)"
+        ],
+        [
+          89,
+          "-(a*b - scalar)/(a*b)"
+        ],
+        [
+          94,
+          "(a**3*scalar - 2*a**2*b**2*rho + a*b**2*scalar + 2*b*h*scalar)/(2*a**2*b**2*rho)"
+        ],
+        [
+          97,
+          "-scalar*(a - b)*(a + b)/(2*a*b**2*rho)"
+        ],
+        [
+          101,
+          "-h*scalar/(a**2*b*rho)"
+        ],
+        [
+          102,
+          "-h*scalar/(a**2*b*rho)"
+        ],
+        [
+          103,
+          "-scalar*(2*a**4*b*k*v + 6*a**4*b*k + a**4*b*l*v + 3*a**4*b*l + 6*a**3*h*k + 3*a**3*h*l - 2*a**2*b**3*k*v - 2*a**2*b**3*k + a**2*b**3*l*v + a**2*b**3*l + 2*a**2*b**2*m - 8*a*b**2*h*k*v - 10*a*b**2*h*k + 4*a*b**2*h*l*v + 5*a*b**2*h*l + 8*b*h**2*k - 4*b*h**2*l)/(2*a**3*b**2*rho**2)"
+        ],
+        [
+          105,
+          "scalar*(2*a**3*k + a**3*l + 2*a*b**2*k + 4*a*b**2*l*v + 7*a*b**2*l + 8*b*h*k)/(4*a**2*b**2*rho)"
+        ],
+        [
+          106,
+          "scalar*(2*a**3*k + a**3*l + 2*a*b**2*k + 4*a*b**2*l*v + 7*a*b**2*l + 8*b*h*k)/(4*a**2*b**2*rho)"
+        ],
+        [
+          107,
+          "(a*b - scalar)/(a*b)"
+        ],
+        [
+          108,
+          "-(2*a**3*k*scalar + a**3*l*scalar - 2*a**2*b**2*rho*up - 4*a*b**2*k*scalar*v - 6*a*b**2*k*scalar - a*b**2*l*scalar + 4*b*h*k*scalar - 4*b*h*l*scalar + 2*b*scalar*u)/(2*a**2*b**2*rho)"
+        ],
+        [
+          109,
+          "-(-a**2*b*rho*up - 2*a*b*k*scalar*v - 4*a*b*k*scalar - 2*h*k*scalar + scalar*u)/(a**2*b*rho)"
+        ],
+        [
+          110,
+          "-2*k*scalar/(a*b)"
+        ],
+        [
+          113,
+          "scalar*(a**3 - a*b**2 - 4*b*h)/(2*a**2*b**2*rho)"
+        ],
+        [
+          116,
+          "-(a*b - scalar)/(a*b)"
+        ],
+        [
+          118,
+          "(a*b - scalar)/(a*b)"
+        ],
+        [
+          121,
+          "-(a*b - scalar)/(a*b)"
+        ],
+        [
+          122,
+          "(-a**2*b*rho*up + 2*a*b*k*scalar*v + 4*a*b*k*scalar + 2*h*k*scalar + scalar*u)/(a**2*b*rho)"
+        ],
+        [
+          123,
+          "(-2*a**3*k*scalar - a**3*l*scalar - 2*a**2*b**2*rho*up + 4*a*b**2*k*scalar*v + 6*a*b**2*k*scalar + a*b**2*l*scalar - 4*b*h*k*scalar + 4*b*h*l*scalar + 2*b*scalar*u)/(2*a**2*b**2*rho)"
+        ],
+        [
+          124,
+          "2*k*scalar/(a*b)"
+        ],
+        [
+          125,
+          "2*l*scalar/(a*b)"
+        ]
+      ],
+      "successive_forcing_coefficients": [
+        [
+          101,
+          "-h*scalar/(a**2*b*rho)"
+        ],
+        [
+          110,
+          "-2*k*scalar/(a*b)"
+        ],
+        [
+          125,
+          "2*l*scalar/(a*b)"
+        ]
+      ],
+      "E103_after_h_k_l_zero": "-m*scalar/(a*rho**2)",
+      "four_slice_parameters_forced_zero_for_every_u_v": [
+        "h",
+        "k",
+        "l",
+        "m"
+      ],
+      "solved_branches": [
+        {
+          "epsilon": 1,
+          "matrix": [
+            [
+              "a",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "a",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "a",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/a",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/a"
+            ]
+          ],
+          "rho": "a",
+          "H_scalar": "a**2",
+          "target_u": "u/a**2",
+          "target_v": "v",
+          "all_126_equations_after_substitution_zero": true,
+          "Ga2_conjugation_weight_equals_H_scalar": true
+        },
+        {
+          "epsilon": -1,
+          "matrix": [
+            [
+              "0",
+              "a",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "a",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "-a",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/a"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/a",
+              "0"
+            ]
+          ],
+          "rho": "-a",
+          "H_scalar": "-a**2",
+          "target_u": "-u/a**2",
+          "target_v": "v",
+          "all_126_equations_after_substitution_zero": true,
+          "Ga2_conjugation_weight_equals_H_scalar": true
+        }
+      ]
+    }
+  },
+  "finite_generators": {
+    "E": {
+      "matrix": [
+        [
+          "-7",
+          "6",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-8",
+          "7",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-7",
+          "-8"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "6",
+          "7"
+        ]
+      ],
+      "rho": "1",
+      "matrix_square": "I",
+      "projective_order": 2,
+      "centralizes_Ga2": true,
+      "target_parameters": [
+        "u",
+        "-v - 48"
+      ],
+      "fixes_exactly": "v=-24"
+    },
+    "F": {
+      "matrix": [
+        [
+          "0",
+          "I",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "I",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-I",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-I"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-I",
+          "0"
+        ]
+      ],
+      "rho": "-I",
+      "matrix_square": "-I",
+      "projective_order": 2,
+      "centralizes_Ga2": true,
+      "target_parameters": [
+        "u",
+        "v"
+      ],
+      "fixes_exactly": "all u,v"
+    }
+  },
+  "G_isomorphism_conditions": {
+    "E": "u'=u; v'+24=+(v+24) or -(v+24)",
+    "F": "u'=u; v'=v"
+  },
+  "H_isomorphism_conditions": {
+    "E": "u and u' vanish together; v'+24=+-(v+24)",
+    "F": "u and u' vanish together; v'=v"
+  },
+  "E_and_F_planes_have_no_cross_type_G_or_H_isomorphism": true,
+  "full_G_stabilizers": {
+    "E_v_not_minus24": "Ga2",
+    "E_v_minus24": "Ga2 times mu2",
+    "F_all": "Ga2 times mu2"
+  },
+  "H_stabilizer_u_nonzero_equals_G_stabilizer": true,
+  "H_stabilizer_u_zero": "replace Ga2 by Ga2 semidirect Gm of weight one; retain same finite factor",
+  "rational_quotient_fields": {
+    "E_G": "C(u,(v+24)^2)",
+    "E_H": "C((v+24)^2)",
+    "F_G": "C(u,v)",
+    "F_H": "C(v)"
+  },
+  "formal_proof_assistant_used": false
+}

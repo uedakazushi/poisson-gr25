@@ -1,12 +1,23 @@
 # 五様体の再現手順
 
-2026-12-08 / v0.39
+2026-12-08 / v0.40
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下は現行資産の確認範囲であり、全検証器を一括再実行したという意味ではない。v0.39ではE/F全族一次化・大域成分・二平面の中心と葉・全接層別、およびL/V全接層別を生成・照合する。各実行の確認状態は入口に記す。コマンドはリポジトリ直下で実行する。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下は現行資産の確認範囲であり、全検証器を一括再実行したという意味ではない。v0.40ではE/F全二平面の完全同型・全群・商体とFの全Jordan完成環を生成・照合する。各実行の確認状態は入口に記す。コマンドはリポジトリ直下で実行する。
 
 [課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、E/F新二大域成分と正確な接跳躍集合を踏まえ、特殊層の全局所環と残る全正fiber成分を調べることである。全成分数の下界は22、Q000の局所次元は17〜24であり、全尽性は未決。
 
 ## E/F二大域成分とL/V全接層別
+
+全同型条件・全安定化群とJordanの全完成環は次で再現する。
+
+```sh
+python scripts/verify_fivefold_ef_moduli.py
+python scripts/verify_fivefold_f_jordan_local.py
+```
+
+両者ともPython、SymPy、python-flintを用い、Singularは不要である。`--write`は証明書を再生成する。`ef_moduli`は全normalizerのEuler作用から必要十分なtransporter条件と有限群の全生成元を検査し、本文のnormalizer尽性・一般有限写像の次数論と併用する。`f_jordan_local`は全126方向の二次余核・全法補空間・全二平面・拡大作用を再計算し、実族と直線上の接階数から全idealを決める本文のNakayama論証と併用する。Fの残る二共鳴値u=1の法・二次障害・局所次元15も保持するが、これら二点の全idealは未決である。
+
+正本は `sec:fivefold-ef-moduli`、`sec:fivefold-f-jordan-local`、証明書は同名の `certificates/fivefold_*.json`。以下の既存計算を入力・比較に用いる。
 
 ```sh
 python3 scripts/verify_fivefold_ef_linear_family.py
@@ -22,7 +33,7 @@ python3 scripts/verify_fivefold_lv_strata.py --singular /path/to/Singular
 | --- | --- | --- |
 | `ef_linear_family` | Eのt≠0、Fのz(7s−ℓ+z)≠0で全Euler往復・Jacobi・分裂Lie作用・同時重み・F Jordan層・全Ga²作用、同じアフィンLie型を持つ二点の全接19/15・軌道比較 | 稠密開の一次化。Lie中心と有理Poisson中心を区別し、除外境界や全同型を扱わない |
 | `ef_global` | 全二平面の偏極Jacobi、全126接とG/H・族rank、実Ga²、等方不変量、正fiber出発点 | 全正則点と優越性から二大域成分、一般安定化型で既存20成分および互いを分離。D_E/D_Fの既約性から全体包含、22下界と21 rank4成分のQ000所属 |
-| `ef_leaves` | 全(u,v)の十括弧・逆座標・重み核・Pfaffian・Darboux・F Jordan・dilation | Hamilton分布と整数核による全中心・葉、指数多項式独立性、RosenlichtとLürothによるH有理商曲線。全G/H同型条件は未決 |
+| `ef_leaves` | 全(u,v)の十括弧・逆座標・重み核・Pfaffian・Darboux・F Jordan・dilation | Hamilton分布と整数核による全中心・葉、指数多項式独立性、RosenlichtとLürothによるH有理商曲線。明示商体と全同型は別のef_moduliを併用 |
 | `ef_strata` | u=0/1の全Jacobi・G/H・族のSmith形、QとQ(√3)の直接特殊化 | dilationにより全u、Smith因子により全複素vを尽くす。接跳躍だけから枝数・全primaryを推定しない |
 | `lv_strata` | 全127式、重み付き拡大、二つの核とminor2、先頭52行が全127行を生成すること、余核annihilatorと根基、全Smith、混合Hessian | Nakayamaで全rank跳躍支持、閉nodeと認証補題でP+の正確node開。全126方向のnodeを同じ開全体へ延長しない |
 

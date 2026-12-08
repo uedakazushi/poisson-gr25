@@ -1,0 +1,264 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.40
+\section{E/F二平面の完全同型条件と全安定化群}
+\label{sec:fivefold-ef-moduli}
+
+式\eqref{eq:fivefold-EF-affine-planes}の二平面について、
+全 $u,v\in\C$ における $G/H$ 同型条件と全安定化群を決定する。
+命題\ref{prop:fivefold-EF-complete-tangent-strata}から、
+全点で $G$ 安定化群の単位成分が、既に表示した固定部分群 $U_i\simeq\mathbb G_a^2$ に等しい。
+従って任意の同型はこの部分群のnormalizerに入り、
+Lie--Poisson重みの比較だけでは得られない必要条件を持つ。
+本節では全Euler作用を使って、その必要条件を十分条件まで閉じる。
+
+\subsection{全transporterの表示}
+
+$W_5=X\oplus R\oplus Y$ を
+$X=\langle e_0,e_1\rangle$、$R=\langle e_2\rangle$、
+$Y=\langle e_3,e_4\rangle$ の順に分ける。
+\[
+ J_E=\begin{pmatrix}-7&6\\-8&7\end{pmatrix},\qquad
+ J_F=\begin{pmatrix}0&1\\1&0\end{pmatrix}
+\]
+と置く。いずれも平方は単位行列である。
+$\epsilon\in\{1,-1\}$ に対して $\delta_\epsilon=(1-\epsilon)/2$ と書き、
+$a\in\C^*$ により
+\begin{align}
+ D_E(a,\epsilon)
+ &=\operatorname{diag}\bigl(aJ_E^{\delta_\epsilon},\ a,
+                         a^{-1}(J_E^T)^{\delta_\epsilon}\bigr),
+ \label{eq:fivefold-E-transporter}\\
+ D_F(a,\epsilon)
+ &=\operatorname{diag}\bigl(aJ_F^{\delta_\epsilon},\ \epsilon a,
+                         a^{-1}J_F^{\delta_\epsilon}\bigr)
+ \label{eq:fivefold-F-transporter}
+\end{align}
+を定める。これらは $\omega$ を保つ行列であり、
+$D_E(-a,\epsilon)=-D_E(a,\epsilon)$、
+$D_F(-a,\epsilon)=-D_F(a,\epsilon)$ は同じ射影群元を表す。
+
+\begin{theorem}\label{thm:fivefold-EF-all-transporters}
+$i=E,F$ とし、$\sigma\in\C^*$ とする。
+\[
+                    \sigma g^*\Pi_i(u,v)=\Pi_i(u',v')
+\]
+が成り立つための必要十分条件は、ある $n\in U_i$、$a\in\C^*$、
+$\epsilon\in\{1,-1\}$ により
+$g=[nD_i(a,\epsilon)]$ と書け、次の条件を満たすことである：
+\[
+\begin{array}{c|ccc}
+ i&\sigma&u'&v'\\\hline
+ E&a^2&u/a^2&-24+\epsilon(v+24)\\
+ F&\epsilon a^2&u/(\epsilon a^2)&v.
+\end{array}
+\]
+E二平面の点とF二平面の点の間には $G$ 同型も $H$ 同型も存在しない。
+これらの結論は $u=0$ と接跳躍値 $\theta_i=0,\pm1$ をすべて含む。
+\end{theorem}
+
+\begin{proof}
+まず $U_i$ の全normalizerを求める。
+そのLie代数の共通核は $K=X\oplus R$、唯一の階数一直線の像は $R$ なので、
+normalizerはこの旗を保つ。
+$G$ の元の代表は、交代形式の倍率を平方根で除いて $\omega$ を保つものにでき、
+その曖昧さは $\pm I$ だけである。
+従って旗を保つ代表は正確に
+\begin{equation}\label{eq:fivefold-EF-flag-normalizer}
+ g=\begin{pmatrix}
+ A&0&AS\\
+ c^T&\rho&d^T\\
+ 0&0&A^{-T}
+ \end{pmatrix},\qquad S=S^T,\quad \rho\ne0
+\end{equation}
+の形を持つ。
+この順序で $N_i$ の $X\leftarrow Y$ ブロックと
+$M_i$ の $R\leftarrow Y$ ブロックを、それぞれ $Q_i,r_i$ と書くと
+\[
+ Q_E=\operatorname{diag}(1,-4/3),\quad r_E=(3/4,1),\qquad
+ Q_F=\operatorname{diag}(1,-1),\quad r_F=(1,1).
+\]
+$\mathfrak u_i$ を保つための必要十分条件は
+\begin{equation}\label{eq:fivefold-EF-normalizer-equations}
+ AQ_iA^T=\alpha Q_i,\qquad r_iA^T=a r_i,\qquad
+ c^TQ_iA^T=h r_i
+\end{equation}
+である。ここで $\alpha,a\ne0$ であり、$h$ は任意である。
+実際、共役作用は $N_i\mapsto\alpha N_i+hM_i$、
+$M_i\mapsto\rho a M_i$ となる。
+
+E型では $r_E^T$ は $Q_E^{-1}$ に関して非等方的である。
+その直線と直交補直線を保つ相似変換は
+\[
+ A=T_E\operatorname{diag}(a,\epsilon a)T_E^{-1},\qquad
+ T_E=\begin{pmatrix}3&1\\4&1\end{pmatrix},\qquad \epsilon=\pm1
+\]
+に限られ、$\alpha=a^2$ である。
+F型では $r_F^T$ が等方的で、二本の等方直線の一方を保つ相似変換は
+\[
+ A=T_F\operatorname{diag}(a,b)T_F^{-1},\qquad
+ T_F=\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad a,b\ne0
+\]
+に限られ、$\alpha=ab$ である。
+いずれも最後の条件は $c^T=h r_iA^{-T}Q_i^{-1}$ と解ける。
+従って、ここまでの表示は全normalizerを覆っている。
+
+次に左から $U_i$ の元を掛ける自由度を除く。
+$S_{11}=s_0$、$d^T=(d_0,m)$ とすると、
+\[
+       I-\alpha s_0N_i-\frac{ad_0}{(r_i)_1}M_i
+\]
+を左から掛けることにより、$S_{11}=0$、$d_0=0$ とできる。
+ここで $(r_i)_1$ は $r_i$ の第一成分であり、両族で非零である。
+残る $S$ を $\left(\begin{smallmatrix}0&k\\k&l\end{smallmatrix}\right)$ と書く。
+$U_i$ は族全体を固定するので、この操作はtransporter条件を変えない。
+
+正規化した行列を全Euler作用へ代入する。
+残差 $R_j=(\sigma g^*\Pi_i(u,v)-\Pi_i(u',v'))_j$ のうち、
+次の係数が四つの自由度を順に消す：
+\[
+\begin{array}{c|cc}
+ &E&F\\\hline
+ R_{110}&-96\sigma k/a^2&-2\sigma k/(ab)\\
+ R_{125}&72\sigma l/a^2&2\sigma l/(ab)\\
+ h\text{ を消す係数}&R_{67}=-72\sigma h/(a^3\rho)
+                   &R_{101}=-\sigma h/(a^2b\rho)\\
+ R_{103}\bigm|_{h=k=l=0}&-24\sigma m/(a\rho^2)&-\sigma m/(a\rho^2).
+\end{array}
+\]
+よって $h=k=l=m=0$ が全パラメータで必要である。
+この段階でE型の $R_{69},R_{83}$ は
+\[
+ -48\frac{a^2-\sigma}{a^2},\qquad
+ 12\frac{a\rho-\sigma}{a\rho}
+\]
+となり、$\sigma=a^2$、$\rho=a$ を強制する。
+F型の $R_{83},R_{69}$ は
+\[
+ \frac{\sigma(a^2-b^2)}{2ab^2\rho},\qquad
+ -\frac{ab-\sigma}{ab}
+\]
+なので、$b=\epsilon a$、$\sigma=\epsilon a^2$ となる。
+この代入後の $R_{64}=1-\epsilon a/\rho$ から $\rho=\epsilon a$ を得る。
+最後に $R_{108}$ はそれぞれ $u'-u/\sigma$ となり、
+$R_{35}$ はE型で $\frac43(-24+\epsilon(v+24)-v')$、F型で $v-v'$ となる。
+これが表の全必要条件である。
+
+逆に、表の条件と行列\eqref{eq:fivefold-E-transporter}、
+\eqref{eq:fivefold-F-transporter}を代入すると、
+全百二十六Euler係数の残差が零になる。
+$U_i$ は族全体を固定するので、任意の $n$ も許される。
+以上では群パラメータ以外の因子を反転しておらず、例外的な $u,v$ は除外していない。
+最後に、二つの型の間の同型は $U_E,U_F$ を共役にするはずだが、
+補題\ref{lem:fivefold-square-zero-pencil-isotropy}がこれを排除する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-EF-complete-isomorphism-conditions}
+表示した二平面内の完全同型条件は次のとおりである：
+\[
+\begin{array}{c|cc}
+ &G\text{ 同型}&H\text{ 同型}\\\hline
+ E&u'=u,\ (v'+24)^2=(v+24)^2
+  &(u=0\Longleftrightarrow u'=0),\ (v'+24)^2=(v+24)^2\\
+ F&u'=u,\ v'=v
+  &(u=0\Longleftrightarrow u'=0),\ v'=v.
+\end{array}
+\]
+\end{corollary}
+
+\begin{proof}
+$G$ 同型では定理の $\sigma$ を一に固定する。
+$H$ 同型では $\sigma$ は任意の非零複素数を取り、$u'=u/\sigma$ となる。
+必要な平方根 $a$ は $\C$ 上で常に存在する。
+\end{proof}
+
+\subsection{全安定化群と有限成分}
+
+以下の $\mathbb G_a^2\rtimes\mathbb G_m$ では、
+$t\in\mathbb G_m$ の共役作用を $(\tau,\zeta)\mapsto(t\tau,t\zeta)$ とする。
+
+\begin{corollary}\label{cor:fivefold-EF-full-stabilizers}
+二平面の全点における全安定化群は次の表で与えられる：
+\[
+\begin{array}{c|c|c|c}
+ &G_{\Pi_i(u,v)}&H_{\Pi_i(0,v)}&H_{\Pi_i(u,v)},\ u\ne0\\\hline
+ E,\ v\ne-24&\mathbb G_a^2&\mathbb G_a^2\rtimes\mathbb G_m&\mathbb G_a^2\\
+ E,\ v=-24&\mathbb G_a^2\times\mu_2
+  &(\mathbb G_a^2\rtimes\mathbb G_m)\times\mu_2&\mathbb G_a^2\times\mu_2\\
+ F,\ \text{全 }v&\mathbb G_a^2\times\mu_2
+  &(\mathbb G_a^2\rtimes\mathbb G_m)\times\mu_2&\mathbb G_a^2\times\mu_2.
+\end{array}
+\]
+特にF型のJordan値や、両族の $\theta_i=\pm1$ では、有限成分群は増えない。
+\end{corollary}
+
+\begin{proof}
+E型では $D_E(1,-1)$ が $v\mapsto-v-48$ を与える反射である。
+従って有限元が安定化群に入るのは $v=-24$ に限られる。
+F型では
+\[
+ Z_F=D_F(\sqrt{-1},-1)
+   =\operatorname{diag}(\sqrt{-1}J_F,-\sqrt{-1},-\sqrt{-1}J_F)
+\]
+が全 $u,v$ を固定する。
+$Z_F^2=-I$ なので射影群での位数は二であり、四ではない。
+Eの反射もFの $Z_F$ も $N_i,M_i$ をそれぞれ共役で固定し、
+従って $U_i$ を点ごとに中心化する。
+
+$u\ne0$ の安定化条件は $u=u/\sigma$ より $\sigma=1$ である。
+$u=0$ では $\sigma$ が自由で、連結部分のトーラスは
+\[
+ \left([\operatorname{diag}(a,a,a,a^{-1},a^{-1})],a^2\right)\in H
+\]
+で表される。行列の共役作用は $N_i,M_i$ をともに $a^2$ 倍する。
+射影表示の $a\sim-a$ を除いた有効座標は $t=a^2$ なので、
+半直積の重みは一である。
+二つの有限元はこのトーラスとも可換である。
+定理\ref{thm:fivefold-EF-all-transporters}が全元を尽くすので、追加の有限成分はない。
+\end{proof}
+
+\subsection{有理商の関数体の同定}
+
+\begin{corollary}\label{cor:fivefold-EF-explicit-rational-quotients}
+二平面への制限で埋め込んだ不変有理関数体は
+\[
+\begin{array}{c|cc}
+ &\C(C^i_{15})^G&\C(C^i_{15})^H\\\hline
+ E&\C\bigl(u,(v+24)^2\bigr)&\C\bigl((v+24)^2\bigr)\\
+ F&\C(u,v)&\C(v)
+\end{array}
+\]
+である。$H$ の場合は $u=1$ の直線への制限でも同じ埋込みを得る。
+従って $G$ 有理商は有理曲面、$H$ 有理商は有理曲線である。
+\end{corollary}
+
+\begin{proof}
+系\ref{cor:fivefold-EF-rational-quotients}で用いたRosenlichtの有理商を、
+ここでは完全同型条件により同定する。
+$\epsilon=1$ の作用から、非零定数倍 $c\Pi_i(u,v)$ は
+$\Pi_i(u/c,v)$ と $G$ 同型である。
+従って二平面の $G$ 飽和も成分に稠密である。
+一般 $G$ 軌道は十三次元なので、二平面から二次元有理商への制限は
+支配的かつ生成的有限である。
+Rosenlicht開をさらに縮めれば、そのfiberは正確に軌道を表す。
+系\ref{cor:fivefold-EF-complete-isomorphism-conditions}により、
+一般fiberの点数はE型で二、F型で一となる。
+標数零なので、これは対応する関数体拡大の次数に等しい。
+E型では制限された不変体は反射 $v\mapsto-v-48$ の固定体
+$\C(u,(v+24)^2)$ に含まれ、その固定体の指数も二である。
+従って両者は等しい。F型では拡大次数一から $\C(u,v)$ に等しい。
+
+$H$ については $u=1$ の直線の飽和が稠密であり、有理商は一次元である。
+直線からの支配的な写像の一般fiberもE型で二点、F型で一点となるので、
+同じ次数の議論が表の第二列を与える。
+ここで述べた等式は不変有理関数を表示族へ制限した等式であり、
+表示族外の全境界点の軌道分類や、全域で定義された幾何学的商の存在を主張するものではない。
+\end{proof}
+
+\paragraph{検証と適用範囲}
+\texttt{scripts/verify\_fivefold\_ef\_moduli.py}は全normalizer切片の
+百二十六Euler作用、必要条件を強制する係数、全transporterの十分性、
+有限元の射影位数、加法群の中心化、トーラスの共役重みを再計算する。
+証明書は\texttt{certificates/fivefold\_ef\_moduli.json}である。
+特別な $u,v$ の因子を反転せず、有理数と $\Q(\sqrt{-1})$ 上の恒等式で検証する。
+normalizerの尽性と商体の同定には本文の代数群・関数体の証明を用いる。
+本節は表示された二平面の全点を扱うが、成分全体の全特殊軌道を尽くしたものではない。

@@ -1,4 +1,4 @@
-% 2026-12-08 / v0.39
+% 2026-12-08 / v0.40
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月8日\quad v0.39}
+\date{2026年12月8日\quad v0.40}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -73,6 +73,9 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、内在的なJacobi方程式によっ
 また、共通七座標への全閉制限を分解し、平方零nilradicalと二つの三次元正ファイバー成分を得る。
 後者から一般安定化の単位成分が二次元加法群である二つの十五次元大域成分を構成する。
 安定化の等方性で二成分を区別し、全二平面族の接層別・有理中心・葉と有理商曲線を決定する。
+全二平面の大域同型条件と有限部分を含む安定化群を求め、有理商の関数体を明示する。
+F型の全Jordan直線では全完成局所環が十四滑らかな変数と
+$\C[[x,y]]/(xy,y^2)$ の積となり、滑らかな被約成分に沿う埋込冪零構造を検出する。
 L/V交叉では、全正ファイバーの全接階数層別と通常二重交叉の正確な開集合も与える。
 六様体では純二表現内の被約分類を完了し、未解決の混合成分の尽性を
 実際の固定族と有限次数の相対多項式イデアルへ帰着する。
@@ -206,6 +209,11 @@ $\operatorname{Fol}(2,2,4)$ の八成分分類と比較できる。
 L\"urothの定理\cite[Theorem~9.19]{MilneFT2022}を用いる。
 これらは一般の群作用・体の定理であり、本稿の具体的な成分、優越する表示族、
 中心・葉・接跳躍を与えるものではない。
+本稿ではさらに、固定された加法安定化の全normalizerを全Euler空間で解き、
+E型の有理商を $\C(u,(v+24)^2)$ と $\C((v+24)^2)$、
+F型を $\C(u,v)$ と $\C(v)$ と同定する。
+また、F型Jordan因子の全局所環は、実際の滑らかな族への消滅、
+直線上の接階数恒等式、Nakayamaの補題から決める。
 さらに、同じ線形Lie--Poissonアフィン開を持つ二点が大域的には非同型となる具体例を
 命題\ref{prop:fivefold-ef-affine-not-global}で与える。全接次元十九と十五の差が障害となる。
 
@@ -925,8 +933,9 @@ $K$ 外十九チャートと共通の重み三適合式を与える。
 第\ref{sec:fivefold-lv-evaluation-fibers}節で各稠密軌道内の全評価fiberを決定する。
 第\ref{sec:fivefold-lv-intersection}--\ref{sec:fivefold-lv-graph}節では、
 交叉の全接層別・正確な正fiberのnode開、境界軌道、頂点の最高次元三枝、七座標全閉制限を扱う。
-第\ref{sec:fivefold-ef-linear-family}--\ref{sec:fivefold-ef-leaves}節で
-E/F全族の一次化、新二大域成分、二平面族の全接層別・中心・葉を与える。\\[3pt]
+第\ref{sec:fivefold-ef-linear-family}--\ref{sec:fivefold-f-jordan-local}節で
+E/F全族の一次化、新二大域成分、二平面族の全接層別・中心・葉・同型条件・全群と
+F型Jordan因子の全完成環を与える。\\[3pt]
 共鳴点の被約枝 &
 第\ref{sec:fivefold-zero-exhaustion}、\ref{sec:fivefold-one-positive}節。
 $k=0$ は十形式枝・六大域成分、$k=1$ は七形式枝・七大域成分。
@@ -959,7 +968,10 @@ $(A,B)\ne(0,0)$、$4AB-k\ne0$、$(k,A^2-B^2)\ne(0,0)$ と正確に記述でき�
 七座標閉制限の二つの三次元成分は、新しい相異なる十五次元大域成分に含まれる。
 一般安定化の単位成分はともに $\mathbb G_a^2$ だが、内在的な等方性が異なる。
 各大域成分の $H$ 有理商は有理曲線で、二平面族の全有理中心・一般葉と接跳躍を決定する。
-交叉の特殊層の全局所環、頂点の低次元枝・埋込素、新二成分の全有限群・全同型条件、
+表示二平面の全同型条件・全安定化群と $G/H$ 有理商体も決定する。
+F型Jordan直線の全局所環は $\C[[s_1,\ldots,s_{14},x,y]]/(xy,y^2)$ であり、
+被約枝は一つで、十四次元支持の平方零nilradicalを持つ。
+残る接跳躍層の全局所環、頂点の低次元枝・埋込素、表示族外の特殊軌道、
 全正fiberのprimary構造・全尽性は残る。
 別点 $p=Q_{000}+E_{32}+E_{67}$ の局所上界二十
 （第\ref{sec:fivefold-x4-point}節）は、$Q_{000}$ の上界二十四を置き換えない。
@@ -1021,6 +1033,8 @@ $(A,B)\ne(0,0)$、$4AB-k\ne0$、$(k,A^2-B^2)\ne(0,0)$ と正確に記述でき�
 \input{sections/fivefold-ef-linear-family}
 \input{sections/fivefold-ef-global}
 \input{sections/fivefold-ef-leaves}
+\input{sections/fivefold-ef-moduli}
+\input{sections/fivefold-f-jordan-local}
 \input{sections/fivefold-rho-leaves}
 \clearpage
 \part{制限・延長のファイバーと低次元切断}\label{part:restriction}
@@ -1459,8 +1473,12 @@ $V$ の $x_{19}=0$ 切断の一般二重性を決定した。
 この三次元二成分は、それぞれ新しい十五次元大域成分 $C^E_{15},C^F_{15}$ に含まれる。
 全族の稠密開を一次化し、一般 $\mathbb G_a^2$ 安定化の等方性で二成分を区別した。
 二平面族の全接層別、有理中心・葉、Jordan退化、$H$ 有理商曲線を決定した。
+全二平面上の大域同型条件と全安定化群を求め、
+$G/H$ 有理商の関数体を明示した。
+F型Jordan直線では全局所環を決定し、
+滑らかな十五次元被約成分の十四次元部分に沿う平方零埋込構造を得た。
 L/V交叉の全接層別と正fiberの正確なnode開も得た。
-次は接跳躍層の全局所環、頂点の低次元枝・埋込素、新二成分の全有限群・全同型条件、
+次は残る接跳躍層の全局所環、頂点の低次元枝・埋込素、表示族外の特殊軌道、
 定数交叉と全正fiberの残る成分を調べる。
 指定交点の全三枝、一般重複度十五の非可積分十七次元成分、
 一般重複度三・二・一・一・三の十五次元五成分、

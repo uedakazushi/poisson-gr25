@@ -1,0 +1,155 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.40
+\section{F型Jordan因子の全局所環と埋込冪零構造}
+\label{sec:fivefold-f-jordan-local}
+
+命題\ref{prop:fivefold-EF-complete-tangent-strata}のJordan値
+$v=-7/4$ では、全Poisson接次元は全ての $u$ で十六となる。
+この跳躍は、追加の被約成分によるものではない。
+本節では全百二十六方向の二次障害と実際のアフィン族を併用し、
+有限jetの安定性に依存せず全完成局所環を決定する。
+
+\subsection{滑らかな族に沿う平方零構造の認識}
+
+\begin{lemma}\label{lem:fivefold-divisible-obstruction}
+$R=\C[[z_1,\ldots,z_r,x,y]]$、$\mathfrak m$ をその極大idealとし、
+$I\subset\mathfrak m^2$ とする。次の三条件を仮定する。
+\begin{enumerate}
+ \item $I\subset(y)$。
+ \item 全ての $f\in I$ について
+ $\left.\partial f/\partial y\right|_{x=y=0}=0$。
+ \item $I$ の二次初期形式の線形包は $\C xy+\C y^2$ である。
+\end{enumerate}
+このとき $I=(xy,y^2)$ である。$r=0$ の場合、第二条件は
+$I\subset\mathfrak m^2$ から従う。
+\end{lemma}
+
+\begin{proof}
+第一条件より $I=yJ$ と一意に書ける。
+第二条件は $J\subset(x,y)$ を意味する。
+第三条件から、$J$ は一次部分がそれぞれ $x,y$ となる二元 $g,h$ を含む。
+したがって $g,h$ の像は
+$(x,y)/\mathfrak m(x,y)$ を生成する。
+有限生成加群 $(x,y)/(g,h)$ にNakayamaの補題を適用すると
+$J=(x,y)$ となる。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-F-Jordan-entire-local}
+全ての $u_0\in\C$ について $q=\Pi_F(u_0,-7/4)$ と置くと、
+全Poissonスキームの完成局所環は
+\begin{equation}\label{eq:fivefold-F-Jordan-entire-local}
+ \widehat{\mathcal O}_{\mathcal P_5,q}
+ \simeq
+ \C[[s_1,\ldots,s_{14},x,y]]/(xy,y^2)
+\end{equation}
+である。その被約局所環は正則十五次元であり、通過する被約成分は
+$C^F_{15}$ 一つだけである。nilradicalは平方零で、
+\[
+ (y)\simeq\C[[s_1,\ldots,s_{14}]],\qquad
+ \operatorname{Ann}(y)=(x,y)
+\]
+となる。従って十四次元の滑らかな部分に沿う埋込構造が存在する。
+Hilbert--Samuel重複度は一である。
+\end{theorem}
+
+\begin{proof}
+まず全方向の正確な線形代数を述べる。
+$D_q=[q,-]$ の全百二十六列の階数は、$u_0=0,1$ ともに110である。
+$G/H$ 軌道次元はそれぞれ $13/13$ と $13/14$ である。
+$u_0=1$ ではH軌道に対する法を $(x,y)$ と取り、
+$x$ の方向を実際の族方向 $L_F$ とする。
+$u_0=0$ では法を $(x,z,y)$ と取り、$x,z$ の方向をそれぞれ
+$L_F,C_F$ とする。ここで $C_F$ は式\eqref{eq:fivefold-EF-plane-directions}
+の定数テンソルであり、成分 $C^F_{15}$ と区別する。
+どちらの場合も、選択した110個の像方向を加えると全Euler空間を張る。
+
+全Schouten係数を $\operatorname{im}D_q$ で割った二次障害の行空間は、
+両場合とも正確に $\C xy+\C y^2$ である。
+特に $u_0=0$ の $z$ を含む二次障害はない。
+これらは有理数体上の厳密計算であり、
+全列の依存関係、非零小行列式、法の全Euler係数、
+全二次残余と $xy,y^2$ を得る行結合を
+\texttt{fivefold\_f\_jordan\_local.json}に収める。
+
+Hの単位元を通り、軌道接へ同型に写る滑らかな局所部分多様体を選ぶ。
+その作用と上記の法・像方向の和を使った写像は、全Euler空間への
+\'{e}tale写像である。Jacobi条件はH作用で保たれるから、
+完成局所環から軌道次元分の形式的に滑らかな因子を分離できる。
+残る110個の像方向は、線形部が可逆な110個のJacobi係数で
+形式的陰関数定理により一意に消去する。
+従って全完成環は、$u_0=1$ では十四滑らかな変数と
+$\C[[x,y]]/I$ の積、$u_0=0$ では十三滑らかな変数と
+$\C[[z,x,y]]/I$ の積になる。
+これは全方程式の消去であり、閉じた部分族への制限ではない。
+
+$u_0=1$ では $q+xL_F$ が実際のPoisson族なので、
+像方向の解は $y=0$ 上で零である。全残余もそこで消え、$I\subset(y)$。
+二次初期形式の計算と補題\ref{lem:fivefold-divisible-obstruction}の
+$r=0$ の場合から $I=(xy,y^2)$ を得る。
+
+$u_0=0$ では実際の二平面
+$q+zC_F+xL_F$ により、同様に $I\subset(y)$ を得る。
+補題の第二条件も確認する必要がある。
+選択した軌道・法・像方向の可逆な小行列式は原点で非零なので、
+上の消去は二平面の原点の\'{e}tale近傍で代数的に行える。
+命題\ref{prop:fivefold-EF-complete-tangent-strata}により、
+Jordan直線 $q+zC_F$ 上の全Poisson接次元は恒等的に十六である。
+十三個の軌道因子と110個の像方向を除いた三変数残余の微分は、
+したがってこの直線上で恒等的に零になる。
+とくに $\partial f/\partial y$ は $x=y=0$ 上で消える。
+これは原点での一点の接計算ではなく、直線上の恒等式である。
+補題を $r=1$ で適用すると $I=(xy,y^2)$ を得る。
+この場合は $z$ を十四番目の滑らかな変数に含めればよい。
+
+全非零 $u_0$ は式\eqref{eq:fivefold-EF-plane-scaling}のH作用により
+$u_0=1$ と同型なので、全 $u_0$ で式\eqref{eq:fivefold-F-Jordan-entire-local}
+が成り立つ。なおこの拡大作用恒等式も全Euler係数で再確認する。
+
+最後に
+\[
+ (xy,y^2)=(y)\cap(x,y^2)
+\]
+が既約な被約枝と埋込primary成分を与える。
+nilradicalとそのannihilatorは表示から従う。
+被約枝は既知の十五次元成分 $C^F_{15}$ を含むので、それと一致する。
+nilradicalの支持は十四次元であり、十五次元の主要項に寄与しないため、
+Hilbert--Samuel重複度は一である。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-F-Jordan-support}
+$u_0\ne0$ では埋込構造の支持は局所的に十四次元H軌道である。
+$u_0=0$ ではその軌道次元は十三に下がるが、
+定数cocycle方向を加えたJordan族のH飽和が十四次元の支持を与える。
+したがって、接次元十六を十五次元成分の二枝交叉と解釈することはできない。
+この結論はJordan因子上の全局所環についてのものであり、
+他の例外値 $\theta_F=\pm1$ の全局所環を決定するものではない。
+\end{remark}
+
+\subsection{残る二つのF型共鳴値の全局所次元}
+
+\begin{proposition}\label{prop:fivefold-F-other-resonance-dimension}
+$u\ne0$ とする。$q=\Pi_F(u,-2)$ と $q=\Pi_F(u,-3/2)$ における
+全Poissonスキームの局所次元は、いずれも十五である。
+$u=1$ のH法の二次障害idealは、前者では二変数で
+\[
+                         (x_0x_1),
+\]
+後者では三変数で
+\[
+ (18x_0x_1-3x_1x_2+2x_2^2,\;3x_0x_2-x_2^2)
+\]
+と取れる。これらの表示だけでは、全完成ideal、被約枝数、埋込構造は決定しない。
+\end{proposition}
+
+\begin{proof}
+H軌道次元は十四であり、全接次元はそれぞれ十六、十七である。
+全Jacobi微分の余核への二次括弧を計算し、
+$x_0$ を実際の族方向 $L_F$ とした法で表示のidealを得る。
+全法のEuler係数と二次式は同じ検証器・証明書に保持する。
+前者の二次零点は一次元である。
+後者の第二式は $x_2(3x_0-x_2)$ であり、第一式はいずれの因子でも割れない。
+よって二式は正則列で、二次零点も一次元である。
+全初期idealはこれら二次式を含むので、全局所次元は十四足す一以下である。
+既知の成分 $C^F_{15}$ が両点を通るから、下界も十五である。
+非零 $u$ は拡大作用で一に移せる。
+\end{proof}
