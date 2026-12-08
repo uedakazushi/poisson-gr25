@@ -10,7 +10,7 @@ only through ordinary degree four and does not determine its entire ideal.
 from argparse import ArgumentParser
 from copy import deepcopy
 from hashlib import sha256
-from itertools import combinations_with_replacement
+from itertools import combinations, combinations_with_replacement
 from pathlib import Path
 import json
 import flint
@@ -70,6 +70,36 @@ def at(row,values):
 
 def encode_monomials(row):
     return [[list(m),str(c)] for m,c in sorted(row.items())]
+
+
+def identify_third_branch_with_v(sample):
+    source=ROOT/'certificates/fivefold_one_stabilizers.json'
+    data=json.loads(source.read_text())
+    canonical={i:S.Rational(c) for i,c in
+        data['representatives']['veronese']['canonical_Euler_coordinates']}
+    change=S.Matrix([
+        [-S.Rational(2,15),S.Rational(5,6),0,1,-S.Rational(2,25)],
+        [S.Rational(2,45),S.Rational(5,18),0,S.Rational(1,6),S.Rational(4,75)],
+        [0,0,1,0,0],[-S.Rational(4,5),S.Rational(5,2),0,0,0],
+        [-S.Rational(6,5),-15,0,0,0]])
+    a,d,rho0=16*S.sqrt(26)*S.I/65,5*S.sqrt(2)*S.I/2,-24*S.sqrt(26)*S.I/13
+    normalizer=S.Matrix([[a,0,0,-15*a/8,0],[0,d,0,0,6*d/125],
+        [0,0,rho0,5*rho0/8,-rho0/30],[0,0,0,1/a,0],[0,0,0,0,1/d]])
+    g=(change*normalizer.inv()).applyfunc(S.simplify)
+    rho,scalar=S.sqrt(26)*S.I/48,144/S.sqrt(13)
+    omega=S.zeros(5);omega[0,3]=omega[1,4]=1;omega[3,0]=omega[4,1]=-1
+    assert (g.T*omega*g-omega).applyfunc(S.simplify)==S.zeros(5)
+    assert S.simplify(g.det()-rho)==0
+    G.A.equal(G.A.pullback(g,{i:S.Rational(str(c)) for i,c in sample.items()},rho),
+              {i:S.simplify(scalar*c) for i,c in canonical.items()})
+    return {'target_component':'C^V_15','canonical_V_Euler':G.encode(canonical),
+        'rational_symplectic_change':G.matrix_encode(change),
+        'normalizer_matrix':G.matrix_encode(normalizer),
+        'full_conjugating_matrix':G.matrix_encode(g),
+        'determinant_character':str(rho),'pullback_scalar':str(scalar),
+        'all_126_Euler_identity_verified':True,
+        'input_certificate':str(source.relative_to(ROOT)),
+        'input_certificate_sha256':sha256(source.read_bytes()).hexdigest()}
 
 
 def setup(v,E,lie,ec):
@@ -146,6 +176,7 @@ def compute():
     assert (sJ['rank'],sG['rank'],sH['rank'])==(111,14,15)
     matrix=G.B.lie_matrix(og.relations[0])
     assert matrix.rank()==2 and matrix*matrix==S.zeros(5)
+    v_identification=identify_third_branch_with_v(sample)
 
     # A genuinely limited probe at the other u=0 resonance.
     pp,pq,pD,po,pH,pN,pJ,pHC,pFC=setup(-S.Rational(3,2),E,lie,ec)
@@ -162,9 +193,14 @@ def compute():
     assert gbs[0].polys==S.groebner(quadrics,*xx,order='grevlex',domain=S.QQ).polys
     assert gbs[-1].polys==S.groebner(quadrics+[quartic],*xx,order='grevlex',domain=S.QQ).polys
     assert gbs[0].reduce(quartic)[1]!=0
+    supports=[{i for i,e in enumerate(p.LM(order=gbs[-1].order).exponents) if e}
+              for p in gbs[-1].polys]
+    codimension=next(k for k in range(6) if any(
+        all(set(cut)&support for support in supports) for cut in combinations(range(5),k)))
+    assert 5-codimension==2
     deps=[Path(__file__),Path(G.__file__),Path(FM.__file__),Path(EF.__file__),
           Path(G.C.C.__file__),Path(G.A.__file__)]
-    return {'version':'v0.43','date':'2026-12-08','field':'Q',
+    return {'version':'v0.43','date':'2026-12-08','field':'Q; Q(i,sqrt(2),sqrt(13)) for the V conjugacy',
         'source_sha256':{str(p.relative_to(ROOT)):sha256(p.read_bytes()).hexdigest() for p in deps},
         'negative':{'base_Euler':G.encode(row),'Jacobi_rank':jcert,'H_orbit_rank':hcert,
         'orbit_normal_image_basis_rank':fullcert,'normal_Euler':list(map(G.encode,normals)),
@@ -182,17 +218,22 @@ def compute():
         'full_dimension':15,'embedding_dimension':17,'Hilbert_Samuel_multiplicity':3,
         'reduced':True,'Cohen_Macaulay':True,'complete_intersection':False,
         'three_smooth_formal_branches':True,'pairwise_intersection_dimensions':[14,14,13],
+        'three_global_components':['C^F_15','C^Eprime_15','C^V_15'],
         'embedded_associated_primes':[],
         'third_sample_parameters':['1/2','1'],'third_sample_Euler':G.encode(sample),
         'third_sample_Jacobi_rank':sJ,'third_sample_G_orbit_rank':sG,'third_sample_H_orbit_rank':sH,
         'third_sample_G_Lie_generator':G.matrix_encode(matrix),
         'third_sample_G_Lie_generator_rank':2,'third_sample_G_Lie_generator_square_zero':True,
+        'third_branch_V_identification':v_identification,
         'third_global_component_not_added_to_known_count':True,
         'finite_jet_stabilization_used_for_full_ideal':False},
         'positive_probe':{'base_v':'-3/2','full_tangent_dimension':18,'H_orbit_dimension':13,
             'normal_Euler':list(map(G.encode,pN)),'quadratic_initial_generators':list(map(str,quadrics)),
             'additional_degree_four_initial_generator':str(quartic),
             'quartic_not_in_quadratic_ideal':True,
+            'finite_initial_ideal_dimension':2,
+            'full_local_dimension':15,
+            'dimension_proof':'degree-four initial ideal gives upper bound 13+2; the known F component gives lower bound 15',
             'finite_initial_stages':stages,
             'entire_formal_ideal_and_primary_structure_not_determined':True},
         'formal_proof_assistant_used':False}

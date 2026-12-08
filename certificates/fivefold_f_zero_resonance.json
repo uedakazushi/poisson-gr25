@@ -1,9 +1,9 @@
 {
   "version": "v0.43",
   "date": "2026-12-08",
-  "field": "Q",
+  "field": "Q; Q(i,sqrt(2),sqrt(13)) for the V conjugacy",
   "source_sha256": {
-    "scripts/verify_fivefold_f_zero_resonance.py": "4a5440106b8c56fe8ab16992b699e330e3964aed62b55850dedef4e7f942c92a",
+    "scripts/verify_fivefold_f_zero_resonance.py": "4d6dcf74c5be0ad11ffea746a371285cfc024fffd996893250208bf1ec4da095",
     "scripts/verify_fivefold_ef_global.py": "a302a4ff84483c045974b801334c9571cb9075bb6b7699b40b504ba2c509e246",
     "scripts/verify_fivefold_f_minus_component.py": "d1f946266f561feabbd1502f6dc9ef51cb283f653a084f6aecdcc274da502e25",
     "scripts/verify_fivefold_ef_intersection_local.py": "9048090e8d976e879c1d6796a5841e1b8a2d997ce343aa99e54f76c99cf791fb",
@@ -3989,6 +3989,11 @@
       14,
       14,
       13
+    ],
+    "three_global_components": [
+      "C^F_15",
+      "C^Eprime_15",
+      "C^V_15"
     ],
     "embedded_associated_primes": [],
     "third_sample_parameters": [
@@ -8206,6 +8211,191 @@
     ],
     "third_sample_G_Lie_generator_rank": 2,
     "third_sample_G_Lie_generator_square_zero": true,
+    "third_branch_V_identification": {
+      "target_component": "C^V_15",
+      "canonical_V_Euler": [
+        [
+          32,
+          "1"
+        ],
+        [
+          34,
+          "-1/2"
+        ],
+        [
+          48,
+          "-8"
+        ],
+        [
+          49,
+          "1/2"
+        ],
+        [
+          54,
+          "-1"
+        ],
+        [
+          74,
+          "-1/2"
+        ],
+        [
+          81,
+          "-1/2"
+        ],
+        [
+          86,
+          "-1/2"
+        ],
+        [
+          88,
+          "1/2"
+        ],
+        [
+          92,
+          "-1/2"
+        ],
+        [
+          97,
+          "1"
+        ],
+        [
+          99,
+          "-1/2"
+        ],
+        [
+          103,
+          "-8"
+        ],
+        [
+          104,
+          "1/2"
+        ],
+        [
+          112,
+          "1/2"
+        ],
+        [
+          119,
+          "1/2"
+        ]
+      ],
+      "rational_symplectic_change": [
+        [
+          "-2/15",
+          "5/6",
+          "0",
+          "1",
+          "-2/25"
+        ],
+        [
+          "2/45",
+          "5/18",
+          "0",
+          "1/6",
+          "4/75"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-4/5",
+          "5/2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-6/5",
+          "-15",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "normalizer_matrix": [
+        [
+          "16*sqrt(26)*I/65",
+          "0",
+          "0",
+          "-6*sqrt(26)*I/13",
+          "0"
+        ],
+        [
+          "0",
+          "5*sqrt(2)*I/2",
+          "0",
+          "0",
+          "3*sqrt(2)*I/25"
+        ],
+        [
+          "0",
+          "0",
+          "-24*sqrt(26)*I/13",
+          "-15*sqrt(26)*I/13",
+          "4*sqrt(26)*I/65"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-5*sqrt(26)*I/32",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-sqrt(2)*I/5"
+        ]
+      ],
+      "full_conjugating_matrix": [
+        [
+          "sqrt(26)*I/48",
+          "-sqrt(2)*I/6",
+          "0",
+          "12*sqrt(26)*I/65",
+          "-3*sqrt(2)*I/10"
+        ],
+        [
+          "-sqrt(26)*I/144",
+          "-sqrt(2)*I/18",
+          "0",
+          "4*sqrt(26)*I/65",
+          "sqrt(2)*I/10"
+        ],
+        [
+          "0",
+          "0",
+          "sqrt(26)*I/48",
+          "-2*sqrt(26)*I/13",
+          "sqrt(2)*I/12"
+        ],
+        [
+          "sqrt(26)*I/8",
+          "-sqrt(2)*I/2",
+          "0",
+          "-24*sqrt(26)*I/65",
+          "-3*sqrt(2)*I/10"
+        ],
+        [
+          "3*sqrt(26)*I/16",
+          "3*sqrt(2)*I",
+          "0",
+          "-36*sqrt(26)*I/65",
+          "9*sqrt(2)*I/5"
+        ]
+      ],
+      "determinant_character": "sqrt(26)*I/48",
+      "pullback_scalar": "144*sqrt(13)/13",
+      "all_126_Euler_identity_verified": true,
+      "input_certificate": "certificates/fivefold_one_stabilizers.json",
+      "input_certificate_sha256": "b3245842a5d403b2ebe164d831d1efeb3be4aa2db24a5c68675a97570f5c00e8"
+    },
     "third_global_component_not_added_to_known_count": true,
     "finite_jet_stabilization_used_for_full_ideal": false
   },
@@ -8466,6 +8656,9 @@
     ],
     "additional_degree_four_initial_generator": "x1*x2*x4**2",
     "quartic_not_in_quadratic_ideal": true,
+    "finite_initial_ideal_dimension": 2,
+    "full_local_dimension": 15,
+    "dimension_proof": "degree-four initial ideal gives upper bound 13+2; the known F component gives lower bound 15",
     "finite_initial_stages": [
       {
         "ordinary_degree": 2,

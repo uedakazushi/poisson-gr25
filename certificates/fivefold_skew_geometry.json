@@ -1,0 +1,1159 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.43",
+  "field": "Q(u,v,w)",
+  "direct_source_sha256": {
+    "scripts/verify_fivefold_skew_geometry.py": "30c5dd6daef8c8c57b1f13d50a6be797c013085af0595075ae035eec3b22d2ee",
+    "scripts/verify_fivefold_skew_torus.py": "54551e4d09223ed8c8f202fe29a7452b146c40da1dd2ec54789dab951a65de87",
+    "scripts/verify_fivefold_rho_leaves.py": "eeed7f6b39f95282ec8769b74728ccf2db9ba4f00e1311d49da8b945debec0c5",
+    "scripts/verify_fivefold_constant_strata.py": "76ad929e785a053b75022378af8e2927149b51fcb321e9a61aee0aaf46344a05"
+  },
+  "sole_family_source": "verify_fivefold_skew_torus.three_planes",
+  "source_Euler_indices": [
+    11,
+    19,
+    21,
+    45,
+    52,
+    62,
+    77,
+    82,
+    90,
+    93,
+    95
+  ],
+  "original_chart_coordinate_order": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+  ],
+  "all_eight_original_Poisson_matrices": {
+    "1": [
+      [
+        "0",
+        "4*a*b*w",
+        "8*a*c*w",
+        "a*(b**2*u + 2*b**2*v + 8*d*w)",
+        "2*a*b*c*v + 12*a*e*w + b**3*u"
+      ],
+      [
+        "-4*a*b*w",
+        "0",
+        "4*b*c*w",
+        "b*(a*c*u + a*c*v + b**2*v)",
+        "a*c**2*v + b**2*c*u + b**2*c*v + 4*b*e*w"
+      ],
+      [
+        "-8*a*c*w",
+        "-4*b*c*w",
+        "0",
+        "c*(a*c*u + 2*b**2*v - 8*d*w)",
+        "c*(b*c*u + 2*b*c*v - 4*e*w)"
+      ],
+      [
+        "-a*(b**2*u + 2*b**2*v + 8*d*w)",
+        "-b*(a*c*u + a*c*v + b**2*v)",
+        "-c*(a*c*u + 2*b**2*v - 8*d*w)",
+        "0",
+        "-e*(a*c*u - a*c*v - b**2*u + b**2*v - 8*d*w)"
+      ],
+      [
+        "-2*a*b*c*v - 12*a*e*w - b**3*u",
+        "-a*c**2*v - b**2*c*u - b**2*c*v - 4*b*e*w",
+        "-c*(b*c*u + 2*b*c*v - 4*e*w)",
+        "e*(a*c*u - a*c*v - b**2*u + b**2*v - 8*d*w)",
+        "0"
+      ]
+    ],
+    "2": [
+      [
+        "0",
+        "-a*b*(v - w)",
+        "-a*c*(v - 5*w)",
+        "a*(b**2*u - d*v + 5*d*w)",
+        "-a*e*v + 9*a*e*w + b**3*u - b*d*v - 3*b*d*w"
+      ],
+      [
+        "a*b*(v - w)",
+        "0",
+        "4*b*c*w",
+        "a*b*c*u",
+        "b*(b*c*u - e*v + e*w)"
+      ],
+      [
+        "a*c*(v - 5*w)",
+        "-4*b*c*w",
+        "0",
+        "c*(a*c*u - 8*d*w)",
+        "c*(b*c*u - e*v - 7*e*w)"
+      ],
+      [
+        "-a*(b**2*u - d*v + 5*d*w)",
+        "-a*b*c*u",
+        "-c*(a*c*u - 8*d*w)",
+        "0",
+        "-e*(a*c*u - b**2*u + d*v - 5*d*w)"
+      ],
+      [
+        "a*e*v - 9*a*e*w - b**3*u + b*d*v + 3*b*d*w",
+        "-b*(b*c*u - e*v + e*w)",
+        "-c*(b*c*u - e*v - 7*e*w)",
+        "e*(a*c*u - b**2*u + d*v - 5*d*w)",
+        "0"
+      ]
+    ],
+    "3": [
+      [
+        "0",
+        "a*b*(v + 2*w)",
+        "a*c*(3*v + 2*w)",
+        "a*(b**2*u + 3*d*v + 2*d*w)",
+        "2*a*b*c*u + 5*a*e*v + 2*a*e*w - b**3*u - b*d*v + 2*b*d*w"
+      ],
+      [
+        "-a*b*(v + 2*w)",
+        "0",
+        "2*b*c*v",
+        "b*(b**2*u + d*v - 2*d*w)",
+        "a*c**2*u + 2*b*e*v"
+      ],
+      [
+        "-a*c*(3*v + 2*w)",
+        "-2*b*c*v",
+        "0",
+        "-c*(a*c*u - 2*b**2*u + 2*d*v + 4*d*w)",
+        "c*(b*c*u - e*v - 2*e*w)"
+      ],
+      [
+        "-a*(b**2*u + 3*d*v + 2*d*w)",
+        "-b*(b**2*u + d*v - 2*d*w)",
+        "c*(a*c*u - 2*b**2*u + 2*d*v + 4*d*w)",
+        "0",
+        "2*e*(a*c*u - b**2*u + d*v + 2*d*w)"
+      ],
+      [
+        "-2*a*b*c*u - 5*a*e*v - 2*a*e*w + b**3*u + b*d*v - 2*b*d*w",
+        "-a*c**2*u - 2*b*e*v",
+        "-c*(b*c*u - e*v - 2*e*w)",
+        "-2*e*(a*c*u - b**2*u + d*v + 2*d*w)",
+        "0"
+      ]
+    ],
+    "4": [
+      [
+        "0",
+        "a*b*(5*v - 6*w)",
+        "8*a*c*(v - w)",
+        "-2*a*(b**2*u - 4*d*v + 4*d*w)",
+        "2*a*b*c*u + 11*a*e*v - 10*a*e*w - 4*b**3*u"
+      ],
+      [
+        "-a*b*(5*v - 6*w)",
+        "0",
+        "b*c*(3*v - 2*w)",
+        "-b*(3*a*c*u - b**2*u - d*v + 2*d*w)",
+        "a*c**2*u - 3*b**2*c*u + 5*b*e*v - 6*b*e*w - c*d*v + 2*c*d*w"
+      ],
+      [
+        "-8*a*c*(v - w)",
+        "-b*c*(3*v - 2*w)",
+        "0",
+        "-2*c*(2*a*c*u - b**2*u + 2*d*v)",
+        "-c*(2*b*c*u + e*v + 2*e*w)"
+      ],
+      [
+        "2*a*(b**2*u - 4*d*v + 4*d*w)",
+        "b*(3*a*c*u - b**2*u - d*v + 2*d*w)",
+        "2*c*(2*a*c*u - b**2*u + 2*d*v)",
+        "0",
+        "e*(5*a*c*u - 5*b**2*u + 5*d*v - 2*d*w)"
+      ],
+      [
+        "-2*a*b*c*u - 11*a*e*v + 10*a*e*w + 4*b**3*u",
+        "-a*c**2*u + 3*b**2*c*u - 5*b*e*v + 6*b*e*w + c*d*v - 2*c*d*w",
+        "c*(2*b*c*u + e*v + 2*e*w)",
+        "-e*(5*a*c*u - 5*b**2*u + 5*d*v - 2*d*w)",
+        "0"
+      ]
+    ],
+    "5": [
+      [
+        "0",
+        "-a*b*(v - 6*w)",
+        "8*a*c*w",
+        "2*a*(b**2*u + 4*d*w)",
+        "a*(2*b*c*u + e*v + 10*e*w)"
+      ],
+      [
+        "a*b*(v - 6*w)",
+        "0",
+        "b*c*(v + 2*w)",
+        "b*(a*c*u + b**2*u + d*v - 2*d*w)",
+        "a*c**2*u + b**2*c*u + b*e*v + 2*b*e*w + c*d*v - 2*c*d*w"
+      ],
+      [
+        "-8*a*c*w",
+        "-b*c*(v + 2*w)",
+        "0",
+        "2*c*(b**2*u - 4*d*w)",
+        "c*(2*b*c*u + e*v - 6*e*w)"
+      ],
+      [
+        "-2*a*(b**2*u + 4*d*w)",
+        "-b*(a*c*u + b**2*u + d*v - 2*d*w)",
+        "-2*c*(b**2*u - 4*d*w)",
+        "0",
+        "e*(a*c*u - b**2*u + d*v + 6*d*w)"
+      ],
+      [
+        "-a*(2*b*c*u + e*v + 10*e*w)",
+        "-a*c**2*u - b**2*c*u - b*e*v - 2*b*e*w - c*d*v + 2*c*d*w",
+        "-c*(2*b*c*u + e*v - 6*e*w)",
+        "-e*(a*c*u - b**2*u + d*v + 6*d*w)",
+        "0"
+      ]
+    ],
+    "6": [
+      [
+        "0",
+        "a*b*(v + 2*w)",
+        "2*(2*a*c*v - b**2*v + 2*b**2*w)",
+        "4*a*d*v",
+        "2*a*b*c*u + 7*a*e*v - 2*a*e*w - 2*b**3*u - 2*b*d*v + 4*b*d*w"
+      ],
+      [
+        "-a*b*(v + 2*w)",
+        "0",
+        "b*c*(v + 2*w)",
+        "-b*(a*c*u - b**2*u - d*v + 2*d*w)",
+        "a*c**2*u - b**2*c*u + 3*b*e*v - 2*b*e*w - c*d*v + 2*c*d*w"
+      ],
+      [
+        "-2*(2*a*c*v - b**2*v + 2*b**2*w)",
+        "-b*c*(v + 2*w)",
+        "0",
+        "-2*c*(a*c*u - b**2*u + d*v + 2*d*w)",
+        "-c*e*(v + 2*w)"
+      ],
+      [
+        "-4*a*d*v",
+        "b*(a*c*u - b**2*u - d*v + 2*d*w)",
+        "2*c*(a*c*u - b**2*u + d*v + 2*d*w)",
+        "0",
+        "e*(3*a*c*u - 3*b**2*u + 3*d*v + 2*d*w)"
+      ],
+      [
+        "-2*a*b*c*u - 7*a*e*v + 2*a*e*w + 2*b**3*u + 2*b*d*v - 4*b*d*w",
+        "-a*c**2*u + b**2*c*u - 3*b*e*v + 2*b*e*w + c*d*v - 2*c*d*w",
+        "c*e*(v + 2*w)",
+        "-e*(3*a*c*u - 3*b**2*u + 3*d*v + 2*d*w)",
+        "0"
+      ]
+    ],
+    "7": [
+      [
+        "0",
+        "4*a*b*(v - w)",
+        "2*(3*a*c*v - 2*a*c*w + b**2*v - 2*b**2*w)",
+        "2*a*d*(3*v - 2*w)",
+        "2*(a*b*c*u + 4*a*e*v - 2*a*e*w - b**3*u)"
+      ],
+      [
+        "-4*a*b*(v - w)",
+        "0",
+        "4*b*c*(v - w)",
+        "-b*(a*c*u - b**2*u - d*v + 2*d*w)",
+        "a*c**2*u - b**2*c*u + 3*b*e*v - 2*b*e*w"
+      ],
+      [
+        "-2*(3*a*c*v - 2*a*c*w + b**2*v - 2*b**2*w)",
+        "-4*b*c*(v - w)",
+        "0",
+        "-2*c*(a*c*u - b**2*u + 2*d*v)",
+        "-2*c*e*v"
+      ],
+      [
+        "-2*a*d*(3*v - 2*w)",
+        "b*(a*c*u - b**2*u - d*v + 2*d*w)",
+        "2*c*(a*c*u - b**2*u + 2*d*v)",
+        "0",
+        "e*(3*a*c*u - 3*b**2*u + 3*d*v + 2*d*w)"
+      ],
+      [
+        "-2*(a*b*c*u + 4*a*e*v - 2*a*e*w - b**3*u)",
+        "-a*c**2*u + b**2*c*u - 3*b*e*v + 2*b*e*w",
+        "2*c*e*v",
+        "-e*(3*a*c*u - 3*b**2*u + 3*d*v + 2*d*w)",
+        "0"
+      ]
+    ],
+    "8": [
+      [
+        "0",
+        "-a*b*(u - 5*w)",
+        "8*a*c*w - 2*b**2*u + 2*b**2*w - d*v",
+        "a*d*(u + 7*w)",
+        "12*a*e*w"
+      ],
+      [
+        "a*b*(u - 5*w)",
+        "0",
+        "-b*c*u + 5*b*c*w - e*v",
+        "a*e*(u - w)",
+        "4*b*e*w"
+      ],
+      [
+        "-8*a*c*w + 2*b**2*u - 2*b**2*w + d*v",
+        "b*c*u - 5*b*c*w + e*v",
+        "0",
+        "2*b*e*u - 2*b*e*w - c*d*u - 7*c*d*w",
+        "-4*c*e*w"
+      ],
+      [
+        "-a*d*(u + 7*w)",
+        "-a*e*(u - w)",
+        "-2*b*e*u + 2*b*e*w + c*d*u + 7*c*d*w",
+        "0",
+        "8*d*e*w"
+      ],
+      [
+        "-12*a*e*w",
+        "-4*b*e*w",
+        "4*c*e*w",
+        "-8*d*e*w",
+        "0"
+      ]
+    ]
+  },
+  "intermediate_coordinate_order": [
+    "aa",
+    "bb",
+    "tt",
+    "dd",
+    "zz"
+  ],
+  "intermediate_coordinates": [
+    "a",
+    "b",
+    "(a*c - b**2)/b**2",
+    "d/(a*c - b**2)",
+    "(a*e - b*d)/(b*(a*c - b**2))"
+  ],
+  "intermediate_inverse": {
+    "a": "aa",
+    "b": "bb",
+    "c": "bb**2*(tt + 1)/aa",
+    "d": "bb**2*dd*tt",
+    "e": "bb**3*tt*(dd + zz)/aa"
+  },
+  "intermediate_both_inverse_maps_verified": true,
+  "seven_log_torus_charts": [
+    {
+      "family": 2,
+      "parameter_open": "w*(v + 3*w) != 0",
+      "coordinates_A_B_X_H_L": [
+        "(-d*(v + 3*w) + u*(a*c - b**2))/c",
+        "b",
+        "a*c/b**2",
+        "(-d*(v + 3*w) + u*(a*c - b**2))/(a*c)",
+        "(-d*(v + 3*w) + u*(a*c - b**2))**2/(b*(a*e - b*d))"
+      ],
+      "inverse": {
+        "a": "A/H",
+        "b": "B",
+        "c": "B**2*H*X/A",
+        "d": "B**2*(-H*X + u*(X - 1))/(v + 3*w)",
+        "e": "B**3*H*(H**2*X**2/L + (-H*X + u*(X - 1))/(v + 3*w))/A"
+      },
+      "domain_nonzero_product": "a*b**2*c*(a*e - b*d)*(-d*(v + 3*w) + u*(a*c - b**2))",
+      "target": "Gm5_(A,B,X,H,L)",
+      "auxiliary_polynomials": {
+        "N": "-d*(v + 3*w) + u*(a*c - b**2)",
+        "P": "b*(a*e - b*d)"
+      },
+      "constant_log_Poisson_matrix": [
+        [
+          "0",
+          "4*w",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-4*w",
+          "0",
+          "v + 3*w",
+          "-v - 3*w",
+          "0"
+        ],
+        [
+          "0",
+          "-v - 3*w",
+          "0",
+          "v + 3*w",
+          "0"
+        ],
+        [
+          "0",
+          "v + 3*w",
+          "-v - 3*w",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "complex_kernel_generator": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "theta": null,
+      "full_rational_centre": "C(L)",
+      "rational_Darboux_pair": "none, by iterated Laurent constant-term trace",
+      "rational_parameter_leaves": "Gm4, the fibres of the primitive monomial Casimir",
+      "irrational_parameter_leaves": null,
+      "both_inverse_maps_verified": true,
+      "all_ten_brackets_verified": true,
+      "log_rank_four_minor_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "log_rank_four_minor": "16*w**2*(v + 3*w)**2"
+    },
+    {
+      "family": 3,
+      "parameter_open": "v-2*w != 0",
+      "coordinates_A_B_X_H_L": [
+        "(-d*(v - 2*w) + u*(a*c - b**2))/c",
+        "b",
+        "a*c/b**2",
+        "(-d*(v - 2*w) + u*(a*c - b**2))/(a*c)",
+        "(-d*(v - 2*w) + u*(a*c - b**2))**2/(-b*(v - 2*w)*(a*e - b*d) + u*(a*c - b**2)**2)"
+      ],
+      "inverse": {
+        "a": "A/H",
+        "b": "B",
+        "c": "B**2*H*X/A",
+        "d": "B**2*(-H*X + u*(X - 1))/(v - 2*w)",
+        "e": "B**3*H*(-H**2*X**2/L - H*X + X*u*(X - 1))/(A*(v - 2*w))"
+      },
+      "domain_nonzero_product": "a*b*c*(-d*(v - 2*w) + u*(a*c - b**2))*(-b*(v - 2*w)*(a*e - b*d) + u*(a*c - b**2)**2)",
+      "target": "Gm5_(A,B,X,H,L)",
+      "auxiliary_polynomials": {
+        "N": "-d*(v - 2*w) + u*(a*c - b**2)",
+        "P": "-b*(v - 2*w)*(a*e - b*d) + u*(a*c - b**2)**2"
+      },
+      "constant_log_Poisson_matrix": [
+        [
+          "0",
+          "v + 2*w",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-v - 2*w",
+          "0",
+          "v - 2*w",
+          "0",
+          "v - 2*w"
+        ],
+        [
+          "0",
+          "-v + 2*w",
+          "0",
+          "v - 2*w",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-v + 2*w",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-v + 2*w",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "complex_kernel_generator": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "(v + 2*w)/(v - 2*w)"
+      ],
+      "theta": "(v + 2*w)/(v - 2*w)",
+      "full_rational_centre": "C if theta not in Q; C(A^n*L^m) if theta=m/n in lowest terms",
+      "rational_Darboux_pair": "none, by iterated Laurent constant-term trace",
+      "rational_parameter_leaves": "Gm4, the fibres of the primitive monomial Casimir",
+      "irrational_parameter_leaves": "analytically C x Gm3, Zariski dense in Y5",
+      "both_inverse_maps_verified": true,
+      "all_ten_brackets_verified": true,
+      "log_rank_four_minor_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "log_rank_four_minor": "(v - 2*w)**4"
+    },
+    {
+      "family": 4,
+      "parameter_open": "v-2*w != 0",
+      "coordinates_A_B_X_H_L": [
+        "(-d*(v - 2*w) + u*(a*c - b**2))/c",
+        "b",
+        "a*c/b**2",
+        "(-d*(v - 2*w) + u*(a*c - b**2))/(a*c)",
+        "(-d*(v - 2*w) + u*(a*c - b**2))**2/(b*(v - 2*w)*(a*e - b*d) + (a*c - b**2)*(-d*(v - 2*w) + u*(a*c - b**2)))"
+      ],
+      "inverse": {
+        "a": "A/H",
+        "b": "B",
+        "c": "B**2*H*X/A",
+        "d": "B**2*(-H*X + u*(X - 1))/(v - 2*w)",
+        "e": "B**3*H*(H**2*X**2/L - H*X**2 + u*(X - 1))/(A*(v - 2*w))"
+      },
+      "domain_nonzero_product": "a*b*c*(-d*(v - 2*w) + u*(a*c - b**2))*(b*(v - 2*w)*(a*e - b*d) + (a*c - b**2)*(-d*(v - 2*w) + u*(a*c - b**2)))",
+      "target": "Gm5_(A,B,X,H,L)",
+      "auxiliary_polynomials": {
+        "N": "-d*(v - 2*w) + u*(a*c - b**2)",
+        "P": "b*(v - 2*w)*(a*e - b*d) + (a*c - b**2)*(-d*(v - 2*w) + u*(a*c - b**2))"
+      },
+      "constant_log_Poisson_matrix": [
+        [
+          "0",
+          "2*v",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-2*v",
+          "0",
+          "-2*(v - 2*w)",
+          "3*(v - 2*w)",
+          "2*(v - 2*w)"
+        ],
+        [
+          "0",
+          "2*(v - 2*w)",
+          "0",
+          "-2*(v - 2*w)",
+          "0"
+        ],
+        [
+          "0",
+          "-3*(v - 2*w)",
+          "2*(v - 2*w)",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-2*(v - 2*w)",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "complex_kernel_generator": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "v/(v - 2*w)"
+      ],
+      "theta": "v/(v - 2*w)",
+      "full_rational_centre": "C if theta not in Q; C(A^n*L^m) if theta=m/n in lowest terms",
+      "rational_Darboux_pair": "none, by iterated Laurent constant-term trace",
+      "rational_parameter_leaves": "Gm4, the fibres of the primitive monomial Casimir",
+      "irrational_parameter_leaves": "analytically C x Gm3, Zariski dense in Y5",
+      "both_inverse_maps_verified": true,
+      "all_ten_brackets_verified": true,
+      "log_rank_four_minor_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "log_rank_four_minor": "16*(v - 2*w)**4"
+    },
+    {
+      "family": 5,
+      "parameter_open": "w*(v - 2*w) != 0",
+      "coordinates_A_B_X_H_L": [
+        "(-d*(v - 2*w) + u*(a*c - b**2))/c",
+        "b",
+        "a*c/b**2",
+        "(-d*(v - 2*w) + u*(a*c - b**2))/(a*c)",
+        "(-d*(v - 2*w) + u*(a*c - b**2))**2/(a*(b*e - c*d))"
+      ],
+      "inverse": {
+        "a": "A/H",
+        "b": "B",
+        "c": "B**2*H*X/A",
+        "d": "B**2*(-H*X + u*(X - 1))/(v - 2*w)",
+        "e": "B**3*H*(H**2*X**2/L + X*(-H*X + u*(X - 1))/(v - 2*w))/A"
+      },
+      "domain_nonzero_product": "a**2*b*c*(b*e - c*d)*(-d*(v - 2*w) + u*(a*c - b**2))",
+      "target": "Gm5_(A,B,X,H,L)",
+      "auxiliary_polynomials": {
+        "N": "-d*(v - 2*w) + u*(a*c - b**2)",
+        "P": "a*(b*e - c*d)"
+      },
+      "constant_log_Poisson_matrix": [
+        [
+          "0",
+          "4*w",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-4*w",
+          "0",
+          "2*(v - 2*w)",
+          "-v + 2*w",
+          "0"
+        ],
+        [
+          "0",
+          "-2*(v - 2*w)",
+          "0",
+          "2*(v - 2*w)",
+          "0"
+        ],
+        [
+          "0",
+          "v - 2*w",
+          "-2*(v - 2*w)",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "complex_kernel_generator": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "theta": null,
+      "full_rational_centre": "C(L)",
+      "rational_Darboux_pair": "none, by iterated Laurent constant-term trace",
+      "rational_parameter_leaves": "Gm4, the fibres of the primitive monomial Casimir",
+      "irrational_parameter_leaves": null,
+      "both_inverse_maps_verified": true,
+      "all_ten_brackets_verified": true,
+      "log_rank_four_minor_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "log_rank_four_minor": "64*w**2*(v - 2*w)**2"
+    },
+    {
+      "family": 6,
+      "parameter_open": "v-2*w != 0",
+      "coordinates_A_B_X_H_L": [
+        "a",
+        "b",
+        "(a*c - b**2)/b**2",
+        "(-d*(v - 2*w) + u*(a*c - b**2))/(a*c - b**2)",
+        "a*(c*u*(a*c - b**2) + (v - 2*w)*(b*e - c*d))/((a*c - b**2)*(-d*(v - 2*w) + u*(a*c - b**2)))"
+      ],
+      "inverse": {
+        "a": "A",
+        "b": "B",
+        "c": "B**2*(X + 1)/A",
+        "d": "B**2*X*(-H + u)/(v - 2*w)",
+        "e": "B**3*H*X*(X*(L - 1) - 1)/(A*(v - 2*w))"
+      },
+      "domain_nonzero_product": "a*b*(a*c - b**2)*(-d*(v - 2*w) + u*(a*c - b**2))*(c*u*(a*c - b**2) + (v - 2*w)*(b*e - c*d))",
+      "target": "Gm5_(A,B,X,H,L)",
+      "auxiliary_polynomials": {
+        "N": "-d*(v - 2*w) + u*(a*c - b**2)",
+        "P": "c*u*(a*c - b**2) + (v - 2*w)*(b*e - c*d)"
+      },
+      "constant_log_Poisson_matrix": [
+        [
+          "0",
+          "v + 2*w",
+          "2*(v - 2*w)",
+          "0",
+          "0"
+        ],
+        [
+          "-v - 2*w",
+          "0",
+          "0",
+          "v - 2*w",
+          "v - 2*w"
+        ],
+        [
+          "-2*(v - 2*w)",
+          "0",
+          "0",
+          "0",
+          "-2*(v - 2*w)"
+        ],
+        [
+          "0",
+          "-v + 2*w",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-v + 2*w",
+          "2*(v - 2*w)",
+          "0",
+          "0"
+        ]
+      ],
+      "complex_kernel_generator": [
+        "1",
+        "0",
+        "0",
+        "2*v/(v - 2*w)",
+        "-1"
+      ],
+      "theta": "2*v/(v - 2*w)",
+      "full_rational_centre": "C if theta not in Q; C(A^n*H^m/L^n) if theta=m/n in lowest terms",
+      "rational_Darboux_pair": "none, by iterated Laurent constant-term trace",
+      "rational_parameter_leaves": "Gm4, the fibres of the primitive monomial Casimir",
+      "irrational_parameter_leaves": "analytically C x Gm3, Zariski dense in Y5",
+      "both_inverse_maps_verified": true,
+      "all_ten_brackets_verified": true,
+      "log_rank_four_minor_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "log_rank_four_minor": "4*(v - 2*w)**4"
+    },
+    {
+      "family": 7,
+      "parameter_open": "v-2*w != 0",
+      "coordinates_A_B_X_H_L": [
+        "a",
+        "b",
+        "(a*c - b**2)/b**2",
+        "(-d*(v - 2*w) + u*(a*c - b**2))/(a*c - b**2)",
+        "a*(-b*e*(v - 2*w) + c*u*(a*c - b**2))/((a*c - b**2)*(-d*(v - 2*w) + u*(a*c - b**2)))"
+      ],
+      "inverse": {
+        "a": "A",
+        "b": "B",
+        "c": "B**2*(X + 1)/A",
+        "d": "B**2*X*(-H + u)/(v - 2*w)",
+        "e": "B**3*X*(-H*L*X + u*(X + 1))/(A*(v - 2*w))"
+      },
+      "domain_nonzero_product": "a*b*(a*c - b**2)*(-d*(v - 2*w) + u*(a*c - b**2))*(-b*e*(v - 2*w) + c*u*(a*c - b**2))",
+      "target": "Gm5_(A,B,X,H,L)",
+      "auxiliary_polynomials": {
+        "N": "-d*(v - 2*w) + u*(a*c - b**2)",
+        "P": "-b*e*(v - 2*w) + c*u*(a*c - b**2)"
+      },
+      "constant_log_Poisson_matrix": [
+        [
+          "0",
+          "4*(v - w)",
+          "-2*(v - 2*w)",
+          "0",
+          "0"
+        ],
+        [
+          "-4*(v - w)",
+          "0",
+          "0",
+          "v - 2*w",
+          "-2*(v - 2*w)"
+        ],
+        [
+          "2*(v - 2*w)",
+          "0",
+          "0",
+          "0",
+          "2*(v - 2*w)"
+        ],
+        [
+          "0",
+          "-v + 2*w",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2*(v - 2*w)",
+          "-2*(v - 2*w)",
+          "0",
+          "0"
+        ]
+      ],
+      "complex_kernel_generator": [
+        "1",
+        "0",
+        "0",
+        "2*v/(v - 2*w)",
+        "-1"
+      ],
+      "theta": "2*v/(v - 2*w)",
+      "full_rational_centre": "C if theta not in Q; C(A^n*H^m/L^n) if theta=m/n in lowest terms",
+      "rational_Darboux_pair": "none, by iterated Laurent constant-term trace",
+      "rational_parameter_leaves": "Gm4, the fibres of the primitive monomial Casimir",
+      "irrational_parameter_leaves": "analytically C x Gm3, Zariski dense in Y5",
+      "both_inverse_maps_verified": true,
+      "all_ten_brackets_verified": true,
+      "log_rank_four_minor_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "log_rank_four_minor": "4*(v - 2*w)**4"
+    },
+    {
+      "family": 8,
+      "parameter_open": "v*w*(u-w) != 0",
+      "coordinates_A_B_X_H_L": [
+        "a",
+        "(a*e - b*d)/d",
+        "(a*e - b*d)/(a*e)",
+        "d*v/(d*v + (u - w)*(a*c - b**2))",
+        "d**2*(d*v + (u - w)*(a*c - b**2))/(a**2*e**2*(u - w))"
+      ],
+      "inverse": {
+        "a": "A",
+        "b": "B*(1 - X)/X",
+        "c": "B**2*(L*(1 - H) + (1 - X)**2)/(A*X**2)",
+        "d": "B**2*H*L*(u - w)/(X**2*v)",
+        "e": "B**3*H*L*(u - w)/(A*X**3*v)"
+      },
+      "domain_nonzero_product": "a*d*e*(a*e - b*d)*(d*v + (u - w)*(a*c - b**2))",
+      "target": "Gm5_(A,B,X,H,L)",
+      "auxiliary_polynomials": {
+        "N": "d*v + (u - w)*(a*c - b**2)"
+      },
+      "constant_log_Poisson_matrix": [
+        [
+          "0",
+          "-u + 5*w",
+          "0",
+          "u - w",
+          "2*(u - w)"
+        ],
+        [
+          "u - 5*w",
+          "0",
+          "-u + w",
+          "0",
+          "-2*(u - w)"
+        ],
+        [
+          "0",
+          "u - w",
+          "0",
+          "-u + w",
+          "-2*(u - w)"
+        ],
+        [
+          "-u + w",
+          "0",
+          "u - w",
+          "0",
+          "2*(u - w)"
+        ],
+        [
+          "-2*(u - w)",
+          "2*(u - w)",
+          "2*(u - w)",
+          "-2*(u - w)",
+          "0"
+        ]
+      ],
+      "complex_kernel_generator": [
+        "0",
+        "0",
+        "-2",
+        "-2",
+        "1"
+      ],
+      "theta": null,
+      "full_rational_centre": "C(L/(X^2*H^2)) = C(N^3/Gamma^2)",
+      "rational_Darboux_pair": "none, by iterated Laurent constant-term trace",
+      "rational_parameter_leaves": "Gm4, the fibres of the primitive monomial Casimir",
+      "irrational_parameter_leaves": null,
+      "both_inverse_maps_verified": true,
+      "all_ten_brackets_verified": true,
+      "log_rank_four_minor_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "log_rank_four_minor": "16*w**2*(u - w)**2"
+    }
+  ],
+  "three_original_rational_Casimirs": {
+    "2": "(-d*(v + 3*w) + u*(a*c - b**2))**2/(b*(a*e - b*d))",
+    "5": "(-d*(v - 2*w) + u*(a*c - b**2))**2/(a*(b*e - c*d))",
+    "8": "(d*v + (u - w)*(a*c - b**2))**3/(a*e - b*d)**2"
+  },
+  "three_original_Casimirs_checked_in_all_five_directions": true,
+  "additive_logarithmic_charts": [
+    {
+      "family": 1,
+      "parameter_open": "u*v != 0",
+      "coordinates_X_B_S_L_Y": [
+        "(a*c - b**2)/c",
+        "(a*c - b**2)/b",
+        "a*c/b**2",
+        "-b*(u + 2*v)*(a*e - b*d)/(v*(a*c - b**2)**2) + 2*d/(a*c - b**2)",
+        "-2*a*v*(b*e - c*d)/(u*(a*c - b**2)**2)"
+      ],
+      "inverse": {
+        "a": "S*X/(S - 1)",
+        "b": "B/(S - 1)",
+        "c": "B**2/(X*(S - 1))",
+        "d": "B**2*(-L*v/u + Y*(u + 2*v)/(2*v))/(S - 1)",
+        "e": "B**3*(-L*v/u + Y*(u + 2*v)/(2*v) + (S - 1)*(-L*v/u + Y))/(S*X*(S - 1))"
+      },
+      "domain_nonzero_product": "a*b*c*(a*c - b**2)",
+      "target": "Gm_X x Gm_B x (A1 minus {0,1})_S x A1_L x A1_Y",
+      "Poisson_matrix": [
+        [
+          "0",
+          "4*B*X*w",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-4*B*X*w",
+          "0",
+          "0",
+          "B*u",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-2*S*v"
+        ],
+        [
+          "0",
+          "-B*u",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2*S*v",
+          "0",
+          "0"
+        ]
+      ],
+      "commuting_rational_Darboux_pairs": [
+        [
+          "-L/(B*u)",
+          "B"
+        ],
+        [
+          "Y/(2*S*v)",
+          "S"
+        ]
+      ],
+      "analytic_first_integral": "X*exp(4*L*w/u)",
+      "full_rational_centre": "C if w != 0; C(X) if w=0",
+      "open_leaf_type": "analytically A2 x Gm x (A1 minus {0,1})",
+      "open_leaves": "connected fibres of the displayed first integral",
+      "leaf_Zariski_closure": "Y5 if w != 0; the rational Casimir fibre if w=0",
+      "both_inverse_maps_verified": true,
+      "all_ten_brackets_verified": true,
+      "two_Darboux_pairs_and_all_cross_brackets_verified": true,
+      "analytic_first_integral_checked_in_all_five_directions": true,
+      "rank_four_minor": "4*B**2*S**2*u**2*v**2"
+    },
+    {
+      "family": 6,
+      "parameter_open": "v=2*w and u != 0",
+      "coordinates_X_B_S_L_Y": [
+        "(a*c - b**2)/c",
+        "(a*c - b**2)/b",
+        "a*c/b**2",
+        "d/(a*c - b**2)",
+        "a*(b*e - c*d)/(a*c - b**2)**2"
+      ],
+      "inverse": {
+        "a": "S*X/(S - 1)",
+        "b": "B/(S - 1)",
+        "c": "B**2/(X*(S - 1))",
+        "d": "B**2*L/(S - 1)",
+        "e": "B**3*(L + (L + Y)*(S - 1))/(S*X*(S - 1))"
+      },
+      "domain_nonzero_product": "a*b*c*(a*c - b**2)",
+      "target": "Gm_X x Gm_B x (A1 minus {0,1})_S x A1_L x A1_Y",
+      "Poisson_matrix": [
+        [
+          "0",
+          "4*B*X*w",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-4*B*X*w",
+          "0",
+          "0",
+          "-B*u",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-2*S*u"
+        ],
+        [
+          "0",
+          "B*u",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2*S*u",
+          "0",
+          "0"
+        ]
+      ],
+      "commuting_rational_Darboux_pairs": [
+        [
+          "L/(B*u)",
+          "B"
+        ],
+        [
+          "Y/(2*S*u)",
+          "S"
+        ]
+      ],
+      "analytic_first_integral": "X*exp(-4*L*w/u)",
+      "full_rational_centre": "C if w != 0; C(X) if w=0",
+      "open_leaf_type": "analytically A2 x Gm x (A1 minus {0,1})",
+      "open_leaves": "connected fibres of the displayed first integral",
+      "leaf_Zariski_closure": "Y5 if w != 0; the rational Casimir fibre if w=0",
+      "both_inverse_maps_verified": true,
+      "all_ten_brackets_verified": true,
+      "two_Darboux_pairs_and_all_cross_brackets_verified": true,
+      "analytic_first_integral_checked_in_all_five_directions": true,
+      "rank_four_minor": "4*B**2*S**2*u**4"
+    }
+  ],
+  "family_6_rank_two_stratum": {
+    "parameters": "u=0, v=2*w, w != 0",
+    "domain": "a*b*c*d*e != 0",
+    "coordinates": [
+      "a",
+      "b",
+      "a*c/b**2",
+      "d/b**2",
+      "a*e/b**3"
+    ],
+    "inverse": {
+      "a": "a",
+      "b": "b",
+      "c": "b**2*h1/a",
+      "d": "b**2*h2",
+      "e": "b**3*h3/a"
+    },
+    "Poisson_matrix": [
+      [
+        "0",
+        "4*a*b*w",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-4*a*b*w",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "both_inverse_maps_and_all_ten_brackets_verified": true,
+    "full_rational_centre": "C(a*c/b^2, d/b^2, a*e/b^3)",
+    "open_leaves": "Gm2, each joint Casimir fibre",
+    "rational_Darboux_pair": "none, by Laurent constant-term trace"
+  },
+  "family_6_zero_parameter": {
+    "parameters": "u=v=w=0",
+    "Poisson_tensor": "0",
+    "full_rational_centre": "C(a,b,c,d,e)",
+    "leaves": "points"
+  },
+  "family_6_all_parameters_covered_for_rational_centre_and_Darboux_existence": true,
+  "centres_leaves_and_Darboux_completeness_use_manuscript_proofs": true,
+  "projective_boundary_leaves_not_classified": true,
+  "excluded_parameter_strata_of_other_families_not_classified": true,
+  "formal_proof_assistant_not_used": true
+}

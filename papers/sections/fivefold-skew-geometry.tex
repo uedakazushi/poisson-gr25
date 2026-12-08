@@ -1,0 +1,384 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.43
+\section{非対称二トーラス八成分の有理中心と葉}
+\label{sec:fivefold-skew-geometry}
+
+第\ref{sec:fivefold-skew-torus}節の全三平面 $Q_j(u,v,w)$ を用いる。
+七成分では指定した稠密開が対数型Poissonトーラスとなる。
+そのうち三成分は常に非自明な有理中心を持ち、四成分ではパラメータの算術により中心が変わる。
+一般に二重な第一成分では、加法座標を含む別の標準形と指数関数型の葉が現れる。
+さらに第六成分については、例外パラメータも含めて有理中心とDarboux対の有無を決定する。
+以下の葉の分類は表示する開上のものであり、射影境界の全葉を扱うものではない。
+
+\subsection{七つの対数型トーラス開}
+
+標準アフィンチャートの座標を $(a,b,c,d,e)$ とし、
+\[
+ \Delta=ac-b^2,\qquad \Gamma=ae-bd,\qquad \Xi=be-cd,
+ \qquad b\Gamma-d\Delta=a\Xi,
+ \qquad\beta=v-2w
+\]
+と置く。各トーラス座標の順序を $(A,B,X,H,L)$ と固定する。
+以下で省略する基本括弧は全て零である。
+
+\begin{proposition}\label{prop:fivefold-skew-log-charts}
+次の各変換は、表示したアフィン開と $\mathbb G_m^5$ のPoisson同型を与える。
+
+\smallskip\noindent
+\textup{(i)} $j=2,3,4,5$ では、次表の $\delta,P$ を用いて
+\begin{equation}\label{eq:fivefold-skew-log-2345-coordinates}
+ N=u\Delta-\delta d,\qquad
+ A=\frac Nc,\quad B=b,\quad X=\frac{ac}{b^2},\quad
+ H=\frac N{ac},\quad L=\frac{N^2}{P}
+\end{equation}
+と置く。定義域は $abcNP\ne0$ である。
+\[
+\begin{array}{c|c|c|c}
+ j&\delta&P&\text{パラメータ条件}\\\hline
+ 2&v+3w&b\Gamma&w(v+3w)\ne0\\
+ 3&\beta&u\Delta^2-\beta b\Gamma&\beta\ne0\\
+ 4&\beta&\Delta N+\beta b\Gamma&\beta\ne0\\
+ 5&\beta&a\Xi&w\beta\ne0
+\end{array}
+\]
+非零括弧の係数を
+\[
+ \{A,B\}=kAB,\quad\{B,X\}=\ell BX,\quad\{B,H\}=mBH,
+ \quad\{B,L\}=nBL,\quad\{X,H\}=pXH
+\]
+と書くと、零となるものも含めた係数表は
+\begin{equation}\label{eq:fivefold-skew-log-2345-brackets}
+\begin{array}{c|rrrrr}
+ j&k&\ell&m&n&p\\\hline
+ 2&4w&v+3w&-(v+3w)&0&v+3w\\
+ 3&v+2w&\beta&0&\beta&\beta\\
+ 4&2v&-2\beta&3\beta&2\beta&-2\beta\\
+ 5&4w&2\beta&-\beta&0&2\beta
+\end{array}
+\end{equation}
+である。
+
+\smallskip\noindent
+\textup{(ii)} $j=6,7$、$\beta\ne0$ では
+\[
+ N=u\Delta-\beta d,\qquad
+ P_6=uc\Delta+\beta\Xi,\qquad P_7=uc\Delta-\beta be
+\]
+として
+\begin{equation}\label{eq:fivefold-skew-log-67-coordinates}
+ A=a,\quad B=b,\quad X=\frac\Delta{b^2},\quad
+ H=\frac N\Delta,\quad L=\frac{aP_j}{\Delta N}
+\end{equation}
+を用いる。定義域は $ab\Delta NP_j\ne0$ である。
+非零括弧の係数を
+\[
+ \{A,B\}=kAB,\quad\{A,X\}=\ell AX,\quad\{B,H\}=mBH,
+ \quad\{B,L\}=nBL,\quad\{X,L\}=pXL
+\]
+とすると
+\begin{equation}\label{eq:fivefold-skew-log-67-brackets}
+\begin{array}{c|rrrrr}
+ j&k&\ell&m&n&p\\\hline
+ 6&v+2w&2\beta&\beta&\beta&-2\beta\\
+ 7&4(v-w)&-2\beta&\beta&-2\beta&2\beta
+\end{array}
+\end{equation}
+である。
+
+\smallskip\noindent
+\textup{(iii)} $j=8$ では $\gamma=u-w$、$N=vd+\gamma\Delta$ と置き、
+$vw\gamma\ne0$ の下で
+\begin{equation}\label{eq:fivefold-skew-log-8-coordinates}
+ A=a,\quad B=\frac\Gamma d,\quad X=\frac\Gamma{ae},\quad
+ H=\frac{vd}{N},\quad L=\frac{d^2N}{\gamma a^2e^2}
+\end{equation}
+を用いる。定義域は $ade\Gamma N\ne0$ である。
+対数Poisson行列は
+\begin{equation}\label{eq:fivefold-skew-log-8-matrix}
+ \begin{pmatrix}
+ 0&5w-u&0&\gamma&2\gamma\\
+ u-5w&0&-\gamma&0&-2\gamma\\
+ 0&\gamma&0&-\gamma&-2\gamma\\
+ -\gamma&0&\gamma&0&2\gamma\\
+ -2\gamma&2\gamma&2\gamma&-2\gamma&0
+ \end{pmatrix}
+\end{equation}
+である。以上の七模型は、表示したパラメータ条件で全て階数四である。
+\end{proposition}
+
+\begin{proof}
+全Euler族から標準チャートの全十括弧を計算する。
+計算を整理する共通の中間座標は
+\[
+          (a,b,T,D,Z)=\left(a,b,\frac\Delta{b^2},\frac d\Delta,
+                                         \frac\Gamma{b\Delta}\right)
+\]
+で、その逆は
+\[
+ c=\frac{b^2(T+1)}a,\qquad d=DTb^2,\qquad
+ e=\frac{Tb^3(Z+D)}a.
+\]
+ここで一旦 $ab\Delta\ne0$ として括弧を計算し、上の座標へ変換する。
+得られる有理恒等式は、表示した最終座標の定義域全体へ延長する。
+
+正確な開同型を確認するため、逆写像も記す。
+\textup{(i)}では $R=u(X-1)-HX$ と置くと
+\[
+ a=A/H,\quad b=B,\quad c=B^2XH/A,\quad d=B^2R/\delta,
+ \qquad e=\frac{B^3}{a}\,E_j
+\]
+であり、最後の係数は
+\[
+\begin{array}{c|l}
+ j&E_j\\\hline
+ 2&H^2X^2/L+R/\delta\\
+ 3&\bigl(uX(X-1)-HX-H^2X^2/L\bigr)/\beta\\
+ 4&\bigl(H^2X^2/L-HX^2+u(X-1)\bigr)/\beta\\
+ 5&H^2X^2/L+XR/\beta
+\end{array}
+\]
+となる。\textup{(ii)}では
+\[
+ a=A,\quad b=B,\quad c=B^2(X+1)/A,\quad d=B^2X(u-H)/\beta,
+\]
+\[
+ e=\frac{B^3X}{\beta A}
+ \begin{cases}
+ H\bigl(X(L-1)-1\bigr),&j=6,\\
+ u(X+1)-HXL,&j=7.
+ \end{cases}
+\]
+\textup{(iii)}では
+\[
+\begin{gathered}
+ a=A,\qquad b=\frac{B(1-X)}X,\qquad
+ c=\frac{B^2\bigl(L(1-H)+(1-X)^2\bigr)}{AX^2},\\
+ d=\frac{\gamma HB^2L}{vX^2},\qquad
+ e=\frac{\gamma HB^3L}{vAX^3}.
+\end{gathered}
+\]
+全てトーラス上で正則で、両方向の代入が恒等になる。
+特に中間座標で一時的に除いた $\Delta=0$ を、最終的な定義域で不要な場合まで除外していない。
+
+これらの座標の全十括弧は、表示した定数対数行列に一致する。
+階数四を与える四次主小行列式は、$j=2,\ldots,8$ の順に
+\[
+ 16w^2(v+3w)^2,\quad\beta^4,\quad16\beta^4,\quad64w^2\beta^2,
+ \quad4\beta^4,\quad4\beta^4,\quad16w^2(u-w)^2
+\]
+と取れる。従って全ての主張は標本でなく、指定した全パラメータで成立する。
+\end{proof}
+
+\subsection{中心の算術と有理Darboux対の障害}
+
+整数核による中心の記述はトーラス指標の一般論であり、
+対数Poisson体の有理Darboux対の不存在も既知である。
+後者についてはGoodearl--Launois
+\cite[\S5, Proposition~5.2(a), Corollary~5.3]{GoodearlLaunois2011}を参照されたい。
+ここでは具体族への適用に必要な中心・葉の説明と、定数項による直接証明を併記する。
+
+\begin{lemma}\label{lem:fivefold-log-torus-centre}
+$\mathbb G_m^5$ に、階数四の定数反対称行列 $\Lambda$ による括弧
+$\{z_i,z_j\}=\Lambda_{ij}z_iz_j$ を入れる。
+$M=\ker\Lambda\cap\mathbb Z^5$ とすると、全有理中心は
+$M=0$ の場合 $\C$、$M=\mathbb Zm$ の場合 $\C(z^m)$ である。
+後者では $m$ を原始的に取れ、各 $z^m=\kappa\ne0$ は一枚の $\mathbb G_m^4$ 葉である。
+前者では全ての葉がトーラスにZariski稠密である。
+また任意のこのような対数Poisson有理関数体には、$\{f,g\}=1$ を満たす有理関数対はない。
+最後の結論は行列の階数を仮定しなくても成立する。
+\end{lemma}
+
+\begin{proof}
+Hamilton分布は、$\operatorname{im}\Lambda\subset\C^5$ の指数像である
+連結解析的部分群の平行移動からなる。
+この部分群のZariski閉包を切り出す指標は正確に $M$ である。
+実際、Laurent多項式を指数写像に代入すると、相異なる指数を持つ指数関数の独立性から
+消失関係は同じ制限指標を持つ単項式の差で生成される。
+有理不変関数もこのZariski閉包の不変関数であり、中心の表示を得る。
+核が複素一次元なので整数核の階数は零または一である。
+原始指標の核は連結四次元トーラスで、Hamilton分布と同じLie代数を持つ。
+従って非零ファイバーが一枚の葉となる。
+
+有理Darboux対の不存在には、反復Laurent級数体への埋込みを用いる。
+$\partial_i=z_i\partial_{z_i}$ と定数項写像 $\operatorname{ct}$ に対し
+$\operatorname{ct}(\partial_i h)=0$ だから、
+\[
+ \operatorname{ct}\{f,g\}
+   =-\operatorname{ct}\left(f\sum_{i,j}\Lambda_{ij}\partial_i\partial_jg\right)=0.
+\]
+反対称性と微分の可換性を使った。$\operatorname{ct}(1)=1$ なので主張が従う。
+これは有理関数の次数を制限した探索ではない。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-skew-log-centres-leaves}
+命題\ref{prop:fivefold-skew-log-charts}の全パラメータで、有理中心と葉は次で尽くされる。
+\begin{enumerate}
+\item $j=2,5,8$ の全中心はそれぞれ
+\[
+ \C(L),\qquad\C(L),\qquad\C\bigl(L/(X^2H^2)\bigr)
+\]
+であり、各非零Casimirファイバーは一枚の $\mathbb G_m^4$ 葉である。
+元の座標では、同じ中心体の生成元を
+\begin{equation}\label{eq:fivefold-skew-three-Casimirs}
+ \frac{(u\Delta-(v+3w)d)^2}{b\Gamma},\qquad
+ \frac{(u\Delta-\beta d)^2}{a\Xi},\qquad
+ \frac{(vd+(u-w)\Delta)^3}{\Gamma^2}
+\end{equation}
+と取れる。
+\item $j=3,4,6,7$ について
+\[
+ \theta_3=\frac{v+2w}{\beta},\qquad
+ \theta_4=\frac v\beta,\qquad
+ \theta_6=\theta_7=\frac{2v}{\beta}
+\]
+と置く。$\theta_j\notin\Q$ なら全中心は $\C$ であり、
+全ての開上の葉は $Y_5$ にZariski稠密である。
+その内在的な解析多様体は $\C\times(\C^*)^3$ である。
+$\theta_j=m/n\in\Q$、$\gcd(m,n)=1$, $n>0$ なら中心は
+\[
+ \begin{cases}
+ \C(A^nL^m),&j=3,4,\\
+ \C(A^nH^m/L^n),&j=6,7,
+ \end{cases}
+\]
+となり、各非零ファイバーは一枚の $\mathbb G_m^4$ 葉である。
+\item 七模型のいずれにも有理Darboux対は存在しない。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+定数対数行列の複素核は、$j=2,5$ で $(0,0,0,0,1)$、
+$j=8$ で $(0,0,-2,-2,1)$、
+$j=3,4$ で $(1,0,0,0,\theta_j)$、
+$j=6,7$ で $(1,0,0,\theta_j,-1)$ によって生成される。
+整数核と補題\ref{lem:fivefold-log-torus-centre}から中心と有理パラメータの葉を得る。
+$j=8$ の元の座標のCasimirは、$L/(X^2H^2)$ の非零定数倍
+$(u-w)v^2L/(X^2H^2)$ に等しい。
+
+非有理パラメータの場合の葉の解析的同型型も明示できる。
+$j=3,4$ では、他の三座標を自由にして
+\[
+                    (A,L)=(A_0\exp(-\theta_js),L_0\exp(s)),\qquad s\in\C
+\]
+と取る。$j=6,7$ では $R=L/A$ と置き、
+\[
+                    (H,R)=(H_0\exp(s),R_0\exp(\theta_js))
+\]
+と取る。$\theta_j\notin\Q$ ならこれらの指数写像の核は零である。
+従って葉は、浸入した解析多様体として $\C\times(\C^*)^3$ となる。
+有理Darboux対の不存在は同補題による。
+\end{proof}
+
+\subsection{第一成分と第六成分の加法・対数混合型}
+
+\begin{proposition}\label{prop:fivefold-skew-additive-charts}
+第一族では $uv\ne0$ とする。$abc\Delta\ne0$ 上で
+\begin{equation}\label{eq:fivefold-skew-additive-one-coordinates}
+ X=\frac\Delta c,\quad B=\frac\Delta b,\quad S=\frac{ac}{b^2},\quad
+ L=\frac{2d}{\Delta}-\frac{(u+2v)b\Gamma}{v\Delta^2},\quad
+ Y=-\frac{2va\Xi}{u\Delta^2}
+\end{equation}
+と置く。第六族の $v=2w$, $u\ne0$ では、同じ $X,B,S$ に
+\begin{equation}\label{eq:fivefold-skew-additive-six-coordinates}
+                          L=d/\Delta,\qquad Y=a\Xi/\Delta^2
+\end{equation}
+を組み合わせる。
+どちらも表示した開を
+\[
+ \mathbb G_{m,X}\times\mathbb G_{m,B}\times
+       (\A^1\setminus\{0,1\})_S\times\A^1_L\times\A^1_Y
+\]
+へ同型に写し、非零括弧は
+\begin{equation}\label{eq:fivefold-skew-additive-brackets}
+             \{X,B\}=4wXB,\qquad\{B,L\}=\eta B,\qquad\{S,Y\}=\kappa S
+\end{equation}
+だけである。ここで $(\eta,\kappa)=(u,-2v)$ または $(-u,-2u)$ である。
+階数は四であり、全中心は $w\ne0$ なら $\C$、$w=0$ なら $\C(X)$ となる。
+二組の互いに可換な有理Darboux対を
+\[
+             \left(-\frac L{\eta B},B\right),\qquad
+             \left(-\frac Y{\kappa S},S\right)
+\]
+と取れる。開上の全葉は
+\begin{equation}\label{eq:fivefold-skew-additive-first-integral}
+                  X\exp(4wL/\eta)=\lambda,\qquad\lambda\in\C^*
+\end{equation}
+の各ファイバーで、解析的に
+$\C^2\times\C^*\times(\C\setminus\{0,1\})$ と同型である。
+$w\ne0$ のとき各葉は $Y_5$ にZariski稠密である。
+\end{proposition}
+
+\begin{proof}
+逆写像を簡潔に書くため、第一族では
+\[
+ D_0=-\frac vuL+\frac{u+2v}{2v}Y,\qquad
+ Z_0=(S-1)(Y-vL/u),
+\]
+第六族では $D_0=L$, $Z_0=(S-1)(Y+L)$ と置く。
+すると共通に
+\[
+\begin{gathered}
+ a=\frac{XS}{S-1},\qquad b=\frac B{S-1},\qquad c=\frac{B^2}{X(S-1)},\\
+ d=\frac{D_0B^2}{S-1},\qquad
+ e=\frac{B^3(D_0+Z_0)}{XS(S-1)}
+\end{gathered}
+\]
+である。両逆写像と全十括弧により式\eqref{eq:fivefold-skew-additive-brackets}を得る。
+ここでは $S=1$ の除外が必要であり、全トーラスとの同型と取り違えない。
+
+$S,Y,L$ のHamilton微分から、中心元は $Y,S,B$ に依存せず、$\C(X,L)$ に属する。
+残る条件は $(\eta\partial_L-4wX\partial_X)f=0$ である。
+$w\ne0$ のとき、互いに素な分子・分母はこの導分の同じ固有値を持つ多項式になる。
+多項式固有関数は $X$ の一単項式に比例し、同じ固有値は同じ指数を強制するので、商は定数である。
+$w=0$ なら条件は $\partial_Lf=0$ となる。
+Darboux対と相互の零括弧は表示した三括弧から従う。
+
+式\eqref{eq:fivefold-skew-additive-first-integral}のファイバーは
+$(L,Y,B,S)$ を自由にして $X=\lambda\exp(-4wL/\eta)$ と書ける。
+四次元で連結、かつHamilton分布に接するので一枚の葉である。
+$w\ne0$ のときのZariski稠密性は指数関数の多項式係数に関する独立性による。
+\end{proof}
+
+\subsection{第六族の残る全パラメータ}
+
+\begin{theorem}\label{thm:fivefold-skew-six-all-parameters}
+$Q_6(u,v,w)$ の全有理中心、一般Poisson階数、有理Darboux対の有無は、
+次の互いに素な四場合で尽くされる。
+\begin{enumerate}
+\item $v-2w\ne0$：定理\ref{thm:fivefold-skew-log-centres-leaves}の算術的中心、
+      一般階数四、有理Darboux対なし。
+\item $v=2w$, $u\ne0$：命題\ref{prop:fivefold-skew-additive-charts}の中心、
+      一般階数四、二組の有理Darboux対あり。
+\item $u=0$, $v=2w$, $w\ne0$：一般階数二で、全中心は
+\[
+                \C\left(\frac{ac}{b^2},\frac d{b^2},\frac{ae}{b^3}\right).
+\]
+      $abcde\ne0$ 上の各合同Casimirファイバーは一枚の $\mathbb G_m^2$ 葉であり、
+      有理Darboux対はない。
+\item $u=v=w=0$：零Poisson構造で、全有理関数体が中心となり、葉は点である。
+\end{enumerate}
+特に $u,w\ne0$ を保ったまま $v=2w$ に移ると、有理Darboux対の不存在が存在へ変わる。
+この変化に一般安定化群の跳躍を仮定していない。
+\end{theorem}
+
+\begin{proof}
+前二場合は既に証明した。第三の場合には
+\[
+ (a,b,h_1,h_2,h_3)=\left(a,b,\frac{ac}{b^2},\frac d{b^2},\frac{ae}{b^3}\right)
+\]
+を用いる。逆は $c=h_1b^2/a$, $d=h_2b^2$, $e=h_3b^3/a$ で、
+唯一の非零括弧は $\{a,b\}=4wab$ となる。
+従って中心・葉は表示の通りであり、有理Darboux対の不存在は
+補題\ref{lem:fivefold-log-torus-centre}の定数項論証による。
+最後の場合は三平面の線形性から零テンソルである。
+\end{proof}
+
+\paragraph{再現と適用範囲}
+\texttt{verify\_fivefold\_skew\_geometry.py} は全八族の唯一のEuler定義を読み、
+全十括弧、全逆写像、定数対数行列の階数と核、三つの有理Casimir、
+加法模型の第一積分と二組のDarboux対を $\Q(u,v,w)$ 上で確認する。
+中心の尽性・指数葉・有理Darboux対の不存在には上記の証明を用いる。
+第六族以外の除外パラメータと、各開の外にある全葉は未分類である。
+各結論は大域自己同型で移した開と非零定数倍にも移るが、
+非零定数倍では括弧表の係数もその倍率で変わる。
+全大域同型条件、全境界の群や局所厚みを、この有理幾何から結論しない。

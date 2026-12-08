@@ -1,6 +1,6 @@
 # F正共鳴の全三枝・第三トーラス成分
 
-2026-12-08 / v0.42。研究全体の入口は [研究方針](../00_research_plan.md)。
+2026-12-08 / v0.43。研究全体の入口は [研究方針](../00_research_plan.md)。
 証明の正本は [全正共鳴節](../papers/sections/fivefold-f-positive-resonance.tex)、
 定理 `thm:fivefold-F-positive-entire-local`。
 一般に二重なF+曲線とその追加kernelは
@@ -33,8 +33,8 @@
 nilradicalは平方零ideal $(UW)$、annihilatorは $(U,V)$。
 厚みはF+枝全体に支持され、原点だけの埋込構造ではない。
 
-この結論は **$u\ne0$ に限る**。$u=0$ の正共鳴点は未決であり、
-Jordan値 $v=-7/4$ の全環 $(xy,y^2)$ や負共鳴 $v=-2$ のnodeと区別する。
+この結論は **$u\ne0$ に限る**。$u=0$ の正共鳴は全局所次元15を確定したが、全idealは未決である（[零定数共鳴](fivefold_f_zero_resonance.md)）。
+Jordan値 $v=-7/4$ の全環 $(xy,y^2)$、負共鳴 $v=-2,u\ne0$ のnode、および $v=-2,u=0$ の全被約三枝環と区別する。
 
 ## 2. 全idealを認識する入力
 

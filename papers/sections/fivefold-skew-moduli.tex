@@ -1,0 +1,361 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.43
+\section{歪トーラス八族の全表示パラメータの同型と安定化群}
+\label{sec:fivefold-skew-moduli}
+
+第\ref{sec:fivefold-skew-torus}節の線形三族を
+$Q_j(u,v,w)\in D_j$、$1\le j\le8$ と書く。
+本節では、一般点だけでなく、この八族の\emph{全ての表示パラメータ}について
+$G/H$ 同型条件と全安定化群を決定する。
+これは八つの大域成分の表示族外の全特殊軌道を分類する結果ではない。
+特に零指標の境界に関する主張も $\bigcup_jD_j$ 内に限り、
+最大トーラス固定スキームの全点へは拡張しない。
+
+最大トーラスを
+\[
+ T^3=\{[\operatorname{diag}(a,b,\rho,a^{-1},b^{-1})]\},
+ \qquad \chi=ab^2/\rho,\qquad S=\ker\chi
+\]
+とする。共通符号を射影的に除いたトーラスであり、$\chi$ はその原始指標である。
+全十一固定Euler係数に対して
+\begin{equation}\label{eq:fivefold-skew-character-parts}
+ A=(q_{11},q_{21}),\qquad B=q_{90},\qquad
+ Z=(q_{19},q_{45},q_{52},q_{62},q_{77},q_{82},q_{93},q_{95})
+\end{equation}
+と置く。$T^3$ の作用は正確に
+\begin{equation}\label{eq:fivefold-skew-torus-action-moduli}
+                    (A,B,Z)\longmapsto(\xi A,\xi^{-1}B,Z),
+                    \qquad\xi=\chi(g)\in\C^*.
+\end{equation}
+$D_1,\ldots,D_7$ では $B=0$、$D_8$ では $A=0$ である。
+$H=G\times\mathbb G_m$ 作用では、右辺をさらに非零スカラー $c$ 倍する。
+
+\subsection{極大トーラスによる全transporterの還元}
+
+\begin{lemma}\label{lem:fivefold-skew-all-transporter-reduction}
+$q,q'\in\bigcup_{j=1}^8D_j$ とする。
+\begin{enumerate}
+ \item $(A,B)\ne0$ のとき、$S$ は $G_q^0$ の極大トーラスである。
+ この条件を満たす二点の $G/H$ transporterは、標的の
+ $G$ 安定化単位群の元を掛けることで、$T^3$ または $T^3\times\mathbb G_m$ へ移せる。
+ \item $A=B=0$ のとき、$T^3$ は $G_q^0$ の極大トーラスであり、
+ transporterは同様に $N_G(T^3)$ または $N_G(T^3)\times\mathbb G_m$ へ移せる。
+ \item 非零指標の点と零指標の点の間に $H$ 同型は存在しない。
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+$S$ を含むトーラスは $C_G(S)=T^3$ に入る。
+もし $G_q^0$ 内で $S$ より大きいトーラスがあれば、それは三次元で $T^3$ と一致する。
+式\eqref{eq:fivefold-skew-torus-action-moduli}より、これは $(A,B)\ne0$ と矛盾する。
+従って $S$ は極大トーラスである。
+$g^*q=cq'$ ならば $g$ は二つの $G$ 安定化群を共役する。
+従って $S$ の共役像と標的の $S$ は、連結群 $G_{q'}^0$ の二つの極大トーラスである。
+極大トーラスの共役定理\cite[Theorem~17.10]{MilneAG2022}により、
+$G_{q'}^0$ 内の元を掛けてtransporterを $N_G(S)=T^3$ に戻せる。
+この議論に $G_q^0=S$ は不要であり、冪単部分が跳ぶ点にも適用できる。
+非零スカラー倍は $G$ 安定化群を変えないので、$H$ 同型でも同じ議論を使える。
+
+$A=B=0$ なら $T^3$ が $q$ を固定する。
+$G$ のトーラス階数が三であることから、これは $G_q^0$ の極大トーラスである。
+同じ共役定理により全transporterを $N_G(T^3)$ へ戻せる。
+最後に、二つの指標層では $G$ 安定化のトーラス階数が二と三なので、相互に同型ではない。
+\end{proof}
+
+\subsection{全表示パラメータの必要十分条件}
+
+$Z=(z_1,\ldots,z_8)$ に作用する二つの線形変換を
+\begin{align}
+ \sigma(Z)&=(z_2,z_1,-z_3,z_7,-z_5,z_8,z_4,z_6),\notag\\
+ \tau(Z)&=(-z_4,z_7,-z_6,-z_1,-z_8,-z_3,z_2,-z_5)
+ \label{eq:fivefold-skew-Weyl-action}
+\end{align}
+とする。これらは $W(C_2)$ の八元作用を生成する。
+五次元表示では、$\sigma$ は $1\leftrightarrow2,\ 4\leftrightarrow5$ の交換、
+$\tau$ は $e_1\mapsto-e_4,\ e_4\mapsto e_1$、他の三ベクトルを固定する行列で持ち上がる。
+
+\begin{theorem}\label{thm:fivefold-skew-all-parameter-isomorphisms}
+任意の二点 $q,q'\in\bigcup_jD_j$ を
+$(A,B,Z)$、$(A',B',Z')$ と表示する。
+全ての $G/H$ 同型条件は次で尽くされる。
+\begin{enumerate}
+ \item 両点で $(A,B)\ne0$ の場合、$G$ 同型と
+ \[
+ Z'=Z,\qquad A'=\xi A,\qquad B'=\xi^{-1}B
+                 \quad\text{となる }\xi\in\C^*\text{ の存在}
+ \]
+ は同値である。$H$ 同型では、これを
+ \[
+ Z'=cZ,\qquad A'=c\xi A,\qquad B'=c\xi^{-1}B,
+                  \qquad c,\xi\in\C^*
+ \]
+ に置き換える。
+ \item 両点で $A=B=A'=B'=0$ の場合、$G$ 同型と
+ $Z'=\omega Z$ となる $\omega\in\langle\sigma,\tau\rangle$ の存在は同値である。
+ $H$ 同型では $Z'=c\omega Z$、$c\ne0$ とする。
+ \item 二つの指標層間の同型はない。零テンソルは零テンソルだけと同型である。
+\end{enumerate}
+この条件は同じ族内だけでなく、異なる $D_j$ の間にも適用する。
+\end{theorem}
+
+\begin{proof}
+補題\ref{lem:fivefold-skew-all-transporter-reduction}で全transporterを還元する。
+非零指標では式\eqref{eq:fivefold-skew-torus-action-moduli}が必要性を与え、
+原始指標 $\chi:T^3\to\mathbb G_m$ の全射性が十分性を与える。
+零指標では $T^3$ は点を固定し、残る群は
+$N_G(T^3)/T^3=W(C_2)$ だけである。
+全Euler作用からその二生成元を計算すると
+式\eqref{eq:fivefold-skew-Weyl-action}となる。
+従って八個の明示線形変換のいずれかとの係数比較が必要十分である。
+この証明は一般点の同型条件を特殊パラメータへ代入したものではなく、
+各層の極大トーラスによる全群の還元を使っている。
+\end{proof}
+
+\subsection{安定化が正確に二トーラスとなる最大開と商体}
+
+\begin{proposition}\label{prop:fivefold-skew-maximal-S-open}
+$D_j$ 内で全 $G$ 安定化群が正確に $S$ となる最大開は次の通りである。
+これらの開上では全 $H$ 安定化群も $S$ であり、$G/H$ 軌道次元は十三／十四である。
+\[
+\begin{array}{c|c}
+j&\Omega_j\\\hline
+1&w\ne0,\quad(u,v)\ne(0,0)\\
+2,\ldots,7&u\ne0,\quad(v,w)\ne(0,0)\\
+8&v\ne0,\quad(u,w)\ne(0,0)
+\end{array}
+\]
+特に、全Poisson接次元の跳躍値をこの開から除く必要はない。
+\end{proposition}
+
+\begin{proof}
+全十五Lie方向を $S$ 重みで分割する。
+三つのCartan方向の作用の階数は、$(A,B)\ne0$ なら一、$A=B=0$ なら零である。
+十二個の非零重みLie方向は、八個の一次元重み空間と二個の二次元重み空間になる。
+各重みブロックの最大小行列式idealは、全Euler係数から計算すると、
+全てのブロックで次の元を含む：
+\[
+\begin{array}{c|c}
+j&\text{各最大小行列式idealに属する元}\\\hline
+1&w^2\\
+2,\ldots,7&v^2,w^2\\
+8&u^2,w^2.
+\end{array}
+\]
+この計算では、各行を $\Q$ 上の定数係数結合で圧縮し、
+全元の表現を保持するため、特殊化しても階数が保たれる。
+従って $Z\ne0$ なら非零重みの作用は全て単射である。
+$Z\ne0,(A,B)\ne0$ で全Lie安定化は正確に $\operatorname{Lie}S$ となる。
+
+全安定化群の任意の元は単位成分 $S$ を正規化するから $T^3$ に入る。
+非零指標係数は $\chi=1$ を、非零の零重み係数はHスカラー $c=1$ を強制する。
+従って両方の全安定化群は $S$ である。
+これが表示した開である。
+補集合の $A=B=0$ では安定化が $T^3$ を含み、
+$Z=0$ の非零指標点では後述の非自明な冪単部分を含むので、開は最大である。
+\end{proof}
+
+以下の関数体は、非被約厚みを除いた既約成分の関数体について述べる。
+
+\begin{corollary}\label{cor:fivefold-skew-rational-quotients}
+$K_j=\C((C^{*,j}_{15})_{\mathrm{red}})$ と置く。
+一般の $G$ 商は有理曲面、$H$ 商は有理曲線で、関数体は
+\[
+\begin{array}{c|c|c|c}
+j&K_j^G&K_j^H&\Omega_j\text{ 内の }H\text{ 軌道パラメータ}\\\hline
+1&\C(v/u,w)&\C(v/u)&[u:v]\in\PP^1\\
+2,\ldots,7&\C(v,w)&\C(v/w)&[v:w]\in\PP^1\\
+8&\C(u,w)&\C(u/w)&[u:w]\in\PP^1
+\end{array}
+\]
+となる。$\Omega_j$ 上の $G$ 同型では、第一族は $w$ と $[u:v]$ の一致、
+第二〜第七族は $(v,w)$ の一致、第八族は $(u,w)$ の一致が必要十分である。
+\end{corollary}
+
+\begin{proof}
+$T^3$ の全パラメータ作用は
+\[
+\begin{array}{c|c}
+1&(u,v,w)\mapsto(\xi u,\xi v,w)\\
+2,\ldots,7&(u,v,w)\mapsto(\xi u,v,w)\\
+8&(u,v,w)\mapsto(u,\xi^{-1}v,w)
+\end{array}
+\]
+であり、$H$ ではさらに共通非零倍を許す。
+定理\ref{thm:fivefold-skew-all-parameter-isomorphisms}により、これ以外の同一視はない。
+$u\ne0,w\ne0$ なら第一族から第七族は $Q_j(1,r,1)$ へ、
+$v\ne0,w\ne0$ なら第八族は $Q_8(r,1,1)$ へ正規化できる。
+無限遠の代表は順に $Q_1(0,1,1)$、$Q_j(1,1,0)$、$Q_8(1,1,0)$ である。
+$G$ では中立係数の大きさを残す。
+
+各 $H\cdot D_j$ は対応する成分に稠密である。
+一般のtransporterは正確にこのトーラス作用へ還元されるため、
+Rosenlichtの有理商\cite[Theorem~1.1]{BGR17}を表示族へ制限した関数体は、
+上の明示トーラス不変体に等しい。正規形の存在と一意性から表示の等式を得る。
+実際、表示族の商からRosenlicht商への支配有理写像は同次元かつ一般に一対一であり、
+標数零なので双有理である。
+成分全域の幾何学的商や、非被約商スキームを構成したという主張ではない。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-skew-cross-family-moduli}
+最大開内でも異なる成分の表示族が同じ点を持ち得る。
+$w=1$ に正規化すると、異なる族間の全H同一視は次表とその推移的な帰結だけである。
+\[
+\begin{array}{c|c|c}
+\text{相手の族}&D_1\text{ の }[u:v]&\text{相手の }v/w\\\hline
+2&[1:0]&-3\\
+3&[-1:1]&2\\
+4&[-4:1]&2\\
+5&[0:1]&2\\
+6&[-2:1]&2\\
+7&[-2:1]&2
+\end{array}
+\]
+従って $D_1,D_6,D_7$ はここで三重に交わる。
+第八族との同一視はない。$G$ 同型では表に加えて零重み係数の実際の値も一致させる。
+尽性は八線形三平面の全相互交叉を係数比較することで確認する。
+指標部と零重み部の双方が非零となる相互交叉は、上記六組と $(D_6,D_7)$ だけであり、
+全て二次元線形空間である。
+この点の同一視は大域成分の同一性を意味しない。
+\end{remark}
+
+\subsection{純指標境界の全冪単安定化群}
+
+五次行列単位を一始まりで $e_{ij}$ と書き、
+次の十二個の冪零行列を固定する：
+\[
+\begin{array}{lll}
+ X_0=e_{12}-e_{54},&X_1=e_{25},&X_2=e_{15}+e_{24},\\
+ X_3=e_{14},&X_4=e_{21}-e_{45},&X_5=e_{52},\\
+ X_6=e_{42}+e_{51},&X_7=e_{41},&X_8=e_{31},\\
+ X_9=e_{32},&X_{10}=e_{34},&X_{11}=e_{35}.
+\end{array}
+\]
+次の集合 $I$ に対し、$\mathfrak u_I=\sum_{i\in I}\C X_i$ と置く：
+\[
+\begin{array}{c|l}
+I_+&\{5,6,7,8,9,10\}\\
+I_{-2}&I_+\cup\{0\}\\
+I_1&I_+\cup\{11\}\\
+I_-&\{1,2,3,4\}.
+\end{array}
+\]
+各 $\mathfrak u_I$ はLie部分代数であり、同時に厳密三角化できる。
+従って $U_I=\exp(\mathfrak u_I)$ は、次元 $|I|$ の連結冪単群である。
+これらの群は一般に可換ではない。
+
+\begin{proposition}\label{prop:fivefold-skew-pure-character-groups}
+$Z=0$ の非零点の全群と同型条件は次の通りである。
+\begin{enumerate}
+ \item 正指標点は $q=uE_{11}+vE_{21}$、$(u,v)\ne(0,0)$ で尽くされる。
+ $G$ 同型と $H$ 同型はいずれも $[u:v]\in\PP^1$ の一致と同値である。
+ $I=I_{-2}$ を $u=-2v$ のとき、$I=I_1$ を $u=v$ のとき、
+ それ以外では $I=I_+$ とすると、
+ \[
+ G_q=U_I\rtimes S,\qquad
+ H_q=U_I\rtimes\{(g,c)\in T^3\times\mathbb G_m:c\chi(g)=1\}.
+ \]
+ 全G群の次元は一般に八、二例外で九。全H群の次元はそれぞれ九、十である。
+ \item 負指標点は $q=bE_{90}$、$b\ne0$ で、全て一つの $G$ 軌道に入る。
+ \[
+ G_q=U_{I_-}\rtimes S,\qquad
+ H_q=U_{I_-}\rtimes\{(g,c):c/\chi(g)=1\}.
+ \]
+ 全G/H群の次元は六／七である。
+\end{enumerate}
+本命題の全群は連結であり、追加の有限部分はない。
+\end{proposition}
+
+\begin{proof}
+同型条件は定理\ref{thm:fivefold-skew-all-parameter-isomorphisms}から従う。
+正指標点に対する全十五Lie方向の核は、
+$\operatorname{Lie}S$ と $X_5,X_6,X_7,X_8,X_9,X_{10}$ を常に含む。
+残る重みブロックのうち $X_0$ の作用係数は $u+2v$ の非零定数倍、
+$X_{11}$ の作用係数は $u-v$ の非零定数倍である。
+$X_1,X_2,X_3,X_4$ の各作用係数は $(u,v)\ne(0,0)$ なら消えず、
+重みごとの全行列から他の核方向がないことが従う。
+従って全G軌道次元は
+\[
+             7-\mathbf1_{u+2v=0}-\mathbf1_{u-v=0}
+\]
+となる。負指標点では全Lie核は正確に
+$\operatorname{Lie}S+\sum_{i=1}^4\C X_i$ である。
+
+各 $\mathfrak u_I$ は行列交換子で閉じており、
+$\exp(zX_i)$ が対象の全Eulerテンソルを固定することを恒等的に確認する。
+上の全核計算と三角化により、表示した半直積が安定化単位群に一致する。
+
+全安定化元を補題\ref{lem:fivefold-skew-all-transporter-reduction}によって正規化群へ戻す。
+G側の正規化群内の安定化は連結トーラス $S$、
+H側は表示した連結トーラスのグラフである。
+補正に用いる $G_q^0$ の元も単位成分に入るため、全安定化群に他の連結成分はない。
+スカラー作用は純指標ではG作用に吸収できるので、G/H軌道次元は同じである。
+\end{proof}
+
+\subsection{零指標境界の全群と有限部分の跳躍}
+
+\begin{theorem}\label{thm:fivefold-skew-neutral-boundary-groups}
+$q\in\bigcup_jD_j$ が $A=B=0$、$Z\ne0$ を満たすとする。
+全G安定化群は常に $T^3$ である。
+全H安定化群も、次表の例外以外では $T^3$ であり、
+例外では $T^3\rtimes\boldsymbol\mu_2$ となる。
+非自明有限元のHスカラーは全て $-1$ である。
+\[
+\begin{array}{c|c|c|c}
+j&\text{零指標境界}&\text{H有限部分の例外}&\text{Weyl作用}\\\hline
+1&u=v=0&\text{なし}&-\\
+2&u=0&w=0&\tau\sigma\tau\\
+3&u=0&v+w=0&\tau\sigma\tau\\
+4&u=0&v-w=0&(\sigma\tau)^2\\
+5&u=0&w=0&(\sigma\tau)^2\\
+6&u=0&v=0&(\sigma\tau)^2\\
+7&u=0&v-w=0&\sigma\\
+8&v=0&w=0&(\sigma\tau)^2
+\end{array}
+\]
+表では常に $Z\ne0$ を仮定する。
+G/H軌道次元は全て十二／十三であり、有限部分の跳躍で次元は変わらない。
+零テンソルの全群はそれぞれ $G,H$ である。
+\end{theorem}
+
+\begin{proof}
+命題\ref{prop:fivefold-skew-maximal-S-open}の全重みブロック計算は、
+$Z\ne0$ なら指標係数が零でも十二非零重み方向の単射性を与える。
+Cartan三方向だけが核になるので、安定化単位群は $T^3$ である。
+スカラー方向は零重み空間にあり、非零重みのG軌道接から独立だから、
+H安定化の単位群も $T^3$ となる。
+
+従って全群は $N_G(T^3)$ の八Weyl剰余類を調べれば尽くせる。
+式\eqref{eq:fivefold-skew-Weyl-action}の各非恒等元について
+$\omega Z-Z=0$ を八族の零指標境界に制限すると、全て $Z=0$ を強制する。
+よって全G安定化群に有限拡大はない。
+比例条件 $\omega Z\wedge Z=0$ を同じ境界へ制限すると、
+$Z\ne0$ で解を持つのは表の七条件だけで、いずれも $\omega Z=-Z$ となる。
+検証器はこの全五十六比較のidealを有理数上で計算する。
+非例外では二つの中立パラメータの平方がidealに入り、
+例外では表示した線形式の平方が入り、全生成元がその線形式で割れる。
+従ってこれは標本での対称性検出ではなく全パラメータの必要十分条件である。
+
+半直積が分裂することも確認する。
+$\sigma$ の五次行列は既に平方が一である。
+$\tau\sigma\tau$ の上記Sp$_4$持上げには
+$\operatorname{diag}(-1,1,1,-1,1)$ を掛けると平方が一になる。
+$(\sigma\tau)^2$ の持上げには
+$\operatorname{diag}(1,1,\sqrt{-1},1,1)$ を掛けると平方が $-I$ となり、
+射影群で位数二になる。
+これらとスカラー $-1$ の組が所要の有限元を与える。
+トーラスへの作用は順に
+\[
+ (a,b,\rho)\mapsto(b,a,\rho),\qquad
+ (b^{-1},a^{-1},\rho),\qquad
+ (a^{-1},b^{-1},\rho)
+\]
+である。よって全群は表示した半直積となる。
+\end{proof}
+
+\paragraph{再現と適用範囲。}
+\texttt{verify\_fivefold\_skew\_moduli.py} は全十一固定方向から
+全十五Lie作用を再構成し、全特殊化で有効な重みブロック、
+最大小行列式ideal、全トーラス作用、八Weyl作用、冪単群の全Euler作用、
+Lie閉性・三角化、有限元の平方、全相互交叉を厳密計算する。
+同型条件の尽性は極大トーラス共役定理と本文の正規化群への還元による。
+全八表示族の結果を、各成分の表示族外や他の最大トーラス固定点へ外挿しない。

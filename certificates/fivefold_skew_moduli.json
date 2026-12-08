@@ -1,0 +1,11412 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.43",
+  "field": "Q, with C for group statements",
+  "scope": "the union of the eight displayed A3 families, all parameters",
+  "maximal_torus_conjugacy_input": "MilneAG2022, Theorem 17.10",
+  "fixed_Euler_indices": [
+    11,
+    19,
+    21,
+    45,
+    52,
+    62,
+    77,
+    82,
+    90,
+    93,
+    95
+  ],
+  "neutral_Euler_indices": [
+    19,
+    45,
+    52,
+    62,
+    77,
+    82,
+    93,
+    95
+  ],
+  "positive_character_indices": [
+    11,
+    21
+  ],
+  "negative_character_index": 90,
+  "all_parameter_T3_action": {
+    "A": "chi*A",
+    "B": "chi^(-1)*B",
+    "Z": "Z",
+    "chi": "a*b^2/rho"
+  },
+  "all_parameter_H_action_adds_nonzero_common_scalar": true,
+  "all_displayed_family_Jacobi_identities_rechecked": true,
+  "all_fifteen_Lie_weights_for_S_basis": [
+    [
+      -3,
+      -5
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      -1,
+      -5
+    ],
+    [
+      -4,
+      -10
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      -1,
+      -5
+    ],
+    [
+      -2,
+      -10
+    ],
+    [
+      1,
+      -5
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "all_family_Lie_weight_block_certificates": [
+    [
+      {
+        "S_weight": [
+          -4,
+          -10
+        ],
+        "Lie_indices": [
+          3
+        ],
+        "Euler_row_indices": [
+          39,
+          46,
+          116,
+          121
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "v"
+          ],
+          [
+            "-u"
+          ],
+          [
+            "-4*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "-2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -3,
+          -5
+        ],
+        "Lie_indices": [
+          0
+        ],
+        "Euler_row_indices": [
+          36,
+          44,
+          49,
+          74,
+          81,
+          92,
+          112
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "u + 2*v"
+          ],
+          [
+            "3*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/3"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u + 2*v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          -10
+        ],
+        "Lie_indices": [
+          10
+        ],
+        "Euler_row_indices": [
+          51,
+          53,
+          83,
+          94,
+          101
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "-2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "3"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          0
+        ],
+        "Lie_indices": [
+          5
+        ],
+        "Euler_row_indices": [
+          12,
+          40,
+          71
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "3"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -1,
+          -5
+        ],
+        "Lie_indices": [
+          2,
+          9
+        ],
+        "Euler_row_indices": [
+          14,
+          27,
+          42,
+          47,
+          55,
+          86,
+          88,
+          91,
+          99,
+          104,
+          119
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "compressed_matrix": [
+          [
+            "u",
+            "w"
+          ],
+          [
+            "v",
+            "-w"
+          ],
+          [
+            "0",
+            "-3*w"
+          ],
+          [
+            "-2*w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "-3/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              4,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "3/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          0,
+          0
+        ],
+        "Lie_indices": [
+          12,
+          13,
+          14
+        ],
+        "Euler_row_indices": [
+          11,
+          21
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "u",
+            "2*u",
+            "5*u"
+          ],
+          [
+            "v",
+            "2*v",
+            "5*v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          -5
+        ],
+        "Lie_indices": [
+          11
+        ],
+        "Euler_row_indices": [
+          26,
+          34,
+          54,
+          64,
+          97,
+          102
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "u - v"
+          ],
+          [
+            "w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-7"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              1,
+              "-5"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u - v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          5
+        ],
+        "Lie_indices": [
+          6
+        ],
+        "Euler_row_indices": [
+          10,
+          13,
+          15,
+          23,
+          41,
+          56
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "-2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-3/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-3/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          2,
+          0
+        ],
+        "Lie_indices": [
+          1,
+          8
+        ],
+        "Euler_row_indices": [
+          17,
+          25,
+          28,
+          30,
+          61,
+          69,
+          89,
+          107
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "u",
+            "-2*w"
+          ],
+          [
+            "-v",
+            "2*w"
+          ],
+          [
+            "v",
+            "2*w"
+          ],
+          [
+            "-2*w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "-1"
+            ]
+          ],
+          [
+            [
+              5,
+              "3"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          3,
+          5
+        ],
+        "Lie_indices": [
+          4
+        ],
+        "Euler_row_indices": [
+          1,
+          20,
+          22,
+          33,
+          60,
+          63,
+          65,
+          96
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "-u - v"
+          ],
+          [
+            "-3*w"
+          ],
+          [
+            "-2*v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          4,
+          10
+        ],
+        "Lie_indices": [
+          7
+        ],
+        "Euler_row_indices": [
+          16,
+          24
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "-8*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "w"
+        ]
+      }
+    ],
+    [
+      {
+        "S_weight": [
+          -4,
+          -10
+        ],
+        "Lie_indices": [
+          3
+        ],
+        "Euler_row_indices": [
+          46,
+          116,
+          121
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "-u"
+          ],
+          [
+            "-4*w"
+          ],
+          [
+            "-v + 5*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -3,
+          -5
+        ],
+        "Lie_indices": [
+          0
+        ],
+        "Euler_row_indices": [
+          36,
+          44,
+          49,
+          74,
+          81,
+          92,
+          112
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          4
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "3*w"
+          ],
+          [
+            "-v + 2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/3"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "2"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          -10
+        ],
+        "Lie_indices": [
+          10
+        ],
+        "Euler_row_indices": [
+          51,
+          53,
+          83,
+          94,
+          101
+        ],
+        "selected_polynomial_rows": [
+          0,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "-2*w"
+          ],
+          [
+            "v - w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "3"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          0
+        ],
+        "Lie_indices": [
+          5
+        ],
+        "Euler_row_indices": [
+          12,
+          40,
+          71
+        ],
+        "selected_polynomial_rows": [
+          0,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "2*w"
+          ],
+          [
+            "-v - w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "3"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -1,
+          -5
+        ],
+        "Lie_indices": [
+          2,
+          9
+        ],
+        "Euler_row_indices": [
+          14,
+          27,
+          42,
+          47,
+          55,
+          86,
+          88,
+          91,
+          99,
+          104,
+          119
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "u",
+            "w"
+          ],
+          [
+            "0",
+            "-w"
+          ],
+          [
+            "-u",
+            "v + 5*w"
+          ],
+          [
+            "-2*w",
+            "0"
+          ],
+          [
+            "-v",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "3"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              4,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "3/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          0,
+          0
+        ],
+        "Lie_indices": [
+          12,
+          13,
+          14
+        ],
+        "Euler_row_indices": [
+          11
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "u",
+            "2*u",
+            "5*u"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          -5
+        ],
+        "Lie_indices": [
+          11
+        ],
+        "Euler_row_indices": [
+          26,
+          34,
+          54,
+          64,
+          97,
+          102
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "w"
+          ],
+          [
+            "v - 2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-7"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          5
+        ],
+        "Lie_indices": [
+          6
+        ],
+        "Euler_row_indices": [
+          10,
+          13,
+          15,
+          23,
+          41,
+          56
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-2*w"
+          ],
+          [
+            "-v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-3/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          2,
+          0
+        ],
+        "Lie_indices": [
+          1,
+          8
+        ],
+        "Euler_row_indices": [
+          17,
+          25,
+          28,
+          30,
+          61,
+          69,
+          89,
+          107
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        "compressed_matrix": [
+          [
+            "u",
+            "-2*w"
+          ],
+          [
+            "0",
+            "2*w"
+          ],
+          [
+            "-u",
+            "v + w"
+          ],
+          [
+            "-2*w",
+            "0"
+          ],
+          [
+            "-v - w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "3"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          3,
+          5
+        ],
+        "Lie_indices": [
+          4
+        ],
+        "Euler_row_indices": [
+          1,
+          20,
+          33,
+          60,
+          63,
+          65,
+          96
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          4
+        ],
+        "compressed_matrix": [
+          [
+            "-u"
+          ],
+          [
+            "-3*w"
+          ],
+          [
+            "-v - w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/3"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          4,
+          10
+        ],
+        "Lie_indices": [
+          7
+        ],
+        "Euler_row_indices": [
+          16,
+          24
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "v - 5*w"
+          ],
+          [
+            "-4*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      }
+    ],
+    [
+      {
+        "S_weight": [
+          -4,
+          -10
+        ],
+        "Lie_indices": [
+          3
+        ],
+        "Euler_row_indices": [
+          39,
+          46,
+          116,
+          121
+        ],
+        "selected_polynomial_rows": [
+          0,
+          2,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "-2*v"
+          ],
+          [
+            "3*v + 2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -3,
+          -5
+        ],
+        "Lie_indices": [
+          0
+        ],
+        "Euler_row_indices": [
+          36,
+          44,
+          49,
+          74,
+          81,
+          92,
+          112
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "v + w"
+          ],
+          [
+            "2*v + w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              1,
+              "5"
+            ],
+            [
+              2,
+              "-2"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-3"
+            ],
+            [
+              2,
+              "2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          -10
+        ],
+        "Lie_indices": [
+          10
+        ],
+        "Euler_row_indices": [
+          51,
+          53,
+          83,
+          94,
+          101
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-v"
+          ],
+          [
+            "-2*(v + w)"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          0
+        ],
+        "Lie_indices": [
+          5
+        ],
+        "Euler_row_indices": [
+          12,
+          40,
+          71
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "2*w"
+          ],
+          [
+            "2*(v + w)"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ],
+            [
+              1,
+              "1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -1,
+          -5
+        ],
+        "Lie_indices": [
+          2,
+          9
+        ],
+        "Euler_row_indices": [
+          14,
+          27,
+          42,
+          47,
+          55,
+          86,
+          88,
+          91,
+          99,
+          104,
+          119
+        ],
+        "selected_polynomial_rows": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "-u",
+            "w"
+          ],
+          [
+            "0",
+            "-v - w"
+          ],
+          [
+            "-v",
+            "0"
+          ],
+          [
+            "v + w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ],
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-2"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1"
+            ],
+            [
+              5,
+              "-1"
+            ]
+          ],
+          [
+            [
+              4,
+              "-2"
+            ],
+            [
+              5,
+              "-1"
+            ]
+          ],
+          [
+            [
+              4,
+              "3"
+            ],
+            [
+              5,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*(v + w)",
+          "v**2",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          0,
+          0
+        ],
+        "Lie_indices": [
+          12,
+          13,
+          14
+        ],
+        "Euler_row_indices": [
+          11,
+          21
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "-u",
+            "-2*u",
+            "-5*u"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          -5
+        ],
+        "Lie_indices": [
+          11
+        ],
+        "Euler_row_indices": [
+          26,
+          34,
+          54,
+          64,
+          97,
+          102
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "-2*u"
+          ],
+          [
+            "w"
+          ],
+          [
+            "-3*v - w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/3"
+            ],
+            [
+              2,
+              "2/3"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          5
+        ],
+        "Lie_indices": [
+          6
+        ],
+        "Euler_row_indices": [
+          10,
+          13,
+          15,
+          23,
+          41,
+          56
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-v"
+          ],
+          [
+            "v + w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-3"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-2"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          2,
+          0
+        ],
+        "Lie_indices": [
+          1,
+          8
+        ],
+        "Euler_row_indices": [
+          17,
+          25,
+          28,
+          30,
+          61,
+          69,
+          89,
+          107
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        "compressed_matrix": [
+          [
+            "-u",
+            "-2*w"
+          ],
+          [
+            "-u",
+            "v"
+          ],
+          [
+            "u",
+            "v"
+          ],
+          [
+            "-2*w",
+            "0"
+          ],
+          [
+            "v",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ],
+            [
+              6,
+              "-2"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          3,
+          5
+        ],
+        "Lie_indices": [
+          4
+        ],
+        "Euler_row_indices": [
+          20,
+          22,
+          33,
+          60,
+          63,
+          65,
+          96
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "-v - w"
+          ],
+          [
+            "-2*u"
+          ],
+          [
+            "-2*v - w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-2"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-4"
+            ],
+            [
+              2,
+              "2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-2"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          4,
+          10
+        ],
+        "Lie_indices": [
+          7
+        ],
+        "Euler_row_indices": [
+          16,
+          24
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-3*v - 2*w"
+          ],
+          [
+            "-2*v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      }
+    ],
+    [
+      {
+        "S_weight": [
+          -4,
+          -10
+        ],
+        "Lie_indices": [
+          3
+        ],
+        "Euler_row_indices": [
+          39,
+          46,
+          116,
+          121
+        ],
+        "selected_polynomial_rows": [
+          0,
+          2,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "-3*v + 2*w"
+          ],
+          [
+            "8*(v - w)"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "4"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -3,
+          -5
+        ],
+        "Lie_indices": [
+          0
+        ],
+        "Euler_row_indices": [
+          36,
+          44,
+          49,
+          74,
+          81,
+          92,
+          112
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "-2*u"
+          ],
+          [
+            "2*v - w"
+          ],
+          [
+            "4*v - 3*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-3/2"
+            ],
+            [
+              2,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              1,
+              "7"
+            ],
+            [
+              2,
+              "-4"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          -10
+        ],
+        "Lie_indices": [
+          10
+        ],
+        "Euler_row_indices": [
+          51,
+          53,
+          83,
+          94,
+          101
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-2*(v - w)"
+          ],
+          [
+            "-2*(2*v - w)"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ],
+            [
+              1,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          0
+        ],
+        "Lie_indices": [
+          5
+        ],
+        "Euler_row_indices": [
+          12,
+          38,
+          40,
+          71
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "2*w"
+          ],
+          [
+            "-v + 2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "3"
+            ],
+            [
+              1,
+              "-4"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-4"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -1,
+          -5
+        ],
+        "Lie_indices": [
+          2,
+          9
+        ],
+        "Euler_row_indices": [
+          14,
+          27,
+          42,
+          47,
+          55,
+          86,
+          88,
+          91,
+          99,
+          104,
+          119
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "-4*u",
+            "w"
+          ],
+          [
+            "u",
+            "-w"
+          ],
+          [
+            "0",
+            "-2*v + w"
+          ],
+          [
+            "-2*(v - w)",
+            "0"
+          ],
+          [
+            "4*v - 5*w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-2"
+            ],
+            [
+              1,
+              "-4"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "-2"
+            ],
+            [
+              5,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ],
+            [
+              2,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "2"
+            ],
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              5,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          0,
+          0
+        ],
+        "Lie_indices": [
+          12,
+          13,
+          14
+        ],
+        "Euler_row_indices": [
+          11,
+          21
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "-4*u",
+            "-8*u",
+            "-20*u"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/4"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          -5
+        ],
+        "Lie_indices": [
+          11
+        ],
+        "Euler_row_indices": [
+          26,
+          34,
+          54,
+          64,
+          97,
+          102
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "-5*u"
+          ],
+          [
+            "w"
+          ],
+          [
+            "-6*v + 5*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/6"
+            ],
+            [
+              2,
+              "5/6"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          5
+        ],
+        "Lie_indices": [
+          6
+        ],
+        "Euler_row_indices": [
+          10,
+          13,
+          15,
+          23,
+          41,
+          56
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-2*(v - w)"
+          ],
+          [
+            "4*v - 5*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          2,
+          0
+        ],
+        "Lie_indices": [
+          1,
+          8
+        ],
+        "Euler_row_indices": [
+          17,
+          25,
+          28,
+          30,
+          61,
+          69,
+          89,
+          100,
+          107
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        "compressed_matrix": [
+          [
+            "-4*u",
+            "-2*w"
+          ],
+          [
+            "-u",
+            "2*(v - w)"
+          ],
+          [
+            "u",
+            "v"
+          ],
+          [
+            "-2*w",
+            "0"
+          ],
+          [
+            "2*(2*v - 3*w)",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ],
+            [
+              1,
+              "-4"
+            ],
+            [
+              2,
+              "4"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-4"
+            ],
+            [
+              2,
+              "4"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "-1/4"
+            ],
+            [
+              6,
+              "-1/4"
+            ]
+          ],
+          [
+            [
+              5,
+              "2"
+            ],
+            [
+              6,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          3,
+          5
+        ],
+        "Lie_indices": [
+          4
+        ],
+        "Euler_row_indices": [
+          1,
+          20,
+          22,
+          33,
+          60,
+          63,
+          65,
+          96
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "3*u"
+          ],
+          [
+            "-2*v + w"
+          ],
+          [
+            "-4*v + 3*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-2/3"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "7/2"
+            ],
+            [
+              3,
+              "-5/2"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "5"
+            ],
+            [
+              3,
+              "-2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          4,
+          10
+        ],
+        "Lie_indices": [
+          7
+        ],
+        "Euler_row_indices": [
+          16,
+          24
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-8*(v - w)"
+          ],
+          [
+            "-3*v + 2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      }
+    ],
+    [
+      {
+        "S_weight": [
+          -4,
+          -10
+        ],
+        "Lie_indices": [
+          3
+        ],
+        "Euler_row_indices": [
+          39,
+          116,
+          121
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "-v - 2*w"
+          ],
+          [
+            "8*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -3,
+          -5
+        ],
+        "Lie_indices": [
+          0
+        ],
+        "Euler_row_indices": [
+          36,
+          44,
+          49,
+          74,
+          81,
+          92,
+          112
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "2*u"
+          ],
+          [
+            "3*w"
+          ],
+          [
+            "-v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1"
+            ],
+            [
+              5,
+              "-2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          -10
+        ],
+        "Lie_indices": [
+          10
+        ],
+        "Euler_row_indices": [
+          51,
+          53,
+          83,
+          94,
+          101
+        ],
+        "selected_polynomial_rows": [
+          0,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "-2*w"
+          ],
+          [
+            "v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "3"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          0
+        ],
+        "Lie_indices": [
+          5
+        ],
+        "Euler_row_indices": [
+          12,
+          38,
+          40,
+          71
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "2*w"
+          ],
+          [
+            "v - 2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "3"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -1,
+          -5
+        ],
+        "Lie_indices": [
+          2,
+          9
+        ],
+        "Euler_row_indices": [
+          14,
+          27,
+          42,
+          47,
+          55,
+          86,
+          88,
+          91,
+          99,
+          104,
+          119
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          4,
+          7,
+          9
+        ],
+        "compressed_matrix": [
+          [
+            "0",
+            "w"
+          ],
+          [
+            "u",
+            "-w"
+          ],
+          [
+            "-2*w",
+            "0"
+          ],
+          [
+            "2*u",
+            "v - w"
+          ],
+          [
+            "v - w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-3"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "-3/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              7,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              9,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "3/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          0,
+          0
+        ],
+        "Lie_indices": [
+          12,
+          13,
+          14
+        ],
+        "Euler_row_indices": [
+          21
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "u",
+            "2*u",
+            "5*u"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          -5
+        ],
+        "Lie_indices": [
+          11
+        ],
+        "Euler_row_indices": [
+          26,
+          34,
+          54,
+          64,
+          97,
+          102
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "-u"
+          ],
+          [
+            "w"
+          ],
+          [
+            "-v - 3*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-7"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          5
+        ],
+        "Lie_indices": [
+          6
+        ],
+        "Euler_row_indices": [
+          10,
+          13,
+          15,
+          23,
+          41,
+          56
+        ],
+        "selected_polynomial_rows": [
+          0,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "-2*w"
+          ],
+          [
+            "v - w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-3/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-3/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          2,
+          0
+        ],
+        "Lie_indices": [
+          1,
+          8
+        ],
+        "Euler_row_indices": [
+          17,
+          25,
+          28,
+          30,
+          61,
+          69,
+          89,
+          100,
+          107
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "compressed_matrix": [
+          [
+            "0",
+            "-2*w"
+          ],
+          [
+            "-u",
+            "2*w"
+          ],
+          [
+            "u",
+            "v"
+          ],
+          [
+            "-2*w",
+            "0"
+          ],
+          [
+            "v - 2*w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "-1"
+            ]
+          ],
+          [
+            [
+              7,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "3"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          3,
+          5
+        ],
+        "Lie_indices": [
+          4
+        ],
+        "Euler_row_indices": [
+          1,
+          20,
+          22,
+          33,
+          60,
+          63,
+          65,
+          96
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "-u"
+          ],
+          [
+            "-3*w"
+          ],
+          [
+            "-v + 4*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/3"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "3"
+            ],
+            [
+              5,
+              "2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          4,
+          10
+        ],
+        "Lie_indices": [
+          7
+        ],
+        "Euler_row_indices": [
+          16,
+          24
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-8*w"
+          ],
+          [
+            "-v - 2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      }
+    ],
+    [
+      {
+        "S_weight": [
+          -4,
+          -10
+        ],
+        "Lie_indices": [
+          3
+        ],
+        "Euler_row_indices": [
+          39,
+          46,
+          116,
+          121
+        ],
+        "selected_polynomial_rows": [
+          0,
+          2,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "-3*v + 2*w"
+          ],
+          [
+            "4*v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -3,
+          -5
+        ],
+        "Lie_indices": [
+          0
+        ],
+        "Euler_row_indices": [
+          44,
+          49,
+          74,
+          81,
+          92,
+          112
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "2*v - w"
+          ],
+          [
+            "2*v + w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ],
+            [
+              1,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/4"
+            ],
+            [
+              1,
+              "-1/4"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ],
+            [
+              1,
+              "1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          -10
+        ],
+        "Lie_indices": [
+          10
+        ],
+        "Euler_row_indices": [
+          51,
+          53,
+          83,
+          94,
+          101
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-2*(v - w)"
+          ],
+          [
+            "-2*(v + w)"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ],
+            [
+              1,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/4"
+            ],
+            [
+              1,
+              "-1/4"
+            ]
+          ],
+          [
+            [
+              0,
+              "1/2"
+            ],
+            [
+              1,
+              "-1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          0
+        ],
+        "Lie_indices": [
+          5
+        ],
+        "Euler_row_indices": [
+          12,
+          38,
+          40,
+          71
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "2*w"
+          ],
+          [
+            "-v + 2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "3"
+            ],
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -1,
+          -5
+        ],
+        "Lie_indices": [
+          2,
+          9
+        ],
+        "Euler_row_indices": [
+          14,
+          27,
+          42,
+          47,
+          55,
+          86,
+          88,
+          91,
+          99,
+          104,
+          119
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "-2*u",
+            "w"
+          ],
+          [
+            "u",
+            "-w"
+          ],
+          [
+            "0",
+            "-2*v + w"
+          ],
+          [
+            "-2*w",
+            "0"
+          ],
+          [
+            "2*v - w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-4"
+            ],
+            [
+              1,
+              "-6"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-3/2"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "1/4"
+            ],
+            [
+              5,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              4,
+              "-3/2"
+            ],
+            [
+              5,
+              "-2"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          0,
+          0
+        ],
+        "Lie_indices": [
+          12,
+          13,
+          14
+        ],
+        "Euler_row_indices": [
+          11,
+          21
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "-2*u",
+            "-4*u",
+            "-10*u"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          -5
+        ],
+        "Lie_indices": [
+          11
+        ],
+        "Euler_row_indices": [
+          26,
+          34,
+          54,
+          64,
+          97,
+          102
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "-3*u"
+          ],
+          [
+            "w"
+          ],
+          [
+            "-4*v + w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/4"
+            ],
+            [
+              2,
+              "3/4"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          5
+        ],
+        "Lie_indices": [
+          6
+        ],
+        "Euler_row_indices": [
+          10,
+          13,
+          15,
+          23,
+          41,
+          56
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-2*(v - w)"
+          ],
+          [
+            "2*v - w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-4"
+            ],
+            [
+              1,
+              "-3"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          2,
+          0
+        ],
+        "Lie_indices": [
+          1,
+          8
+        ],
+        "Euler_row_indices": [
+          17,
+          25,
+          28,
+          30,
+          61,
+          69,
+          89,
+          100,
+          107
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        "compressed_matrix": [
+          [
+            "-2*u",
+            "-2*w"
+          ],
+          [
+            "-u",
+            "2*(v - w)"
+          ],
+          [
+            "u",
+            "v"
+          ],
+          [
+            "-2*w",
+            "0"
+          ],
+          [
+            "2*(v - w)",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ],
+            [
+              1,
+              "-2"
+            ],
+            [
+              2,
+              "2"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-2"
+            ],
+            [
+              2,
+              "2"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "-1/2"
+            ],
+            [
+              6,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              5,
+              "2"
+            ],
+            [
+              6,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          3,
+          5
+        ],
+        "Lie_indices": [
+          4
+        ],
+        "Euler_row_indices": [
+          1,
+          20,
+          22,
+          33,
+          60,
+          63,
+          65,
+          96
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "-2*v + w"
+          ],
+          [
+            "-2*v - w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-2"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/2"
+            ],
+            [
+              3,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/4"
+            ],
+            [
+              3,
+              "-1/4"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/2"
+            ],
+            [
+              3,
+              "-1/2"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          4,
+          10
+        ],
+        "Lie_indices": [
+          7
+        ],
+        "Euler_row_indices": [
+          16,
+          24
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-4*v"
+          ],
+          [
+            "-3*v + 2*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      }
+    ],
+    [
+      {
+        "S_weight": [
+          -4,
+          -10
+        ],
+        "Lie_indices": [
+          3
+        ],
+        "Euler_row_indices": [
+          39,
+          46,
+          116,
+          121
+        ],
+        "selected_polynomial_rows": [
+          0,
+          2,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "-2*v"
+          ],
+          [
+            "2*(3*v - 2*w)"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -3,
+          -5
+        ],
+        "Lie_indices": [
+          0
+        ],
+        "Euler_row_indices": [
+          44,
+          49,
+          74,
+          81,
+          92,
+          112
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "v + w"
+          ],
+          [
+            "4*v - 3*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "4/7"
+            ],
+            [
+              1,
+              "-1/7"
+            ]
+          ],
+          [
+            [
+              0,
+              "10/7"
+            ],
+            [
+              1,
+              "1/7"
+            ]
+          ],
+          [
+            [
+              0,
+              "-3/7"
+            ],
+            [
+              1,
+              "-1/7"
+            ]
+          ],
+          [
+            [
+              0,
+              "4/7"
+            ],
+            [
+              1,
+              "-1/7"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          -10
+        ],
+        "Lie_indices": [
+          10
+        ],
+        "Euler_row_indices": [
+          51,
+          53,
+          83,
+          94,
+          101
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-v"
+          ],
+          [
+            "-2*(2*v - w)"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-4"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          0
+        ],
+        "Lie_indices": [
+          5
+        ],
+        "Euler_row_indices": [
+          12,
+          40,
+          71
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "2*w"
+          ],
+          [
+            "2*(2*v - w)"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ],
+            [
+              1,
+              "1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -1,
+          -5
+        ],
+        "Lie_indices": [
+          2,
+          9
+        ],
+        "Euler_row_indices": [
+          14,
+          27,
+          42,
+          47,
+          55,
+          86,
+          88,
+          91,
+          99,
+          104,
+          119
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "-2*u",
+            "w"
+          ],
+          [
+            "u",
+            "-w"
+          ],
+          [
+            "0",
+            "-v - w"
+          ],
+          [
+            "-3*v + 4*w",
+            "0"
+          ],
+          [
+            "2*v - w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ],
+            [
+              1,
+              "6"
+            ],
+            [
+              2,
+              "-2"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              4,
+              "2/5"
+            ],
+            [
+              5,
+              "3/5"
+            ]
+          ],
+          [
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              4,
+              "-2/5"
+            ],
+            [
+              5,
+              "-3/5"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1/5"
+            ],
+            [
+              5,
+              "1/5"
+            ]
+          ],
+          [
+            [
+              5,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          0,
+          0
+        ],
+        "Lie_indices": [
+          12,
+          13,
+          14
+        ],
+        "Euler_row_indices": [
+          11,
+          21
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "-2*u",
+            "-4*u",
+            "-10*u"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1/2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          -5
+        ],
+        "Lie_indices": [
+          11
+        ],
+        "Euler_row_indices": [
+          26,
+          34,
+          54,
+          64,
+          97,
+          102
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2
+        ],
+        "compressed_matrix": [
+          [
+            "-3*u"
+          ],
+          [
+            "w"
+          ],
+          [
+            "-5*v + 3*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              1,
+              "-4/5"
+            ],
+            [
+              2,
+              "3/5"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          5
+        ],
+        "Lie_indices": [
+          6
+        ],
+        "Euler_row_indices": [
+          10,
+          13,
+          15,
+          23,
+          41,
+          56
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-v"
+          ],
+          [
+            "2*v - w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "6"
+            ],
+            [
+              1,
+              "5"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-4"
+            ],
+            [
+              1,
+              "-3"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          2,
+          0
+        ],
+        "Lie_indices": [
+          1,
+          8
+        ],
+        "Euler_row_indices": [
+          17,
+          25,
+          28,
+          30,
+          61,
+          69,
+          89,
+          107
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        "compressed_matrix": [
+          [
+            "-2*u",
+            "-2*w"
+          ],
+          [
+            "-u",
+            "v"
+          ],
+          [
+            "u",
+            "v"
+          ],
+          [
+            "-2*w",
+            "0"
+          ],
+          [
+            "2*(v - w)",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              2,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-2"
+            ],
+            [
+              2,
+              "-4"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ],
+            [
+              6,
+              "-2"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u*v",
+          "v**2",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          3,
+          5
+        ],
+        "Lie_indices": [
+          4
+        ],
+        "Euler_row_indices": [
+          1,
+          20,
+          22,
+          33,
+          60,
+          63,
+          65,
+          96
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "-v - w"
+          ],
+          [
+            "-4*v + 3*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-2"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-4/7"
+            ],
+            [
+              3,
+              "1/7"
+            ]
+          ],
+          [
+            [
+              1,
+              "-3/7"
+            ],
+            [
+              3,
+              "-1/7"
+            ]
+          ],
+          [
+            [
+              1,
+              "-4/7"
+            ],
+            [
+              3,
+              "1/7"
+            ]
+          ],
+          [
+            [
+              1,
+              "10/7"
+            ],
+            [
+              3,
+              "1/7"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          4,
+          10
+        ],
+        "Lie_indices": [
+          7
+        ],
+        "Euler_row_indices": [
+          16,
+          24
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-2*(3*v - 2*w)"
+          ],
+          [
+            "-2*v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v",
+          "w"
+        ]
+      }
+    ],
+    [
+      {
+        "S_weight": [
+          -4,
+          -10
+        ],
+        "Lie_indices": [
+          3
+        ],
+        "Euler_row_indices": [
+          85,
+          116,
+          121
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "u - w"
+          ],
+          [
+            "-4*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -3,
+          -5
+        ],
+        "Lie_indices": [
+          0
+        ],
+        "Euler_row_indices": [
+          44,
+          49,
+          74,
+          81,
+          92,
+          112,
+          120
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          6
+        ],
+        "compressed_matrix": [
+          [
+            "u + 2*w"
+          ],
+          [
+            "5*w"
+          ],
+          [
+            "v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/5"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2/5"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/5"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          -10
+        ],
+        "Lie_indices": [
+          10
+        ],
+        "Euler_row_indices": [
+          51,
+          53,
+          83,
+          94,
+          101,
+          125
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "-2*w"
+          ],
+          [
+            "-u - 5*w"
+          ],
+          [
+            "-v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -2,
+          0
+        ],
+        "Lie_indices": [
+          5
+        ],
+        "Euler_row_indices": [
+          12,
+          40,
+          71,
+          79,
+          84
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "u + w"
+          ],
+          [
+            "6*w"
+          ],
+          [
+            "v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/3"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ],
+          [
+            [
+              3,
+              "-1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          -1,
+          -5
+        ],
+        "Lie_indices": [
+          2,
+          9
+        ],
+        "Euler_row_indices": [
+          14,
+          27,
+          42,
+          47,
+          55,
+          86,
+          88,
+          91,
+          99,
+          104,
+          119
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        "compressed_matrix": [
+          [
+            "0",
+            "u"
+          ],
+          [
+            "0",
+            "-w"
+          ],
+          [
+            "u - 3*w",
+            "v"
+          ],
+          [
+            "3*w",
+            "v"
+          ],
+          [
+            "2*u - w",
+            "-v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "3"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              4,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              4,
+              "1/7"
+            ],
+            [
+              5,
+              "-3/14"
+            ],
+            [
+              6,
+              "-1/14"
+            ]
+          ],
+          [
+            [
+              4,
+              "-1/7"
+            ],
+            [
+              5,
+              "3/14"
+            ],
+            [
+              6,
+              "1/14"
+            ]
+          ],
+          [
+            [
+              4,
+              "3/7"
+            ],
+            [
+              5,
+              "-9/14"
+            ],
+            [
+              6,
+              "-3/14"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u**2",
+          "u*v",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          0,
+          0
+        ],
+        "Lie_indices": [
+          12,
+          13,
+          14
+        ],
+        "Euler_row_indices": [
+          90
+        ],
+        "selected_polynomial_rows": [
+          0
+        ],
+        "compressed_matrix": [
+          [
+            "-v",
+            "-2*v",
+            "-5*v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "v"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          -5
+        ],
+        "Lie_indices": [
+          11
+        ],
+        "Euler_row_indices": [
+          34,
+          54,
+          64,
+          97,
+          102,
+          110
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          5
+        ],
+        "compressed_matrix": [
+          [
+            "u"
+          ],
+          [
+            "-7*w"
+          ],
+          [
+            "v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/7"
+            ]
+          ],
+          [
+            [
+              1,
+              "2/7"
+            ]
+          ],
+          [
+            [
+              1,
+              "5/7"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          1,
+          5
+        ],
+        "Lie_indices": [
+          6
+        ],
+        "Euler_row_indices": [
+          10,
+          13,
+          15,
+          23,
+          41,
+          56,
+          80,
+          87
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          6
+        ],
+        "compressed_matrix": [
+          [
+            "-u - w"
+          ],
+          [
+            "3*w"
+          ],
+          [
+            "-v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "2"
+            ],
+            [
+              1,
+              "7/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/3"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/3"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "-2"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          2,
+          0
+        ],
+        "Lie_indices": [
+          1,
+          8
+        ],
+        "Euler_row_indices": [
+          17,
+          25,
+          28,
+          30,
+          61,
+          69,
+          89,
+          107
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        "compressed_matrix": [
+          [
+            "0",
+            "-u - w"
+          ],
+          [
+            "0",
+            "2*w"
+          ],
+          [
+            "-u - w",
+            "-v"
+          ],
+          [
+            "2*w",
+            "-v"
+          ],
+          [
+            "-6*w",
+            "0"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              7,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 2,
+        "maximum_minor_Groebner_basis": [
+          "u**2",
+          "u*v",
+          "u*w",
+          "v*w",
+          "w**2"
+        ]
+      },
+      {
+        "S_weight": [
+          3,
+          5
+        ],
+        "Lie_indices": [
+          4
+        ],
+        "Euler_row_indices": [
+          20,
+          33,
+          60,
+          63,
+          65,
+          96
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1
+        ],
+        "compressed_matrix": [
+          [
+            "-u - 2*w"
+          ],
+          [
+            "-5*w"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/5"
+            ]
+          ],
+          [
+            [
+              1,
+              "-2/5"
+            ]
+          ],
+          [
+            [
+              1,
+              "-1/5"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "w"
+        ]
+      },
+      {
+        "S_weight": [
+          4,
+          10
+        ],
+        "Lie_indices": [
+          7
+        ],
+        "Euler_row_indices": [
+          3,
+          16,
+          24,
+          68
+        ],
+        "selected_polynomial_rows": [
+          0,
+          1,
+          3
+        ],
+        "compressed_matrix": [
+          [
+            "-u + w"
+          ],
+          [
+            "-8*w"
+          ],
+          [
+            "v"
+          ]
+        ],
+        "all_row_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1/2"
+            ]
+          ],
+          [
+            [
+              3,
+              "1"
+            ]
+          ]
+        ],
+        "maximum_rank": 1,
+        "maximum_minor_Groebner_basis": [
+          "u",
+          "v",
+          "w"
+        ]
+      }
+    ]
+  ],
+  "maximal_exact_S_stabilizer_opens": [
+    "w != 0 and (u,v) != (0,0)",
+    "u != 0 and (v,w) != (0,0)",
+    "u != 0 and (v,w) != (0,0)",
+    "u != 0 and (v,w) != (0,0)",
+    "u != 0 and (v,w) != (0,0)",
+    "u != 0 and (v,w) != (0,0)",
+    "u != 0 and (v,w) != (0,0)",
+    "v != 0 and (u,w) != (0,0)"
+  ],
+  "full_G_H_groups_on_these_opens": "S=ker(a*b^2/rho), both connected with no finite extension",
+  "G_H_orbit_dimensions_on_these_opens": [
+    13,
+    14
+  ],
+  "all_nonzero_neutral_zero_character_points_G_H_orbit_dimensions": [
+    12,
+    13
+  ],
+  "all_nonzero_character_G_stabilizers_have_maximal_torus_S": true,
+  "all_nonzero_character_points_full_G_H_stabilizers_connected": true,
+  "pure_plus_G_stabilizer_dimension": "8+[u+2*v=0]+[u-v=0], (u,v)!=(0,0)",
+  "pure_plus_H_stabilizer_dimension": "9+[u+2*v=0]+[u-v=0], (u,v)!=(0,0)",
+  "pure_plus_G_orbit_rank_samples": [
+    {
+      "u_v": [
+        2,
+        5
+      ],
+      "G_orbit": {
+        "rank": 7,
+        "selected_columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "selected_rows": [
+          1,
+          11,
+          14,
+          17,
+          26,
+          36,
+          39
+        ],
+        "nonzero_minor": "10080",
+        "all_column_relations": [
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              7,
+              "1"
+            ]
+          ],
+          [
+            [
+              8,
+              "1"
+            ]
+          ],
+          [
+            [
+              9,
+              "1"
+            ]
+          ],
+          [
+            [
+              10,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-2"
+            ],
+            [
+              13,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-5"
+            ],
+            [
+              14,
+              "1"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "u_v": [
+        -2,
+        1
+      ],
+      "G_orbit": {
+        "rank": 6,
+        "selected_columns": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "selected_rows": [
+          1,
+          11,
+          14,
+          17,
+          26,
+          39
+        ],
+        "nonzero_minor": "-24",
+        "all_column_relations": [
+          [
+            [
+              0,
+              "1"
+            ]
+          ],
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              7,
+              "1"
+            ]
+          ],
+          [
+            [
+              8,
+              "1"
+            ]
+          ],
+          [
+            [
+              9,
+              "1"
+            ]
+          ],
+          [
+            [
+              10,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-2"
+            ],
+            [
+              13,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-5"
+            ],
+            [
+              14,
+              "1"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "u_v": [
+        1,
+        1
+      ],
+      "G_orbit": {
+        "rank": 6,
+        "selected_columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "selected_rows": [
+          1,
+          11,
+          14,
+          17,
+          36,
+          39
+        ],
+        "nonzero_minor": "6",
+        "all_column_relations": [
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              7,
+              "1"
+            ]
+          ],
+          [
+            [
+              8,
+              "1"
+            ]
+          ],
+          [
+            [
+              9,
+              "1"
+            ]
+          ],
+          [
+            [
+              10,
+              "1"
+            ]
+          ],
+          [
+            [
+              11,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-2"
+            ],
+            [
+              13,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-5"
+            ],
+            [
+              14,
+              "1"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "u_v": [
+        1,
+        0
+      ],
+      "G_orbit": {
+        "rank": 7,
+        "selected_columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "selected_rows": [
+          1,
+          11,
+          14,
+          17,
+          26,
+          36,
+          46
+        ],
+        "nonzero_minor": "1",
+        "all_column_relations": [
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              7,
+              "1"
+            ]
+          ],
+          [
+            [
+              8,
+              "1"
+            ]
+          ],
+          [
+            [
+              9,
+              "1"
+            ]
+          ],
+          [
+            [
+              10,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-2"
+            ],
+            [
+              13,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-5"
+            ],
+            [
+              14,
+              "1"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "u_v": [
+        0,
+        1
+      ],
+      "G_orbit": {
+        "rank": 7,
+        "selected_columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "selected_rows": [
+          1,
+          21,
+          25,
+          26,
+          27,
+          36,
+          39
+        ],
+        "nonzero_minor": "-2",
+        "all_column_relations": [
+          [
+            [
+              5,
+              "1"
+            ]
+          ],
+          [
+            [
+              6,
+              "1"
+            ]
+          ],
+          [
+            [
+              7,
+              "1"
+            ]
+          ],
+          [
+            [
+              8,
+              "1"
+            ]
+          ],
+          [
+            [
+              9,
+              "1"
+            ]
+          ],
+          [
+            [
+              10,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-2"
+            ],
+            [
+              13,
+              "1"
+            ]
+          ],
+          [
+            [
+              12,
+              "-5"
+            ],
+            [
+              14,
+              "1"
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "pure_minus_G_orbit_rank": {
+    "rank": 9,
+    "selected_columns": [
+      0,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "selected_rows": [
+      55,
+      68,
+      69,
+      79,
+      80,
+      90,
+      110,
+      120,
+      125
+    ],
+    "nonzero_minor": "1",
+    "all_column_relations": [
+      [
+        [
+          1,
+          "1"
+        ]
+      ],
+      [
+        [
+          2,
+          "1"
+        ]
+      ],
+      [
+        [
+          3,
+          "1"
+        ]
+      ],
+      [
+        [
+          4,
+          "1"
+        ]
+      ],
+      [
+        [
+          12,
+          "-2"
+        ],
+        [
+          13,
+          "1"
+        ]
+      ],
+      [
+        [
+          12,
+          "-5"
+        ],
+        [
+          14,
+          "1"
+        ]
+      ]
+    ]
+  },
+  "pure_minus_G_H_stabilizer_dimensions": [
+    6,
+    7
+  ],
+  "pure_character_unipotent_group_certificates": [
+    {
+      "stratum": "plus_general",
+      "unipotent_dimension": 6,
+      "Lie_generator_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "five_by_five_generators": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "strict_upper_triangular_basis_order_zero_based": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "nonzero_Lie_brackets": [
+        [
+          6,
+          10,
+          [
+            [
+              9,
+              "-1"
+            ]
+          ]
+        ],
+        [
+          7,
+          10,
+          [
+            [
+              8,
+              "-1"
+            ]
+          ]
+        ]
+      ],
+      "exact_exponential_action_verified": true
+    },
+    {
+      "stratum": "plus_u_equals_minus_two_v",
+      "unipotent_dimension": 7,
+      "Lie_generator_indices": [
+        0,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "five_by_five_generators": [
+        [
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "strict_upper_triangular_basis_order_zero_based": [
+        2,
+        4,
+        3,
+        0,
+        1
+      ],
+      "nonzero_Lie_brackets": [
+        [
+          0,
+          6,
+          [
+            [
+              5,
+              "-2"
+            ]
+          ]
+        ],
+        [
+          0,
+          7,
+          [
+            [
+              6,
+              "-1"
+            ]
+          ]
+        ],
+        [
+          0,
+          8,
+          [
+            [
+              9,
+              "-1"
+            ]
+          ]
+        ],
+        [
+          6,
+          10,
+          [
+            [
+              9,
+              "-1"
+            ]
+          ]
+        ],
+        [
+          7,
+          10,
+          [
+            [
+              8,
+              "-1"
+            ]
+          ]
+        ]
+      ],
+      "exact_exponential_action_verified": true
+    },
+    {
+      "stratum": "plus_u_equals_v",
+      "unipotent_dimension": 7,
+      "Lie_generator_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "five_by_five_generators": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "strict_upper_triangular_basis_order_zero_based": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "nonzero_Lie_brackets": [
+        [
+          5,
+          11,
+          [
+            [
+              9,
+              "-1"
+            ]
+          ]
+        ],
+        [
+          6,
+          10,
+          [
+            [
+              9,
+              "-1"
+            ]
+          ]
+        ],
+        [
+          6,
+          11,
+          [
+            [
+              8,
+              "-1"
+            ]
+          ]
+        ],
+        [
+          7,
+          10,
+          [
+            [
+              8,
+              "-1"
+            ]
+          ]
+        ]
+      ],
+      "exact_exponential_action_verified": true
+    },
+    {
+      "stratum": "minus",
+      "unipotent_dimension": 4,
+      "Lie_generator_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "five_by_five_generators": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "strict_upper_triangular_basis_order_zero_based": [
+        1,
+        0,
+        2,
+        3,
+        4
+      ],
+      "nonzero_Lie_brackets": [
+        [
+          2,
+          4,
+          [
+            [
+              1,
+              "-2"
+            ]
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            [
+              2,
+              "-1"
+            ]
+          ]
+        ]
+      ],
+      "exact_exponential_action_verified": true
+    }
+  ],
+  "pure_plus_group_form": "U semidirect S in G; U semidirect graph(c*chi=1) in H",
+  "pure_minus_group_form": "U semidirect S in G; U semidirect graph(c/chi=1) in H",
+  "zero_character_Weyl_generators": [
+    [
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "all_eight_Weyl_actions_and_lifts": [
+    {
+      "word": "1",
+      "action": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "lift": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    {
+      "word": "1s",
+      "action": [
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      "lift": [
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    {
+      "word": "1r",
+      "action": [
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "lift": [
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    {
+      "word": "1sr",
+      "action": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "lift": [
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "word": "1rs",
+      "action": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "lift": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    {
+      "word": "1srs",
+      "action": [
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "lift": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "word": "1rsr",
+      "action": [
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ]
+      ],
+      "lift": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "word": "1srsr",
+      "action": [
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ]
+      ],
+      "lift": [
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "all_displayed_zero_character_boundary_stabilizers": [
+    {
+      "plane": 1,
+      "zero_character_Euler_row": [
+        [
+          19,
+          "w"
+        ],
+        [
+          45,
+          "-2*w"
+        ],
+        [
+          52,
+          "-5*w"
+        ],
+        [
+          62,
+          "-w"
+        ],
+        [
+          77,
+          "-w"
+        ],
+        [
+          82,
+          "-3*w"
+        ],
+        [
+          93,
+          "2*w"
+        ],
+        [
+          95,
+          "w"
+        ]
+      ],
+      "nonzero_condition": [
+        "w"
+      ],
+      "all_nonzero_points_full_G_stabilizer": "T3",
+      "Weyl_tests": [
+        {
+          "Weyl_word": "1s",
+          "projective_fixed_ideal": [
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1r",
+          "projective_fixed_ideal": [
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1sr",
+          "projective_fixed_ideal": [
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rs",
+          "projective_fixed_ideal": [
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srs",
+          "projective_fixed_ideal": [
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rsr",
+          "projective_fixed_ideal": [
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srsr",
+          "projective_fixed_ideal": [
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        }
+      ]
+    },
+    {
+      "plane": 2,
+      "zero_character_Euler_row": [
+        [
+          19,
+          "w"
+        ],
+        [
+          45,
+          "-2*w"
+        ],
+        [
+          52,
+          "-5*w"
+        ],
+        [
+          62,
+          "-w"
+        ],
+        [
+          77,
+          "-w"
+        ],
+        [
+          82,
+          "v"
+        ],
+        [
+          93,
+          "2*w"
+        ],
+        [
+          95,
+          "w"
+        ]
+      ],
+      "nonzero_condition": [
+        "v",
+        "w"
+      ],
+      "all_nonzero_points_full_G_stabilizer": "T3",
+      "Weyl_tests": [
+        {
+          "Weyl_word": "1s",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1r",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1sr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rsr",
+          "projective_fixed_ideal": [
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": "w",
+          "exceptional_H_scalar": "-1"
+        },
+        {
+          "Weyl_word": "1srsr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        }
+      ]
+    },
+    {
+      "plane": 3,
+      "zero_character_Euler_row": [
+        [
+          19,
+          "w"
+        ],
+        [
+          45,
+          "-v"
+        ],
+        [
+          52,
+          "-2*v - w"
+        ],
+        [
+          62,
+          "-w"
+        ],
+        [
+          77,
+          "-w"
+        ],
+        [
+          82,
+          "-v - w"
+        ],
+        [
+          93,
+          "v"
+        ],
+        [
+          95,
+          "w"
+        ]
+      ],
+      "nonzero_condition": [
+        "v",
+        "w"
+      ],
+      "all_nonzero_points_full_G_stabilizer": "T3",
+      "Weyl_tests": [
+        {
+          "Weyl_word": "1s",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1r",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1sr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rsr",
+          "projective_fixed_ideal": [
+            "(v - w)*(v + w)",
+            "w*(v + w)"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": "v + w",
+          "exceptional_H_scalar": "-1"
+        },
+        {
+          "Weyl_word": "1srsr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        }
+      ]
+    },
+    {
+      "plane": 4,
+      "zero_character_Euler_row": [
+        [
+          19,
+          "w"
+        ],
+        [
+          45,
+          "-2*(v - w)"
+        ],
+        [
+          52,
+          "-4*v + 3*w"
+        ],
+        [
+          62,
+          "-w"
+        ],
+        [
+          77,
+          "-w"
+        ],
+        [
+          82,
+          "-4*v + 5*w"
+        ],
+        [
+          93,
+          "v"
+        ],
+        [
+          95,
+          "w"
+        ]
+      ],
+      "nonzero_condition": [
+        "v",
+        "w"
+      ],
+      "all_nonzero_points_full_G_stabilizer": "T3",
+      "Weyl_tests": [
+        {
+          "Weyl_word": "1s",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1r",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1sr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rsr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srsr",
+          "projective_fixed_ideal": [
+            "(v - w)*(v + w)",
+            "w*(v - w)"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": "v - w",
+          "exceptional_H_scalar": "-1"
+        }
+      ]
+    },
+    {
+      "plane": 5,
+      "zero_character_Euler_row": [
+        [
+          19,
+          "w"
+        ],
+        [
+          45,
+          "-2*w"
+        ],
+        [
+          52,
+          "-5*w"
+        ],
+        [
+          62,
+          "-w"
+        ],
+        [
+          77,
+          "-w"
+        ],
+        [
+          82,
+          "-3*w"
+        ],
+        [
+          93,
+          "v"
+        ],
+        [
+          95,
+          "w"
+        ]
+      ],
+      "nonzero_condition": [
+        "v",
+        "w"
+      ],
+      "all_nonzero_points_full_G_stabilizer": "T3",
+      "Weyl_tests": [
+        {
+          "Weyl_word": "1s",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1r",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1sr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rsr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srsr",
+          "projective_fixed_ideal": [
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": "w",
+          "exceptional_H_scalar": "-1"
+        }
+      ]
+    },
+    {
+      "plane": 6,
+      "zero_character_Euler_row": [
+        [
+          19,
+          "w"
+        ],
+        [
+          45,
+          "-2*(v - w)"
+        ],
+        [
+          52,
+          "-2*v - w"
+        ],
+        [
+          62,
+          "-w"
+        ],
+        [
+          77,
+          "-w"
+        ],
+        [
+          82,
+          "-2*v + w"
+        ],
+        [
+          93,
+          "v"
+        ],
+        [
+          95,
+          "w"
+        ]
+      ],
+      "nonzero_condition": [
+        "v",
+        "w"
+      ],
+      "all_nonzero_points_full_G_stabilizer": "T3",
+      "Weyl_tests": [
+        {
+          "Weyl_word": "1s",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1r",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1sr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rsr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srsr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": "v",
+          "exceptional_H_scalar": "-1"
+        }
+      ]
+    },
+    {
+      "plane": 7,
+      "zero_character_Euler_row": [
+        [
+          19,
+          "w"
+        ],
+        [
+          45,
+          "-v"
+        ],
+        [
+          52,
+          "-4*v + 3*w"
+        ],
+        [
+          62,
+          "-w"
+        ],
+        [
+          77,
+          "-w"
+        ],
+        [
+          82,
+          "-2*v + w"
+        ],
+        [
+          93,
+          "v"
+        ],
+        [
+          95,
+          "w"
+        ]
+      ],
+      "nonzero_condition": [
+        "v",
+        "w"
+      ],
+      "all_nonzero_points_full_G_stabilizer": "T3",
+      "Weyl_tests": [
+        {
+          "Weyl_word": "1s",
+          "projective_fixed_ideal": [
+            "(v - w)*(v + w)",
+            "w*(v - w)"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": "v - w",
+          "exceptional_H_scalar": "-1"
+        },
+        {
+          "Weyl_word": "1r",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1sr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srs",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rsr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srsr",
+          "projective_fixed_ideal": [
+            "v**2",
+            "v*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        }
+      ]
+    },
+    {
+      "plane": 8,
+      "zero_character_Euler_row": [
+        [
+          19,
+          "u"
+        ],
+        [
+          45,
+          "-2*w"
+        ],
+        [
+          52,
+          "-5*w"
+        ],
+        [
+          62,
+          "-w"
+        ],
+        [
+          77,
+          "-w"
+        ],
+        [
+          82,
+          "-3*w"
+        ],
+        [
+          93,
+          "2*w"
+        ],
+        [
+          95,
+          "w"
+        ]
+      ],
+      "nonzero_condition": [
+        "u",
+        "w"
+      ],
+      "all_nonzero_points_full_G_stabilizer": "T3",
+      "Weyl_tests": [
+        {
+          "Weyl_word": "1s",
+          "projective_fixed_ideal": [
+            "u**2",
+            "u*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1r",
+          "projective_fixed_ideal": [
+            "u**2",
+            "u*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1sr",
+          "projective_fixed_ideal": [
+            "u**2",
+            "u*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rs",
+          "projective_fixed_ideal": [
+            "u**2",
+            "u*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srs",
+          "projective_fixed_ideal": [
+            "u**2",
+            "u*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1rsr",
+          "projective_fixed_ideal": [
+            "u**2",
+            "u*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": null,
+          "exceptional_H_scalar": null
+        },
+        {
+          "Weyl_word": "1srsr",
+          "projective_fixed_ideal": [
+            "u*w",
+            "w**2"
+          ],
+          "nonzero_fixed_points_in_G_stabilizer": false,
+          "nonzero_projectively_fixed_exception": "w",
+          "exceptional_H_scalar": "-1"
+        }
+      ]
+    }
+  ],
+  "H_boundary_finite_involutions": [
+    {
+      "Weyl_word": "1s",
+      "five_by_five_lift": [
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "square_is_projective_identity": true,
+      "H_scalar": "-1"
+    },
+    {
+      "Weyl_word": "1rsr",
+      "five_by_five_lift": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "square_is_projective_identity": true,
+      "H_scalar": "-1"
+    },
+    {
+      "Weyl_word": "1srsr",
+      "five_by_five_lift": [
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "I",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "square_is_projective_identity": true,
+      "H_scalar": "-1"
+    }
+  ],
+  "H_boundary_exception_table": [
+    {
+      "plane": 2,
+      "factor": "w",
+      "Weyl_word": "1rsr"
+    },
+    {
+      "plane": 3,
+      "factor": "v + w",
+      "Weyl_word": "1rsr"
+    },
+    {
+      "plane": 4,
+      "factor": "v - w",
+      "Weyl_word": "1srsr"
+    },
+    {
+      "plane": 5,
+      "factor": "w",
+      "Weyl_word": "1srsr"
+    },
+    {
+      "plane": 6,
+      "factor": "v",
+      "Weyl_word": "1srsr"
+    },
+    {
+      "plane": 7,
+      "factor": "v - w",
+      "Weyl_word": "1s"
+    },
+    {
+      "plane": 8,
+      "factor": "w",
+      "Weyl_word": "1srsr"
+    }
+  ],
+  "H_boundary_exceptional_full_group": "T3 semidirect mu2; H scalar of generator -1",
+  "zero_tensor_full_G_H_stabilizers": [
+    "G",
+    "H"
+  ],
+  "all_parameter_G_isomorphism_criterion_nonzero_character": "Zprime=Z, Aprime=xi*A, Bprime=xi^(-1)*B for some xi!=0",
+  "all_parameter_H_isomorphism_criterion_nonzero_character": "Zprime=c*Z, Aprime=c*xi*A, Bprime=c*xi^(-1)*B for some c,xi!=0",
+  "all_parameter_G_isomorphism_criterion_zero_character": "Zprime=W*Z for one of eight W",
+  "all_parameter_H_isomorphism_criterion_zero_character": "Zprime=c*W*Z for c!=0 and one of eight W",
+  "character_nonzero_to_zero_transporter_impossible_by_torus_rank": [
+    2,
+    3
+  ],
+  "component_invariant_function_fields": [
+    {
+      "plane": 1,
+      "G": "C(v/u,w)",
+      "H": "C(v/u)"
+    },
+    {
+      "plane": 2,
+      "G": "C(v,w)",
+      "H": "C(v/w)"
+    },
+    {
+      "plane": 3,
+      "G": "C(v,w)",
+      "H": "C(v/w)"
+    },
+    {
+      "plane": 4,
+      "G": "C(v,w)",
+      "H": "C(v/w)"
+    },
+    {
+      "plane": 5,
+      "G": "C(v,w)",
+      "H": "C(v/w)"
+    },
+    {
+      "plane": 6,
+      "G": "C(v,w)",
+      "H": "C(v/w)"
+    },
+    {
+      "plane": 7,
+      "G": "C(v,w)",
+      "H": "C(v/w)"
+    },
+    {
+      "plane": 8,
+      "G": "C(u,w)",
+      "H": "C(u/w)"
+    }
+  ],
+  "S_open_H_orbit_parameter_spaces": [
+    "P1[u:v]",
+    "P1[v:w]",
+    "P1[v:w]",
+    "P1[v:w]",
+    "P1[v:w]",
+    "P1[v:w]",
+    "P1[v:w]",
+    "P1[u:w]"
+  ],
+  "normalized_cross_family_H_identifications": [
+    {
+      "family": 2,
+      "D1_character_coordinates": [
+        1,
+        0
+      ],
+      "family_v_over_w": -3
+    },
+    {
+      "family": 3,
+      "D1_character_coordinates": [
+        -1,
+        1
+      ],
+      "family_v_over_w": 2
+    },
+    {
+      "family": 4,
+      "D1_character_coordinates": [
+        -4,
+        1
+      ],
+      "family_v_over_w": 2
+    },
+    {
+      "family": 5,
+      "D1_character_coordinates": [
+        0,
+        1
+      ],
+      "family_v_over_w": 2
+    },
+    {
+      "family": 6,
+      "D1_character_coordinates": [
+        -2,
+        1
+      ],
+      "family_v_over_w": 2
+    },
+    {
+      "family": 7,
+      "D1_character_coordinates": [
+        -2,
+        1
+      ],
+      "family_v_over_w": 2
+    }
+  ],
+  "all_cross_family_intersections_meeting_exact_S_open": [
+    {
+      "planes": [
+        1,
+        2
+      ],
+      "common_linear_space_columns": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "-2",
+          "-5",
+          "-1",
+          "-1",
+          "-3",
+          "0",
+          "2",
+          "1"
+        ]
+      ]
+    },
+    {
+      "planes": [
+        1,
+        3
+      ],
+      "common_linear_space_columns": [
+        [
+          "-1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "-2",
+          "-5",
+          "-1",
+          "-1",
+          "-3",
+          "0",
+          "2",
+          "1"
+        ]
+      ]
+    },
+    {
+      "planes": [
+        1,
+        4
+      ],
+      "common_linear_space_columns": [
+        [
+          "-4",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "-2",
+          "-5",
+          "-1",
+          "-1",
+          "-3",
+          "0",
+          "2",
+          "1"
+        ]
+      ]
+    },
+    {
+      "planes": [
+        1,
+        5
+      ],
+      "common_linear_space_columns": [
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "-2",
+          "-5",
+          "-1",
+          "-1",
+          "-3",
+          "0",
+          "2",
+          "1"
+        ]
+      ]
+    },
+    {
+      "planes": [
+        1,
+        6
+      ],
+      "common_linear_space_columns": [
+        [
+          "-2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "-2",
+          "-5",
+          "-1",
+          "-1",
+          "-3",
+          "0",
+          "2",
+          "1"
+        ]
+      ]
+    },
+    {
+      "planes": [
+        1,
+        7
+      ],
+      "common_linear_space_columns": [
+        [
+          "-2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "-2",
+          "-5",
+          "-1",
+          "-1",
+          "-3",
+          "0",
+          "2",
+          "1"
+        ]
+      ]
+    },
+    {
+      "planes": [
+        6,
+        7
+      ],
+      "common_linear_space_columns": [
+        [
+          "-2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "-2",
+          "-5",
+          "-1",
+          "-1",
+          "-3",
+          "0",
+          "2",
+          "1"
+        ]
+      ]
+    }
+  ],
+  "D6_D7_intersection_on_S_open": "v=2*w, included in the D1-D6-D7 triple point",
+  "displayed_family_complement_classified": false,
+  "source_sha256": {
+    "scripts/verify_fivefold_skew_moduli.py": "9418aa259d1aa777d366188252bf2c838404ae080a03050b1f167aa46405239d",
+    "scripts/verify_fivefold_skew_torus.py": "54551e4d09223ed8c8f202fe29a7452b146c40da1dd2ec54789dab951a65de87",
+    "scripts/verify_fivefold_ef_global.py": "a302a4ff84483c045974b801334c9571cb9075bb6b7699b40b504ba2c509e246",
+    "scripts/verify_fivefold_constant_strata.py": "76ad929e785a053b75022378af8e2927149b51fcb321e9a61aee0aaf46344a05"
+  }
+}

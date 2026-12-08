@@ -1,0 +1,269 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.43
+\section{E/F交点の二つの低次元形式枝と共通交叉}
+\label{sec:fivefold-ef-lower-branches}
+
+第\ref{sec:fivefold-ef-intersection-local}節の点 $q$ と七法基底 $N_0,\ldots,N_6$ を用いる。
+最高次元形式枝は既知成分 $Z_1$ の正則十六次元完成環である。
+本節では、接錐に現れた残り二つの三平面を実際の三変数族へ積分し、
+二つの正則十五次元形式枝と、これら三枝の共通交叉を決定する。
+二つの正則標本を既知E/F二平面へ全Euler係数で共役することにより、
+これらの形式枝がそれぞれ $C^E_{15},C^F_{15}$ に属することも証明する。
+さらに、七法模型の指定された二座標閉制限については全idealとprimary分解を求める。
+全七法idealの分解、全形式枝の尽性、元の交点での各大域成分の単枝性は、
+これらの結論に含めない。
+
+\subsection{二つの三変数Poisson族}
+
+$B(a,w)=q+aN_0+4wN_1$ とし、
+\begin{align}
+ \Upsilon(a,w,u)
+   &=B(a,w)+uN_4+\frac{wu}{2}E_{54}
+                +\frac{au}{8}E_{106}-\frac{u^2(w-5)}8E_{32},
+                \label{eq:fivefold-ef-lower-U-family}\\
+ \Theta(a,w,t)
+   &=B(a,w)+tN_6-wtE_{32}
+                \label{eq:fivefold-ef-lower-T-family}
+\end{align}
+と置く。ここで $E_{54},E_{106}$ は第一重み二、$E_{32}$ は第一重み四であり、
+全て既存の選択像基底 $\mathcal B_{\ge0}$ に入る。
+
+\begin{proposition}\label{prop:fivefold-ef-lower-actual-families}
+両族は全パラメータで内在的Jacobi恒等式を満たす。
+原点における三つの法微分は、それぞれ
+\[
+       (N_0,4N_1,N_4),\qquad (N_0,4N_1,N_6)
+\]
+であり、十二軌道方向との和は十五次元である。
+両族の標本 $(a,w,u)=(2,0,3)$、$(a,w,t)=(2,0,3)$ では
+\[
+ \dim T\mathcal P_5=15,\qquad \dim Gq=13,\qquad\dim Hq=14,
+ \qquad\operatorname{rank}d(H\times\text{族})=15
+\]
+となる。
+\end{proposition}
+\begin{proof}
+表示された全Euler係数を用いて、各々 $\Q[a,w,u]$、$\Q[a,w,t]$ 上で
+Schouten括弧の全係数が零であることを確認する。
+像補正が二次以上なので、原点での法微分は表示通りである。
+全百二十六Jacobi列、全十五Lie列、スカラー列と族微分列を用いた
+有理数上の非零小行列式と全列関係式が、全ての階数を証明する。
+\end{proof}
+
+\subsection{同じ最小形式模型における三枝と交叉ideal}
+
+既存の四変数族 $\Psi(a,c,d,w)$ に合わせ、最小七法座標を
+\[
+       (a,w,c,d,u,v,t),\qquad
+       (x_0,x_1,x_2,x_3,x_4,x_5,x_6)=(a,b,c,d,u,v,t)
+\]
+と取る。ここで
+\begin{equation}\label{eq:fivefold-ef-lower-base-change}
+ b=w\left(3c+4-\frac{3ad}{(c+1)w+2}\right)
+\end{equation}
+であり、原点で $\partial b/\partial w=4$ だから形式座標変換である。
+全像変数を消去したidealを
+$I\subset R=\C[[a,w,c,d,u,v,t]]$ と書く。
+
+\begin{theorem}\label{thm:fivefold-ef-three-known-branches}
+全完成環 $\C[[s_1,\ldots,s_{12}]]\widehat\otimes R/I$ は、
+少なくとも次の三つの形式枝を持つ。
+\[
+\begin{array}{c|c|c}
+\text{枝}&R\text{ 内の素ideal}&\text{全次元}\\\hline
+Z_1&P_Z=(u,v,t)&16\\
+\Upsilon\ (C^E_{15})&P_U=(c,d,v,t)&15\\
+\Theta\ (C^F_{15})&P_T=(c,d,u,v)&15
+\end{array}
+\]
+三枝はいずれも被約枝として正則であり、任意の二枝のスキーム論的交叉は同じ
+正則十四次元形式スキームである。そのidealは
+\begin{equation}\label{eq:fivefold-ef-common-intersection-ideal}
+ P_Z+P_U=P_Z+P_T=P_U+P_T=(c,d,u,v,t)
+\end{equation}
+であり、実際の族 $B(a,w)$ の十二軌道飽和で与えられる。
+三枝交叉も同じ形式スキームである。
+括弧内の大域成分への帰属は後述の
+命題\ref{prop:fivefold-ef-lower-global-identification}で証明する。
+\end{theorem}
+\begin{proof}
+全81変数模型からの像消去は一意である。
+四族 $\Psi$ の法座標は正確に $(a,b,c,d,0,0,0)$ であり、
+二つの三族の法座標は正確に
+$(a,4w,0,0,u,0,0)$、$(a,4w,0,0,0,0,t)$ である。
+従って同じ形式座標\eqref{eq:fivefold-ef-lower-base-change}において、
+三つの実族の形式像は表示した三素idealの商となる。
+これは接平面だけを比較した結果ではない。
+原点の軌道と法微分が独立なので、全実飽和の形式像には十二平滑因子を戻せる。
+
+$P_Z$ が唯一の四次元最小素であることは、
+定理\ref{thm:fivefold-ef-intersection-dimension-sixteen}と
+定理\ref{thm:fivefold-ef-sixteen-component-is-Z1}による。
+$I\subset P_U$ に対し $P_U$ より真に小さい最小素があれば、
+正則局所環 $R$ の次元公式からその商は少なくとも四次元になる。
+それは $P_Z$ でなければならないが、$u\in P_Z\setminus P_U$ により不可能である。
+従って $P_U$ 自身が最小素である。$P_T$ も同様である。
+それぞれの商は三変数形式冪級数環なので、全枝は正則十五次元となる。
+最後に、三つの素idealの和を取れば\eqref{eq:fivefold-ef-common-intersection-ideal}を得る。
+\end{proof}
+
+この定理は三つの最小素の存在と交叉を決定する。
+他の最小素が存在しないこと、またはこれらの枝に付随する全primary成分を
+決定したという主張ではない。
+特に「正則な形式枝」は被約商 $R/P_i$ の正則性を意味し、
+全Poissonスキームが交点で被約または正則であることを意味しない。
+
+\subsection{閉制限 \texorpdfstring{$c=d=0$}{c=d=0} の全環とprimary分解}
+
+\begin{theorem}\label{thm:fivefold-ef-closed-two-base-primary}
+全七法模型に $c=d=0$ を課した完成環は
+\begin{equation}\label{eq:fivefold-ef-closed-two-base-ring}
+ \frac{\C[[a,w,u,v,t]]}{(ut,uv,tv,v^2,av)}
+\end{equation}
+である。十二軌道因子を戻した閉制限の全次元は十五である。
+閉制限idealのirredundant primary分解は
+\begin{equation}\label{eq:fivefold-ef-closed-two-base-primary}
+ (ut,uv,tv,v^2,av)
+       =(u,v)\cap(v,t)\cap(a,u,t,v^2)
+\end{equation}
+であり、最後のprimary成分は埋込素 $(a,u,t,v)$ に対応する。
+nilradicalは $\bar v$ で生成され、平方零であり、
+$\C[[w]]$ 上階数一の自由加群である。
+その支持は十二軌道因子を除いて一次元、戻して十三次元となる。
+\end{theorem}
+\begin{proof}
+第一重み零の像変数は三十七個、重み二の像は二十八個、重み四の像は九個である。
+第一重み零の全方程式は正重み変数に依存しない。
+既存の全 $\Psi$ 恒等式と零重み像に対する可逆Jacobianから、
+その全解は四変数基底上で一意に決まる。
+$c=d=0$ では $\Psi(a,0,0,w)=B(a,w)$ なので、三十七像変数は全て零になる。
+
+残るテンソルを
+\[
+ B(a,w)+uN_4+vN_5+tN_6+
+   \sum_{\substack{i\in\mathcal B\,;\,\lambda_i=2}}y_iE_i+
+   \sum_{\substack{i\in\mathcal B\,;\,\lambda_i=4}}z_iE_i
+\]
+と書く。重み二の像方程式は $y$ に関して線形であり、
+その二十八次係数行列は原点で可逆である。
+従って $y$ は $u,v$ の一次式として有理的に解ける。
+次に、重み四の九像方程式は $z$ に関して線形で、右辺は $t$ と $u,v$ の二次式である。
+この係数行列も原点で可逆なので、九変数を同じく有理的に消去できる。
+これらは正重みの全次数を尽くしており、有限jetによる打切りではない。
+
+得られる全Eulerテンソルの分母は原点で可逆である。
+これを全Jacobi係数へ代入し、全係数の分子idealを有理数上で比較すると、
+正確に
+\[
+ \bigl(ut(w-3)(w-2)^2,\ uv(w-3)(w-2),\ tv(w-3),\ v^2(w-3),\ av\bigr)
+\]
+となる。$w-2,w-3$ は原点で単元なので、
+完成環は\eqref{eq:fivefold-ef-closed-two-base-ring}に一致する。
+二つの像行列、全有理解、二次補正、全残余係数とidealの相互比較を証明書へ収める。
+
+式\eqref{eq:fivefold-ef-closed-two-base-primary}は正確なideal交叉で確認できる。
+最初の二つは三次元の線形素idealである。
+最後の商は $\C[[w,v]]/(v^2)$ なので $(a,u,t,v)$-primaryであり、
+この成分を除くと $v$ 自身が交叉に入るため分解はirredundantである。
+nilradicalの零化ideal（annihilator）は $(a,u,t,v)$ であり、
+$\bar v\C[[w]]$ という表示と支持次元が従う。
+\end{proof}
+
+閉制限の冪零元が全七法環の冪零元から来るとは限らない。
+従って、このprimary分解をそのまま全Poisson完成環のprimary分解へ移してはならない。
+一方、もし全被約枝が定理\ref{thm:fivefold-ef-three-known-branches}の三つで尽くされるなら、
+全七法環は非被約でなければならない。
+実際、三つの素idealは全て $v$ を含むが、全七法環の接次元は七であり、
+$I\subset\mathfrak m^2$ なので $v\notin I$ である。
+これは枝の尽性を仮定した帰結であり、現時点で全非被約性を確定したものではない。
+
+\subsection{既知E/F成分への明示的帰属}
+
+両三族の $H$ 飽和閉包は、命題\ref{prop:fivefold-ef-lower-actual-families}の
+全正則標本と実族の階数十五により、全十五次元大域成分である。
+その二成分は相異なる。
+これを見るため、行列単位を一始まりで書いて
+\[
+ N=e_{15}+e_{24},\qquad R=e_{34},\qquad T=e_{35}
+\]
+とする。$\Upsilon$ の $u\ne0$ では、全族を固定する加法群二方向を
+\[
+                       N+2R,\qquad uT+8R
+\]
+と取れる。$\Theta$ では $N,R$ と取れる。
+各対の二行列の全積は零であり、実際に全パラメータのLie作用が零になる。
+標本の $G$ 軌道次元十三から、一般安定化単位群は正確にこれらの $\mathbb G_a^2$ である。
+二次対称形式を
+$S_0=\begin{psmallmatrix}0&1\\1&0\end{psmallmatrix}$ とすると、
+共変ベクトルの二次値は前者で $16u\ne0$、後者で零となる。
+補題\ref{lem:fivefold-square-zero-pencil-isotropy}の不変量により
+両一般安定化は共役でなく、二成分は異なる。
+
+群型の一致に加え、次の全Euler共役によって帰属を確定できる。
+
+\begin{proposition}\label{prop:fivefold-ef-lower-global-identification}
+$\eta=\sqrt3$、$\zeta=\sqrt6$ とし、
+\begin{align*}
+g_U&=
+\begin{pmatrix}
+ -2+4\eta/3&2-\eta&0&0&0\\
+ -\eta/2-3/4&3\eta/8+3/4&0&0&0\\
+ 3/2-\eta&-3/2+3\eta/4&-18&0&\eta/12\\
+ 0&0&0&3/4+\eta/2&1+\eta/2\\
+ 0&0&0&2-4\eta/3&8/3-4\eta/3
+\end{pmatrix},\\[2mm]
+g_T&=
+\begin{pmatrix}
+ 1/2&1/2&0&0&0\\
+ \zeta/8&-\zeta/8&0&0&0\\
+ \zeta/4&-\zeta/4&\zeta&0&0\\
+ 0&0&0&1&1\\
+ 0&0&0&2\zeta/3&-2\zeta/3
+\end{pmatrix}
+\end{align*}
+と置く。両行列は $\omega$ を保存し、根基上の倍率と行列式はそれぞれ
+\[
+                   \rho_U=\det(g_U)=-18,\qquad
+                   \rho_T=\det(g_T)=\sqrt6
+\]
+である。全Eulerテンソルとして
+\begin{align}
+ g_U^*\Upsilon(2,0,3)
+    &=-\frac1{36}\Pi_E(-8,-24+8\sqrt3),
+       \label{eq:fivefold-ef-lower-U-identification}\\
+ g_T^*\Theta(2,0,3)
+    &=\frac{4\sqrt6}{3}\Pi_F\!\left(\frac{\sqrt6}{3},-\frac54\right)
+       \label{eq:fivefold-ef-lower-T-identification}
+\end{align}
+が成り立つ。従って
+\[
+ \overline{H\cdot\Upsilon(\mathbb A^3)}=C^E_{15},\qquad
+ \overline{H\cdot\Theta(\mathbb A^3)}=C^F_{15}.
+\]
+定理\ref{thm:fivefold-ef-three-known-branches}の $P_U,P_T$ は、
+それぞれ既知E/F成分に属する正則形式枝である。
+\end{proposition}
+
+\begin{proof}
+行列を直接掛けて $g_i^{\mathsf T}\omega g_i=\omega$ と
+$\det(g_i)=\rho_i$ を確認する。
+既存二平面の全係数を再構成し、百二十六Euler座標の作用を計算すると
+式\eqref{eq:fivefold-ef-lower-U-identification}、
+\eqref{eq:fivefold-ef-lower-T-identification}を得る。
+この計算はアフィンチャートのPoisson同型だけではなく、射影的群作用による等式である。
+
+両三族のH飽和閉包は既に十五次元大域成分であることを証明した。
+各標本の全接次元が十五なので、その点を通る大域成分は一つだけである。
+表示の非零スカラー倍をH作用に吸収すれば、その点は既知E/F成分にも属する。
+従ってH飽和閉包はそれぞれ $C^E_{15},C^F_{15}$ と一致する。
+全実族が該当成分に入るため、その原点での形式像 $P_U,P_T$ も該当成分の形式枝となる。
+\end{proof}
+
+この帰属は、元の交点におけるE/F成分の完成がそれぞれこの一枝だけであることを
+主張しない。同じ大域成分の他の形式枝の有無を含め、全低次元枝の尽性、
+全七法idealとprimary構造は未決である。
+本節で得た二成分は既知E/F成分なので、大域成分下界三十三は変わらない。
+再現資産は \path{scripts/verify_fivefold_ef_lower_branches.py} と
+\path{certificates/fivefold_ef_lower_branches.json} である。
+像消去と全階数は $\Q$ 上、二つの明示共役は
+$\Q(\sqrt3,\sqrt6)$ 上で厳密に検証する。
