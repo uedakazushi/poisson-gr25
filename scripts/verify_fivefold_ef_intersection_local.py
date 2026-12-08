@@ -5,9 +5,11 @@ All 126 intrinsic Euler directions are retained. A verified two-torus
 splitting removes 12 orbit directions and, by the formal implicit-function
 argument, 33 negative-weight image variables. The remaining exact
 81-variable quadratic presentation has embedding dimension seven.
-Two- and three-jets give a genuine cubic and the local dimension bound
-15 <= dim <= 16. This does not assert the full initial ideal, primary
-decomposition, or the equality of tangent-cone planes with formal branches.
+Two- and three-jets give a genuine cubic and the local dimension upper
+bound 16. An exact rational four-parameter family attains this bound.
+Its smooth fixed branch and the degree-one top-dimensional initial support
+give a unique smooth dimension-16 formal branch and multiplicity one.
+The smaller branches and the full primary decomposition remain undetermined.
 """
 from argparse import ArgumentParser
 from collections import Counter
@@ -37,6 +39,12 @@ NORMALS=[
 ]
 NORMAL_WEIGHTS=[(0,-1),(0,0),(0,0),(0,1),(2,1),(2,2),(4,2)]
 SECTION_PAIRS=[(0,1),(0,2),(0,4),(1,2),(1,3),(1,4),(2,3),(2,4),(3,4)]
+FOUR_FAMILY_IMAGES=[
+    {10:1,41:2}, {13:1,15:1,41:1}, {14:1,47:2},
+    {19:1,45:-1,52:-2,77:-2}, {21:1}, {23:1}, {27:1},
+    {42:1}, {48:1}, {55:1,88:-2,99:2}, {56:1}, {91:1}, {94:1},
+]
+FOUR_FAMILY_IMAGE_WEIGHTS=[2,2,1,1,2,2,1,1,0,0,2,1,0]
 
 
 def encode(row):
@@ -173,6 +181,136 @@ def closed_family(qrow,E,lie,coordinates,normals):
     }
 
 
+def integrated_four_family(qrow,E,lie,D,normals):
+    """A whole rational family, verified in all intrinsic Euler directions.
+
+    The denominator is a unit at the origin. The correction vectors belong
+    to the already selected image complement, so the normal coordinates
+    are exactly (a,b,c,d,0,0,0), with db/dw=4 at the origin.
+    No finite-jet extrapolation enters this construction.
+    """
+    a,c,d,w=S.symbols('a c d w')
+    parameters=(a,c,d,w)
+    delta=(c+1)*w+2
+    h=a*d/(2*delta)
+    r=w*d/delta
+    b=w*(3*c+4-6*h)
+    coefficients=[
+        (c-2*h)*r*r/2, r*r, 2*r, (2*h-3*c-4)*r/2,
+        -2*w*h*r*r, (c+1-2*h)*r*r, -2*(1+w*h)*r,
+        (b-6)*r, S.Integer(0), h, -(c+1)*r*r, 2*r, 2*w*h,
+    ]
+    family={i:S.Rational(str(v)) for i,v in qrow.items()}
+    for scalar,n in zip((a,b,c,d),normals[:4]):
+        L.accumulate(family,n,scalar)
+    for scalar,n in zip(coefficients,FOUR_FAMILY_IMAGES):
+        L.accumulate(family,n,scalar)
+    family={i:S.factor(v) for i,v in family.items() if S.cancel(v)!=0}
+    gw=weights([1,-1,-1,-1,1],2)
+    hw=weights([1,0,0,-1,0],1)
+    assert all(i in D.selected for n in FOUR_FAMILY_IMAGES for i in n)
+    for n,weight in zip(FOUR_FAMILY_IMAGES,FOUR_FAMILY_IMAGE_WEIGHTS):
+        assert all(gw[i]==0 and hw[i]==weight for i in n)
+
+    # Multiply by a parameter scalar only: its Schouten differential is zero.
+    # The resulting tensor is polynomial over Q[a,c,d,w], and every chart
+    # coefficient of its full Jacobi tensor is checked in that exact ring.
+    context=flint.fmpq_mpoly_ctx.get(['a','c','d','w'])
+    numerator={}
+    for i,value in family.items():
+        poly=S.Poly(S.cancel(2*delta**3*value),*parameters)
+        numerator[i]=context.from_dict({m:F(str(v)) for m,v in poly.terms()})
+    assert not any(P.linearized(V.combine(numerator,E),V.combine(numerator,E)))
+    origin=dict.fromkeys(parameters,S.Integer(0))
+    origin_row={i:F(str(v.subs(origin))) for i,v in family.items() if v.subs(origin)}
+    assert origin_row==qrow
+    origin_derivatives=[]
+    for par,j,scale in [(a,0,1),(c,2,1),(d,3,1),(w,1,4)]:
+        row={i:F(str(S.diff(v,par).subs(origin))) for i,v in family.items()
+             if S.diff(v,par).subs(origin)}
+        assert row=={i:F(v)*scale for i,v in normals[j].items()}
+        origin_derivatives.append(row)
+    q=V.combine(qrow,E)
+    origin_orbit=[P.sparse_column(P.lie_derivative(v,q)) for v in lie]
+    _,origin_rank= X.G.rank_witness(origin_orbit+[P.sparse_column(q)]+
+        [P.sparse_column(V.combine(n,E)) for n in origin_derivatives])
+    assert origin_rank['rank']==16
+    # The earlier three-parameter family is the exact w=0 restriction.
+    old={i:S.Rational(str(v)) for i,v in qrow.items()}
+    for scalar,n in [(a,normals[0]),(c,normals[2]),(d,normals[3]),
+                     (a*d,{55:F(1,4),88:F(-1,2),99:F(1,2)})]:
+        L.accumulate(old,n,scalar)
+    assert all(S.cancel(family.get(i,0).subs(w,0)-old.get(i,0))==0
+               for i in set(family)|set(old))
+
+    sample_point=dict.fromkeys(parameters,S.Integer(1))
+    sample={i:F(str(v.subs(sample_point))) for i,v in family.items() if v.subs(sample_point)}
+    sq=V.combine(sample,E)
+    jd,jd_cert=X.G.rank_witness([P.sparse_column(P.linearized(sq,e)) for e in E])
+    orbit=[P.sparse_column(P.lie_derivative(v,sq)) for v in lie]
+    gg,gg_cert=X.G.rank_witness(orbit)
+    hh,hh_cert=X.G.rank_witness(orbit+[P.sparse_column(sq)])
+    derivatives=[]
+    for par in parameters:
+        row={i:F(str(S.diff(v,par).subs(sample_point))) for i,v in family.items()
+             if S.diff(v,par).subs(sample_point)}
+        derivatives.append(P.sparse_column(V.combine(row,E)))
+    total,total_cert=X.G.rank_witness(orbit+[P.sparse_column(sq)]+derivatives)
+    assert [126-len(jd),len(gg),len(hh),len(total)]==[16,12,13,16]
+    matrices=V.POSITIVE_ROOTS+[
+        {(j,i):value for (i,j),value in n.items()} for n in V.POSITIVE_ROOTS]
+    matrices += [{(2,j):1} for j in [0,1,3,4]]
+    matrices += [{(i,i):value for i,value in enumerate(row)} for row in V.DIAGONALS]
+    stabilizers=[]
+    for relation in gg.relations:
+        matrix=S.zeros(5)
+        for i,coefficient in relation.items():
+            for ij,value in matrices[i].items():
+                matrix[ij]+=S.Rational(str(coefficient))*value
+        stabilizers.append(matrix)
+    assert len(stabilizers)==3
+    assert all(left*right==right*left for left,right in combinations(stabilizers,2))
+    semisimple=stabilizers[0]+stabilizers[1]+3*stabilizers[2]
+    eigenvalues=[S.Rational(-12),S.Rational(81,4),S.Rational(73,4),
+                 S.Rational(-49,4),S.Rational(-57,4)]
+    lam=S.Symbol('lambda')
+    assert S.expand(semisimple.charpoly(lam).as_expr()-S.prod(lam-v for v in eigenvalues))==0
+    assert len(set(eigenvalues))==5
+    return {
+        'parameter_order':list(map(str,parameters)),
+        'domain':'D((c+1)*w+2) in A4',
+        'delta':str(delta),'h':str(h),'r':str(r),'normal_b':str(b),
+        'image_basis_Euler_coordinates':list(map(encode,FOUR_FAMILY_IMAGES)),
+        'image_basis_second_weights':FOUR_FAMILY_IMAGE_WEIGHTS,
+        'image_coefficients':list(map(lambda v:str(S.factor(v)),coefficients)),
+        'all_Euler_coefficients':[[i,str(v)] for i,v in sorted(family.items())],
+        'denominator_clearing_scalar':str(2*delta**3),
+        'cleared_numerator_parameter_monomials':sum(len(v) for v in numerator.values()),
+        'all_126_direction_Jacobi_identity_over_Q_a_c_d_w':True,
+        'origin_Euler_coefficients':encode(origin_row),
+        'origin_normal_derivatives':list(map(encode,origin_derivatives)),
+        'origin_H_and_family_rank':origin_rank,
+        'all_corrections_in_selected_Jacobi_image_complement':True,
+        'first_torus_fixes_entire_family':True,
+        'normal_coordinate_map_etale_at_origin_determinant_up_to_sign':4,
+        'old_three_parameter_family_is_w_zero':True,
+        'fixed_minimal_formal_branch_dimension':4,
+        'sample_parameter_values':['1','1','1','1'],
+        'sample_Euler_coefficients':encode(sample),
+        'sample_tangent_G_H_family_dimensions':[16,12,13,16],
+        'sample_full_Jacobi_rank':jd_cert,'sample_G_orbit_rank':gg_cert,
+        'sample_H_orbit_rank':hh_cert,'sample_H_and_family_rank':total_cert,
+        'sample_G_stabilizer_Lie_relations':list(map(encode,gg.relations)),
+        'sample_G_stabilizer_matrices':list(map(X.matrix_encode,stabilizers)),
+        'sample_G_stabilizer_is_abelian':True,
+        'sample_stabilizer_regular_semisimple_combination':[1,1,3],
+        'sample_stabilizer_combination_distinct_eigenvalues':list(map(str,eigenvalues)),
+        'sample_G_H_stabilizer_identity_components':'Gm^3',
+        'global_component_dimension':16,
+        'global_component_identification_with_previous_components':'undetermined',
+    }
+
+
 def compute(export=None):
     E,_,_,lie=C.C.chart_model()
     euler=L.Span()
@@ -258,17 +396,21 @@ def compute(export=None):
         nxt={tuple(max(a,int(j==i)) for j,a in enumerate(m)) for m in mons for i in prime}
         mons={m for m in nxt if not any(n!=m and all(a<=b for a,b in zip(n,m)) for n in nxt)}
     assert mons=={S.Poly(f,*x).monoms()[0] for f in radical}
+    top_plane_witnesses=[x[2]**2*x[4],x[2]*x[5],x[2]*x[6]]
+    assert all(gb3.reduce(f)[1]==0 for f in top_plane_witnesses)
     print('verified full tangent and two-torus splitting, quadratic and cubic initial equations',flush=True)
     model=full_quadratic_model(q,E,D,normals,gw,export)
     print('verified exact finite model:',model['finite_presentation_variable_count'],
           'variables,',model['independent_quadratic_generator_count'],'quadrics',flush=True)
     family=closed_family(row,E,lie,euler,normals)
+    four_family=integrated_four_family(row,E,lie,D,normals)
+    print('verified rational four-parameter family: full local dimension 16, smooth top branch',flush=True)
     sources=['verify_fivefold_ef_intersection_local.py','verify_fivefold_ef_linear_family.py',
              'verify_fivefold_lv_orbit_boundary.py','verify_fivefold_cubic_obstructions.py',
              'verify_fivefold_constant_strata.py','polyvectors.py',
              'verify_mixed_pj_seventh_local.py','verify_mixed_pj_seventh_probe.py']
     return {
-        'date':'2026-12-08','version':'v0.40','field':'Q',
+        'date':'2026-12-08','version':'v0.41','field':'Q',
         'original_t_s_j_z_ell_n_k':POINT,
         'original_full_Euler_coefficients':encode(source_row),
         'symplectic_linearization_matrix':X.matrix_encode(Q),
@@ -299,9 +441,17 @@ def compute(export=None):
         'radical_power_membership_witnesses':witnesses,
         'radical_coordinate_prime_variable_indices':primes,
         'radical_linear_space_dimensions':[4,3,3],
-        'full_local_dimension_bounds':[15,16],
-        'lower_bound_uses_known_distinct_E_F_global_components_through_point':True,
+        'full_local_dimension_bounds':[16,16],
+        'known_distinct_E_F_global_components_through_point':True,
+        'lower_bound_uses_integrated_four_family_and_twelve_orbit_directions':True,
         'closed_three_parameter_family':family,
+        'integrated_four_parameter_family':four_family,
+        'full_local_Hilbert_Samuel_multiplicity':1,
+        'unique_top_dimensional_formal_branch_dimension':16,
+        'unique_top_dimensional_formal_branch_is_regular':True,
+        'multiplicity_uses_initial_ideal_sandwich_and_generic_reduced_top_plane':True,
+        'top_plane_localization_unit_variable':'x2',
+        'top_plane_localization_membership_witnesses':list(map(str,top_plane_witnesses)),
         'full_initial_ideal_not_asserted':True,
         'full_formal_branches_and_primary_structure_undetermined':True,
         'source_sha256':{name:sha256((ROOT/'scripts'/name).read_bytes()).hexdigest() for name in sources},
@@ -318,4 +468,4 @@ if __name__=='__main__':
         CERTIFICATE.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     else:
         assert result==json.loads(CERTIFICATE.read_text())
-    print('PASS: E/F intersection full 81-variable germ, seven normals, genuine cubic, dimension 15..16.')
+    print('PASS: E/F intersection full germ, exact dimension 16, rational four-family, unique smooth top branch.')

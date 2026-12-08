@@ -1,0 +1,196 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.41
+\section{第三正ファイバー成分の稠密軌道と全安定化群}
+\label{sec:fivefold-lprime-stabilizers}
+
+式\eqref{eq:fivefold-LV-extra-L-branch}の $D_{L'}$ で
+$(t,z,v,r)=(0,0,0,1)$ とした点の全Euler像を $p'$ と置く。
+本節ではその稠密H軌道の全安定化群と非零スカラー倍の同型条件を求める。
+根基へのshearや有限成分をLie代数だけから省かず、
+五本の固有直線によって全normalizerを決め、両成分の全Euler作用を解く。
+
+\subsection{五本の相異なる固有直線を持つ標準形}
+
+\begin{proposition}\label{prop:fivefold-Lprime-canonical-stabilizer}
+交代形式 $\omega=e_0^*\wedge e_3^*+e_1^*\wedge e_4^*$ に対し
+\[
+ Q_{L'}=\begin{pmatrix}
+ 0&0&0&-5/4&1/4\\
+ -1/5&-1&0&0&0\\
+ -2/5&-2&1&5/2&1\\
+ 1&1&0&0&0\\
+ 0&0&0&5/4&-5/4
+ \end{pmatrix}
+\]
+と置く。この行列は $Q_{L'}^T\omega Q_{L'}=\omega$、$\det Q_{L'}=1$ を満たし、
+$q_{L'}=Q_{L'}^*p'$ は
+\begin{equation}\label{eq:fivefold-Lprime-canonical-row}
+\begin{aligned}
+ q_{L'}={}&-\frac{16}{25}E_5-16E_{29}-\frac{32}{25}E_{31}
+       +4E_{45}+200E_{50}+4E_{52}+8E_{62}\\
+       &+4E_{77}+4E_{82}-4E_{93}+4E_{95}+400E_{113}
+\end{aligned}
+\end{equation}
+となる。この点の全Poisson接次元は十五、G/H軌道次元は十四／十五である。
+全G安定化群の単位成分は
+\[
+ T_{L'}(t)=\operatorname{diag}(t,t^2,1,t^{-1},t^{-2}),\qquad t\in\C^*
+\]
+であり、そのLie代数は
+$J_{L'}=\operatorname{diag}(1,2,0,-1,-2)$ で張られる。
+従って $H\cdot q_{L'}$ は $C^{L'}_{15}$ の稠密開軌道である。
+\end{proposition}
+
+\begin{proof}
+全二十五正ファイバー座標での点は
+\[
+ (x_0,x_1,x_2,x_3,x_8,x_{11},x_{12},x_{13},x_{16},y_0)
+ =(-48,6,-6,5,-6,-1,12,1,1,-6)
+\]
+であり、表示しない座標は零である。
+全正モデルのEuler復元を適用し、行列 $Q_{L'}$ の全第四外冪作用を計算すると
+式\eqref{eq:fivefold-Lprime-canonical-row}を得る。
+全百二十六Jacobi列の階数は111、十五G列の階数は十四であり、
+スカラー列を加えると十五となる。
+これらは有理数上の全列の依存関係と非零小行列式で確認する。
+また、全パラメータについて $T_{L'}(t)^*q_{L'}=q_{L'}$ となる。
+このトーラスは有効で一次元であり、G安定化群も一次元だから、
+特性零での滑らかさにより安定化群の単位成分そのものとなる。
+
+実際の十五次元H軌道が全接次元十五と一致するため、$q_{L'}$ は正則点である。
+そのH軌道は唯一の通過成分に開である。
+$H\times D_{L'}$ は既約で、その像の閉包は $p'$ を通る。
+この閉包は十五次元軌道を含み、一方 $p'$ の全局所次元が十五なので、
+唯一の通過成分そのものとなる。
+これは定義上 $C^{L'}_{15}$ であり、他成分との分離結果を前提にしていない。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-Lprime-independent-separation}
+この標準形は、$L'$ と既知のL/Vを直接分離する。
+Lの安定化Lie直線の半単純生成元は
+$\operatorname{diag}(1,1,0,-1,-1)$ の非零倍であり、
+非零固有値には重複がある。
+一方、$J_{L'}$ の五固有値は相異なるので、両直線はG共役でない。
+Vの安定化Lie直線は非零冪零行列で張られ、これとも共役でない。
+同じ成分にある稠密開H軌道は一致し、そこでのG安定化群は共役になるから、
+これだけで $C^{L'}_{15}\ne C^{1,L}_{15},C^{1,V}_{15}$ が従う。
+この論証は全評価ファイバーの整性を必要とせず、
+定理\ref{thm:fivefold-Lprime-global-component}の分離に対する独立な確認となる。
+\end{remark}
+
+\subsection{全normalizerの二成分とスカラー倍率}
+
+\begin{theorem}\label{thm:fivefold-Lprime-full-stabilizers}
+$q=q_{L'}$ と置くと、全安定化群は
+\[
+ \operatorname{Stab}_G(q)\simeq\mathbb G_m,\qquad
+ \operatorname{Stab}_H(q)\simeq\mathbb G_m\rtimes\boldsymbol\mu_2
+\]
+である。$\boldsymbol\mu_2$ はトーラスを反転する。
+全H安定化群のPoissonスカラー指標の像は正確に $\boldsymbol\mu_2$ であり、
+その核は連結なG安定化群である。
+これらは稠密H軌道の全点で、共役を除いて同じである。
+\end{theorem}
+
+\begin{proof}
+$g^*q=\kappa q$、$\kappa\in\C^*$ を満たす全G元を求める。
+その元は $\operatorname{Stab}_G(q)^0=T_{L'}$ を正規化する。
+従って $gJ_{L'}g^{-1}=cJ_{L'}$ となる非零定数 $c$ が存在する。
+固有値集合 $\{0,\pm1,\pm2\}$ を保つ倍率は $c=\pm1$ に限られる。
+固有空間がすべて一次元なので、$c=1$ の場合は各固有直線を保ち、
+$c=-1$ の場合は対応する正負の固有直線を同時に交換する。
+とくに根基へのshearはこの段階で排除される。
+
+Gの行列代表を $\omega$ 保存に正規化すると、全normalizerは
+\[
+ C(a,b,\rho)=\operatorname{diag}(a,b,\rho,a^{-1},b^{-1}),
+ \qquad W C(a,b,\rho),\qquad a b\rho\ne0,
+\]
+\[
+ W=\begin{pmatrix}
+ 0&0&0&1&0\\0&0&0&0&1\\0&0&1&0&0\\
+ -1&0&0&0&0\\0&-1&0&0&0
+ \end{pmatrix}
+\]
+で尽くされる。$\det C=\rho$ であり、全Euler作用には $\rho^{-2}$ の指標を含める。
+両成分の作用を計算すると、次の三係数だけで必要条件が決まる：
+\[
+\begin{array}{c|ccc}
+ & E_{45}&E_{29}&E_5\\\hline
+ C^*q&4&-16/\rho^2&-16a^2/(25b\rho)\\
+ (WC)^*q&-4&-16/\rho^2&200a^2/(b\rho).
+\end{array}
+\]
+これらを $\kappa q$ の対応する係数と比較すれば、
+全必要条件は順に
+\begin{equation}\label{eq:fivefold-Lprime-normalizer-solutions}
+\begin{array}{c|ccc}
+ &\kappa&\rho^2&b\\\hline
+ C&1&1&\rho a^2\\
+ WC&-1&-1&-625\rho a^2/2.
+\end{array}
+\end{equation}
+となる。逆に各条件を全百二十六Euler係数に代入すると、
+$g^*q=\kappa q$ が恒等的に成立する。
+従って、これは必要条件だけでなく全解である。
+
+ここで同時符号の商を取る。
+中心側の行列は $C(a,\rho a^2,\rho)=\rho T_{L'}(\rho a)$、$\rho=\pm1$ なので、
+射影群ではトーラス $T_{L'}$ そのものになる。
+反転側には射影行列
+\[
+ K_{L'}=\begin{pmatrix}
+ 0&0&0&1&0\\0&0&0&0&-2/625\\0&0&1&0&0\\
+ 1&0&0&0&0\\0&-625/2&0&0&0
+ \end{pmatrix}
+\]
+を取れる。この行列は $K_{L'}^T\omega K_{L'}=-\omega$ なので、
+Euler作用の計算には $\omega$ を保つlift $iK_{L'}$ と
+その行列式指標 $\rho=i$ を使う。
+全係数と行列積によって
+\[
+ K_{L'}^*q=-q,\qquad K_{L'}^2=1,\qquad
+ K_{L'}T_{L'}(t)K_{L'}=T_{L'}(t^{-1})
+\]
+が成り立つ。
+実際、$\rho^2=-1$ なら
+\[
+ WC(a,-625\rho a^2/2,\rho)=\rho K_{L'}T_{L'}(\rho a)
+\]
+なので、反転側の全解は同じ射影cosetである。
+従って全G安定化群は $T_{L'}$、全H安定化群は
+$\langle(T_{L'},1),(K_{L'},-1)\rangle$ であり、主張した半直積とスカラー像を得る。
+稠密軌道の全点への主張はH共役と $G\triangleleft H$ から従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-Lprime-scalar-moduli}
+任意の $\lambda,\mu\in\C^*$ に対し
+\[
+ \lambda q_{L'}\simeq_G\mu q_{L'}
+       \quad\Longleftrightarrow\quad \lambda^2=\mu^2.
+\]
+稠密H軌道のGによる幾何学的商は $\mathbb G_m$ であり、
+正規形 $\lambda q_{L'}$ における商座標は $\lambda^2$ である。
+特にその有理不変体は $\C(\lambda^2)$ である。
+\end{corollary}
+
+\begin{proof}
+前定理の全normalizer解から、$g^*q_{L'}$ が非零スカラー倍になる場合の倍率は
+$\pm1$ に限られ、両方が実現する。これが同型条件である。
+Hのスカラー射影の安定化群上の像が $\boldsymbol\mu_2$ なので、
+等質空間 $H/\operatorname{Stab}_H(q_{L'})$ のG軌道は
+$\mathbb G_m/\boldsymbol\mu_2$ の点と一対一に対応する。
+射影 $H\to\mathbb G_m/\boldsymbol\mu_2$ は等質空間へ下降し、
+各ファイバーが一つのG軌道となる幾何学的商を与える。
+平方写像によってこの商を $\mathbb G_m$ と同一視すれば、商座標は $\lambda^2$ となる。
+\end{proof}
+
+\paragraph{検証と適用範囲}
+\texttt{scripts/verify\_fivefold\_lprime\_stabilizers.py} は、
+実際の $D_{L'}$ 座標から標準形を再構成し、全Jacobi、G/H軌道階数、
+全トーラス作用、normalizer両成分の全Euler係数、
+同時符号の商と反転行列の積法則を厳密に検証する。
+代表と基底変換の定義を公開関数に置き、探索用出力を入力にしない。
+全normalizerの尽性は五本の固有直線による上の証明を用いる。
+証明書は\texttt{certificates/fivefold\_lprime\_stabilizers.json}である。
+境界上の全安定化群、全定数交叉、全特殊軌道の分類は主張しない。

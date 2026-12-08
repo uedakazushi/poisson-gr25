@@ -1,6 +1,6 @@
 # 公表用原稿の構成
 
-2026-12-08 / v0.40
+2026-12-08 / v0.41
 
 主原稿は [poisson-gr25.tex](poisson-gr25.tex) です。日本語 LuaLaTeX の本文を持つ総合原稿として、四・五・六様体の共通構成と証明依存を保持します。独立した別論文には分割していません。研究の再開は [研究方針](../00_research_plan.md) から、数学的な読み始めは次の表から選びます。
 
@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | I 共通構成と六様体の基本成分 | 全局双ベクトル場、全 Jacobi 方程式、純表現、トーラス固定部分、標準成分・線形系成分。六様体の追加成分は V 部へ続く。 | [内在的分類の共通方法](../notes/intrinsic_classification.md)・[六様体](../notes/topics/sixfold.md) |
 | II 線形切断と四様体の全被約分類 | Euler 制限・線形延長と各切断の内在的模型を準備し、最高次数別・階数別の分類を全被約三十三成分へまとめる。結論からは `thm:fourfold-full-reduced-classification` を読む。 | [四様体](../notes/topics/fourfold.md) |
-| III 五様体の成分と全局所模型 | 全成分の下界二十四、定数点・共鳴点の模型、同型・群・中心・葉。L/V成分・評価fiberから交叉・全接層別（`sec:fivefold-lv-strata`）、境界軌道、頂点、七座標全閉制限へ進む。E/Fの一次化・新大域成分・全二平面の接層別と葉は `sec:fivefold-ef-linear-family`、`sec:fivefold-ef-global`、`sec:fivefold-ef-leaves`。全二平面の同型・全群・商体は `sec:fivefold-ef-moduli`、F Jordanと負共鳴の全環は `sec:fivefold-f-jordan-local`。L/Vのh=0全環と新L′成分は `sec:fivefold-lv-jump-local`、新E′成分は `sec:fivefold-f-minus-component`、元E/F交点の全81変数模型は `sec:fivefold-ef-intersection-local`。全尽性には全127式の `sec:fivefold-positive-model` を使う。 | [五様体](../notes/topics/fivefold.md)・[E/F](../notes/fivefold_ef_geometry.md) |
+| III 五様体の成分と全局所模型 | 全成分の下界二十五、定数点・共鳴点の模型、同型・群・中心・葉。L/V成分・評価fiberから交叉・全接層別（`sec:fivefold-lv-strata`）、境界軌道、頂点、七座標全閉制限へ進む。E/Fの一次化・新大域成分・全二平面の接層別と葉は `sec:fivefold-ef-linear-family`、`sec:fivefold-ef-global`、`sec:fivefold-ef-leaves`。全二平面の同型・全群・商体は `sec:fivefold-ef-moduli`、F Jordanと負共鳴の全環は `sec:fivefold-f-jordan-local`。L/Vのh=0全環と新L′成分は `sec:fivefold-lv-jump-local`、新E′成分は `sec:fivefold-f-minus-component`、元E/F交点の全81変数模型・実四パラメータ族・局所次元16は `sec:fivefold-ef-intersection-local`。一般に二重な新F+成分は `sec:fivefold-f-plus-local`、L′稠密軌道の全群・商と有理積表示は `sec:fivefold-lprime-stabilizers`、`sec:fivefold-lprime-leaves`。全尽性には全127式の `sec:fivefold-positive-model` を使う。 | [五様体](../notes/topics/fivefold.md)・[E/F](../notes/fivefold_ef_geometry.md) |
 | IV 制限・延長のファイバーと低次元切断 | 四・五様体の延長ファイバー、V5 の全幾何点の延長、非被約基底と同変 section、相対 incidence。線形全射性と Poisson 延長可能性を区別する。 | [制限・延長](../notes/topics/extensions.md) |
 | V 六様体の追加成分と混合問題 | 三十三成分の一覧、純部分・固定部分、追加成分、混合問題の有限還元と全局所環。全尽性の入口は `sec:mixed-fixed-atlas`。 | [六様体](../notes/topics/sixfold.md) |
 

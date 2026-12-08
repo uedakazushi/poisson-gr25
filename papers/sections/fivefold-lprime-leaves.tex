@@ -1,0 +1,112 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.41
+\section{L\texorpdfstring{$'$}{prime}成分の有理中心と二つのシンプレクティック・トーラス}
+\label{sec:fivefold-lprime-leaves}
+
+定理\ref{thm:fivefold-Lprime-full-stabilizers}の代表は、
+大域群作用による同型だけでなく、有理Poisson幾何も明示できる。
+以下の葉の記述は指定した稠密開上の完全な記述であり、
+射影境界を含む全ての葉の分類とは区別する。
+
+\begin{theorem}\label{thm:fivefold-Lprime-rational-product}
+式\eqref{eq:fivefold-Lprime-canonical-row}の代表を $q_{L'}$ とし、
+$\pi=q_{L'}/8$ と置く。その標準アフィン座標 $(a,b,c,d,e)$ を
+\[
+ A=a/25,\quad B=b/5,\quad C=c,\quad D=d/5,\quad E=e-2a/25
+\]
+へ変換し、さらに
+\begin{align*}
+ F&=AE+C,& U&=BD-F,& V&=\frac{AB^2}{F},\\
+ h&=\frac{CF-BCD+2AB^2}{F}
+    =2V-\frac{CU}{F}
+\end{align*}
+と置く。このとき $ABFU\ne0$ の開は、Poisson多様体として
+\[
+ \A^1_h\times(\mathbb G_m^4)_{(B,F,V,U)}
+\]
+に同型であり、非零の座標括弧は正確に
+\begin{equation}\label{eq:fivefold-Lprime-log-product}
+                  \{B,F\}=BF,\qquad \{V,U\}=-2VU
+\end{equation}
+の二つと、それらの反対称なものだけである。
+全有理Poisson中心は $\C(h)$ であり、この開上の各 $h$ ファイバーは
+一枚のシンプレクティック葉 $\mathbb G_m^4$ である。
+また全有理関数体には $\{p,q\}=1$ を満たす有理関数対は存在しない。
+中心体、開上の葉の同型型、有理Darboux対の不存在は
+$C^{L'}_{15}$ の稠密H軌道上の全Poissonテンソルに成り立つ。
+非零スカラー倍では、式\eqref{eq:fivefold-Lprime-log-product}の二つの係数も
+同じ倍率で変わる。固定した係数のPoissonトーラスとの同型までを主張しない。
+\end{theorem}
+
+\begin{proof}
+全Euler代表から標準チャートの十個の括弧を復元する。
+上の最初の線形変換後、非零の括弧は
+\begin{align*}
+ \{A,B\}&=-AB,&\{A,D\}&=-AD,&\{A,E\}&=-2(AE+C),\\
+ \{B,C\}&=BC,&\{B,D\}&=AE+C,&\{C,D\}&=CD-4AB,\\
+ \{D,E\}&=-4B-2DE.
+\end{align*}
+ここで省略した三括弧は零である。
+これらから式\eqref{eq:fivefold-Lprime-log-product}と、
+$h$ が全五方向と可換であることが直接従う。
+逆写像は
+\begin{equation}\label{eq:fivefold-Lprime-product-inverse}
+ A=\frac{VF}{B^2},\quad
+ C=\frac{F(2V-h)}{U},\quad
+ D=\frac{U+F}{B},\quad
+ E=\frac{B^2(U-2V+h)}{VU}
+\end{equation}
+であり、$B$ はそのままである。
+両方向の代入が恒等となるので、これは単なる生成的な有理写像でなく、
+表示した開と積の同型である。
+
+対数座標での四次元Poisson行列は
+\[
+ \begin{pmatrix}
+ 0&1&0&0\\-1&0&0&0\\0&0&0&-2\\0&0&2&0
+ \end{pmatrix}
+\]
+で、その行列式は四である。
+従って有理関数が全てのHamilton微分で消えることと、
+$B,F,V,U$ に関する四つの通常の偏微分が全て零であることは同値である。
+標数零の純超越拡大なので、その共通定数体は正確に $\C(h)$ となる。
+同じ非退化性と $\mathbb G_m^4$ の連結性により、各ファイバーが一枚の葉である。
+
+有理Darboux対の不存在も、有限次数で関数を探索した結果ではない。
+$K=\C(h)$ と置き、有理関数体を反復Laurent級数体
+\[
+ K(B,F,V,U)\hookrightarrow K((B))((F))((V))((U))
+\]
+へ埋め込む。四変数の定数項を順に取る写像を $\operatorname{ct}$、
+対数微分を $\partial_i=x_i\partial/\partial x_i$ と書くと、
+全ての級数 $f$ に対し $\operatorname{ct}(\partial_i f)=0$ である。
+積の微分則から
+\[
+ \operatorname{ct}((\partial_i f)(\partial_j g))
+ =-\operatorname{ct}(f\partial_i\partial_j g).
+\]
+対数Poisson行列は反対称で、二つの微分は可換であるから、
+任意の有理関数 $f,g$ に対し
+$\operatorname{ct}\{f,g\}=0$ となる。
+$\operatorname{ct}(1)=1$ により $\{f,g\}=1$ は不可能である。
+この論証はPoissonテンソルの非零定数倍でも変わらない。
+
+最後に、$H$ の作用は大域自己同型と非零スカラー倍からなる。
+従って中心体、葉の表示を持つ稠密開の存在、有理Darboux対の不存在は、
+稠密H軌道上の全点へ移る。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-Lprime-chart-scope}
+同型\eqref{eq:fivefold-Lprime-log-product}は $Y_5$ 自体のトーリック性や、
+Poissonテンソルの大域群による既知トーラス型との同型を意味しない。
+ここで使用した座標変更は有理Poisson座標変更である。
+大域成分の分離と全安定化群は前節の全Euler作用で決定し、
+有理中心と指定開の葉を本節で決定している。
+\end{remark}
+
+\paragraph{再現と確認範囲}
+\texttt{verify\_fivefold\_lprime\_leaves.py}は前節の唯一の代表定義を読み、
+全十括弧、二つの座標変換と両逆写像、Casimirの全五方向、
+対数Poisson行列の非退化性を有理数上で確認する。
+中心の尽性、葉の連結性、有理Darboux対の不存在には上記の証明を用い、
+射影境界の全葉や成分境界の全軌道を分類したとは主張しない。

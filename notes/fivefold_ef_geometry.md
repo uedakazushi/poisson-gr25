@@ -1,6 +1,6 @@
 # 五様体の E/F 族と共鳴境界：大域成分・局所環・幾何
 
-2026-12-08 / v0.40。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$、対応する二平面族、およびFの負共鳴値から現れる別成分 $C^{E'}_{15}$ の現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[元の二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[E/F二平面の中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordan・負共鳴の全局所環](../papers/sections/fivefold-f-jordan-local.tex)、[新成分と定数退化](../papers/sections/fivefold-f-minus-component.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
+2026-12-08 / v0.41。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$、対応する二平面族、およびFの負共鳴値から現れる別成分 $C^{E'}_{15}$ の現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[元の二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[E/F二平面の中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordan・負共鳴の全局所環](../papers/sections/fivefold-f-jordan-local.tex)、[新成分と定数退化](../papers/sections/fivefold-f-minus-component.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
 
 ## 1. 現在の結論と根拠
 
@@ -211,7 +211,11 @@ Q_{000}=E_{125}+E_{105}+E_{106}
 
 点$p=(2,1,-1,2,1,2,4)\in D_E\cap D_F$は、二平面間の共役点ではない。全接19、G/H軌道12/12を持ち、全完成環は12滑らかな変数と、81変数303式の次数二以下の有限模型の積である。全107像方向のうち負トーラス重みの33方向を同変な形式陰関数定理で消し、法7方向と像74方向を保持する。303式は全954 Jacobi係数式を生成し、一次階数74なので最小形式模型は7変数となる。
 
-二次障害に追加される真正な三次初期式$x_3^2x_4$を認証した。計算した初期部分idealの被約成分は4/3/3次元の三平面で、全局所次元は15以上16以下である。これらの平面を全形式枝と同一視しない。さらに、$q+aN_0+cN_2+dN_3+adK$という全3変数Poisson族を構成したが、その作用・族微分は15次元なので、16次元枝の存在は未確定である。証明と明示基底は [交点の有限模型](../papers/sections/fivefold-ef-intersection-local.tex)、`thm:fivefold-ef-intersection-finite-germ`、`prop:fivefold-ef-intersection-cubic-bound`。
+二次障害に追加される真正な三次初期式$x_3^2x_4$を認証した。初期部分idealの被約成分は4/3/3次元の三平面であり、全局所次元の上界16を与える。さらに四法を積分する実際の有理Poisson族を構成し、12軌道方向と合わせて階数16を得たため、全局所次元は16と確定した。最高次元形式枝は唯一で正則16次元、全HS重複度は1である。全接19なので全環は正則ではない。低次元全枝・十六次元成分の大域帰属・厚みは未決である。詳細と正本は [交点の現行ノート](fivefold_ef_intersection_local.md) と [本文](../papers/sections/fivefold-ef-intersection-local.tex)。
+
+### F正共鳴からの一般に二重な新成分
+
+実曲線q_+(t), t≠1はq_+(0)=Π_F(1,−3/2)を通る。t=1/2を含む非空開上の全完成環はC[[15,y]]/(y²)であり、H飽和は一般Ga²安定化・一般重複度2の新C^{F,+}_15となる。一般被約なE/F/E′および他の既知成分との分離を証明し、全成分下界を25へ進めた。定数評価の優越性から、この成分は全A10を含み、全A10包含の認証済み成分は18となる。正共鳴t=0の全環は未決。曲線、全核の恒等式、整除性による全環認識は [F+ノート](fivefold_f_plus_local.md) を参照する。
 
 ## 6. 再現と残る範囲
 
@@ -224,7 +228,8 @@ Q_{000}=E_{125}+E_{105}+E_{106}
 | 全normalizer・同型・全群・商体 | [verify_fivefold_ef_moduli.py](../scripts/verify_fivefold_ef_moduli.py) | [fivefold_ef_moduli.json](../certificates/fivefold_ef_moduli.json) |
 | Jordan・負共鳴の全完成環と正共鳴の二次障害 | [verify_fivefold_f_jordan_local.py](../scripts/verify_fivefold_f_jordan_local.py) | [fivefold_f_jordan_local.json](../certificates/fivefold_f_jordan_local.json) |
 | 実曲線・E′成分・全normalizer非共役・Q000退化 | [verify_fivefold_f_minus_component.py](../scripts/verify_fivefold_f_minus_component.py) | [fivefold_f_minus_component.json](../certificates/fivefold_f_minus_component.json) |
-| 元のE/F交点の全有限模型・三次障害 | [verify_fivefold_ef_intersection_local.py](../scripts/verify_fivefold_ef_intersection_local.py) | [fivefold_ef_intersection_local.json](../certificates/fivefold_ef_intersection_local.json) |
+| F正共鳴の新二重成分・全A10包含 | [verify_fivefold_f_plus_local.py](../scripts/verify_fivefold_f_plus_local.py) | [fivefold_f_plus_local.json](../certificates/fivefold_f_plus_local.json) |
+| 元のE/F交点の全有限模型・四法積分 | [verify_fivefold_ef_intersection_local.py](../scripts/verify_fivefold_ef_intersection_local.py) | [fivefold_ef_intersection_local.json](../certificates/fivefold_ef_intersection_local.json) |
 
 リポジトリ直下で、表の検証器を `python3 scripts/` に続けて一つ指定し実行する。実曲線・新成分・定数退化の通常再計算は次の一行である。
 
@@ -236,9 +241,9 @@ python3 scripts/verify_fivefold_f_minus_component.py
 
 次の課題は、確定した全局所環と有限模型を区別して進める。
 
-- **元E/F交点**：上記81変数303式の全模型から、局所次元15/16、全枝、大域帰属、厚みを決める。三次初期部分idealの三平面を全形式枝と同一視しない。
-- **未決の共鳴値**：Eの$\theta=0,\pm1$、Fの$\theta=1$、Fの$\theta=-1,u=0$の全局所環を求める。Eでは既知の反射で$\theta=1,-1$を同一視でき、非零$u$は一に正規化できる。Fの$\theta=1,u\ne0$は全局所次元15まで確定し、全ideal・枝・埋込構造は残る。FのJordan全$u$と負共鳴$u\ne0$は解決済みである。
-- **新成分E′**：公開曲線と全Euler群作用を入力に、全有限安定化群、完全G/H同型条件、有理中心、葉、境界軌道、定数交叉を求める。元E/F二平面の全群・葉の結果をそのまま移さない。
+- **元E/F交点**：上記81変数303式の全模型から、局所次元16を保持し、全枝、大域帰属、厚みを決める。三次初期部分idealの三平面を全形式枝と同一視しない。
+- **未決の共鳴値**：Eの$\theta=0,\pm1$、Fの$\theta=1$、Fの$\theta=-1,u=0$の全局所環を求める。Eでは既知の反射で$\theta=1,-1$を同一視でき、非零$u$は一に正規化できる。Fの$\theta=1,u\ne0$は全局所次元15と新F+の一般二重環まで確定し、正共鳴点そのものの全ideal・全枝・埋込構造は残る。FのJordan全$u$と負共鳴$u\ne0$は解決済みである。
+- **新成分E′とF+**：公開曲線と全Euler群作用を入力に、全有限安定化群、完全G/H同型条件、有理中心、葉、境界軌道、定数交叉を求める。元E/F二平面の全群・葉の結果をそのまま移さない。
 - **表示族外と全尽性**：元の一次化の除外因子上の構造、射影境界の葉、表示族外の特殊軌道、他成分との交叉、全大域成分の尽性を調べる。包括的な先行性確認も未了である。
 
 標本の共役、全族の開集合上の恒等式、成分への全体包含、二平面の全パラメータ計算、曲線のH飽和による新成分性は、それぞれ上記の異なる根拠による。

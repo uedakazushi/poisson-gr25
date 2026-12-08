@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.41",
+  "field": "Q",
+  "direct_source_sha256": {
+    "scripts/verify_fivefold_lprime_leaves.py": "0d7470eabdce64336d6af0fc9f694d4ad144edff226d923cd7592798c63ec19e",
+    "scripts/verify_fivefold_lprime_stabilizers.py": "1d226497d90dae4d2eabf26ba40feb1fce7dfe054b954e97410a1c4c8eef959a",
+    "scripts/verify_fivefold_constant_strata.py": "76ad929e785a053b75022378af8e2927149b51fcb321e9a61aee0aaf46344a05",
+    "scripts/verify_fivefold_rho_leaves.py": "eeed7f6b39f95282ec8769b74728ccf2db9ba4f00e1311d49da8b945debec0c5"
+  },
+  "canonical_tensor_scalar": "1/8",
+  "middle_coordinates_A_B_C_D_E": [
+    "a/25",
+    "b/5",
+    "c",
+    "d/5",
+    "-2*a/25 + e"
+  ],
+  "middle_inverse": {
+    "a": "25*A",
+    "b": "5*B",
+    "c": "C",
+    "d": "5*D",
+    "e": "2*A + E"
+  },
+  "middle_Poisson_matrix": [
+    [
+      "0",
+      "-A*B",
+      "0",
+      "-A*D",
+      "-2*(A*E + C)"
+    ],
+    [
+      "A*B",
+      "0",
+      "B*C",
+      "A*E + C",
+      "0"
+    ],
+    [
+      "0",
+      "-B*C",
+      "0",
+      "-4*A*B + C*D",
+      "0"
+    ],
+    [
+      "A*D",
+      "-A*E - C",
+      "4*A*B - C*D",
+      "0",
+      "-2*(2*B + D*E)"
+    ],
+    [
+      "2*(A*E + C)",
+      "0",
+      "0",
+      "2*(2*B + D*E)",
+      "0"
+    ]
+  ],
+  "product_coordinates_h_beta_phi_nu_upsilon": [
+    "(2*A*B**2 - B*C*D + C*(A*E + C))/(A*E + C)",
+    "B",
+    "A*E + C",
+    "A*B**2/(A*E + C)",
+    "-A*E + B*D - C"
+  ],
+  "product_inverse": {
+    "A": "nu*phi/beta**2",
+    "B": "beta",
+    "C": "phi*(-h + 2*nu)/upsilon",
+    "D": "(phi + upsilon)/beta",
+    "E": "beta**2*(h - 2*nu + upsilon)/(nu*upsilon)"
+  },
+  "domain": "A*B*(A*E+C)*(B*D-A*E-C) != 0",
+  "target": "A1_h x Gm4_(beta,phi,nu,upsilon)",
+  "both_inverse_maps_verified": true,
+  "all_ten_coordinate_brackets_verified": true,
+  "Casimir_checked_in_all_five_directions": true,
+  "constant_log_Poisson_matrix": [
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-2"
+    ],
+    [
+      "0",
+      "0",
+      "2",
+      "0"
+    ]
+  ],
+  "log_matrix_determinant": "4",
+  "full_rational_centre": "C(h)",
+  "open_leaves": "each fibre of h is one connected symplectic Gm4",
+  "rational_Darboux_pair": "none, by iterated Laurent constant-term trace",
+  "centre_and_Darboux_completeness_use_manuscript_proofs": true,
+  "scope": "entire dense H orbit of the Lprime component",
+  "projective_boundary_leaves_not_classified": true,
+  "formal_proof_assistant_not_used": true
+}

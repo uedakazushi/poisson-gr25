@@ -1,12 +1,30 @@
 # 五様体の再現手順
 
-2026-12-08 / v0.40
+2026-12-08 / v0.41
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下は現行資産の確認範囲であり、全検証器を一括再実行したという意味ではない。v0.40ではE/F全二平面の完全同型・全群・商体、F Jordanと負共鳴の全局所環、L/Vのh=0全P+環、新E′/L′二成分、元E/F交点の全有限模型を生成・照合する。各実行の確認状態は入口に記す。コマンドはリポジトリ直下で実行する。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点は新F+の一般全二重環と全A10包含、L′稠密軌道の群・同型・中心・葉、元E/F交点の四法積分・局所次元16である。以下は必要課題から選ぶ手順であり、全検証器の一括再実行を再開条件にしない。
 
-[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、既知24成分と解決済みの全局所環を踏まえ、特殊層の全局所環と残る全正fiber成分を調べることである。全成分数の下界は24、Q000の局所次元は17〜24であり、全尽性は未決。
+[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、既知25成分と解決済みの全局所環を踏まえ、特殊層の全局所環と残る全正fiber成分を調べることである。全成分数の下界は25、Q000の局所次元は17〜24であり、全尽性は未決。
 
-## 全二平面の同型・全局所環・新二成分
+## F正共鳴の一般二重成分とL′稠密軌道の全幾何
+
+```sh
+python3 scripts/verify_fivefold_f_plus_local.py
+python3 scripts/verify_fivefold_lprime_stabilizers.py
+python3 scripts/verify_fivefold_lprime_leaves.py
+```
+
+いずれもPython・SymPy・python-flintを用い、Singularは不要。`--write` が再生成で、引数なしは入力からの通常照合である。
+
+| 検証器 | 厳密計算 | 全結果へ必要な証明・限界 |
+| --- | --- | --- |
+| `f_plus_local` | 全パラメータJacobiと追加kernel N(t)、全接16・G13/H14・群と曲線のrank15、全二次余核(y²)、全Ga²作用、評価優越minor20825/2 | 実族と一様接階数からI⊂(y²)、非零二次から全環を認識。一般厚み2で既知24成分から分離し下界25。全A10包含は既存収縮補題を併用。正共鳴t=0全環は未決 |
+| `lprime_stabilizers` | 全Euler復元と正則標本、12項代表への共役、全normalizer二成分の必要十分式、射影の符号商と反転積法則 | 全G=Gm、全H=Gm⋊μ2、非零倍の同型λ²。安定化Lieの固有値重複によるL/Vとの独立な分離。境界群は未分類 |
+| `lprime_leaves` | 全十括弧、二段の座標変換と全逆写像、全五方向Casimir、非退化log行列 | 純超越体から全中心C(h)、積開の連結性からGm4葉、Laurent定数項から有理Darboux対なし。任意scalar倍ではlog係数も同比率で変わる。射影境界の葉は未決 |
+
+本文は `sec:fivefold-f-plus-local`、`sec:fivefold-lprime-stabilizers`、`sec:fivefold-lprime-leaves`、現行ノートは [F+](../../notes/fivefold_f_plus_local.md) と [L′](../../notes/fivefold_lprime_geometry.md)。
+
+## 全二平面の同型・全局所環・E′/L′成分
 
 全同型条件・全安定化群、FのJordanと負共鳴の全環、新E′成分は次で再現する。
 
@@ -27,7 +45,7 @@ python scripts/verify_fivefold_lv_jump_local.py --singular /path/to/Singular
 python scripts/verify_fivefold_lv_jump_local.py --singular /path/to/Singular --export-uniform build/lv-jump-uniform.sing
 ```
 
-全127式を再構成し、19像・6法の三次消去、真正三次式、三つの実枝、二次元交叉上の一様な二次階数、全環のprimary分解、第三正fiber枝の全126方向での正則標本・G/H14/15を検証する。Singular 4.4.1を用いる。一様階数はQ(B)上の全行簡約と非零minor、重み作用により証明し、有限標本の一致だけで済ませない。実三枝のidealへの包含・一様階数・Nakayamaから全P+環(ab,rw,a²r,ar²)を得る。新C^{L′}_15の大域分離には、既知成分の一般軌道次元とL/Vの稠密軌道評価fiber成分唯一性を併用する。L′とE′を加えた下界は24、既知階数4でQ000を通る成分は23である。
+全127式を再構成し、19像・6法の三次消去、真正三次式、三つの実枝、二次元交叉上の一様な二次階数、全環のprimary分解、第三正fiber枝の全126方向での正則標本・G/H14/15を検証する。Singular 4.4.1を用いる。一様階数はQ(B)上の全行簡約と非零minor、重み作用により証明し、有限標本の一致だけで済ませない。実三枝のidealへの包含・一様階数・Nakayamaから全P+環(ab,rw,a²r,ar²)を得る。新C^{L′}_15の大域分離には、既知成分の一般軌道次元とL/Vの稠密軌道評価fiber成分唯一性を併用する。この二成分までで下界24となり、冒頭のF+を加えた現行下界は25、既知rank4のQ000通過は24である。
 
 元D_E∩D_Fの全接19の交点は次で扱う。
 
@@ -36,7 +54,7 @@ python scripts/verify_fivefold_ef_intersection_local.py
 python scripts/verify_fivefold_ef_intersection_local.py --export build/ef-intersection-full.sing
 ```
 
-通常照合とexportはSingularを要しない。全126方向を12軌道・7法・107像へ分け、二トーラスの重みにより負33像を正確に除く。残る81変数の全954係数式の線形spanは303二次式、線形階数74である。二次・真正三次初期式と三平面の根基、全Jacobiを満たす実三パラメータ族から局所次元15〜16を得る。全idealをexportするが、最小七法の全分解と全形式枝は未決である。G/H階数証人は独立コピーとし、後続の族方向追加によって証明書が変化しないことも検査する。
+通常照合とexportはSingularを要しない。全126方向を12軌道・7法・107像へ分け、二トーラスの重みにより負33像を正確に除く。残る81変数の全954係数式の線形spanは303二次式、線形階数74である。二次・真正三次初期式と三平面の根基に加え、全Jacobiを満たす実四パラメータ有理族から局所次元16を得る。全補正の像補空間所属と形式逆写像により正則四法枝を構成し、初期idealの一般長さ1から唯一の最高次元枝と全HS重複度1を証明する。全idealをexportするが、最小七法の全分解・低次元全枝・埋込構造は未決である。G/H階数証人は独立コピーとし、後続の族方向追加によって証明書が変化しないことも検査する。
 
 正本は `sec:fivefold-ef-moduli`、`sec:fivefold-f-jordan-local`、`sec:fivefold-f-minus-component`、`sec:fivefold-lv-jump-local`、`sec:fivefold-ef-intersection-local`、証明書は同じ接尾語の `certificates/fivefold_*.json`。以下の既存計算を入力・比較に用いる。
 
