@@ -79,6 +79,19 @@ python scripts/verify_fivefold_lv_graph.py --singular Singular
 [七座標閉制限](../../papers/sections/fivefold-lv-graph.tex)。
 各新証明を別担当が読解監査した。全方向の理論を有限体や数値近似で置き換えていない。
 
+E/Fの三標本だけの補助計算は、次で通常照合する。
+
+```sh
+python scripts/verify_fivefold_lv_linear_samples.py
+```
+
+`--write` が生成である。入力は `certificates/fivefold_lv_orbit_boundary.json` の指定三点の全Euler係数と半単純安定化生成元。
+有理な交代形式保存行列、全Euler変換、一次十括弧とJacobi、導来次元3・可換性、中心零・Killing階数2、
+可換商liftと三つの同時重みを再構成する。行列変換はQ上、E標本の同時対角化はQ(√3)上で行う。
+入力と直接依存ソースのSHA256も照合する。Singularは不要。
+これは三標本の計算であり、全族の一次化・大域成分への帰属は未証明である。
+解釈と次の比較は [現行ノート](../../notes/fivefold_lv_boundary.md) に置く。
+
 ## 定数交叉と零基底の実標本
 
 `verify_fivefold_constant_intersection.py` は全原点安定化群の一般行列と一次jet、二元形式の全線形・shear変換、L/V標準形の全評価恒等式、四小行列式、全定数直線の包含と八次元稠密性を検証する。`verify_fivefold_constant_determinantal.py` は小行列式・Hilbert–Burchのsyzygy・全Segre正規化写像・三積式・六導手恒等式・局所根被覆・三単根標本の座標軸idealを有理数上で再構成する。整性・全正規化・導手・一般三単根領域の完成環には本文の証明を併用し、別担当も証明を読解監査した。両検証器は証明書生成と通常照合がPASSした。全正規化の積表・自由加群表示も生成・通常照合がPASSした。別担当も全正規化の証明とコードを独立監査し、通常検証を実行してPASSした。

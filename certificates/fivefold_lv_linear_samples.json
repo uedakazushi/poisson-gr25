@@ -1,0 +1,743 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.38",
+  "scope": "exact computations at three selected samples only",
+  "input_certificate": "certificates/fivefold_lv_orbit_boundary.json",
+  "direct_input_and_source_sha256": {
+    "certificates/fivefold_lv_orbit_boundary.json": "fb1cb9b34817d79ce6be52f560dfb1bf178e26939e6f1755481729924eb6b277",
+    "scripts/verify_fivefold_lv_linear_samples.py": "e9654f1222e6b71ca0b829fff34fb2b2d964406a96d9ed8194822600a5c93bca",
+    "scripts/verify_fivefold_rho_stabilizers.py": "4682e6e2c5de14dc27d9d630dd5faf9e52685ff0ea6340a7bb8bd8cdb7bc73ce",
+    "scripts/verify_fivefold_rho_leaves.py": "eeed7f6b39f95282ec8769b74728ccf2db9ba4f00e1311d49da8b945debec0c5",
+    "scripts/verify_fivefold_constant_strata.py": "76ad929e785a053b75022378af8e2927149b51fcb321e9a61aee0aaf46344a05"
+  },
+  "all_full_Euler_pullbacks_verified": true,
+  "all_linear_Jacobi_identities_verified": true,
+  "whole_E_F_families_not_classified": true,
+  "global_component_identification_not_claimed": true,
+  "formal_proof_assistant_not_used": true,
+  "samples": [
+    {
+      "label": "E_exact_sample_1",
+      "common_t_s_j_z_ell_n_k": [
+        "4",
+        "1",
+        "-3",
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "symplectic_Q": [
+        [
+          "1/3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/4",
+          "0",
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "3",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "2"
+        ]
+      ],
+      "full_Euler_pullback": [
+        [
+          34,
+          "16"
+        ],
+        [
+          35,
+          "32"
+        ],
+        [
+          50,
+          "18"
+        ],
+        [
+          51,
+          "18"
+        ],
+        [
+          53,
+          "6"
+        ],
+        [
+          54,
+          "-8"
+        ],
+        [
+          64,
+          "-8"
+        ],
+        [
+          69,
+          "48"
+        ],
+        [
+          83,
+          "-12"
+        ],
+        [
+          89,
+          "48"
+        ],
+        [
+          94,
+          "6"
+        ],
+        [
+          97,
+          "16"
+        ],
+        [
+          101,
+          "6"
+        ],
+        [
+          102,
+          "8"
+        ],
+        [
+          107,
+          "-48"
+        ],
+        [
+          116,
+          "36"
+        ],
+        [
+          118,
+          "-36"
+        ],
+        [
+          121,
+          "36"
+        ]
+      ],
+      "linear_Poisson_upper": {
+        "ab": "72*b",
+        "ac": "24*(4*a + 3*c)",
+        "ad": "36*b",
+        "ae": "48*b",
+        "bc": "96*b",
+        "bd": "6*(4*a + 3*c)",
+        "be": "8*(4*a + 3*c)",
+        "cd": "48*b",
+        "ce": "64*b",
+        "de": "-8*(4*d - 3*e)"
+      },
+      "derived_series_dimensions": [
+        5,
+        3,
+        0
+      ],
+      "center_dimension": 0,
+      "Killing_rank": 2,
+      "derived_basis": [
+        [
+          "0",
+          "72",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "96",
+          "0",
+          "72",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-32",
+          "24"
+        ]
+      ],
+      "quotient_coordinate_indices": [
+        0,
+        3
+      ],
+      "quotient_actions_on_derived": [
+        [
+          [
+            "72",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "72",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-96",
+            "0"
+          ],
+          [
+            "-18",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "24"
+          ]
+        ]
+      ],
+      "three_joint_weights": [
+        [
+          "0",
+          "24"
+        ],
+        [
+          "72",
+          "-24*sqrt(3)"
+        ],
+        [
+          "72",
+          "24*sqrt(3)"
+        ]
+      ],
+      "weight_relation": [
+        "-2*sqrt(3)",
+        "-1",
+        "1"
+      ],
+      "commuting_quotient_lifts": [
+        [
+          "1/2",
+          "0",
+          "-3/8",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "split_metabelian_verified": true
+    },
+    {
+      "label": "F_exact_sample_1",
+      "common_t_s_j_z_ell_n_k": [
+        "3",
+        "1",
+        "-1",
+        "3",
+        "1",
+        "17/3",
+        "4"
+      ],
+      "symplectic_Q": [
+        [
+          "1/3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/3",
+          "0",
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "-1/9",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "3",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "3/2"
+        ]
+      ],
+      "full_Euler_pullback": [
+        [
+          29,
+          "5/3"
+        ],
+        [
+          32,
+          "-2"
+        ],
+        [
+          34,
+          "9"
+        ],
+        [
+          35,
+          "18"
+        ],
+        [
+          48,
+          "-2"
+        ],
+        [
+          50,
+          "18"
+        ],
+        [
+          51,
+          "9"
+        ],
+        [
+          53,
+          "6"
+        ],
+        [
+          54,
+          "-6"
+        ],
+        [
+          64,
+          "-9"
+        ],
+        [
+          69,
+          "27"
+        ],
+        [
+          83,
+          "-12"
+        ],
+        [
+          89,
+          "27"
+        ],
+        [
+          94,
+          "9"
+        ],
+        [
+          97,
+          "12"
+        ],
+        [
+          101,
+          "6"
+        ],
+        [
+          102,
+          "6"
+        ],
+        [
+          107,
+          "-27"
+        ],
+        [
+          116,
+          "27"
+        ],
+        [
+          118,
+          "-27"
+        ],
+        [
+          121,
+          "27"
+        ]
+      ],
+      "linear_Poisson_upper": {
+        "ab": "54*b",
+        "ac": "54*(a + c)",
+        "ad": "36*b",
+        "ae": "30*b",
+        "bc": "54*b",
+        "bd": "3*(6*a + b + 6*c)",
+        "be": "3*(6*a + b + 6*c)",
+        "cd": "30*b",
+        "ce": "36*b",
+        "de": "(6*a + 10*b + 6*c - 81*d + 81*e)/3"
+      },
+      "derived_series_dimensions": [
+        5,
+        3,
+        0
+      ],
+      "center_dimension": 0,
+      "Killing_rank": 2,
+      "derived_basis": [
+        [
+          "0",
+          "54",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "54",
+          "0",
+          "54",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "10/3",
+          "2",
+          "-27",
+          "27"
+        ]
+      ],
+      "quotient_coordinate_indices": [
+        0,
+        3
+      ],
+      "quotient_actions_on_derived": [
+        [
+          [
+            "54",
+            "0",
+            "1/3"
+          ],
+          [
+            "0",
+            "54",
+            "2"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-3",
+            "-66",
+            "-71/27"
+          ],
+          [
+            "-18",
+            "0",
+            "-10/9"
+          ],
+          [
+            "0",
+            "0",
+            "27"
+          ]
+        ]
+      ],
+      "three_joint_weights": [
+        [
+          "54",
+          "-36"
+        ],
+        [
+          "0",
+          "27"
+        ],
+        [
+          "54",
+          "33"
+        ]
+      ],
+      "weight_relation": [
+        "-1",
+        "-23/9",
+        "1"
+      ],
+      "commuting_quotient_lifts": [
+        [
+          "5/11",
+          "0",
+          "-6/11",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "split_metabelian_verified": true
+    },
+    {
+      "label": "F_exact_sample_2",
+      "common_t_s_j_z_ell_n_k": [
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "3",
+        "0"
+      ],
+      "symplectic_Q": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "1/2"
+        ]
+      ],
+      "full_Euler_pullback": [
+        [
+          29,
+          "1"
+        ],
+        [
+          32,
+          "-2"
+        ],
+        [
+          34,
+          "1"
+        ],
+        [
+          35,
+          "2"
+        ],
+        [
+          48,
+          "-2"
+        ],
+        [
+          50,
+          "2"
+        ],
+        [
+          51,
+          "1"
+        ],
+        [
+          64,
+          "-1"
+        ],
+        [
+          69,
+          "1"
+        ],
+        [
+          89,
+          "1"
+        ],
+        [
+          94,
+          "1"
+        ],
+        [
+          107,
+          "-1"
+        ],
+        [
+          116,
+          "1"
+        ],
+        [
+          118,
+          "-1"
+        ],
+        [
+          121,
+          "1"
+        ]
+      ],
+      "linear_Poisson_upper": {
+        "ab": "2*b",
+        "ac": "2*(a + c)",
+        "ad": "4*b",
+        "ae": "2*b",
+        "bc": "2*b",
+        "bd": "2*a + b + 2*c",
+        "be": "2*a + b + 2*c",
+        "cd": "2*b",
+        "ce": "4*b",
+        "de": "2*a + 2*b + 2*c - d + e"
+      },
+      "derived_series_dimensions": [
+        5,
+        3,
+        0
+      ],
+      "center_dimension": 0,
+      "Killing_rank": 2,
+      "derived_basis": [
+        [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "2",
+          "2",
+          "-1",
+          "1"
+        ]
+      ],
+      "quotient_coordinate_indices": [
+        0,
+        3
+      ],
+      "quotient_actions_on_derived": [
+        [
+          [
+            "2",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "2",
+            "2"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-1",
+            "-6",
+            "-7"
+          ],
+          [
+            "-2",
+            "0",
+            "-2"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      ],
+      "three_joint_weights": [
+        [
+          "2",
+          "-4"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "2",
+          "3"
+        ]
+      ],
+      "weight_relation": [
+        "-1",
+        "-7",
+        "1"
+      ],
+      "commuting_quotient_lifts": [
+        [
+          "1/3",
+          "0",
+          "-2/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "split_metabelian_verified": true
+    }
+  ]
+}
