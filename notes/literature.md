@@ -1,6 +1,6 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-08 / v0.44。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-08 / v0.46。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## T*型表示族の全同型判定に用いる極大トーラスの共役性
 
@@ -32,7 +32,7 @@ J. S. Milne, *Fields and Galois Theory*, version 5.10, September 2022。2026-12-
 
 ## 定数交叉の行列式構造の入力
 
-Winfried Bruns and Udo Vetter, *Determinantal Rings*, Lecture Notes in Mathematics 1327, Springer-Verlag, 1988。2026-12-08に [著者公開の一次本文](https://www.home.uni-osnabrueck.de/wbruns/brunsw/detrings.pdf) の表紙・書誌と§16.F、pp.217–218のHilbert–Burch完全性判定、§6のTheorem 6.3（p.65）の一般行列式環の正規性を確認した。4×3行列の最大小行列式idealが高さ2であることを別途示し、最小自由分解とCohen–Macaulay性に適用する。L/Vとの交叉の同定、正規化・導手・三単根領域の完成環は本稿の具体的証明であり、この既知定理そのものの新規性は主張しない。具体的同定の包括的新規性は未確認。BibTeXキーはBV88。
+Winfried Bruns and Udo Vetter, *Determinantal Rings*, Lecture Notes in Mathematics 1327, Springer-Verlag, 1988。2026-12-08に [著者公開の一次本文](https://www.home.uni-osnabrueck.de/wbruns/brunsw/detrings.pdf) の表紙・書誌と§16.F、pp.217–218のHilbert–Burch完全性判定、§6のTheorem 6.3（p.65）の一般行列式環の正規性を確認した。4×3行列の最大小行列式idealが高さ2であることを別途示し、最小自由分解とCohen–Macaulay性に適用する。L/Vとの交叉の同定、正規化・導手・三単根領域の完成環は本稿の具体的証明であり、この既知定理そのものの新規性は主張しない。さらに同日にCorollary 5.17（p.60）のCohen–Macaulay性、Corollary 8.9（p.98）の一般行列式環のGorenstein判定を一次本文で確認した。新定数交叉Ξ6は3×3一般行列のrank≤1錐とA1の積であり、m=n=3、r=1、基礎体Cとして適用する。Segre錐のこれらの性質は既知で、本研究の主張はPoisson成分との具体的な交叉の同定である。具体的同定の包括的新規性は未確認。BibTeXキーはBV88。
 
 ## 局所重複度と対数正準Poisson体の入力
 

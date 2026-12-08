@@ -3,7 +3,7 @@
   "date": "2026-12-08",
   "field": "Q and the explicit algebraic field used by the Sp conjugacy",
   "source_sha256": {
-    "scripts/verify_fivefold_e_zero_components.py": "cb2e3dde71587fb2c67058a5b7c13749bd03d5f07bb2e4df045482a3deb2e53a",
+    "scripts/verify_fivefold_e_zero_components.py": "7aeb514237f7d5e95e494735773da842fd12d666010f9f409fdd3fe40d95ec77",
     "scripts/verify_fivefold_e_zero_local.py": "6d72dc2e8c0935928f59018c32ce13d00b4816762a637caf937a8c7944a8fd85",
     "scripts/verify_fivefold_ef_global.py": "a302a4ff84483c045974b801334c9571cb9075bb6b7699b40b504ba2c509e246",
     "scripts/verify_fivefold_constant_core.py": "7227a3250369366ba0b68cdb197a30a3eadfc4cfcff0f90ab44c2cec62861e95",
@@ -11294,6 +11294,6 @@
   "global_separation_uses_invariant_closed_rank_conditions": true,
   "local_formal_branches_not_directly_added_to_global_count": true,
   "first_new_component_Q000_and_full_A10_noncontainment_proved": true,
-  "second_new_component_Q000_and_full_A10_containment_unresolved": true,
+  "exact_constant_intersections_verified_separately": "verify_fivefold_e_zero_constants.py",
   "global_exhaustiveness_not_asserted": true
 }

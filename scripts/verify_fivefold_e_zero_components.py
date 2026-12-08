@@ -220,7 +220,7 @@ def compute():
             'global_separation_uses_invariant_closed_rank_conditions':True,
             'local_formal_branches_not_directly_added_to_global_count':True,
             'first_new_component_Q000_and_full_A10_noncontainment_proved':True,
-            'second_new_component_Q000_and_full_A10_containment_unresolved':True,
+            'exact_constant_intersections_verified_separately':'verify_fivefold_e_zero_constants.py',
             'global_exhaustiveness_not_asserted':True}
 
 

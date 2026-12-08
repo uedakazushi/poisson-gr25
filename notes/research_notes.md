@@ -1,6 +1,6 @@
 # 研究ノートの入口
 
-2026-12-08 / v0.45
+2026-12-08 / v0.46
 
 全体の目標と優先順位は [研究方針](../00_research_plan.md)、作業・保存規則は [AGENTS.md](../AGENTS.md) を正本とする。本書は、着手する問題に必要な数学的資料を選ぶための索引である。各分野の概況をすべて読んでから作業する必要はない。
 
@@ -14,7 +14,7 @@
 | 制限・Poisson 延長 | [制限と延長](topics/extensions.md) | 全核を保持した fiber、V5 の幾何点と族の違い |
 | 共通の分類方法・誤った還元を避ける | [内在的分類の方法](intrinsic_classification.md) | 全 Jacobi、Borel 捕捉、成分性の判定、P4 射影に極が生じる実例 |
 
-[E型θ=0の全完成環](fivefold_e_zero_local.md) は、零定数点の被約四枝・非零定数点の被約三枝を決定する。[新16二成分と定数捕捉の障害](fivefold_e_zero_components.md) により全成分下界は35へ上がり、第一新成分がQ000と全A10を含まないことを証明した。[E型θ=±1](fivefold_e_resonance.md) の全二枝・三枝も既知E/E′/Vへ同定済みである。Q000通過認証32・全A10包含認証26は維持する。次は新二成分の定数交叉とQ000外を含む全成分捕捉を優先する。
+[E型θ=0の全完成環](fivefold_e_zero_local.md) と [新16二成分](fivefold_e_zero_components.md) により全成分下界は35となる。[両成分の定数交叉と軌道](fivefold_e_zero_constants.md) は、Ξ6⊂Ω8のスキーム論的同定、両成分のQ000非包含・q*包含、Ω8の半単純水平層の全G/H軌道、q*の全接42・全G安定化群を与える。次はq*の全完成環と残る定数層を使う全成分捕捉を優先する。[E型θ=±1](fivefold_e_resonance.md) の全二枝・三枝も既知E/E′/Vへ同定済み。Q000通過認証32・全A10包含認証26は維持する。
 
 [元E/F交点の全完成環](fivefold_ef_full_local.md)、[F正零点の全五枝環](fivefold_f_positive_zero.md)、[T*四二枝交点](fivefold_skew_pair_local.md)、[F負零点](fivefold_f_zero_resonance.md)、[T*全同型・群・商](fivefold_skew_moduli.md)・[中心と葉](fivefold_skew_geometry.md)・[三重交点](fivefold_skew_triple_local.md)、[F正共鳴u≠0](fivefold_f_positive_resonance.md)、[F+幾何](fivefold_f_plus_geometry.md) の有効な証明・再現資産は保持する。
 

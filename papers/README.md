@@ -1,10 +1,10 @@
 # 公表用原稿の構成
 
-2026-12-08 / v0.45
+2026-12-08 / v0.46
 
 主原稿は [poisson-gr25.tex](poisson-gr25.tex) です。日本語 LuaLaTeX の本文を持つ総合原稿として、四・五・六様体の共通構成と証明依存を保持します。独立した別論文には分割していません。研究の再開は [研究方針](../00_research_plan.md) から、数学的な読み始めは次の表から選びます。
 
-E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成分・下界35・第一成分のQ000/全A10非包含は `sec:fivefold-e-zero-components`、θ_E=±1の全uの完成環とE/E′/V帰属は `sec:fivefold-e-resonance` にある。全実族・初期idealの両包含・同時平坦化・全Euler共役・全群不変閉条件を併用する。
+E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成分・下界35は `sec:fivefold-e-zero-components`、両被約成分の正確な定数交叉Ξ6⊂Ω8・定数軌道・q*の全接と全群は `sec:fivefold-e-zero-constants`、θ_E=±1の全uの完成環とE/E′/V帰属は `sec:fivefold-e-resonance` にある。全実族・初期idealの両包含・同時平坦化・全Euler共役・全群不変閉条件を併用する。
 
 ## 五部の役割
 

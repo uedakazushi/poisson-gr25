@@ -1,0 +1,526 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.46
+\section{E型の二つの十六次元成分の正確な定数交叉}
+\label{sec:fivefold-e-zero-constants}
+
+定理\ref{thm:fivefold-E-zero-two-components}の二成分を被約構造で考える。
+本節では、その全定数空間との交叉を、それぞれ六次元行列式多様体と
+八次元完全交叉として決定する。いずれも一般Poisson階数は四であるが、
+$Q_{000}$ を含まない。一方、両者は別の階数四の定数点
+$q_*=e_a\wedge e_c+e_d\wedge e_e$ を共有する。
+ここで $e_a=\partial_a,\ldots,e_e=\partial_e$ とする。
+定数交叉の全方程式、二つの交叉の幾何、第二交叉の水平半単純層の
+全同型条件、および $q_*$ の全安定化群を順に示す。
+
+\subsection{非負次数と定数交叉のscheme構造}
+
+Euler空間を、チャート係数の次数によって
+$W=\bigoplus_{d=0}^4W_d$ と分ける。
+$W_0\simeq\A^{10}$ は全定数双ベクトルの空間である。
+一様なチャート拡大とPoissonスカラーの組合せは、$W_d$ 上に重み $d$ の
+作用を与える。必要ならパラメータを平方に置き換えれば、
+全ての操作を $H$ の代数的一径数部分群で実現できる。
+
+\begin{lemma}\label{lem:fivefold-constant-intersection-grading}
+$C\subset W$ を非空な $H$ 不変被約既約閉部分とする。
+このとき通常のscheme交叉 $C\cap W_0$ は整である。
+その座標環は、非負次数を持つ整域 $\C[C]$ の次数零部分環に一致する。
+\end{lemma}
+
+\begin{proof}
+$S=\C[W]=\bigoplus_{n\ge0}S_n$ とし、$I_C$ を $C$ の素イデアル、
+$\mathfrak m_+$ を正次数のEuler座標が生成するイデアルとする。
+不変性から $I_C$ は斉次である。正次数変数を零にする写像
+$\rho:S\to S_0=\C[W_0]$ は次数零成分への射影であるから、
+\[
+ \rho(I_C)=I_C\cap S_0,\qquad
+ S/(I_C+\mathfrak m_+)\simeq S_0/(I_C\cap S_0)
+                         =(S/I_C)_0.
+\]
+右辺は整域の部分環なので整域である。
+非負次数の作用を零へ延長することにより、$C\cap W_0$ は非空でもある。
+\end{proof}
+
+この補題で対象にしているのは被約大域成分そのものと $W_0$ の交叉である。
+全Poissonスキーム $\mathcal P_5$ の定数層に沿う準素成分の厚みまで
+被約になるという意味ではない。
+
+定数係数は、これまでと同じく
+\[
+ \begin{array}{c|cccccccccc}
+ \text{係数}&A&B&C&D&E&F&G&H&I&J\\\hline
+ \text{成分}&ab&ac&bc&ad&ae&bd&be&cd&ce&de
+ \end{array}
+\]
+と書く。次の行列と二つの閉部分スキームを定める。
+\begin{equation}\label{eq:fivefold-E-zero-constant-varieties}
+ \begin{gathered}
+ \mathcal M(q)=
+ \begin{pmatrix}A&-F&D\\B&-H-G&E+F\\C&-I&G\end{pmatrix},\\
+ \Xi_6=V(I_2(\mathcal M)),\qquad
+ \Omega_8=V(AH-BF+CD,\ AI-BG+CE)\subset W_0.
+ \end{gathered}
+\end{equation}
+$I_2(\mathcal M)$ は九つの二次小行列式が生成するイデアルである。
+両定義で $J$ は自由な座標である。
+
+\begin{theorem}\label{thm:fivefold-E-zero-exact-constant-intersections}
+通常のscheme交叉として
+\[
+ C^{E,1}_{16}\cap W_0=\Xi_6,\qquad
+ C^{E,2}_{16}\cap W_0=\Omega_8
+\]
+が成り立つ。両右辺は素イデアルで定義される。
+原点安定化群の七次元線形像を $L$ とすると、
+\begin{align*}
+ \Xi_6&=\overline{L\cdot q_*},
+ &q_*&=e_a\wedge e_c+e_d\wedge e_e,\\
+ \Omega_8&=\overline{L\cdot\{P_\kappa:\kappa\in\C\}},
+ &P_\kappa&=e_a\wedge e_c+e_a\wedge e_d+e_c\wedge e_e
+                              +\kappa e_d\wedge e_e.
+\end{align*}
+特に $\Xi_6\subsetneq\Omega_8$ は閉部分スキームの包含であり、
+両成分は $q_*$ を含むが $Q_{000}$ と全 $W_0$ は含まない。
+\end{theorem}
+
+以下で全方程式による上界と実族による下界を別々に示す。
+\eqref{eq:fivefold-E-zero-constant-varieties}のイデアルが素であることと
+補題\ref{lem:fivefold-constant-intersection-grading}により、
+集合としての一致が表示したscheme等式を与える。
+
+\subsection{第一成分の決定型条件と明示定数退化}
+
+\paragraph{全線形像に対する共変性.}
+$S=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$,
+$r=(d,e)$ と置く。第\ref{sec:fivefold-constant-intersection}節で求めた
+全原点安定化群の一次jet像 $L$ は
+\[
+ S\longmapsto gSg^{\mathsf T},\qquad
+ r\longmapsto(\lambda r+vS)g^{\mathsf T},
+ \quad g\in GL_2,\ \lambda\ne0,\ v\in\C^2
+\]
+である。$g=\left(\begin{smallmatrix}p&q\\r_0&s\end{smallmatrix}\right)$ とし、
+\[
+ \rho(g)=\det(g)
+ \begin{pmatrix}
+ p^2&pq&q^2\\2pr_0&ps+qr_0&2qs\\r_0^2&r_0s&s^2
+ \end{pmatrix}
+\]
+と置く。全十係数に対する直接計算により、$v=0$ の線形作用について
+\begin{equation}\label{eq:fivefold-E-zero-M-covariance}
+ \mathcal M((g,\lambda)\cdot q)
+ =\rho(g)\mathcal M(q)\operatorname{diag}(1,\lambda g^{-1})
+\end{equation}
+となる。また $r\mapsto r+(v_0,v_1)S$ について
+\[
+ \mathcal M(q)\longmapsto
+ \mathcal M(q)\begin{pmatrix}1&v_0&v_1\\0&1&0\\0&0&1\end{pmatrix}.
+\]
+左右の因子は可逆であるから、$\Xi_6$ は全 $L$ と非零スカラー倍に不変である。
+特に水平項と垂直項だけを持つ定数双ベクトルにこのshearを作用すると、
+\[
+ \mathcal M(q)=
+ \begin{pmatrix}A\\B\\C\end{pmatrix}(1,v_0,v_1)
+\]
+となる。水平成分が非零の階数一条件は、このshear表示そのものである。
+
+\paragraph{全表示曲線における外積分解.}
+第一成分を生成する $F(t)=Q_+(t,1,0)$ の全評価には
+\begin{equation}\label{eq:fivefold-E-zero-first-outer-product}
+ \mathcal M(F(t)(a,b,c,d,e))
+ =-\frac1{18}
+ \begin{pmatrix}
+ b(a-18)\\ac-24a+b^2-18c\\b(c-24)
+ \end{pmatrix}(bt+72,et,0)
+\end{equation}
+という多項式恒等式がある。従って九小行列式は全表示域で消える。
+さらに検証器は、全正三族 $Q_+(x,y,z)$ についても九小行列式が
+$\Q[x,y,z,a,b,c,d,e]$ 上で恒等的に零であることを確認する。
+
+この条件を全 $H$ 飽和へ移す理由を述べる。
+チャート原点を $o$ とし、$g(o)$ がチャート内にある稠密開上で
+$g=t_{g(o)}h$, $h(o)=o$ と書く。
+$g^*F(t)$ の原点評価は、$F(t)(g(o))$ に $L$ の可逆な微分を作用させたものである。
+\eqref{eq:fivefold-E-zero-M-covariance}と
+\eqref{eq:fivefold-E-zero-first-outer-product}から、この評価は $\Xi_6$ に入る。
+原点評価はEuler係数の線形写像であり $\Xi_6$ は閉なので、
+結論は全 $H$ 飽和とその閉包に延びる。従って
+$C^{E,1}_{16}\cap W_0\subset\Xi_6$ である。
+全群の非アフィンな方向を、固定したアフィン部分群だけで置き換えてはいない。
+
+\paragraph{六次元の下界.}
+$F(0)$ の非零括弧は
+\begin{align*}
+ \{a,b\}&=-4b(a-18),&
+ \{a,c\}&=-4(ac-24a+b^2-18c),\\
+ \{b,c\}&=-4b(c-24),&
+ \{d,e\}&=4(de-8d+6e)
+\end{align*}
+だけである。
+\[
+ \xi_*=(1/96,0,0,-1/32,0)
+\]
+で評価すれば $F(0)(\xi_*)=q_*$ となる。
+並進、一様拡大、Poissonスカラー補正による実族
+$F(0)(\xi_*+\varepsilon(a,b,c,d,e))$ は、$\varepsilon\ne0$ で
+$H\cdot F(0)$ に属し、$\varepsilon=0$ で $q_*$ に一致する。
+その四括弧は
+\begin{align*}
+ \{a,b\}_\varepsilon
+ &=\frac{1727}{24}\varepsilon b-4\varepsilon^2ab,\\
+ \{a,c\}_\varepsilon
+ &=1+96\varepsilon a+\frac{1727}{24}\varepsilon c
+                   -4\varepsilon^2(ac+b^2),\\
+ \{b,c\}_\varepsilon&=96\varepsilon b-4\varepsilon^2bc,\\
+ \{d,e\}_\varepsilon
+ &=1-32\varepsilon d+\frac{191}{8}\varepsilon e+4\varepsilon^2de.
+\end{align*}
+検証器はこの族をEuler空間に再構成し、二十四個の非零係数が
+$\Q[\varepsilon]$ の二次以下の多項式であることと、全Jacobi恒等式を検証する。
+特に $q_*=E_{125}-E_{103}\in C^{E,1}_{16}$ である。
+
+$q_*$ における $L$ の微分は階数六である。
+既存Lie基底の列 $0,4,8,9,12,14$、定数係数の行 $ab,ac,ae,bc,cd,de$ を選ぶと
+\[
+ \begin{pmatrix}
+ 1&0&0&0&0&0\\0&0&0&0&2&0\\0&0&0&1&0&0\\
+ 0&1&0&0&0&0\\0&0&-1&0&0&0\\0&0&0&0&1&-10
+ \end{pmatrix}
+\]
+を得て、行列式は $-20$ である。
+一方、最初の九係数から $\mathcal M$ の九成分への線形写像は可逆である。
+階数一以下の三次正方行列は既約五次元であるから、
+自由な $J$ を加えた $\Xi_6$ は既約六次元である。
+よって $L\cdot q_*$ は $\Xi_6$ に稠密であり、上界との一致を得る。
+
+\subsection{第二成分の小さい全表示族と二つのPfaffian}
+
+次の線形四族を置く。
+\begin{equation}\label{eq:fivefold-E-zero-second-small-family}
+ R(h,k,m,n)=h(E_{19}+E_{45}+2E_{82}-E_{93}+2E_{95})
+                         +kE_{62}+mE_{65}+nE_{81}.
+\end{equation}
+全パラメータで $[R,R]=0$ である。その十個の括弧は次の通りである。
+\begin{align*}
+ \{a,b\}&=-b(a(h+k)-bn),&
+ \{a,c\}&=-b(am-cn),\\
+ \{a,d\}&=ad(k-3h),&
+ \{a,e\}&=-e(4ah-bn),\\
+ \{b,c\}&=-b(bm-c(h+k)),&
+ \{b,d\}&=ae(h+k)+bd(k-3h)-ben,\\
+ \{b,e\}&=be(k-3h),&
+ \{c,d\}&=aem+cd(k-3h)-cen,\\
+ \{c,e\}&=e(bm-4ch),&
+ \{d,e\}&=-e(d(h+k)-en).
+\end{align*}
+
+\begin{proposition}\label{prop:fivefold-E-zero-second-small-model}
+$\overline{H\cdot R(\A^4)}=C^{E,2}_{16}$ である。
+\end{proposition}
+
+\begin{proof}
+\[
+ g=\begin{pmatrix}
+ -3/2&-1/12&0&1/24&0\\0&-1/12&0&1/18&-1\\
+ 1&0&1&0&0\\0&0&0&-2/3&0\\0&1&0&0&0
+ \end{pmatrix}
+\]
+は $g^{\mathsf T}\Omega g=\Omega$, $\det g=1$ を満たし、全126 Euler係数で
+\[
+ g^*\Sigma(0,18)=144R(1,5,-108,-1/12)
+\]
+となる。右辺の標本で、全接次元、$G$ 軌道次元、$H$ 軌道次元、
+$H$ と四族を合わせた微分階数は順に $16,13,14,16$ である。
+従ってこの点は全Poissonスキームの正則点で、その唯一の成分は
+既知の $C^{E,2}_{16}$ である。
+$H\cdot R(\A^4)$ の閉包は既約でこの正則点を通り、次元が十六なので同成分に一致する。
+\end{proof}
+
+この四族では全五Pfaffianを簡潔に計算できる。
+\begin{align*}
+ \operatorname{Pf}_{abcd}&=0,&\operatorname{Pf}_{abce}&=0,\\
+ \operatorname{Pf}_{abde}&=-4eh(ae-bd)(a(h+k)-bn),\\
+ \operatorname{Pf}_{acde}&=-4eh(ae-bd)(am-cn),\\
+ \operatorname{Pf}_{bcde}&=-4eh(ae-bd)(bm-c(h+k)).
+\end{align*}
+最初の二恒等式は、根基射影の垂直接束 $\mathcal V$ に関する
+\eqref{eq:fivefold-E-zero-vertical-closed-condition}、すなわち
+$\pi\wedge\pi\in\Lambda^2\mathcal V\wedge\Lambda^2TU$ という
+全 $H$ 不変閉条件を与える。従って第二成分の定数交叉は $\Omega_8$ に含まれる。
+原点安定化群の線形像だけでも、この必要条件の共変性を確認できる。
+二Pfaffianを縦に並べた列は、$g\in GL_2$ と垂直スカラー $\lambda$ により
+$\det(g)^3\lambda g$ 倍され、混合shearでは変わらない。
+
+\begin{lemma}\label{lem:fivefold-E-zero-Omega-prime}
+$\Omega_8$ は二つの表示二次式で定義される整八次元完全交叉である。
+\end{lemma}
+
+\begin{proof}
+\[
+ u=(C,-B,A)^{\mathsf T},\qquad
+ B_{\mathrm{mix}}=\begin{pmatrix}D&E\\F&G\\H&I\end{pmatrix}
+\]
+と置くと、方程式は $u^{\mathsf T}B_{\mathrm{mix}}=0$ である。
+$u\ne0$ の部分は $\A^3\setminus\{0\}$ 上の階数四ベクトル束と
+自由な $J$ 軸の積なので、既約正則八次元である。
+$u=0$ の任意の点に対し、$3\times2$ 行列 $B_{\mathrm{mix}}$ の非零左核を $u_0$ と取る。
+$(\varepsilon u_0,B_{\mathrm{mix}},J)$ により、その点もこの開部分の閉包に入る。
+従って二式の零集合全体が既約八次元である。
+二式のイデアルは高さ二の完全交叉で、埋込素を持たない。
+さらに上の開部分で被約だから、イデアル自体が素である。
+\end{proof}
+
+四族の評価写像は $(h,k,m,n)=(1,1,1,1)$,
+$(a,b,c,d,e)=(0,1,1,1,1)$ において階数八を持つ。
+上三角係数を $(ab,ac,ad,ae,bc,bd,be,cd,ce,de)$、
+変数を $(a,b,c,d,e,h,k,m,n)$ と並べた微分において、
+行 $(0,1,2,3,4,5,6,9)$、列 $(0,1,2,3,4,5,6,7)$ の小行列式は $-32$ である。
+従って評価像は $\Omega_8$ に稠密である。
+各評価値は並進と一様縮小による定数退化で $C^{E,2}_{16}$ に属するから、
+これで定数交叉の逆包含も得る。
+第一側の決定型イデアルの素性と補題\ref{lem:fivefold-E-zero-Omega-prime}、
+補題\ref{lem:fivefold-constant-intersection-grading}を合わせ、
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}のscheme等式が従う。
+
+\subsection{二つの定数交叉の幾何}
+
+\begin{proposition}\label{prop:fivefold-E-zero-constant-geometry}
+$\Xi_6$ と $\Omega_8$ はともに正規、Cohen--Macaulay、Gorensteinである。
+十個の定数係数を全て次数一とする標準次数について、Hilbert級数は
+\[
+ H_{\Xi_6}(z)=\frac{1+4z+z^2}{(1-z)^6},\qquad
+ H_{\Omega_8}(z)=\frac{(1+z)^2}{(1-z)^8}.
+\]
+次数は順に六、四である。特異台は
+\begin{align*}
+ \operatorname{Sing}\Xi_6
+ &=\{A=B=C=D=E=F=G=H=I=0\}\simeq\A^1_J,\\
+ \operatorname{Sing}\Omega_8
+ &=\{A=B=C=0,\ \operatorname{rank}B_{\mathrm{mix}}\le1\},
+ \qquad\dim\operatorname{Sing}\Omega_8=5.
+\end{align*}
+$\Xi_6$ はその特異軸上で完全交叉ではない。
+\end{proposition}
+
+\begin{proof}
+線形座標変換により
+\[
+ \Xi_6\simeq\operatorname{Cone}
+       (\operatorname{Segre}(\PP^2\times\PP^2))\times\A^1_J.
+\]
+九つの二次小行列式は三次正方一般行列の階数一以下の素イデアルである。
+決定型環のCohen--Macaulay性、正規整域性、正方行列の場合のGorenstein性は、
+それぞれ\cite[Corollary~5.17, Theorem~6.3, Corollary~8.9]{BV88}を適用する。
+これらは既知の決定型環の性質であり、本節で新しく同定したものは
+全Poisson成分の定数交叉との対応である。
+階数一の非零行列の近傍では一つの成分を単元として残る成分を解けるため正則である。
+零行列では九つの小行列式の一次項が全て消えるため特異となる。
+九二次式は線形独立で、この軸上でのイデアルの最小生成元数は九、
+高さは四なので完全交叉ではない。
+Segre環の次数 $n$ 部分の次元は $\binom{n+2}{2}^2$ であり、
+その母関数に自由な $J$ の因子 $(1-z)^{-1}$ を掛けると表示したHilbert級数を得る。
+
+$\Omega_8$ は補題\ref{lem:fivefold-E-zero-Omega-prime}の素完全交叉なので
+Cohen--MacaulayかつGorensteinである。
+$u\ne0$ では二つの定義式のJacobian行列の二行が独立である。
+$u=0$ では、その階数は $B_{\mathrm{mix}}$ の階数に等しい。
+従って表示した特異台を得る。
+$3\times2$ 行列の階数一以下の多様体は四次元だから、自由な $J$ を加えた
+特異台は五次元、$\Omega_8$ 内で余次元三である。
+従って $R_1$ と $S_2$ により正規となる。
+二つの二次式の正則列から
+$H_{\Omega_8}(z)=(1-z^2)^2/(1-z)^{10}$ を得る。
+\end{proof}
+
+二つのPfaffianは $I_2(\mathcal M)$ の元なので、$\Xi_6\subset\Omega_8$ はscheme包含である。
+厳密包含は、$A=E=J=1$、他の係数を零とした点で分かる。
+この点は二Pfaffianを満たすが $\mathcal M$ の階数は二である。
+さらに、この点の二元形式は $U=\xi^2$, $T=\xi^2\eta$ なので、
+第\ref{sec:fivefold-constant-intersection}節の条件 $U\mid T$ も満たす。
+従って既存の可除性条件と垂直Pfaffian条件を併用しても、第一交叉の九二次式は復元できない。
+また $Q_{000}$ では $\det\mathcal M=1$、二つの垂直Pfaffianはいずれも $-1$ である。
+これで両成分の $Q_{000}$ と全定数空間の非包含が従う。
+
+\subsection{第二定数交叉の水平半単純層の全同型条件}
+
+水平二次形式 $A\xi^2+B\xi\eta+C\eta^2$ の判別式が非零の部分を考える。
+定理\ref{thm:fivefold-constant-semisimple-orbits}の五正規形を
+\[
+ q(x,y,z,w,h_0)=e_a\wedge e_c+x e_a\wedge e_d+y e_b\wedge e_d
+             +z e_b\wedge e_e+w e_c\wedge e_e+h_0e_d\wedge e_e
+\]
+と書く。この正規形で二Pfaffianは $-y,-z$ だから、$\Omega_8$ では正確に $y=z=0$ である。
+既存定理の五正規形と全群共役の仮定は、水平成分の半単純性だけである。
+$yz\ne0$ を使うのはさらに $Q_{\alpha,\beta,\gamma}$ へ簡約するときであり、
+ここで扱う特殊な混合係数にも五正規形の全群還元は適用できる。
+
+\begin{proposition}\label{prop:fivefold-E-zero-second-constant-orbits}
+$\Omega_8$ の水平半単純層の全 $G$ 同型類は、次表で重複なく尽くされる。
+全 $H$ 同型条件も同じである。
+\[
+\begin{array}{c|c|c|c}
+ (x,w,h_0)\text{の範囲}&\text{代表}&\operatorname{rank}\pi&\dim G\pi\\\hline
+ xw\ne0&P_\kappa&4\ (\kappa\ne1),\ 2\ (\kappa=1)&10\\
+ xw=0,\ (x,w)\ne(0,0),\ h_0=0
+   &e_a\wedge e_c+e_a\wedge e_d&2&9\\
+ xw=0,\ (x,w)\ne(0,0),\ h_0\ne0
+   &e_a\wedge e_c+e_a\wedge e_d+e_d\wedge e_e&4&10\\
+ x=w=h_0=0&e_a\wedge e_c&2&8\\
+ x=w=0,\ h_0\ne0&q_*&4&9
+\end{array}
+\]
+第一行では $\kappa=h_0/(xw)$ であり、$P_\kappa\simeq P_{\kappa'}$ と
+$\kappa=\kappa'$ は同値である。従って $L$ 作用の有理商体は $\C(\Omega_8)^L=\C(\kappa)$ である。
+\end{proposition}
+
+\begin{proof}
+全同型は残余作用
+\[
+ (x,w,h_0)\longmapsto
+ (\lambda t^3x,\lambda t^{-3}w,\lambda^2h_0),\qquad
+ (x,w,h_0)\longmapsto(w,x,h_0)
+\]
+で尽くされる。$xw\ne0$ なら $\lambda^2xw=1$,
+$t^3=(\lambda x)^{-1}$ を選んで $x=w=1$ にでき、残る値は $h_0/(xw)$ である。
+残余トーラスと対合はこの値を保つ。
+残りの場合は対合で非零混合係数を $x$ に移し、非零の $x$ と $h_0$ を一へ正規化する。
+各行の残余トーラス安定化次元は $0,1,0,2,1$ であり、
+並進五次元を加えると表の全 $G$ 軌道次元を得る。
+階数は $y=z=0$ における五Pfaffian、すなわち $h_0-xw$ の非消滅で決まる。
+
+全群への還元も確認しておく。
+全Lie代数の二次三方向の水平成分への作用は $e_a\wedge e_c$ において単射であり、
+混合係数、垂直係数、Poisson階数に依存しない。
+線形方向の安定化単位群は残余トーラスの部分群であるため、
+全安定化単位群のユニポテント根基は常に並進群 $U\simeq\mathbb G_a^5$ である。
+従って全transporterは $N_G(U)$ に属し、上記の残余作用へ還元される。
+定数双ベクトルの非零スカラー倍は一様チャート拡大で実現できるので、
+全 $H$ 同型条件も変わらない。
+\end{proof}
+
+$P_0$ における $L$ 七方向と $\kappa$ 微分の階数は八で、
+選択した八次小行列式は $-60$ である。
+従って $\Omega_8=\overline{L\cdot\{P_\kappa\}}$ も従い、
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}の稠密表示を得る。
+この層は $y=z=1$ の三正規形 $Q_{\alpha,\beta,\gamma}$ と交わらない。
+
+同じ商パラメータは一つの実標本からも現れる。
+$R(1,5,-108,-1/12)$ を $a=c=0,b=1$ で評価し、
+$GL_2$ 行列 $\left(\begin{smallmatrix}36&-1\\36&1\end{smallmatrix}\right)$、
+スカラー $-1/31104$、混合shearを順に適用すると
+\[
+ x=\frac{36d-e}{216},\quad y=z=0,\quad
+ w=-\frac{36d+e}{216},\quad
+ h_0=-\frac{1296d^2-432de-e^2}{46656}
+\]
+となる。従って $1296d^2-e^2\ne0$ 上で
+\[
+ \kappa=1-\frac{432de}{1296d^2-e^2}
+\]
+は非定数である。
+七次元一般 $L$ 軌道とこのパラメータは、同じ標本の評価の $L$ 飽和が
+八次元であることを、微分の小行列式とは別に説明する。
+水平非零冪零層と水平零層の全軌道分類は、この命題の範囲に含めない。
+
+\subsection{共通定数代表の全接空間と全安定化群}
+
+\begin{proposition}\label{prop:fivefold-E-zero-qstar-stabilizer}
+$q_*=e_a\wedge e_c+e_d\wedge e_e$ において
+\[
+ \dim T_{q_*}\mathcal P_5=42,\qquad
+ \dim Gq_*=\dim Hq_*=9.
+\]
+Euler係数次数 $0,1,2,3,4$ ごとの接核次元は $(10,25,7,0,0)$ である。
+全軌道接空間の次数別次元は $(6,3,0,0,0)$ なので、
+法接空間は重み $0,1,2$ の部分の直和で、各次元は $4,22,7$、全次元は三十三である。
+全 $G$ 安定化群は
+\[
+ G_{q_*}\simeq\mathbb G_a^5\rtimes(\mathbb G_m\rtimes\boldsymbol\mu_4)
+\]
+であり、右側の線形作用は
+\[
+ T(t)=\operatorname{diag}(t^2,1,t^{-2},t,t^{-1}),\qquad
+ W(a,b,c,d,e)=(ic,ib,ia,-ie,-id)
+\]
+で生成される。$\mu_4$ の生成元は $\mathbb G_m$ を反転し、並進群には表示した五次元作用をする。
+\end{proposition}
+
+\begin{proof}
+全126 Jacobi列を直接定数テンソルから構成し、その階数は84である。
+次数別核次元の和は42となる。十五Lie列とスカラー列の階数はそれぞれ9、9である。
+非零の各軌道列は次数斉次で、七つの線形Lie方向の像は次数零で階数六、
+三つの二次Lie方向の像は次数一で階数三、五並進方向の像は零となる。
+スカラー方向も次数零の六次元像に含まれるので、表示した法接次元が従う。
+安定化Lie代数は五並進方向と
+\[
+ 2a\partial_a-2c\partial_c+d\partial_d-e\partial_e
+\]
+で尽くされる。
+並進群 $U$ は安定化単位群のユニポテント根基だから、
+非連結部分を含む全安定化群も $N_G(U)$ に属する。
+
+線形像の元を $S\mapsto A_0SA_0^{\mathsf T}$,
+$r\mapsto(\lambda r+vS)A_0^{\mathsf T}$ と書く。
+$q_*$ の混合部分が零で水平成分が非零であることから、固定条件は $v=0$ を強制する。
+水平項 $e_a\wedge e_c$ の固定条件により $A_0$ は対角または反対角である。
+$A_0=\operatorname{diag}(p,q)$ なら
+\[
+ (pq)^2=1,\qquad\lambda^2pq=1,
+\]
+$A_0=\left(\begin{smallmatrix}0&p\\q&0\end{smallmatrix}\right)$ なら
+\[
+ (pq)^2=-1,\qquad-\lambda^2pq=1.
+\]
+線形像の共通核 $(A_0,\lambda)\sim(-A_0,-\lambda)$ を除くと、
+これらは上記の $T$ と $W$ で尽くされる。
+直接
+\[
+ W^2=-I_5,\qquad W^4=I_5,\qquad WT(t)W^{-1}=T(t^{-1})
+\]
+が成立する。$-I_5$ は $T(\mathbb G_m)$ に入らないので、成分群は $\mu_4$ である。
+ここで位数二の対合だけに置き換えると全群を失う。
+
+全Euler作用でも生成元を確認できる。
+$\zeta=(1+i)/\sqrt2$,
+$B=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ と置くと、
+元の五次元空間での表示は
+\[
+ g_T=\operatorname{diag}(t,t^{-1},1,t^{-1},t),\qquad
+ g_W=\operatorname{diag}(\zeta B,-\zeta,\zeta^{-1}B).
+\]
+両者は定義交代形式を保ち、$\det g_T=1$, $\det g_W=-\zeta$ である。
+対応する行列式補正を含む全126 Euler作用により、両者が $q_*$ を固定する。
+\end{proof}
+
+\paragraph{二つの定数軌道閉包の区別.}
+$Q_{000}\notin\overline{H\cdot q_*}$ は、前者で $\mathcal M$ の階数が三であり、
+後者の全定数評価が階数一以下であることから従う。逆向きも成立しない。
+定数テンソル $q$ に対し、$g(o)$ がチャート内にある稠密開での原点評価は
+$L\cdot q$ に属する。閉性により、全軌道閉包の原点評価は
+$\overline{L\cdot q}$ に入る。$L$ の各元はチャートに線形に作用する $G$ の元で実現できるため逆包含も従い、
+$\overline{H\cdot q}\cap W_0=\overline{L\cdot q}$ が集合として成立する。
+水平判別式非零の開部分では、水平標準化と混合shearをエタール局所に正則に選べる。
+五正規形で $Q_{000}$ の残余軌道は $x=w=h_0=0$ を保つため、
+この開内での閉包にも $h_0=0$ が必要である。
+$q_*$ は $(x,y,z,w,h_0)=(0,0,0,0,1)$ なので
+\[
+ q_*\notin\overline{H\cdot Q_{000}}.
+\]
+これは二つの軌道閉包の非包含であり、$Q_{000}$ を通る全Poisson成分が
+$q_*$ を含まないという主張ではない。
+
+\subsection{検証の範囲と残る局所問題}
+
+\path{scripts/verify_fivefold_e_zero_constants.py} と
+\path{scripts/fivefold_e_zero_second_model.py} は、現行Euler基底から
+全パラメータ恒等式、全群共変式、明示退化、全126共役、全接階数、
+非零小行列式、Hilbert級数の計算を再生成する。
+証明書は \path{certificates/fivefold_e_zero_constants.json} に置く。
+決定型環の一般定理を用いる箇所と、全群評価・非負次数によるscheme論法は
+本文の証明に依存する。数値標本や有限jetから全イデアルを外挿していない。
+形式証明器は使用していない。
+
+本節は既知二成分の定数交叉を決定したもので、成分数の下界35を変更しない。
+$q_*$ の全接次元42からその完成局所環を決めることはできず、
+全 $\mathcal P_5$ の定数層に沿う形式枝とprimary構造は未解決である。
+また、第二定数交叉の水平非零冪零層と水平零層の全軌道分類も残る。
