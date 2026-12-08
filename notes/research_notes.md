@@ -14,11 +14,13 @@
 | 制限・Poisson 延長 | [制限と延長](topics/extensions.md) | 全核を保持した fiber、V5 の幾何点と族の違い |
 | 共通の分類方法・誤った還元を避ける | [内在的分類の方法](intrinsic_classification.md) | 全 Jacobi、Borel 捕捉、成分性の判定、P4 射影に極が生じる実例 |
 
-[元E/F交点の全完成環](fivefold_ef_full_local.md) により、Z1/E/Fの三枝尽性・各成分の正則性と共通14次元支持の埋込構造を決定した。[F正零点の全五枝環](fivefold_f_positive_zero.md) はF/T*第6/L′/L/F+のGorenstein交叉であり、[T*四二枝交点](fivefold_skew_pair_local.md) には超曲面型と埋込型の二種類がある。[F負零点](fivefold_f_zero_resonance.md)、[T*全同型・群・商](fivefold_skew_moduli.md)・[中心と葉](fivefold_skew_geometry.md)・[三重交点](fivefold_skew_triple_local.md)、[F正共鳴u≠0](fivefold_f_positive_resonance.md)、[F+幾何](fivefold_f_plus_geometry.md) も保持する。全成分下界33・Q000通過32・全A10包含26は変わらない。次はE例外層と全正fiberの未分解部分を優先し、詳細は [五様体](topics/fivefold.md#次の具体的作業) を読む。
+[E型θ=0の全完成環](fivefold_e_zero_local.md) は、零定数点の被約四枝・非零定数点の被約三枝を決定する。[新16二成分と定数捕捉の障害](fivefold_e_zero_components.md) により全成分下界は35へ上がり、第一新成分がQ000と全A10を含まないことを証明した。[E型θ=±1](fivefold_e_resonance.md) の全二枝・三枝も既知E/E′/Vへ同定済みである。Q000通過認証32・全A10包含認証26は維持する。次は新二成分の定数交叉とQ000外を含む全成分捕捉を優先する。
+
+[元E/F交点の全完成環](fivefold_ef_full_local.md)、[F正零点の全五枝環](fivefold_f_positive_zero.md)、[T*四二枝交点](fivefold_skew_pair_local.md)、[F負零点](fivefold_f_zero_resonance.md)、[T*全同型・群・商](fivefold_skew_moduli.md)・[中心と葉](fivefold_skew_geometry.md)・[三重交点](fivefold_skew_triple_local.md)、[F正共鳴u≠0](fivefold_f_positive_resonance.md)、[F+幾何](fivefold_f_plus_geometry.md) の有効な証明・再現資産は保持する。
 
 ## 証明・文献・再現資産の役割
 
-[E型θ=±1の全環と大域帰属](fivefold_e_resonance.md) は、全uについて二枝node E/E′と三枝鎖E/E′/Vを決定する。次の着手対象はθ=0の全枝・大域成分比較であり、非零共鳴の再計算を前提としない。
+E全例外層の結論は上記三ノートへ分け、全環と大域成分認証、定数捕捉の障害をそれぞれの証明範囲で使う。
 
 - **証明の正本：** [主原稿](../papers/poisson-gr25.tex)。個別ノートが指す定理ラベルから該当箇所へ進む。本文にある長い証明を概況へ重ねて写さない。
 - **個別ノート：** 仮定、現行の座標、必要な入力、未解決箇所、本文外の例・障害を保持する。課題別整理のリンクから必要なものだけ読む。

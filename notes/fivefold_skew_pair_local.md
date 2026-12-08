@@ -1,6 +1,6 @@
 # T*型四二枝交点の全完成環と埋込成分
 
-2026-12-08 / v0.44
+2026-12-08 / v0.45
 
 ## 結果と適用範囲
 
@@ -23,7 +23,7 @@
 [主原稿の該当節](../papers/sections/fivefold-skew-pair-local.tex) の
 `thm:fivefold-skew-pair-full-completions`。
 準素分解は同節 `prop:fivefold-skew-pair-primary-nil`。
-有限jetからの外挿ではない。uw=0の境界は未決であり、成分下界33は変わらない。
+有限jetからの外挿ではない。uw=0の境界は未決であり、本交叉から新しい大域成分は加算しない。
 
 ## 厚みの違い
 

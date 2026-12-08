@@ -12,12 +12,12 @@
 | 対象 | 確定している範囲 | 残る核心・課題別の入口 |
 | --- | --- | --- |
 | 四様体 | 全Poisson空間の**被約成分は正確33個**。一般階数2が4個、階数4が29個 | 全スキームの厚み、交叉、特殊軌道。[四様体](notes/topics/fourfold.md) |
-| 五様体 | 相異なる全成分を**少なくとも33個**認証。元E/F交点の全三枝と埋込構造、F零定数正共鳴の全五枝Gorenstein環、T*型三重・四二枝交叉の全環を決定。既存の全同型・群・中心・葉を保持。rank4の32成分がQ000を通り、26成分が全定数A10を含む | **E例外層と全正fiberの未分解部分、境界・定数交叉を優先**。全尽性は未決。[五様体](notes/topics/fivefold.md)・[E/F全環](notes/fivefold_ef_full_local.md)・[F正零点](notes/fivefold_f_positive_zero.md) |
+| 五様体 | 相異なる全成分を**少なくとも35個**認証（21,17×2,16×7,15×25）。E型θ=0,±1の全uの完成環と通過成分を決定し、新16成分二つを分離。第一新成分はQ000と全定数A10を含まない。Q000包含認証32・全A10包含認証26を保持 | **Q000外の定数層を含めた全成分捕捉、新二成分の定数交叉、残る全正fiberを優先**。[五様体](notes/topics/fivefold.md)・[E型全環](notes/fivefold_e_zero_local.md)・[新二成分と捕捉障害](notes/fivefold_e_zero_components.md) |
 | 六様体 Gr(2,5) | 相異なる全成分を**少なくとも33個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
 | 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長など | 四・五様体の全Poisson延長可能性等。[制限・延長](notes/topics/extensions.md) |
 
 五・六様体の成分数は下界であり、完全分類を主張しない。
-E型θ_E=±1では全uの完成局所環と通過成分を決定した。非零定数点はE/E′の全node、零定数点はE/E′/Vの被約三枝鎖である。[全環と大域帰属](notes/fivefold_e_resonance.md) を参照する。残るE型θ_E=0の枝・大域成分比較と全正fiberの尽性を進める。
+E型θ=0では零定数点の全四枝環、非零定数点の全三枝環を決定した。θ=±1ではE/E′の全nodeとE/E′/Vの被約三枝鎖を得る。[非零共鳴](notes/fivefold_e_resonance.md) も参照する。第一新16成分がQ000を含まないため、全分類では別の定数層の解析が不可欠となる。
 定理・個別ノートへの詳しい参照、一般元の幾何、反例と未解決点は課題別ノートを正本とする。
 各表示族の結果を、その補集合や全スキームへ拡張しない。
 
@@ -49,6 +49,6 @@ latexmk
 必要な環境と並行実行時のキャッシュ分離は [再現手順](REPRODUCIBILITY.md) を参照する。
 `.latexmkrc` と `.vscode/` はLaTeX Workshopにも対応する。
 
-主要な新結果は [元E/F交点の全環・三枝・埋込構造](notes/fivefold_ef_full_local.md)、[F正零点の全五枝Gorenstein環](notes/fivefold_f_positive_zero.md)、[T*四二枝交点の全環](notes/fivefold_skew_pair_local.md) を参照する。[F負零点](notes/fivefold_f_zero_resonance.md)、[T*の全同型・群・商](notes/fivefold_skew_moduli.md)・[中心と葉](notes/fivefold_skew_geometry.md)・[三重交点](notes/fivefold_skew_triple_local.md)、[F正共鳴u≠0](notes/fivefold_f_positive_resonance.md) と [F+幾何](notes/fivefold_f_plus_geometry.md) も保持する。詳細な範囲・証明・未解決点は各ノートを正本とする。
+現行の中心結果は [E型例外層の全環](notes/fivefold_e_zero_local.md)、[新16二成分とQ000不包含](notes/fivefold_e_zero_components.md)、[E型非零共鳴](notes/fivefold_e_resonance.md) である。[元E/F交点の全環・三枝・埋込構造](notes/fivefold_ef_full_local.md)、[F正零点の全五枝Gorenstein環](notes/fivefold_f_positive_zero.md)、[T*四二枝交点の全環](notes/fivefold_skew_pair_local.md) を参照する。[F負零点](notes/fivefold_f_zero_resonance.md)、[T*の全同型・群・商](notes/fivefold_skew_moduli.md)・[中心と葉](notes/fivefold_skew_geometry.md)・[三重交点](notes/fivefold_skew_triple_local.md)、[F正共鳴u≠0](notes/fivefold_f_positive_resonance.md) と [F+幾何](notes/fivefold_f_plus_geometry.md) も保持する。詳細な範囲・証明・未解決点は各ノートを正本とする。
 
 実際の証明書生成・通常照合、独立点検、組版、保存の確認範囲は [REPRODUCIBILITY.md](REPRODUCIBILITY.md) に記す。全既存証明の一括再監査・形式証明器・包括的な新規性確認・外部査読は完了していない。

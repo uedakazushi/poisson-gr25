@@ -1,0 +1,288 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.45
+\section{E型零固有値層から生じる二つの十六次元成分}
+\label{sec:fivefold-e-zero-components}
+
+前節の全完成環には十六次元枝が現れる。
+本節ではその二つが互いに異なり、既知五つの十六次元成分とも異なる
+全Poissonスキームの既約成分であることを証明する。
+また残る十五次元枝を既知の第二Sp成分へ同定する。
+形式枝の数を成分数に加えるのではなく、実族のH飽和と全正則点を使う。
+
+\begin{theorem}\label{thm:fivefold-E-zero-two-components}
+第\ref{sec:fivefold-e-zero-local}節の正三族を $Q_+(x,y,z)$、
+非零定数点からの実平面を $\Sigma(t,z)$ とし、
+\[
+ C^{E,1}_{16}=\overline{H\cdot\{Q_+(x,1,0):x\in\C\}},\qquad
+ C^{E,2}_{16}=\overline{H\cdot\{\Sigma(t,z):z\ne36,72\}}
+\]
+と定める。両者は相異なる十六次元全既約成分であり、
+既知五つの十六次元成分 $Z_0,Z_1$、$C^K_{16},C^{K,28}_{16}$、$C^{1,M}_{16}$ とも異なる。
+両者は一般点で被約かつ正則、一般Poisson階数は四である。
+一般G軌道次元は順に十四、十三、一般H軌道次元は十五、十四となる。
+
+$\Pi_E(0,-24)$ での全通過成分は
+\[
+ C^{E,1}_{16},\quad C^{E,2}_{16},\quad C^{0,\mathrm{Sp}}_{15,2},\quad C^E_{15}
+\]
+であり、$u\ne0$ の $\Pi_E(u,-24)$ では後三つが全通過成分である。
+各成分の被約完成全体は前節の対応する正則形式枝に一致する。
+さらに $Q_{000}\notin C^{E,1}_{16}$ であり、
+$C^{E,1}_{16}$ は全定数空間 $\A^{10}$ も含まない。
+\end{theorem}
+
+\subsection{実族の成分性と全パラメータの軌道階数}
+
+$q_0=\Pi_E(0,-24)$ とする。
+第一の表示曲線は特に短く、前節の法基底を使えば
+\[
+             F(x)=q_0+N_3+x\left(N_2-\frac1{18}E_{15}\right)
+\]
+である。全 $\Q[x]$ Jacobi恒等式が成立する。
+二つの表示族に対する全階数の証人は次の通りである。
+\[
+\begin{array}{c|rrrr}
+\text{点}&\dim T\mathcal P_5&\dim G\cdot p&\dim H\cdot p&
+\operatorname{rank}d(H\times\text{族})\\\hline
+F(0)&16&14&15&16\\
+\Sigma(1,1)&16&13&14&16
+\end{array}
+\]
+Jacobiの全126列、群の十五Lie列、スカラー列および族の微分列を用いる。
+全列関係と非零小行列式を証明書に保持するので、数値近似による階数判定ではない。
+両標本のチャート点 $(1,2,3,4,5)$ ではPoisson行列の四次小行列式が非零である。
+
+\begin{proof}[表示族の全成分性]
+Hと各パラメータ空間は既約であり、像の閉包も既約である。
+上表の微分階数からその次元は十六以上である。
+他方、上表の標本における全Poisson接次元は十六だから、
+そこを通る部分多様体の次元は十六以下である。
+従って閉包は十六次元で、その標本は全Poissonスキームの正則点である。
+この点を通る全成分は一意なので、閉包は全既約成分となる。
+同じ議論を $Q_+$ の三パラメータ表示にも適用すると、
+そのH飽和閉包も $C^{E,1}_{16}$ に一致する。
+\end{proof}
+
+第一表示曲線は全 $x$ で次の非零Lie元に固定される：
+\begin{equation}\label{eq:fivefold-E-zero-first-Lie-generator}
+ X(x)=\begin{pmatrix}
+ -1&0&0&36&0\\0&1&0&0&-48\\-x/9&0&0&-6&-8\\
+ 0&0&0&1&0\\0&0&0&0&-1
+ \end{pmatrix}.
+\end{equation}
+検証器は $\mathcal L_{X(x)}F(x)=0$ を全係数で確認する。
+従って表示曲線、さらにそのH飽和閉包でG軌道次元は十四以下となる。
+$F(0)$ の階数十四と合わせ、一般G軌道次元は十四である。
+
+第二表示族には全 $\Q(t,z)$ 上で独立な二つのLie核 $k_1,k_2$ がある。
+その全十五係数は検証器の有限入力 \texttt{PLANE\_KERNELS} に固定する。
+既存の十五Lie基底を $X_0,\ldots,X_{14}$ と書くと、独立性を示す成分は
+\[
+ (k_1)_1=-4096(z-72)^2(z-36)^2,\quad (k_2)_1=0,\quad
+ (k_2)_{10}=-240(z-36)
+\]
+である。この二次小行列式は表示域で常に非零となる。
+全恒等式 $\mathcal L_{k_i}\Sigma=0$ は分母を払い
+$\Q[t,z]$ の全係数を比較して確認する。
+従って $C^{E,2}_{16}$ の全体でG軌道次元は十三以下であり、
+標本の階数十三から一般値も十三となる。
+いずれの族も、H軌道次元はG軌道次元に高々一を加えた値である。
+上表の標本でその上限を達成するため、一般H次元は十五、十四である。
+ここでは全安定化群や有限成分群の分類は主張しない。
+
+\subsection{外積テンソルの閉階数条件}
+
+Euler表示に用いる九次元切断空間の基底を $e_0,\ldots,e_8$ とし、
+$\eta_0,\ldots,\eta_{35}$ を辞書式順序の二外積基底とする。
+Euler四テンソル $\pi$ の対称flattening
+\[
+ \Phi_\pi:\Lambda^2(\C^9)^*\longrightarrow\Lambda^2\C^9
+\]
+を、その四係数の二対二分割で定める。
+この行列の階数はG作用と非零スカラー倍で変わらず、
+階数上界は全Euler空間上の閉条件である。
+
+$\Phi_{F(x)}$ の核には
+\[
+       -24\eta_9+\eta_{13},\qquad18\eta_9+\eta_{23}
+\]
+と、次表の非零係数を持つ $v_3,v_4$ が属する。
+\begin{center}\small
+\begin{tabular}{c|rr}
+添字&$(v_3)_i$&$(v_4)_i$\\\hline
+0&$648x^2+972x$&$7776x^2+11664x-93312$\\
+1&$0$&$-11664$\\
+2&$-3888x-7776$&$15552x$\\
+3&$1296$&$0$\\
+4&$162x$&$1944x$\\
+5&$-18x^2$&$-216x^2$\\
+6&$0$&$-1296x$\\
+8&$0$&$-324x^2-486x$\\
+9&$-36x^3-216x^2-324x$&$-432x^3-5184x$\\
+10&$36x^2+54x$&$0$\\
+11&$0$&$648x$\\
+12&$0$&$-72x^2$\\
+15&$0$&$-648x$\\
+17&$0$&$81x$\\
+18&$0$&$-9x^2$\\
+21&$-72x$&$0$\\
+22&$18x^2+54x$&$-216x^2$\\
+24&$0$&$72x^2$\\
+26&$-9x$&$0$\\
+27&$x^2$&$0$\\
+31&$0$&$-9x^2$\\
+33&$0$&$x^3$
+\end{tabular}
+\end{center}
+全四核は $\Q[x]$ 上の恒等式で検証でき、
+行 $13,23,27,33$ の小行列式は $x^5$ である。
+従って一般に $\operatorname{rank}\Phi_F\le32$ であり、
+$x=1$ の非零三十二次小行列式から一般階数は正確に三十二となる。
+閉性とH不変性により $C^{E,1}_{16}$ 全体に階数上界三十二が成立する。
+
+\begin{proposition}\label{prop:fivefold-E-zero-global-separation}
+$C^{E,1}_{16},C^{E,2}_{16}$ は互いに異なり、既知五つの十六次元成分とも異なる。
+\end{proposition}
+\begin{proof}
+次の閉条件と厳密標本を比較する。
+\[
+\begin{array}{c|c|c}
+\text{成分}&\text{全体に成り立つ上界}&\text{上界を分離する標本}\\\hline
+Z_0,Z_1&\dim G\cdot p\le12&F(0):14,\ \Sigma(1,1):13\\
+C^{E,2}_{16}&\dim G\cdot p\le13&F(0):14,\ M(1,5):14\\
+C^{E,1}_{16},C^{E,2}_{16}&\dim G\cdot p\le14&K\text{の二標本}:15\\
+C^{E,1}_{16}&\operatorname{rank}\Phi\le32&M(1,5):36
+\end{array}
+\]
+$Z_0,Z_1$ は三次元トーラス固定族のH飽和閉包なので、その全体に第一行の上界が成り立つ。
+既知K由来二成分の標本は第\ref{sec:fivefold-kernel-boundary}節の
+$X$ 軸と $Z$ 軸の全正則点であり、いずれもG軌道次元十五である。
+M標本は第\ref{sec:fivefold-one-moduli}節の正規形 $N(s,k)$ における
+$(s,k)=(1,5)$ で、全G軌道次元十四、flattening行列式は
+\[
+                          25953237402624\ne0
+\]
+である。これらの標本についても検証器が全Jacobi・全Lie階数を再計算する。
+各閉条件は群飽和と閉包に保たれるので、一標本による矛盾で成分全体の相違が従う。
+各成分全体に成立する閉条件を先に証明することが、この比較の要点である。
+次元の異なる既知成分とは全既約成分の次元が異なるため一致しない。
+\end{proof}
+
+\subsection{全階数四成分を一つの定数点で捕捉できないこと}
+
+\begin{proposition}\label{prop:fivefold-E-zero-Q000-exclusion}
+第一新成分 $C^{E,1}_{16}$ は $Q_{000}$ を含まない。
+従って全定数空間 $\A^{10}$ も含まず、
+全ての一般階数四成分を $Q_{000}$ の局所模型だけで捕捉することはできない。
+\end{proposition}
+\begin{proof}
+$R_0=\operatorname{rad}\omega$ とし、$U\subset Y_5$ を $R_0$ を含まない
+二平面の開部分とする。商 $V\to V/R_0$ からG同変な滑らかな写像
+\[
+                 p:U\longrightarrow\operatorname{LG}(2,V/R_0)
+\]
+が得られる。各fiberは二平面から $R_0$ への線形写像のアフィン空間であり、
+垂直接束 $\mathcal V=\ker(dp)$ は階数二である。
+標準チャートでは $p(a,b,c,d,e)=(a,b,c)$、
+$\mathcal V=\langle\partial_d,\partial_e\rangle$ となる。
+
+大域双ベクトル $\pi$ に対する条件
+\begin{equation}\label{eq:fivefold-E-zero-vertical-closed-condition}
+ \pi\wedge\pi\in\bigwedge^2\mathcal V\wedge\bigwedge^2T_U
+                         \subset\bigwedge^4T_U
+\end{equation}
+はH不変であり、全Euler空間のZariski閉条件を定める。
+実際、この条件は標準チャートの二つのPfaffian
+\[
+                    \operatorname{Pf}_{abcd}(\pi),\qquad
+                    \operatorname{Pf}_{abce}(\pi)
+\]
+が多項式として恒等的に零になることに等しい。
+標準チャートは $U$ に稠密なので、ここでの消滅は $U$ 全体の条件と等価であり、
+有限個のEuler係数の二次式で定義される。
+全G不変性は、チャートの座標変換の個別計算ではなく $p$ の同変性から従う。
+
+全三族 $Q_+(x,y,z)$ の二Pfaffianは
+$\Q[x,y,z,a,b,c,d,e]$ 上で恒等的に零である。
+従って第一表示曲線 $F(x)$ もこの閉条件を満たし、
+そのH飽和閉包 $C^{E,1}_{16}$ 全体に同じ条件が成立する。
+一方、$Q_{000}=\partial_a\wedge\partial_c+
+\partial_b\wedge\partial_d+\partial_b\wedge\partial_e$ では、
+両Pfaffianが $-1$ である。よって $Q_{000}\notin C^{E,1}_{16}$ であり、
+$Q_{000}\in\A^{10}$ から全定数空間も包含しない。
+\end{proof}
+
+\subsection{第三曲線と第二Sp成分}
+
+\begin{proposition}\label{prop:fivefold-E-zero-Sp-identification}
+前節の曲線 $\Gamma$ のH飽和閉包は既知 $C^{0,\mathrm{Sp}}_{15,2}$ である。
+零定数点への二パラメータ延長 $Z$ も同じ成分に属する。
+\end{proposition}
+\begin{proof}
+$p=\Gamma(1/5)$ は全接/G/H/族の階数が $15/13/14/15$ の正則標本である。
+$s=\sqrt{21}$、
+\[
+ \rho^2=\frac{-399+209s}{1797120},\qquad
+ \lambda=-\frac{919296(21+11s)}{190333},\qquad
+ d=\frac{-121+11s}{200}
+\]
+と置く。検証器 \path{scripts/fivefold_e_zero_sp.py} の定数行列
+$g=\texttt{SP\_DIAGONALIZING\_MATRIX}$ は $\Q(s)$ の明示的な五次行列である。
+各成分は同ファイルの五行二十五係数として与えられ、
+この入力と前節の $\Gamma(1/5)$ だけから以下の等式を再構成する。
+$W$ を $e_0\leftrightarrow e_1$, $e_3\leftrightarrow e_4$ を交換して $e_2$ を固定する行列、
+$R=\operatorname{diag}(1,1,\rho,1,1)$ とすれば、
+\[
+ g^{\mathsf T}\omega g=W^{\mathsf T}\omega W=R^{\mathsf T}\omega R=\omega,
+ \quad\det g=\det W=1,\quad\det R=\rho\ne0
+\]
+であり、全百二十六Euler係数について
+\begin{equation}\label{eq:fivefold-E-zero-Sp-conjugacy}
+                          (gWR)^*p=\lambda R_2(d)
+\end{equation}
+となる。$R_2$ は定理\ref{thm:fivefold-zero-two-global}の第三表示曲線で、
+H飽和閉包は $C^{0,\mathrm{Sp}}_{15,2}$ である。
+検証では第一の全Euler作用を二次体上の四外積として再計算し、
+続くWeyl作用と根基倍率も全係数で比較する。
+浮動小数点の固有ベクトルを入力には用いない。
+
+従って $p$ はこの既知Sp成分に属する。
+全正則点 $p$ を通る既約成分は一つであり、
+$\overline{H\cdot\Gamma}$ は全接・族微分の階数から十五次元の全成分だから、両者は等しい。
+零定数への延長も、非零定数パラメータの稠密開で同じH飽和に属するため、
+閉性により同じ成分へ含まれる。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-E-zero-two-components}の結論]
+前節で形式枝は全四つ、非零定数点では全三つと決定した。
+上記の成分認証・分離・Spへの共役により、その縮約は表示した相異なる大域成分の素idealである。
+よって完成の忠実平坦性から、他の通過大域成分は存在しない。
+有限型複素被約局所環の完備化は被約であり、
+各成分に縮約する最小素は一つだけなので、各被約完成全体が対応する正則枝となる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-thirtyfive-components}
+五様体の全Poissonスキームには、少なくとも三十五個の相異なる既約成分がある。
+認証した成分の次元分布は
+\[
+                     21,\quad17^{\times2},\quad16^{\times7},\quad15^{\times25}
+\]
+である。新しい二つの十六次元成分は一般階数四である。
+この下界は全成分の尽性を主張するものではない。
+\end{corollary}
+\begin{proof}
+系\ref{cor:fivefold-thirtythree-components}の三十三成分に、
+全既約成分として認証・分離した $C^{E,1}_{16},C^{E,2}_{16}$ を加える。
+E型例外層の他の十五次元枝は既知E/E$'$/V/Sp成分へ帰属するので重ねて加算しない。
+\end{proof}
+
+\paragraph{確認範囲と残る問題。}
+全族のJacobi、全正則標本、全パラメータのLie核、flatteningの全核と非零minor、
+既知五成分の比較標本、Spへの全Euler共役を
+\path{scripts/verify_fivefold_e_zero_components.py} が再計算する。
+全安定化群・有限成分群・同型条件・中心と葉、
+新二成分の正確な定数交叉、第二新成分の $Q_{000}$ および全 $\A^{10}$ の包含、
+全成分尽性は別の課題である。
+第一新成分ではこれら二つの非包含を証明した。
+\(Q_{000}\) 通過の既存認証数三十二、全定数包含の認証数二十六は保持し、
+根基射影の垂直分布と他の定数軌道も使う全成分の捕捉へ進む。

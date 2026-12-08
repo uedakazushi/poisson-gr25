@@ -1,0 +1,439 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.45
+\section{E型零固有値層の全完成局所環}
+\label{sec:fivefold-e-zero-local}
+
+本節はE二平面の例外値 $\theta_E=0$、すなわち $v=-24$ を扱う。
+非零定数点では正則な十六次元枝と二つの十五次元枝が交わり、
+零定数点ではさらに一つの十六次元枝が加わる。
+いずれも全環は被約であり、全126方向のJacobi条件から全完成環を決定する。
+二つの十六次元枝の大域成分性・既知成分との分離は
+第\ref{sec:fivefold-e-zero-components}節で扱う。
+
+\subsection{非零定数点の全三枝環}
+
+$q_1=\Pi_E(1,-24)$ とする。全Jacobi微分の階数は108、
+H軌道次元は十四であり、法接空間は四次元となる。
+$N_0=L_E$ を最初の法方向とし、残る三方向を
+全Jacobi核から証明書の順で選ぶ。法座標を $x_0,\ldots,x_3$ とすると、
+全二次余核は正確に次の五式で生成される：
+\begin{align*}
+ &x_0x_1-x_1^2/96-256x_2^2/81,\qquad x_0x_2+10x_2^2/27,\\
+ &x_1x_2+128x_2^2/9,\qquad x_0x_3-x_1x_3/96,\qquad x_2x_3.
+\end{align*}
+線形座標
+\[
+ A=x_0-x_1/96+2x_2/9,\quad
+ B=x_1+128x_2/9,\quad C=x_2,\quad D=x_3
+\]
+では、この二次idealは
+\[
+                         J=(AB,AC,BC,AD,CD)
+\]
+となる。これは被約であり、
+\begin{equation}\label{eq:fivefold-E-zero-u1-quadratic-primes}
+ J=(A,C)\cap(B,C,D)\cap(A,B,D)
+\end{equation}
+である。接錐の被約性だけから全環を結論するのではなく、以下の実族を用いる。
+
+全Euler係数で定めた有理二変数族 $\Sigma(t,z)$ と曲線 $\Gamma(w)$ は
+全内在的Jacobi恒等式を満たし、原点で $q_1$ に一致する。
+その係数は検証器の \texttt{plane(t,z)}, \texttt{curve(w)} に有限公式として固定し、
+全81／97非零Euler係数を証明書にも保持する。
+分母を払った全Jacobi係数を有理多項式環で零と確認しており、
+有理補間や有限jetの一致自体を全族の証明には使わない。
+$\Sigma$ の共通分母は定数倍を除いて
+$(z-72)^2(z-36)^3$ である。
+$\Gamma$ の分母は
+\[
+ (1+2w)^4(1-3w^2)^{12}(1-3w+3w^2)^4
+\]
+の約数であり、いずれも原点で可逆である。
+
+十四軌道方向、上記四法方向、108本の選択Euler像方向は
+全126方向の直和を与える。二つの実族はともに
+$q_1+\langle N_0,\ldots,N_3\rangle+\langle\text{108像方向}\rangle$
+の同じ線形切片に含まれる。
+像方向の補正は原点で二次以上で、四法座標は正確に次の有理式となる：
+\[
+ \Sigma(t,z):\qquad
+ (A,B,C,D)=\left(\frac{tz}{96(36-z)},t,0,z\right).
+\]
+曲線について
+\[
+ \Delta=(2w+1)(3w^2-1)^3(3w^2-3w+1)
+\]
+と置けば、
+\begin{align*}
+ A(w)&=\frac{6w^3(3w-1)(3w+1)(27w^3-12w^2-3w+4)}{\Delta},\\
+ B(w)&=-\frac{192w^2(702w^6-324w^5-153w^4+144w^3+12w^2-12w-1)}{\Delta},\\
+ C(w)&=\frac{54w}{1-3w^2},\qquad
+ D(w)=\frac{216w^2}{1-3w^2}.
+\end{align*}
+第三の実族は元のE直線 $q_1+aN_0$ で、法座標は $(a,0,0,0)$ である。
+従って三実族の接空間は、順に $\langle B,D\rangle$、$\langle C\rangle$、
+$\langle A\rangle$ であり、互いに直和をなす。
+
+\begin{theorem}\label{thm:fivefold-E-zero-u1-entire}
+全ての $u\ne0$ に対して
+\begin{equation}\label{eq:fivefold-E-zero-u1-entire}
+ \widehat{\mathcal O}_{\mathcal P_5,\Pi_E(u,-24)}
+ \simeq
+ \C[[s_1,\ldots,s_{14},A,B,C,D]]/(AB,AC,BC,AD,CD).
+\end{equation}
+全環は被約で、正確に三つの正則形式枝を持つ。
+それらの次元は16,15,15であり、各二枝交叉および三枝交叉は
+共通の正則十四次元部分である。
+全環は埋込み次元18、Hilbert--Samuel重複度1、depth15の非Cohen--Macaulay環で、
+埋込随伴素はない。
+\end{theorem}
+
+\begin{proof}
+十四軌道因子を形式的に分離し、108像変数を可逆なJacobi微分で消去する。
+全残余idealを $I\subset\C[[A,B,C,D]]$ と書く。
+実族の全係数が同じ線形切片にあるため、消去後の法への像は表示した有理式のままである。
+いずれも原点で閉形式埋込みを与える。
+
+原点を零点とする三つの法パラメータ表示を
+$\sigma(t,z),\gamma(w),\ell(a)$ とする。
+写像
+\[
+                 (a,t,w,z)\longmapsto\ell(a)+\sigma(t,z)+\gamma(w)
+\]
+の原点微分は可逆である。
+形式逆写像定理により、これは一つの座標変換を定め、
+実平面と二実曲線をそれぞれ座標平面と二座標軸へ同時に移す。
+その座標を再び $A,B,C,D$ と書けば、
+\[
+ I\subset(A,C)\cap(B,C,D)\cap(A,B,D)=J.
+\]
+全二次余核の次元は五であり、$J$ の五二次生成元は一次独立である。
+従って $I$ 内の五元が $J/\mathfrak mJ$ を生成する。
+Nakayamaの補題を $J/I$ に適用すると $I=J$ を得る。
+これが全次数のidealの同定である。
+
+式\eqref{eq:fivefold-E-zero-u1-quadratic-primes}は
+相異なる三つの素idealの冗長でない交叉である。
+従って全環は被約で、三つの被約枝もこの三つで尽くされる。
+各素ideal商は正則で、二つ以上の素idealの和は極大idealになる。
+したがって交叉は十四個の軌道因子だけからなる。
+唯一の最高次元枝は正則二次元横断平面で、一般長一なので全重複度は一である。
+
+横断環は、定数項を共有する
+$\C[[B,D]],\C[[A]],\C[[C]]$ のfiber productである。
+従って
+\[
+ 0\longrightarrow R/J\longrightarrow
+ \C[[B,D]]\oplus\C[[A]]\oplus\C[[C]]
+ \longrightarrow\C^2\longrightarrow0
+\]
+という完全列を持つ。
+極大idealに関する局所コホモロジーから横断depthは一となり、
+十四平滑因子を戻したdepthは十五となる。
+被約な冗長でない素分解には埋込素はない。
+
+最後に、既存のE二平面の全H同型分類により、
+非零 $u$ の点は全て $u=1$ の点とH同型である。
+従って結果は全 $u\ne0$ に成立する。
+\end{proof}
+
+\paragraph{成分帰属に必要な標本。}
+$\Sigma(1,1),\Sigma(2,5)$ はいずれも全接/G/H/族の次元が
+$16/13/14/16$ である。
+$\Gamma(1/5)$ は全接/G/H/族の次元が $15/13/14/15$ である。
+前者のH飽和は全16次元成分、後者のH飽和は全15次元成分を与える。
+元の $A$ 軸は既知E成分に属する。
+他の二枝の既知成分からの分離または同定は、一般安定化と全Euler共役を別途用いて行う。
+
+\subsection{零定数点の五法と四つの実枝}
+
+以下 $q_0=\Pi_E(0,-24)$ とする。
+全Jacobi微分の階数は108、H軌道次元は十三である。
+従って十三軌道方向、五法方向、108像方向の直和が全126方向を与える。
+群作用の形式軌道写像はこの直和により微分同型を持ち、
+Jacobi写像のH同変性によって全Jacobi idealは十三軌道変数から独立になる。
+以下はこの全環の形式切片を扱う。
+アフィン係数次数によるgradingを一つずらすと、$q_0$ は重み零であり、
+五法を $N_0=L_E,N_1=C_E,N_2,N_3,N_4$ の順に取った重みは
+\[
+                             0,-1,1,1,1
+\]
+である。ここで $N_2,N_3,N_4$ の非零Euler係数は次の表である。
+\[
+\begin{array}{c|rrr}
+ i&N_2&N_3&N_4\\\hline
+14&0&0&-1/32\\
+17&-1/9&0&-1/24\\
+19&0&1&0\\
+20&0&0&1/2\\
+25&-1/9&0&-1/24\\
+27&0&0&1/32\\
+28&-1/9&0&-1/24\\
+30&2/9&0&1/12\\
+33&0&0&-1/2\\
+42&0&0&-1/32\\
+44&0&0&-3/8\\
+45&0&-1&0\\
+47&0&0&-1/16\\
+49&0&0&3/8\\
+52&0&2&0\\
+60&0&0&-1/2\\
+61&-1/9&0&-1/24\\
+62&0&-1&0\\
+65&-4/3&0&-1\\
+74&0&0&-3/8\\
+77&0&-2&0\\
+81&1&0&0\\
+91&0&0&-1/32\\
+93&0&1&0\\
+96&0&0&1
+\end{array}
+\]
+像補空間はアフィン係数次数 $0,1,2,3,4$ ごとに
+$6,27,39,31,5$ 次元で、全てgradingを保って選ばれる。
+この選択から108像変数を形式陰関数定理で消去した残余idealを
+$I\subset\C[[x_0,x_1,x_2,x_3,x_4]]$ とする。
+全二次余核は
+\[
+                           x_0x_2,\quad x_0x_3,\quad x_0x_4
+\]
+である。さらに三次までの全像補正を行うと、
+\[
+ L=x_2+3x_3-\frac{39}{32}x_4,\qquad
+ M=x_2-3x_3-\frac32x_4
+\]
+を用いて、二次・三次初期形式の生成するidealは
+\begin{equation}\label{eq:fivefold-e-zero-cubic-initial}
+ J_0=(x_0x_2,x_0x_3,x_0x_4,x_1LM,x_1Lx_3)
+\end{equation}
+となる。ここまでは有限次数の計算であり、これだけで全初期idealとは主張しない。
+線形座標
+\begin{equation}\label{eq:fivefold-e-zero-linear-normal-change}
+ (a,b,c,d,e)=(x_0,x_1,L,M,x_3)
+\end{equation}
+により
+\[
+ J_0=(ac,ad,ae,bcd,bce)
+     =(a,b)\cap(a,c)\cap(a,d,e)\cap(c,d,e)
+\]
+となるので、この有限次数の初期idealは被約である。
+
+まず正重み三法は全て積分できる。
+\begin{align*}
+ Q_+(x,y,z)={}&q_0+xN_2+yN_3+zN_4
+               +xyK_{110}+xzK_{101}+yzK_{011}+z^2K_{002}\\
+             &+xyzK_{111}+xz^2K_{102}+yz^2K_{012}+z^3K_{003}
+\end{align*}
+と置き、補正を
+\begin{align*}
+ K_{110}&=-E_{15}/18,\\
+ K_{101}&=E_3/72-E_{12}/384-E_{16}/96-E_{24}/96
+             \\&\qquad+E_{40}/128-E_{57}/288-E_{71}/384,\\
+ K_{011}&=-(E_{15}+E_{41})/48,\\
+ K_{002}&=E_3/192-3E_{12}/1024-E_{16}/768-5E_{24}/768
+             \\&\qquad-E_{38}/256+E_{40}/1024+E_{57}/768+E_{71}/1024,\\
+ K_{111}&=E_7/3456,\\
+ K_{102}&=E_0/13824+E_6/18432,\\
+ K_{012}&=E_7/9216,\\
+ K_{003}&=E_0/36864+E_6/49152
+\end{align*}
+で定める。これは全パラメータでPoissonである。
+実際、二次・三次補正は選択像方向に属し、
+$[Q_+,Q_+]$ の全係数を多項式環 $\Q[x,y,z]$ で計算すると零になる。
+最小法座標は正確に $(x_0,x_1,x_2,x_3,x_4)=(0,0,x,y,z)$ である。
+この三族の形式像を $S$ と書けば、$S$ のidealは既に $(a,b)$ である。
+標本 $(x,y,z)=(0,1,0)$ では全接/G/H/族の次元が $16/14/15/16$ となる。
+
+次に非零定数点で得た実族を零定数まで延ばす。
+$\Sigma_i(t,z),\Gamma_i(w)$ を各Euler係数、$d_i$ をEuler基底の
+アフィン係数次数とし、
+\begin{equation}\label{eq:fivefold-e-zero-graded-extension}
+ \widetilde\Sigma_i(b,r,s)=b^{1-d_i}\Sigma_i(br,bs),\qquad
+ \widetilde\Gamma_i(b,r)=b^{1-d_i}\Gamma_i(br)
+\end{equation}
+と置く。見かけ上の $b$ の負冪は全て消え、両族の全係数は原点で正則である。
+共通分母はそれぞれ定数倍を除いて
+\[
+ (bs-72)^2(bs-36)^3,\qquad
+ (2br+1)^3(3b^2r^2-1)^9(3b^2r^2-3br+1)^3
+\]
+を取れる。
+$b\ne0$ ではHのgrading作用だからPoissonであり、
+正則性により $b=0$ にも延長される。
+検証器はこの推論に加え、分母を払った全Jacobi恒等式も再計算する。
+両族の原点における法接方向は
+\begin{align*}
+ \widetilde\Sigma:&\quad
+ N_1,\quad -15N_2/32+9N_3/16+N_4,\quad24N_2-8N_3,\\
+ \widetilde\Gamma:&\quad N_1,\quad-1152N_2-768N_4
+\end{align*}
+である。従って形式像をそれぞれ $Y,Z$ とすると、接素idealは
+$(a,c)$、$(a,d,e)$ になる。
+最後に元のE平面
+\[
+                       \mathcal E(a,b)=\Pi_E(b,-24+a)
+\]
+は接素ideal $(c,d,e)$ の実二族である。
+各族と十三軌道方向を合わせた原点微分はそれぞれ16,16,15,15階数なので、
+全群作用の形式切片において、これらは正則な閉形式部分空間を与える。
+
+\begin{lemma}\label{lem:fivefold-e-zero-initial-exhaustion}
+全残余idealの初期idealは正確に $J_0$ である。
+全完成環は被約で、形式枝は $S,Y,Z,\mathcal E$ の四つで尽くされる。
+\end{lemma}
+\begin{proof}
+全次数の残余idealを $I$、四実形式像の素idealを $P_\alpha$ とする。
+有限次数の計算は $J_0\subset\operatorname{in}(I)$ を与える。
+他方、全Jacobi恒等式より $I\subset P_\alpha$ であり、
+各像が正則なので $\operatorname{in}(P_\alpha)$ は上記の線形接素idealである。
+従って
+\[
+ J_0\subset\operatorname{in}(I)
+ \subset\bigcap_\alpha\operatorname{in}(P_\alpha)=J_0.
+\]
+同じ包含を $K=\bigcap_\alpha P_\alpha$ に適用すると
+$\operatorname{in}(I)=\operatorname{in}(K)=J_0$ となる。
+完備局所環で初期項を順次消去することにより $I=K$ を得る。
+四つの接部分空間は互いに包含されないので、四素idealの交叉は冗長でない。
+これが被約性と全枝尽性を証明する。
+\end{proof}
+
+\subsection{四枝の同時平坦化と全完成環}
+
+\begin{lemma}\label{lem:fivefold-e-zero-four-straightening}
+五次元正則形式空間内の正則部分空間 $S,Y,Z,\mathcal E$ の次元と接配置を
+上記の四つとする。
+$S\cap Y$ は正則二次元、$S\cap Z$ は正則一次元であり、
+$Y\cap Z=\mathcal E\cap Y=\mathcal E\cap Z$ は共通の正則一次元部分、
+$S\cap\mathcal E$ は原点であると仮定する。
+各交叉の接空間が接部分空間の交叉に一致するなら、四部分空間を同時に
+\[
+ (a,b),\quad(a,c),\quad(a,d,e),\quad(c,d,e)
+\]
+で定義される座標部分空間へ移す形式座標系が存在する。
+\end{lemma}
+\begin{proof}
+最初に共通の正則二次元部分 $S\cap Y$ を平坦化し、
+互いに独立な補方向を選ぶことで $S=(a=b=0)$、$Y=(a=c=0)$ とする。
+$Z\cap S$ と $Z\cap Y$ はそれぞれ $S\cap Y$ に横断的な曲線である。
+$S,Y$ 上の座標を共通交叉上では保ちながら選び直し、
+この二曲線を $c$ 軸と $b$ 軸にできる。
+$Z$ の $(b,c)$ への射影は原点で微分同型だから、$Z$ は
+\[
+                a=h(b,c),\qquad d=f(b,c),\qquad e=g(b,c)
+\]
+というグラフである。
+二軸を含むことから $f,g,h$ は全て $bc$ の倍数である。
+これらを $a,d,e$ から引けば $S,Y$ を保ちながら
+$Z=(a=d=e=0)$ にできる。
+
+次に $\mathcal E$ の $(a,b)$ への射影は微分同型であり、
+共通の $b$ 軸を含むので
+\[
+             c=f_1(a,b),\qquad d=f_2(a,b),\qquad e=f_3(a,b)
+\]
+と書け、各 $f_i$ は $a$ の倍数である。
+$c,d,e$ からこれらを引く変換は、$a=0$ に含まれる前三部分空間を全て保ち、
+$\mathcal E=(c=d=e=0)$ とする。
+各グラフ補正は二次以上であるから、全て形式座標変換である。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-e-zero-completion-u0}
+零定数点 $q_0=\Pi_E(0,-24)$ の全完成局所環は
+\begin{equation}\label{eq:fivefold-e-zero-u0-entire}
+ \widehat{\mathcal O}_{\mathcal P_5,q_0}
+ \simeq\C[[s_1,\ldots,s_{13},a,b,c,d,e]]/(ac,ad,ae,bcd,bce).
+\end{equation}
+全環は被約で、埋込随伴素はなく、全四形式枝は正則である。
+次元は順に16,16,15,15、全環の接次元は18、
+Hilbert--Samuel重複度は2、深さは15である。
+従って全環は非Cohen--Macaulayである。
+四枝の二枝交叉の全次元は次表で与えられる。
+\[
+\begin{array}{c|ccc}
+ &Y&Z&\mathcal E\\\hline
+ S&15&14&13\\
+ Y&&14&14\\
+ Z&&&14
+\end{array}
+\]
+$Y\cap Z\cap\mathcal E$ は共通の正則十四次元部分であり、
+$S$ を含む三枝交叉と四枝交叉は正則十三次元のH軌道部分となる。
+\end{theorem}
+\begin{proof}
+残る点は、補題\ref{lem:fivefold-e-zero-four-straightening}の交叉仮定を
+全形式切片の中で確認することである。
+第一に、軌道の補空間、五法、108像の全分解はgradingを保つ。
+軌道のLie補空間からの形式指数写像と、その後の像消去は
+この一トーラスに関して同変に取れる。
+従って得られる最小法写像も重み
+$(0,-1,1,1,1)$ を保つ。
+
+延長族のパラメータ $b$ の重みは $-1$、$r,s$ の重みは $1$ である。
+負重み $-1$ の形式関数は $b$ で割り切れ、原点微分が $N_1$ であることから
+最小法の負重み座標は $b$ と単元の積になる。
+零重み座標は $b=0$ で定数になり、原点では零だからそこでは消える。
+$S$ のidealは正確に二つの非正重み座標 $(a,b)$ だったので、
+延長三族および二族へのその引き戻しidealは正確に $(b)$ である。
+従って $S\cap Y$ と $S\cap Z$ は、原表示の $b=0$ に対応する正則二次元と一次元の交叉となる。
+
+両延長族は正確な共通軸 $\Pi_E(b,-24)$ を含む。
+$Y,Z,\mathcal E$ のいずれの二つも接空間の交叉がこの一次元軸だけであるため、
+像idealの和の四つの独立線形部分を消去すれば、
+交叉は一次元の形式環の商になる。
+既にこの正則一次元軸を含むので、その商idealは零である。
+従って三つの二枝交叉は全て同じ正則一次元部分である。
+$S,\mathcal E$ の接空間は相補的だから交叉は原点だけである。
+以上で全ての仮定が成立する。
+
+補題により四枝を同時に座標部分空間へ移し、
+補題\ref{lem:fivefold-e-zero-initial-exhaustion}の被約性を用いると、全idealは
+\[
+ (a,b)\cap(a,c)\cap(a,d,e)\cap(c,d,e)
+                         =(ac,ad,ae,bcd,bce)
+\]
+になる。これで式\eqref{eq:fivefold-e-zero-u0-entire}が得られる。
+交叉の表は素idealの和から従う。
+
+最高次元の二枝はいずれも正則三次元横断枝で一般長一なので、全重複度は二である。
+横断環のHilbert級数も
+\[
+                         \frac{1+2T-T^3}{(1-T)^3}
+\]
+となる。深さについては
+\[
+        \ell_1=a+b+c+d+e,\qquad\ell_2=a+2b+3c+4d+5e
+\]
+が正則列である。
+実際、$\ell_1$ は全最小素を避け、
+$(J_0,\ell_1):\ell_2=(J_0,\ell_1)$ が直接の多項式除算で確認される。
+一方、二次元の最小素商が存在するため横断深さは二以下である
+\cite[Lemma~10.72.9]{Stacks00LE}。
+従って横断深さは二、十三軌道因子を戻した深さは十五である。
+冗長でない素idealの交叉であることから、埋込随伴素はない。
+\end{proof}
+
+\paragraph{全idealと初期idealの区別。}
+四次まで初期式が増えないことは探索上の観察に過ぎず、上の証明には使用しない。
+全Jacobiを満たす四実族、初期idealの両包含、gradingに基づく正確な交叉ideal、
+同時平坦化を順に用いて全完成環を同定した。
+とくに二次余核だけの四次元法平面を一つの全枝と見なしてはいけない。
+三次の二式が二つの十六次元枝と二つの十五次元枝を分離する。
+
+\paragraph{大域成分との対応。}
+第\ref{sec:fivefold-e-zero-components}節の全Euler共役と一般不変量により、
+$S,Y,Z,\mathcal E$ の縮約は順に
+$C^{E,1}_{16},C^{E,2}_{16},C^{0,\mathrm{Sp}}_{15,2},C^E_{15}$
+という相異なる大域成分の局所素idealである。
+非零定数点では $Y,Z,\mathcal E$ の三成分が残る。
+完成最小素の縮約と、被約な有限型複素局所環の完備化の被約性・純次元性により、
+各大域成分の被約完成全体は対応する一つの正則形式枝に一致する。
+従って指定点で各成分は単枝であり、上記以外の通過大域成分はない。
+
+\paragraph{再現資産。}
+検証器は \path{scripts/verify_fivefold_e_zero_local.py}、
+証明書は \path{certificates/fivefold_e_zero_local.json} である。
+全Euler恒等式、全126の階数証明書、有限次数で取り出す初期形式、
+全実族の原点接と正則標本、素ideal交叉、深さのcolon等式を再計算する。
+探索pickleや外部CAS出力は入力にせず、
+形式逆写像・同変性・同時平坦化による全idealの結論は本文の数学的証明による。
