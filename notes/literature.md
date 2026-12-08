@@ -1,10 +1,24 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-08 / v0.40。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-08 / v0.42。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## E/F交点のZ1完成枝を同定するための既知入力
+
+2026-12-08にStacks Projectの次の一次本文を確認した。有限型複素既約被約成分Z1の局所環から、その完成環の被約性と等次元性を導くために用いる。
+
+| 一次資料 | 使用する結果と仮定 |
+| --- | --- |
+| [Tag 07QS, §15.53](https://stacks.math.columbia.edu/tag/07QS) | Proposition 15.53.3により体上有限型代数はexcellent。Lemma 15.53.5によりquasi-excellent環はNagata。局所化にも適用できる |
+| [Tag 07NU, §15.44](https://stacks.math.columbia.edu/tag/07NU) | Lemma 15.44.6(3)：Nagata局所環の被約性は完備化へ保存される。全次元はLemma 15.44.1で保存される |
+| [Tag 0AW1, §15.111](https://stacks.math.columbia.edu/tag/0AW1) | Proposition 15.111.5（Ratliff）：Noether局所環の普遍的鎖状性とformally catenary性の同値。局所整域では完備化が等次元となる |
+
+本研究では、これらの一般定理と、全Poisson完成環の唯一の正則16次元枝・正則標本の全Euler共役を併用してZ1の完成環を同定する。単に既約であることから完備化も整域と推論しない。具体的な共役、正則標本、最高次元枝の一意性は [帰属ノート](fivefold_ef_component.md) の本研究の証明・計算による。BibTeXキーは Stacks07QS、Stacks07NU、Stacks0AW1。
+
+F+の共通アフィンPoisson模型では、有理中心の尽性を導分の固有多項式から、葉のZariski稠密性を指数多項式の独立性から直接証明する。一般H商の次元1にだけ、下記Rosenlichtの定理を用いる。新T*型8成分の認証・全normalizer・F正共鳴のribbonによる全環認識について包括的な先行性調査は未了である。
 
 ## E/F 二成分の有理商に用いる既知入力
 
-J. P. Bell, D. Ghioca and Z. Reichstein, *On a dynamical version of a theorem of Rosenlicht*, Annali della Scuola Normale Superiore di Pisa, Classe di Scienze (5) **17** (2017), no.1, 187–204, DOI: 10.2422/2036-2145.201501_005、arXiv:1408.4744。2026-12-08 に [著者公開 PDF](https://personal.math.ubc.ca/~reichst/dynamical-rosenlicht2.pdf) の §1、Theorem 1.1 と直後の有理商の説明（PDF p.1）を実読した。同定理は Rosenlicht の古典定理の再掲である。既約多様体への代数群作用に対し、群不変な稠密開上で fiber が軌道となる商を与え、標数零では商の関数体が不変体に一致する。本研究はこれを $C^E_{15},C^F_{15}$ への $H$ 作用に適用する。同論文の主結果である半群作用の動力学的 Theorem 1.2 は今回用いない。BibTeX キーは BGR17。
+J. P. Bell, D. Ghioca and Z. Reichstein, *On a dynamical version of a theorem of Rosenlicht*, Annali della Scuola Normale Superiore di Pisa, Classe di Scienze (5) **17** (2017), no.1, 187–204, DOI: 10.2422/2036-2145.201501_005、arXiv:1408.4744。2026-12-08 に [著者公開 PDF](https://personal.math.ubc.ca/~reichst/dynamical-rosenlicht2.pdf) の §1、Theorem 1.1 と直後の有理商の説明（PDF p.1）を実読した。同定理は Rosenlicht の古典定理の再掲である。既約多様体への代数群作用に対し、群不変な稠密開上で fiber が軌道となる商を与え、標数零では商の関数体が不変体に一致する。本研究はこれを $C^E_{15},C^F_{15},C^{F,+}_{15}$ への $H$ 作用に適用する。同論文の主結果である半群作用の動力学的 Theorem 1.2 は今回用いない。BibTeX キーは BGR17。
 
 J. S. Milne, *Fields and Galois Theory*, version 5.10, September 2022。2026-12-08 に [著者公開 PDF](https://www.jmilne.org/math/CourseNotes/FT.pdf) の表紙の版・年、および §9 の Theorem 9.19（Lüroth、印刷頁117）を実読した。$X$ が体 $F$ 上超越的なら、$F\subsetneq E\subset F(X)$ を満たす全ての中間体はある超越元 $u$ により $E=F(u)$ と書ける。本研究では $F=\mathbb C$ とし、具体的な正規化直線が支配する一次元 $H$ 有理商に適用する。BibTeX キーは MilneFT2022。定理の本文・仮定を確認したという範囲であり、原典の歴史的証明や同書全体を今回検証したという意味ではない。
 

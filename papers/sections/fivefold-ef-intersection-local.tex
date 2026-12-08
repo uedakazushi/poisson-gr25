@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-08 / v0.41
+% 2026-12-08 / v0.42
 \section{E/F共通点の全局所有限模型と十六次元枝}
 \label{sec:fivefold-ef-intersection-local}
 
@@ -370,7 +370,8 @@ $H$作用と四変数族を合わせた微分の次元は、それぞれ
 $U=\{(a,c,d,w):D\ne0\}$ と置くと、
 $\overline{H\Psi(U)}$ は十六次元の大域既約成分である。
 この標本における $G$ と $H$ の安定化群の単位成分はともに
-$\mathbb G_m^3$ である。既知の十六次元成分のいずれに一致するかは、ここでは決定しない。
+$\mathbb G_m^3$ である。この大域成分と既知 $Z_1$ との同定は、
+後続の定理\ref{thm:fivefold-ef-sixteen-component-is-Z1}で全Euler群作用を用いて行う。
 \end{proposition}
 
 \begin{proof}
@@ -417,5 +418,6 @@ $G$ と $H$ の安定化次元はともに三で、前者は後者に含まれ�
 Python、SymPy、python-flintで再現し、通常照合にSingularを必要としない。
 全式の低次元枝・高次厚みの計算は、この有限表示から再開する。
 最高次元枝は四変数族で固定済みなので、残る二つの三次元初期台と
-既知 $E/F$ 成分との実際の対応、および十六次元成分の既知族への帰属を調べる。
+既知 $E/F$ 成分との実際の対応を調べる。
+十六次元成分の $Z_1$ への帰属は後続の節\ref{sec:fivefold-ef-component}を参照する。
 形式証明器による確認は行っていない。

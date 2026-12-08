@@ -2,7 +2,7 @@
 
 **次数5 del Pezzo 四・五・六様体の正則Poisson構造の分類**
 
-2026-12-08 / v0.41
+2026-12-08 / v0.42
 
 研究を再開するときは、まず [現行研究方針](00_research_plan.md) と [作業・保存指示](AGENTS.md) を読み、着手する課題だけを下表から開く。
 正本はこのリポジトリの **main**。本文と証明を持つ主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex) である。
@@ -12,7 +12,7 @@
 | 対象 | 確定している範囲 | 残る核心・課題別の入口 |
 | --- | --- | --- |
 | 四様体 | 全Poisson空間の**被約成分は正確33個**。一般階数2が4個、階数4が29個 | 全スキームの厚み、交叉、特殊軌道。[四様体](notes/topics/fourfold.md) |
-| 五様体 | 相異なる全成分を**少なくとも25個**認証。新F+は一般全環C[[15,y]]/(y²)を持ち全定数A10を含む。既知rank4の24成分がQ000を通り、うち18成分が全A10を含む。L′の全群・同型・中心・Gm4葉と、元E/F交点の局所次元16を決定 | **F正共鳴点そのもの・E/F交点の全枝と全正fiber分解を優先**。全尽性は未決。[五様体](notes/topics/fivefold.md)・[F+](notes/fivefold_f_plus_local.md)・[L′](notes/fivefold_lprime_geometry.md) |
+| 五様体 | 相異なる全成分を**少なくとも33個**認証。T*型8成分、F正共鳴u≠0の全三枝環、F+の共通アフィン幾何、E/F交点の最高次元枝Z1を決定。一般rank4の32成分がQ000を通り、26成分が全定数A10を含む | **E/F交点の低次元全枝、残る接跳躍層、全正fiber分解を優先**。全尽性は未決。[五様体](notes/topics/fivefold.md)・[新8成分](notes/fivefold_skew_torus.md)・[正共鳴](notes/fivefold_f_positive_resonance.md) |
 | 六様体 Gr(2,5) | 相異なる全成分を**少なくとも33個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
 | 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長など | 四・五様体の全Poisson延長可能性等。[制限・延長](notes/topics/extensions.md) |
 
@@ -48,7 +48,6 @@ latexmk
 必要な環境と並行実行時のキャッシュ分離は [再現手順](REPRODUCIBILITY.md) を参照する。
 `.latexmkrc` と `.vscode/` はLaTeX Workshopにも対応する。
 
-L/Vの [全成分・評価fiber](notes/fivefold_lv_positive_local.md)、[全接層別・頂点・七座標閉制限](notes/fivefold_lv_boundary.md)、[E/F大域成分と幾何](notes/fivefold_ef_geometry.md) を参照する。P+の正確node開・h=0の全三枝環と全Poissonの一般node、頂点の最高次元三枝、七座標閉制限の四成分は適用範囲が異なる。証明の記載、今回の論理点検・計算・組版と未実施の確認は [再現手順](REPRODUCIBILITY.md) に記す。
+主要な新結果は [T*型8成分](notes/fivefold_skew_torus.md)、[F正共鳴の全三枝環](notes/fivefold_f_positive_resonance.md)、[F+のアフィン幾何](notes/fivefold_f_plus_geometry.md)、[E/F交点のZ1への帰属](notes/fivefold_ef_component.md) を参照する。既存の全局所環・成分・葉の適用範囲は各課題別ノートに保持する。
 
-研究全体の入口は [research-hub](https://github.com/uedakazushi/research-hub)。
-研究の区切りでは本repoを先に保存し、hubには主要到達点・核心・次の一手と再開先を反映する。
+実際の証明書生成・通常照合、独立点検、組版、保存の確認範囲は [REPRODUCIBILITY.md](REPRODUCIBILITY.md) に記す。全既存証明の一括再監査・形式証明器・包括的な新規性確認・外部査読は完了していない。

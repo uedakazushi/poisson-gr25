@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "version": "v0.41",
+  "version": "v0.42",
   "field": "Q",
   "original_t_s_j_z_ell_n_k": [
     2,
@@ -10740,7 +10740,7 @@
     ],
     "sample_G_H_stabilizer_identity_components": "Gm^3",
     "global_component_dimension": 16,
-    "global_component_identification_with_previous_components": "undetermined"
+    "global_component_identification_in_separate_verifier": "Z1; verify_fivefold_ef_component.py checks the full Euler transporter"
   },
   "full_local_Hilbert_Samuel_multiplicity": 1,
   "unique_top_dimensional_formal_branch_dimension": 16,
@@ -10755,7 +10755,7 @@
   "full_initial_ideal_not_asserted": true,
   "full_formal_branches_and_primary_structure_undetermined": true,
   "source_sha256": {
-    "verify_fivefold_ef_intersection_local.py": "d40b6631d5022f5fc238e235663e7f7942fd1d5775cde38c780801bc20c9fce6",
+    "verify_fivefold_ef_intersection_local.py": "9048090e8d976e879c1d6796a5841e1b8a2d997ce343aa99e54f76c99cf791fb",
     "verify_fivefold_ef_linear_family.py": "2e880d77aaa5e336f636977745639bd78f2711348f7cca3844cceca3a28d74c0",
     "verify_fivefold_lv_orbit_boundary.py": "c81346808fbee33ade0e11391d9ad3f1df645b6bc2dc2044570516693e01eb14",
     "verify_fivefold_cubic_obstructions.py": "1d1a8ba8cda96988a6b696b00375c1a6a8ea838e388d9f2efcb9db7bed52ca94",

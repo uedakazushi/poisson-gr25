@@ -1,0 +1,147 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.42
+\section{E/F交点の十六次元枝の大域帰属}
+\label{sec:fivefold-ef-component}
+
+定理\ref{thm:fivefold-ef-intersection-dimension-sixteen}で得た
+四変数族 $\Psi$ の $H$ 飽和閉包を、既知の成分 $Z_1$ と同定する。
+ここでは一点の所属だけを一般族へ外挿しない。
+全Poissonスキームの正則点で明示的な群共役を構成し、
+その点を通る既約成分の一意性を用いる。
+
+\subsection{全Euler係数での標準族への共役}
+
+$\beta=\Psi(1,1,1,1)$ と置き、次の行列を取る：
+\begin{equation}\label{eq:fivefold-ef-Z1-transporter}
+ g=\begin{pmatrix}
+ 0&0&0&4&-1/2\\
+ -1/2&-4&0&0&0\\
+ 1&0&1&0&0\\
+ -1/8&1&0&0&0\\
+ 0&0&0&-1&-1/8
+ \end{pmatrix}.
+\end{equation}
+行列 $\Omega$ は既存の退化交代形式、すなわち
+$\Omega_{03}=\Omega_{14}=1$、$\Omega_{30}=\Omega_{41}=-1$
+で他の成分を零としたものとする。
+
+標準対角三方向
+\[
+ \operatorname{diag}(1,0,0,-1,0),\quad
+ \operatorname{diag}(0,1,0,0,-1),\quad
+ \operatorname{diag}(1,1,-4,1,1)
+\]
+から誘導されるベクトル場を $H_0,H_1,H_2$ と書き、
+$C_{01}=H_0\wedge H_1$、$C_{02}=H_0\wedge H_2$、
+$C_{12}=H_1\wedge H_2$ と置く。
+これらは定理\ref{thm:fivefold-three-components}のCartan三次元空間を張る。
+
+\begin{proposition}\label{prop:fivefold-ef-Z1-exact-transport}
+行列\eqref{eq:fivefold-ef-Z1-transporter}は
+$g^{\mathsf T}\Omega g=\Omega$、$\det g=1$ を満たし、
+その全Euler作用に関して
+\begin{align}
+ g^*\beta
+  ={}&\tfrac32E_{19}+\tfrac12E_{45}+\tfrac12E_{52}
+      +\tfrac3{16}E_{62}+\tfrac78E_{77}+\tfrac18E_{82}
+      -\tfrac12E_{93}+\tfrac12E_{95}\label{eq:fivefold-ef-Z1-Euler-target}\\
+  ={}&\tfrac3{16}C_{01}+\tfrac15C_{02}-\tfrac3{40}C_{12}
+      +\tfrac{27}{16}E_{19}\label{eq:fivefold-ef-Z1-canonical-target}
+\end{align}
+が成り立つ。従って $g^*\beta\in L_1\subset Z_1$ である。
+この点の全Poisson接次元は十六である。
+\end{proposition}
+
+\begin{proof}
+$g$ の二つの行列恒等式は直接計算で確かめられる。
+全四変数族をその構成式から復元して $\beta$ を評価し、
+$g$ のPl\"ucker作用の四次外冪にEulerの行列式指標を加えた作用を計算すると、
+式\eqref{eq:fivefold-ef-Z1-Euler-target}を得る。
+全126係数で一致を確かめ、$g^{-1}$ の作用によって元の $\beta$ へ戻ることも確認する。
+
+同じチャートのベクトル場の外積から
+\begin{align*}
+ C_{01}&=E_{77}-E_{82}-E_{52}+E_{95},\\
+ C_{02}&=\tfrac52(E_{45}+E_{77}+E_{82}-E_{93}+E_{52}+E_{95}),\\
+ C_{12}&=\tfrac52(E_{19}-E_{62}-E_{52}+E_{82}+E_{95}-E_{77})
+\end{align*}
+が得られ、代入により式\eqref{eq:fivefold-ef-Z1-canonical-target}が従う。
+標準トーラス固定部分の五つの補空間座標は
+$(E_{19},E_{45},E_{52},E_{62},E_{77})$ であり、
+$r_1=(1,0,0,0,0)$ だから、最後の式は正確に $L_1$ の元である。
+
+全十五Lie方向から求めた $\beta$ の三つの安定化行列は、
+$g^{-1}(-)g$ により上記の対角三方向の全空間へ移る。
+標準三方向のLie微分が $g^*\beta$ を全係数で殺すことも直接確認できる。
+最後に全126列のJacobi微分の階数は110である。
+これは命題\ref{prop:fivefold-ef-four-family-toral-witness}の階数と整合し、
+転送先の全係数からも再計算できる。
+\end{proof}
+
+\subsection{正則標本から成分全体を同定する}
+
+\begin{theorem}\label{thm:fivefold-ef-sixteen-component-is-Z1}
+四変数族の定義域を $U=\{(a,c,d,w):(c+1)w+2\ne0\}$ とすると、
+\[
+                         \overline{H\Psi(U)}=Z_1
+\]
+である。
+元のE/F交点 $\pi$ を通る唯一の十六次元形式枝は、$Z_1$ の完成枝である。
+特に $Z_1$ 自体はこの点で正則で、
+\[
+                      \widehat{\mathcal O}_{Z_1,\pi}
+                      \simeq\C[[z_1,\ldots,z_{16}]]
+\]
+となる。$\pi$ を通る他の大域成分は全て十五次元以下である。
+\end{theorem}
+
+\begin{proof}
+命題\ref{prop:fivefold-ef-four-family-toral-witness}により
+$C=\overline{H\Psi(U)}$ は十六次元の大域既約成分で、
+$\beta$ は全Poissonスキームの正則点である。
+一方、命題\ref{prop:fivefold-ef-Z1-exact-transport}と
+定理\ref{thm:fivefold-three-components}から $\beta\in Z_1$ である。
+$Z_1$ は $G_Y$ 不変であり、線形族 $L_1$ の飽和閉包なのでスカラー倍でも不変である。
+従ってここでの $H$ 作用とも両立する。
+
+正則局所環は整域であるから、$\beta$ を通る全Poissonスキームの
+既約成分は一つしかない。$C$ と $Z_1$ はともにその成分なので $C=Z_1$ を得る。
+この推論では、単一の特異標本の所属から一般点の所属を推測したのではなく、
+双方の大域成分性と全空間の正則性を用いている。
+
+四族は原点で $q$ を通り、$q$ と $\pi$ は同じ $G_Y$ 軌道上にあるから、
+$\pi\in Z_1$ である。
+定理\ref{thm:fivefold-ef-intersection-dimension-sixteen}において、
+この族の四つの法方向と十二軌道方向が作った正則な最高次元形式枝は、
+従って $Z_1$ の完成枝となる。
+同定は全完成環内で行われている。
+$Z_1$ は被約既約な十六次元の有限型複素多様体である。
+その局所環はexcellentであり、完備化は被約かつ純十六次元となる。
+ここでは有限型複素代数のexcellenceとNagata性
+\cite[Section~15.53]{Stacks07QS}、被約性の完備化への保存
+\cite[Lemma~15.44.6]{Stacks07NU}、および普遍的鎖状局所整域の
+完備化の等次元性\cite[Proposition~15.111.5]{Stacks0AW1}を用いる。
+従って $Z_1$ の完備化の最小素はこの唯一の十六次元形式枝だけであり、
+その完成局所環自体が表示した正則環となる。
+
+全局所次元は十六なので、より高次元の大域成分はこの点を通れない。
+また相異なる十六次元大域成分が通れば、完備化の忠実平坦性により
+相異なる最高次元形式枝が生じる。
+既に最高次元枝の唯一性を証明しているので、十六次元の通過成分も $Z_1$ 一つである。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-ef-Z1-lower-branches}
+従ってこの点では、少なくとも既知の相異なる三成分
+$Z_1,C^E_{15},C^F_{15}$ が交わる。
+新しい十六次元大域成分を追加したわけではなく、成分数の下界は変わらない。
+$Z_1$ の正則性から、全Poissonスキームの正則性・被約性を推論してはならない。
+全接次元十九、低次元の全形式枝、$E/F$ との交叉idealと埋込構造は、
+全81変数模型に残る別の問題である。
+\end{remark}
+
+\noindent\textbf{再現}\quad
+\texttt{scripts/verify\_fivefold\_ef\_component.py}は既存の四族構成を再利用し、
+全四変数Jacobi、標本の全階数、上記の群行列と逆元の全Euler作用、
+Cartan外積・$r_1$への完全一致、標準トーラスの全Lie作用を再計算する。
+証明書は\texttt{certificates/fivefold\_ef\_component.json}。
+通常照合にSingularや探索時の中間ファイルを必要としない。

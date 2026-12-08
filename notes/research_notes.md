@@ -1,6 +1,6 @@
 # 研究ノートの入口
 
-2026-12-08 / v0.41
+2026-12-08 / v0.42
 
 全体の目標と優先順位は [研究方針](../00_research_plan.md)、作業・保存規則は [AGENTS.md](../AGENTS.md) を正本とする。本書は、着手する問題に必要な数学的資料を選ぶための索引である。各分野の概況をすべて読んでから作業する必要はない。
 
@@ -14,7 +14,7 @@
 | 制限・Poisson 延長 | [制限と延長](topics/extensions.md) | 全核を保持した fiber、V5 の幾何点と族の違い |
 | 共通の分類方法・誤った還元を避ける | [内在的分類の方法](intrinsic_classification.md) | 全 Jacobi、Borel 捕捉、成分性の判定、P4 射影に極が生じる実例 |
 
-現在の最優先計算は、残るF正共鳴点と元E/F交点の全枝・全正fiberの分解である。F+の一般全環C[[15,y]]/(y²)と新成分性を認証し、下界は25となった。全A10包含は18成分、Q000通過は既知rank4の24成分。L′稠密軌道の全群・同型・中心C(h)・Gm4葉を決定し、元E/F交点は実四パラメータ族により局所次元16・唯一の正則最高次元枝・HS重複度1と確定した。F正共鳴t=0とE/F交点の全primary構造は未決である。[F+](fivefold_f_plus_local.md)・[L′](fivefold_lprime_geometry.md)・[E/F交点](fivefold_ef_intersection_local.md)を具体的入力とし、着手順序は [五様体の着手手順](topics/fivefold.md#次の具体的作業) に記す。
+現在の最優先計算は、E/F交点の低次元全枝、残る接跳躍層と全正fiberの分解である。[T*型8成分](fivefold_skew_torus.md) を全方向で認証し、下界は33となった。全A10包含は26成分、Q000通過は既知rank4の32成分。[F正共鳴u≠0](fivefold_f_positive_resonance.md) の全環はC[[14,U,V,W]]/(UV,W(U+V))で、第三枝は新8成分の一つである。[F+の共通アフィンPoisson模型](fivefold_f_plus_geometry.md) から全有理中心・全アフィン葉・退化スキームを決定し、[E/F交点の最高次元枝](fivefold_ef_component.md) は既知Z1へ同定した。残る問題と着手順序は [五様体](topics/fivefold.md#次の具体的作業) に記す。
 
 ## 証明・文献・再現資産の役割
 

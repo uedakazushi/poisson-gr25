@@ -1,0 +1,238 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-08 / v0.42
+\section{F正共鳴の二重成分に共通するアフィンPoisson幾何}
+\label{sec:fivefold-f-plus-geometry}
+
+式\eqref{eq:fivefold-F-plus-curve}の族 $q_+(t)$ は、
+一般に二重な成分 $C^{F,+}_{15}$ を支配する。
+その標準アフィン開のPoisson同型型は、$t=0,1$ を除いて一定である。
+この模型から全有理中心、標準チャート内の全解析的葉、
+および階数退化スキームを決定する。
+一般の大域H軌道には一次元のmoduliが残るので、
+共通のアフィン模型と大域H同型条件は別々の情報を与える。
+
+\subsection{全表示パラメータでの線形標準形}
+
+\begin{proposition}\label{prop:fivefold-F-plus-affine-model}
+$t\in\C\setminus\{0,1\}$ とし、$r=t-1$ と置く。
+$q_+(t)$ の標準アフィンチャート $(a,b,c,d,e)\in\A^5$ に
+\begin{equation}\label{eq:fivefold-F-plus-linear-coordinates}
+ x=a,\qquad s=\frac{rd+e+b}{t},\qquad B=b,\qquad
+ Q=\frac{2r(d-e)-(r-1)b}{t},\qquad z=ra-c
+\end{equation}
+を入れると、これはアフィン五空間全体の線形座標系である。
+非零の基本Poisson括弧は正確に
+\begin{equation}\label{eq:fivefold-F-plus-affine-brackets}
+\begin{gathered}
+ \{x,s\}=1,\qquad \{x,B\}=2B,\qquad \{x,z\}=2z,\\
+ \{s,B\}=-B,\qquad \{s,Q\}=Q,\qquad \{B,Q\}=z
+\end{gathered}
+\end{equation}
+とそれらの反対称なものである。
+特に全 $t\ne0,1$ の標準アフィンチャートは、同一のPoisson模型を持つ。
+\end{proposition}
+
+\begin{proof}
+全Euler表示から得られる元の十括弧は、$r=t-1$ を用いると
+\begin{align*}
+ \{a,b\}&=2b,& \{a,c\}&=-2(ra-c),\\
+ \{a,d\}&=1-b/r,& \{a,e\}&=1-b,\\
+ \{b,c\}&=-2rb,& \{b,d\}&=b+(ra-c)/(2r),\\
+ \{b,e\}&=b-(ra-c)/2,& \{c,d\}&=r-b,\\
+ \{c,e\}&=r(1-b),& \{d,e\}&=e-d+(r-1)b/r+(ra-c)/(2r)
+\end{align*}
+である。従って全て一次以下の式である。
+式\eqref{eq:fivefold-F-plus-linear-coordinates}のJacobianの行列式は
+$-2r/t$ で、逆変換は
+\begin{equation}\label{eq:fivefold-F-plus-linear-inverse}
+ a=x,\qquad b=B,\qquad c=rx-z,\qquad
+ d=s+\frac{Q-B}{2r},\qquad e=s-\frac{Q+B}{2}
+\end{equation}
+である。両方向の代入と全十括弧により主張を得る。
+これらは $\Q(t)$ 上の恒等式であり、分母の零点 $0,1$ 以外で全て有効である。
+一般接次元が一定である開への制限は、この命題には必要ない。
+\end{proof}
+
+\subsection{有理中心と稠密開の葉}
+
+\begin{theorem}\label{thm:fivefold-F-plus-rational-geometry}
+命題\ref{prop:fivefold-F-plus-affine-model}の仮定の下で、$z\ne0$ において
+\begin{equation}\label{eq:fivefold-F-plus-Darboux-coordinates}
+                  p=\frac Bz,\qquad y=s-\frac{BQ}{z}
+\end{equation}
+と置く。この開は $\A^4_{(x,y,p,Q)}\times\mathbb G_{m,z}$ に同型で、
+非零の基本括弧は
+\begin{equation}\label{eq:fivefold-F-plus-Darboux-brackets}
+                  \{x,y\}=1,\qquad\{p,Q\}=1,\qquad\{x,z\}=2z
+\end{equation}
+だけである。全有理Poisson中心は
+\[
+                         Z_{\mathrm{Pois}}\C(Y_5,q_+(t))=\C
+\]
+であり、$(x,y)$ と $(p,Q)$ は互いに可換な二組の有理Darboux対である。
+この開上の解析的シンプレクティック葉は
+\begin{equation}\label{eq:fivefold-F-plus-dense-leaf-integral}
+                         z\exp(-2y)=\kappa,\qquad\kappa\in\C^*
+\end{equation}
+の各ファイバーで尽くされる。
+各葉は解析多様体として $\A^4$ に同型で、$Y_5$ にZariski稠密である。
+\end{theorem}
+
+\begin{proof}
+逆写像は $B=pz$, $s=y+pQ$ であるから、指定した開と積との同型を得る。
+式\eqref{eq:fivefold-F-plus-affine-brackets}を代入すれば
+式\eqref{eq:fivefold-F-plus-Darboux-brackets}が従う。
+従ってPoissonテンソルは
+\[
+ \partial_x\wedge(\partial_y+2z\partial_z)
+             +\partial_p\wedge\partial_Q
+\]
+であり、階数は至る所四である。
+
+中心の尽性を示す。中心元と $p,Q,z$ との括弧を取ると、
+その元は $p,Q,x$ に依存しないので $\C(y,z)$ に属する。
+残る条件は導分
+\[
+                         D=\partial_y+2z\partial_z
+\]
+で消えることである。互いに素な非零多項式 $P,Q_0\in\C[y,z]$ により
+$f=P/Q_0$ と書くと、$Df=0$ は
+$Q_0DP=PDQ_0$ と同値である。
+互いに素であることから $P\mid DP$, $Q_0\mid DQ_0$ であり、
+$D$ は全次数を増やさないので
+\[
+                         DP=\lambda P,\qquad DQ_0=\lambda Q_0
+\]
+となる定数 $\lambda\in\C$ がある。
+$P=\sum_jp_j(y)z^j$ と展開すると
+$p_j'=(\lambda-2j)p_j$ である。
+非零多項式 $p_j$ が存在するには $\lambda=2j$ が必要で、そのとき $p_j$ は定数である。
+従って $P$ は $z$ の一つの単項式に比例する。
+$Q_0$ にも同じ議論が適用でき、固有値が等しいので指数も等しい。
+よって $f\in\C$ となる。
+
+正則解析関数 $z\exp(-2y)$ は全Hamiltonベクトル場で消える。
+その $\kappa\ne0$ のファイバーは
+\[
+ (x,y,p,Q)\longmapsto(x,y,p,Q,\kappa\exp(2y))
+\]
+により $\C^4$ と双正則同型である。
+連結な四次元ファイバーとHamilton分布の次元が一致するので、各ファイバーが一枚の葉である。
+そのZariski稠密性は、相異なる指数を持つ指数関数の多項式係数に関する独立性から従う。
+実際、葉上で消えるLaurent多項式を $z$ の冪で整理すると、
+各 $(x,p,Q)$ に対して
+$\sum_j P_j(y)\kappa^j\exp(2jy)=0$ を得る。
+最大の $j$ の項を実数 $y\to+\infty$ で比較し、順次取り除けば全係数が零となる。
+開 $z\ne0$ は $Y_5$ に稠密なので、葉は $Y_5$ にも稠密である。
+\end{proof}
+
+\subsection{標準アフィンチャート内の残る全葉}
+
+\begin{proposition}\label{prop:fivefold-F-plus-affine-leaf-strata}
+命題\ref{prop:fivefold-F-plus-affine-model}のアフィン模型の全葉は、
+定理\ref{thm:fivefold-F-plus-rational-geometry}の葉と次の表で尽くされる。
+表中の $\kappa$ は任意の非零複素数であり、指数関数のファイバーの同型型は解析的な意味である。
+\[
+\begin{array}{c|c|c|c}
+ \text{層}&\text{階数}&\text{葉}&\text{葉のZariski閉包}\\\hline
+ z=0,\ BQ\ne0&4&\text{層全体 }\A^2\times\mathbb G_m^2&\{z=0\}\\
+ z=B=0,\ Q\ne0&2&Q\exp(x)=\kappa,\quad\A^2&\{z=B=0\}\\
+ z=Q=0,\ B\ne0&2&B\exp(-x-2s)=\kappa,\quad\A^2&\{z=Q=0\}\\
+ z=B=Q=0&2&\text{層全体 }\A^2&\{z=B=Q=0\}
+\end{array}
+\]
+従って階数二の被約軌跡は $z=BQ=0$ であり、階数零の点は存在しない。
+\end{proposition}
+
+\begin{proof}
+$(z)$, $(z,B)$, $(z,Q)$, $(z,B,Q)$ は
+式\eqref{eq:fivefold-F-plus-affine-brackets}から全てPoisson idealである。
+従って表の各層はHamilton分布で保たれる。
+座標を $(x,s,B,Q,z)$ の順に取ると、五つの四次主Pfaffianは
+\begin{equation}\label{eq:fivefold-F-plus-rank-Pfaffians}
+                 z-2BQ,\quad-2Bz,\quad2Qz,\quad2z^2,\quad0
+\end{equation}
+である。従って階数四の条件は $z\ne0$ または $BQ\ne0$ であり、
+$\{x,s\}=1$ により残る点の階数は正確に二となる。
+
+$z=0$, $BQ\ne0$ では、四座標のPoisson行列の行列式は
+$4B^2Q^2$ である。この層は連結な四次元多様体なので全体が一枚の葉である。
+$z=B=0$, $Q\ne0$ では $Q\exp(x)$ が全方向と可換で、
+各ファイバーは $(x,s)$ によって $\C^2$ と双正則同型になる。
+$z=Q=0$, $B\ne0$ も同様に $B\exp(-x-2s)$ を用いる。
+どちらも連結な二次元ファイバーとHamilton分布の次元が一致する。
+Zariski閉包は前定理と同じ指数関数の独立性で得られる。
+最後の層には $\{x,s\}=1$ が残るので、一枚の二次元葉となる。
+これらの層はアフィンチャート全体を被覆する。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-F-plus-rank-scheme}
+式\eqref{eq:fivefold-F-plus-rank-Pfaffians}は、標準アフィンチャート上の階数二退化スキームも決定する。
+そのアフィンidealは正確に
+\[
+                   (z-2BQ,\ B^2Q,\ BQ^2)
+\]
+であり、座標環は
+\[
+                      \C[x,s,B,Q]/(B^2Q,BQ^2)
+\]
+となる。被約支持は二つの $\A^3$ の和集合で、nilradicalは $BQ$ の類で生成される。
+これは平方零で、その零化idealは $(B,Q)$ であるから、
+交叉 $\A^2_{(x,s)}$ 上で自由階数一である。
+この階数退化スキームは、Poissonパラメータ空間における
+$C^{F,+}_{15}$ の一般二重構造とは異なる対象である。
+\end{remark}
+
+\subsection{大域moduliと適用範囲}
+
+\begin{corollary}\label{cor:fivefold-F-plus-common-birational-model}
+被約成分 $C^{F,+}_{15}$ は、Poisson有理同型型が一定である非空開を含む。
+その共通有理模型は式\eqref{eq:fivefold-F-plus-Darboux-brackets}である。
+一方、一般H軌道は十四次元であり、被約成分のH不変体は
+\[
+                   \operatorname{trdeg}_{\C}\C(C^{F,+}_{15})^H=1
+\]
+を満たす。表示曲線上で一般の一つのH軌道に属するパラメータの集合は有限である。
+従って同一のアフィンPoisson模型を持つ族に、一次元の大域H軌道のmoduliが残る。
+\end{corollary}
+
+\begin{proof}
+$q_+(\C\setminus\{0,1\})$ のH飽和は
+定理\ref{thm:fivefold-F-plus-new-component}の成分に稠密な構成可能集合であり、非空開を含む。
+大域自己同型はPoisson開を移し、非零スカラー倍 $\lambda q_+(t)$ では
+$(x,y,p,Q,z)$ を $(x/\lambda,y,p/\lambda,Q,z)$ へ変換すると
+再び式\eqref{eq:fivefold-F-plus-Darboux-brackets}を得る。
+従ってこのH飽和の各点は同じ有理Poisson模型を持つ。
+
+成分次元十五と一般H軌道次元十四は
+命題\ref{prop:fivefold-F-plus-exact-curve}と
+定理\ref{thm:fivefold-F-plus-new-component}による。
+被約成分にRosenlichtの有理商定理
+\cite[Theorem~1.1]{BGR17}を適用すると、
+その有理商の次元は $15-14=1$ となる。
+商写像を表示曲線へ制限した写像は、H飽和の稠密性から支配的である。
+曲線から曲線へのこの写像は一般に有限なので、最後の主張も従う。
+個々の $t,t'$ に対する同型関係の式は、この次元計算では決定していない。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-F-plus-geometry-scope}
+$t=0$ では $q_+(0)=\Pi_F(1,-3/2)$ であり、
+定理\ref{thm:fivefold-EF-centres-leaves}により全有理中心は
+\[
+ \C\!\left(\frac{a+c}{2(a+2b+c)(b-d+e)}\right)
+\]
+である。従って $t=0$ の除外は、有理中心だけからも必要と分かる。
+$t=1$ では元の表示曲線が定義されない。
+本節の線形標準形とアフィン葉の分類は全 $t\ne0,1$ に成り立つ一方、
+一般安定化群と一般完成環の主張は、それぞれが証明された非空開で用いる。
+本節は射影境界の全葉、成分境界の全軌道、全有限安定化群、
+表示族の大域G/H同型条件を決定していない。
+\end{remark}
+
+\paragraph{再現と確認範囲}
+\texttt{verify\_fivefold\_f\_plus\_geometry.py}は、
+元の検証器にある唯一の $q_+(t)$ の定義から全Euler Jacobi恒等式を再確認する。
+全十括弧、二つの座標変換と両逆写像、全Pfaffianと退化ideal、
+三つの解析的第一積分、非零スカラー倍の正規化を厳密演算で確認する。
+中心の尽性、葉の連結性とZariski稠密性、有理商の次元には上記の証明を用いる。
+有限次数の関数探索や、有限個のパラメータ標本で全族の結論を代用していない。

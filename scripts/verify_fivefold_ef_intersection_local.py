@@ -307,7 +307,8 @@ def integrated_four_family(qrow,E,lie,D,normals):
         'sample_stabilizer_combination_distinct_eigenvalues':list(map(str,eigenvalues)),
         'sample_G_H_stabilizer_identity_components':'Gm^3',
         'global_component_dimension':16,
-        'global_component_identification_with_previous_components':'undetermined',
+        'global_component_identification_in_separate_verifier':
+            'Z1; verify_fivefold_ef_component.py checks the full Euler transporter',
     }
 
 
@@ -410,7 +411,7 @@ def compute(export=None):
              'verify_fivefold_constant_strata.py','polyvectors.py',
              'verify_mixed_pj_seventh_local.py','verify_mixed_pj_seventh_probe.py']
     return {
-        'date':'2026-12-08','version':'v0.41','field':'Q',
+        'date':'2026-12-08','version':'v0.42','field':'Q',
         'original_t_s_j_z_ell_n_k':POINT,
         'original_full_Euler_coefficients':encode(source_row),
         'symplectic_linearization_matrix':X.matrix_encode(Q),

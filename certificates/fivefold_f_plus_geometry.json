@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-08",
+  "version": "v0.42",
+  "field": "Q(t)",
+  "parameter_domain": "t*(t-1) != 0",
+  "direct_source_sha256": {
+    "scripts/verify_fivefold_f_plus_geometry.py": "a7c72f966af332a9fc5db66295c9e96c6deadf256b4dea9c34a7d521b33be913",
+    "scripts/verify_fivefold_f_plus_local.py": "6cef45ef54e5ecaf92f270a70bb9117da1ce498c5547ff9c1dea8d431a6d39e2",
+    "scripts/verify_fivefold_rho_leaves.py": "eeed7f6b39f95282ec8769b74728ccf2db9ba4f00e1311d49da8b945debec0c5",
+    "scripts/verify_fivefold_constant_strata.py": "76ad929e785a053b75022378af8e2927149b51fcb321e9a61aee0aaf46344a05"
+  },
+  "sole_Euler_curve_source": "verify_fivefold_f_plus_local.curve",
+  "full_Euler_Jacobi_identity_verified": true,
+  "Euler_weights": [
+    0,
+    1
+  ],
+  "original_affine_Poisson_matrix": [
+    [
+      "0",
+      "2*b",
+      "-2*(a*t - a - c)",
+      "(-b + t - 1)/(t - 1)",
+      "1 - b"
+    ],
+    [
+      "-2*b",
+      "0",
+      "-2*b*(t - 1)",
+      "(a*t - a + 2*b*t - 2*b - c)/(2*(t - 1))",
+      "-(a*t - a - 2*b - c)/2"
+    ],
+    [
+      "2*(a*t - a - c)",
+      "2*b*(t - 1)",
+      "0",
+      "-b + t - 1",
+      "-(b - 1)*(t - 1)"
+    ],
+    [
+      "-(-b + t - 1)/(t - 1)",
+      "-(a*t - a + 2*b*t - 2*b - c)/(2*(t - 1))",
+      "b - t + 1",
+      "0",
+      "(a*t - a + 2*b*t - 4*b - c - 2*d*t + 2*d + 2*e*t - 2*e)/(2*(t - 1))"
+    ],
+    [
+      "b - 1",
+      "(a*t - a - 2*b - c)/2",
+      "(b - 1)*(t - 1)",
+      "-(a*t - a + 2*b*t - 4*b - c - 2*d*t + 2*d + 2*e*t - 2*e)/(2*(t - 1))",
+      "0"
+    ]
+  ],
+  "linear_coordinates_x_s_B_Q_z": [
+    "a",
+    "(b + d*(t - 1) + e)/t",
+    "b",
+    "(-b*(t - 2) + (d - e)*(2*t - 2))/t",
+    "a*(t - 1) - c"
+  ],
+  "linear_inverse": {
+    "a": "x",
+    "b": "B",
+    "c": "x*(t - 1) - z",
+    "d": "s + (-B + Q)/(2*t - 2)",
+    "e": "-B/2 - Q/2 + s"
+  },
+  "linear_Jacobian_determinant": "-2*(t - 1)/t",
+  "linear_Poisson_matrix": [
+    [
+      "0",
+      "1",
+      "2*B",
+      "0",
+      "2*z"
+    ],
+    [
+      "-1",
+      "0",
+      "-B",
+      "Q",
+      "0"
+    ],
+    [
+      "-2*B",
+      "B",
+      "0",
+      "z",
+      "0"
+    ],
+    [
+      "0",
+      "-Q",
+      "-z",
+      "0",
+      "0"
+    ],
+    [
+      "-2*z",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "whole_standard_affine_chart_isomorphism": true,
+  "normal_model_independent_of_t": true,
+  "rational_coordinates_x_y_p_Q_z": [
+    "x",
+    "-B*Q/z + s",
+    "B/z",
+    "Q",
+    "z"
+  ],
+  "rational_inverse": {
+    "x": "x",
+    "s": "Q*p + y",
+    "B": "p*z",
+    "Q": "Q",
+    "z": "z"
+  },
+  "rational_domain": "z != 0",
+  "rational_target": "A4_(x,y,p,Q) x Gm_z",
+  "rational_Poisson_matrix": [
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "2*z"
+    ],
+    [
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0"
+    ],
+    [
+      "-2*z",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "both_coordinate_changes_and_both_inverses_verified": true,
+  "all_ten_brackets_verified_for_each_change": true,
+  "commuting_rational_Darboux_pairs": [
+    [
+      "x",
+      "y"
+    ],
+    [
+      "p",
+      "Q"
+    ]
+  ],
+  "full_rational_centre": "C",
+  "centre_completeness_uses_polynomial_eigenvector_proof": true,
+  "scalar_normalization_on_dense_open": {
+    "nonzero_scalar": "lambda",
+    "coordinates": [
+      "x/lambda",
+      "y",
+      "p/lambda",
+      "Q",
+      "z"
+    ],
+    "all_brackets_verified": true
+  },
+  "principal_four_by_four_Pfaffians": {
+    "0,1,2,3": "-2*B*Q + z",
+    "0,1,2,4": "-2*B*z",
+    "0,1,3,4": "2*Q*z",
+    "0,2,3,4": "2*z**2",
+    "1,2,3,4": "0"
+  },
+  "rank_two_degeneracy_ideal": [
+    "-2*B*Q + z",
+    "B**2*Q",
+    "B*Q**2"
+  ],
+  "rank_two_reduced_locus": "z = B*Q = 0",
+  "rank_zero_locus": "empty",
+  "affine_leaf_strata": [
+    {
+      "stratum": "z != 0",
+      "rank": 4,
+      "first_integral": "z*exp(-2*y)",
+      "leaf": "A4 analytically",
+      "parameter": "nonzero constant",
+      "Zariski_closure": "entire affine A5"
+    },
+    {
+      "stratum": "z = 0, B*Q != 0",
+      "rank": 4,
+      "leaf": "one algebraic A2 x Gm2",
+      "Zariski_closure": "z = 0"
+    },
+    {
+      "stratum": "z = B = 0, Q != 0",
+      "rank": 2,
+      "first_integral": "Q*exp(x)",
+      "leaf": "A2 analytically",
+      "parameter": "nonzero constant",
+      "Zariski_closure": "z = B = 0"
+    },
+    {
+      "stratum": "z = Q = 0, B != 0",
+      "rank": 2,
+      "first_integral": "B*exp(-2*s - x)",
+      "leaf": "A2 analytically",
+      "parameter": "nonzero constant",
+      "Zariski_closure": "z = Q = 0"
+    },
+    {
+      "stratum": "z = B = Q = 0",
+      "rank": 2,
+      "leaf": "one algebraic A2",
+      "Zariski_closure": "z = B = Q = 0"
+    }
+  ],
+  "all_first_integral_identities_verified": true,
+  "leaf_completeness_and_density_use_manuscript_proofs": true,
+  "excluded_t_zero_rational_Casimir": "(a + c)/((2*a + 4*b + 2*c)*(b - d + e))",
+  "excluded_t_zero_Casimir_identity_verified": true,
+  "projective_boundary_leaves_not_classified": true,
+  "full_global_G_H_isomorphism_relation_not_determined": true,
+  "formal_proof_assistant_not_used": true
+}
