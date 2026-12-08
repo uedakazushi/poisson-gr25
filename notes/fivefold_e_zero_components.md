@@ -1,6 +1,6 @@
 # E型零固有値層の新十六次元二成分と定数捕捉の障害
 
-2026-12-08 / v0.46
+2026-12-09 / v0.47
 
 正本は [主原稿の該当節](../papers/sections/fivefold-e-zero-components.tex)。
 主定理 `thm:fivefold-E-zero-two-components`、下界 `cor:fivefold-thirtyfive-components`、
@@ -77,5 +77,5 @@ python scripts/verify_fivefold_e_zero_components.py
 
 全成分性、閉条件による分離、形式枝の縮約、根基射影による全群不変性は本文の証明を併用する。
 形式証明器・包括的な先行研究上の新規性確認とは区別する。
-次はq*の全完成環と全通過成分、残る非半単純・零水平定数層を調べる。
+次は[全33相対模型](fivefold_qstar_local.md)の準素分解と全通過成分、Ω8外の定数層と水平零rank2層を調べる。
 全群・有限群・同型条件・中心と葉も残るが、Q000外を含める全成分捕捉を第一優先とする。

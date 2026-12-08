@@ -1,0 +1,390 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-09 / v0.47
+\subsection{第二定数交叉の非半単純層の正規形}
+
+ここでは $\Omega_8$ の残る階数四の定数点を分類する。
+水平成分が非零冪零の場合には階数二も併せて扱うが、
+水平成分が零の階数二の分類は主張に含めない。
+まず $L$ 軌道を直接計算し、その後で全 $G,H$ 同型への還元を証明する。
+半単純の場合に用いた「安定化単位群のユニポテント根基が $U$」という性質は、
+ここでは一般に成立しない。
+
+\subsubsection{水平成分が非零冪零の場合}
+
+\begin{proposition}\label{prop:fivefold-Omega-nilpotent-L-orbits}
+$\Omega_8$ の水平非零冪零層の各点は $L$ により
+\begin{equation}\label{eq:fivefold-Omega-nilpotent-normal}
+ N(z,\gamma,h)=e_a\wedge e_b+z e_a\wedge e_e
+                    +\gamma e_b\wedge e_e+h e_d\wedge e_e
+\end{equation}
+へ移る。二つの表示が同じ $L$ 軌道に属する条件は、
+\begin{equation}\label{eq:fivefold-Omega-nilpotent-residual}
+ (z,\gamma,h)\longmapsto
+ \left(\frac{\lambda(pz+3r\gamma)}{p^2},
+       \frac{\lambda\gamma}{p^5},\frac{\lambda^2h}{p^2}\right),
+ \qquad p,\lambda\ne0,\quad r\in\C
+\end{equation}
+による同値で尽くされる。階数四の全 $L$ 軌道は次の三型であり、表内外の重複はない。
+\[
+\begin{array}{c|c|c|c}
+\text{記号}&\text{代表}&\text{条件}&\dim Lq\\\hline
+ N_\gamma&N(0,1,1)& &7\\
+ N_\kappa&N(1,0,\kappa)&\kappa\in\C^*&5\\
+ N_*&N(0,0,1)& &5
+\end{array}
+\]
+$N_\kappa$ と $N_{\kappa'}$ が同値であることは $\kappa=\kappa'$ と同値である。
+階数二の軌道は
+\[
+ N(0,1,0),\qquad N(1,0,0),\qquad N(0,0,0)
+\]
+の三つであり、
+それぞれの $L$ 軌道次元は $6,5,4$ である。
+また、\eqref{eq:fivefold-Omega-nilpotent-normal} が $\Xi_6$ に属する条件は
+$z=\gamma=0$ である。
+\end{proposition}
+
+\begin{proof}
+非零冪零水平成分を $e_a\wedge e_b$ にすると $A=1,B=C=0$ であり、
+$\Omega_8$ の二式は $H=I=0$ を与える。
+混合shear $v=(s,t)$ の作用は
+\[
+ (D,E,F,G,J)\longmapsto
+ (D+t,E+s,F-s,G,J+s^2+s(E-F)+tG)
+\]
+である。$s=F,t=-D$ と取れば \eqref{eq:fivefold-Omega-nilpotent-normal} となり、
+\[
+ z=E+F,\qquad \gamma=G,\qquad h=J+EF-DG
+\]
+を得る。水平成分を固定する $GL_2$ 行列は
+$\left(\begin{smallmatrix}p&r\\0&p^{-3}\end{smallmatrix}\right)$ で尽くされる。
+この行列と垂直スカラー $\lambda$ を作用させ、再び $D=F=0$ にする一意なshearを施すと
+\eqref{eq:fivefold-Omega-nilpotent-residual} を得る。
+
+$\gamma\ne0$ なら $r$ により $z=0$ とでき、$p,\lambda$ により
+$\gamma=1$、さらに $h=0$ または $1$ とできる。
+$\gamma=0,z\ne0$ なら $z=1$ とでき、$h/z^2$ が完全不変量となる。
+$z=\gamma=0$ では $h=0,1$ の二型となる。
+五つのPfaffianのうち非零となり得るものは $\operatorname{Pf}_{abde}=h$ だけなので、
+階数四は正確に $h\ne0$ である。
+残余群の安定化次元と、水平正規化および二shear方向を数えると表の軌道次元を得る。
+最後にこの表示では
+\[
+ \mathcal M=\begin{pmatrix}1&0&0\\0&-\gamma&z\\0&0&\gamma\end{pmatrix}
+\]
+であるから、階数一以下の条件は $z=\gamma=0$ である。
+\end{proof}
+
+\subsubsection{水平成分が零の場合}
+
+水平成分が零なら $\Omega_8$ の二式は自動的に成立する。
+混合行列と一つの共変量を
+\[
+ \mathcal B=\begin{pmatrix}D&E\\F&G\\H&I\end{pmatrix},\qquad
+ \nu=\begin{pmatrix}E-F\\G-H\end{pmatrix}
+\]
+と書く。五Pfaffianを計算すると、Poisson階数四の条件は
+$\operatorname{rank}\mathcal B=2$ であり、$J$ には依存しない。
+$GL_2$ と垂直スカラーによる作用、およびshearによる作用は
+\begin{equation}\label{eq:fivefold-Omega-zero-horizontal-actions}
+ \nu\longmapsto\lambda\det(g)g\nu,\qquad
+ J\longmapsto J+s(E-F)+t(G-H)
+\end{equation}
+である。
+
+\begin{proposition}\label{prop:fivefold-Omega-zero-horizontal-L-orbits}
+水平零、階数四の $L$ 軌道は、以下の二場合で尽くされる。
+
+\textup{(i)} $\nu\ne0$ のとき、$\nu=(1,0)^{\mathsf T},J=0$ と正規化できる。
+多項式 $f(T)=a_3T^3+a_2T^2+a_1T+a_0$ に対し
+\[
+ \mathcal B_f=
+ \begin{pmatrix}
+ a_0&(a_1+2)/3\\
+ (a_1-1)/3&a_2/3\\
+ a_2/3&a_3
+ \end{pmatrix},\qquad
+ R_f=\sum_{i\in\{a,b,c\},\,j\in\{d,e\}}(\mathcal B_f)_{ij}e_i\wedge e_j
+\]
+と定義すると、全正規形、重複条件、軌道次元は次表の通りである。
+\[
+\begin{array}{c|c|c|c}
+ f(T)&\text{パラメータの範囲}&\text{同値条件}&\dim LR_f\\\hline
+ T^3+\alpha T+\beta&(\alpha,\beta)\ne(1,0)
+      &(\alpha,\beta)\sim(\alpha,-\beta)&5\\
+ T^2+\beta&\beta\in\C&\beta=\beta'&5\\
+ \alpha T&\alpha\notin\{0,1,-2\}&\alpha=\alpha'&4\\
+ 1&&\text{一軌道}&4\\
+ 0&&\text{一軌道}&3
+\end{array}
+\]
+異なる行の間に同値はない。
+
+\textup{(ii)} $\nu=0$ のとき、全正規形は
+\begin{align*}
+ R_{\mathrm{dist},\epsilon}&=e_a\wedge e_d+e_c\wedge e_e
+                                      +\epsilon e_d\wedge e_e,\\
+ R_{\mathrm{dbl},\epsilon}&=e_a\wedge e_e+e_b\wedge e_d
+                                      +\epsilon e_d\wedge e_e,
+ \qquad \epsilon\in\{0,1\}
+\end{align*}
+の四つである。$L$ 軌道次元は、順に
+$\dim LR_{\mathrm{dist},0}=4$, $\dim LR_{\mathrm{dist},1}=5$,
+$\dim LR_{\mathrm{dbl},0}=3$, $\dim LR_{\mathrm{dbl},1}=4$ である。
+\end{proposition}
+
+\begin{proof}
+$\nu\ne0$ なら \eqref{eq:fivefold-Omega-zero-horizontal-actions} により
+$\nu=(1,0)^{\mathsf T}$ とでき、$s$ のshearにより $J=0$ とできる。
+従って $E=F+1,H=G$ となる。
+$\nu$ を保つ $GL_2\times\mathbb G_m$ の作用を、
+混合行列に自明に作用する中心
+\[
+ (g,\lambda)=(\tau I_2,\tau^{-3})
+\]
+で割ると、残余作用には
+\[
+ g=\begin{pmatrix}1&r\\0&\ell^{-1}\end{pmatrix},\qquad
+ \lambda=\ell,\qquad \ell\ne0
+\]
+を代表として取れる。
+この作用は
+\begin{equation}\label{eq:fivefold-Omega-affine-polynomial-action}
+ f(T)=IT^3+3GT^2+(3F+1)T+D
+ \quad\longmapsto\quad \ell f(r+T/\ell)
+\end{equation}
+となる。これは一次元の多項式ベクトル場 $f(T)\partial_T$ のアフィン変換による作用である。
+$f$ の独立なスカラー倍をさらに同一視する作用は存在しない。
+
+次数三では平行移動で二次項を消し、$\ell^2=I$ により首項係数を一にできる。
+残余作用は $\ell=\pm1,r=0$ であり、$\beta$ の符号だけを交換する。
+次数二では平行移動で一次項を消し、首項係数を一にすると残余作用は自明である。
+次数一では非零の一次係数が不変であり、定数項だけを消せる。
+次数零の非零多項式は一にでき、零多項式は独立の軌道となる。
+$\mathcal B_f$ の二次小行列式を取ると、次数三の場合の階数一以下の条件は
+$(\alpha,\beta)=(1,0)$、次数一次の場合は $\alpha=1,-2$ となる。
+次数二、定数一、零多項式の各表示では常に階数二である。
+次数一次の $\alpha=0$ は最後の行に既に含まれるため除く。
+
+残余アフィン群の無限小作用は $f'(T)$ と $f(T)-Tf'(T)$ で張られる。
+次数三、二ではそれぞれ $T^2,T^3$ および $T,T^2$ の係数小行列式が
+$-6,-2$ となるため、全パラメータで階数二である。
+次数一次、定数一、零多項式では階数は順に一、一、零である。
+$\nu$ を動かす二方向と $J$ を動かす一方向を加えると表の次元となる。
+これは一般パラメータの階数を特殊値へ外挿したものではない。
+
+$\nu=0$ では
+\[
+ \mathcal B=\begin{pmatrix}D&F\\F&G\\G&I\end{pmatrix}
+\]
+であり、混合テンソルは二元三次形式
+$D\xi^3+3F\xi^2\eta+3G\xi\eta^2+I\eta^3$ に対応する。
+非零のこの行列の階数が一であることは、三次形式が線形形式の三乗であることと同値である。
+例えば $D\ne0$ の開では三つの小行列式から
+$G=F^2/D,I=F^3/D^2$ を得る。$D=0$ の場合も同じ小行列式から純粋な $\eta^3$ 型となる。
+従って階数二の根の型は、相異なる三根と、二重根および単根の二つで尽くされる。
+$PGL_2$ の三点推移性と二点推移性により表示した二つの混合行列を代表に取れる。
+この場合shearは $J$ を変えない。
+上の中心は $\mathcal B$ を固定し $J\mapsto\tau^{-4}J$ とするため、
+各根の型で $J=0,1$ の二つとなる。
+混合行列の軌道次元は相異なる三根で四、二重根の場合で三であり、
+$J\ne0$ なら中心作用による一方向が加わる。
+\end{proof}
+
+\subsection{全自己同型群への還元と第一定数交叉の四軌道}
+
+\begin{theorem}\label{thm:fivefold-Omega-rank-four-full-orbits}
+$\Omega_8$ の階数四の任意の二点について、全 $G$ 共役、全 $H$ 同型、
+$L$ 同値は同値である。
+従って命題\ref{prop:fivefold-E-zero-second-constant-orbits}の階数四の行、
+命題\ref{prop:fivefold-Omega-nilpotent-L-orbits}の三型、
+命題\ref{prop:fivefold-Omega-zero-horizontal-L-orbits}の全表示が、
+$\Omega_8$ の階数四の全同型類を重複なく尽くす。
+各表示において
+\[
+ \dim Gq=\dim Lq+3
+\]
+である。水平非零冪零層については、命題\ref{prop:fivefold-Omega-nilpotent-L-orbits}の
+階数二の三軌道も全 $G,H$ 軌道の分類であり、全軌道次元は $9,8,7$ である。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:fivefold-constant-semisimple-orbits}の証明により、並進群
+$U\simeq\mathbb G_a^5$ の全normalizerは $N_G(U)=U\rtimes L$ である。
+まず、ここで扱う各定数点 $q$ において、安定化群 $G_q$ の単位成分がこのnormalizerに入ることを示す。
+全Lie代数は五並進方向、七線形方向、三二次方向に分かれる。
+定数点ではこれらの作用はそれぞれ零、定数係数、一次係数となるので、
+線形方向の作用と二次方向の作用の間に相殺はない。
+
+水平成分が非零冪零なら、正規化 $e_a\wedge e_b$ における三二次方向の
+$e_a\wedge e_b$ 係数は、適当な基底と符号の選択で $c,4b,3a$ となる。
+混合成分と垂直成分はこの水平係数に寄与しないため、この作用は単射である。
+水平半単純の場合の単射性は既証である。
+
+水平成分が零の場合、三二次方向は対称行列 $C$ を用いて
+\[
+ \delta S=-SCS,\qquad \delta r=-rCS
+\]
+と書ける。混合成分への作用は、各対称行列 $S$ に対する
+$A=-SC\in\mathfrak{gl}_2$ の
+$\operatorname{Sym}^2\C^2\otimes\C^2$ への無限小作用である。
+従って二次方向 $C$ が $q$ を固定するなら、全ての対称行列 $S$ について
+$SC$ が $\mathcal B$ を固定しなければならない。
+$C$ が可逆なら対称行列 $S=C^{-1}$ を選べるが、恒等行列は $\mathcal B$ に三倍で作用するので
+$\mathcal B=0$ となり矛盾する。
+$C$ の階数が一なら基底を選び $C=\operatorname{diag}(1,0)$ とできる。
+このとき $SC$ は $E_{11},E_{21}$ の線形包を動く。
+$E_{11}$ の各係数への重みは
+\[
+ \begin{pmatrix}3&2\\2&1\\1&0\end{pmatrix}
+\]
+であり、固定される混合行列は $I$ 成分以外が零となる。
+これは階数一以下であり、$\operatorname{rank}\mathcal B=2$ に反する。
+以上で三二次方向の単射性が全ての場合に証明された。
+
+従って $\operatorname{Lie}(G_q)\subset\operatorname{Lie}(U\rtimes L)$ である。
+標数零では連結な閉部分群はLie代数の包含により包含されるから
+$G_q^0\subset U\rtimes L$ となる。
+並進は全ての定数点を固定するので、実際
+\[
+ G_q^0=U\rtimes (L_q)^0
+\]
+である。しかし、この段階だけでは非連結な元を含む全transporterの還元は得られない。
+次に $U$ を $G_q^0$ の内部構造から一意に復元する。
+
+$\mathcal R_q=R_u(G_q^0)$ と置く。
+線形安定化群の残余作用を上の正規形から読むと
+$\mathcal R_q=U\rtimes W$ となり、$W$ は次表で与えられる。
+ここで $N_0,N_8,N_9$ は $V=\langle e_a,e_b,e_c,e_d,e_e\rangle$ に作用する冪零行列であり、
+非零の作用を
+\[
+ \begin{array}{c|ccc}
+ N_0&e_b\mapsto2e_a&e_c\mapsto e_b&e_e\mapsto e_d\\
+ N_8&e_a\mapsto e_d&e_b\mapsto e_e&\\
+ N_9&e_b\mapsto e_d&e_c\mapsto e_e&
+ \end{array}
+\]
+で定義する。
+\[
+\begin{array}{c|c}
+ q\text{ の型}&\operatorname{Lie}W\\\hline
+ \text{水平半単純},\quad N(0,1,h)&0\\
+ N(z,0,h)&\langle N_0-zN_9\rangle\\
+ \text{水平零},\ \nu=0,\ \operatorname{rank}\mathcal B=2
+       &\langle N_8,N_9\rangle\\
+ \text{水平零},\ \nu\ne0,\ \deg f\ge1
+       &\langle N_9\rangle\\
+ \text{水平零},\ f=1\text{ または }0
+       &\langle N_0,N_9\rangle
+\end{array}
+\]
+表の線形部分の根基について補足する。
+冪零水平層では \eqref{eq:fivefold-Omega-nilpotent-residual} から、
+$\gamma\ne0$ の安定化群はトーラスまたは有限群となる。
+$\gamma=0$ の場合の唯一のユニポテント方向は、上三角行列と正規化shearを合わせた
+$N_0-zN_9$ である。
+水平零、$\nu=0$ の二元三次形式の射影安定化単位群は、相異なる三根なら自明、
+二重根と単根ならトーラスである。
+従ってこの場合のユニポテント根基は二shear方向で尽くされる。
+$\nu\ne0$ の場合には $J=0$ を保つshearは $N_9$ のみであり、
+\eqref{eq:fivefold-Omega-affine-polynomial-action} のアフィン安定化群は、
+次数三、二では有限、次数一ではトーラスである。
+$f=1$ では平行移動群、$f=0$ では全アフィン群となるため、
+最後の行だけ平行移動に対応する $N_0$ が加わる。
+混合行列上で自明な中心はトーラスなので、ユニポテント根基を増やさない。
+
+各行について、$U$ は $\mathcal R_q$ の唯一の連結可換五次元部分群である。
+この主張を線形代数で確認する。
+$A\subset\mathcal R_q$ をそのような部分群とし、$W$ への像の次元を $k$ とする。
+$k=0$ なら次元から $A=U$ である。
+$k>0$ なら
+\[
+ \dim(A\cap U)=5-k,
+\]
+かつ $A$ の可換性により $\operatorname{Lie}(A\cap U)$ は
+$\operatorname{Lie}A$ の $\operatorname{Lie}W$ への像の共通核に入る。
+$N_0-zN_9$ のJordan型は $(3,2)$ であり、核は二次元である。
+非零の $sN_8+tN_9$ の階数は二、核は三次元であり、
+$N_8,N_9$ の共通核は垂直二次元空間である。
+最後に $N_0,N_9$ は可換で、$N_0$ 係数が非零の線形結合は階数三、
+純粋な $N_9$ は階数二であり、両者の共通核は $\langle e_a,e_d\rangle$ の二次元である。
+従って $k=1$ なら必要な四次元の核が存在せず、
+$k=2$ なら必要な三次元の共通核が存在しない。
+全ての場合で矛盾するから $A=U$ である。
+
+全群の元 $g$ が $q$ を $q'$ に移すなら、共役は
+$G_q^0$ と $G_{q'}^0$、さらにそのユニポテント根基を同型に移す。
+いま証明した一意性により $gUg^{-1}=U$ である。
+従って $g\in N_G(U)=U\rtimes L$ であり、並進は定数点に自明に作用するので
+全transporterは $L$ へ還元される。
+この議論は異なる水平型の二点についても適用できる。
+$L$ は水平零、非零冪零、半単純の三条件を保つため、三層の間に全群同型はない。
+定数双ベクトルの非零スカラー倍は一様チャート拡大により $G$ 内で実現できるので、
+全 $H$ 同型も同じである。
+
+最後に五並進方向は常に安定化し、三二次方向は常に独立であるから、
+$\dim Gq=\dim Lq+3$ となる。
+水平非零冪零の議論は $h=0$ でも全て成立するので、階数二についての付記も従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-Xi-rank-four-four-orbits}
+$\Xi_6$ の階数四の全 $G,H$ 軌道は、ちょうど
+\[
+ q_*,\qquad N_*,\qquad R_{T^3-T/2},\qquad R_{-T/2}
+\]
+の四つである。全 $G$ 軌道次元はそれぞれ $9,8,8,7$ である。
+$R_3=R_{T^3-T/2}$, $R_1=R_{-T/2}$ と略記すると、
+階数四の定数点に限った厳密な軌道閉包関係は
+\[
+ q_*\rightsquigarrow N_*\rightsquigarrow R_1,\qquad
+ q_*\rightsquigarrow R_3\rightsquigarrow R_1
+\]
+と、これらの合成だけで尽くされる。
+特に $N_*$ と $R_3$ の間にどちら向きの退化もない。
+\end{corollary}
+
+\begin{proof}
+$\Omega_8$ の水平半単純正規形では $\operatorname{rank}\mathcal M\le1$ は $x=w=0$ であり、
+階数四では $q_*$ だけとなる。
+水平非零冪零層では命題\ref{prop:fivefold-Omega-nilpotent-L-orbits}により $N_*$ だけである。
+水平零、$\nu\ne0$ の正規化では
+\[
+ \mathcal M=\begin{pmatrix}0&-F&D\\0&-2G&2F+1\\0&-I&G\end{pmatrix}.
+\]
+次数三の表示における二次小行列式の零点は
+$\alpha=-1/2,\beta=0$ である。
+次数二では小行列式 $-2/9$ が非零であり、定数一と零では小行列式 $1/9$ が非零である。
+次数一次では条件は $(\alpha-1)(2\alpha+1)=0$ であり、
+$\alpha=1$ は階数四の条件から除外されるので $\alpha=-1/2$ のみとなる。
+$\nu=0$ の四正規形はいずれも $\mathcal M$ の階数二である。
+軌道次元は各表と定理\ref{thm:fivefold-Omega-rank-four-full-orbits}から従う。
+
+閉包関係は、次の四曲線を $t\to0$ として確認できる。
+\[
+\begin{array}{c|c}
+\text{一般軌道と極限軌道}&\text{曲線}\\\hline
+ q_*\rightsquigarrow N_*&N_*+t e_a\wedge e_c\\
+ q_*\rightsquigarrow R_3&R_3+t(e_a\wedge e_b/2-e_b\wedge e_c)\\
+ N_*\rightsquigarrow R_1&R_1+(t/2)e_a\wedge e_b\\
+ R_3\rightsquigarrow R_1&R_1+t e_c\wedge e_e
+\end{array}
+\]
+各曲線で $\mathcal M$ の全二次小行列式は恒等的に零であり、
+$\operatorname{Pf}_{abde}$ は第一曲線で一、他の三曲線で $-1/4$ である。
+従って全ての $t$ で階数四に留まる。
+最初の二曲線の水平判別式は $t^2,2t^2$、
+第三曲線の水平成分は $t\ne0$ で非零冪零であり、
+第四曲線の多項式は $tT^3-T/2$ である。
+これで表示した一般軌道への所属が分類から従う。
+これ以外の厳密な関係は軌道次元と四軌道の相異性から排除される。
+\end{proof}
+
+この分類は既知二成分と定数空間の交叉に関するものであり、
+未知のPoisson成分まで $Q_{000}$ または $q_*$ を通るとする二点捕捉定理ではない。
+また、$\Xi_6=\overline{Lq_*}$ であるから表示した四軌道は全て
+$q_*$ からの退化先であるが、逆向きの退化を主張するものではない。
+\path{scripts/verify_fivefold_e_zero_boundary.py} は上の全パラメータ作用、
+階数条件、正規形への制限、共通核、全Lie軌道階数を有理数上で再生成し、
+\path{certificates/fivefold_e_zero_boundary.json} と比較する。
+全軌道の尽性と全transporterの還元は本節の群論的証明に依存し、
+計算標本または形式証明器の結果で代用していない。

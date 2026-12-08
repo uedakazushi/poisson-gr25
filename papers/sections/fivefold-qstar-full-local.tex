@@ -1,0 +1,162 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-09 / v0.47
+\section{定数点\texorpdfstring{$q_*$}{qstar}の全相対局所模型}
+\label{sec:fivefold-qstar-full-local}
+
+本節の定数点は
+\[
+ q_*=e_a\wedge e_c+e_d\wedge e_e=E_{125}-E_{103}
+\]
+である。第\ref{sec:fivefold-e-zero-constants}節で求めた全接四十二方向から、
+軌道九方向を除いた全三十三法方向を保持する。
+零重み四方向も変数として残し、正重みの閉ファイバーだけに制限しない。
+以下の表示は全完成局所環を与えるが、その最小素・埋込素の分解は別の問題である。
+
+\subsection{全方向の分裂と有限再帰}
+
+全Euler空間を $W=\bigoplus_{s=0}^4W_s$ と書く。
+$W_s$ は標準アフィンチャートで係数次数 $s$ の双ベクトルからなり、
+その次元は順に $10,35,45,31,5$ である。
+$D=[q_*,-]$ とし、$\mathcal O_s$ を次数 $s$ の軌道接空間、
+$N_s$ を接核内の法補空間、$K_s$ を $D$ の像に同型に写る補空間とする。
+有理数上の全Euler行列の消去により
+\begin{equation}\label{eq:fivefold-qstar-splitting}
+\begin{array}{c|rrrrr}
+s&0&1&2&3&4\\\hline
+\dim W_s&10&35&45&31&5\\
+\dim\ker(D|_{W_s})&10&25&7&0&0\\
+\dim\mathcal O_s&6&3&0&0&0\\
+\dim N_s&4&22&7&0&0\\
+\dim K_s&0&10&38&31&5
+\end{array}
+\end{equation}
+を得る。従って $W=\mathcal O\oplus N\oplus K$ は
+次元 $9+33+84=126$ の直和である。
+零重みの法補空間には
+\[
+ e_a\wedge e_d,\quad e_b\wedge e_d,\quad
+ e_b\wedge e_e,\quad e_c\wedge e_e
+\]
+を選び、その座標を $\boldsymbol z=(z_1,z_2,z_3,z_4)$ とする。
+\[
+ q(\boldsymbol z)=q_*+z_1e_a\wedge e_d+z_2e_b\wedge e_d
+                  +z_3e_b\wedge e_e+z_4e_c\wedge e_e
+\]
+は全て定数Poisson双ベクトルである。
+
+$\rho_s$ を重み $s$ のJacobi標的から $D(K_s)$ への固定した線形射影、
+$h_s:D(K_s)\longrightarrow K_s$ を $D$ の逆とする。
+$K_s$ 上の行列
+\begin{equation}\label{eq:fivefold-qstar-As}
+ A_s(\boldsymbol z)=h_s\rho_s[q(\boldsymbol z),-]\big|_{K_s}
+\end{equation}
+は $\boldsymbol z$ の一次式を成分に持ち、$A_s(0)=1$ である。
+特に $\Delta_s=\det A_s$ は原点の局所環で単元となる。
+固定したEuler順の証明書では
+\[
+ \Delta_1=1-z_1z_4,\qquad
+ \Delta_3=\frac{(3z_2z_3+4)(4z_2z_3+1)}4,\qquad
+ \Delta_4=1.
+\]
+$38\times38$ 行列 $A_2$ についても $A_2(0)=1$ を全成分で確認する。
+その大きな行列式の展開は、単元性にも再帰の実行にも不要である。
+
+$u_0,\ldots,u_{21}$ と $v_0,\ldots,v_6$ をそれぞれ $N_1,N_2$ の座標とし、
+対応する線形結合を $n_1,n_2$ と書き、$n_3=n_4=0$ と置く。
+$\Delta=\prod_{s=1}^4\Delta_s$ とすれば、局所化した係数環
+$B=\C[\boldsymbol z,\Delta^{-1}]$ 上で
+\begin{equation}\label{eq:fivefold-qstar-recursion}
+ b_s=n_s-A_s(\boldsymbol z)^{-1}h_s\rho_s
+ \left([q(\boldsymbol z),n_s]+
+          \frac12\sum_{a=1}^{s-1}[b_a,b_{s-a}]\right),
+ \qquad 1\le s\le4
+\end{equation}
+を順に定義できる。ここで $A_s^{-1}$ は $K_s$ 上の作用として用いる。
+$b_s$ は $u,v$ の正重み $s$ の多項式であり、
+零重み変数への有理依存を省略していない。
+
+\begin{theorem}\label{thm:fivefold-qstar-full-model}
+$\Phi=q(\boldsymbol z)+b_1+b_2+b_3+b_4$ とし、
+$F=\tfrac12[\Phi,\Phi]$ の全残余係数が生成するイデアルを $I$ とする。
+$I$ は正重み $2,3,4,5,6,7$ ごとに
+$12,73,134,105,39,3$ 本、合計三百六十六本の係数で表示できる。
+原点での完成について
+\begin{equation}\label{eq:fivefold-qstar-full-completion}
+ \widehat{\OO}_{\Pois(Y_5),q_*}\simeq
+ \C[[t_1,\ldots,t_9,\boldsymbol z,u_0,\ldots,u_{21},v_0,\ldots,v_6]]/(I)
+\end{equation}
+が成り立つ。さらに $I$ は、重み $2,3,4,5$ の順に
+$7,49,66,15$ 本、合計百三十七本の指定した係数で生成される。
+これは全相対完成環の表示であり、有限jetの表示ではない。
+百三十七が最小生成本数であるとは主張しない。
+\end{theorem}
+
+\begin{proof}
+まず全方向を保持した消去を確認する。
+群の形式局所座標のうち軌道接空間 $\mathcal O$ に同型に写る九方向を選び、
+それと $q_*+N+K$ との積から $W$ への作用写像を考える。
+原点での微分は式\eqref{eq:fivefold-qstar-splitting}の直和同型なので、
+形式逆写像定理によって全環の平滑九因子が得られる。
+Jacobiイデアルは群作用で不変なので、この周囲空間の形式同型はPoissonスキームの形式同型に制限する。
+安定化群による商や、安定化群の簡約性は仮定していない。
+
+残る $N+K$ 上では、重み $s$ の像方向の式の未知数は $K_s$ の成分であり、
+その係数行列は式\eqref{eq:fivefold-qstar-As}である。
+低い重みで定めた $b_a$ だけが非線形項に現れるので、
+式\eqref{eq:fivefold-qstar-recursion}が像八十四方向を全て消去する。
+これらは多項式方程式の全消去であり、Taylor展開の打切りを用いない。
+全Euler双ベクトルに係数次数五以上の成分はなく、
+最後の $b_4$ までで全双ベクトルが復元される。
+
+全 $E_i,E_j$ の括弧が張る標的を $T_s$ とし、
+$R_s=(1-\rho_s)T_s$ を固定した残余部分空間とする。
+$R_s$ は抽象的な商ではなく標的内の実際の部分空間として扱う。
+この計算には零重みを含む全てのEuler対を使う。
+次の微分 $d_*=[q_*,-]$ の制限と合わせて
+\begin{equation}\label{eq:fivefold-qstar-bianchi-table}
+\begin{array}{c|rrrrrrr}
+s&2&3&4&5&6&7&8\\\hline
+\dim R_s&12&73&134&105&39&3&0\\
+\rank(d_*|_{R_s})&5&24&68&90&39&3&0\\
+\dim R_s-\rank(d_*|_{R_s})&7&49&66&15&0&0&0
+\end{array}
+\end{equation}
+を得る。重み零の標的は零、重み一の標的は $D(K_1)$ なので、
+それらの残余方程式はない。各 $R_s$ の基底から
+$d_*$ の像が独立な列を選び、その補う座標の $F_s$ 成分を保持する。
+検証器は全有理行列、基底列のEuler対、独立な像列と保持する座標を再構成する。
+
+零重み変数を動かした生成性には $d_{\boldsymbol z}=[q(\boldsymbol z),-]$ を使う。
+上で選んだ独立列の非零小行列式は $\boldsymbol z=0$ で非零なので、
+完成係数環 $\C[[\boldsymbol z]]$ 上でも単元である。
+従ってその列上で $d_{\boldsymbol z}$ は左逆を持つ。
+$d_{\boldsymbol z}$ 全体の階数が一定であるという仮定は不要である。
+
+Bianchi恒等式は全係数環で
+\[
+ d_{\boldsymbol z}F_s=-\sum_{a=1}^4[b_a,F_{s-a}]
+\]
+となる。低い重みの全Jacobi係数で生成されるイデアルを法とすれば右辺は零である。
+さらに重み $s$ で保持した座標を零にすると、$F_s$ は選んだ独立列の張る空間に属する。
+単元小行列式から得た左逆を掛けることで、その係数も同じイデアルに属する。
+これを重み順に繰り返すと、重み五までの全係数は指定した百三十七係数で生成される。
+重み六、七では選んだ独立列が $R_s$ 全体を張るので、新しい式は不要である。
+重み八の標的は零で、それ以上の括弧は現れない。
+保持した式は全Jacobi係数の線形結合だから逆包含も明らかであり、全イデアルが一致する。
+\end{proof}
+
+\begin{remark}
+この表示の $\boldsymbol z=0$ への閉制限が
+第\ref{sec:fivefold-qstar-positive}節の全二十九正法方向の模型である。
+基底の選び方によって百三十七個の生成元は変わり得るが、
+全Jacobiイデアルと正重みごとの本数は上の構成で定まる。
+式\eqref{eq:fivefold-qstar-full-completion}だけから
+局所次元、枝数、被約性、Cohen--Macaulay性を推定してはならない。
+全相対イデアルの準素分解は未解決である。
+\end{remark}
+
+検証器 \path{scripts/verify_fivefold_qstar_full.py} は全百二十六方向の直和、
+四行列の全一次係数と原点での単元性、全Euler対の標的と次の微分を有理数上で再計算する。
+零重み四変数と正方向を同時に非零にした有理標本では全像射影の消滅を直接確認し、
+正方向を零にすると全Jacobiが消えることも確認する。
+全生成性と形式軌道因子には上の証明を併用する。

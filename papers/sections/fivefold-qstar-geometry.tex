@@ -1,0 +1,238 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-09 / v0.47
+\section{\texorpdfstring{$q_*$}{qstar}を通る既知成分と定数接空間の全層}
+\label{sec:fivefold-qstar-geometry}
+
+定数点 $q_*=e_a\wedge e_c+e_d\wedge e_e$ は、
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}の二成分だけでなく、
+これまでに認証した一般Poisson階数四の三十四成分すべてに属する。
+この包含を証明し、併せて $L'$ 成分の正確な定数交叉と、
+$q_*$ における四つの定数法方向に沿う全接空間の跳躍を決定する。
+成分数の下界は変わらず、未知の成分が存在しないという主張は含まない。
+
+\subsection{第三の稠密軌道成分の定数交叉}
+
+$W_0$、二元形式 $U,T$ および $\Xi_8$ は
+式\eqref{eq:fivefold-constant-binary-forms}--\eqref{eq:fivefold-constant-incidence-matrix}
+の記法を使う。
+
+\begin{theorem}\label{thm:fivefold-Lprime-constant-intersection}
+被約大域成分に対する通常のscheme交叉として
+\[
+ C^{L'}_{15}\cap W_0=\Xi_8
+\]
+が成り立つ。従って $q_*\in C^{L'}_{15}$ である。
+また、既知の $L,V$ の定数交叉も通常のscheme交叉として
+\[
+ C^{1,L}_{15}\cap W_0=C^{1,V}_{15}\cap W_0=\Xi_8
+\]
+となる。これらは全Poissonスキーム内の準素的な厚みを決定する式ではない。
+\end{theorem}
+
+\begin{proof}
+式\eqref{eq:fivefold-Lprime-canonical-row}の標準形 $q_{L'}$ を使う。
+これは $C^{L'}_{15}$ の稠密開 $H$ 軌道の代表である
+（命題\ref{prop:fivefold-Lprime-canonical-stabilizer}）。
+任意のチャート点 $(a,b,c,d,e)$ で評価した二元形式は
+\[
+ U=8b(-a\xi^2+c\eta^2),\qquad
+ T=8d\xi(-a\xi^2+c\eta^2)
+\]
+であり、全域で
+\begin{equation}\label{eq:fivefold-Lprime-evaluation-divisibility}
+                         bT-d\xi U=0
+\end{equation}
+となる。従って $b\ne0$ 上では $U\mid T$、全チャート上では
+$\mathcal A(U,T)$ の四個の三次小行列式が消える。
+
+この評価条件を全自己同型群の軌道へ延ばす根拠を明記する。
+第\ref{sec:fivefold-constant-intersection}節で求めた全原点安定化群の一次jet像は
+七次元の線形群 $L$ であり、$\Xi_8$ はこの群とPoissonスカラーで不変である。
+チャート原点 $o$ の像 $g(o)$ が表示チャートに入る $g\in G$ は稠密開部分をなす。
+その上で $g$ を並進と原点安定化群の元の積に分けると、
+$(g^*q_{L'})(o)$ はチャートでの評価定数の $L$ 変換となる。
+評価はEuler空間上の線形写像なので、四個の小行列式の消失は
+この稠密開部分から全 $H$ 軌道とその閉包へ延びる。
+これで $C^{L'}_{15}\cap W_0\subset\Xi_8$ を得る。
+
+逆の包含には、評価後に正次数を零へ縮める
+補題\ref{lem:fivefold-constant-intersection-grading}の作用を使う。
+従って $q_{L'}$ のどのチャート評価定数も $C^{L'}_{15}$ に属する。
+$a=c=1$ とし、許容線形変換
+\[
+ R=\operatorname{diag}\!\left(
+ \begin{pmatrix}1&2&1\\1&0&-1\\1&-2&1\end{pmatrix},
+ \begin{pmatrix}1&1\\1&-1\end{pmatrix}\right)
+\]
+を施す。これは $g=\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$ に対する
+$S\mapsto gSg^{\mathsf t},\ r\mapsto rg^{\mathsf t}$ の微分である。
+水平 $ac$ 係数は $64b$ となるので、$b\ne0$ のとき $64b$ で割り、
+既知の混合shearで $ae,cd$ 係数を消す。
+\[
+ d=\frac{2b}{25}-2b(p+q),\qquad
+ e=2b(q-p)-\frac{623}{25}
+\]
+と置けば、得られる定数は厳密に
+\begin{equation}\label{eq:fivefold-Lprime-dominant-constants}
+ e_a\wedge e_c+p\,e_b\wedge e_d+q\,e_b\wedge e_e
+                 +H(b,p,q)e_d\wedge e_e,
+\end{equation}
+ただし
+\[
+ H(b,p,q)=2b(p-q)\left(p+q-\frac1{25}\right)
+          -2(p-q)^2+\frac{627}{25}(p+q)
+\]
+である。$\partial H/\partial b=2(p-q)(p+q-1/25)$ は恒等的に零でない。
+従って $(b,p,q)\mapsto(p,q,H)$ は $b\ne0$ 上で優越的であり、
+閉性から式\eqref{eq:fivefold-Lprime-dominant-constants}の三つの係数 $p,q,H$ を
+任意に取った定数族が全て $C^{L'}_{15}$ に属する。
+特に $Q_{0,0,\gamma}$ の全直線を含む。
+定理\ref{thm:fivefold-LV-constant-intersection}の
+$\Xi_8=\overline{L\cdot\{Q_{0,0,\gamma}\}}$ により逆包含が従う。
+
+ここまでで被約集合の一致を示した。
+補題\ref{lem:fivefold-constant-intersection-grading}により左辺は整であり、
+定理\ref{thm:fivefold-constant-determinantal-geometry}の $\Xi_8$ も整である。
+従って通常のscheme交叉の等式となる。
+$L,V$ についても既存の被約集合の一致と同じ補題を適用する。
+最後に $q_*$ では $U=\xi\eta,T=0$ なので $q_*\in\Xi_8$ である。
+\end{proof}
+
+\paragraph{$q_*$ へ至る明示定数曲線.}
+上の優越性だけでなく、$L'$ からの短い退化式も得られる。
+$\varepsilon\ne0$ に対して
+\[
+ (a,b,c,d,e)=\left(1,-\frac{25}{2\varepsilon},1,
+                             25-\frac1\varepsilon,\frac2{25}\right)
+\]
+で $q_{L'}$ を評価し、$R$ とスカラー $-\varepsilon/800$ を施す。
+さらに混合shearのパラメータを
+$s=-1/25-\varepsilon$、$t=-1/25+\varepsilon$ と取ると
+\begin{equation}\label{eq:fivefold-Lprime-qstar-constant-curve}
+ q_\varepsilon=e_a\wedge e_c+\varepsilon e_b\wedge e_d
+               +\left(1+\frac{2\varepsilon}{25}-2\varepsilon^2\right)e_d\wedge e_e
+\end{equation}
+となる。各非零パラメータの定数は評価と非負次数の縮約により $C^{L'}_{15}$ に属し、
+式は $\varepsilon=0$ へ正則に延長して $q_0=q_*$ となる。
+これは定数層内の実際の多項式曲線であり、有限jetから推測した曲線ではない。
+
+\subsection{認証済みの階数四成分に共通する一点}
+
+\begin{theorem}\label{thm:fivefold-qstar-known-components}
+これまでに認証した一般Poisson階数四の三十四成分は、すべて $q_*$ を含む。
+\end{theorem}
+
+\begin{proof}
+二十六成分は既に全 $W_0$ を含む。
+$L,V,L'$ は前定理、二つのE零定数十六次元成分は
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}により $q_*$ を含む。
+残る $E,F,E'$ には次の二つの評価を使う：
+\begin{align*}
+ \Pi_E(0,-24)(1,0,0,1,0)&=96e_a\wedge e_c-32e_d\wedge e_e,\\
+ \Pi_F(0,-2)(1,0,0,1,0)&=2e_a\wedge e_c-e_d\wedge e_e.
+\end{align*}
+いずれも水平係数で割り、$d,e$ の共通倍率を適切に取れば $q_*$ となる。
+必要な倍率の平方はそれぞれ $-3,-2$ であり、複素数上で許容される。
+評価定数の所属は、並進後の非負次数の縮約と成分の閉性から従う。
+さらに定理\ref{thm:fivefold-F-zero-negative-entire-local}により
+$\Pi_F(0,-2)$ は $C^{E'}_{15}$ にも属するので、同じ評価を使える。
+これで $26+3+2+3=34$ 成分を尽くす。
+\end{proof}
+
+この定理は既知成分を一つの定数点から研究できることを示す。
+未知の一般階数四成分まで $q_*$ を通ること、および $q_*$ の全完成環の
+最小素・埋込素・準素的な厚みは、別途決定すべき問題である。
+
+\subsection{四定数法方向に沿う全接空間の跳躍}
+
+次の族を考える：
+\begin{equation}\label{eq:fivefold-qstar-constant-four-family}
+ q(x,y,z,w)=e_a\wedge e_c+x e_a\wedge e_d+y e_b\wedge e_d
+                    +z e_b\wedge e_e+w e_c\wedge e_e+e_d\wedge e_e.
+\end{equation}
+$q_*$ はその原点であり、残余トーラスの四重みは $3,1,-1,-3$ である。
+$\mathcal U=\{1-xw\ne0\}\subset\A^4$ と置く。
+これは原点を含み、この上の定数Poisson階数は四である。
+以下の閉集合はすべて $\mathcal U$ との交叉として読む：
+\[
+ \begin{split}
+ T&=V(xz-y^2,\ yw-z^2,\ xw-yz),\\
+ P_0&=V(y,z),\qquad P_+=V(z,w),\qquad P_-=V(x,y).
+ \end{split}
+\]
+$T$ は三次有理正規曲線上のアフィン錐である。
+
+\begin{theorem}\label{thm:fivefold-qstar-constant-tangent-strata}
+族\eqref{eq:fivefold-qstar-constant-four-family}の各点における
+全百二十六方向のPoisson接空間の次元は、$\mathcal U$ 上で次の通りである。
+\begin{center}
+\begin{tabular}{c|c}
+定数パラメータの層 & 全接次元\\\hline
+原点 & $42$\\
+$(P_+\cup P_-)\setminus\{0\}$ & $40$\\
+$(T\cup P_0)\setminus(P_+\cup P_-)$ & $39$\\
+$\mathcal U\setminus(T\cup P_0\cup P_+\cup P_-)$ & $38$
+\end{tabular}
+\end{center}
+従って次元四十一の層は空である。
+跳躍閉集合は被約台としての決定であり、そのFittingイデアルの
+非被約構造までこの表示で決めたとは主張しない。
+\end{theorem}
+
+\begin{proof}
+Euler空間の係数次数別次元は $(10,35,45,31,5)$ であり、
+定数 $q$ によるJacobi微分は次数別に分かれる。
+次数一の行列には九個の多項式単元pivotがあり、残余の一行に
+$2(xw-1)$ が現れるため $\mathcal U$ 上で階数十である。
+次数三、四は全四パラメータについて多項式単元消去だけで
+階数三十一、五となり、核を持たない。
+従って次数二の微分階数を $r_2$ とすると、全接次元は
+\[
+                        10+(35-10)+(45-r_2)=80-r_2
+\]
+である。
+
+$yz\ne0$ では、水平半単純正規形の全同型条件
+（定理\ref{thm:fivefold-constant-semisimple-orbits}）によって
+\[
+ \alpha=\frac{xz}{y^2},\qquad
+ \beta=\frac{yw}{z^2},\qquad
+ \gamma=\frac1{yz}
+\]
+と置ける。既知の全定数接空間層の厳密消去を再計算すると、
+$r_2=41$ は $\alpha=\beta=1$ のとき、他では $r_2=42$ である。
+この開部分で前者は正確に $T$ の条件である。
+
+$y=0,z\ne0$ では残余トーラスで $z=1$ とできる。
+次数二の $50\times45$ 行列を $\Q[x,w]$ 上で単元消去すると階数三十八の部分を除ける。
+$x=0$ ならさらに二個の多項式単元pivotがあり残余は零となる。
+$x\ne0$ なら $2x$ をpivotに選び、残った $7\times6$ 行列を $R$ とすると
+\[
+                              I_3(R)=(x),\qquad I_4(R)=0
+\]
+が多項式イデアルとして厳密に成り立つ。
+従って $r_2$ は $x=0$ で四十、$x\ne0$ で四十二である。
+反転 $(x,y,z,w)\mapsto(w,z,y,x)$ により $z=0,y\ne0$ も同じになる。
+
+$y=z=0,x\ne0$ ではトーラスで $x=1$ とし、残る座標を $s=xw$ とする。
+$\Q[s]$ 上のSmith標準形で、次数一の非零因子は
+$1$ が九個と $s-1$、次数二では $1$ が三十九個と
+\[
+                              s-1,\qquad s(s-1)
+\]
+である（非零有理定数の単元倍を除く）。
+$\mathcal U$ では $s\ne1$ なので $r_2=40$ は $s=0$、
+それ以外は $r_2=41$ である。
+$x=0,w\ne0$ は反転で扱い、原点では直接 $r_2=38$ を得る。
+以上の互いに尽くす場合分けにより表が従う。
+\end{proof}
+
+\paragraph{厳密検証と範囲.}
+\path{scripts/verify_fivefold_qstar_geometry.py} は、全百二十六方向からの
+次数別微分、多項式単元消去、境界残差の全三次・四次小行列式、
+Smith標準形、および $yz\ne0$ 上の既存の全層を有理数上で再検証する。
+また $L'$ の全評価恒等式、優越族と明示退化の全十定数係数、
+$E,F$ の二評価を確認する。
+証明書は \path{certificates/fivefold_qstar_geometry.json} である。
+成分所属とscheme交叉には本文の閉包・全群評価・非負次数の論証も用いており、
+形式証明器による検証は行っていない。

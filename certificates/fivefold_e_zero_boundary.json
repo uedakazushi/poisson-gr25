@@ -1,0 +1,1141 @@
+{
+  "version": "v0.47",
+  "date": "2026-12-09",
+  "field": "Q identities; classification over C",
+  "nilpotent_horizontal": {
+    "normal_form": "N(z,gamma,h)=ea^eb+z*ea^ee+gamma*eb^ee+h*ed^ee",
+    "normalized_coordinates": [
+      "E+F",
+      "G",
+      "J+E*F-D*G"
+    ],
+    "residual_action": [
+      "lambda*(p*z+3*r*gamma)/p**2",
+      "lambda*gamma/p**5",
+      "lambda**2*h/p**2"
+    ],
+    "residual_horizontal_matrix": [
+      [
+        "p",
+        "r"
+      ],
+      [
+        "0",
+        "p**(-3)"
+      ]
+    ],
+    "rank_four_iff": "h != 0",
+    "Xi6_iff": "z=gamma=0",
+    "rank_four_types": [
+      {
+        "name": "N_gamma",
+        "z": "0",
+        "gamma": "1",
+        "h": "1",
+        "G_orbit_dimension": 10
+      },
+      {
+        "name": "N_kappa",
+        "z": "1",
+        "gamma": "0",
+        "h": "kappa",
+        "restriction": "kappa != 0",
+        "equivalence": "kappa=kappa_prime",
+        "G_orbit_dimension": 8
+      },
+      {
+        "name": "N_star",
+        "z": "0",
+        "gamma": "0",
+        "h": "1",
+        "G_orbit_dimension": 8
+      }
+    ],
+    "rank_two_nonzero_nilpotent_types": [
+      {
+        "z": "0",
+        "gamma": "1",
+        "h": "0",
+        "G_orbit_dimension": 9
+      },
+      {
+        "z": "1",
+        "gamma": "0",
+        "h": "0",
+        "G_orbit_dimension": 8
+      },
+      {
+        "z": "0",
+        "gamma": "0",
+        "h": "0",
+        "G_orbit_dimension": 7
+      }
+    ],
+    "full_G_equivalence_requires_translation_recovery_proof": true
+  },
+  "zero_horizontal_action": {
+    "mixed_matrix_order": [
+      [
+        "D",
+        "E"
+      ],
+      [
+        "F",
+        "G"
+      ],
+      [
+        "H",
+        "I"
+      ]
+    ],
+    "rank_four_iff": "rank(B)=2",
+    "marked_covariant": [
+      "E-F",
+      "G-H"
+    ],
+    "covariance": "v -> lambda*det(g)*g*v",
+    "shear_vertical_action": "J -> J+s*(E-F)+t*(G-H)",
+    "marked_slice": {
+      "v": [
+        "1",
+        "0"
+      ],
+      "J": "0",
+      "mixed_matrix": [
+        [
+          "D0",
+          "F0 + 1"
+        ],
+        [
+          "F0",
+          "G0"
+        ],
+        [
+          "G0",
+          "I0"
+        ]
+      ],
+      "polynomial": "D0 + 3*G0*T**2 + I0*T**3 + T*(3*F0 + 1)",
+      "residual_action": "f(T) -> ell*f(r+T/ell)"
+    },
+    "central_kernel_on_B": "g=tau*I2, lambda=tau**(-3)",
+    "central_vertical_weight": "-4",
+    "unmarked_slice": "E=F, G=H; binary cubic D*xi^3+3*F*xi^2*eta+3*G*xi*eta^2+I*eta^3",
+    "unmarked_rank_two_B_root_types": [
+      "three distinct roots",
+      "double and simple root"
+    ],
+    "unmarked_J_orbits": [
+      "0",
+      "1"
+    ]
+  },
+  "marked_normal_forms": [
+    {
+      "name": "cubic",
+      "f": "T**3 + T*alpha + beta",
+      "B": [
+        [
+          "beta",
+          "alpha/3 + 2/3"
+        ],
+        [
+          "alpha/3 - 1/3",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "restriction": "(alpha,beta)!=(1,0); (alpha,beta)~(alpha,-beta)",
+      "B_minors": [
+        "-(alpha - 1)*(alpha + 2)/9",
+        "beta",
+        "(alpha - 1)/3"
+      ],
+      "Xi6_minors": [
+        "0",
+        "0",
+        "-(alpha - 1)*(2*alpha + 1)/9",
+        "0",
+        "0",
+        "beta",
+        "0",
+        "0",
+        "(2*alpha + 1)/3"
+      ],
+      "affine_infinitesimal_matrix": [
+        [
+          "alpha",
+          "beta"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "0"
+        ],
+        [
+          "0",
+          "-2"
+        ]
+      ],
+      "uniform_rank_witness": "-6",
+      "L_orbit_dimension": 5,
+      "G_orbit_dimension": 8
+    },
+    {
+      "name": "quadratic",
+      "f": "T**2 + beta",
+      "B": [
+        [
+          "beta",
+          "2/3"
+        ],
+        [
+          "-1/3",
+          "1/3"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ],
+      "restriction": "all beta, no identifications",
+      "B_minors": [
+        "(3*beta + 2)/9",
+        "-2/9",
+        "-1/9"
+      ],
+      "Xi6_minors": [
+        "0",
+        "0",
+        "(6*beta + 1)/9",
+        "0",
+        "0",
+        "1/9",
+        "0",
+        "0",
+        "-2/9"
+      ],
+      "affine_infinitesimal_matrix": [
+        [
+          "0",
+          "beta"
+        ],
+        [
+          "2",
+          "0"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "uniform_rank_witness": "-2",
+      "L_orbit_dimension": 5,
+      "G_orbit_dimension": 8
+    },
+    {
+      "name": "linear",
+      "f": "T*alpha",
+      "B": [
+        [
+          "0",
+          "alpha/3 + 2/3"
+        ],
+        [
+          "alpha/3 - 1/3",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "restriction": "alpha not in {0,1,-2}, no identifications",
+      "B_minors": [
+        "-(alpha - 1)*(alpha + 2)/9",
+        "0",
+        "0"
+      ],
+      "Xi6_minors": [
+        "0",
+        "0",
+        "-(alpha - 1)*(2*alpha + 1)/9",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "affine_infinitesimal_matrix": [
+        [
+          "alpha",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "uniform_rank_witness": "alpha",
+      "L_orbit_dimension": 4,
+      "G_orbit_dimension": 7
+    },
+    {
+      "name": "one",
+      "f": "1",
+      "B": [
+        [
+          "1",
+          "2/3"
+        ],
+        [
+          "-1/3",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "restriction": "one orbit",
+      "B_minors": [
+        "2/9",
+        "0",
+        "0"
+      ],
+      "Xi6_minors": [
+        "0",
+        "0",
+        "1/9",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "affine_infinitesimal_matrix": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "uniform_rank_witness": "1",
+      "L_orbit_dimension": 4,
+      "G_orbit_dimension": 7
+    },
+    {
+      "name": "zero",
+      "f": "0",
+      "B": [
+        [
+          "0",
+          "2/3"
+        ],
+        [
+          "-1/3",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "restriction": "one orbit",
+      "B_minors": [
+        "2/9",
+        "0",
+        "0"
+      ],
+      "Xi6_minors": [
+        "0",
+        "0",
+        "1/9",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "affine_infinitesimal_matrix": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "uniform_rank_witness": "0",
+      "L_orbit_dimension": 3,
+      "G_orbit_dimension": 6
+    }
+  ],
+  "translation_recovery": {
+    "N0": [
+      [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "N8": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "N9": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    "nilpotent_horizontal_unipotent_generator": "N0-z*N9",
+    "nilpotent_horizontal_generator_Jordan_type": [
+      3,
+      2
+    ],
+    "nonzero_shear_rank": 2,
+    "two_shear_common_kernel_dimension": 2,
+    "N0_N9_commute": true,
+    "N0_N9_common_kernel_dimension": 2,
+    "nonzero_N0_coefficient_rank": 3,
+    "zero_horizontal_quadratic_injectivity_ingredients": {
+      "identity_GL2_action_on_B": "3*B",
+      "E11_weights_on_B": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "E11_E21_common_fixed_B": "only I can be nonzero, so rank(B)<=1"
+    },
+    "unique_connected_commutative_five_dimensional_subgroup_proof": "For A in Ru with projected dimension k, dim(A intersect U)=5-k; this exceeds the common kernel dimensions for every nonzero projected subspace."
+  },
+  "full_G_orbit_ranks": {
+    "quadratic_Lie_indices": [
+      5,
+      6,
+      7
+    ],
+    "nilpotent_horizontal_ab_coefficients": [
+      "c",
+      "4*b",
+      "3*a"
+    ],
+    "full_rank_checks": [
+      {
+        "name": "qstar",
+        "G_orbit_dimension": 9,
+        "L_orbit_dimension": 6,
+        "minor_rows": [
+          0,
+          1,
+          2,
+          6,
+          7,
+          18,
+          24,
+          42,
+          54
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          14
+        ],
+        "minor_determinant": "40"
+      },
+      {
+        "name": "nil_gamma_h1",
+        "G_orbit_dimension": 10,
+        "L_orbit_dimension": 7,
+        "minor_rows": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          12,
+          18,
+          30,
+          36,
+          54
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14
+        ],
+        "minor_determinant": "2880"
+      },
+      {
+        "name": "nil_gamma_h0",
+        "G_orbit_dimension": 9,
+        "L_orbit_dimension": 6,
+        "minor_rows": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          12,
+          18,
+          30,
+          36
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13
+        ],
+        "minor_determinant": "360"
+      },
+      {
+        "name": "nil_kappa_all",
+        "G_orbit_dimension": 8,
+        "L_orbit_dimension": 5,
+        "minor_rows": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          12,
+          18,
+          30
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13
+        ],
+        "minor_determinant": "-24"
+      },
+      {
+        "name": "nil_pure_h1",
+        "G_orbit_dimension": 8,
+        "L_orbit_dimension": 5,
+        "minor_rows": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          12,
+          18,
+          54
+        ],
+        "minor_columns": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13
+        ],
+        "minor_determinant": "48"
+      },
+      {
+        "name": "nil_pure_h0",
+        "G_orbit_dimension": 7,
+        "L_orbit_dimension": 4,
+        "minor_rows": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          12,
+          18
+        ],
+        "minor_columns": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "minor_determinant": "-72"
+      },
+      {
+        "name": "marked_one",
+        "G_orbit_dimension": 7,
+        "L_orbit_dimension": 4,
+        "minor_rows": [
+          12,
+          13,
+          14,
+          18,
+          21,
+          30,
+          54
+        ],
+        "minor_columns": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13
+        ],
+        "minor_determinant": "18"
+      },
+      {
+        "name": "marked_zero",
+        "G_orbit_dimension": 6,
+        "L_orbit_dimension": 3,
+        "minor_rows": [
+          18,
+          19,
+          20,
+          21,
+          36,
+          54
+        ],
+        "minor_columns": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          12
+        ],
+        "minor_determinant": "64/81"
+      },
+      {
+        "name": "unmarked_distinct_h0",
+        "G_orbit_dimension": 7,
+        "L_orbit_dimension": 4,
+        "minor_rows": [
+          12,
+          13,
+          14,
+          18,
+          36,
+          38,
+          48
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          12,
+          13
+        ],
+        "minor_determinant": "-81"
+      },
+      {
+        "name": "unmarked_distinct_h1",
+        "G_orbit_dimension": 8,
+        "L_orbit_dimension": 5,
+        "minor_rows": [
+          12,
+          13,
+          14,
+          18,
+          36,
+          38,
+          48,
+          54
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          12,
+          13,
+          14
+        ],
+        "minor_determinant": "-540"
+      },
+      {
+        "name": "unmarked_double_h0",
+        "G_orbit_dimension": 6,
+        "L_orbit_dimension": 3,
+        "minor_rows": [
+          12,
+          13,
+          14,
+          18,
+          19,
+          36
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          12
+        ],
+        "minor_determinant": "-216"
+      },
+      {
+        "name": "unmarked_double_h1",
+        "G_orbit_dimension": 7,
+        "L_orbit_dimension": 4,
+        "minor_rows": [
+          12,
+          13,
+          14,
+          18,
+          19,
+          36,
+          54
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          12,
+          13
+        ],
+        "minor_determinant": "108"
+      },
+      {
+        "name": "Xi6_marked_cubic",
+        "G_orbit_dimension": 8,
+        "L_orbit_dimension": 5,
+        "minor_rows": [
+          12,
+          13,
+          14,
+          18,
+          19,
+          42,
+          48,
+          54
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13
+        ],
+        "minor_determinant": "-3/8"
+      },
+      {
+        "name": "Xi6_marked_linear",
+        "G_orbit_dimension": 7,
+        "L_orbit_dimension": 4,
+        "minor_rows": [
+          12,
+          13,
+          14,
+          18,
+          19,
+          42,
+          54
+        ],
+        "minor_columns": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12
+        ],
+        "minor_determinant": "-1/8"
+      }
+    ],
+    "marked_families_uniform_dimensions_use_affine_rank_and_quadratic_injectivity": true
+  },
+  "rank_four_Xi6_degenerations": {
+    "curves": [
+      {
+        "source": "qstar",
+        "target": "N_star",
+        "matrix": [
+          [
+            "0",
+            "1",
+            "t",
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-t",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0"
+          ]
+        ],
+        "horizontal_discriminant": "t**2",
+        "nonzero_constant_abde_Pfaffian": "1"
+      },
+      {
+        "source": "qstar",
+        "target": "R_cubic",
+        "matrix": [
+          [
+            "0",
+            "t/2",
+            "0",
+            "0",
+            "1/2"
+          ],
+          [
+            "-t/2",
+            "0",
+            "-t",
+            "-1/2",
+            "0"
+          ],
+          [
+            "0",
+            "t",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1/2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-1/2",
+            "0",
+            "-1",
+            "0",
+            "0"
+          ]
+        ],
+        "horizontal_discriminant": "2*t**2",
+        "nonzero_constant_abde_Pfaffian": "-1/4"
+      },
+      {
+        "source": "N_star",
+        "target": "R_linear",
+        "matrix": [
+          [
+            "0",
+            "t/2",
+            "0",
+            "0",
+            "1/2"
+          ],
+          [
+            "-t/2",
+            "0",
+            "0",
+            "-1/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1/2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-1/2",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "horizontal_discriminant": "0",
+        "nonzero_constant_abde_Pfaffian": "-1/4"
+      },
+      {
+        "source": "R_cubic",
+        "target": "R_linear",
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/2"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "t"
+          ],
+          [
+            "0",
+            "1/2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-1/2",
+            "0",
+            "-t",
+            "0",
+            "0"
+          ]
+        ],
+        "horizontal_discriminant": "0",
+        "nonzero_constant_abde_Pfaffian": "-1/4"
+      }
+    ],
+    "all_curves_stay_in_rank_four_Xi6": true,
+    "source_orbit_for_t_nonzero_uses_normal_form_classification": true,
+    "rank_four_closure_poset_is_diamond": true,
+    "no_other_strict_relations_uses_orbit_dimensions_and_distinctness": true
+  },
+  "rank_four_Xi6_exactly_four_G_orbits": [
+    {
+      "name": "qstar",
+      "G_orbit_dimension": 9
+    },
+    {
+      "name": "N_star",
+      "G_orbit_dimension": 8
+    },
+    {
+      "name": "marked cubic T^3-T/2",
+      "G_orbit_dimension": 8
+    },
+    {
+      "name": "marked linear -T/2",
+      "G_orbit_dimension": 7
+    }
+  ],
+  "scope": {
+    "rank_four_Omega8_full_G_and_H_classification": true,
+    "rank_two_nonzero_nilpotent_horizontal_classified": true,
+    "rank_two_zero_horizontal_classified": false,
+    "global_two_point_component_capture_proved": false,
+    "full_Poisson_local_ideals_determined": false,
+    "formal_proof_assistant_used": false,
+    "classification_completeness_and_full_transporter_proofs_in_manuscript": true
+  },
+  "source_sha256": {
+    "scripts/verify_fivefold_constant_core.py": "7227a3250369366ba0b68cdb197a30a3eadfc4cfcff0f90ab44c2cec62861e95",
+    "scripts/verify_fivefold_constant_strata.py": "76ad929e785a053b75022378af8e2927149b51fcb321e9a61aee0aaf46344a05",
+    "scripts/verify_fivefold_cubic_obstructions.py": "1d1a8ba8cda96988a6b696b00375c1a6a8ea838e388d9f2efcb9db7bed52ca94",
+    "scripts/verify_fivefold_e_zero_boundary.py": "1d28d671938f2ded838f7a3f4d5dc5121f2bdfd65025270fc693128d1950f89c",
+    "scripts/verify_fivefold_e_zero_constants.py": "28706535b3b3bebdf67bdcd49bbb822c49f0a5136698730036bb18fe0833d4eb",
+    "scripts/verify_fivefold_ef_global.py": "a302a4ff84483c045974b801334c9571cb9075bb6b7699b40b504ba2c509e246"
+  }
+}

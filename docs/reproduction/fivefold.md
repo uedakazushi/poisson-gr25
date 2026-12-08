@@ -1,10 +1,31 @@
 # 五様体の再現手順
 
-2026-12-08 / v0.46
+2026-12-09 / v0.47
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点は新16二成分の正確な定数交叉Ξ6⊂Ω8、q*の全接・全群、Ω8の半単純水平層の軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はq*の全33相対137式と全29正模型、既知34rank4成分の共通点、L′の通常交叉Ξ8、Ω8のrank4全軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
 
 [課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、認証済み35成分と全局所環を踏まえ、Q000外の定数層を含む成分捕捉と残る全正fiberを調べることである。Q000の局所次元17〜24はその点での結果であり、新16二成分はこの点を含まずq*を含む。全尽性は未決。
+
+## q*の全相対模型・全正模型・定数幾何
+
+```sh
+python scripts/verify_fivefold_qstar_full.py
+python scripts/verify_fivefold_qstar_positive.py
+python scripts/verify_fivefold_qstar_geometry.py
+python scripts/verify_fivefold_e_zero_boundary.py
+```
+
+全て無指定は通常照合、`--write` は対応JSONの再生成。Python・SymPy・python-flintを用い、ネットワーク、探索用build出力、展開済み巨大ideal、旧会話を入力としない。
+
+`qstar_full`は全126の9+33+84直和、零重み4変数を保持する像行列と原点単元、全Euler対の残余標的366・保持座標137を再構成する。`--full-determinants`は任意の大きな行列式展開であり、通常の単元検証には不要。
+
+`qstar_positive`は全29正方向の137式を毎回生成し、7二次CI、通常二次80式、三次延長障害、純重み2の全準素分解と四pencil、dim P*+≤15・全局所上界28の入力を照合する。全イデアル生成には本文のBianchi帰納を併用する。閉cutのnilや四枝を全模型へ読み替えない。
+
+`qstar_geometry`は全接層38/39/40/42、L′の全評価・優越定数族・q*退化、E/F評価を検証する。全34既知rank4成分の共通点とL/V/L′の通常scheme交叉Ξ8は、全群評価・非負gradingの本文証明と既存成分定理に依存する。
+
+`e_zero_boundary`はΩ8のrank4全軌道、非零冪零rank2三軌道、全残余作用・除外条件、全Lie軌道、Ga5一意性の共通核、Ξ6四軌道と四退化曲線を照合する。全transporter還元と尽性は本文の群論を使う。水平零rank2全体は未分類。
+
+正本は [q*の現行ノート](../../notes/fivefold_qstar_local.md) と [定数境界](../../notes/fivefold_constant_boundary.md)。全33相対primary分解と未知成分捕捉は未決である。
 
 ## 新二成分の定数交叉と定数軌道
 
