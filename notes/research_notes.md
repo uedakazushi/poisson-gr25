@@ -1,6 +1,6 @@
 # 研究ノートの入口
 
-2026-12-08 / v0.44
+2026-12-08 / v0.45
 
 全体の目標と優先順位は [研究方針](../00_research_plan.md)、作業・保存規則は [AGENTS.md](../AGENTS.md) を正本とする。本書は、着手する問題に必要な数学的資料を選ぶための索引である。各分野の概況をすべて読んでから作業する必要はない。
 
@@ -17,6 +17,8 @@
 [元E/F交点の全完成環](fivefold_ef_full_local.md) により、Z1/E/Fの三枝尽性・各成分の正則性と共通14次元支持の埋込構造を決定した。[F正零点の全五枝環](fivefold_f_positive_zero.md) はF/T*第6/L′/L/F+のGorenstein交叉であり、[T*四二枝交点](fivefold_skew_pair_local.md) には超曲面型と埋込型の二種類がある。[F負零点](fivefold_f_zero_resonance.md)、[T*全同型・群・商](fivefold_skew_moduli.md)・[中心と葉](fivefold_skew_geometry.md)・[三重交点](fivefold_skew_triple_local.md)、[F正共鳴u≠0](fivefold_f_positive_resonance.md)、[F+幾何](fivefold_f_plus_geometry.md) も保持する。全成分下界33・Q000通過32・全A10包含26は変わらない。次はE例外層と全正fiberの未分解部分を優先し、詳細は [五様体](topics/fivefold.md#次の具体的作業) を読む。
 
 ## 証明・文献・再現資産の役割
+
+[E型θ=±1の全環と大域帰属](fivefold_e_resonance.md) は、全uについて二枝node E/E′と三枝鎖E/E′/Vを決定する。次の着手対象はθ=0の全枝・大域成分比較であり、非零共鳴の再計算を前提としない。
 
 - **証明の正本：** [主原稿](../papers/poisson-gr25.tex)。個別ノートが指す定理ラベルから該当箇所へ進む。本文にある長い証明を概況へ重ねて写さない。
 - **個別ノート：** 仮定、現行の座標、必要な入力、未解決箇所、本文外の例・障害を保持する。課題別整理のリンクから必要なものだけ読む。
