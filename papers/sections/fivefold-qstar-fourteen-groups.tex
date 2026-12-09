@@ -1,0 +1,221 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.51
+\section{十四次元二成分の全安定化群とスカラーの分類}
+\label{sec:fivefold-qstar-fourteen-groups}
+
+第\ref{sec:fivefold-qstar-open-fourteen}節の代表 $r_1,r_2$ と
+全安定化Lie代数の基底 $A_j,B_j$ を使う。
+$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とし、
+安定化条件は $\lambda g^*r_j=r_j$ とする。
+以下の全群は二成分の稠密 $H$ 軌道上の結果であり、
+境界点 $p_a,p_o,q_*$ の群を置き換えるものではない。
+
+\subsection{全群と有限成分}
+
+$U_j=\{I+xA_j+yB_j:x,y\in\C\}\simeq\mathbb G_a^2$ と置き、
+元の順序 $(e_0,e_1,e_2,e_3,e_4)$ で行列
+\[
+ J_1=\begin{pmatrix}
+ 0&0&0&0&2\\0&0&0&-2&0\\0&0&-1&0&0\\
+ 0&-1/2&0&0&0\\1/2&0&0&0&0
+ \end{pmatrix},\qquad
+ J_2=\begin{pmatrix}
+ -2&0&0&0&4\\0&2&0&-4&0\\0&2&1&-8&0\\
+ 0&3/4&0&-2&0\\-3/4&0&0&0&2
+ \end{pmatrix}
+\]
+を定める。
+
+\begin{theorem}\label{thm:fivefold-fourteen-full-groups}
+全安定化群は
+\[
+ \begin{aligned}
+ G_{r_1}=H_{r_1}&=U_1\times\langle J_1\rangle
+                  \simeq\mathbb G_a^2\times\boldsymbol\mu_2,\\
+ G_{r_2}&=U_2,\qquad
+ H_{r_2}=U_2\rtimes\langle(J_2,-1)\rangle
+                  \simeq\mathbb G_a^2\rtimes\boldsymbol\mu_2
+ \end{aligned}
+\]
+である。第一式の $H_{r_1}$ への埋込みではPoisson倍率は常に一である。
+両 $J_j$ の平方は単位行列であり、
+\[
+ J_1^*r_1=r_1,\qquad J_2^*r_2=-r_2.
+\]
+$J_1$ は $U_1$ を中心化する。第二の半直積の作用は
+\[
+ A_2\longmapsto A_2,\qquad
+ B_2\longmapsto\tfrac38A_2-B_2
+\]
+であり、基底 $(A_2,B_2-3A_2/16)$ では符号 $(+1,-1)$ の反射である。
+両点で、全 $H$ 安定化群は一次元法接空間
+$T_{r_j}\operatorname{Pois}(Y_5)/T_{r_j}(Hr_j)$ に自明に作用する。
+\end{theorem}
+
+\begin{proof}
+全十五Lie方向とスカラー方向の作用を計算すると、核は両群について
+$\langle A_j,B_j\rangle$ であり、$G/H$ 軌道次元は十三／十四である。
+また $U_j$ は実際に $r_j$ を固定する。従って $G_{r_j}^0=H_{r_j}^0=U_j$ である。
+全安定化元は $U_j$ を正規化するため、その全normalizerを調べればよい。
+以下の議論はLie代数の次元から有限成分を推定するものではない。
+
+両pencilの共通核と像の和は
+$K=\langle e_0,e_4,e_2\rangle$ に一致する。
+$G$ は交代形式の根基 $R=\langle e_2\rangle$ を保つので、
+normalizerは $R\subset K$ を保つ。
+順序を $(e_0,e_4;e_2;e_1,e_3)$ に変え、
+$L=\langle e_0,e_4\rangle$、$Q_0=\langle e_1,e_3\rangle$ とする。
+この順序で交代形式の $L\times Q_0$ ブロックは
+$\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ である。
+従って、交代形式を保つ全代表は
+\begin{equation}\label{eq:fivefold-fourteen-normalizer-block}
+ g=g_0v,\qquad
+ g_0=\begin{pmatrix}P&0&0\\\ell&\rho&0\\0&0&Q\end{pmatrix},
+ \quad Q=P/\det P,\quad
+ v=\begin{pmatrix}I_2&0&X\\0&1&(m,n)\\0&0&I_2\end{pmatrix},
+ \quad\operatorname{tr}X=0
+\end{equation}
+と書ける。$P$ は可逆、$\rho\ne0$ である。
+
+$A_j,B_j$ の $L\leftarrow Q_0$ ブロックを $S_{j,A},S_{j,B}$、
+$B_j$ の $R\leftarrow Q_0$ ブロックを $t_j$ と書く。
+$A_j$ の根基行は零であり、必要な行列は
+\[
+\begin{array}{c|c|c|c}
+j&S_{j,A}&S_{j,B}&t_j\\\hline
+1&\left(\begin{smallmatrix}1&0\\0&-1\end{smallmatrix}\right)
+ &\left(\begin{smallmatrix}0&1\\-1/4&0\end{smallmatrix}\right)&(1/2,1)\\[3pt]
+2&\left(\begin{smallmatrix}1&0\\1&-1\end{smallmatrix}\right)
+ &\left(\begin{smallmatrix}-5/16&1\\0&5/16\end{smallmatrix}\right)&(-1/4,1)
+\end{array}
+\]
+である。水平pencilにtraceで直交する直線は、それぞれ
+\[
+ Z_1=\begin{pmatrix}0&1\\1/4&0\end{pmatrix},\qquad
+ Z_2=\begin{pmatrix}1&-2\\5/8&-1\end{pmatrix}
+\]
+が張る。$Z_1^2=I_2/4$、$Z_2^2=-I_2/4$ なので、両者は相異なる二固有線を持つ。
+$P$ はこの二固有線を保存または交換しなければならない。
+固有基底を
+\[
+ T_1=\begin{pmatrix}2&2\\1&-1\end{pmatrix},\qquad
+ T_2=\begin{pmatrix}4&4\\2-\mathrm i&2+\mathrm i\end{pmatrix}
+\]
+と取れば、全ての可能性は
+\[
+ P=T_jDT_j^{-1},\qquad
+ D=\operatorname{diag}(a,b)
+ \quad\hbox{または}\quad
+ D=\begin{pmatrix}0&a\\b&0\end{pmatrix},\qquad ab\ne0
+\]
+で尽くされる。
+
+$PS_{j,A}Q^{-1}=\alpha_AS_{j,A}+\beta_AS_{j,B}$ と書くと、
+$S_{j,A}^{-1}=S_{j,A}$ であることから
+\[
+                  \ell=\beta_At_jQS_{j,A}
+\]
+が必要十分である。$B_j$ に関する残りの二方程式は次の通りとなる：
+\[
+\begin{array}{c|c|c}
+ &D\text{ 対角}&D\text{ 交換}\\\hline
+j=1&b\rho=a^2&\text{解なし}\\
+j=2&a\rho=b^2,\ b\rho=a^2
+    &a\rho=-\mathrm i b^2,\ b\rho=\mathrm i a^2.
+\end{array}
+\]
+第一の交換型では $a^2=0$ が必要となり、可逆性に反する。
+これらは全pencilの共役式を係数比較した結果であり、必要条件だけでなく十分条件でもある。
+
+全上三角剪断の空間は五次元であるが、右から $U_j$ を掛けることで
+\[
+                 X=kZ_j
+\]
+と一意に正規化できる。
+実際、$\mathfrak{sl}_2=\langle S_{j,A},S_{j,B}\rangle\oplus\C Z_j$ であり、
+残る根基行 $(m,n)$ は自由である。
+この操作は $U_j$ が $r_j$ を固定するため安定化条件を変えない。
+従って、以下の三剪断変数による計算はnormalizer全体を覆う。
+
+第一型の残差を $R_i=(\lambda g^*r_1-r_1)_i$ とすると、
+\[
+ R_{114}=\lambda/b^2-1,\qquad
+ R_{105}=\frac{\lambda(a^2-b^2)}{a^2b^2}
+\]
+なので $\lambda=a^2=b^2$ である。その代入後には
+\[
+ R_{36}=(k+2m)/8,\quad R_{113}=(k-2m)/2,\quad
+ R_{46}=-(k+n)/4
+\]
+となり、$k=m=n=0$ が従う。
+さらに $R_{115}=-(a^2-1)/a^2$ から $a^2=b^2=1$、$\lambda=1$ である。
+これらを代入すると全126係数が一致する。
+交代形式を保つ代表の射影的同一視 $g\sim-g$ を取ると、
+残る二元は $I,J_1$ となる。
+
+第二型の対角型では $b=\zeta a,\rho=a\zeta^2$、交換型では
+$b=-\zeta a,\rho=-\mathrm i a\zeta^2$ と書け、いずれも $\zeta^3=1$ である。
+三剪断変数を残した全normalizerについてEuler係数83を計算すると
+\[
+ [g^*r_2]_{83}=
+ \begin{cases}
+ \mathrm i(\zeta-1)/a^2&\text{対角型},\\
+ -\mathrm i(\zeta-1)/a^2&\text{交換型}
+ \end{cases}
+\]
+である。$[r_2]_{83}=0$、$\lambda\ne0$ なので、両型とも $\zeta=1$ が強制される。
+これで六つの離散枝のうち四つが排除される。
+
+残る二枝では $R_{114}=\lambda/a^2-1$ から $\lambda=a^2$ である。
+対角型を $d=0$、交換型を $d=1$ とすると、この代入後に
+\[
+ \begin{aligned}
+ R_{113}&=(k-2m-4d/a^2)/2,\\
+ R_{122}&=2k+n-8d/a^2,\\
+ R_{111}&=(6k-4m+3n-32d/a^2)/4
+ \end{aligned}
+\]
+を得る。従って $k=0,m=-2d/a^2,n=8d/a^2$ である。
+残る係数115は、対角型で $a^2=1$、交換型で $a^2=-1$ を強制し、
+全126係数への再代入で十分性を確認できる。
+射影的同一視の後、前者は単位元、後者は $(J_2,-1)$ となる。
+特に第二の有限元は $G$ 安定化群には入らない。
+
+表示した $J_j$ の平方、交代形式の保存、全Euler作用、$U_j$ への共役作用は
+直接の行列計算で確認できる。以上で全群と半直積の規約が決まる。
+最後に、第\ref{sec:fivefold-qstar-open-fourteen}節の全法基底を $N_j$ とすると、全Euler作用によって
+\[
+ J_1^*N_1-N_1\in T_{r_1}(Hr_1),\qquad
+ -J_2^*N_2-N_2\in T_{r_2}(Hr_2)
+\]
+を確認する。従って有限元の法接空間への作用は一である。
+$\mathbb G_a^2$ から $\mathbb G_m$ への代数群準同型は自明なので、
+全安定化群の法表現も自明である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-fourteen-scalar-moduli}
+$s,s'\in\C^*$ に対して、
+\[
+ sr_1\simeq_G s'r_1\ \Longleftrightarrow\ s'=s,
+ \qquad
+ sr_2\simeq_G s'r_2\ \Longleftrightarrow\ s'=\pm s.
+\]
+従って二成分の一般 $G$ 商の有理関数体は、それぞれ $\C(s)$ と $\C(s^2)$ である。
+一般 $H$ 商はいずれも一点である。
+\end{corollary}
+
+\begin{proof}
+$g^*(sr_j)=s'r_j$ は $(g,s/s')\in H_{r_j}$ と同値である。
+前定理の倍率の像は第一が $\{1\}$、第二が $\{1,-1\}$ なので同型条件が従う。
+$Hr_j$ は $C^{q,j}_{14}$ に稠密な開軌道であり、$H=G\times\mathbb G_m$ である。
+従ってその $G$ 商は $\mathbb G_m$ を上述の有限倍率の像で割ったものとなり、
+有理関数体の主張も従う。境界の全特殊軌道はこの結論に含めない。
+\end{proof}
+
+\paragraph{再現と適用範囲.}
+\texttt{verify\_fivefold\_qstar\_fourteen\_groups.py} は全Lie核、全pencilのnormalizer式、
+全枝を排除または認識するEuler係数、残る枝の全126係数、有限元の平方と共役作用を検算する。
+証明書は \texttt{fivefold\_qstar\_fourteen\_groups.json} である。
+全群の尽性には本文の共通核と二固有線の議論を併用する。
+法接表現の自明性から、粗商の全形式局所環を同定することはしない。
+一般の二重環を境界へ延長せず、軌道閉包の全境界安定化群・全特殊同型は未決のまま残す。

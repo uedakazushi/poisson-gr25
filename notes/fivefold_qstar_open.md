@@ -30,7 +30,7 @@
 ## 次の具体的な着手
 
 1. 十法方向の全形式Jacobi環で、既知Sp1・新14二成分以外の枝、交叉、埋込素、nilradicalを認識する。五次必要idealと正確な同変曲線を入力にする。
-2. 新14二成分の通常定数交叉は[全W0](fivefold_qstar_fourteen_constants.md)であり、認証済み38成分内のQ000通過34・全W0包含30を得た。次は全相互交叉・軌道境界の厚み、全群と一般Poisson幾何を調べる。
+2. 新14二成分の通常定数交叉は[全W0](fivefold_qstar_fourteen_constants.md)であり、認証済み38成分内のQ000通過34・全W0包含30を得た。[稠密軌道の全群](fivefold_qstar_fourteen_groups.md) と [非定数共通境界の一般非被約性](fivefold_qstar_open_local_structure.md) も決定済み。Γ13はSp1にも含まれ、開軌道の全Poisson局所次元は15・非被約・非CMである。次はb_*=p_a+E115の全9法を用い、交叉横断環Bの正確な長さ・全ideal、他のPoisson枝と境界群を調べる。
 3. 二十二変数開全体を、重み四・五と零重み依存を保って分解する。p_oの局所次元15を開全体やq*の上界24へ拡張しない。
 
 法重みには正負双方があり、全法空間を正に縮約する単一の重みを仮定しない。固定部分だけの分解を全環へ読み替えない。再現コマンドは [五様体の再現手順](../docs/reproduction/fivefold.md)。

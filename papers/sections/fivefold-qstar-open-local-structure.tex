@@ -1,0 +1,256 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.51
+\section{十四次元成分の二重局所環と共通境界での接触}
+\label{sec:fivefold-qstar-open-local-structure}
+
+第\ref{sec:fivefold-qstar-fourteen-constants}節の二つの成分
+$C^{q,1}_{14},C^{q,2}_{14}$ に含まれる曲面を
+\[
+ \Psi_j(u,v)=\Gamma_j(u)+vD_j(u)\qquad(j=1,2)
+\]
+と書く。ここで $\Gamma_j$ は第\ref{sec:fivefold-qstar-open-fourteen}節、
+$D_j$ は式\eqref{eq:fivefold-fourteen-common-boundary-surface}で定めたものとする。
+本節では $u\ne0$ 上の全Poisson局所環を決め、共通軸 $u=0$ で二曲面が
+二次の接触を持つことから、被約十四次元成分同士の通常の交叉の非被約性を導く。
+二成分それぞれに沿う全Poissonスキームの厚みと、二つの被約成分の交叉の厚みは別の対象である。
+
+\subsection{一定接次元からの全二重環の認識}
+
+\begin{lemma}\label{lem:fivefold-constant-rank-double-germ}
+複素有限型スキーム $X\subset\A^N$ と点 $p\in X$ を取り、
+$p$ を通る $d$ 次元の滑らかな形式部分 $S\subset X$ があるとする。
+$S$ に沿うJacobi行列の階数が一定の $N-d-1$ であり、
+像方向を消去した $d+1$ 変数の全形式イデアルが非零の二次式を持つと仮定する。
+さらに、その二次式が $S$ の接空間を消す一次式の平方で生成されるなら
+\[
+                   \widehat{\mathcal O}_{X,p}
+                   \simeq\C[[s_1,\ldots,s_d,y]]/(y^2)
+\]
+である。
+ここで $S$ に沿う階数一定とは、選択した階数の小行列式が単元であり、
+それより大きい全小行列式が $\mathcal O_S$ 内で恒等的に零であることをいう。
+\end{lemma}
+
+\begin{proof}
+階数 $N-d-1$ の非零小行列式で像変数を形式的陰関数定理により消去し、
+残る滑らかな形式空間を $\operatorname{Spf}B$、
+$B=\C[[s_1,\ldots,s_d,y]]$ とする。
+$S$ を直線化してそのイデアルを $(y)$ とできる。
+$X$ の全残余イデアルを $J\subset B$ とすると、$S\subset X$ より $J\subset(y)$ である。
+一定階数の仮定は、像方程式を消去した後の全残余式の全一階微分が
+$S$ 上で消えることを意味する。
+従って $f=yg\in J$ なら
+$g\bmod(y)=\partial_yf\bmod(y)=0$ であり、$J\subset(y^2)$ となる。
+非零二次式を持つ元は $y^2$ と単元の積だから、逆包含も成立する。
+
+同じ一定階数条件は、$S$ 上の全接核が階数 $d+1$ の局所自由加群をなすことを意味する。
+従ってこの証明は、$S$ に一つの横断接節を加えた実際の平方零ribbonを用いて
+$J\subset(y^2)$ を示す証明とも同値である。
+有限jetの安定性から高次式の消滅を推定してはいない。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-fourteen-punctured-double-germs}
+全ての $u\in\C^\times$、$v\in\C$ と $j=1,2$ に対して
+\[
+ \widehat{\mathcal O}_{\mathcal P(Y_5),\Psi_j(u,v)}
+       \simeq\C[[s_1,\ldots,s_{14},y]]/(y^2)
+\]
+である。この点を通る被約成分は $C^{q,j}_{14}$ だけであり、その被約局所環は正則である。
+特に $v=0$ の十三次元軌道境界でも、全Poisson環は同じ二重構造を持つ。
+\end{theorem}
+
+\begin{proof}
+式\eqref{eq:fivefold-fourteen-common-boundary-surface}により、$u\ne0$ の点は
+$\Gamma_j(1)+(v/u^2)L_j$ と $G$ 共役である。従って $u=1$ に帰着する。
+\[
+ g(t)=\operatorname{diag}(t^{-1},t,t^{-1},t,t^{-1}),\qquad
+ \rho=t^{-1}
+\]
+と置くと、Poissonスカラー $t^{-2}$ を伴う $H$ 作用は全Euler係数で
+\[
+ t^{-2}g(t)^*\Gamma_j(1)=\Gamma_j(1),\qquad
+ t^{-2}g(t)^*L_j=t^2L_j
+\]
+を満たす。従って $v\ne0$ の全点は既知の点 $r_j=\Gamma_j(1)+L_j$ と
+$H$ 同型であり、命題\ref{prop:fivefold-qstar-fourteen-double-ring}を適用できる。
+
+残る $v=0$ では、全126方向の有理数計算から
+\[
+ \operatorname{rank}[\Gamma_j(1),-]=111,\quad
+ \dim H\Gamma_j(1)=13,\quad
+ \dim\bigl(\mathfrak h\Gamma_j(1)+\C L_j\bigr)=14
+\]
+を得る。軌道に対する全法空間は二次元で、第一基底を $L_j$ と取ると、
+全二次障害イデアルは残る座標 $y$ の平方 $(y^2)$ だけである。
+全像111方向・軌道13方向・法2方向が全126方向を直和として張ることも確認する。
+
+十三個の独立な群方向と直線 $\Gamma_j(1)+vL_j$ を合わせた写像は、
+原点で階数十四である。従ってその形式像は十四次元の滑らかな形式部分 $S$ となる。
+直線の $v=0,1$ でJacobi階数はともに111で、上記のトーラス作用から
+全 $v\ne0$ でも同じ階数である。群作用で移しても階数は変わらないので、
+$S$ 上で全Jacobi階数は一定111である。
+補題\ref{lem:fivefold-constant-rank-double-germ}を $d=14$ として適用すれば
+所要の全完成環を得る。被約完成環が正則十四次元であることから、
+被約成分の唯一性と正則性も従う。
+\end{proof}
+
+\subsection{二つの明示曲面の通常の交叉}
+
+各 $\Psi_j$ の像を被約閉曲面 $S_j\subset\A^{126}$ と書く。
+全Euler係数において $E_{114}$ の係数は $u$、$E_{115}$ の係数は $v$ である。
+残る係数は $u,v$ の多項式なので、$\Psi_j$ は閉埋込みであり $S_j\simeq\A^2$ である。
+
+\begin{proposition}\label{prop:fivefold-fourteen-surface-double-intersection}
+全Euler空間内の通常のスキーム論的交叉は
+\[
+                         S_1\cap S_2\simeq\operatorname{Spec}\C[u,v]/(u^2)
+\]
+である。被約共通軸は $p_a+vE_{115}$ である。
+\end{proposition}
+
+\begin{proof}
+共通の二係数を使うと、両曲面は同じ $(u,v)$ 平面上のグラフである。
+従って交叉イデアルは全グラフ係数の差が生成するイデアルで与えられる。
+表示式から全ての差は $u^2$ で割り切れ、一方 $E_{92}$ の係数の差は
+$-u^2/2$ である。従ってこのイデアルは正確に $(u^2)$ となる。
+\end{proof}
+
+\subsection{被約成分の交叉に残る非被約構造}
+
+今度は二つの\emph{被約成分}の通常の交叉を
+\[
+                    Z=C^{q,1}_{14}\cap C^{q,2}_{14}
+\]
+と置く。命題\ref{prop:fivefold-fourteen-second-common-divisor}の
+$b_*=p_a+E_{115}$ と $\Gamma_{13}=\overline{Hb_*}_{\mathrm{red}}$ を用いる。
+
+\begin{theorem}\label{thm:fivefold-fourteen-intersection-generically-nonreduced}
+$Hb_*$ の各点で $Z_{\mathrm{red}}$ は正則十三次元である。
+ある有限長の完備局所 $\C$ 代数 $B$ によって
+\[
+                    \widehat{\mathcal O}_{Z,b_*}
+                    \simeq B[[s_1,\ldots,s_{13}]],\qquad
+                    \dim_\C B\ge2
+\]
+と書ける。特に $Z$ は $\Gamma_{13}$ に沿って一般に非被約であり、
+その一般長さは少なくとも二である。
+\end{theorem}
+
+\begin{proof}
+相異なる二つの十四次元既約成分の交叉の各成分の次元は高々十三である。
+連結群 $H$ は $Z$ を保ち、その有限個の被約既約成分をそれぞれ保つ。
+$b_*$ を含む成分は十三次元軌道 $Hb_*$ を含むので、
+その閉包 $\Gamma_{13}$ に等しい。従って $b_*$ の近傍で
+$Z_{\mathrm{red}}$ はこの軌道の開部分だけからなり、正則十三次元である。
+
+命題\ref{prop:fivefold-fourteen-surface-double-intersection}の平方零軸を
+$v=1$ に制限すると、$Z$ に含まれる双対数値点が得られる。
+その接方向は両曲面で共通であり、
+\[
+ \left.\frac{\partial\Psi_j}{\partial u}\right|_{(u,v)=(0,1)}
+                      =M_*:=N_6+E_{50}
+\]
+である。全十五Lie方向・スカラー方向の軌道階数は十三、
+$M_*$ を加えた階数は十四である。
+従ってこの双対数方向は $T_{b_*}(Hb_*)$ に属さない。
+$Z$ がこの点で被約なら、その接空間は正則な $Z_{\mathrm{red}}$ の十三次元接空間に
+一致するため、これは矛盾である。
+
+さらに十三群方向を形式逆写像定理で分離すると、$H$ 不変な $Z$ の完成環は
+十三個の平滑因子と横断完備局所環 $B$ の積になる。
+被約横断部分は一点なので $B$ は有限長であり、上記の非零横断双対数方向から
+$\dim_\C B\ge2$ となる。
+同じ議論は軌道の全点に移る。
+軌道は $\Gamma_{13}$ の稠密開集合なので、この長さは当該交叉成分の一般長さでもある。
+\end{proof}
+
+\subsection{第一Sp成分からの実退化と正確な局所次元}
+
+\begin{proposition}\label{prop:fivefold-fourteen-boundary-Sp1-contraction}
+共通軸 $p_a+\beta E_{115}$ 全体と、その $H$ 飽和の閉包 $\Gamma_{13}$ は、
+既知の第一Sp成分 $C^{0,\mathrm{Sp}}_{15,1}$ に含まれる。
+\end{proposition}
+
+\begin{proof}
+命題\ref{prop:fivefold-open-Sp-actual-family}の二パラメータ族を
+$\Psi_{\mathrm{Sp}}(x,y)$、式\eqref{eq:fivefold-open-N5-center-conjugacy}の
+共役行列を $g_0$ と書く。この全二族が第一Sp成分に含まれることは
+定理\ref{prop:fivefold-qstar-open-Sp-one}で既に証明されている。
+\[
+\begin{split}
+ K_0&=-E_{116}-\tfrac52E_{118}+\tfrac12E_{121}+\tfrac12E_{85},\\
+ K_-&=\tfrac12E_{55}+E_{119}-\tfrac12E_{104}-E_{86}+2E_{99}
+\end{split}
+\]
+と置くと、全Euler係数で
+\[
+ (g_0^{-1})^*\Psi_{\mathrm{Sp}}(0,y)
+                 =p_a+N_5+y(E_{115}+K_0+K_-)
+\]
+が成り立つ。$T(t)$ に対する $E_{115},K_0,K_-,N_5$ の重みは
+順に $2,0,-2,-2$ である。従って
+\begin{equation}\label{eq:fivefold-fourteen-boundary-Sp1-contraction}
+\begin{split}
+ T(\varepsilon^{-1})^*(g_0^{-1})^*
+       \Psi_{\mathrm{Sp}}(0,\beta\varepsilon^2)
+ ={}&p_a+\beta E_{115}
+       +\varepsilon^2(N_5+\beta K_0)
+       +\beta\varepsilon^4K_-
+\end{split}
+\end{equation}
+を得る。左辺の群行列は $\varepsilon\ne0$ で定義され、右辺は
+全 $(\varepsilon,\beta)\in\A^2$ に多項式として延びる。
+全二変数Jacobi恒等式も直接確認できる。
+$\varepsilon\ne0$ では第一Sp成分に属するため、その閉性から
+$\varepsilon=0$ の全軸も同成分に属する。
+同成分の $H$ 不変性により $\Gamma_{13}$ 全体にも包含が延びる。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-fourteen-common-boundary-dimension}
+共通境界の開軌道 $Hb_*$ 上の全Poisson局所次元は正確に
+\[
+                         \dim_{b_*}\mathcal P(Y_5)=15
+\]
+であり、その全局所環と完成環は非被約かつ非Cohen--Macaulayである。
+全126方向から十三軌道を除いた九法空間の全二次障害は十五式で、
+その零錐の次元は三である。この二次錐だけを用いた上界十六より、
+大域成分の包含と閉性を用いる上記の正確値が強い。
+\end{proposition}
+
+\begin{proof}
+前命題から十五次元の第一Sp成分が $b_*$ を含むので下界十五を得る。
+$b_*$ を含む任意の全既約成分 $C$ は連結群 $H$ に保存されるので、
+$\overline{Hb_*}=\Gamma_{13}$、従って $p_a$ を含む。
+系\ref{cor:fivefold-qstar-open-dimension-fifteen}から $\dim C\le15$ であり、
+これが逆の上界を与える。
+
+定理\ref{thm:fivefold-qstar-two-fourteen-components}の一般二重環により、
+全Poissonスキームのnilradicalの台は新十四次元成分の稠密軌道を含む。
+nilradicalは有限型加群なので、その閉じた台は成分全体、特に $b_*$ を含む。
+局所環と完成環の非被約性の比較には、
+系\ref{cor:fivefold-open-nonreduced-nonCM}と同じexcellent性・忠実平坦性の議論を用いる。
+また $b_*$ には真正な十五次元成分と十四次元成分が共存するため、
+有限型 $\C$ スキームのCohen--Macaulay局所環の等次元性に反する。
+従って全局所環は非Cohen--Macaulayであり、次元と深さを保つ完成環も同様である。
+
+二次部分は全九法ベクトルの四十五組のSchouten括弧を全微分像で割って得る。
+有理係数行簡約で十五独立式となり、そのgrevlex Gr\"obner基底は三十三本である。
+証明書に全法基底・全二次式・全Gr\"obner基底と先頭単項式を記す。
+九変数の部分集合を全て調べると、先頭単項式イデアルを避ける最大の変数集合は
+三個なので、二次錐の次元は三である。
+この必要錐の三次元部分を真正な十六次元成分として数えてはいない。
+\end{proof}
+
+\paragraph{検証と残る範囲.}
+\path{scripts/verify_fivefold_qstar_open_local_structure.py} は
+二点の全126接・全軌道・全二次余核と直和、直線の一定階数を与える全トーラス作用、
+二グラフの差の全ideal、共通双対数方向の軌道からの独立性、
+共通境界代表の九法全二次式とそのGr\"obner基底、
+第一Sp成分からの全二変数Jacobi・全126 Euler共役と収縮を有理数上で再計算する。
+元の第一Sp二族の検証器も再実行し、既存の全パラメータ共役と階数証明書に一致することを確認する。
+証明書は \path{certificates/fivefold_qstar_open_local_structure.json} である。
+明示曲面の交叉の長さ二を、全成分交叉 $Z$ の一般長さが\emph{正確に}二であるとの
+主張へ移していない。$B$ の全ideal・正確な長さ、他の交叉成分と埋込構造、
+$p_a,p_o,q_*$ の全Poisson準素分解は未決である。
+正確な次元十五は $Hb_*$ 上の結論であり、$q_*$ をも含む
+$\Gamma_{13}$ の境界全体へ延長しない。

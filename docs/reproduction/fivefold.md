@@ -6,15 +6,23 @@
 
 [課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、認証済み38成分と全局所環を踏まえ、Q000外の定数層を含む成分捕捉と残る全正fiberを調べることである。Q000の局所次元17〜24はその点での結果であり、新16二成分はこの点を含まずq*を含む。全尽性は未決。
 
-## 新14二成分の定数交叉
+## 新14二成分の定数交叉・全群・共通境界
 
 ```sh
 python scripts/verify_fivefold_qstar_fourteen_constants.py
+python scripts/verify_fivefold_qstar_fourteen_groups.py
+python scripts/verify_fivefold_qstar_open_local_structure.py
 ```
 
 無指定で証明書照合、`--write`で再生成する。元の全Euler代表のJacobi、全原点安定化群の線形像7方向と評価5方向からなる10行12列行列を再計算し、二つの非零minor `120`、`986175/512` を確認する。SymPyと疎多項式・Flintの別経路を照合し、rootの独立SymPy行列計算でも列符号を除き一致した。優越性から全W0への退化・通常scheme交叉を得る論証は本文を用いる。
 
-正本は [全定数交叉と共通境界](../../notes/fivefold_qstar_fourteen_constants.md)。
+`fourteen_constants` は二つの全退化曲面、共通軸の共役、共通境界代表の全接22・G/H軌道13も確認する。
+
+`fourteen_groups` は全normalizerの二固有線保存／交換と三剪断変数を保持する。第二型の三乗根による全六枝から四枝を全Euler係数83で排除し、残る有限元の全126作用・位数2・共役・一次元法接作用を確認する。全群の尽性とスカラー分類は本文のnormalizer全被覆を併用する。有限代表と排除係数は別compound determinant実装でも一致した。
+
+`open_local_structure` は二曲面の全u≠0における一定接階数と全二次余核、全グラフ差ideal(u²)、共通接Mを加えた軌道階数13→14を確認する。共通境界b_*の全九法・独立二次15式・grevlex33式、既知Sp1から共通軸への全二変数Euler退化も再生成する。Sp1帰属から下界15、p_aへの収縮から上界15となり、開軌道の全局所次元が正確15と決まる。全二重Poisson環は一定階数から全残余idealを認識する本文の補題による。被約二成分の交叉の一般非被約性・長さ≥2は、被約支持の正則性と非軌道接方向を併用し、閉じた二曲面の長さ2だけからは結論しない。
+
+正本は [全定数交叉と共通境界](../../notes/fivefold_qstar_fourteen_constants.md)・[全群](../../notes/fivefold_qstar_fourteen_groups.md)・[全二重環と交叉](../../notes/fivefold_qstar_open_local_structure.md)。全成分交叉の正確な長さ、共通境界の全Poisson環と全通過成分は未決である。
 
 ## 開標本の次元15・新14二成分・群・葉閉包
 
