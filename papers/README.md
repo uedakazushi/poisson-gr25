@@ -1,12 +1,12 @@
 # 公表用原稿の構成
 
-2026-12-09 / v0.47
+2026-12-09 / v0.48
 
 主原稿は [poisson-gr25.tex](poisson-gr25.tex) です。日本語 LuaLaTeX の本文を持つ総合原稿として、四・五・六様体の共通構成と証明依存を保持します。独立した別論文には分割していません。研究の再開は [研究方針](../00_research_plan.md) から、数学的な読み始めは次の表から選びます。
 
-E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成分・下界35は `sec:fivefold-e-zero-components`、両被約成分の正確な定数交叉Ξ6⊂Ω8・定数軌道・q*の全接と全群は `sec:fivefold-e-zero-constants`、θ_E=±1の全uの完成環とE/E′/V帰属は `sec:fivefold-e-resonance` にある。全実族・初期idealの両包含・同時平坦化・全Euler共役・全群不変閉条件を併用する。
+E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成分は `sec:fivefold-e-zero-components`、両被約成分の正確な定数交叉Ξ6⊂Ω8・定数軌道・q*の全接と全群は `sec:fivefold-e-zero-constants`、θ_E=±1の全uの完成環とE/E′/V帰属は `sec:fivefold-e-resonance` にある。全実族・初期idealの両包含・同時平坦化・全Euler共役・全群不変閉条件を併用する。
 
-`sec:fivefold-qstar-geometry` では既知34rank4成分のq*通過、L/V/L′の通常の定数交叉Ξ8、全定数接層を証明する。`sec:fivefold-qstar-full-local` は零重み4方向を保つ全33法137式の完成環表示と非被約・非CM性、`sec:fivefold-qstar-positive` は全29正模型・7二次CI・三次延長障害・純重み2閉cutの全準素分解を与える。全相対準素分解と未知成分捕捉は未決である。
+`sec:fivefold-qstar-geometry` では既知35rank4成分のq*通過、L/V/L′の通常の定数交叉Ξ8、全定数接層を証明する。`sec:fivefold-qstar-full-local` は零重み4方向を保つ全33法137式の完成環表示と非被約・非CM性、`sec:fivefold-qstar-positive` は全29正模型・7二次CI・三次延長障害・純重み2閉cutの全準素分解を与える。`sec:fivefold-qstar-pencils` は四pencilの全正則局所環・大域帰属と新17成分・下界36・通常交叉Ω8を与える。`sec:fivefold-qstar-compatibility` は有理syzygyによる全局所上界24と、重み4・5も保持する非空22変数開。`sec:fivefold-EF-constant-intersections` はE/E′の全W0包含・Fの十次交叉・横断正規化と導手・被約F成分の非正規性。`sec:fivefold-qstar-constant-capture` は全定数点からのq*捕捉の必要十分条件である。全相対準素分解と未知成分捕捉は未決である。
 
 ## 五部の役割
 
@@ -14,7 +14,7 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 | --- | --- | --- |
 | I 共通構成と六様体の基本成分 | 全局双ベクトル場、全 Jacobi 方程式、純表現、トーラス固定部分、標準成分・線形系成分。六様体の追加成分は V 部へ続く。 | [内在的分類の共通方法](../notes/intrinsic_classification.md)・[六様体](../notes/topics/sixfold.md) |
 | II 線形切断と四様体の全被約分類 | Euler 制限・線形延長と各切断の内在的模型を準備し、最高次数別・階数別の分類を全被約三十三成分へまとめる。結論からは `thm:fourfold-full-reduced-classification` を読む。 | [四様体](../notes/topics/fourfold.md) |
-| III 五様体の成分と全局所模型 | 全成分の下界三十五、定数点・共鳴点の模型、同型・群・中心・葉。L/V成分・評価fiberから交叉・全接層別（`sec:fivefold-lv-strata`）、境界軌道、頂点、七座標全閉制限へ進む。E/Fの一次化・新大域成分・全二平面の接層別と葉は `sec:fivefold-ef-linear-family`、`sec:fivefold-ef-global`、`sec:fivefold-ef-leaves`。全二平面の同型・全群・商体は `sec:fivefold-ef-moduli`、F Jordanと負共鳴の全環は `sec:fivefold-f-jordan-local`。L/Vのh=0全環と新L′成分は `sec:fivefold-lv-jump-local`、新E′成分は `sec:fivefold-f-minus-component`、零定数負共鳴の全三枝環は `sec:fivefold-f-zero-resonance`、正零点の全五枝Gorenstein環は `sec:fivefold-f-positive-zero`、元E/F交点の全81変数模型・実四パラメータ族・局所次元16は `sec:fivefold-ef-intersection-local`。一般に二重なF+成分は `sec:fivefold-f-plus-local`、その共通アフィン幾何は `sec:fivefold-f-plus-geometry`。F正共鳴の全三枝環は `sec:fivefold-f-positive-resonance`、新トーラス型8成分は `sec:fivefold-skew-torus`、八表示族の全同型・全群・商は `sec:fivefold-skew-moduli`、第1/6/7三重交点の全環・準素分解は `sec:fivefold-skew-triple-local`、四二枝交叉の全環と埋込成分は `sec:fivefold-skew-pair-local`、一般中心・葉と第6・7全パラメータ幾何は `sec:fivefold-skew-geometry`、E/F交点の最高次元枝Z1への帰属は `sec:fivefold-ef-component`、E/F二枝の実積分・帰属・共通14次元交叉と閉制限の全準素分解は `sec:fivefold-ef-lower-branches`、元交点の全環・三枝尽性・埋込構造は `sec:fivefold-ef-full-local`。L′稠密軌道の全群・商と有理積表示は `sec:fivefold-lprime-stabilizers`、`sec:fivefold-lprime-leaves`。全尽性には全127式の `sec:fivefold-positive-model` を使う。 | [五様体](../notes/topics/fivefold.md)・[E/F](../notes/fivefold_ef_geometry.md) |
+| III 五様体の成分と全局所模型 | 全成分の下界三十六、定数点・共鳴点の模型、同型・群・中心・葉。L/V成分・評価fiberから交叉・全接層別（`sec:fivefold-lv-strata`）、境界軌道、頂点、七座標全閉制限へ進む。E/Fの一次化・新大域成分・全二平面の接層別と葉は `sec:fivefold-ef-linear-family`、`sec:fivefold-ef-global`、`sec:fivefold-ef-leaves`。全二平面の同型・全群・商体は `sec:fivefold-ef-moduli`、F Jordanと負共鳴の全環は `sec:fivefold-f-jordan-local`。L/Vのh=0全環と新L′成分は `sec:fivefold-lv-jump-local`、新E′成分は `sec:fivefold-f-minus-component`、零定数負共鳴の全三枝環は `sec:fivefold-f-zero-resonance`、正零点の全五枝Gorenstein環は `sec:fivefold-f-positive-zero`、元E/F交点の全81変数模型・実四パラメータ族・局所次元16は `sec:fivefold-ef-intersection-local`。一般に二重なF+成分は `sec:fivefold-f-plus-local`、その共通アフィン幾何は `sec:fivefold-f-plus-geometry`。F正共鳴の全三枝環は `sec:fivefold-f-positive-resonance`、新トーラス型8成分は `sec:fivefold-skew-torus`、八表示族の全同型・全群・商は `sec:fivefold-skew-moduli`、第1/6/7三重交点の全環・準素分解は `sec:fivefold-skew-triple-local`、四二枝交叉の全環と埋込成分は `sec:fivefold-skew-pair-local`、一般中心・葉と第6・7全パラメータ幾何は `sec:fivefold-skew-geometry`、E/F交点の最高次元枝Z1への帰属は `sec:fivefold-ef-component`、E/F二枝の実積分・帰属・共通14次元交叉と閉制限の全準素分解は `sec:fivefold-ef-lower-branches`、元交点の全環・三枝尽性・埋込構造は `sec:fivefold-ef-full-local`。L′稠密軌道の全群・商と有理積表示は `sec:fivefold-lprime-stabilizers`、`sec:fivefold-lprime-leaves`。全尽性には全127式の `sec:fivefold-positive-model` を使う。 | [五様体](../notes/topics/fivefold.md)・[E/F](../notes/fivefold_ef_geometry.md) |
 | IV 制限・延長のファイバーと低次元切断 | 四・五様体の延長ファイバー、V5 の全幾何点の延長、非被約基底と同変 section、相対 incidence。線形全射性と Poisson 延長可能性を区別する。 | [制限・延長](../notes/topics/extensions.md) |
 | V 六様体の追加成分と混合問題 | 三十三成分の一覧、純部分・固定部分、追加成分、混合問題の有限還元と全局所環。全尽性の入口は `sec:mixed-fixed-atlas`。 | [六様体](../notes/topics/sixfold.md) |
 

@@ -1,0 +1,207 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-09 / v0.48
+\section{\texorpdfstring{$q_*$}{qstar}の三次消去と全局所次元上界二十四}
+\label{sec:fivefold-qstar-compatibility}
+
+第\ref{sec:fivefold-qstar-positive}節の全正模型を使い、重み三の四十九式を
+\[
+ G(x,y)=M(x)y+c(x),\qquad
+ M(x)\in\operatorname{Mat}_{49\times7}(\Q[x]),\quad
+ x\in\A^{22},\ y\in\A^7
+\]
+と書く。$M$ の成分は一次、$c$ の成分は三次である。
+行番号は全正模型の生成元の順に零から数える。
+最初の七二次式を $f_0,\ldots,f_6$ とし、全拡大小行列式による必要閉錐
+\begin{equation}\label{eq:fivefold-qstar-all-compatibility}
+ Z_* =V\bigl(f_0,\ldots,f_6,I_8([M\mid c])\bigr)\subset\A^{22}
+\end{equation}
+を考える。階数が落ちる場所もこの定義に含める。
+
+\begin{theorem}\label{thm:fivefold-qstar-compatibility-bound}
+全必要適合錐と全正模型について
+\[
+                    \dim Z_*\le11,\qquad \dim P_*^+\le11
+\]
+が成り立つ。従って、零重み四方向と軌道九方向を保った全局所環は
+\[
+                  17\le\dim_{q_*}\mathcal P(Y_5)\le24
+\]
+を満たす。上界の鋭さや、全相対模型の成分の尽性は主張しない。
+\end{theorem}
+
+\subsection{七正変数を厳密に消去する非空開}
+
+先に、全正模型の具体的な開を二十二変数で表示する。
+\[
+ \begin{split}
+ \alpha&=x_8,\quad\beta=x_{13},\quad\delta=x_{18},\quad\ell=x_{19}+x_8,\\
+ D_1&=x_8(x_{19}+x_{20}+x_8)+2x_{13}x_{18},\\
+ D_2&=x_8(5x_{19}+7x_{20}+7x_8)+3x_9x_{18},\\
+ \Delta&=x_8^2\ell D_1D_2
+ \end{split}
+\]
+と置く。$M$ の第48行へ第27行を加えた後、順に
+\[
+                       43,45,48,46,26,21,14
+\]
+の七行を取った行列を $B$ とする。定数列にも同じ操作を施して
+\[
+            c_B=(c_{43},c_{45},c_{48}+c_{27},c_{46},c_{26},c_{21},c_{14})^{\mathsf t}
+\]
+と書く。
+
+\begin{proposition}\label{prop:fivefold-qstar-rational-open}
+$\det B=-\Delta/3$ である。従って $D(\Delta)$ 上で七変数は一意に
+\[
+              y=Y(x)=-B(x)^{-1}c_B(x)=\frac{H(x)}{\Delta(x)}
+\]
+と解け、$H$ は通常次数九の多項式列である。
+この開の\emph{全}正模型は、二十二変数の局所化環 $\C[x,\Delta^{-1}]$ における
+七二次式、残る四十二の重み三式、六十六の重み四式、十五の重み五式への
+$y=Y(x)$ の代入で定義される。
+分母を払った分子次数は順に $2,10,18,19$ 以下である。
+この開は $x_8=1$、他の $x$ と全 $y$ が零であるPoisson点を含む。
+\end{proposition}
+\begin{proof}
+列座標を
+\[
+                    (y_2+y_3,y_5,y_1,y_6,y_3,y_4,y_0)
+\]
+へ変換する。この変換の行列式は一であり、$B$ は下三角ブロック形となる。
+対角ブロックは順に
+\[
+ \begin{pmatrix}
+ -2\alpha&\beta/2\\
+ -4\delta/3&-(x_{19}+x_{20}+\alpha)/6
+ \end{pmatrix},\quad
+ (\alpha),\quad(-2\alpha),\quad
+ \begin{pmatrix}
+ 2\alpha&3\delta/2\\
+ -x_9&(5x_{19}+7x_{20}+7\alpha)/4
+ \end{pmatrix},\quad(\ell).
+\]
+二つの二次ブロックの行列式は $D_1/3,D_2/2$ なので、主張の積となる。
+このブロック形は全一次係数での恒等式として確認される。
+
+元の四十九行への操作は可逆な基本行操作である。
+従って選択した七式を消去し、残る四十二式を代入したものは
+重み三以下の元のイデアルと局所化上で同じ商環を与える。
+さらに重み四・五の全式を代入するので、定理\ref{thm:fivefold-qstar-positive}から
+全正模型とのスキームとしての同型が従う。
+$\operatorname{adj}(B)$ は次数六、$c_B$ は次数三なので $\deg H=9$。
+重み三では $y$ 次数が高々一、重み四・五では高々二であるから、
+$\Delta$、$\Delta^2$ を掛ければ表示した次数の分子を得る。
+
+指定点では $\Delta=7$ で、復元されるEulerテンソルは
+\[
+                    q_*-E_{48}+E_{85}-E_{111}.
+\]
+その全Schouten係数は零である。
+\end{proof}
+
+\subsection{十一変数切断上の有理syzygyと五次式}
+
+検証器・証明書に保持した整数行列による単射
+$A:\A^{11}\hookrightarrow\A^{22}$ を固定する。
+$S=\Q[u_0,\ldots,u_{10}]$、$M_A=M(Au)$、$c_A=c(Au)$ と書く。
+係数写像
+\begin{equation}\label{eq:fivefold-qstar-section-module}
+ \Psi_A:S_2^{49}\longrightarrow S_3^7,\qquad r\longmapsto rM_A
+\end{equation}
+の行列 $K$ は $2002\times3234$ である。
+始域の基底は成分番号、非減少二次単項式の順に、
+終域の基底は成分番号、非減少三次単項式の順に並べる。
+
+\begin{lemma}\label{lem:fivefold-qstar-section-quintics}
+$\Psi_A$ は全射であり、以下で有理数上に定義する1232本の二次syzygy $r_j$ は
+\[
+ S_5\subset
+ \bigl(f_0(Au),\ldots,f_6(Au),r_j(u)c_A(u)\bigr)
+\]
+を満たす。従って右辺のイデアルの共通零点は原点だけである。
+\end{lemma}
+\begin{proof}
+素数を $p=32003$ とする。全入力の分母は $p$ と互いに素である。
+証明書に記録した2002列の集合 $P$ に対して
+\[
+                         \det K_P\equiv25400\pmod p
+\]
+である。従って $K_P$ は $\Z_{(p)}$ 上で可逆であり、$\Psi_A$ は有理数上で全射である。
+各非pivot列 $j$ に対して
+\[
+             r_j=e_j-\sum_{a=0}^{2001}(K_P^{-1}K_j)_a e_{P_a}
+\]
+と定義する。これは有理数上の核の基底であり、その本数は
+$3234-2002=1232$ である。各 $r_j$ の係数は $\Z_{(p)}$ に属し、
+$r_jc_A$ は通常五次の多項式である。
+
+七二次式の三次単項式倍と、この1232五次式を並べると、次数五の係数行列は
+\[
+  \binom{15}{5}\times\left(7\binom{13}{3}+1232\right)
+                         =3003\times3234
+\]
+となる。その選択3003列の行列式は
+\[
+                              18187\pmod p
+\]
+であり、非零である。
+この数値は、上で\emph{有理数上に定義した}syzygyによるMacaulay行列の還元である。
+実際、$r_jc_A$ の係数列は、$c_A$ の二次単項式倍の行列 $C$ を用いて
+\[
+                         C_{\mathrm{free}}-C_P(K_P^{-1}K_{\mathrm{free}})
+\]
+と書け、$K_P$ の逆行列の全分母は $p$ の単元である。
+従って次数五の写像は有理数上で全射であり、$S_5$ の包含を得る。
+有限体での消失から有理数上の階数上界を推測する操作は含まない。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-qstar-compatibility-bound}の適合錐の上界]
+$u\ne0$ で $u_\ell\ne0$ を選ぶ。
+$\Psi_A$ の全射性により、各標準行ベクトル $e_k$ に対して
+$r_{\ell k}M_A=u_\ell^3e_k$ を満たす二次行ベクトルがある。
+従って $\operatorname{rank}M_A(u)=7$ である。
+
+もし $Au\in Z_*$ なら、拡大行列の全ての $8\times8$ 小行列式の消失から
+$M_A(u)y+c_A(u)=0$ は可解である。
+よって全ての $r_j(u)c_A(u)$ も零となり、七二次式も消える。
+これは前補題に反するので
+\[
+                         \operatorname{Proj}Z_*\cap\PP^{10}=\varnothing
+                         \qquad\text{in }\PP^{21}.
+\]
+射影次元定理より $\dim\operatorname{Proj}Z_*\le10$、すなわち $\dim Z_*\le11$ を得る。
+切断上のsyzygyを全 $x$ 空間の式と見なしているのではない。
+それらは全必要閉錐\eqref{eq:fivefold-qstar-all-compatibility}の線形切断が空であることだけに用いる。
+\end{proof}
+
+\begin{proof}[同定理の全局所上界]
+全正模型のイデアルを $I_*^+$ とする。
+$[M\mid c]$ の最後の列へ前七列の $y$ による線形結合を加えると、
+最後の列は $G=My+c$ となる。従って任意の $8\times8$ 小行列式は $I_*^+$ に属する。
+各非零小行列式は $x$ のみの通常十次同次式であるから、そのまま
+$I_*^+$ の通常次数の初期イデアルに属する。
+
+全通常二次障害には $xx$ 型七式、$xy$ 型四十九式、$yy$ 型二十四式が含まれる。
+$y=0$ 上では、上の十次式を併せると $x\in Z_*$ が必要となり、次元は高々十一である。
+$y\ne0$ 上では、第\ref{sec:fivefold-qstar-positive}節の四つの $y$ 直線に限られ、
+$xy$ 型の $x$ に関する階数は $16,16,15,17$ である。
+従ってこれらの層の次元は高々 $7,7,8,6$、いずれも十一以下である。
+接錐と局所環の次元は等しいので、原点の全正模型の局所次元は高々十一となる。
+正のgradingにより全成分は原点を通るため、$\dim P_*^+\le11$ である。
+
+全三十三法模型を零重み四座標で割ると、この正模型の完成になる。
+四元での商は次元を高々四しか下げないので、全法模型の次元は高々十五である。
+定理\ref{thm:fivefold-qstar-full-model}の九つの滑らかな軌道因子を戻すと上界二十四を得る。
+下界十七は、定理\ref{thm:fivefold-qstar-known-components}の真正十七次元成分の包含による。
+この証明は通常初期イデアルの包含による次元上界であり、有限jetから全局所環を同定していない。
+\end{proof}
+
+\paragraph{再現と残る問題}
+\path{scripts/verify_fivefold_qstar_compatibility.py} は全137式を毎回再構成し、
+非空開のブロック消去、全Jacobiを満たす開の点、
+整数切断の単射性、有理syzygyを定義する2002次小行列式、
+五次Macaulay行列の3003次小行列式を検証する。
+証明書 \path{certificates/fivefold_qstar_compatibility.json} は切断と列選択を保持する。
+巨大な有理syzygy列や全拡大小行列式の展開を入力として保存しない。
+全零重み依存を持つ相対模型の準素分解、既知成分の局所枝の認識、
+未知の成分を含めた尽性と正確な局所次元は未決である。

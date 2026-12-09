@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-09",
+  "version": "v0.48",
+  "constant_order": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+  ],
+  "Delta": "-4*A*C + B**2",
+  "K": "-4*A*C*J + A*G**2 - 2*A*G*H + A*H**2 + B**2*J - B*E*G + B*E*H + B*F*G - B*F*H + C*E**2 - 2*C*E*F + C*F**2",
+  "covariance": {
+    "Delta": "det(g)^4*Delta",
+    "K": "lambda^2*det(g)^5*K",
+    "nu": "lambda*det(g)*g*nu"
+  },
+  "Delta_and_K_shear_invariant": true,
+  "incidence_matrix_left_GL2_and_right_invertible_covariance_verified": true,
+  "normal_form_K": "h+y*z",
+  "normal_form_capture_closed_ideal": [
+    "x*z",
+    "w*x",
+    "y*z",
+    "w*y"
+  ],
+  "normal_form_pairwise_resultants": [
+    "w*y",
+    "x*z",
+    "w**2*x**2 - 3*w*x*y*z + w*y**3 + x*z**3"
+  ],
+  "one_parameter_degenerations": [
+    {
+      "side": 1,
+      "nonzero_upper_entries": {
+        "(0, 2)": "1",
+        "(0, 3)": "epsilon**3*x/rho0",
+        "(1, 3)": "epsilon*y/rho0",
+        "(3, 4)": "1"
+      }
+    },
+    {
+      "side": -1,
+      "nonzero_upper_entries": {
+        "(0, 2)": "1",
+        "(1, 4)": "epsilon*z/rho0",
+        "(2, 4)": "epsilon**3*w/rho0",
+        "(3, 4)": "1"
+      }
+    }
+  ],
+  "rank_four_independent_obstructions": [
+    {
+      "name": "Delta_zero",
+      "constant_coefficients": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "rank": 4,
+      "in_C8": true,
+      "Delta": "0",
+      "K": "1"
+    },
+    {
+      "name": "K_zero",
+      "constant_coefficients": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rank": 4,
+      "in_C8": true,
+      "Delta": "1",
+      "K": "0"
+    },
+    {
+      "name": "outside_C8_Q000",
+      "constant_coefficients": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "rank": 4,
+      "in_C8": false,
+      "Delta": "1",
+      "K": "1"
+    },
+    {
+      "name": "captured_outside_Omega8_and_Xi8",
+      "constant_coefficients": [
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "rank": 4,
+      "in_C8": true,
+      "Delta": "1",
+      "K": "1"
+    }
+  ],
+  "captured_orbit_families": [
+    "q(theta,1,0,0,1), theta arbitrary",
+    "q(1,0,0,0,1)",
+    "qstar"
+  ],
+  "capture_locus": "C8 intersect D(Delta*K)",
+  "C8_definition": "the three binary quadratics given by columns of M have a common root in P1",
+  "C8_irreducible_dimension": 8,
+  "full_G_closure_intersection_identity": "closure(H*q) intersect W0 = closure(L*q), for constant q",
+  "proofs_in_manuscript": [
+    "full-G evaluation identity",
+    "valuation necessity and 1-PS sufficiency",
+    "incidence irreducibility and dimension",
+    "normal-form completeness"
+  ],
+  "scheme_warning": "C8 means the reduced closed set; no claim that a selected resultant ideal is radical",
+  "no_universal_rank_four_constant_capture": true,
+  "no_universal_component_capture_claim": true,
+  "formal_proof_assistant_used": false,
+  "source_sha256": {
+    "scripts/verify_fivefold_qstar_capture.py": "79e6bcdda2c5825861ca6d5edb22d6cb9dacd6d3b812788500e2e40eb5747dad",
+    "scripts/verify_fivefold_e_zero_constants.py": "28706535b3b3bebdf67bdcd49bbb822c49f0a5136698730036bb18fe0833d4eb",
+    "scripts/verify_fivefold_constant_core.py": "7227a3250369366ba0b68cdb197a30a3eadfc4cfcff0f90ab44c2cec62861e95"
+  }
+}

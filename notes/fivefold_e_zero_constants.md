@@ -1,6 +1,6 @@
 # E型零固有値層の二成分と定数空間の正確な交叉
 
-2026-12-09 / v0.47
+2026-12-09 / v0.48
 
 証明の正本は [主原稿の定数交叉節](../papers/sections/fivefold-e-zero-constants.tex)
 （節ラベル sec:fivefold-e-zero-constants）。
@@ -309,5 +309,5 @@ A=E=J=1,\qquad B=C=D=F=G=H=I=0
 1. 定数層に沿う**全Poissonスキームのprimary構造と厚み**。
    今回決めた被約成分との通常交叉を、全Jacobiスキームの交叉と取り違えない。
 2. **q*の全相対準素分解と未知成分の捕捉**。
-   [全33法137式](fivefold_qstar_local.md) は証明済みで、既知34rank4成分は全てq*を通る。全接から枝数を推定しない。
+   [全33法137式](fivefold_qstar_local.md) は証明済みで、既知35rank4成分は全てq*を通る。全接から枝数を推定しない。
 3. Ω8のrank4全軌道とΞ6の4軌道は分類済みとして使い、他の定数層・水平零rank2全体と未知成分の捕捉を調べる。

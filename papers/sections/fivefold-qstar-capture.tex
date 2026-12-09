@@ -1,0 +1,213 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-09 / v0.48
+\section{五様体の全定数空間における共通代表への退化}
+\label{sec:fivefold-qstar-constant-capture}
+
+定数点の軌道閉包が $q_*$ を含むことと、その点を含むPoisson成分が
+$q_*$ を含むことは異なる。ここでは前者を全 $W_0$ 上で決定する。
+結論は、一般の階数四の定数点から $q_*$ への退化が存在しないことも示す。
+
+定数係数 $A,\ldots,J$ と $\mathcal M$ は
+\eqref{eq:fivefold-E-zero-constant-varieties}の記法を用いる。
+\begin{equation}\label{eq:fivefold-capture-relative-invariants}
+ \nu_1=E-F,\qquad \nu_2=G-H,\qquad
+ \Delta=B^2-4AC,\qquad
+ \mathcal K=\Delta J+C\nu_1^2-B\nu_1\nu_2+A\nu_2^2
+\end{equation}
+と置く。また、$\mathcal M$ の三列を二元二次形式として
+\[
+ Q_0=A\xi^2+B\xi\eta+C\eta^2,\qquad
+ Q_1=-F\xi^2-(H+G)\xi\eta-I\eta^2,\qquad
+ Q_2=D\xi^2+(E+F)\xi\eta+G\eta^2
+\]
+と読み、三形式が $\mathbf P^1$ 上で共通零点を持つ被約閉部分を
+$\mathcal A_*\subset W_0$ とする。
+零形式がある場合も、この共通零点による定義をそのまま用いる。
+
+\begin{lemma}\label{lem:fivefold-capture-covariants}
+$\mathcal A_*$ は既約八次元の $L$ 不変閉部分である。
+集合としては、$\det\mathcal M=0$ と三対の二形式のresultantの消滅で定まる。
+$\Delta,\mathcal K$ はshear不変であり、$GL_2$ と垂直スカラーによって
+\[
+ \Delta\longmapsto\det(g)^4\Delta,\qquad
+ \mathcal K\longmapsto\lambda^2\det(g)^5\mathcal K
+\]
+と変換する。
+\end{lemma}
+
+\begin{proof}
+共通零点 $[\xi:\eta]$ を併記した接続多様体は
+\[
+ \{([\xi:\eta],q):Q_0(\xi,\eta)=Q_1(\xi,\eta)=Q_2(\xi,\eta)=0\}
+       \subset\mathbf P^1\times W_0
+\]
+である。$\mathcal M$ の九成分は最初の九定数係数の可逆な線形変換であるから、
+各 $[\xi:\eta]$ において三式は独立であり、これは $\mathbf P^1$ 上の階数七のベクトル束となる。
+射影が固有なので像は閉であり、既約性も従う。
+一般の像では三形式の線形包が、共通一次因子に任意の一次形式を掛けた二次元空間となる。
+その共通零点は一意であるため、像の次元は $1+7=8$ である。
+$\mathcal M$ の共変式 \eqref{eq:fivefold-E-zero-M-covariance} では、
+左因子は二元形式の可逆変数変換、右因子は三形式の可逆線形結合なので、共通零点の存在は保たれる。
+
+三形式が共通零点を持てば、$\det\mathcal M$ と三resultantは消える。
+逆に $\operatorname{rank}\mathcal M=2$ なら独立な二列を選べる。
+そのresultantの消滅から共通零点が存在し、残る列は二列の線形結合なので同じ点で消える。
+階数一以下なら、一つの二次形式の零点、または任意の点を選べばよい。
+ここで主張しているのは被約零点集合の記述であり、選択した四方程式が素idealを生成することではない。
+
+shearを $v=(s,t)^{\mathsf T}$ と書くと
+\[
+ \nu\longmapsto\nu+
+ \begin{pmatrix}2A&B\\B&2C\end{pmatrix}v,\qquad
+ J\longmapsto J+\nu^{\mathsf T}v+As^2+Bst+Ct^2
+\]
+である。$\Delta\ne0$ 上では、対称行列
+$S_0=\left(\begin{smallmatrix}A&B/2\\B/2&C\end{smallmatrix}\right)$ を用いて
+\[
+ \frac{\mathcal K}{\Delta}
+       =J-\frac14\nu^{\mathsf T}S_0^{-1}\nu
+\]
+と平方完成できる。従って $\mathcal K$ はshear不変であり、多項式恒等式として全空間へ延びる。
+線形部分では $\nu\mapsto\lambda\det(g)g\nu$ であり、
+二元二次形式の変換と合わせると表示した相対不変式を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-qstar-full-constant-capture}
+任意の定数双ベクトル $q\in W_0$ について
+\begin{equation}\label{eq:fivefold-full-constant-closure-evaluation}
+ \overline{H\cdot q}\cap W_0
+       =\overline{G\cdot q}\cap W_0
+       =\overline{L\cdot q}
+\end{equation}
+が集合として成立する。さらに
+\begin{equation}\label{eq:fivefold-qstar-constant-capture-criterion}
+ q_*\in\overline{H\cdot q}
+ \quad\Longleftrightarrow\quad
+ q\in\mathcal A_*\cap D(\Delta\mathcal K)
+\end{equation}
+である。右辺の点は自動的に階数四である。
+従って捕捉可能な定数点の集合は、既約八次元閉部分 $\mathcal A_*$ の非空開部分である。
+\end{theorem}
+
+\begin{proof}
+まず全群の閉包と線形群の閉包を区別して比較する。
+定数テンソルの非零スカラー倍は一様チャート拡大で実現されるから $Hq=Gq$ である。
+$g(o)$ が表示チャート内に入る $g\in G$ の集合は、単位元を含む稠密開である。
+この開では $g=t_{g(o)}h$, $h(o)=o$ と分解できる。
+並進は定数 $q$ を固定し、全原点安定化群の一次jet像は $L$ なので、
+$g^*q$ の原点評価は $Lq$ に属する。
+原点評価は大域テンソル空間上の線形写像であり、従って連続である。
+ゆえに全軌道閉包の原点評価は $\overline{Lq}$ に入る。
+特にその点自体が定数なら、この評価は同じ点であるから左辺から右辺への包含を得る。
+逆包含は $L\subset G$ から従う。
+この議論は、軌道中のテンソルが一般に非定数となることを許している。
+別チャートを通る全群の退化も評価の連続性に含まれる。
+
+$q_*$ の水平判別式は一であり、$\Delta=0$ は $L$ 不変閉条件である。
+従って $q_*\in\overline{Lq}$ なら $\Delta(q)\ne0$ が必要である。
+以下では水平半単純な五正規形
+\[
+ q=q(x,y,z,w,h)
+  =e_a\wedge e_c+x e_a\wedge e_d+y e_b\wedge e_d
+                  +z e_b\wedge e_e+w e_c\wedge e_e+h e_d\wedge e_e
+\]
+を用いる。この表示では
+\[
+ \Delta=1,\qquad \mathcal K=h+yz,\qquad
+ Q_0=\xi\eta,\quad
+ Q_1=-y\xi^2-z\xi\eta-w\eta^2,\quad
+ Q_2=x\xi^2+y\xi\eta+z\eta^2.
+\]
+従って $q\in\mathcal A_*$ となる条件は正確に
+\begin{equation}\label{eq:fivefold-capture-two-planes}
+ (x=y=0)\quad\text{または}\quad(z=w=0)
+\end{equation}
+である。この条件の下では $yz=0$ なので $\mathcal K=h$ となる。
+
+閉包への必要性を確認する。
+$q_*$ を特殊点、$Lq$ の点を一般点とする一変数形式曲線を取り、必要なら有限基底変換する。
+特殊点の判別式が非零なので、水平成分の標準化と二shearによる五正規形への簡約を
+étale局所に正則に選べる。特殊点では恒等変換を選ぶ。
+一般点の正規形は、固定した $(x,y,z,w,h)$ に残余トーラスと対合を作用させた点である。
+有限基底変換と対合の選択後、一般点の係数を
+\[
+ (\lambda t^3x,\lambda ty,\lambda t^{-1}z,\lambda t^{-3}w,\lambda^2h)
+\]
+と書ける。$\lambda,t$ は曲線の分数体の非零元である。
+最後の係数が一へ収束するため、$h\ne0$ かつ $\operatorname{ord}(\lambda)=0$ である。
+非零の $x$ または $y$ が消えるには $\operatorname{ord}(t)>0$ が必要であり、
+非零の $z$ または $w$ が消えるには $\operatorname{ord}(t)<0$ が必要である。
+両側の係数が同時に非零なら矛盾する。
+全ての混合係数が零の場合も含め、必要条件は正確に
+\eqref{eq:fivefold-capture-two-planes}と $h\ne0$ となる。
+
+逆に $z=w=0,h\ne0$ なら、定数 $\lambda$ を $\lambda^2h=1$ と選び、
+$t=\varepsilon$ と置けば
+\[
+ q(\lambda\varepsilon^3x,\lambda\varepsilon y,0,0,1)
+       \longrightarrow q_*
+\]
+となる。$x=y=0$ の場合は $t=\varepsilon^{-1}$ を使えばよい。
+従って必要条件は十分でもある。
+五正規形の階数条件は $(y,z,h-xw)\ne(0,0,0)$ であり、
+上の条件では $h-xw=h\ne0$ なので階数四である。
+共変性と補題から全十係数による判定式と次元の主張が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-captured-constant-orbits}
+$q_*$ へ退化できる定数点の全 $G,H$ 同型類は、次の表示で重複なく尽くされる。
+\[
+ \begin{array}{c|c|c}
+ \text{代表}&\text{パラメータの同値条件}&\dim Gq\\\hline
+ q(\theta,1,0,0,1)&\theta\in\C,\quad\theta=\theta'&10\\
+ q(1,0,0,0,1)&\text{一軌道}&10\\
+ q_*&\text{一軌道}&9
+ \end{array}
+\]
+\end{corollary}
+
+\begin{proof}
+対合により $z=w=0$ としてよい。
+$y\ne0$ なら $\lambda^2h=1$, $\lambda ty=1$ と正規化でき、
+残る係数は $\theta=xh/y^3$ となる。
+残余トーラスと対合は、この正規化後の値をさらに同一視しない。
+$y=0,x\ne0$ なら $x=h=1$ とでき、$x=y=0$ なら $q_*$ となる。
+全群同型の尽性と軌道次元は定理\ref{thm:fivefold-constant-semisimple-orbits}から従う。
+\end{proof}
+
+\paragraph{各条件の必要性と成分捕捉への制約.}
+三条件はいずれも階数四の範囲で独立に必要である。
+\[
+\begin{array}{c|c|c|c}
+ q& q\in\mathcal A_*&\Delta&\mathcal K\\\hline
+ e_a\wedge e_b+e_c\wedge e_d&\text{はい}&0&1\\
+ e_a\wedge e_c+e_b\wedge e_d&\text{はい}&1&0\\
+ Q_{000}=e_a\wedge e_c+e_b\wedge e_d+e_b\wedge e_e&\text{いいえ}&1&1
+\end{array}
+\]
+一方、$q(1,1,0,0,1)$ は $q_*$ へ退化できるが $\Omega_8$ にも $\Xi_8$ にも属さない。
+従って捕捉集合の判定は、これらの既知定数交叉の内部だけでは尽くされない。
+$\Omega_8$ の階数四の全軌道のうち $q_*$ を捕捉するのは、
+$q_*$ 自身と $q(1,0,0,0,1)$ の二軌道だけである。
+特に一般の $P_\kappa$、水平非零冪零層、水平零層からの逆向き捕捉は存在しない。
+
+任意のPoisson構造の一般点評価を階数四の定数へ縮約できることだけでは、
+未知成分が $q_*$ を通ることは結論できない。
+成分内の構造や評価点を動かして $\mathcal A_*\cap D(\Delta\mathcal K)$ に入ること、
+またはそのような評価退化の存在を別に証明する必要がある。
+評価点が無限遠へ動く退化は排除していない。
+この定理が排除するのは、固定した一つの定数点から条件を満たさずに $q_*$ へ退化する可能性である。
+
+定理\ref{thm:fivefold-EF-exact-constant-intersections}で決定する
+$F$ 型成分の定数交叉は $\mathcal A_*$ 全体を含む。
+実際、その水平半単純正規形での条件 $xz^3+y^3w=0$ は
+\eqref{eq:fivefold-capture-two-planes} 上で恒等的に成立する。
+$\mathcal A_*\cap D(\Delta\mathcal K)$ が $\mathcal A_*$ に稠密であり、
+$F$ 型成分の定数交叉が閉であることから包含が従う。
+
+\paragraph{検算の範囲.}
+全十定数係数の $\Delta,\mathcal K$ の共変式、$\mathcal M$ の全 $L$ 共変式、
+五正規形での共通根条件、両平面からの明示一次元退化、三つの独立な階数四反例を
+\path{scripts/verify_fivefold_qstar_capture.py} で検算し、\path{certificates/fivefold_qstar_capture.json} と照合する。
+全群の閉包と評価の等式、形式曲線の付値による必要性、接続多様体の既約性は本文の証明による。
+形式証明器は用いていない。

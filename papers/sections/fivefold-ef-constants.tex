@@ -1,0 +1,248 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-09 / v0.48
+\section{E・F・E'成分の通常の定数交叉}
+\label{sec:fivefold-EF-constant-intersections}
+
+本節では、残っていた $C^E_{15},C^F_{15},C^{E'}_{15}$ の定数交叉を決める。
+$E,E'$ は全定数空間を含む。一方、$F$ の交叉は整な十次超曲面であり、
+その半単純部分の横断模型には非正規な三次元トーリック多様体が現れる。
+定数係数 $A,\ldots,J$ と $\mathcal M$ は
+式\eqref{eq:fivefold-E-zero-constant-varieties}の順序とする。
+
+\subsection{二元形式から構成する十次相対不変式}
+
+\begin{align*}
+ U&=A\xi^2+B\xi\eta+C\eta^2,&\Delta&=B^2-4AC,\\
+ T&=D\xi^3+(E+2F)\xi^2\eta+(2G+H)\xi\eta^2+I\eta^3,&
+ \nu&=(E-F,G-H)
+\end{align*}
+と置き、次の三次形式と相対不変式を定める。
+\begin{align}
+ R&=\Delta T+U\{(-B\nu_1+2A\nu_2)\xi+(B\nu_2-2C\nu_1)\eta\},\notag\\
+ m&=-\det\mathcal M,\qquad r=-\operatorname{Res}(U,T),\notag\\
+ \Phi&=2r^2-3\Delta rm+\frac34\Delta^2m^2
+                         -\frac{\operatorname{Disc}(R)}{108\Delta}.
+ \label{eq:fivefold-F-constant-decic}
+\end{align}
+resultantは次数二・三の斉次二元形式の規約で取る。
+$\operatorname{Disc}(R)$ は通常の三次式の判別式である。
+
+\begin{lemma}\label{lem:fivefold-F-decic-polynomial}
+$\operatorname{Disc}(R)$ は $\Delta$ で割り切れ、$\Phi$ は
+$A,\ldots,I$ の十次多項式である。$J$ には依存しない。
+$L$ のshear部分は $\Phi$ を固定し、線形部分では
+\[
+               \Phi\longmapsto\lambda^4\det(g)^{18}\Phi
+\]
+となる。さらに
+\begin{equation}\label{eq:fivefold-F-decic-normal}
+ \left.\Phi\right|_{A=C=E=H=0}=B^6(DG^3+F^3I)
+\end{equation}
+であり、$\Phi$ は $\C[A,\ldots,J]$ の既約多項式である。
+\end{lemma}
+
+\begin{proof}
+$\Delta=0$ 上では $U$ は平方一次形式であり、$R$ は $U$ の倍数となる。
+従って $\operatorname{Disc}(R)$ はこの既約二次超曲面上で消えるため、
+$\Delta$ で割り切れる。式\eqref{eq:fivefold-F-constant-decic}の全項は
+水平係数について六次、混合係数について四次である。
+shearでは $T\mapsto T+(t\xi-s\eta)U$、
+$\nu\mapsto\nu+\left(\begin{smallmatrix}2A&B\\B&2C\end{smallmatrix}\right)(s,t)^{\mathsf T}$
+となるので $R$ は不変である。$m,r$ も不変である。
+線形部分については $\Delta,m,r$ の指標がそれぞれ
+$\det(g)^4,\lambda^2\det(g)^5,\lambda^2\det(g)^9$、
+$\operatorname{Disc}(R)$ の指標が $\lambda^4\det(g)^{22}$ となり、表示した指標を得る。
+これらの恒等式は七つの線形Lie方向でも独立に確認でき、
+対角三方向の固有値は $18,18,-20$、四つの冪零方向の微分は零である。
+
+$A=C=E=H=0$ とすると $m=B(DI-FG)$、$r=B^3DI$、
+$R=B^2(D\xi^3+3F\xi^2\eta+3G\xi\eta^2+I\eta^3)$ であり、
+三次判別式の公式から式\eqref{eq:fivefold-F-decic-normal}が従う。
+$DG^3+F^3I$ は $D$ について一次で、係数 $G^3,F^3I$ が互いに素なので既約である。
+$\Delta\ne0$ 上では水平成分と二shearを用いてこの正規形へ移せる。
+$L$ と正規形の零点集合の積からこの開内の $V(\Phi)$ への全射があり、
+$L$ は連結なのでその像も既約である。
+正規形の式は一般点で単純に消える。
+一方、$A=I=1$、残りの最初の九係数を零にすると $\Delta=0$ かつ $\Phi=2$ となる。
+従って $\Delta$ は因子ではなく、$\Delta=0$ 内にだけ支えられる超曲面成分もない。
+これで全空間における既約性と重複度一が従う。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-EF-exact-constant-intersections}
+通常のscheme交叉として
+\[
+ C^E_{15}\cap W_0=W_0,\qquad
+ C^{E'}_{15}\cap W_0=W_0,\qquad
+ C^F_{15}\cap W_0=V(\Phi)
+\]
+が成り立つ。最後の交叉は整な九次元十次超曲面である。
+従って全 $W_0$ を含む認証済み成分は二十八となる。
+\end{theorem}
+
+\begin{proof}
+固定した表示元の全チャート評価と七つの線形等方方向を合わせる。
+点 $(a,b,c,d,e)=(1,0,0,1,0)$ において、次の正確な小行列式を得る。
+\[
+\begin{array}{c|c|r}
+ \text{表示元}&\text{微分階数}&\text{非零小行列式}\\\hline
+ \Pi_E(1,2)&10&-2351752292597760\\
+ q_{E'}(1/2)&10&-100/1594323\\
+ \Pi_F(1,2)&9&145920
+\end{array}
+\]
+$q_{E'}(w)$ は第\ref{sec:fivefold-f-minus-component}節の有理曲線である。
+列の順序は七つの $L$ 方向、その後に五つのチャート座標方向とし、
+上二行では列 $(0,1,2,3,4,5,6,7,8,10)$、
+最終行では列 $(0,\ldots,8)$ と上三角係数の行 $(0,1,2,3,4,5,6,7,9)$ を使う。
+全行列を検証書に収める。
+定数縮約と閉性により評価の $L$ 飽和は対応する定数交叉に含まれるので、
+最初の二つは全 $W_0$ に一致する。
+
+$F$ の上界には全パラメータの評価恒等式を使う。その十係数は
+\begin{align*}
+ A=C&=2b,& B&=2(a+c),\\
+ D&=2b(v+2)+u,& E&=2b(v+1)+u,\\
+ F=G&=(a+c)(v+2)+b,&H&=2b(v+1)-u,\\
+ I&=2b(v+2)-u,&J&=(a+c)(v+2)+2b-d+e.
+\end{align*}
+これらを式\eqref{eq:fivefold-F-constant-decic}へ代入すると
+$\Phi=0$ が $\Q[a,b,c,d,e,u,v]$ 上で恒等的に成立する。
+全原点安定化群の一次jetが $L$ に入ることを用いると、
+表示二平面の全 $H$ 飽和の原点評価も $V(\Phi)$ に含まれる。
+その飽和は $C^F_{15}$ に稠密なので、閉性から
+$C^F_{15}\cap W_0\subset V(\Phi)$ を得る。
+表の九次小行列式と $V(\Phi)$ の整九次元性により、逆包含も従う。
+最後に補題\ref{lem:fivefold-constant-intersection-grading}から各通常交叉自体が整であり、
+集合としての等式は表示したscheme等式となる。
+これまでの二十六成分に $E,E'$ を加えると二十八となる。
+\end{proof}
+
+半単純正規形での $F$ の条件は、簡潔に
+\[
+                        xz^3+y^3w=0
+\]
+と書ける。実際、$b=c=d=0,a=1$、
+$u=2x,v=2y-2,e=2h-2y+2x^2$ と選び、水平係数で割って二shearを施すと、
+全係数で $q(x,y,y,-x,h)$ が得られる。
+
+\subsection{F型交叉の半単純横断模型の正規化}
+
+ここでは水平判別式非零の五正規形の横断模型だけを扱う。
+$r=-w$ と置き、自由変数 $h$ を一旦除くと、その環は
+\[
+ A=\C[x,r,y,z]/(xz^3-ry^3)
+\]
+である。以下の正規化と導手はこの三次元環に関する結果であり、
+全十係数の定数交叉や元のPoisson成分の正規化全体を与えるものではない。
+
+\begin{proposition}\label{prop:fivefold-F-transverse-normalization}
+$A$ の正規化は
+\[
+ B=\C[a^3c,a^2bc,ab^2c,b^3c,ad,bd]
+       =A[p,q],
+\]
+ただし
+\[
+ x=a^3c,\quad p=a^2bc,\quad q=ab^2c,\quad r=b^3c,
+ \quad y=ad,\quad z=bd
+\]
+である。$B$ は有理正規scroll $S(3,1)$ のアフィン錐であり、
+\[
+ B\simeq\C[x,p,q,r,y,z]\big/
+ I_2\begin{pmatrix}x&p&q&y\\p&q&r&z\end{pmatrix}.
+\]
+$A\subset B$ の導手は正確に
+\[
+ \mathfrak c=\{f\in A:fB\subset A\}=(y,z)^2A=(y,z)^2B
+\]
+である。
+\end{proposition}
+
+\begin{proof}
+$A$ は表示した単項式部分環へ埋め込まれる。
+実際、$x,y,z$ の指数ベクトルは一次独立であり、
+四生成元間の核は既約な一式 $xz^3-ry^3$ である。
+$B$ 内では
+\[
+ p^2=xq,\qquad q^2=rp,\qquad pq=xr
+\]
+だから $B=A+Ap+Aq$ であり、特に $B$ は有限 $A$ 加群である。
+分数体では $p=xz/y$, $q=xz^2/y^2$ なので、拡大は双有理である。
+
+$\C[a,b,c,d]$ に重み $(1,1,-3,-1)$ の $\mathbb G_m$ 作用を入れる。
+不変単項式 $a^ib^jc^kd^\ell$ の指数条件は
+\[
+ i+j=3k+\ell.
+\]
+$a,b$ の指数を、$c$ 一個につき三個、$d$ 一個につき一個へ分配すれば、
+全不変単項式は表示した六生成元の積になる。
+従って $B=\C[a,b,c,d]^{\mathbb G_m}$ である。
+この環は正規である。実際、$\operatorname{Frac}(B)$ の元が $B$ 上整なら
+多項式環上も整なので、その正規性から多項式環に属する。
+その元は不変だから $B$ に属する。
+よって有限双有理な $B$ は $A$ の正規化である。
+
+六個の二次小行列式は単項式表示の下で消える。
+辞書式順序 $x>p>q>r>y>z$ では、これら自身がGr\"obner基底となり、
+先頭単項式は
+\[
+ xq,\ xr,\ xz,\ pr,\ pz,\ qz
+\]
+である。従って初期idealは平方因子を持たない単項式で生成され、元のidealは根基的である。
+その零点集合は単項式表示の像と一致する。
+実際、行列の第一行が非零なら第二行はその $t$ 倍であり、
+$(a,b,c,d)=(1,t,x,y)$ と取ればよい。
+第一行が零なら $(a,b,c,d)=(0,1,r,z)$ と取れる。
+従って零点集合は既約で、六小行列式は素idealを生成する。
+これは表示したscroll錐の座標環を与える。
+
+最後に導手を計算する。
+$c,d$ の指数 $(k,\ell)$ を固定すると、$B$ に現れる $a$ の指数は
+$0\le i\le3k+\ell$ の全整数であり、$A$ に現れる指数は
+\begin{equation}\label{eq:fivefold-F-conductor-semigroup}
+ \bigcup_{m=0}^k\bigl([3m,3m+\ell]\cap\mathbf Z\bigr)
+\end{equation}
+である。$\ell\ge2$ ではこの和集合は全区間を埋める。
+従って $d$ 次数二以上の全単項式は $A$ に入り、その部分は $(y,z)^2A$ である。
+これは $B$ のidealでもある。より直接には、
+$y^2,yz,z^2$ に $p,q$ を掛けた六積は順に
+\[
+ xyz,\ xz^2,\ ry^2,\ xz^2,\ ry^2,\ ryz
+\]
+となるから $(y,z)^2A\subset\mathfrak c$ である。
+
+逆に $\ell=0$ の $A$ 単項式の $a$ 指数は $0\pmod3$ であり、
+$p$ または $q$ を掛けると $A$ に存在しない指数となる。
+$\ell=1$ では許される指数は $0,1\pmod3$ である。
+前者に $p$、後者に $q$ を掛けると $2\pmod3$ の欠損指数となる。
+単項式は線形独立であり、固定した $p$ または $q$ の乗算で異なる指数が相殺することはない。
+従って導手の元に $d$ 次数零または一の項は現れず、導手は正確に $(y,z)^2A$ である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-F-component-nonnormal}
+$F$ 型成分の通常の定数交叉は非正規であり、
+元の被約大域Poisson成分 $C^F_{15}$ 自体も非正規である。
+\end{corollary}
+
+\begin{proof}
+$A$ の特異台は $y=z=0$ であり、これは余次元一である。
+また、上の正規化と真の導手からも $A$ が非正規と分かる。
+水平半単純開では、水平正規化とshearをétale局所に正則に選べるため、
+定数交叉はこの三次元模型、自由変数 $h$、五つの平滑方向の積に局所的に還元される。
+正規性はétale局所で保たれるので、全定数交叉も非正規である。
+
+$R=\mathcal O(C^F_{15})$ とすると、$R$ は非負次数付き整域であり、
+通常の定数交叉の座標環は非負gradingの交叉補題により $R_0$ である。
+もし $R$ が正規なら $R_0$ も正規となる。
+実際、$u\in\operatorname{Frac}(R_0)$ が $R_0$ 上整なら $R$ 上も整なので $u\in R$ であり、
+さらに次数零の不変元であるため $u\in R_0$ となる。
+これは先に得た定数交叉の非正規性に反する。
+従って被約成分自体も非正規である。
+この結論は、元の成分の全正規化・全導手・全局所環を同定するものではない。
+\end{proof}
+
+\paragraph{再現と適用範囲.}
+\path{scripts/verify_fivefold_ef_constants.py} は二元形式から十次式を再生成し、
+判別式の正確な除算、相対不変性、全パラメータ評価恒等式、
+三つの有理評価小行列式、横断正規化の六小行列式・Gröbner基底・導手の六積を確認する。
+展開済み二百七項を入力とせず、全Poissonスキームの準素的な厚みもこの交叉からは推定しない。

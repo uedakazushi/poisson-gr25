@@ -1,6 +1,6 @@
 # Ω8の階数4全軌道とΞ6の境界
 
-2026-12-09 / v0.47
+2026-12-09 / v0.48
 
 定数係数A,…,JとΞ6⊂Ω8は [定数交叉](fivefold_e_zero_constants.md) の記法を使う。
 証明の正本は [境界軌道の原稿](../papers/sections/fivefold-e-zero-boundary.tex)
@@ -82,5 +82,15 @@ rank4部分に限る閉包関係はq*→N*→R_lとq*→R_c→R_lの二経路で
 全群還元と軌道の尽性には本文の群論を併用する。
 
 rank4 Ω8の軌道分類を、全Poissonスキームの成分分類やq*捕捉定理へ読み替えない。
-次は [q*の全33相対模型](fivefold_qstar_local.md) の局所枝との対応、他成分の定数交叉、
+次は [q*の全33相対模型](fivefold_qstar_local.md) の局所枝との対応、既知成分の定数交叉の比較、
 Ω8外の定数層と水平零rank2層を扱う。
+
+## 全定数点からq*への捕捉判定
+
+全W0の点qについてcl(Hq)∩W0=cl(Gq)∩W0=cl(Lq)であり、q*∈cl(Hq)の必要十分条件は **q∈A*∩D(ΔK)** である。Δ=B²−4AC、ν=(E−F,G−H)、K=ΔJ+Cν1²−Bν1ν2+Aν2²、A*はMの三列を二元二次形式として読んだ共通P1零点の存在条件である。A*は既約8次元。det Mと三resultantは集合を定義するが、この四式が素idealを生成するとは主張しない。
+
+半単純五正規形では、必要十分条件はh≠0かつ(x=y=0またはz=w=0)。捕捉可能な全G/H軌道はq(θ,1,0,0,1)（θ∈Cで同値はθ一致）、q(1,0,0,0,1)、q*で尽くされる。特にQ000はrank4でもq*へ退化しない。Ω8のrank4全軌道中では後二軌道だけが捕捉可能であり、一般Pκや非半単純層からの逆向き捕捉はない。
+
+証明は [全定数捕捉](../papers/sections/fivefold-qstar-capture.tex) の `thm:fivefold-qstar-full-constant-capture` と `cor:fivefold-captured-constant-orbits`。全Gの別チャートを通る退化は原点評価の連続性で扱い、必要性はétale水平正規化と形式曲線の付値から得る。検証器は [verify_fivefold_qstar_capture.py](../scripts/verify_fivefold_qstar_capture.py)。
+
+この結果により、一般点評価を任意のrank4定数へ縮約するだけでは未知成分捕捉を証明できない。成分内の構造・評価点を動かして捕捉集合に入ることが次の課題となる。Fの定数交叉V(Φ)はA*全体を含む（[E/F交叉](fivefold_ef_constants.md)）。
