@@ -6,7 +6,7 @@
 
 E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成分は `sec:fivefold-e-zero-components`、両被約成分の正確な定数交叉Ξ6⊂Ω8・定数軌道・q*の全接と全群は `sec:fivefold-e-zero-constants`、θ_E=±1の全uの完成環とE/E′/V帰属は `sec:fivefold-e-resonance` にある。全実族・初期idealの両包含・同時平坦化・全Euler共役・全群不変閉条件を併用する。
 
-`sec:fivefold-qstar-geometry` では既知35rank4成分のq*通過、L/V/L′の通常の定数交叉Ξ8、全定数接層を証明する。`sec:fivefold-qstar-full-local` は零重み4方向を保つ全33法137式の完成環表示と非被約・非CM性、`sec:fivefold-qstar-positive` は全29正模型・7二次CI・三次延長障害・純重み2閉cutの全準素分解を与える。`sec:fivefold-qstar-pencils` は四pencilの全正則局所環・大域帰属と新17成分・下界36・通常交叉Ω8を与える。`sec:fivefold-qstar-compatibility` は有理syzygyによる全局所上界24と、重み4・5も保持する非空22変数開。`sec:fivefold-EF-constant-intersections` はE/E′の全W0包含・Fの十次交叉・横断正規化と導手・被約F成分の非正規性。`sec:fivefold-qstar-constant-capture` は全定数点からのq*捕捉の必要十分条件である。全相対準素分解と未知成分捕捉は未決である。
+`sec:fivefold-qstar-geometry` では既知34rank4成分のq*通過を示し、新17成分を加えた35成分の共通点は `cor:fivefold-thirtysix-components` で得る。同節はL/V/L′の通常の定数交叉Ξ8、全定数接層を証明する。`sec:fivefold-qstar-full-local` は零重み4方向を保つ全33法137式の完成環表示と非被約・非CM性、`sec:fivefold-qstar-positive` は全29正模型・7二次CI・三次延長障害・純重み2閉cutの全準素分解を与える。`sec:fivefold-qstar-pencils` は四pencilの全正則局所環・大域帰属と新17成分・下界36・通常交叉Ω8を与える。`sec:fivefold-qstar-compatibility` は有理syzygyによる全局所上界24と、重み4・5も保持する非空22変数開。`sec:fivefold-EF-constant-intersections` はE/E′の全W0包含・Fの十次交叉・横断正規化と導手・被約F成分の非正規性。`sec:fivefold-qstar-constant-capture` は全定数点からのq*捕捉の必要十分条件である。全相対準素分解と未知成分捕捉は未決である。
 
 ## 五部の役割
 

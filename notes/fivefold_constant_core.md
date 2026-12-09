@@ -1,6 +1,6 @@
-# 五様体の既知十九成分の共通定数退化
+# 五様体の基礎十九成分の共通定数退化
 
-2026-12-09 / v0.47
+2026-12-09 / v0.48
 
 ## 確定した結論と適用範囲
 
@@ -37,7 +37,7 @@ Q_{\alpha,\beta,\gamma}
 17\le\dim_{Q_{0,0,0}}\mathcal P_5\le24
 \]
 
-を得る。[E/F/E′三成分](fivefold_ef_geometry.md)、[L′成分](fivefold_lv_boundary.md)、[F+成分](fivefold_f_plus_local.md)、[T*型八成分](fivefold_skew_torus.md) もQ000を通る。現在の全成分数は **下界三十五**、Q000通過の認証数は三十二である。[E型の新16二成分](fivefold_e_zero_constants.md) はQ000と全W0を含まず、正確な定数交叉はΞ6⊂Ω8である。[共通点q*](fivefold_qstar_local.md) は既知rank4の34成分全てに属するが、未知成分までq*を通ることは未証明である。F+とT*型八成分は全評価微分の非零十次小行列式により全W0を含み、全W0包含の認証数は二十六となる。E′には全126係数の有理退化、L′には正fiberの原点への閉包を用いる。L/V/L′の通常の定数交叉は正確Ξ8。E/F/E′の全W0包含・定数交叉は未決である。通過成分が正確三十二個であること、\(L,V\) が \(W_0\) 全体を含むことはいずれも主張しない。
+を得る。[E/F/E′三成分](fivefold_ef_geometry.md)、[L′成分](fivefold_lv_boundary.md)、[F+成分](fivefold_f_plus_local.md)、[T*型八成分](fivefold_skew_torus.md) もQ000を通る。現在の全成分下界は36、Q000通過の認証数は32である。[E型の新16二成分](fivefold_e_zero_constants.md) と [q*の新17成分](fivefold_qstar_local.md) はQ000と全W0を含まず、通常の定数交叉はそれぞれΞ6、Ω8、Ω8である。既知rank4の35成分は全てq*を含むが、一般rank4の未知成分までq*を通ることは未証明である。一般rank2のGaussian成分はq*を含まない。全W0包含の認証数は28となり、[E/E′の優越評価とFの十次交叉](fivefold_ef_constants.md) も決定済みである。L/V/L′の通常の定数交叉は正確Ξ8。E′のQ000包含には全126係数の有理退化、L′には正fiberの原点への閉包も独立の証人として保持する。Q000通過成分が正確32個であること、\(L,V\) が \(W_0\) 全体を含むことはいずれも主張しない。
 
 証明は主原稿の `thm:fivefold-constant-common-core`、`lem:fivefold-constant-evaluation-dominance`、`prop:fivefold-constant-zero-base-obstruction`。再現資産は [検証器](../scripts/verify_fivefold_constant_core.py) と [証明書](../certificates/fivefold_constant_core.json)。原稿に証明があり、全係数恒等式・非零小行列式を厳密有理数演算または \(\mathbb Q(\sqrt2)\) 上で確認した。形式証明器による検証と包括的新規性確認は行っていない。
 

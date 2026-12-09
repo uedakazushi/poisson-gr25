@@ -156,7 +156,7 @@ python3 scripts/verify_fivefold_ef_component.py
 | `f_plus_geometry` | 全tでのEuler Jacobi、元の全十括弧、線形座標変換と有理Darboux変換の両逆、全Pfaffian・退化ideal、解析的第一積分、スカラー正規化 | 全t≠0,1の標準A5を扱い、有理導分の固有多項式から全中心C、Hamilton分布と指数多項式独立性から全アフィン葉。射影境界・全大域同型は未分類 |
 | `ef_component` | 実四族の全Jacobi、全接16標本、群行列と逆元の全126Euler作用、Cartan外積とL1への完全一致 | 全空間の正則点の成分唯一性でH飽和=Z1。excellentな局所整域の被約等次元完備化から元交点のZ1自体の正則性。低次元枝の尽性・全primary構造は `ef_full_local` とその本文で決定する |
 
-本文は `sec:fivefold-skew-torus`、`sec:fivefold-f-positive-resonance`、`sec:fivefold-f-plus-geometry`、`sec:fivefold-ef-component`。各証明書・現行ノートは同じ接尾語のファイルである。全8の評価優越性により全定数A10を含む成分数は26、既知rank4のQ000通過成分数は32、これらの三十三成分にE型の新16二成分を加えた現行下界は35である。
+本文は `sec:fivefold-skew-torus`、`sec:fivefold-f-positive-resonance`、`sec:fivefold-f-plus-geometry`、`sec:fivefold-ef-component`。各証明書・現行ノートは同じ接尾語のファイルである。全8の評価優越性を含むこの入力から全定数A10包含26成分が得られ、E/E′の優越評価を加えた現行の認証数は28である。Q000通過認証は32。E型新16二成分とq*の新17成分も含む現行の全成分下界は36であり、既知rank4の35成分は全てq*を通る。
 
 ## F正共鳴の一般二重成分とL′稠密軌道の全幾何
 
@@ -197,7 +197,7 @@ python scripts/verify_fivefold_lv_jump_local.py --singular /path/to/Singular
 python scripts/verify_fivefold_lv_jump_local.py --singular /path/to/Singular --export-uniform build/lv-jump-uniform.sing
 ```
 
-全127式を再構成し、19像・6法の三次消去、真正三次式、三つの実枝、二次元交叉上の一様な二次階数、全環のprimary分解、第三正fiber枝の全126方向での正則標本・G/H14/15を検証する。Singular 4.4.1を用いる。一様階数はQ(B)上の全行簡約と非零minor、重み作用により証明し、有限標本の一致だけで済ませない。実三枝のidealへの包含・一様階数・Nakayamaから全P+環(ab,rw,a²r,ar²)を得る。新C^{L′}_15の大域分離には、既知成分の一般軌道次元とL/Vの稠密軌道評価fiber成分唯一性を併用する。これらとF+までの25成分に、T*型8成分とE型新16二成分を加えた現行下界は35である。
+全127式を再構成し、19像・6法の三次消去、真正三次式、三つの実枝、二次元交叉上の一様な二次階数、全環のprimary分解、第三正fiber枝の全126方向での正則標本・G/H14/15を検証する。Singular 4.4.1を用いる。一様階数はQ(B)上の全行簡約と非零minor、重み作用により証明し、有限標本の一致だけで済ませない。実三枝のidealへの包含・一様階数・Nakayamaから全P+環(ab,rw,a²r,ar²)を得る。新C^{L′}_15の大域分離には、既知成分の一般軌道次元とL/Vの稠密軌道評価fiber成分唯一性を併用する。この構成とF+で得る25成分に、T*型8成分とE型新16二成分を合わせると35成分となる。q*の新17成分を含む現行下界は36であり、全体の整理は本書冒頭と課題別ノートを参照する。
 
 元D_E∩D_Fの全接19の交点は次で扱う。
 

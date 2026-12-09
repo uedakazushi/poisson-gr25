@@ -1,6 +1,6 @@
 # 零共鳴からの三つの二トーラス成分
 
-2026-12-08 / v0.31。
+2026-12-09 / v0.48。
 証明の正本は `papers/sections/fivefold-rho-zero-torus.tex`、
 `thm:fivefold-rho-zero-torus-local`、`thm:fivefold-rho-zero-torus-global`。
 本書では `q0=q_(-1/2)` とする。
@@ -88,7 +88,7 @@ pの全局所次元15から既存の次元16以上の成分には属さない。
 既存十五次元五成分は一般G安定化次元が1以下であり、本節の三成分と異なる。
 この三成分にSp4最大トーラス型の二成分を加えると、十七成分が得られる。
 後二成分と本節の三成分の分離は `fivefold_zero_global.md` に証明する。
-さらにk=1の新三成分を加えた現在の下界は二十（21,17×2,16×5,15×12）であり、`fivefold_one_positive.md` を参照する。
+k=1の新三成分を加えた二十成分（21,17×2,16×5,15×12）の構成は [全正fiber分解](fivefold_one_positive.md) による。追加成分を含む五様体全体の現行下界は [36成分](topics/fivefold.md) であり、全体の尽性は未決である。
 
 H一径数作用がQ(1)をQ(s²)へ移すため、三成分全てがq0を含む。
 q0自体の全局所次元15は [真正五次初期式](fivefold_rho_zero_completion.md) で確定する。

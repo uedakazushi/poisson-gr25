@@ -1,6 +1,6 @@
 # 零共鳴点の全十形式枝と正確六通過成分
 
-2026-12-08 / v0.31。
+2026-12-09 / v0.48。
 
 証明の正本は `papers/sections/fivefold-zero-exhaustion.tex`、
 `thm:fivefold-zero-ten-branches` と `thm:fivefold-zero-six-global`。
@@ -26,7 +26,7 @@ d=b=0側は `fivefold_zero_residual.md` を入力とする。
 
 この**六成分でq0を通る全大域成分を尽くす**。
 この十枝の尽性は既知六成分への帰属を確定するもので、新しい大域成分を加算しない。
-`fivefold_one_positive.md` の新三成分を含めた五様体全体の現在の下界は20であり、全体の尽性は未決である。
+本ノートで参照する構成と [k=1の新三成分](fivefold_one_positive.md) は、相異なる二十成分を与える。追加認証を含む五様体全体の現行下界は [36成分](topics/fivefold.md) であり、この点を通る六成分の尽性と全体の尽性は区別する。
 
 ## d=0,b非零の全ideal
 
