@@ -1,12 +1,12 @@
 # 公表用原稿の構成
 
-2026-12-10 / v0.50
+2026-12-10 / v0.51
 
 主原稿は [poisson-gr25.tex](poisson-gr25.tex) です。日本語 LuaLaTeX の本文を持つ総合原稿として、四・五・六様体の共通構成と証明依存を保持します。独立した別論文には分割していません。研究の再開は [研究方針](../00_research_plan.md) から、数学的な読み始めは次の表から選びます。
 
 E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成分は `sec:fivefold-e-zero-components`、両被約成分の正確な定数交叉Ξ6⊂Ω8・定数軌道・q*の全接と全群は `sec:fivefold-e-zero-constants`、θ_E=±1の全uの完成環とE/E′/V帰属は `sec:fivefold-e-resonance` にある。全実族・初期idealの両包含・同時平坦化・全Euler共役・全群不変閉条件を併用する。
 
-`sec:fivefold-qstar-geometry` では既知34rank4成分のq*通過を示し、新17成分を加えた35成分の共通点は `cor:fivefold-thirtysix-components` で得る。同節はL/V/L′の通常の定数交叉Ξ8、全定数接層を証明する。`sec:fivefold-qstar-full-local` は零重み4方向を保つ全33法137式の完成環表示と非被約・非CM性、`sec:fivefold-qstar-positive` は全29正模型・7二次CI・三次延長障害・純重み2閉cutの全準素分解を与える。`sec:fivefold-qstar-pencils` は四pencilの全正則局所環・大域帰属と新17成分・下界36・通常交叉Ω8を与える。`sec:fivefold-qstar-compatibility` は有理syzygyによる全局所上界24と、重み4・5も保持する非空22変数開。`sec:fivefold-EF-constant-intersections` はE/E′の全W0包含・Fの十次交叉・横断正規化と導手・被約F成分の非正規性。`sec:fivefold-qstar-constant-capture` は全定数点からのq*捕捉の必要十分条件である。`sec:fivefold-constant-capture-normalization` は捕捉閉集合の七生成素ideal・Segre正規化・導手・q*での全二枝環。`sec:fivefold-qstar-open` は22変数開の標本の二次上界16と共役アフィン開の全葉。続く全群・Sp1帰属・五次初期障害の三節で全局所次元15を証明する。`sec:fivefold-qstar-open-fourteen` で一般全二重環を持つ相異なる新14二成分とp_o/q*通過を証明し、下界38・既知rank4共通37へ更新する。大域pencilの節で非正規な次数10の葉閉包と非Q-Gorenstein正規化を決定する。`sec:fivefold-qstar-new17-geometry` は新17表示族の全G/H同型・全群・商体と有理Poisson体、`sec:fivefold-new17-global-pencil` は共通Casimir pencil・二次退化因子・射影葉閉包と小さいcrepant解消を与える。全相対準素分解と未知成分捕捉は未決である。
+`sec:fivefold-qstar-geometry` では既知34rank4成分のq*通過を示し、新17成分を加えた35成分の共通点は `cor:fivefold-thirtysix-components` で得る。同節はL/V/L′の通常の定数交叉Ξ8、全定数接層を証明する。`sec:fivefold-qstar-full-local` は零重み4方向を保つ全33法137式の完成環表示と非被約・非CM性、`sec:fivefold-qstar-positive` は全29正模型・7二次CI・三次延長障害・純重み2閉cutの全準素分解を与える。`sec:fivefold-qstar-pencils` は四pencilの全正則局所環・大域帰属と新17成分・下界36・通常交叉Ω8を与える。`sec:fivefold-qstar-compatibility` は有理syzygyによる全局所上界24と、重み4・5も保持する非空22変数開。`sec:fivefold-EF-constant-intersections` はE/E′の全W0包含・Fの十次交叉・横断正規化と導手・被約F成分の非正規性。`sec:fivefold-qstar-constant-capture` は全定数点からのq*捕捉の必要十分条件である。`sec:fivefold-constant-capture-normalization` は捕捉閉集合の七生成素ideal・Segre正規化・導手・q*での全二枝環。`sec:fivefold-qstar-open` は22変数開の標本の二次上界16と共役アフィン開の全葉。続く全群・Sp1帰属・五次初期障害の三節で全局所次元15を証明する。`sec:fivefold-qstar-open-fourteen` で一般全二重環を持つ相異なる新14二成分とp_o/q*通過を証明し、下界38・既知rank4共通37へ更新する。`sec:fivefold-qstar-fourteen-constants` で両新14成分の通常交叉が全W0であることを証明し、認証済み38成分内のQ000通過34・全W0包含30と共通境界を決定する。大域pencilの節で非正規な次数10の葉閉包と非Q-Gorenstein正規化を決定する。`sec:fivefold-qstar-new17-geometry` は新17表示族の全G/H同型・全群・商体と有理Poisson体、`sec:fivefold-new17-global-pencil` は共通Casimir pencil・二次退化因子・射影葉閉包と小さいcrepant解消を与える。全相対準素分解と未知成分捕捉は未決である。
 
 ## 五部の役割
 

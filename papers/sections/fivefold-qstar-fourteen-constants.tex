@@ -1,0 +1,191 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.51
+\section{十四次元二成分の定数交叉と共通境界}
+\label{sec:fivefold-qstar-fourteen-constants}
+
+第\ref{sec:fivefold-qstar-open-fourteen}節の二つの十四次元成分は、
+全定数空間を含む。これは $q_*$ への一本の退化より強い性質であり、
+従来未確定であった二成分の $Q_{000}$ 通過も決定する。
+以下では成分そのものに被約構造を入れる。
+
+\begin{theorem}\label{thm:fivefold-fourteen-exact-constants}
+通常のscheme交叉として
+\[
+ C^{q,1}_{14}\cap W_0=C^{q,2}_{14}\cap W_0=W_0\simeq\A^{10}
+\]
+が成り立つ。特に両成分は $Q_{000}$ を含む。
+認証済み三十八成分のうち、$Q_{000}$ を通るものは三十四成分、
+全 $W_0$ を含むものは三十成分となる。
+これは認証済み成分の包含関係についての正確な個数であり、
+未知成分の不存在を主張しない。
+\end{theorem}
+
+\begin{proof}
+同節の二代表 $r_1,r_2$ とチャート点
+\[
+                         \xi=(0,0,1,0,0)
+\]
+を用いる。$r_j$ の交代行列を $P_j(a,b,c,d,e)$、
+原点安定化群の線形像 $L$ のLie基底を $A_1,\ldots,A_7$ とする。
+これは全十五Lie基底の番号 $0,4,8,9,12,13,14$ に対応し、
+第\ref{sec:fivefold-constant-core}節と同じ順序を使う。
+行を $ab,ac,ad,ae,bc,bd,be,cd,ce,de$ の順序とする十行十二列行列
+\[
+ D_j=\left(
+   \operatorname{upper}(A_iP_j(\xi)+P_j(\xi)A_i^{\mathsf t})_{i=1}^7
+   \ \middle|\
+   \partial_{a,b,c,d,e}\operatorname{upper}(P_j)(\xi)
+                   \right)
+\]
+を取る。ここで $\operatorname{upper}$ は指定した十個の上三角係数を並べる写像である。
+有理数上の直接計算により、次の十次小行列式を得る。
+列番号は零から数える。
+\[
+\begin{array}{c|c|r}
+ &\text{選択列}&\det\\\hline
+ j=1&0,1,2,3,4,5,6,7,9,10&120\\
+ j=2&0,1,2,3,4,5,6,7,8,10&986175/512
+\end{array}
+\]
+いずれも非零であるから、二つの写像
+\[
+ L\times\A^5\longrightarrow W_0,\qquad
+                     (l,x)\longmapsto l\cdot r_j(x)
+\]
+は優越的である。補題\ref{lem:fivefold-constant-evaluation-dominance}を
+一点の表示族に適用すると、$W_0\subset\overline{Hr_j}=C^{q,j}_{14}$ となる。
+この補題は並進・一様拡大・Poissonスカラー補正による全評価定数への
+実退化を使うため、微分階数だけから閉包包含を推定していない。
+
+補題\ref{lem:fivefold-constant-intersection-grading}により、被約成分と
+$W_0$ の通常の交叉は整であり、集合として全 $W_0$ ならschemeとしても全 $W_0$ である。
+ここで得た被約成分の交叉を、全Poissonスキームの準素構造と混同しない。
+
+従来の三十五個の一般階数四の成分の定数交叉に、新二成分を加えると、
+次の表になる。$\Xi_6,\Omega_8,\Xi_8,V(\Phi)$ は
+第\ref{sec:fivefold-e-zero-constants}、\ref{sec:fivefold-constant-intersection}、
+\ref{sec:fivefold-EF-constant-intersections}節の整な閉部分である。
+\[
+\begin{array}{c|c|c}
+ \text{通常定数交叉}&\text{成分数}&Q_{000}\text{の包含}\\\hline
+ W_0&30&\text{あり}\\
+ \Xi_8\ (L,V,L')&3&\text{あり}\\
+ V(\Phi)\ (F)&1&\text{あり}\\
+ \Xi_6\ (C^{E,1}_{16})&1&\text{なし}\\
+ \Omega_8\ (C^{E,2}_{16},C^q_{17})&2&\text{なし}
+\end{array}
+\]
+$Q_{000}$ の $F$ 交叉への所属は、その半単純正規形
+$(x,y,z,w,h)=(0,1,1,0,0)$ に
+$\Phi=xz^3+y^3w$ を代入しても確認できる。
+残るGaussian成分の全定数交叉は
+$\operatorname{Cone}\operatorname{Gr}(2,5)$ であり、階数四の $Q_{000}$ を含まない。
+従って表から三十四・三十という個数が従う。
+\end{proof}
+
+\subsection{相異なる二つの十三次元共通境界}
+
+\begin{corollary}\label{cor:fivefold-fourteen-common-divisor}
+\[
+                  \Sigma_{13}=\overline{G\cdot W_0}
+\]
+は $C^{q,1}_{14}$ と $C^{q,2}_{14}$ の双方における
+既約な余次元一の境界である。また
+\[
+          \dim(C^{q,1}_{14}\cap C^{q,2}_{14})_{\mathrm{red}}=13
+\]
+であり、$\Sigma_{13}$ はこの被約交叉の一つの既約成分である。
+\end{corollary}
+
+\begin{proof}
+$W_0$ の全 $G$ 飽和は両成分に含まれる。
+第\ref{sec:fivefold-constant-core}節によれば、その閉包 $\Sigma_{13}$ は
+既約十三次元である。非零スカラー倍の定数テンソルは一様チャート拡大で
+実現されるので、$\Sigma_{13}$ は $H$ 不変でもある。
+各成分の稠密 $H$ 軌道は十四次元であり、十三次元の $\Sigma_{13}$ と交わらない。
+従って双方の余次元一境界となる。
+
+二つの十四次元成分は相異なる既約閉部分であるから、その交叉の各成分の次元は
+高々十三である。他方、交叉は $\Sigma_{13}$ を含むので次元は正確に十三であり、
+$\Sigma_{13}$ 自体が一つの既約成分となる。
+この議論は他の交叉成分や交叉の厚みを排除しない。
+\end{proof}
+
+この共通境界だけで二成分の交叉を尽くすことはできない。
+実際、$p_o$ を含む別の十三次元境界を明示的に構成できる。
+
+\begin{proposition}\label{prop:fivefold-fourteen-second-common-divisor}
+\[
+ b_*=p_a+E_{115},\qquad \Gamma_{13}=\overline{H b_*}_{\mathrm{red}}
+\]
+と置く。$b_*$ における全接次元、$G/H$ 軌道次元はそれぞれ $22,13,13$ であり、
+$\Gamma_{13}$ は $C^{q,1}_{14}$ と $C^{q,2}_{14}$ に共通する既約十三次元境界である。
+さらに
+\[
+ p_a,p_o\in\Gamma_{13},\qquad
+ p_a,p_o\notin\Sigma_{13},\qquad
+ \Gamma_{13}\ne\Sigma_{13}.
+\]
+従って二成分の被約交叉は可約であり、少なくとも
+$\Sigma_{13},\Gamma_{13}$ という相異なる二つの十三次元既約成分を持つ。
+\end{proposition}
+
+\begin{proof}
+第\ref{sec:fivefold-qstar-open-fourteen}節の $T(t)$ と全Poisson直線
+$\Gamma_j(1)+vL_j$ を用いる。
+この直線全体は $C^{q,j}_{14}$ に含まれる。
+実際、直線は既約であり、$v=1$ の点 $r_j$ は全Poissonスキームの
+唯一の被約成分 $C^{q,j}_{14}$ に属するので、直線の稠密開部分が同成分に属する。
+閉性から直線全体にも延びる。
+
+次の二つの多項式ベクトルを置く。
+\begin{align*}
+ D_1(t)={}&E_{115}+tE_{50}+\tfrac12t^3E_{39}-\tfrac14t^4E_{37},\\
+ D_2(t)={}&E_{115}+tE_{50}+\tfrac5{16}t^4E_{37}
+             -\tfrac34t^3E_{39}+\tfrac58t^5E_{36}
+             +\tfrac12t^3E_{46}-\tfrac12t^2E_{48}.
+\end{align*}
+全126 Euler係数で
+\begin{equation}\label{eq:fivefold-fourteen-common-boundary-surface}
+ T(t)^*\bigl(\Gamma_j(1)+\beta t^{-2}L_j\bigr)
+                   =\Gamma_j(t)+\beta D_j(t)
+\end{equation}
+が成り立つ。左辺は $t\ne0$ で $C^{q,j}_{14}$ に属し、右辺は
+全 $(t,\beta)\in\A^2$ に正則に延びる。$t=0$ で両者とも
+$p_a+\beta E_{115}$ になるため、この全直線は両成分に含まれる。
+検証器では右辺の二変数Jacobi恒等式も直接確認する。
+
+$b_*$ における全Jacobi微分の階数は $104$、
+全十五Lie方向とスカラーを加えた十六方向の軌道階数はともに $13$ である。
+従って $\Gamma_{13}$ は既約十三次元であり、両十四次元成分に含まれる。
+\[
+                    T(t)^*b_*=p_a+t^2E_{115}
+\]
+より、非零 $\beta$ の全点は同じ $H$ 軌道に属し、その閉包は $p_a$ を含む。
+$p_o$ は $p_a$ と $G$ 共役なので $p_o$ も含まれる。
+
+一方、定数テンソルは五次元の並進群に固定されるので、
+その $G$ 軌道次元は高々十である。
+定数テンソルの非零スカラー倍は既に $G$ 作用で実現されるため、
+$H$ 軌道次元も高々十となる。
+$H$ 軌道次元が十以下という条件は全十六作用列の十一小行列式の消滅という閉条件である。
+従って全 $\Sigma_{13}$ 上でも成立する。
+$b_*$ の $H$ 軌道は十三次元、$p_a,p_o$ の $H$ 軌道は十二次元なので、
+いずれも $\Sigma_{13}$ に属さない。
+特に二つの十三次元閉部分は相異なる。
+前系の交叉次元上界十三から、$\Gamma_{13}$ も被約交叉の既約成分である。
+\end{proof}
+
+\paragraph{再現と適用範囲.}
+\path{scripts/verify_fivefold_qstar_fourteen_constants.py} は
+元の全Euler代表から二つの十行十二列行列を再構成し、
+上記の有理数小行列式を計算する。
+疎多項式の微分・評価とFlintの有理数行列式という別経路でも全成分を照合する。
+別担当の独立なdense SymPy実装でも、線形作用七列の符号を反転した規約で
+小行列式 $-120,-986175/512$ を再現した。
+全行列、代表、列番号、行列式は
+\path{certificates/fivefold_qstar_fourteen_constants.json} に保存する。
+同検証器は二つの全退化曲面、非零パラメータの共役、$b_*$ の全126接階数と
+全 $G/H$ 軌道階数も再構成する。独立Flint計算でも $22/13/13$ を照合した。
+全成分の尽性、$p_o,q_*$ の全局所準素分解、
+二成分の交叉が上記二成分だけで尽くされるか、そのscheme構造は引き続き未決である。

@@ -4,7 +4,7 @@
 
 **次数5 del Pezzo 四・五・六様体の正則Poisson構造の分類**
 
-2026-12-10 / v0.50
+2026-12-10 / v0.51
 
 研究を再開するときは、まず [現行研究方針](00_research_plan.md) と [作業・保存指示](AGENTS.md) を読み、着手する課題だけを下表から開く。
 正本はこのリポジトリの **main**。本文と証明を持つ主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex) である。
@@ -14,14 +14,15 @@
 | 対象 | 確定している範囲 | 残る核心・課題別の入口 |
 | --- | --- | --- |
 | 四様体 | 全Poisson空間の**被約成分は正確33個**。一般階数2が4個、階数4が29個 | 全スキームの厚み、交叉、特殊軌道。[四様体](notes/topics/fourfold.md) |
-| 五様体 | 少なくとも38全成分（21,17×3,16×7,15×25,14×2）。既知rank4の37成分は全てq*を通る。新17成分と四pencilの全帰属を認証。q*の全33法137式・局所次元17〜24、非空22変数開。従来35個のrank4成分の定数交叉を決定 | **全33相対模型の準素分解と未知成分の捕捉**。[五様体](notes/topics/fivefold.md)・[q*の全模型](notes/fivefold_qstar_local.md) |
+| 五様体 | 少なくとも38全成分（21,17×3,16×7,15×25,14×2）。既知rank4の37成分は全てq*を通る。新17成分と四pencilの全帰属を認証。q*の全33法137式・局所次元17〜24、非空22変数開。既知37個のrank4成分の定数交叉を決定 | **全33相対模型の準素分解と未知成分の捕捉**。[五様体](notes/topics/fivefold.md)・[q*の全模型](notes/fivefold_qstar_local.md) |
 | 六様体 Gr(2,5) | 相異なる全成分を**少なくとも33個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
 | 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長など | 四・五様体の全Poisson延長可能性等。[制限・延長](notes/topics/extensions.md) |
 
 五・六様体の成分数は下界であり、完全分類を主張しない。
-E型θ=0では零定数点の全四枝環、非零定数点の全三枝環を決定した。θ=±1ではE/E′の全nodeとE/E′/Vの被約三枝鎖を得る。[非零共鳴](notes/fivefold_e_resonance.md) も参照する。新16二成分の被約構造と定数空間との交叉は、Segre錐×A1のΞ6と二Pfaffian完全交叉Ω8である。q*の全完成環は9平滑因子と全33法変数・137式で表示済みである。全局所環と完成環は非被約・非Cohen–Macaulayで、全局所次元は17〜24。全準素分解と未知成分を含む捕捉は未決である。四つの純2 pencilの全局所環・大域帰属を決定し、第三から新17成分を得た。[E/F/E′の定数交叉](notes/fivefold_ef_constants.md) はW0／十次超曲面／W0で、全W0包含は28成分となる。[定数点の捕捉判定](notes/fivefold_constant_boundary.md) は全W0上で必要十分だが、未知成分全体の捕捉は別問題である。Ω8のrank4全軌道とΞ6のrank4四軌道・閉包関係も [分類済み](notes/fivefold_constant_boundary.md) である。
-[22変数開の標本](notes/fivefold_qstar_open.md)では全接22・軌道12・全局所次元15と既知Sp1成分への帰属を決定した。五次初期障害と同変曲線の尽性を使う。[新14二成分](notes/fivefold_qstar_open_fourteen.md)は一般全二重環C[[14,z]]/(z²)を持ち、両者を安定化Lie環の階数一方向で分離した。両成分はp_oとq*を通り、p_oも非被約・非CMとなる。全局所枝・全準素構造は未決。全安定化群、非正規な次数10の葉閉包の正規化・特殊点チャートの導手・非Q-Gorenstein点も決定した。[捕捉閉集合](notes/fivefold_constant_capture_reduction.md)の素ideal・Segre正規化・導手とq*での二つの8次元枝も決定した。[新17表示族](notes/fivefold_qstar_new17.md)では全同型条件・全安定化群・一般G/H商体、有理中心と対数開の葉、スカラーを含めた双有理Poisson分類s′=±s、共通Casimir pencilの射影葉閉包を決定した。全成分下界は38、既知rank4のq*通過認証は37。Q000通過認証32・全W0包含認証28とq*の局所次元17〜24は維持する。
+E型θ=0では零定数点の全四枝環、非零定数点の全三枝環を決定した。θ=±1ではE/E′の全nodeとE/E′/Vの被約三枝鎖を得る。[非零共鳴](notes/fivefold_e_resonance.md) も参照する。新16二成分の被約構造と定数空間との交叉は、Segre錐×A1のΞ6と二Pfaffian完全交叉Ω8である。q*の全完成環は9平滑因子と全33法変数・137式で表示済みである。全局所環と完成環は非被約・非Cohen–Macaulayで、全局所次元は17〜24。全準素分解と未知成分を含む捕捉は未決である。四つの純2 pencilの全局所環・大域帰属を決定し、第三から新17成分を得た。[E/F/E′の定数交叉](notes/fivefold_ef_constants.md) はW0／十次超曲面／W0で、全W0包含は新14二成分を含め30成分となる。[定数点の捕捉判定](notes/fivefold_constant_boundary.md) は全W0上で必要十分だが、未知成分全体の捕捉は別問題である。Ω8のrank4全軌道とΞ6のrank4四軌道・閉包関係も [分類済み](notes/fivefold_constant_boundary.md) である。
+[22変数開の標本](notes/fivefold_qstar_open.md)では全接22・軌道12・全局所次元15と既知Sp1成分への帰属を決定した。五次初期障害と同変曲線の尽性を使う。[新14二成分](notes/fivefold_qstar_open_fourteen.md)は一般全二重環C[[14,z]]/(z²)を持ち、両者を安定化Lie環の階数一方向で分離した。両成分はp_oとq*を通り、p_oも非被約・非CMとなる。全局所枝・全準素構造は未決。全安定化群、非正規な次数10の葉閉包の正規化・特殊点チャートの導手・非Q-Gorenstein点も決定した。[捕捉閉集合](notes/fivefold_constant_capture_reduction.md)の素ideal・Segre正規化・導手とq*での二つの8次元枝も決定した。[新17表示族](notes/fivefold_qstar_new17.md)では全同型条件・全安定化群・一般G/H商体、有理中心と対数開の葉、スカラーを含めた双有理Poisson分類s′=±s、共通Casimir pencilの射影葉閉包を決定した。全成分下界は38、既知rank4のq*通過認証は37。[新14二成分の通常定数交叉](notes/fivefold_qstar_fourteen_constants.md) はともに全W0である。認証済み38成分内のQ000通過は34、全W0包含は30。q*の局所次元17〜24と未知成分捕捉の未解決性は維持する。
 定理・個別ノートへの詳しい参照、一般元の幾何、反例と未解決点は課題別ノートを正本とする。
+新14二成分の被約交叉は正確13次元であり、定数飽和Σ13とp_oを含む非定数境界Γ13の少なくとも二成分を持つ。全交叉の尽性と厚みは残る。
 各表示族の結果を、その補集合や全スキームへ拡張しない。
 
 ## 資料の役割
