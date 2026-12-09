@@ -1,0 +1,181 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.50
+\section{開標本の全安定化群とCasimir pencilへの作用}
+\label{sec:fivefold-qstar-open-groups}
+
+本節では命題\ref{prop:fivefold-qstar-open-affine-geometry}の共役標本
+\[
+ p=p_a=-E_{103}+E_{85}+E_{118}-E_{121}
+\]
+を用いる。元の $p_o$ の全群は、同命題の共役行列で移せば得られる。
+行列の添字は $0,\ldots,4$ とし、Euler基底 $E_i$ と区別して
+\[
+ N=e_0e_1^\vee-e_4e_3^\vee,
+ \qquad M=e_0e_3^\vee,
+ \qquad U(u,v)=I+uN+vM
+\]
+と置く。$N^2=M^2=NM=MN=0$ なので $U\simeq\mathbf G_a^2$ である。
+$H$ の安定化条件は $\lambda g^*p=p$ とする。
+
+\begin{theorem}\label{thm:fivefold-open-full-groups}
+$p$ の全安定化群は、いずれも連結で、
+\[
+ G_p=U\rtimes T\simeq\mathbf G_a^2\rtimes\mathbf G_m,
+ \qquad
+ H_p\simeq\mathbf G_a^2\rtimes\mathbf G_m^2
+\]
+である。ここで
+\[
+ T(t)=\operatorname{diag}(1,t^2,t^{-1},1,t^{-2}),
+ \qquad
+ T(t)U(u,v)T(t)^{-1}=U(t^{-2}u,v).
+\]
+$H_p$ の二次元トーラスは、射影行列とPoisson倍率によって
+\begin{equation}\label{eq:fivefold-open-H-torus}
+ D(a,b)=\operatorname{diag}\bigl(a,a/b,1,1/(ab),1/a\bigr),
+ \qquad \lambda=a^2b
+\end{equation}
+と忠実に表示され、
+\[
+ D(a,b)U(u,v)D(a,b)^{-1}=U(bu,a^2bv)
+\]
+を満たす。特に、有限な連結成分の追加はなく、任意の非零スカラー倍
+$sp$ は $p$ と $G$ 同型である。
+\end{theorem}
+
+\begin{proof}
+全十五Lie方向を全126 Euler座標へ写すと、その核は
+\[
+ \langle N,M,\operatorname{diag}(0,2,-1,0,-2)\rangle
+\]
+である。$H$ についてはさらに
+$\bigl(\operatorname{diag}(1,1,0,-1,-1),2\bigr)$ が加わる。
+一方、表示した $U,T$ と $H$ のトーラスは全Euler係数を固定する。
+従って三次元と四次元の表示群は、それぞれ $G_p^0,H_p^0$ に等しい。
+以下では全群の他の連結成分を排除する。
+
+$T$ は $G_p^0$ の極大トーラスである。任意の $G_p$ または $H_p$ の元は
+正規部分群 $G_p^0$ を保つので、極大トーラスの共役定理
+\cite[Theorem~17.10]{MilneAG2022}により、$G_p^0$ の元を掛けて
+$T$ の正規化群に入れられる。$T$ の $\mathbf P^4$ 上の重み多重集合は
+\[
+ \{0,2,-1,0,-2\}
+\]
+である。$T$ を反転する射影行列があれば、この多重集合は符号反転後に
+整数を一様に加えたものと一致する。重複重みが $0$ だけであるため
+その整数は $0$ だが、重み $-1$ と $1$ が一致しない。
+従って $N_G(T)=C_G(T)$ である。
+
+$\omega=e_0^\vee\wedge e_3^\vee+e_1^\vee\wedge e_4^\vee$ を
+固定する代表を取ると、この中心化群の全行列は
+\begin{equation}\label{eq:fivefold-open-centralizer}
+ g=
+ \begin{pmatrix}
+ x&0&0&y&0\\
+ 0&t&0&0&0\\
+ 0&0&\rho&0&0\\
+ z&0&0&w&0\\
+ 0&0&0&0&t^{-1}
+ \end{pmatrix},
+ \qquad xw-yz=1,\quad t\rho\ne0
+\end{equation}
+となる。全Euler作用のうち三係数は
+\[
+ [g^*p]_{32}=-\frac{z}{\rho^2t},\qquad
+ [g^*p]_{118}=w^2,\qquad
+ [g^*p]_{103}=-\frac{w}{\rho^2t}.
+\]
+従って $\lambda g^*p=p$ は順に
+\[
+ z=0,\qquad xw=1,\qquad \lambda w^2=1,
+ \qquad \rho^2t=\lambda w
+\]
+を強制し、結局
+\begin{equation}\label{eq:fivefold-open-centralizer-solved}
+ w=x^{-1},\qquad t=x/\rho^2,\qquad \lambda=x^2
+\end{equation}
+となる。これらを代入すると残る全126係数も一致する。
+$y$ は $M$ の一パラメータ群であり、残るトーラスは
+\[
+ \widetilde D(x,\rho)
+ =\operatorname{diag}(x,x/\rho^2,\rho,x^{-1},\rho^2/x).
+\]
+$\omega$ を固定する代表の射影的同一視は
+$(x,\rho)\sim(-x,-\rho)$ である。
+その商の忠実な座標を $a=x/\rho,b=\rho^2$ と取ると、
+$\rho^{-1}\widetilde D=D(a,b)$ となり
+\eqref{eq:fivefold-open-H-torus}を得る。
+$G$ では $\lambda=1$、従って $x=\pm1$ だが、同じ射影的同一視で
+$x=1$ に正規化できる。このとき $t_0=\rho^{-1}$ と置けば
+$\widetilde D=T(t_0)$ である。
+したがって中心化群内には表示した連結群以外の安定化元がなく、
+極大トーラスへの還元から全群の主張が従う。
+共役重みは行列から直接計算できる。
+また $H_p\to\mathbf G_m$ の倍率 $a^2b$ は全射なので、
+全非零スカラー倍は $G$ 同型となる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-open-Casimir-action}
+$p$ の有理中心の生成元を
+\[
+ h=\frac{b+e^2/2}{c}
+   =\frac{p_{03}p_{34}-p_{23}^2/2}{p_{13}p_{34}}
+\]
+とする。このとき
+\[
+ U(u,v)^*h=h+u,\qquad
+ T(t)^*h=t^{-2}h,\qquad
+ D(a,b)^*h=bh.
+\]
+従って $G_p$ のCasimir基底 $\mathbf P^1$ 上の像は全アフィン群であり、
+有限値のfiberの射影閉包は互いにPoisson同型である。
+無限遠値はこの全安定化群によって固定される。
+\end{corollary}
+
+\begin{proof}
+$U(u,v)$ によって $p_{03}$ は $p_{03}+up_{13}$ に移り、
+$p_{13},p_{23},p_{34}$ は変わらない。
+これを比へ代入すれば平行移動の式を得る。
+二つの対角行列についてもPl\"ucker重みから表示式が従う。
+$u$ と $t^{-2}$ はそれぞれ $\mathbf C$ と $\mathbf C^*$ 全体を動くので、
+像は全アフィン群である。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-open-normal-action}
+前節の十法方向 $N_0,\ldots,N_9$ について、$T(t)$ と
+\[
+ R(s)=\operatorname{diag}(s,s,1,s^{-1},s^{-1}),\qquad\lambda=s^2
+\]
+の引戻し作用の重みは次の通りである。
+\[
+\begin{array}{c|rrrrrrrrrr}
+ &N_0&N_1&N_2&N_3&N_4&N_5&N_6&N_7&N_8&N_9\\ \hline
+ T&0&4&-1&2&-1&-2&1&2&0&-3\\
+ R&2&4&1&2&1&0&1&0&0&-1
+\end{array}
+\]
+軌道接方向を除いた商で、$N$ の無限小引戻しは
+\[
+ N_0\longmapsto-N_3,\qquad
+ N_2\longmapsto N_6,\qquad
+ N_8\longmapsto-2N_7
+\]
+であり、他の基底を零へ送る。$M$ はこの法商上で零として作用する。
+また $p+\tau N_8$ は全 $\tau\in\mathbf C$ に対する実際のPoisson直線である。
+\end{proposition}
+
+\begin{proof}
+各法ベクトルの全Euler座標を二つの対角行列で引き戻すと、
+その全非零係数が表の同一の指標を持つ。
+二つの無限小作用を全接空間の軌道部分で割ると表示した行列を得る。
+最後の主張は $[p,N_8]=[N_8,N_8]=0$ の全係数恒等式から従う。
+\end{proof}
+
+\paragraph{検証と適用範囲.}
+\texttt{scripts/verify\_fivefold\_qstar\_open\_groups.py} は
+全Lie核、中心化群の全126係数、射影符号商、共役重み、法商への作用、
+Casimirの変換を再計算する。
+全群の尽性には極大トーラス共役定理と本文の重み多重集合の議論を用いる。
+法重みでは $N_5,N_7$ が互いに逆の非零指標を持ち、$N_8$ の指標は零である。
+従ってこの二次元トーラスのどの一パラメータ部分群も全十法方向を
+厳密に正へ縮約できない。固定部分や上の実直線から全局所環を同定しない。

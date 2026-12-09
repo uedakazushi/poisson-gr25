@@ -1,0 +1,254 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.50
+\section{開標本の非正規な葉閉包と正規化}
+\label{sec:fivefold-open-projective-pencil}
+
+本節では $p_{\mathrm a}$ の有理中心
+$\C(h)$、$h=(b+e^2/2)/c$ を射影的に記述する。
+安定化群による基底作用は
+系\ref{cor:fivefold-open-Casimir-action}の全アフィン群であり、
+有限値の葉閉包は互いに同型となる。
+前節までの全Poisson局所環とは別に、
+ここで調べるのは一つのPoisson構造の葉の閉包である。
+
+\subsection{二次pencilと無限遠の二成分}
+
+\begin{theorem}\label{thm:fivefold-open-leaf-pencil}
+有限 $\eta\in\C$ に対し
+\begin{equation}\label{eq:fivefold-open-projective-fiber}
+ X_\eta=Y_5\cap
+ V(p_{23}^2-2p_{03}p_{34}+2\eta p_{13}p_{34})
+\end{equation}
+と置く。これは整な次数十のGorenstein四様体で、
+$\omega_{X_\eta}\simeq\mathcal O_{X_\eta}(-2H)$ である。
+各 $X_\eta$ は四次元シンプレクティック葉の閉包である。
+
+座標超平面
+\[
+ H_0=\ker(e_3^\vee)=\langle e_0,e_1,e_2,e_4\rangle,\qquad
+ \Sigma_0=Y_5\cap\operatorname{Gr}(2,H_0)
+\]
+を取る。$\Sigma_0$ は三次元quadric coneであり、すべての有限memberは
+$\Sigma_0$ に沿って非正規である。$\eta=0$ では被約特異点集合は
+\[
+ \operatorname{Sing}(X_0)_{\mathrm{red}}=\Sigma_0\cup\Lambda,\qquad
+ \Lambda=\{M:\ e_1\in M\subset e_1^{\perp_\omega}\}\simeq\mathbb P^2.
+\]
+
+二次pencilの無限遠memberは、被約な二成分
+\[
+ X_\infty=(Y_5\cap V(p_{13}))\cup(Y_5\cap V(p_{34}))
+\]
+からなる。各成分は正規な次数五の四様体で、
+それぞれ四次元葉の閉包である。
+\end{theorem}
+
+\begin{proof}
+標準チャートでは $p_{03}=-b,p_{13}=-c,p_{23}=-e,p_{34}=1$ だから、
+式\eqref{eq:fivefold-open-projective-fiber}は
+$e^2+2b-2\eta c=0$ となる。
+$c\ne0$ の部分は命題\ref{prop:fivefold-qstar-open-affine-geometry}の
+一枚の葉 $\A^3\times\mathbb G_m$ である。
+基底の平行移動を与える安定化群の元により、整性と特異点は $\eta=0$ で調べればよい。
+
+$H_0$ の座標を $(x_0,x_1,x_2,x_4)$ とし、
+\[
+ S=V(x_2^2+2x_0x_4)\subset\mathbb P(H_0)
+\]
+を考える。$M\not\subset H_0$ なら
+$\ell=M\cap H_0$ は一意で、その座標は
+$(p_{03},p_{13},p_{23},-p_{34})$ である。
+従って $M\in X_0$ と $\ell\in S$ は同値になる。
+$S$ は頂点 $[e_1]$ の正規な二次曲面錐で、
+$[e_2]\notin S$ である。
+
+$\ell=\mathcal O_S(-1)$ をtautological lineとし
+$\mathcal E=\ell^{\perp_\omega}/\ell$ と置く。
+$\omega$ の根基 $[e_2]$ は $S$ 上にないので $\mathcal E$ は階数三の束である。
+接続多様体
+\begin{equation}\label{eq:fivefold-open-incidence}
+ Z=\mathbb P_{\mathrm{lines}}(\mathcal E)
+   =\{(\ell,M):[\ell]\in S,\ \ell\subset M,\ \omega|_M=0\}
+ \xrightarrow{f}X_0
+\end{equation}
+は整・正規で、$M\not\subset H_0$ 上では同型である。
+$M\subset H_0$ の場合も $\mathbb P(M)$ と二次曲面 $S$ は交わるので、
+$f$ は全射である。従って $X_0$ の台は既約である。
+$X_0$ は滑らかな五様体のCartier因子であり、
+非空アフィン開が滑らかなので、Cohen--Macaulay性と一般被約性から整である。
+次数と双対化層は二次切断と随伴公式から従う。
+
+$M\subset H_0$ では $p_{i3}=0$ であるため、二次式の微分はすべて零となる。
+$\Sigma_0$ は
+$\operatorname{Gr}(2,H_0)$ のPl\"ucker方程式と $p_{14}=0$ から
+三次元quadric coneと分かる。従って $X_0$ は余次元一で特異であり非正規である。
+$\Sigma_0$ の外では式\eqref{eq:fivefold-open-incidence}は
+$S\setminus\{[e_0]\}$ 上の $\A^2$ 束となるため、特異点は頂点上の部分だけである。
+その閉包が $\Lambda$ なので、被約特異点集合も得る。
+
+無限遠では二次式が $p_{13}p_{34}$ となる。
+それぞれの追加交代形式 $\beta=e_1^\vee\wedge e_3^\vee$、
+$e_3^\vee\wedge e_4^\vee$ は、根基を除いた四次元空間上で
+$\omega^{-1}\beta$ の階数が二、二乗が零である。
+命題\ref{prop:fivefold-new17-special-leaf-members}の二形式の議論がそのまま適用され、
+各線形切断は整・正規で次数五となる。
+両因子は異なり一般点で一位なので、積のCartier因子は被約である。
+第一成分では標準チャートの $b=1,c=d=e=a=0$ が階数四である。
+第二成分では $M=\langle e_1+e_2,e_3\rangle$ が階数四であることを
+全Euler共役で確認する。
+
+各member、また無限遠の各成分の素イデアルはPoissonである。
+実際、pencilの基点を除く開でCasimir恒等式から接し、
+整性によりこの接性は全体へ延長する。
+各既約成分の滑らかな階数四部分は非空で解析的に連結であり、
+その上ではHamilton分布が全接束に一致する。
+従って一枚の葉となり、そのZariski閉包が当該成分である。
+\end{proof}
+
+\subsection{正規化と唯一の曲線収縮}
+
+\begin{theorem}\label{thm:fivefold-open-leaf-normalization}
+$f:Z\to X_0$ のStein分解を
+\[
+ Z\xrightarrow{c}\overline X_0\xrightarrow{\nu}X_0
+\]
+とする。$\nu$ は $X_0$ の有限正規化である。
+$c$ は射影的で小さい双有理射で、唯一の正次元fiber
+\[
+ C=\mathbb P(\langle e_0,e_1\rangle)\simeq\mathbb P^1
+\]
+を $M_0=\langle e_0,e_1\rangle$ の上の一点へ縮約する。
+その点の外では $c$ は同型である。
+
+$\overline X_0$ の被約特異点集合は $\mathbb P^2$ で、
+$M_0$ 上の点を除けば完成局所型は $A_1$ 曲面特異点と
+平滑二次元因子の積である。
+$M_0$ 上の点ではCohen--Macaulay型は二であり、
+さらに $\overline X_0$ はこの点で $\Q$-Gorensteinではない。
+\end{theorem}
+
+\begin{proof}
+正規な $Z$ からの固有双有理射のStein分解は正規化を与える
+（\cite[Theorem 37.53.4]{Stacks03GX}）。
+$M\subset H_0$ 上のfiberは $\mathbb P(M)\cap S$ である。
+正次元になるには $\mathbb P(M)$ がquadric cone $S$ の母線でなければならず、
+この母線は頂点 $e_1$ を含む。
+$\omega|_{H_0}=e_1^\vee\wedge e_4^\vee$ なので、
+$M=\langle e_1,w\rangle$ の等方性は $w_4=0$ を課す。
+$w\in S$ から $w_2=0$ となり、従って唯一の該当平面は $M_0$ である。
+$c$ はこの $\mathbb P^1$ だけを縮約し、
+その外では固有準有限双有理射で正規な標的を持つため同型である。
+
+$Z$ の特異点集合は $S$ の頂点上の $\mathbb P^2$ で、
+局所的に $A_1$ 曲面特異点と $\A^2$ の積である。
+この $\mathbb P^2$ から $\Lambda$ への射は同型である。
+唯一の収縮点での正規化と型二の計算は次の命題で行う。
+
+非 $\Q$-Gorenstein性は大域的な交点計算でも分かる。
+$h_S=\mathcal O_S(1)$、$\xi=\mathcal O_Z(1)$ と書く。
+完全列
+\[
+ 0\longrightarrow\ell^{\perp_\omega}
+ \longrightarrow V\otimes\mathcal O_S
+ \longrightarrow\ell^\vee\longrightarrow0
+\]
+と $\ell$ で割る操作から $\det\mathcal E\simeq\mathcal O_S$ である。
+$K_S=-2h_S$ なので
+\[
+                         K_Z=-3\xi-2h_S.
+\]
+例外曲線 $C$ 上では $h_S$ の次数は一、
+$\mathcal O_Z(-1)|_C=M_0/\ell\simeq\mathcal O_{\mathbb P^1}(1)$
+なので $\xi\cdot C=-1$ である。従って
+\[
+                              K_Z\cdot C=1.
+\]
+もし収縮点で $K_{\overline X_0}$ が $\Q$-Cartierなら、
+$c$ が小さいことから $K_Z=c^*K_{\overline X_0}$ がその近傍で成り立ち、
+左辺の $C$ との交点は零となる。これは矛盾である。
+この射をcrepant解消と呼ぶことはできない。
+\end{proof}
+
+\subsection{正規化の明示行列と導手}
+
+\begin{proposition}\label{prop:fivefold-open-leaf-normalization-chart}
+$M_0$ のGrassmannチャートを
+\[
+ \begin{pmatrix}
+ 1&0\\0&1\\a&b\\c&d\\d&f
+ \end{pmatrix}
+\]
+とすると、$X_0$ の座標環は
+\begin{equation}\label{eq:fivefold-open-leaf-local-hypersurface}
+ A=\C[a,b,c,d,f]/\bigl((ad-bc)^2-2d(cf-d^2)\bigr)
+\end{equation}
+である。この開全体の正規化は
+\begin{equation}\label{eq:fivefold-open-leaf-determinantal-normalization}
+ B=\frac{\C[a,b,c,d,v,w]}
+ {I_2\!\begin{pmatrix}b^2&w&d\\v&a^2+2d&c\end{pmatrix}},
+ \qquad f=\frac{v+w}{2}-ab
+\end{equation}
+であり、導手は正確に $(c,d)A$ である。
+$B$ の被約特異点集合は $V(b,d,v,w)\simeq\A^2_{a,c}$ で、
+原点のCohen--Macaulay型は二である。
+\end{proposition}
+
+\begin{proof}
+表示行列は $\omega|_M=0$ を既に満たし、
+$p_{23}=ad-bc,p_{03}=d,p_{34}=cf-d^2$ から式を得る。
+$A$ の関数体内で
+\[
+ u=\frac{b^2c}{d}-(ab+f),\qquad
+ \Delta=(ab+f)^2-b^2(a^2+2d)
+\]
+と置く。次の恒等式が成り立つ。
+\begin{align*}
+ u^2&=\Delta,\\
+ du&=b^2c-(ab+f)d,\\
+ cu&=(ab+f)c-(a^2+2d)d.
+\end{align*}
+従って $A[u]$ は有限で双有理である。
+$v=ab+f+u,w=ab+f-u$ とすれば、この三式は
+式\eqref{eq:fivefold-open-leaf-determinantal-normalization}の三小行列式となる。
+消去により $A\to B$ が上記の包含を与えることも確認できる。
+
+この行列式環は、$b\ne0$ では $a,b^{\pm1},v,w$ の多項式環である。
+$b=0$ では
+\[
+                     vw=dv=0,\qquad wc=d(a^2+2d)
+\]
+となり、その次元は三である。
+従って三小行列式のheightは二で、Hilbert--Burch複体は完全である。
+この環はCohen--Macaulayであり、$b=0$ に四次元成分を持たず、
+稠密開が整なので全体も整である。
+Jacobianの階数は
+$b=d=v=w=0$ に限って二未満となる。
+実際、$b\ne0$ は既に滑らかで、$b=0,v\ne0$ なら二つの独立微分がある。
+$b=v=0$ でも $w$ または $d$ が非零なら、$v$ 方向の微分と
+$wc-d(a^2+2d)$ の微分が独立である。
+残る場合の階数は一以下である。
+特異点集合の余次元が二なので、Serreの判定法により $B$ は正規である。
+従ってこれが正規化である。
+
+$B=A+Au$ と三恒等式から $(c,d)$ は導手に含まれる。
+逆に $(c,d)$ で割ると
+\[
+ A/(c,d)=\C[a,b,f],\qquad
+ B/(c,d)B=\C[a,b,f,u]/(u^2-f(f+2ab)).
+\]
+$f(f+2ab)$ は $\C(a,b,f)$ の平方ではない。
+従って導手の元の $\C[a,b,f]$ における像は零でなければならず、
+逆包含も従う。
+
+原点ではHilbert--Burch行列の全成分が極大イデアルに属し、
+最小自由分解の最終階数が二であるためCohen--Macaulay型は二となる。
+特異曲面上で $c\ne0$ または $a\ne0$ なら行列に単元が現れ、
+消去後は $xy-z^2$ と二つの平滑因子になる。
+このチャートの外かつ唯一の収縮点の外では、前定理の $Z$ の局所型を使う。
+\end{proof}
+
+検証器 \texttt{verify\_fivefold\_qstar\_open\_pencil.py} は、
+全EulerからのCasimir恒等式、五Pfaffian、無限遠二成分の階数四点、
+Grassmannチャート、正規化イデアルの両表示と消去、導手の積を再計算する。
+正規性・導手の逆包含・Stein分解・非 $\Q$-Gorenstein性は上の幾何と可換環論による。
+本節は射影境界の全低次元葉、全局所Poisson変形環、全成分捕捉を決定したものではない。

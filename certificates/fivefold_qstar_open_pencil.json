@@ -1,0 +1,162 @@
+{
+  "version": "v0.50",
+  "date": "2026-12-10",
+  "affine_Casimir": "(b + e**2/2)/c",
+  "all_five_Casimir_equations": true,
+  "projective_pencil": "p23^2-2*p03*p34+2*eta*p13*p34",
+  "finite_affine_fiber": "2*b - 2*c*eta + e**2",
+  "five_affine_Pfaffians": [
+    "2*c*e",
+    "0",
+    "-2*b - e**2",
+    "-2*c",
+    "0"
+  ],
+  "infinity_components": [
+    "p13=0",
+    "p34=0"
+  ],
+  "infinity_rank_four_witnesses_checked": true,
+  "boundary_witness_matrix": [
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "infinity_nilpotent_selfadjoint_operators": {
+    "(1, 3)": [
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "(3, 4)": [
+      [
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "finite_leaf_closure_degree": 10,
+  "finite_leaf_closure_canonical_class": "-2H",
+  "incidence_base": "quadric cone x2^2+2*x0*x4=0 in P(H)",
+  "incidence_rank_three_bundle": "ell_perp/ell",
+  "only_positive_dimensional_fiber": "P1 over M0=<e0,e1>",
+  "normalization_global": "Stein factor of the normal projective incidence variety",
+  "local_fiber_equation": "a**2*d**2 - 2*a*b*c*d + b**2*c**2 - 2*c*d*f + 2*d**3",
+  "normalization_generator_relations": [
+    "b**2*(a**2 + 2*d) + u**2 - (a*b + f)**2",
+    "-b**2*c + d*u + d*(a*b + f)",
+    "c*u - c*(a*b + f) + d*(a**2 + 2*d)"
+  ],
+  "normalization_Groebner_basis": [
+    "-2*a*b*f + 2*b**2*d - f**2 + u**2",
+    "a**2*d - a*b*c - c*f + c*u + 2*d**2",
+    "a*b*d - b**2*c + d*f + d*u",
+    "a**2*d**2 - 2*a*b*c*d + b**2*c**2 - 2*c*d*f + 2*d**3"
+  ],
+  "normalization_elimination_agrees_with_F": true,
+  "normalization_determinantal_matrix": [
+    [
+      "b**2",
+      "w",
+      "d"
+    ],
+    [
+      "v",
+      "a**2 + 2*d",
+      "c"
+    ]
+  ],
+  "normalization_minors": [
+    "a**2*b**2 + 2*b**2*d - v*w",
+    "b**2*c - d*v",
+    "-a**2*d + c*w - 2*d**2"
+  ],
+  "normalization_singular_support": [
+    "b",
+    "d",
+    "v",
+    "w"
+  ],
+  "conductor_on_M0_chart": [
+    "c",
+    "d"
+  ],
+  "conductor_reverse_inclusion_uses_nonsquare": "f*(2*a*b + f)",
+  "normalization_at_M0_Cohen_Macaulay_type": 2,
+  "canonical_degree_on_exceptional_P1": 1,
+  "normalization_not_Q_Gorenstein_at_contraction_point": "smallness and K_Z.C=1",
+  "proof_scope": "normality, conductor equality, global Stein factor and leaf closure use manuscript proofs; no full projective leaf stratification"
+}

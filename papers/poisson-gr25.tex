@@ -1,4 +1,4 @@
-% 2026-12-10 / v0.49
+% 2026-12-10 / v0.50
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月10日\quad v0.49}
+\date{2026年12月10日\quad v0.50}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -57,22 +57,26 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、内在的なJacobi方程式によっ
 四様体のPoissonスキームの被約台は正確三十三個の既約成分からなり、
 その次元は $16,11,10,9^{\times3},8^{\times14},7^{\times13}$ である。
 一般階数二の成分は四つ、一般階数四の成分は二十九個となる。
-五様体には少なくとも三十六個、六様体には少なくとも三十三個の全既約成分を構成する。
+五様体には少なくとも三十八個、六様体には少なくとも三十三個の全既約成分を構成する。
 五様体のE型例外層の全完成局所環と通過成分を決定し、新たな十六次元二成分を分離する。
 両被約成分と定数十次元空間とのスキーム論的交叉を決定する。
 第一はSegre錐と直線の積である六次元多様体、第二は二つのPfaffianで定まる八次元完全交叉であり、
 ともに正規Gorensteinで、定数点 $Q_{000}$ を含まず別の定数点 $q_*$ を含む。
-認証済みの階数四の三十五成分は全て $q_*$ を通る。
+認証済みの階数四の三十七成分は全て $q_*$ を通る。
 この点の全完成環を、九平滑因子と零重み四方向を残す三十三法変数・百三十七式で表示する。
 全局所環は非被約かつ非Cohen--Macaulayであり、その次元は十七以上二十四以下である。
 全二十九正方向の模型、任意補正でも消えない三次障害、純重み二閉部分の四直線と平方零socleも決定する。
 四直線の非零点の全局所環と大域帰属を決定し、その一つから新しい十七次元成分を構成する。
-その通常の定数交叉も上記八次元完全交叉となる。既知階数四成分の定数交叉は全て決まり、
+その通常の定数交叉も上記八次元完全交叉となる。従来の階数四三十五成分の定数交叉は全て決まり、
 E・$E'$ は全定数空間を含み、Fの交叉は既約十次超曲面となる。
 F交叉の半単純横断模型の正規化・導手を明示し、被約F成分の非正規性を証明する。
 任意の定数点の軌道閉包が $q_*$ を含むための必要十分条件も与える。
 その捕捉閉集合の素ideal、Segre錐による正規化、導手と共通点での全完成環を決定する。
-二十二変数開の標本では、全十法方向の二次障害から全局所次元の上界十六を得る。
+二十二変数開の標本では、全十法方向の五次初期障害と同変曲線の尽性から全局所次元を十五と決定し、既知Sp成分への帰属と全安定化群を求める。
+この標本を通る新しい十四次元成分を二つ構成し、両者の一般全完成環を
+$\C[[s_1,\ldots,s_{14},z]]/(z^2)$ と決定する。
+両成分を安定化Lie環内の階数一行列の有無で分離し、標本の全局所環が非被約・非Cohen--Macaulayであることも示す。
+そのCasimir pencilの有限葉閉包は非正規な次数十の四様体となり、正規化・導手と非$\Q$-Gorenstein点を明示する。
 新十七次元成分の全表示族について、全大域同型条件・全安定化群と一般商体を決定する。
 全表示族は共通のCasimirと対数型有理Poisson体を持つが、大域的には二次元の $H$ moduli が残る。
 Casimirの一次Pl\"ucker pencilと整な二次退化因子を求め、一般葉の射影閉包に
@@ -133,6 +137,10 @@ $(ac-bd,ad,ae,bd-bce,d^2+de)$ の積を得る。
 四様体の全非被約構造と全特殊軌道、五・六様体の全成分尽性は未完成である。
 本文の証明と有理数上の有限計算を対応させ、必要な計算証明書を与える。
 \end{abstract}
+\paragraph{生成AIの利用と確認範囲.}
+本稿の構成整理、原稿と計算コードの作成、証明の検討には生成AIを利用した。
+本文の証明、計算による照合、独立したAIによる点検を区別し、各節と再現手順に実施範囲を記す。
+形式証明器による検証や人間による全体査読が完了したとは扱わない。
 \tableofcontents
 \clearpage
 
@@ -180,9 +188,9 @@ $Y_n=X\cap\PP^{n+3}$、$n=4,5$である。
 $Y_4$ & 被約台を正確33成分で尽くす &
 $16,11,10,9^{\times3},8^{\times14},7^{\times13}$。
 定理\ref{thm:fourfold-full-reduced-classification}。\\[3pt]
-$Y_5$ & 少なくとも36成分を認証 &
-$21,17^{\times3},16^{\times7},15^{\times25}$。
-系\ref{cor:fivefold-thirtysix-components}。全尽性は未決。\\[3pt]
+$Y_5$ & 少なくとも38成分を認証 &
+$21,17^{\times3},16^{\times7},15^{\times25},14^{\times2}$。
+系\ref{cor:fivefold-thirtyeight-components}。全尽性は未決。\\[3pt]
 $Y_6$ & 少なくとも33成分を認証 &
 $27^{\times2},26^{\times10},25^{\times8},24^{\times12},23$。
 定理\ref{thm:main-count}。混合部分の全尽性は未決。\\
@@ -1058,7 +1066,7 @@ $L/V$ の交叉は同じ $\Xi_8$ であり、全正規化・導手を決定す�
 $E,E'$ は全定数空間を含み、$F$ の通常の定数交叉は整九次元の十次超曲面である
 （定理\ref{thm:fivefold-EF-exact-constant-intersections}）。
 新十六次元二成分の定数交叉は $\Xi_6\subset\Omega_8$ であり、ともに $q_*$ を含む。
-さらに認証済みの階数四の三十五成分は全て $q_*$ を通るが、
+さらに認証済みの階数四の三十七成分は全て $q_*$ を通るが、
 未知成分も $q_*$ を通るという捕捉定理は未証明である。
 $L/V$ に所属する全正法の実曲線は $x_4=0$、$x_{19}\ne0$ のチャートに入り、
 各標本を通る全正ファイバーは正則四次元で、$x_{19}=1$ の切断は正則三次元となる。
@@ -1169,6 +1177,11 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-qstar-new17-pencil}
 \input{sections/fivefold-qstar-compatibility}
 \input{sections/fivefold-qstar-open}
+\input{sections/fivefold-qstar-open-groups}
+\input{sections/fivefold-qstar-open-components}
+\input{sections/fivefold-qstar-open-local}
+\input{sections/fivefold-qstar-open-fourteen}
+\input{sections/fivefold-qstar-open-pencil}
 \input{sections/fivefold-e-resonance}
 \input{sections/fivefold-f-jordan-local}
 \input{sections/fivefold-f-minus-component}
@@ -1693,8 +1706,8 @@ $M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 定理\ref{thm:fivefold-qstar-full-constant-capture}の必要十分条件は一般の定数点からの普遍的捕捉を否定するので、
 成分内の構造や評価点を動かす議論を別に要する。
 捕捉閉集合の正規化と導手は定理\ref{thm:fivefold-capture-normalization-conductor}で決定した。
-二十二変数開の標本では全局所次元が十六以下なので、十七次元成分の枝と区別して
-正確な次元・通過成分を調べる。新十七次元表示族の全群と同型条件、共通有理模型、
+二十二変数開の標本では全局所次元十五と既知Sp成分への帰属を決定したので、
+全準素構造と他の通過成分を調べる。新十七次元表示族の全群と同型条件、共通有理模型、
 葉の閉包は第\ref{sec:fivefold-qstar-new17-geometry}・\ref{sec:fivefold-new17-global-pencil}節で決定済みであり、
 表示族外の境界と他成分との交叉が次の課題となる。
 $C^K_{17}$ の $crs\ne0$ の全同型と全有限安定化群は解決したので、

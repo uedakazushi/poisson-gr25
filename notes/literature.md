@@ -1,6 +1,16 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-10 / v0.49。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-10 / v0.50。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 開標本の次元15・新14成分と葉閉包の入力
+
+2026-12-10にStacks Projectの [Tag 0AZX](https://stacks.math.columbia.edu/tag/0AZX)（重複度の結合公式）、[Tag 07NU](https://stacks.math.columbia.edu/tag/07NU)（完成と次元・正則性）、[Tag 07QS](https://stacks.math.columbia.edu/tag/07QS)（excellence）、[Tag 0AW1](https://stacks.math.columbia.edu/tag/0AW1)（形式的等次元性）を再確認した。開標本では五次必要idealの唯一の四次元支持が一般長さ1であることを具体的に計算し、仮に四次元法枝があればその被約完成環が重複度1となる。一般最小reductionによる有限Noether正規化と正規基底の議論でこの枝を正則とし、二トーラス同変曲線三本の尽性で排除する。全環自体のunmixednessは仮定しない。有限jetの見かけの安定性から全環を求めたのではない。
+
+新14二成分の一般全環は、全H軌道14・全接15と、一法方向の非零二次障害から一変数idealが(z²)になることで決定する。p_oでの非被約性はnilradicalの閉支持、非CM性は真正15/14成分と [Tag 00N7](https://stacks.math.columbia.edu/tag/00N7) のCM次元公式を用いる。一般可換環論自体は既知であり、全Jacobi計算、二成分分離、収縮と具体的Poisson幾何が本研究の主張である。
+
+有限葉閉包の正規化には、[Tag 03GX](https://stacks.math.columbia.edu/tag/03GX), Theorem 37.53.4（Noetherian基底上の固有射のStein分解）を2026-12-10に確認した。正規射影束からの双有理固有射に適用して中間有限射を正規化と同定する。特殊点の行列式環は高さ2の最大minor idealであり、Hilbert–Burch複体の完全性には下記Buchsbaum–Eisenbudの階数・grade判定を用いる。正規性はCM性と余次元1での正則性、非Q-Gorenstein性は小収縮の例外曲線C上でK_Z.C=1となる具体的計算から導く。既存の新17族に現れるcrepant小解消とは異なる幾何であり、同じ名称で扱わない。
+
+全群の尽性にはMilneの極大トーラス共役定理を上記開標本へ適用する。今回の新成分・安定化群・非正規葉閉包の包括的先行性調査は未了である。標準的な重複度、正規化、射影束の公式自体に新規性を主張しない。
 
 ## 新17成分の対数体と大域pencilの比較
 

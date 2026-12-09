@@ -1,0 +1,132 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.50
+\section{開標本の既知Sp成分への帰属}
+\label{sec:fivefold-qstar-open-components}
+
+第\ref{sec:fivefold-qstar-open}節の標本 $p_o$ とその共役 $p_a$ を用いる。
+本節では実際の二変数族と全Euler共役を構成し、
+$p_o$ が既知の第一Sp成分 $C^{0,\mathrm{Sp}}_{15,1}$ に属することを証明する。
+これにより、全Poisson局所次元に下界十五が得られる。
+
+\subsection{正則十五次元点を通る多項式二族}
+
+前節の法方向 $N_5=E_{104}+E_{55}-2E_{99}-2E_{88}$ に対し、
+\[
+ p_c=2E_{48}+2E_{44}+2E_{92}-4E_{74}+4E_{112}
+\]
+と置く。行列
+\[
+ g_0=\begin{pmatrix}
+ -1/2&0&0&0&-1/2\\
+ 1&0&0&0&0\\
+ 0&0&1&0&0\\
+ 0&2&0&0&0\\
+ 0&1&0&1&0
+ \end{pmatrix}
+\]
+は固定交代形式を保ち、全Euler係数で
+\begin{equation}\label{eq:fivefold-open-N5-center-conjugacy}
+                       g_0^*(p_a+N_5)=p_c
+\end{equation}
+を満たす。次の四テンソルからなる族を考える：
+\begin{align*}
+ U={}&E_{65}-\tfrac12E_{63}-E_{60}-\tfrac12E_{20}+\tfrac12E_{32},\\
+ V={}&E_{92}-2E_{81}-E_{44}-2E_{49}+4E_{74},\\
+ W={}&\tfrac12E_{33}+\tfrac12E_{96}-\tfrac14E_{63}
+                 +\tfrac14E_{20}+E_{60},\\
+ \Psi(x,y)={}&p_c+xU+yV+xyW.
+\end{align*}
+
+\begin{proposition}\label{prop:fivefold-open-Sp-actual-family}
+$\Psi:\A^2\to\operatorname{Pois}(Y_5)$ は全パラメータで定義されるPoisson族である。
+$\Psi(0,0)$ と $\Psi(1,0)$ は全Poissonスキームの正則十五次元点であり、
+全方向での階数は
+\[
+\begin{array}{c|rrrr}
+ (x,y)&\dim T\operatorname{Pois}(Y_5)&\dim G\Psi&\dim H\Psi&
+ \dim\bigl(T(H\Psi)+d\Psi(T\A^2)\bigr)\\\hline
+ (0,0)&15&13&13&15\\
+ (1,0)&15&13&14&15
+\end{array}
+\]
+である。
+\end{proposition}
+
+\begin{proof}
+内在的Schouten括弧について、$p_c,U,V,W$ の偏極括弧は
+$[p_c,W]$ と $[U,V]$ を除いてすべて零であり、
+$[p_c,W]+[U,V]=0$ である。従って $[\Psi,\Psi]=0$ が全 $x,y$ について成立する。
+これは選択した座標方向だけのJacobi条件ではなく、全Euler表示から得る恒等式である。
+
+両標本で全126方向のJacobi微分の階数は111である。
+全十五Lie方向、スカラー方向、族の二微分を加えた階数は表の通りである。
+各階数の選択行・列と非零有理小行列式を
+\texttt{fivefold\_qstar\_open\_components.json} に保存する。
+実族と作用の微分が十五次元を張るので局所次元は十五以上であり、
+全接次元十五と合わせて正則性が従う。
+\end{proof}
+
+\subsection{全Euler同型と開標本への収縮}
+
+定理\ref{thm:fivefold-zero-two-global}の表示直線 $R_1(s)$ を用いる。
+これは第一Sp成分の稠密な表示族であり、具体的には
+\begin{align*}
+ R_1(s)={}&-sE_{19}-8E_{29}-sE_{45}+(2s-1)E_{52}+sE_{62}\\
+          &+(1-2s)E_{77}+(8s-1)E_{82}+sE_{93}+(1-4s)E_{95}
+\end{align*}
+である。
+$P=\left(\begin{smallmatrix}2\mathrm i&-2\mathrm i\\1&1\end{smallmatrix}\right)$ とし、
+$B(P)$ を基底の順序 $(e_0,e_1;e_2;e_3,e_4)$ に関する
+$\operatorname{diag}(P,1,P^{-\mathsf T})$ とする。
+また $w$ を $e_1\mapsto e_4$, $e_4\mapsto-e_1$ とし、他の基底を固定する行列とする。
+\[
+ \rho=\frac{\sqrt2}{8},\qquad
+ g=B(P)w\operatorname{diag}(1,1,\rho,1,1)
+\]
+と置けば、全パラメータ恒等式
+\begin{equation}\label{eq:fivefold-open-family-Sp-conjugacy}
+ g^*\Psi(1,y)=-4\mathrm i\,R_1\!\left(\frac{2-y}{8}\right)
+\end{equation}
+が全126 Euler係数について成立する。$g$ は交代形式を保ち、根基上の倍率は $\rho$ である。
+
+\begin{theorem}\label{prop:fivefold-qstar-open-Sp-one}
+多項式二族の被約 $H$ 飽和閉包は既知の第一Sp成分である：
+\[
+ \overline{H\cdot\Psi(\A^2)}_{\mathrm{red}}=C^{0,\mathrm{Sp}}_{15,1}.
+\]
+さらに $p_a,p_o\in C^{0,\mathrm{Sp}}_{15,1}$ であり、
+\[
+                   \dim_{p_o}\operatorname{Pois}(Y_5)\ge15
+\]
+を得る。
+\end{theorem}
+
+\begin{proof}
+$H\times\A^2$ は既約である。前命題の階数計算から、その像の閉包は十五次元であり、
+$\Psi(0,0)$ を通る唯一の全既約成分に等しい。
+式\eqref{eq:fivefold-open-family-Sp-conjugacy}から
+$\Psi(1,0)\in C^{0,\mathrm{Sp}}_{15,1}$ である。
+この点も全スキームの正則十五次元点なので、通過する全既約成分は一つである。
+従って二族の飽和閉包は $C^{0,\mathrm{Sp}}_{15,1}$ に一致する。
+
+式\eqref{eq:fivefold-open-N5-center-conjugacy}より
+$p_a+N_5\in C^{0,\mathrm{Sp}}_{15,1}$ である。トーラス
+\[
+ T(t)=\operatorname{diag}(1,t^2,t^{-1},1,t^{-2})
+\]
+の根基上の倍率は $t^{-1}$ であり、全Euler作用は
+\[
+ T(t)^*(p_a+N_5)=p_a+t^{-2}N_5
+\]
+となる。$t\ne0$ を動かすと右辺は $p_a+zN_5$ の全 $z\ne0$ を通る。
+$C^{0,\mathrm{Sp}}_{15,1}$ の $G$ 不変性と閉性から $z=0$ も属する。
+従って $p_a$ はこの十五次元成分上にあり、既存の $\operatorname{Sp}_4$ 共役により
+$p_o$ も同じ成分上にある。閉点における成分の局所次元は十五なので、主張した下界を得る。
+\end{proof}
+
+\paragraph{検証範囲.}
+\texttt{scripts/verify\_fivefold\_qstar\_open\_components.py} は、
+二族の全Jacobi恒等式、両標本の全126方向の階数、二つの行列共役、
+トーラス作用を再計算する。正則性と飽和閉包の同定には本文の次元論・既約性を用いる。
+既知の十五次元成分への帰属を示した結果であり、新しい成分を加算しない。
+全局所環の準素分解や他の通過成分の尽性はここでは主張しない。

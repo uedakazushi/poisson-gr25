@@ -1,0 +1,177 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.50
+\section{開標本を通る二つの十四次元二重成分}
+\label{sec:fivefold-qstar-open-fourteen}
+
+開標本 $p_o$ を通る成分には、これまでの成分表にない十四次元成分が二つある。
+両者は一般に非被約である。実点の全接空間と全 $H$ 軌道を使って成分性を証明し、
+全Lie安定化の五次元表現内の埋込みによって両者を分離する。
+
+\subsection{二つの実曲線と一般点}
+
+第\ref{sec:fivefold-qstar-open}節の $p_a$ と $N_6=E_{114}+E_{53}-E_{51}$ を用い、
+\begin{align*}
+ \Gamma_1(u)={}&p_a+uN_6-u^2E_{44}
+       +\tfrac12u^3(E_{14}+E_{42}-E_{72})\\
+       &+\tfrac14u^4(-E_{40}-E_{26}-E_{71}+E_{38}),\\
+ \Gamma_2(u)={}&p_a+uN_6
+       +\tfrac12u^2(-E_{44}+E_{92}-E_{29}+2E_{81})\\
+       &+\tfrac14u^3(-3E_{72}+3E_{14}-E_{42}-4E_{47})\\
+       &+\tfrac1{16}u^4(-3E_{40}+5E_{26}-3E_{71}+3E_{38})
+          -\tfrac34u^5E_{11}+\tfrac3{16}u^6E_6
+\end{align*}
+と置く。さらに
+\begin{align*}
+ L_1={}&E_{115}+E_{50}+\tfrac12E_{39}-\tfrac14E_{37},\\
+ L_2={}&E_{115}+\tfrac5{16}E_{37}+E_{50}-\tfrac34E_{39}
+             +\tfrac58E_{36}+\tfrac12E_{46}-\tfrac12E_{48},\\
+ r_j={}&\Gamma_j(1)+L_j\qquad(j=1,2)
+\end{align*}
+とする。
+$\Gamma_j(u)$ および $\Gamma_j(1)+vL_j$ は、全複素パラメータについて
+内在的Jacobi方程式を満たす。
+
+\begin{proposition}\label{prop:fivefold-qstar-fourteen-double-ring}
+各 $r_j$ で全126方向を保持すると
+\[
+ \dim T_{r_j}\operatorname{Pois}(Y_5)=15,\qquad
+ \dim Gr_j=13,\qquad \dim Hr_j=14
+\]
+である。全完成局所環は
+\begin{equation}\label{eq:fivefold-qstar-fourteen-double-ring}
+ \widehat{\mathcal O}_{\operatorname{Pois}(Y_5),r_j}
+ \simeq \C[[s_1,\ldots,s_{14},z]]/(z^2)
+\end{equation}
+となる。
+\end{proposition}
+
+\begin{proof}
+全Jacobi微分の階数111、全 $G/H$ 軌道の階数13/14を有理数上で計算する。
+$H$ 軌道の十四方向に、Jacobi微分の核から一方向 $N$ を加えると接核全体を張る。
+さらに、微分像の111本の原像を加えると全126方向の直和を得る。
+$[N,N]$ を微分像に加えた階数は112であり、二次障害は非零である。
+選択した行・列、非零小行列式、$N$ の全Euler係数は
+\texttt{fivefold\_qstar\_open\_fourteen.json} に収録する。
+
+これらの全方向の直和を使い、群作用に形式逆写像定理を適用すると、
+十四軌道方向は平滑因子として分離する。
+111像方向を形式陰関数定理で消去した全残余イデアルは、
+残る一変数の環 $\C[[z]]$ のイデアル $J$ である。
+接方向であることから $J\subset(z^2)$ であり、非零二次障害から
+$J$ は二次の初項を持つ元を含む。その元は $z^2$ と単元の積なので $J=(z^2)$ となる。
+これが全完成環の等式を与える。
+この議論は有限jetの安定性から高次方程式を外挿するものではない。
+\end{proof}
+
+\subsection{成分性と二つの安定化pencilの分離}
+
+行列単位を $\mathsf e_{ij}$ と書く。各 $r_j$ の全 $G$ 安定化Lie代数は、
+次の二行列が張る空間である：
+\begin{align*}
+ A_1={}&\mathsf e_{01}-\mathsf e_{43},&
+ B_1={}&\mathsf e_{03}-\tfrac14\mathsf e_{41}
+                       +\tfrac12\mathsf e_{21}+\mathsf e_{23},\\
+ A_2={}&\mathsf e_{01}-\mathsf e_{43}+\mathsf e_{41},&
+ B_2={}&-\tfrac5{16}(\mathsf e_{01}-\mathsf e_{43})
+                       +\mathsf e_{03}-\tfrac14\mathsf e_{21}+\mathsf e_{23}.
+\end{align*}
+各組の全積は零であり、単位安定化群は $\mathbb G_a^2$ である。
+
+\begin{theorem}\label{thm:fivefold-qstar-two-fourteen-components}
+被約軌道閉包
+\[
+ C^{q,1}_{14}=\overline{Hr_1}_{\mathrm{red}},\qquad
+ C^{q,2}_{14}=\overline{Hr_2}_{\mathrm{red}}
+\]
+は、全Poissonスキームの相異なる十四次元既約成分である。
+両者の一般Poisson階数は四、一般重複度は二であり、
+一般完成局所環は式\eqref{eq:fivefold-qstar-fourteen-double-ring}で与えられる。
+両成分は $p_a,p_o,q_*$ を含む。
+\end{theorem}
+
+\begin{proof}
+前命題から $r_j$ の局所次元は十四で、被約完成環は正則かつ単枝である。
+$H$ 軌道も十四次元なので、その既約閉包は $r_j$ を通る唯一の全既約成分に一致する。
+完成環での厚み二が一般重複度を与える。
+標準チャートの点 $(a,b,c,d,e)=(0,0,0,0,1)$ で、
+両代表の五Pfaffianを順に $(abcd,abce,abde,acde,bcde)$ と取ると
+\[
+                              (0,0,-2,0,0)
+\]
+である。従って一般階数は四である。
+
+相互の分離には、$xA_j+yB_j$ の全二次小行列式を用いる。
+それらが生成するイデアルは、それぞれ
+\[
+ \begin{aligned}
+ j=1:&\quad(x^2-y^2/4,\ xy-y^2/2),\\
+ j=2:&\quad(x^2,xy,y^2)
+ \end{aligned}
+\]
+である。従って安定化Lie代数の射影直線内で、非零の階数一行列は
+第一には一点あり、第二には存在しない。
+この性質は全 $G$ 共役で不変である。
+Poissonスカラー倍も $G$ 安定化Lie代数を変えないので、$r_1,r_2$ は $H$ 同型でない。
+もし両軌道閉包が同じ成分なら、二つの十四次元軌道は同じ既約成分内の開集合となり交わる。
+これは非同型性に反する。従って二成分は相異なる。
+従来の三十六成分はすべて十五次元以上なので、次元によってそれらからも分離される。
+
+最後に通過点を確認する。
+\[
+ T(t)=\operatorname{diag}(1,t^2,t^{-1},1,t^{-2})
+\]
+の根基倍率を $t^{-1}$ とすると、$T(t)^*r_j$ の全Euler係数は $t$ の多項式で、
+$t=0$ の値は $p_a$ である。
+従って $p_a\in C^{q,j}_{14}$ であり、既存の全Euler共役から $p_o$ も属する。
+さらに
+\[
+ g_t=\operatorname{diag}(t,t,t,t^{-1},t^{-1})
+\]
+の根基倍率を $t$、Poisson倍率を $t^4$ とすると
+\begin{equation}\label{eq:fivefold-fourteen-qstar-contraction}
+ t^4g_t^*p_o=-E_{103}+E_{125}+t^2(-E_{48}+E_{85})-t^4E_{111}
+\end{equation}
+が全Euler係数で成立する。$t\to0$ の値は $q_*=-E_{103}+E_{125}$ なので、
+$H$ 不変閉集合 $C^{q,j}_{14}$ は $q_*$ も含む。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-thirtyeight-components}
+五様体の全Poissonスキームの認証済み成分数の下界は三十八であり、次元の内訳は
+\[
+                  21,\quad17^{\times3},\quad16^{\times7},
+                     \quad15^{\times25},\quad14^{\times2}
+\]
+となる。認証済みの一般階数四の三十七成分はすべて $q_*$ を通る。
+\end{corollary}
+
+\begin{proof}
+前定理の相異なる二つの十四次元成分は、従来の三十六成分すべてから次元で分離される。
+既存の一般階数四の三十五成分の $q_*$ 通過に、新二成分の通過を加える。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-open-nonreduced-nonCM}
+$p_o$ およびその共役 $p_a$ における全Poisson局所環とその完成環は、
+非被約かつ非Cohen--Macaulayである。
+\end{corollary}
+
+\begin{proof}
+全Poissonスキームのnilradicalは有限型加群であり、その台は閉集合である。
+有限型 $\C$ 局所環はexcellentであり、被約ならその完成環も被約である\cite{Stacks07QS,Stacks07NU}。
+従って式\eqref{eq:fivefold-qstar-fourteen-double-ring}から、台は新十四次元成分の稠密軌道を含む。
+従って成分全体を含み、$p_o,p_a$ でnilradicalは非零である。
+忠実平坦な完備化でもこの非零冪零元は消えない。
+
+定理\ref{prop:fivefold-qstar-open-Sp-one}と前定理により、
+$p_o$ には十五次元の第一Sp成分と十四次元の新成分が通る。
+有限型 $\C$ スキームのCohen--Macaulay局所環は等次元なので\cite{Stacks00N7}、
+この異なる次元の真正な最小成分の共存から非Cohen--Macaulay性が従う。
+完備化は次元と深さを保つため完成環も同様であり、共役 $p_a$ にも移る。
+\end{proof}
+
+\paragraph{確認範囲と未解決点.}
+\texttt{scripts/verify\_fivefold\_qstar\_open\_fourteen.py} は全曲線・直線のJacobi恒等式、
+全126方向の階数と法方向の非零二次障害、全Lie核・全行列積・全二次小行列式、
+一般階数四、二段階の収縮を有理数上で再計算する。
+全環の認識、成分性、軌道閉包の分離には本文の形式局所論と次元論を用いる。
+両成分の $Q_{000}$ 所属、通常の定数交叉、全定数空間の包含はここでは認証していない。
+$p_o$ や $q_*$ を通る全成分の尽性・全準素分解も残る。

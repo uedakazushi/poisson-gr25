@@ -1,0 +1,235 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.50
+\section{開標本の五次初期障害と全局所次元十五}
+\label{sec:fivefold-qstar-open-local}
+
+本節では、前節の $p_{\mathrm a}$ と十法方向 $N_0,\ldots,N_9$ を用いる。
+二次障害錐の七平面を全局所枝と同一視せず、五次までの\emph{全初期関係}と
+トーラス同変曲線の尽性を組み合わせる。有限jetから全idealを復元する議論は用いない。
+
+\begin{theorem}\label{thm:fivefold-qstar-open-sharp-upper}
+全Poissonスキームについて
+\[
+                 \dim_{p_{\mathrm o}}\mathcal P(Y_5)
+                =\dim_{p_{\mathrm a}}\mathcal P(Y_5)\le15
+\]
+が成り立つ。従って、この点は十六次元以上の既約成分を通らない。
+\end{theorem}
+
+\begin{corollary}\label{cor:fivefold-qstar-open-dimension-fifteen}
+全Poissonスキームの局所次元は正確に
+\[
+ \dim_{p_{\mathrm o}}\mathcal P(Y_5)
+ =\dim_{p_{\mathrm a}}\mathcal P(Y_5)=15
+\]
+である。両点は既知の第一Sp成分に属し、十六次元以上の成分には属さない。
+\end{corollary}
+\begin{proof}
+定理\ref{prop:fivefold-qstar-open-Sp-one}の下界十五と、
+定理\ref{thm:fivefold-qstar-open-sharp-upper}の上界を合わせる。
+\end{proof}
+
+\subsection{五次までの全初期関係}
+
+全126方向の形式的な軌道分離と像方向の消去により、完成環を
+\begin{equation}\label{eq:fivefold-qstar-open-minimal-ring}
+ \widehat{\mathcal O}_{\mathcal P(Y_5),p_{\mathrm a}}
+ \simeq A[[z_1,\ldots,z_{12}]],\qquad
+ A=\C[[n_0,\ldots,n_9]]/J
+\end{equation}
+と書く。$J\subset(n)^2$ であり、二次部分は
+式\eqref{eq:fivefold-qstar-open-fourteen-quadrics}の $Q_{\mathrm o}$ である。
+次の同次式の集合を定める。
+\begin{align*}
+ C_3=\{&n_0n_3n_6,\ n_1n_5n_9,\ n_0n_6n_9,\ n_4^2n_9,\
+ 64n_2^3+n_4^3,\ 3n_5^2n_9-2n_2n_9^2,\\
+ &n_1n_4^2,\ n_0^2n_7-2n_0n_3n_8,\ n_2^2n_9,\
+ n_0n_6^2,\ n_0n_5n_9,\ n_0n_9^2\},\\
+ C_4=\{&n_3^2n_6n_8,\ n_3^3n_6,\ n_2^3n_7,\
+ n_1n_4n_9^2,\ 2n_3^3n_8-n_0n_3^2n_7\},\\
+ C_5=\{&n_1^2n_4n_7n_9,\ n_1^2n_7n_9^2,\ n_3n_6^3n_8,\
+ n_2n_6^3n_9,\ n_3^2n_6n_9^2,\\
+ &n_1^2n_9^3,\ n_2n_6^2n_9^2,\ n_5^4n_8,\ n_1n_9^4\}.
+\end{align*}
+$K_5=(Q_{\mathrm o},C_3,C_4,C_5)$ と置く。
+
+\begin{proposition}\label{prop:fivefold-qstar-open-fifth-cone}
+$J$ の次数五以下の全初期関係が生成するidealは正確に $K_5$ である。
+特に $K_5\subset\operatorname{in}_{(n)}J$ である。
+$V(K_5)_{\mathrm{red}}$ の全既約成分は、次の四素idealに対応する。
+\[
+\begin{array}{c|l|c}
+ &\text{素idealの生成元}&\text{次元}\\\hline
+ P_A&n_0,n_2,n_3,n_4,n_6,n_8,n_9&3\\
+ P_B&n_0,n_1,n_3,n_5,n_7,n_8,n_9,\ 4n_2+n_4&2\\
+ P_C&n_1,n_2,n_4,n_5,n_6,n_9,\ n_0n_7-2n_3n_8&3\\
+ P_D&n_0,n_1,n_2,n_3,n_4,n_5&4
+\end{array}
+\]
+唯一の最高次元成分 $V(P_D)$ の一般点では $K_5$ は被約である。
+従って $\dim\C[n]/K_5=4$、その最高次元の次数は一である。
+これは全接錐または全準素分解の同定ではない。
+\end{proposition}
+
+\begin{proof}
+$D=[p_{\mathrm a},-]$ の像を与える選択Euler方向104個の空間を $C$ とし、
+像への射影を含む左逆を $h$ とする。両者を後述の二次元トーラスの重みごとに取る。
+軌道のLie方向にもトーラス安定な補空間を取り、形式指数と形式逆写像により
+軌道因子を同変に分離する。必要なのはトーラスの線形簡約性であり、$H$ 全体の簡約性ではない。
+標準チャートのJacobi係数行も固有ベクトルなので、有理行消去は異なる重みを混ぜない。
+$q_1=\sum n_iN_i$ とし、$d\ge2$ に対して
+\[
+ B_d=\frac12\sum_{\substack{i+j=d\\i,j\ge1}}[q_i,q_j],\qquad
+ q_d=-h(B_d),\qquad F_d=(1-Dh)B_d
+\]
+と再帰する。形式的陰関数定理により $q_d\in C$ は像方程式の唯一の補正であり、
+$J$ は全次数の $\sum_{d\ge2}F_d$ の係数で生成される。
+全126方向の微分と全Jacobi係数を保持した有理数計算で $d=2,3,4,5$ を求める。
+
+有限環 $\Q[n]/(n)^6$ で、全 $F_2+\cdots+F_5$ の係数を行とし、
+十変数の乗算で閉じた線形空間を作る。最低全次数を先に置く行消去により、
+このidealの各次数の全初期部分を得る。この操作は有限環内のideal生成そのものであり、
+初期形の一部だけを選択する操作ではない。
+次数二から五の初期部分の次元は順に
+\[
+                         14,\quad126,\quad546,\quad1743
+\]
+である。低次生成元の倍を除く新生成元の数は $14,12,5,9$ で、上記の式と
+双方向の有理線形包が一致する。検証器は再帰と全変数倍閉包を入力から再構成し、
+各次数で両包含を照合する。これにより次数五以下の主張が従う。
+
+被約台の逆包含は命題\ref{prop:fivefold-qstar-open-quadratic-cone}の七平面ごとに示せる。
+第一平面では $n_5^2n_9$ と $n_1n_9^4$ により、$n_9=0$ なら $V(P_A)$、
+$n_9\ne0$ なら $V(P_D)$ に入る。第二平面では $n_4^3=0$ により第一の場合へ帰着する。
+第三平面では $n_2n_9^2=n_2^3n_7=0$ なので、$n_2=0$ なら $V(P_D)$、
+$n_2\ne0$ なら $V(P_B)$ に入る。
+第四平面で $f=n_0n_7-2n_3n_8$ と置くと、$n_0f=n_3^2f=0$ である。
+$f\ne0$ なら $n_0=n_3=0$ となり矛盾するため $V(P_C)$ に入る。
+第五平面では $n_3^3n_6=n_3^3n_8=0$ により、$n_3=0$ なら $V(P_D)$、
+$n_3\ne0$ なら $V(P_C)$ に入る。第六平面は $V(P_D)$ 自身である。
+第七平面では $n_5^2n_9=n_5^4n_8=0$ から、$V(P_A)$ または $V(P_D)$ に入る。
+逆方向の四つの包含は全生成式への代入で従う。$P_C$ の非線形部分は
+$2\times2$ 行列式なので素であり、四つの成分の相互非包含も明らかである。
+
+最後に $n_6n_8n_9$ を反転する。
+$n_1n_6,n_0n_9^2,n_2n_6^3n_9,n_3n_6^3n_8$ から順に
+$n_1=n_0=n_2=n_3=0$ が従い、残る二次式から $n_4=n_5=0$ が従う。
+従って局所化した $K_5$ は正確に $P_D$ である。
+四次元成分がこの一平面だけで一般長さが一なので、最高次元の次数は一となる。
+\end{proof}
+
+\subsection{同変な一変数変形の尽性}
+
+$p_{\mathrm a}$ を固定する二次元トーラスとして、
+\[
+ T_t=\operatorname{diag}(1,t^2,t^{-1},1,t^{-2}),\qquad
+ R_s=\operatorname{diag}(s,s,1,s^{-1},s^{-1})
+\]
+を取る。第二の作用にはPoissonスカラー $s^2$ を掛ける。
+$N_0,\ldots,N_9$ に対する二つの重みは順に
+\begin{equation}\label{eq:fivefold-qstar-open-normal-two-weights}
+ (0,2),(4,4),(-1,1),(2,2),(-1,1),(-2,0),(1,1),(2,0),(0,0),(-3,-1)
+\end{equation}
+である。全Euler方向も固有ベクトルであり、正の対角重み $(k,k)$ は $1\le k\le6$ に限る。
+この主張は全126係数の対角作用から確認する。
+
+\begin{lemma}\label{lem:fivefold-qstar-open-equivariant-curves}
+像方向を上記の形式消去で正規化したsliceにおいて、
+$u$ の重みを $(1,1)$ とし、$n_6=u$、$n_7=n_8=n_9=0$ を満たす
+トーラス同変な形式Poisson曲線は、次の三本で尽くされる。
+\[
+ \Gamma_\alpha(u)=p_{\mathrm a}+uN_6+
+                       \sum_{j=2}^{6}u^jV_j(\alpha),
+ \qquad \alpha\in\{0,\tfrac12,1\},
+\]
+ただし
+\begin{align*}
+ V_2(\alpha)&=(\alpha-1)E_{44}+\alpha E_{92}-\alpha E_{29}+2\alpha E_{81},\\
+ V_3(\alpha)&=-\tfrac{\alpha+1}{2}E_{72}+\tfrac{\alpha+1}{2}E_{14}
+               +\tfrac{1-3\alpha}{2}E_{42}-2\alpha E_{47},\\
+ V_4(\alpha)&=\tfrac{9\alpha^2-4\alpha-1}{4}E_{40}
+             +\tfrac{\alpha^2+4\alpha-1}{4}E_{26}
+             +\tfrac{-7\alpha^2+4\alpha-1}{4}(E_{71}-E_{38}),\\
+ V_5(\alpha)&=-\alpha(\alpha+1)E_{11},\qquad
+ V_6(\alpha)=\tfrac{13\alpha^2-5\alpha}{4}E_6.
+\end{align*}
+これらは有限多項式の\emph{実際の}Poisson曲線である。
+$u\ne0$ の全点で全局所次元は十五以下である。
+\end{lemma}
+
+\begin{proof}
+式\eqref{eq:fivefold-qstar-open-normal-two-weights}から、許される他の法座標は
+$n_3=\alpha u^2,n_1=\beta u^4$ のみである。
+像方向の補正は形式的陰関数定理により唯一であり、重み $(k,k)$ の上限から
+次数六で止まる。全像方程式を次数順に解くと、次数五・六の残余idealは正確に
+\[
+              (4\beta+7\alpha^2-4\alpha+1,\
+                    \alpha(\alpha-1)(2\alpha-1))
+\]
+となる。従って $(\alpha,\beta)$ は
+$(0,-1/4),(1/2,-3/16),(1,-1)$ の三組に限られ、得られる補正は上記の $V_j$ である。
+表示した族の全Jacobi係数は $\alpha(\alpha-1)(2\alpha-1)$ で割り切れるため、
+三組の十分性も全次数で確認できる。有限jetの安定性を根拠に曲線を延長していない。
+
+$u=1$ における全接・$G/H$ 軌道次元は
+\[
+\begin{array}{c|ccc}
+\alpha&\dim T&\dim G\Gamma_\alpha(1)&\dim H\Gamma_\alpha(1)\\\hline
+0&15&13&13\\
+1/2&15&13&13\\
+1&16&13&13
+\end{array}
+\]
+である。最初の二点では接次元から上界十五を得る。
+最後の点では全像110方向・軌道13方向を除く全法は三次元で、その二次障害空間は、
+検証器に記した法基底 $x_0,x_1,x_2$ に関し
+\[
+                              (x_2(x_0-2x_2))
+\]
+の一式で生成される。従って全局所次元は $13+2=15$ 以下である。
+$T_t$ は $\Gamma_\alpha(u)$ を $\Gamma_\alpha(tu)$ へ写すので、
+全ての $u\ne0$ に同じ上界が成立する。
+\end{proof}
+
+\subsection{最高次元枝の仮定から生じる矛盾}
+
+\begin{proof}[定理\ref{thm:fivefold-qstar-open-sharp-upper}の証明]
+式\eqref{eq:fivefold-qstar-open-minimal-ring}の $A$ が四次元であると仮定する。
+命題\ref{prop:fivefold-qstar-open-fifth-cone}とHilbert関数の比較から $e(A)\le1$、
+従って $e(A)=1$ である。重複度の結合公式\cite{Stacks0AZX}により、
+$A$ には唯一の四次元最小素 $P$ があり、$B=A/P$ は重複度一の完備整域となる。
+ここで混合次元の $A$ 自体をunmixedと仮定していない。
+
+$B$ の正則性を確認する。一般一次パラメータによる有限Noether正規化
+$T=\C[[\ell_1,\ldots,\ell_4]]\subset B$ を取ると、一般パラメータidealは
+極大idealのreductionであり、$\operatorname{rank}_T B=e(B)=1$ である。
+従って $B$ は $T$ の分数体の中の有限整拡大であり、$T$ の正規性から $B=T$ となる。
+特に $B$ は正則である。
+
+この唯一の最高枝はトーラスに保存される。$K_5\subset\operatorname{in}J$ と
+$B$ の正則性から、その接空間は正確に
+$V(P_D)=\langle N_6,N_7,N_8,N_9\rangle$ である。
+従って $n_6,n_7,n_8,n_9$ は $B$ の正則パラメータをなし、
+$n_7=n_8=n_9=0$ で定まる形式曲線はトーラス同変である。
+像消去の空間と射影は重みを保存し、その形式解は唯一なので、
+この曲線は補題\ref{lem:fivefold-qstar-open-equivariant-curves}の三本のどれかである。
+
+形式枝から大域成分への接続も必要である。全Poissonスキームは複素数体上有限型なので、
+その局所環はexcellentである。被約既約成分の完成は被約かつ等次元であり、
+最高形式素の収縮は十六次元の代数的成分の素に対応する
+\cite{Stacks07QS,Stacks07NU,Stacks0AW1}。
+その素の各式は、上記形式曲線上で零になる。
+$\Gamma_\alpha(u)$ の全Euler係数は多項式なので、形式的な零は
+$\C[u]$ 上の恒等的な零である。従って曲線全体、特に
+$\Gamma_\alpha(1)$ が同じ十六次元成分に属する。
+これは補題で得た全局所上界十五に矛盾する。
+ゆえに $\dim A\le3$、全局所次元は $12+3=15$ 以下である。
+\end{proof}
+
+\paragraph{検証と未決範囲.}
+\texttt{verify\_fivefold\_qstar\_open\_local.py} は全微分・五次再帰・有限ideal閉包、
+全初期部分の両包含、四支持への包含、最高支持の局所化、全トーラス重み、
+同変曲線の全候補と全Jacobi恒等式、三点の全接・全軌道と最後の二次障害を再計算する。
+次数五を超える全初期ideal、$J$ の全準素分解、全局所枝と非被約構造は未決である。
+四つの必要支持を全Poisson枝と同一視せず、三曲線の接方向が等しいことから
+大域成分の一致も推論しない。
