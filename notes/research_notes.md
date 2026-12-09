@@ -1,6 +1,6 @@
 # 研究ノートの入口
 
-2026-12-09 / v0.48
+2026-12-10 / v0.49
 
 全体の目標と優先順位は [研究方針](../00_research_plan.md)、作業・保存規則は [AGENTS.md](../AGENTS.md) を正本とする。本書は、着手する問題に必要な数学的資料を選ぶための索引である。各分野の概況をすべて読んでから作業する必要はない。
 
@@ -14,7 +14,7 @@
 | 制限・Poisson 延長 | [制限と延長](topics/extensions.md) | 全核を保持した fiber、V5 の幾何点と族の違い |
 | 共通の分類方法・誤った還元を避ける | [内在的分類の方法](intrinsic_classification.md) | 全 Jacobi、Borel 捕捉、成分性の判定、P4 射影に極が生じる実例 |
 
-[E型θ=0の全完成環](fivefold_e_zero_local.md) と [新16二成分](fivefold_e_zero_components.md) を保持し、[q*の第三pencil](fivefold_qstar_local.md) からの新17成分により全成分下界は36となる。[両成分の定数交叉と軌道](fivefold_e_zero_constants.md) は、Ξ6⊂Ω8のスキーム論的同定、両成分のQ000非包含・q*包含、Ω8のrank4全G/H軌道、Ξ6のrank4四軌道と閉包関係、q*の全接42・全G安定化群を与える。境界の正規形は [定数境界](fivefold_constant_boundary.md) を参照する。[q*の全模型](fivefold_qstar_local.md) は既知35rank4成分の共通点定理、全33相対137式、全29正模型と三次障害・純2閉cutを与える。全局所環と完成環の非被約・非CM性、局所次元17〜24も証明済みである。次は全相対準素分解と未知成分の捕捉を優先する。[E型θ=±1](fivefold_e_resonance.md) の全二枝・三枝も既知E/E′/Vへ同定済み。Q000通過認証32、[E/E′の全W0包含とF十次交叉](fivefold_ef_constants.md) により全A10包含認証28となる。定数点の[全捕捉条件](fivefold_constant_boundary.md) も決定済みである。
+[E型θ=0の全完成環](fivefold_e_zero_local.md) と [新16二成分](fivefold_e_zero_components.md) を保持し、[q*の第三pencil](fivefold_qstar_local.md) からの新17成分により全成分下界は36となる。[両成分の定数交叉と軌道](fivefold_e_zero_constants.md) は、Ξ6⊂Ω8のスキーム論的同定、両成分のQ000非包含・q*包含、Ω8のrank4全G/H軌道、Ξ6のrank4四軌道と閉包関係、q*の全接42・全G安定化群を与える。境界の正規形は [定数境界](fivefold_constant_boundary.md) を参照する。[q*の全模型](fivefold_qstar_local.md) は既知35rank4成分の共通点定理、全33相対137式、全29正模型と三次障害・純2閉cutを与える。全局所環と完成環の非被約・非CM性、局所次元17〜24も証明済みである。次は全相対準素分解と未知成分の捕捉を優先する。[22変数開の標本](fivefold_qstar_open.md)の全局所上界16、[捕捉閉集合](fivefold_constant_capture_reduction.md)の正規化・導手・二枝環、[新17表示族](fivefold_qstar_new17.md)の全群・同型・有理体と共通pencilの葉閉包を入力として使う。[E型θ=±1](fivefold_e_resonance.md) の全二枝・三枝も既知E/E′/Vへ同定済み。Q000通過認証32、[E/E′の全W0包含とF十次交叉](fivefold_ef_constants.md) により全A10包含認証28となる。定数点の[全捕捉条件](fivefold_constant_boundary.md) も決定済みである。
 
 [元E/F交点の全完成環](fivefold_ef_full_local.md)、[F正零点の全五枝環](fivefold_f_positive_zero.md)、[T*四二枝交点](fivefold_skew_pair_local.md)、[F負零点](fivefold_f_zero_resonance.md)、[T*全同型・群・商](fivefold_skew_moduli.md)・[中心と葉](fivefold_skew_geometry.md)・[三重交点](fivefold_skew_triple_local.md)、[F正共鳴u≠0](fivefold_f_positive_resonance.md)、[F+幾何](fivefold_f_plus_geometry.md) の有効な証明・再現資産は保持する。
 

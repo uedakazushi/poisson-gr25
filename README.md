@@ -4,7 +4,7 @@
 
 **次数5 del Pezzo 四・五・六様体の正則Poisson構造の分類**
 
-2026-12-09 / v0.48
+2026-12-10 / v0.49
 
 研究を再開するときは、まず [現行研究方針](00_research_plan.md) と [作業・保存指示](AGENTS.md) を読み、着手する課題だけを下表から開く。
 正本はこのリポジトリの **main**。本文と証明を持つ主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex) である。
@@ -20,6 +20,7 @@
 
 五・六様体の成分数は下界であり、完全分類を主張しない。
 E型θ=0では零定数点の全四枝環、非零定数点の全三枝環を決定した。θ=±1ではE/E′の全nodeとE/E′/Vの被約三枝鎖を得る。[非零共鳴](notes/fivefold_e_resonance.md) も参照する。新16二成分の被約構造と定数空間との交叉は、Segre錐×A1のΞ6と二Pfaffian完全交叉Ω8である。q*の全完成環は9平滑因子と全33法変数・137式で表示済みである。全局所環と完成環は非被約・非Cohen–Macaulayで、全局所次元は17〜24。全準素分解と未知成分を含む捕捉は未決である。四つの純2 pencilの全局所環・大域帰属を決定し、第三から新17成分を得た。[E/F/E′の定数交叉](notes/fivefold_ef_constants.md) はW0／十次超曲面／W0で、全W0包含は28成分となる。[定数点の捕捉判定](notes/fivefold_constant_boundary.md) は全W0上で必要十分だが、未知成分全体の捕捉は別問題である。Ω8のrank4全軌道とΞ6のrank4四軌道・閉包関係も [分類済み](notes/fivefold_constant_boundary.md) である。
+[22変数開の標本](notes/fivefold_qstar_open.md)では全接22・軌道12・全局所次元≤16を得た。二次障害錐の七平面を全局所枝と同一視しない。[捕捉閉集合](notes/fivefold_constant_capture_reduction.md)の素ideal・Segre正規化・導手とq*での二つの8次元枝も決定した。[新17表示族](notes/fivefold_qstar_new17.md)では全同型条件・全安定化群・一般G/H商体、有理中心と対数開の葉、共通Casimir pencilの射影葉閉包を決定した。全成分数とq*での次元上下界は変わらない。
 定理・個別ノートへの詳しい参照、一般元の幾何、反例と未解決点は課題別ノートを正本とする。
 各表示族の結果を、その補集合や全スキームへ拡張しない。
 

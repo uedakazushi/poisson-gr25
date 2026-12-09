@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-10",
+  "version": "v0.49",
+  "coefficient_order": [
+    "a0",
+    "b0",
+    "c0",
+    "a1",
+    "b1",
+    "c1",
+    "a2",
+    "b2",
+    "c2"
+  ],
+  "matrix_M": [
+    [
+      "a0",
+      "a1",
+      "a2"
+    ],
+    [
+      "b0",
+      "b1",
+      "b2"
+    ],
+    [
+      "c0",
+      "c1",
+      "c2"
+    ]
+  ],
+  "prime_ideal_generators": [
+    "a0*b1*c2 - a0*b2*c1 - a1*b0*c2 + a1*b2*c0 + a2*b0*c1 - a2*b1*c0",
+    "-a1**2*c2**2 + 2*a1*a2*c1*c2 + a1*b1*b2*c2 - a1*b2**2*c1 - a2**2*c1**2 - a2*b1**2*c2 + a2*b1*b2*c1",
+    "2*a0*a1*c2**2 - 2*a0*a2*c1*c2 - a0*b1*b2*c2 + a0*b2**2*c1 - 2*a1*a2*c0*c2 - a1*b0*b2*c2 + a1*b2**2*c0 + 2*a2**2*c0*c1 + 2*a2*b0*b1*c2 - a2*b0*b2*c1 - a2*b1*b2*c0",
+    "-2*a0*a1*c1*c2 + 2*a0*a2*c1**2 + a0*b1**2*c2 - a0*b1*b2*c1 + 2*a1**2*c0*c2 - 2*a1*a2*c0*c1 - a1*b0*b1*c2 + 2*a1*b0*b2*c1 - a1*b1*b2*c0 - a2*b0*b1*c1 + a2*b1**2*c0",
+    "-a0**2*c2**2 + 2*a0*a2*c0*c2 + a0*b0*b2*c2 - a0*b2**2*c0 - a2**2*c0**2 - a2*b0**2*c2 + a2*b0*b2*c0",
+    "2*a0**2*c1*c2 - 2*a0*a1*c0*c2 - 2*a0*a2*c0*c1 - a0*b0*b1*c2 - a0*b0*b2*c1 + 2*a0*b1*b2*c0 + 2*a1*a2*c0**2 + a1*b0**2*c2 - a1*b0*b2*c0 + a2*b0**2*c1 - a2*b0*b1*c0",
+    "-a0**2*c1**2 + 2*a0*a1*c0*c1 + a0*b0*b1*c1 - a0*b1**2*c0 - a1**2*c0**2 - a1*b0**2*c1 + a1*b0*b1*c0"
+  ],
+  "grevlex_groebner_basis": [
+    "2*a0*a1*b1*c1*c2 - a0*a1*b2*c1**2 - a0*a2*b1*c1**2 - a0*b1**3*c2 + a0*b1**2*b2*c1 - a1**2*b0*c1*c2 - a1**2*b1*c0*c2 + a1**2*b2*c0*c1 + a1*a2*b0*c1**2 + a1*b0*b1**2*c2 - a1*b0*b1*b2*c1",
+    "a0**2*c1**2 - 2*a0*a1*c0*c1 - a0*b0*b1*c1 + a0*b1**2*c0 + a1**2*c0**2 + a1*b0**2*c1 - a1*b0*b1*c0",
+    "a0**2*c1*c2 - a0*a1*c0*c2 - a0*a2*c0*c1 - a0*b0*b1*c2 + a0*b1*b2*c0 + a1*a2*c0**2 + a1*b0**2*c2 - a1*b0*b2*c0",
+    "a0*a1*c1*c2 - a0*a2*c1**2 - a0*b1**2*c2 + a0*b1*b2*c1 - a1**2*c0*c2 + a1*a2*c0*c1 + a1*b0*b1*c2 - a1*b0*b2*c1",
+    "a0**2*c2**2 - 2*a0*a2*c0*c2 - a0*b0*b2*c2 + a0*b2**2*c0 + a2**2*c0**2 + a2*b0**2*c2 - a2*b0*b2*c0",
+    "a0*a1*c2**2 - a0*a2*c1*c2 - a0*b1*b2*c2 + a0*b2**2*c1 - a1*a2*c0*c2 + a2**2*c0*c1 + a2*b0*b1*c2 - a2*b0*b2*c1",
+    "a1**2*c2**2 - 2*a1*a2*c1*c2 - a1*b1*b2*c2 + a1*b2**2*c1 + a2**2*c1**2 + a2*b1**2*c2 - a2*b1*b2*c1",
+    "-a0*b1*c2 + a0*b2*c1 + a1*b0*c2 - a1*b2*c0 - a2*b0*c1 + a2*b1*c0"
+  ],
+  "leading_exponents": [
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "normalization_matrix": [
+    [
+      "a0",
+      "b0/2 + d0/2",
+      "a1",
+      "b1/2 + d1/2",
+      "a2",
+      "b2/2 + d2/2"
+    ],
+    [
+      "b0/2 - d0/2",
+      "c0",
+      "b1/2 - d1/2",
+      "c1",
+      "b2/2 - d2/2",
+      "c2"
+    ]
+  ],
+  "normalization_elimination": {
+    "variable_order": [
+      "d0",
+      "d1",
+      "d2",
+      "a0",
+      "b0",
+      "c0",
+      "a1",
+      "b1",
+      "c1",
+      "a2",
+      "b2",
+      "c2"
+    ],
+    "groebner_basis_count": 35,
+    "elimination_basis_count": 8,
+    "both_ideal_inclusions_verified": true,
+    "elimination_basis": [
+      "a0**2*c1**2 - 2*a0*a1*c0*c1 - a0*b0*b1*c1 + a0*b1**2*c0 + a1**2*c0**2 + a1*b0**2*c1 - a1*b0*b1*c0",
+      "a0**2*c1*c2 - a0*a1*c0*c2 - a0*a2*c0*c1 - a0*b0*b2*c1 + a0*b1*b2*c0 + a1*a2*c0**2 + a2*b0**2*c1 - a2*b0*b1*c0",
+      "a0**2*c2**2 - 2*a0*a2*c0*c2 - a0*b0*b2*c2 + a0*b2**2*c0 + a2**2*c0**2 + a2*b0**2*c2 - a2*b0*b2*c0",
+      "a0*a1*b2*c1**2 - a0*a2*b1*c1**2 + a1**2*b0*c1*c2 - a1**2*b1*c0*c2 - a1**2*b2*c0*c1 - a1*a2*b0*c1**2 + 2*a1*a2*b1*c0*c1 - a1*b0*b1*b2*c1 + a1*b1**2*b2*c0 + a2*b0*b1**2*c1 - a2*b1**3*c0",
+      "a0*a1*c1*c2 - a0*a2*c1**2 - a1**2*c0*c2 + a1*a2*c0*c1 - a1*b0*b2*c1 + a1*b1*b2*c0 + a2*b0*b1*c1 - a2*b1**2*c0",
+      "a0*a1*c2**2 - a0*a2*c1*c2 - a1*a2*c0*c2 - a1*b0*b2*c2 + a1*b2**2*c0 + a2**2*c0*c1 + a2*b0*b1*c2 - a2*b1*b2*c0",
+      "a0*b1*c2 - a0*b2*c1 - a1*b0*c2 + a1*b2*c0 + a2*b0*c1 - a2*b1*c0",
+      "a1**2*c2**2 - 2*a1*a2*c1*c2 - a1*b1*b2*c2 + a1*b2**2*c1 + a2**2*c1**2 + a2*b1**2*c2 - a2*b1*b2*c1"
+    ]
+  },
+  "normalization_module_generators": [
+    "1",
+    "d0",
+    "d1",
+    "d2"
+  ],
+  "product_relations": [
+    "4*a0*c0 - b0**2 + d0**2",
+    "2*a0*c1 + 2*a1*c0 - b0*b1 + d0*d1",
+    "2*a0*c2 + 2*a2*c0 - b0*b2 + d0*d2",
+    "4*a1*c1 - b1**2 + d1**2",
+    "2*a1*c2 + 2*a2*c1 - b1*b2 + d1*d2",
+    "4*a2*c2 - b2**2 + d2**2"
+  ],
+  "conductor": "I2(M) in both A and its normalization",
+  "conductor_product_identities_verified": 27,
+  "hilbert_series_including_J": "-3*t**4 + 3*t**3 + 3*t**2 + 2*t + 1/(1-t)^8",
+  "dimension": 8,
+  "degree": 6,
+  "reduced_singular_locus": "rank(M)<=1",
+  "singular_locus_dimension": 6,
+  "qstar_full_local_ideal": [
+    "x*z",
+    "w*x",
+    "y*z",
+    "w*y"
+  ],
+  "qstar_smooth_factors": 6,
+  "qstar_local_dimension": 8,
+  "qstar_depth": 7,
+  "qstar_multiplicity": 2,
+  "proofs_in_manuscript": [
+    "rank-one Segre ring is normal",
+    "finite birational normalization from integral added generators",
+    "reverse conductor inclusion at the generic rank-one matrix",
+    "exact singular support",
+    "etale semisimple normalization and full completed local ring",
+    "depth from the two-plane fiber-product exact sequence"
+  ],
+  "scope": "The reduced constant capture locus A*, not the full Poisson scheme.",
+  "formal_proof_assistant_used": false,
+  "source_sha256": "bc4cd81f4ffc688008c8ecbbd3fea9c6a7dba28978cc3672873835ca4336ac4c"
+}

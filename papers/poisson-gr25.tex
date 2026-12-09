@@ -1,4 +1,4 @@
-% 2026-12-09 / v0.48
+% 2026-12-10 / v0.49
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月9日\quad v0.48}
+\date{2026年12月10日\quad v0.49}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -71,6 +71,12 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、内在的なJacobi方程式によっ
 E・$E'$ は全定数空間を含み、Fの交叉は既約十次超曲面となる。
 F交叉の半単純横断模型の正規化・導手を明示し、被約F成分の非正規性を証明する。
 任意の定数点の軌道閉包が $q_*$ を含むための必要十分条件も与える。
+その捕捉閉集合の素ideal、Segre錐による正規化、導手と共通点での全完成環を決定する。
+二十二変数開の標本では、全十法方向の二次障害から全局所次元の上界十六を得る。
+新十七次元成分の全表示族について、全大域同型条件・全安定化群と一般商体を決定する。
+全表示族は共通のCasimirと対数型有理Poisson体を持つが、大域的には二次元の $H$ moduli が残る。
+Casimirの一次Pl\"ucker pencilと整な二次退化因子を求め、一般葉の射影閉包に
+二本の特異直線と小さいcrepant解消を与える。二つの特殊memberの全局所方程式も決定する。
 全方向を保持した局所模型を用いて、指定した成分の一般横断環、
 共鳴点の全被約枝、安定化群、同型条件、有理中心と葉を決定する。
 五様体の二成分に共通する被約定数交叉については、
@@ -1155,10 +1161,14 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-ef-constants}
 \input{sections/fivefold-qstar-geometry}
 \input{sections/fivefold-qstar-capture}
+\input{sections/fivefold-constant-capture-reduction}
 \input{sections/fivefold-qstar-full-local}
 \input{sections/fivefold-qstar-positive}
 \input{sections/fivefold-qstar-pencils}
+\input{sections/fivefold-qstar-new17-geometry}
+\input{sections/fivefold-qstar-new17-pencil}
 \input{sections/fivefold-qstar-compatibility}
+\input{sections/fivefold-qstar-open}
 \input{sections/fivefold-e-resonance}
 \input{sections/fivefold-f-jordan-local}
 \input{sections/fivefold-f-minus-component}
@@ -1682,6 +1692,11 @@ $M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 命題\ref{prop:fivefold-qstar-rational-open}の二十二変数開を使い、全重み四・五と零重み依存を保って分解する。
 定理\ref{thm:fivefold-qstar-full-constant-capture}の必要十分条件は一般の定数点からの普遍的捕捉を否定するので、
 成分内の構造や評価点を動かす議論を別に要する。
+捕捉閉集合の正規化と導手は定理\ref{thm:fivefold-capture-normalization-conductor}で決定した。
+二十二変数開の標本では全局所次元が十六以下なので、十七次元成分の枝と区別して
+正確な次元・通過成分を調べる。新十七次元表示族の全群と同型条件、共通有理模型、
+葉の閉包は第\ref{sec:fivefold-qstar-new17-geometry}・\ref{sec:fivefold-new17-global-pencil}節で決定済みであり、
+表示族外の境界と他成分との交叉が次の課題となる。
 $C^K_{17}$ の $crs\ne0$ の全同型と全有限安定化群は解決したので、
 $crs=0$ 境界、二つの $K$ 由来十六次元成分の全有限群、
 有理Casimirの特殊ファイバーと極因子上の葉を調べる。

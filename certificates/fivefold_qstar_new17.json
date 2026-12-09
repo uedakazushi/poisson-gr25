@@ -1,0 +1,748 @@
+{
+  "Lie_and_transversality": {
+    "H_plus_plane_rank_for_all_parameters": 17,
+    "H_scalar_independence": "all group columns have Euler62=0; Pi has Euler62=-1",
+    "Lie_generator": "diag(1,-1,0,-1,1)",
+    "all_parameter_G_orbit_dimension": 14,
+    "all_parameter_H_orbit_dimension": 15,
+    "combined_14_columns": [
+      0,
+      3,
+      5,
+      1,
+      4,
+      7,
+      8,
+      11,
+      9,
+      10,
+      2,
+      6,
+      12,
+      14
+    ],
+    "combined_14_rows": [
+      44,
+      71,
+      116,
+      20,
+      24,
+      69,
+      25,
+      34,
+      14,
+      51,
+      41,
+      55,
+      125,
+      26
+    ],
+    "combined_constant_14_minor": "-655360",
+    "does_not_infer_full_scheme_smoothness_for_all_parameters": true,
+    "five_constant_minors": [
+      {
+        "Euler_rows": [
+          44,
+          71,
+          116
+        ],
+        "Lie_columns": [
+          0,
+          3,
+          5
+        ],
+        "constant_nonzero_determinant": "-8",
+        "matrix": [
+          [
+            "2",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-2"
+          ],
+          [
+            "0",
+            "-2",
+            "0"
+          ]
+        ]
+      },
+      {
+        "Euler_rows": [
+          20,
+          24,
+          69
+        ],
+        "Lie_columns": [
+          1,
+          4,
+          7
+        ],
+        "constant_nonzero_determinant": "-8",
+        "matrix": [
+          [
+            "0",
+            "-2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-2"
+          ],
+          [
+            "-2",
+            "v",
+            "0"
+          ]
+        ]
+      },
+      {
+        "Euler_rows": [
+          25,
+          34
+        ],
+        "Lie_columns": [
+          8,
+          11
+        ],
+        "constant_nonzero_determinant": "1",
+        "matrix": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ]
+      },
+      {
+        "Euler_rows": [
+          14,
+          51
+        ],
+        "Lie_columns": [
+          9,
+          10
+        ],
+        "constant_nonzero_determinant": "-1",
+        "matrix": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "Euler_rows": [
+          41,
+          55,
+          125,
+          26
+        ],
+        "Lie_columns": [
+          2,
+          6,
+          12,
+          14
+        ],
+        "constant_nonzero_determinant": "10240",
+        "matrix": [
+          [
+            "0",
+            "8",
+            "0",
+            "0"
+          ],
+          [
+            "8",
+            "-1",
+            "0",
+            "0"
+          ],
+          [
+            "-v",
+            "0",
+            "-2",
+            "0"
+          ],
+          [
+            "0",
+            "2*u",
+            "8",
+            "80"
+          ]
+        ]
+      }
+    ],
+    "plane_transversality_minor": "81920",
+    "plane_transversality_minor_rows": [
+      15,
+      26,
+      29,
+      41,
+      55,
+      103
+    ]
+  },
+  "all_parameter_intrinsic_Jacobi_zero": true,
+  "date": "2026-12-10",
+  "formal_proof_assistant": false,
+  "full_normalizer_and_equivalence": {
+    "G_equivalence_on_plane": "(u2,v2)=(u,v) or (-u,-v)",
+    "H_equivalence_on_plane": "G equivalence or either anti target on its stated open",
+    "Weyl_matrix": [
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "all_anti_Euler_coefficients": [
+      [
+        7,
+        "-D*(8*B**2 - D**2)*(B*v - D)/(A*D - B*C)**2"
+      ],
+      [
+        10,
+        "D*(8*A*B - C*D)*(B*v - D)/(A*D - B*C)**2"
+      ],
+      [
+        15,
+        "D*(8*B**2 - D**2)*(A*v - C)/(A*D - B*C)**2"
+      ],
+      [
+        19,
+        "(8*A**2*B*D*v - A**2*D**2 - 6*A*B*C*D - A*C*D**2*v - B**2*C**2 + C**2*D**2)/(A*D - B*C)**2"
+      ],
+      [
+        26,
+        "-(8*B**2 + 2*B*D*u + D**2)/(rho**2*(A*D - B*C))"
+      ],
+      [
+        29,
+        "(8*A*B + A*D*u + B*C*u + C*D)/(rho**2*(A*D - B*C))"
+      ],
+      [
+        41,
+        "-C*(8*B**2 - D**2)*(B*v - D)/(A*D - B*C)**2"
+      ],
+      [
+        45,
+        "-(-A**2*D**2 + 8*A*B**2*C*v - 6*A*B*C*D - B**2*C**2 - B*C**2*D*v + C**2*D**2)/(A*D - B*C)**2"
+      ],
+      [
+        52,
+        "(2*A**2*D**2 + 8*A*B**2*C*v - 4*A*B*C*D - A*C*D**2*v - 6*B**2*C**2 + C**2*D**2)/(A*D - B*C)**2"
+      ],
+      [
+        55,
+        "-C*(8*A*B - C*D)*(A*v - C)/(A*D - B*C)**2"
+      ],
+      [
+        62,
+        "1"
+      ],
+      [
+        77,
+        "(8*A**2*B*D*v - 6*A**2*D**2 - 4*A*B*C*D + 2*B**2*C**2 - B*C**2*D*v + C**2*D**2)/(A*D - B*C)**2"
+      ],
+      [
+        88,
+        "-D*(8*A**2 - C**2)*(A*v - C)/(A*D - B*C)**2"
+      ],
+      [
+        93,
+        "-1"
+      ],
+      [
+        103,
+        "(8*A**2 + 2*A*C*u + C**2)/(rho**2*(A*D - B*C))"
+      ],
+      [
+        119,
+        "C*(8*A**2 - C**2)*(B*v - D)/(A*D - B*C)**2"
+      ],
+      [
+        125,
+        "-C*(8*A**2 - C**2)*(A*v - C)/(A*D - B*C)**2"
+      ]
+    ],
+    "all_centralizer_Euler_coefficients": [
+      [
+        7,
+        "C*(8*A**2 - C**2)*(A*v - C)/(A*D - B*C)**2"
+      ],
+      [
+        10,
+        "C*(8*A*B - C*D)*(A*v - C)/(A*D - B*C)**2"
+      ],
+      [
+        15,
+        "D*(8*A**2 - C**2)*(A*v - C)/(A*D - B*C)**2"
+      ],
+      [
+        19,
+        "-(8*A**2*B*D*v - A**2*D**2 - 6*A*B*C*D - A*C*D**2*v - B**2*C**2 + C**2*D**2)/(A*D - B*C)**2"
+      ],
+      [
+        26,
+        "(8*A**2 + 2*A*C*u + C**2)/(rho**2*(A*D - B*C))"
+      ],
+      [
+        29,
+        "(8*A*B + A*D*u + B*C*u + C*D)/(rho**2*(A*D - B*C))"
+      ],
+      [
+        41,
+        "-C*(8*A**2 - C**2)*(B*v - D)/(A*D - B*C)**2"
+      ],
+      [
+        45,
+        "(-A**2*D**2 + 8*A*B**2*C*v - 6*A*B*C*D - B**2*C**2 - B*C**2*D*v + C**2*D**2)/(A*D - B*C)**2"
+      ],
+      [
+        52,
+        "-(8*A**2*B*D*v - 6*A**2*D**2 - 4*A*B*C*D + 2*B**2*C**2 - B*C**2*D*v + C**2*D**2)/(A*D - B*C)**2"
+      ],
+      [
+        55,
+        "-D*(8*A*B - C*D)*(B*v - D)/(A*D - B*C)**2"
+      ],
+      [
+        62,
+        "-1"
+      ],
+      [
+        77,
+        "-(2*A**2*D**2 + 8*A*B**2*C*v - 4*A*B*C*D - A*C*D**2*v - 6*B**2*C**2 + C**2*D**2)/(A*D - B*C)**2"
+      ],
+      [
+        88,
+        "-D*(8*B**2 - D**2)*(A*v - C)/(A*D - B*C)**2"
+      ],
+      [
+        93,
+        "1"
+      ],
+      [
+        103,
+        "-(8*B**2 + 2*B*D*u + D**2)/(rho**2*(A*D - B*C))"
+      ],
+      [
+        119,
+        "C*(8*B**2 - D**2)*(B*v - D)/(A*D - B*C)**2"
+      ],
+      [
+        125,
+        "D*(8*B**2 - D**2)*(B*v - D)/(A*D - B*C)**2"
+      ]
+    ],
+    "all_coefficient_conjugacies": [
+      {
+        "anti_Poisson_multiplier": "-1",
+        "anti_open": "(v^2-8)*(v^2+2*u*v+8) != 0",
+        "anti_parameters": [
+          "A=epsilon*tau*v/8",
+          "B=tau",
+          "C=epsilon*tau",
+          "D=tau*v",
+          "rho^2=epsilon*(v^2+2*u*v+8)/(v^2-8)"
+        ],
+        "anti_target": [
+          "(-u*(v**2 + 8) - 16*v)/(2*u*v + v**2 + 8)",
+          "v"
+        ],
+        "centralizer_parameters": [
+          "A=tau",
+          "B=C=0",
+          "D=epsilon*tau",
+          "rho^2=epsilon"
+        ],
+        "centralizer_target": [
+          "u",
+          "v"
+        ],
+        "epsilon": 1
+      },
+      {
+        "anti_Poisson_multiplier": "-1",
+        "anti_open": "(v^2-8)*(v^2+2*u*v+8) != 0",
+        "anti_parameters": [
+          "A=epsilon*tau*v/8",
+          "B=tau",
+          "C=epsilon*tau",
+          "D=tau*v",
+          "rho^2=epsilon*(v^2+2*u*v+8)/(v^2-8)"
+        ],
+        "anti_target": [
+          "(u*(v**2 + 8) + 16*v)/(2*u*v + v**2 + 8)",
+          "-v"
+        ],
+        "centralizer_parameters": [
+          "A=tau",
+          "B=C=0",
+          "D=epsilon*tau",
+          "rho^2=epsilon"
+        ],
+        "centralizer_target": [
+          "-u",
+          "-v"
+        ],
+        "epsilon": -1
+      }
+    ],
+    "centralizer_matrix": [
+      [
+        "A",
+        "0",
+        "0",
+        "0",
+        "B"
+      ],
+      [
+        "0",
+        "A/(A*D - B*C)",
+        "0",
+        "B/(A*D - B*C)",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "rho",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "C/(A*D - B*C)",
+        "0",
+        "D/(A*D - B*C)",
+        "0"
+      ],
+      [
+        "C",
+        "0",
+        "0",
+        "0",
+        "D"
+      ]
+    ],
+    "component_boundary_outside_H_saturation_not_classified": true,
+    "generic_G_invariant_field": "C(v^2,t^2,s*v/t), with scalar s",
+    "generic_H_invariant_field": "C(v^2,t^2)",
+    "normalizer_exhaustion_uses_full_Lie_line_and_eigenspaces": true,
+    "rational_coordinate_t": "(u + v)/(u*v + 8)",
+    "torus": [
+      [
+        "tau",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1/tau",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1/tau",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "tau"
+      ]
+    ]
+  },
+  "full_stabilizer_groups": {
+    "G_full_group": "T except at (0,0), where T times mu2",
+    "H_full_groups": [
+      {
+        "group": "(T semidirect mu2) times mu2",
+        "parameters": "(u,v)=(0,0)"
+      },
+      {
+        "group": "T semidirect mu2",
+        "parameters": "v=0,u!=0"
+      },
+      {
+        "group": "T semidirect mu2",
+        "parameters": "u+v=0,v!=0,v^2!=8"
+      },
+      {
+        "group": "T union j*T; j*t*j^-1=t^-1, j^2=T(-1); nonsplit",
+        "parameters": "u*v+8=0,v^2!=8"
+      },
+      {
+        "group": "T",
+        "parameters": "all remaining parameters"
+      }
+    ],
+    "J_square": "diag(-1,-1,rho^2,-1,-1)",
+    "all_finite_components_follow_from_full_normalizer_not_Lie_alone": true,
+    "anti_H_scalar": "-1",
+    "anti_self_conjugacy_matrix_J": [
+      [
+        "0",
+        "1",
+        "0",
+        "-v/8",
+        "0"
+      ],
+      [
+        "8/(v**2 - 8)",
+        "0",
+        "0",
+        "0",
+        "-v/(v**2 - 8)"
+      ],
+      [
+        "0",
+        "0",
+        "rho",
+        "0",
+        "0"
+      ],
+      [
+        "8*v/(v**2 - 8)",
+        "0",
+        "0",
+        "0",
+        "-8/(v**2 - 8)"
+      ],
+      [
+        "0",
+        "v",
+        "0",
+        "-1",
+        "0"
+      ]
+    ],
+    "excluded_curve_intersections_v_squared_8_have_group_T": true,
+    "sign_involution_projective_matrix": [
+      [
+        "I",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "I",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "I",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-I",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-I"
+      ]
+    ],
+    "split_at_v_zero_matrix": [
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "geometry": {
+    "Euler_plane": [
+      [
+        15,
+        "8*v"
+      ],
+      [
+        19,
+        "1"
+      ],
+      [
+        26,
+        "8"
+      ],
+      [
+        29,
+        "u"
+      ],
+      [
+        45,
+        "-1"
+      ],
+      [
+        52,
+        "6"
+      ],
+      [
+        62,
+        "-1"
+      ],
+      [
+        77,
+        "-2"
+      ],
+      [
+        88,
+        "v"
+      ],
+      [
+        93,
+        "1"
+      ],
+      [
+        103,
+        "-1"
+      ],
+      [
+        125,
+        "1"
+      ]
+    ],
+    "all_brackets_and_both_inverse_compositions_verified": true,
+    "all_complex_parameters_allowed": true,
+    "chart_upper_triangle": [
+      "8*a*b*(b*v - 1)",
+      "(b*v - 1)*(8*a*c + 8*b**2 - 1)",
+      "-4*a*d",
+      "4*a*e*(2*b*v - 1)",
+      "8*b*c*(b*v - 1)",
+      "-8*a*b*e*v",
+      "0",
+      "-8*a*c*e*v - 8*b**2*e*v + 4*c*d + e*v",
+      "-4*c*e*(2*b*v - 1)",
+      "-8*a*c + 8*a*e**2*v + 8*b**2 + 2*b*u + 4*d*e + 1"
+    ],
+    "domain": "a*b*e*(b*v-1)*w != 0",
+    "image": "A1_h times {(X,Y,Z,W) in Gm^4 : Y != v}",
+    "inverse_a_b_c_d_e": [
+      "W*X",
+      "1/(-Y + v)",
+      "(h/(-Y + v) + 1/8 + (-Y + v)**(-2))/(W*X)",
+      "W*X*Z*v/Y + (W + 2*h - u/2)/Z",
+      "Z/(-Y + v)"
+    ],
+    "leaves_of_this_open": "connected fibres h=kappa",
+    "new_coordinates_h_X_Y_Z_W": [
+      "(a*c - b**2 - 1/8)/b",
+      "4*a*b*(b*v - 1)/(-8*a*b*c*v + 8*a*c - 4*a*e**2*v + 8*b**3*v + 2*b**2*u*v - 8*b**2 + 4*b*d*e*v - 2*b*u + b*v - 4*d*e - 1)",
+      "v - 1/b",
+      "e/b",
+      "(-8*a*b*c*v + 8*a*c - 4*a*e**2*v + 8*b**3*v + 2*b**2*u*v - 8*b**2 + 4*b*d*e*v - 2*b*u + b*v - 4*d*e - 1)/(4*b*(b*v - 1))"
+    ],
+    "no_rational_Darboux_pair_uses_Laurent_trace_proof": true,
+    "nonzero_brackets": [
+      "{X,Y}=8*X*Y",
+      "{Z,W}=-4*Z*W"
+    ],
+    "nonzero_scalar_birational_classification": "s2 = s1 or -s1, by constant log-commutator set 4*s*Z",
+    "opposite_scalar_bracket_identity_verified": true,
+    "opposite_scalar_isomorphism": "(h,X,Y,Z,W) -> (h,X,1/Y,Z,1/W)",
+    "rational_centre": "C(h)"
+  },
+  "verification_kind": "exact rational and symbolic arithmetic; manuscript supplies exhaustion proofs",
+  "version": "0.49"
+}

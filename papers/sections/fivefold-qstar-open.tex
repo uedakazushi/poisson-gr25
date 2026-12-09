@@ -1,0 +1,194 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.49
+\section{二十二変数開の標本における全局所次元とアフィン葉}
+\label{sec:fivefold-qstar-open}
+
+命題\ref{prop:fivefold-qstar-rational-open}の非空性を与えた点を
+\[
+ p_{\mathrm o}=q_*-E_{48}+E_{85}-E_{111}
+\]
+と書く。正模型の座標では $x_8=1$、他の $x$ と全 $y$ が零であり、
+$\Delta=7$ である。本節ではこの点の\emph{全126方向}を調べる。
+結論は二十二変数開全体や $q_*$ 自身の局所次元の決定ではない。
+
+\begin{theorem}\label{thm:fivefold-qstar-open-local-bound}
+$p_{\mathrm o}$ において
+\[
+ \dim T_{p_{\mathrm o}}\mathcal P(Y_5)=22,\qquad
+ \dim Gp_{\mathrm o}=\dim Hp_{\mathrm o}=12,\qquad
+ \dim_{p_{\mathrm o}}\mathcal P(Y_5)\le16
+\]
+が成り立つ。従って、この点は十七次元以上の既約成分に属さない。
+特に、既知の三つの十七次元成分はこの点を通らない。
+\end{theorem}
+
+\subsection{全Euler共役と十個の法接方向}
+
+基底の番号を $0,\ldots,4$ とし、$g$ を単位行列の第 $1,4$ 行列ブロックだけ
+\[
+                   \begin{pmatrix}1&1/2\\-1&1/2\end{pmatrix}
+\]
+に置き換えた行列とする。$g^{\mathsf T}\omega g=\omega$、$\det g=1$ であり、
+全126 Euler係数において
+\begin{equation}\label{eq:fivefold-qstar-open-affine-conjugate}
+ g^*p_{\mathrm o}=p_{\mathrm a}:=-E_{103}+E_{85}+E_{118}-E_{121}
+\end{equation}
+となる。標準アフィン座標 $(a,b,c,d,e)$ で非零括弧は
+\begin{equation}\label{eq:fivefold-qstar-open-affine-brackets}
+ \{a,b\}=-2b,\quad \{a,c\}=-2c,\quad
+ \{a,d\}=d,\quad \{a,e\}=-e,\quad
+ \{b,d\}=e,\quad \{d,e\}=1
+\end{equation}
+だけである。
+
+$D=[p_{\mathrm a},-]$ を全Euler空間上のJacobi微分とする。
+次の十ベクトルが軌道接空間に対する $\ker D$ の補空間を与える。
+\begin{align*}
+ N_0&=E_{62}-E_{19}-E_{32},&
+ N_1&=E_{71}-E_{38}+E_{40}+E_{26},\\
+ N_2&=E_{84}-2E_{79}+E_{54}+E_{34},&
+ N_3&=E_{92}+E_{44}-E_{29}+2E_{81},\\
+ N_4&=E_{102}-\tfrac12E_{64}-\tfrac32E_{79}
+                  +\tfrac12E_{34}+\tfrac12E_{97},&
+ N_5&=E_{104}+E_{55}-2E_{99}-2E_{88},\\
+ N_6&=E_{114}+E_{53}-E_{51},&N_7&=E_{115},\\
+ N_8&=E_{118}-\tfrac12E_{116}-\tfrac32E_{85},&
+ N_9&=E_{120}+\tfrac13E_{106}-E_{108}.
+\end{align*}
+全有理数消去は
+\begin{equation}\label{eq:fivefold-qstar-open-full-ranks}
+ \operatorname{rank}D=104,\qquad
+ \operatorname{rank}(\mathfrak g p_{\mathrm a})
+ =\operatorname{rank}(\mathfrak h p_{\mathrm a})=12,
+ \qquad
+ \ker D=\mathfrak h p_{\mathrm a}\oplus\langle N_0,\ldots,N_9\rangle
+\end{equation}
+を与える。選択小行列式と全列を含む階数計算を
+\texttt{verify\_fivefold\_qstar\_open.py} と対応する証明書に保持する。
+さらに $D$ の選択像方向104個を加えると全126次元を張ることも確認する。
+
+\subsection{二次障害錐の七平面}
+
+法座標を $n_0,\ldots,n_9$ とする。以下のイデアルを $\Q[n_0,\ldots,n_9]$ に置く。
+\begin{equation}\label{eq:fivefold-qstar-open-fourteen-quadrics}
+\begin{split}
+ Q_{\mathrm o}=\big(&n_0n_1,n_0n_2,n_0n_4,
+ 4n_0n_5+4n_2^2+n_2n_4,\\
+ &2n_0n_6+n_3n_4,\ 2n_0n_9-3n_4n_5,\
+ n_1n_2,n_1n_3,n_1n_6,n_1n_8,\\
+ &n_3(2n_2-n_4),\ n_5(2n_2+3n_4),\\
+ &(4n_2+n_4)n_6-4n_3n_5,\
+ (2n_2+n_4)n_8-2n_3n_9+2n_5n_6\big).
+\end{split}
+\end{equation}
+
+\begin{proposition}\label{prop:fivefold-qstar-open-quadratic-cone}
+全十法方向の二次障害空間は正確に
+式\eqref{eq:fivefold-qstar-open-fourteen-quadrics}の十四式で生成される。
+$V(Q_{\mathrm o})_{\mathrm{red}}$ は次の七つの四次元線形空間の和集合である。
+表は各平面を定義する六個の一次式を記している。
+\[
+\begin{array}{c|l}
+ 1& n_0,n_2,n_3,n_4,n_6,n_8\\
+ 2& n_0,n_2,n_3,n_5,n_6,n_8\\
+ 3& n_0,n_1,n_3,n_5,n_8,4n_2+n_4\\
+ 4& n_1,n_2,n_4,n_5,n_6,n_9\\
+ 5& n_0,n_1,n_2,n_4,n_5,n_9\\
+ 6& n_0,n_1,n_2,n_3,n_4,n_5\\
+ 7& n_0,n_1,n_2,n_3,n_4,n_6
+\end{array}
+\]
+特に二次障害錐の次元は四である。
+これは全接錐や全完成環の七成分分解を意味しない。
+\end{proposition}
+\begin{proof}
+$[N_i,N_j]$ の全チャート係数を $\operatorname{im}D$ で割り、
+$i=j$ には係数 $1/2$ を付ける。
+残った二次式の係数空間を有理数上で行簡約すると、独立な十四式は
+式\eqref{eq:fivefold-qstar-open-fourteen-quadrics}と一致する。
+全 $55$ 組を使用し、特定の固定部分には制限していない。
+
+各平面で十四式が消えることは代入で分かる。逆包含は次の全場合分けで証明できる。
+$n_1\ne0$ なら $n_0=n_2=n_3=n_6=n_8=0$ で、残る条件は $n_4n_5=0$ であり、
+第一または第二平面に属する。
+$n_0\ne0$ なら $n_1=n_2=n_4=n_5=n_6=n_9=0$ で、第四平面に属する。
+
+残りでは $n_0=n_1=0$ としてよい。
+$n_2(4n_2+n_4)=0$ より、$n_2\ne0$ なら $n_4=-4n_2$ であり、
+他の式から $n_3=n_5=n_8=0$、従って第三平面を得る。
+$n_2=0$ かつ $n_4\ne0$ なら $n_3=n_5=n_6=n_8=0$ で第二平面に属する。
+最後に $n_2=n_4=0$ なら、残る条件は
+\[
+                       n_3n_5=0,\qquad n_3n_9=n_5n_6
+\]
+である。$n_3\ne0$、$n_5\ne0$、$n_3=n_5=0$ の三場合が、それぞれ第五、
+第七、第六平面を与える。これで全複素零点を尽くした。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-qstar-open-local-bound}の証明]
+式\eqref{eq:fivefold-qstar-open-full-ranks}により、群作用から十二個の平滑因子を外し、
+Jacobi微分の像104方向を形式的陰関数定理で消去できる。
+従って、ある $J\subset(n_0,\ldots,n_9)^2$ に対して
+\[
+ \widehat{\mathcal O}_{\mathcal P(Y_5),p_{\mathrm a}}
+ \simeq \C[[s_1,\ldots,s_{12},n_0,\ldots,n_9]]/J
+\]
+と書ける。像方向の補正は二次から始まるため、残る式の二次部分は
+$[\sum n_iN_i,\sum n_iN_i]/2$ の $\operatorname{coker}D$ における像である。
+従って通常次数に関する初期イデアルは
+\[
+                         Q_{\mathrm o}\subset\operatorname{in}_{\mathfrak m}J
+\]
+を満たす。命題\ref{prop:fivefold-qstar-open-quadratic-cone}と次元の不変性から
+\[
+ \dim\widehat{\mathcal O}_{\mathcal P(Y_5),p_{\mathrm a}}
+ \le12+\dim\C[n_0,\ldots,n_9]/Q_{\mathrm o}=16.
+\]
+全Euler共役により同じ結論が $p_{\mathrm o}$ に成り立つ。
+十七次元以上の既約成分がこの点を含めば全局所次元も十七以上となり、矛盾する。
+この議論は二次障害だけを用いる\emph{上界}であり、$J$ 自体との一致や七平面の積分可能性を
+主張していない。
+\end{proof}
+
+\subsection{有理中心とチャート内の全葉}
+
+\begin{proposition}\label{prop:fivefold-qstar-open-affine-geometry}
+$p_{\mathrm a}$ の標準アフィン開は、多項式座標
+\[
+                   A=a+de,\qquad B=b+\frac{e^2}{2},\qquad c,d,e
+\]
+で
+\begin{equation}\label{eq:fivefold-qstar-open-affine-product}
+                  \{A,B\}=-2B,\qquad \{A,c\}=-2c,\qquad \{d,e\}=1
+\end{equation}
+という直積Poisson構造になる。その有理中心は $\C(B/c)$ である。
+この開の階数二退化スキームは被約な $V(B,c)\simeq\A^3$ で、階数零点はない。
+四次元葉は $(B,c)\ne(0,0)$ において $[B:c]\in\mathbb P^1$ を固定したもの
+$\A^3\times\mathbb G_m$、二次元葉は $B=c=0$ において $A$ を固定したもの $\A^2_{d,e}$ で尽くされる。
+\end{proposition}
+\begin{proof}
+逆変換は $a=A-de$, $b=B-e^2/2$ であり、変換はアフィン空間の多項式自己同型である。
+式\eqref{eq:fivefold-qstar-open-affine-brackets}から十個の座標括弧を計算すれば、
+式\eqref{eq:fivefold-qstar-open-affine-product}を得る。
+
+有理中心元 $F$ は $\{F,d\}=\{F,e\}=0$ により $d,e$ に依存しない。
+さらに $\{F,B\}=0$ より $A$ に依存しない。
+残る条件は
+\[
+                         (B\partial_B+c\partial_c)F=0
+\]
+である。$c\ne0$ で $(B/c,c)$ を座標に取れば、この微分は
+$c\partial_c$ となるので、定数体は正確に $\C(B/c)$ である。
+
+Poisson二乗の係数イデアルは $(B,c)$ である。
+$(B,c)\ne(0,0)$ では $\partial_A$、$B\partial_B+c\partial_c$ と
+$\partial_d,\partial_e$ が葉を張る。固定した非零方向 $[B:c]$ 上の
+$(B,c)$ は $\mathbb G_m$ 一軌道であり、残る $A,d,e$ は自由である。
+$B=c=0$ では $d,e$ の平面だけが非退化となるため、$A$ ごとに二次元葉を得る。
+\end{proof}
+
+有理中心は函数体の主張なので共役前の $p_{\mathrm o}$ にも移る。
+葉の列挙は、ここで指定した共役アフィン開の内部に限る。
+射影境界を通じた大域葉の貼合せは決定していない。
+また二十二変数開全体の分解、$p_{\mathrm o}$ における正確な全局所次元と準素分解、
+この点を通る大域成分の同定は残る。

@@ -1,0 +1,260 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.49
+\section{定数捕捉閉集合の正規化と二つの共通根}
+\label{sec:fivefold-constant-capture-normalization}
+
+定理\ref{thm:fivefold-qstar-full-constant-capture}の捕捉集合は
+$\mathcal A_*\cap D(\Delta\mathcal K)$ である。
+本節では、その被約閉包 $\mathcal A_*$ の素ideal、正規化、導手を決定する。
+特に $q_*$ 自身の近傍で、捕捉集合は二つの滑らかな枝を持つ。
+これは定数点を捕捉する二つの共通根の選択を記述する結果であり、
+全Poissonスキームの局所枝数を与えるものではない。
+
+\subsection{七生成素idealとSegre錐による正規化}
+
+記法を対称にするため、$\mathcal M$ の列を
+\[
+ Q_i=a_i\xi^2+b_i\xi\eta+c_i\eta^2\qquad(0\le i\le2)
+\]
+と書く。すなわち
+\[
+ (a_0,b_0,c_0)=(A,B,C),\quad
+ (a_1,b_1,c_1)=(-F,-H-G,-I),\quad
+ (a_2,b_2,c_2)=(D,E+F,G).
+\]
+これは最初の九定数係数の可逆な線形変換である。
+垂直係数 $J$ は以下の全ての構成に独立な一変数として加わる。
+\begin{equation}\label{eq:fivefold-capture-prime-ideal}
+ C_0=\begin{pmatrix}0&0&1/2\\0&-1&0\\1/2&0&0\end{pmatrix},\qquad
+ \mathcal I_*=\bigl(\det\mathcal M,
+    (\operatorname{adj}(\mathcal M)C_0
+       \operatorname{adj}(\mathcal M)^{\mathsf T})_{ij}\ (0\le i\le j\le2)\bigr)
+\end{equation}
+と置く。
+
+\begin{theorem}\label{thm:fivefold-capture-normalization-conductor}
+$\mathcal A_*$ の素idealは正確に $\mathcal I_*$ である。
+$R_*:=\C[a_i,b_i,c_i,J]/\mathcal I_*$ とすると、その正規化は
+\begin{equation}\label{eq:fivefold-capture-normalization-ring}
+\begin{gathered}
+ \widetilde R_*
+ =\C[a_i,b_i,c_i,d_i,J]/I_2(\mathcal T),\\
+ \mathcal T=
+ \begin{pmatrix}
+ a_0&(b_0+d_0)/2&a_1&(b_1+d_1)/2&a_2&(b_2+d_2)/2\\
+ (b_0-d_0)/2&c_0&(b_1-d_1)/2&c_1&(b_2-d_2)/2&c_2
+ \end{pmatrix}.
+\end{gathered}
+\end{equation}
+従って $\Spec\widetilde R_*$ は $\mathbf P^1\times\mathbf P^5$ の
+Segre埋込みのアフィン錐と $\A^1_J$ の積である。
+両環の間の導手は
+\begin{equation}\label{eq:fivefold-capture-conductor}
+ \operatorname{Ann}_{R_*}(\widetilde R_*/R_*)
+       =I_2(\mathcal M)R_*
+       =I_2(\mathcal M)\widetilde R_*
+\end{equation}
+である。最後の等号は $\widetilde R_*$ 内のidealとしての等号である。
+$\mathcal A_*$ の特異点集合は正確に
+$V(I_2(\mathcal M))$ であり、六次元である。
+標準次数に関するHilbert級数と次数は
+\begin{equation}\label{eq:fivefold-capture-hilbert-series}
+ H_{R_*}(t)=\frac{1+2t+3t^2+3t^3-3t^4}{(1-t)^8},\qquad
+ \deg\mathcal A_*=6
+\end{equation}
+となる。
+\end{theorem}
+
+\begin{proof}
+まず $J$ を省略する。
+共通一次因子を選び
+\begin{equation}\label{eq:fivefold-capture-factor-parametrization}
+ Q_i=(s\xi+t\eta)(u_i\xi+v_i\eta),\qquad
+ a_i=su_i,\quad b_i=sv_i+tu_i,\quad c_i=tv_i,\quad d_i=sv_i-tu_i
+\end{equation}
+と書く。このとき $\mathcal T$ は
+$\left(\begin{smallmatrix}s\\t\end{smallmatrix}\right)
+ (u_0,v_0,u_1,v_1,u_2,v_2)$ となる。
+逆に非零の階数一行列はこの形となるので、射影で $d_i$ を忘れた像の閉包は
+三形式が共通根を持つ被約閉集合である。
+
+$I_2(\mathcal T)$ は階数一行列の素idealである。
+このことは、$2\times6$ 行列の各成分を $s u_i,s v_i,t u_i,t v_i$ へ送る写像で、
+同じ指数を持つ単項式同士の差が二次小行列式による隣接交換で生成されることからも従う。
+従ってその消去idealも素である。
+\eqref{eq:fivefold-capture-prime-ideal}は、この消去idealに等しい。
+ここで必要な有限多項式計算を明示する。
+変数順
+\[
+ d_0,d_1,d_2,a_0,b_0,c_0,a_1,b_1,c_1,a_2,b_2,c_2
+\]
+のlex順序で十五個の $2\times2$ 小行列式を消去すると、
+Gr\"obner基底は三十五項、そのうち $d_i$ を含まないものは八項となる。
+一方、\eqref{eq:fivefold-capture-prime-ideal}の七生成元のgrevlex基底は八項である。
+八消去項の全てはこの七生成idealで剰余零となり、
+逆向きには七生成元の全てが $I_2(\mathcal T)$ の基底で剰余零となる。
+この両包含を有理数上で再生成する検証器と、八項の明示基底を
+本節末尾の証明書に置く。
+これは四つのset-theoreticなresultant方程式の根基を推測する計算ではない。
+標数零での正確な消去により $\mathcal I_*$ 自体の素性を得ている。
+
+正規化環の有限性と双有理性は次の恒等式から直接従う。
+\begin{equation}\label{eq:fivefold-capture-added-products}
+ d_i d_j=b_i b_j-2(a_i c_j+a_j c_i)\qquad(0\le i,j\le2).
+\end{equation}
+特に各 $d_i$ は整であり、
+\[
+ \widetilde R_*=R_*+R_*d_0+R_*d_1+R_*d_2
+\]
+と加群生成される。以下で使う小行列式を
+\[
+ P_{ij}=a_i b_j-b_i a_j,\qquad
+ Q_{ij}=a_i c_j-c_i a_j,\qquad
+ R_{ij}=b_i c_j-c_i b_j
+\]
+と書くと、全ての $i<j$ と $k$ について
+\begin{align}
+ P_{ij}d_k&=b_kP_{ij}-2a_kQ_{ij},\notag\\
+ Q_{ij}d_k&=c_kP_{ij}-a_kR_{ij},\label{eq:fivefold-capture-conductor-products}\\
+ R_{ij}d_k&=2c_kQ_{ij}-b_kR_{ij}\notag
+\end{align}
+となる。例えば $P_{01}$ は零多項式でないので、最初の恒等式により
+$d_k$ は $\operatorname{Frac}(R_*)$ に入る。従って拡大は双有理である。
+
+階数一行列の環の正規性も直接確認できる。
+\eqref{eq:fivefold-capture-factor-parametrization}の多項式環に
+$\mathbb G_m$ が $s,t$ に重み $1$、六個の $u_i,v_i$ に重み $-1$ で作用すると、
+不変環は正確にこの階数一行列の環である。
+その分数体の元が不変環上整なら、多項式環上も整なので多項式環に入り、
+同時に不変であるから不変環へ戻る。
+従って環は整閉であり、有限双有理性と合わせて正規化である。
+この有限な正規化と、共通根を併記する $\mathbf P^1$ 上の接続多様体は異なる。
+後者では全三形式が零のとき $\mathbf P^1$ のfiberが残るが、
+有限正規化ではその零sectionが一つの錐頂点へ縮約される。
+
+\eqref{eq:fivefold-capture-conductor-products}は
+$I_2(\mathcal M)\widetilde R_*=I_2(\mathcal M)R_*$ を示すので、
+このidealは導手に含まれる。
+逆包含では、
+\[
+ R_*/I_2(\mathcal M)R_*
+     =\C[a_i,b_i,c_i,J]/I_2(\mathcal M)
+\]
+が整域であることを使う。
+その分数体では、一般の階数一行列の列を
+$Q_0,\lambda_1Q_0,\lambda_2Q_0$ と書ける。
+正規化の残りの生成元は
+\[
+ d_i=\lambda_i d_0,\qquad d_0^2=b_0^2-4a_0c_0,\qquad\lambda_0=1
+\]
+である。一般の二次形式の判別式は
+$\C(a_0,b_0,c_0,\lambda_1,\lambda_2,J)$ の平方ではないので、
+この体上で $\widetilde R_*/R_*$ は非零である。
+従って $I_2(\mathcal M)$ の外の元はこの加群を零化できない。
+これで導手の逆包含も得る。
+
+導手の外では正規化は同型である。
+階数一行列錐の非頂点部分は滑らかであるから、
+$\operatorname{rank}\mathcal M\ge2$ では $\mathcal A_*$ も滑らかである。
+導手上では正規化が同型でなく、従って局所環は非正規であり滑らかではない。
+以上で特異点集合が正確に階数一以下の行列集合と分かる。
+これは $3\times3$ 階数一行列錐の次元 $3+3-1=5$ に $J$ を加えた六次元である。
+
+最後に、上の八項grevlex基底の先頭単項式idealからHilbert級数を計算する。
+九変数環に対する分子は
+\[
+ (1-t)^2(1+2t+3t^2+3t^3-3t^4)
+\]
+である。単項式idealの八生成元の最小公倍数に対する包含排除で
+この恒等式を有限計算として確認できる。
+$J$ を戻すと\eqref{eq:fivefold-capture-hilbert-series}を得る。
+分子の $t=1$ における値は六なので次数は六である。
+有限双有理正規化の次数がSegre多様体
+$\mathbf P^1\times\mathbf P^5$ の次数六に一致することとも整合する。
+\end{proof}
+
+\subsection{共通代表における全完成環}
+
+\begin{proposition}\label{prop:fivefold-capture-qstar-local-ring}
+捕捉集合 $\mathcal A_*\cap D(\Delta\mathcal K)$ の $q_*$ における全完成局所環は
+\begin{equation}\label{eq:fivefold-capture-qstar-completion}
+ \widehat{\mathcal O}_{\mathcal A_*,q_*}
+ \simeq
+ \frac{\C[[s_1,\ldots,s_6,x_1,x_2,y_1,y_2]]}
+ {(x_1y_1,x_1y_2,x_2y_1,x_2y_2)}.
+\end{equation}
+二つの被約枝はともに正則八次元で、その通常のscheme交叉は正則六次元である。
+この環は被約で、接次元十、深さ七、Hilbert--Samuel重複度二であり、
+Cohen--Macaulayではない。
+\end{proposition}
+
+\begin{proof}
+$q_*$ では $Q_0=\xi\eta,Q_1=Q_2=0,J=1$ である。
+$\Delta\ne0$ のため、$Q_0$ の相異なる二根はétale局所に順序付けられる。
+これらを $[1:0]$ と $[0:1]$ へ動かす変数変換を正則に選ぶと、
+残る二形式が前者または後者で同時に消える条件は、それぞれ
+\[
+ a_1=a_2=0\qquad\text{または}\qquad c_1=c_2=0
+\]
+となる。
+このétale基底変換は標数零の被約環を被約に保つ。
+従って、被約閉集合の素idealとして既に同定した $\mathcal I_*$ はこの開で
+\[
+ (a_1,a_2)\cap(c_1,c_2)
+   =(a_1c_1,a_1c_2,a_2c_1,a_2c_2)
+\]
+となる。$Q_0$ の三係数、$b_1,b_2$ と $J$ の合計六方向は平滑因子である。
+また $\mathcal K(q_*)=1$ なので $D(\mathcal K)$ の制限は完成環を変えない。
+これで全完成環の表示を得る。
+この議論は二次初期式だけの認識ではなく、二つの根を選ぶ条件そのものの正確なidealを使っている。
+前節の五正規形では、同じ全idealは
+$(xz,xw,yz,yw)$ として直接再計算できる。
+
+$B_1=\C[[s_1,\ldots,s_6,x_1,x_2]]$,
+$B_2=\C[[s_1,\ldots,s_6,y_1,y_2]]$,
+$B_0=\C[[s_1,\ldots,s_6]]$ と置くと、表示した環 $B$ に対して完全列
+\[
+ 0\longrightarrow B\longrightarrow B_1\oplus B_2
+     \xrightarrow{\ (f,g)\mapsto f|_0-g|_0\ }B_0\longrightarrow0
+\]
+がある。両枝の深さは八、共通交叉の深さは六なので、depth lemmaにより
+$\operatorname{depth}B=7$ である。
+また接錐のHilbert級数は
+\[
+ \frac{2}{(1-t)^8}-\frac{1}{(1-t)^6}
+   =\frac{1+2t-t^2}{(1-t)^8}
+\]
+となるので重複度は二である。
+他の主張は完成環の表示から直ちに従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-capture-singular-orbit}
+捕捉開 $\mathcal A_*\cap D(\Delta\mathcal K)$ の特異点集合は、
+ちょうど六次元の定数軌道 $Lq_*$ である。
+系\ref{cor:fivefold-captured-constant-orbits}の他の二型の点では捕捉開は滑らかである。
+\end{corollary}
+
+\begin{proof}
+特異点条件は $\operatorname{rank}\mathcal M\le1$ であり、
+$\Delta\ne0$ の五正規形では、捕捉条件と合わせて
+$x=y=z=w=0$ を与える。
+残る条件は $h\ne0$ なので、これは正確に $q_*$ の $L$ 軌道である。
+命題\ref{prop:fivefold-capture-qstar-local-ring}ではこの軌道は
+二枝の共通六次元交叉に対応する。
+\end{proof}
+
+\paragraph{捕捉研究への意味と検証範囲.}
+一般の捕捉可能な定数点では共通根は一意であるが、
+$q_*$ では $Q_0$ の二根がそれぞれ一つの局所枝を与える。
+従って共通根を一つ選ぶ計算は有限正規化上の計算であり、
+$q_*$ の近傍で一つの枝だけを扱って全捕捉集合を尽くしたことにはならない。
+一方、これらの二枝を全Poisson成分へ加算することもできない。
+未知成分の評価像がこの捕捉集合に到達するかという問題は依然として残る。
+
+\path{scripts/verify_fivefold_constant_capture_reduction.py} は
+七生成idealとSegre idealの正確な両方向の消去、
+追加三生成元の六積、導手を支える二十七恒等式、
+Hilbert級数と五正規形での全二平面idealを有理数上で再生成し、
+\path{certificates/fivefold_constant_capture_reduction.json} と照合する。
+正規性、導手の逆包含、特異点集合、étale局所化と深さには本文の証明を用いる。
+形式証明器による確認ではない。

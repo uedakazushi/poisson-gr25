@@ -1,0 +1,301 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.49
+\section{新十七次元成分のCasimir pencilと葉の射影閉包}
+\label{sec:fivefold-new17-global-pencil}
+
+定理\ref{thm:fivefold-qstar-new-seventeen}の表示族を
+$\Pi(u,v)$ とする。本節では全 $u,v\in\C$ に共通するCasimirを
+Pl\"ucker座標で大域化する。一般の葉の閉包は次数五の特異四様体であり、
+その小さいcrepant解消を具体的に構成する。
+これは葉の\emph{閉包}の分類であり、境界に含まれる低次元葉の全分類ではない。
+
+\subsection{一次pencilと整な二次退化因子}
+
+$K=\C e_2$、$W=\langle e_0,e_1,e_3,e_4\rangle$ とし、
+$Y_5=V(p_{03}+p_{14})$ のPl\"ucker偏極を $H$ と書く。
+根基を含まない開軌道は
+\[
+ U\simeq\operatorname{Tot}(\mathcal S^*)
+   \xrightarrow{\ p\ } Q=LG(2,W),
+\]
+ここで $\mathcal S$ はtautological二階束である。
+その補集合は $\Sigma=\{L:K\subset L\}\simeq\mathbf P(W)$ となる。
+
+\begin{proposition}\label{prop:fivefold-new17-global-casimir-divisor}
+全表示パラメータについて、
+\begin{equation}\label{eq:fivefold-new17-global-casimir}
+ h=\frac{ac-b^2-1/8}{b}
+   =\frac{p_{34}/8-p_{01}}{p_{03}}
+\end{equation}
+は $\Pi(u,v)$ の有理Casimirである。
+対応する飽和葉層 $\mathcal F$ は $u,v$ に依存せず、
+\[
+ N_{\mathcal F}\simeq\OO_{Y_5}(2H),\qquad
+ K_{\mathcal F}\simeq\OO_{Y_5}(-2H)
+\]
+を満たす。$\Pi(u,v)^2$ の零因子は、被約かつ既約な因子
+\begin{equation}\label{eq:fivefold-new17-global-degeneracy}
+ D_{u,v}=V\bigl((p_{34}+vp_{03})(8p_{01}+2up_{03}-p_{34})
+                 +4p_{23}(p_{24}+vp_{02})\bigr)\in|2H|
+\end{equation}
+である。これは階数二以下の全退化スキームがこの因子だけである、
+という主張ではない。
+\end{proposition}
+
+\begin{proof}
+標準チャートの二平面を
+$\left(\begin{smallmatrix}a&b\\b&c\\d&e\\1&0\\0&1\end{smallmatrix}\right)$
+で表すと、$p_{01}=ac-b^2$、$p_{03}=-b$、$p_{34}=1$ である。
+全Euler表示から得るPoisson行列を $P$ とすると、直接計算で
+$P\,dh=0$ となる。以下のPfaffian表示も同時に検証できる。
+\begin{align}
+ F_{u,v}
+  &=(1-bv)(8ac-8b^2-2ub-1)-4e\{d+v(ae-bd)\},
+       \label{eq:fivefold-new17-affine-factor}\\
+ (\Pf_{bcde},\Pf_{acde},\Pf_{abde},\Pf_{abce},\Pf_{abcd})
+  &=F_{u,v}(8bc,\ 8ac+8b^2-1,\ 8ab,\ 0,\ 0).
+       \label{eq:fivefold-new17-all-pfaffians}
+\end{align}
+後ろの三つの非零係数の最大公約数は一である。
+従って、このチャートでの零因子は $F_{u,v}$ の因子である。
+
+$F_{u,v}$ は $c,d$ に関して一次であり、その係数は
+$8a(1-bv),-4e(1-bv)$ である。
+$v=0$ ではこれらと定数項の最大公約数は一となる。
+$v\ne0$ でも共通因子の候補は $1-bv$ だけだが、
+定数項を $b=1/v$ に制限すると $-4vae^2\ne0$ となるので、共通因子はない。
+係数環 $\C[a,b,e]$ 上のGaussの補題から、
+全ての固定 $u,v$ について $F_{u,v}$ は既約である。
+さらに $p_{23}=-e,p_{24}=d,p_{02}=ae-bd$ を代入すると、
+\eqref{eq:fivefold-new17-global-degeneracy}の二次式は正確に
+$F_{u,v}$ へ制限される。
+
+チャートの補因子 $B=V(p_{34})\subset Y_5$ は既約である。
+実際、$U$ 内では $Q$ の既約quadric cone切断上の二階束であり、
+残る $\Sigma$ は三次元なので別の因子成分を与えない。
+$K\wedge(e_3+e_4)$ で上の二次式は四となるため、$B$ はその因子ではない。
+従って二次式が定める大域因子も、チャートの既約被約因子の閉包である。
+
+一次形式の比\eqref{eq:fivefold-new17-global-casimir}が定める葉層の一形式は
+$\Omega^1_{Y_5}(2H)$ の切断である。
+チャート上では、その非零三係数は定数倍・符号を除き
+$bc,8ac+8b^2-1,ab$ であり、共通因子を持たない。
+$B$ の一般点でも一形式は消えない。
+これは $Q$ 上で $q_{34}=0,q_{03}\ne0$ とすると、
+$h=-q_{01}/q_{03}$ が $q_{01}$ 方向に非定数であることから分かる。
+従って一形式に因子的零点はなく、$N_{\mathcal F}=\OO(2H)$ となる。
+$K_{Y_5}=\OO(-4H)$ と随伴公式から $K_{\mathcal F}=\OO(-2H)$ を得る。
+一般階数四のPoissonテンソルの二乗は $\det T_{\mathcal F}$ の切断なので、
+その零因子の類は $2H$ である。
+既に得た整な二次因子がこの類を全て占めるため、チャート外の追加因子はない。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-new17-affine-rank-scheme}
+標準チャートにおける階数二以下の退化スキームのidealは、正確に
+\[
+ F_{u,v}\,(ab,bc,8ac+8b^2-1)
+\]
+である。後ろのidealの被約台は
+\[
+ \bigl(\{b=0,\ ac=1/8\}
+ \ \cup\ \{a=c=0,\ b^2=1/8\}\bigr)\times\A^2_{d,e}.
+\]
+最初はpencilの基底部分、後二つは以下の二つの特異fiberの頂点上に当たる。
+この積idealの準素分解や、その全ての部分上の低次元葉を決定したとは主張しない。
+\end{remark}
+
+\subsection{一般葉の閉包と小さいcrepant解消}
+
+$\eta\in\mathbf P^1$ に対して
+\begin{equation}\label{eq:fivefold-new17-leaf-closure}
+ Y_\eta=
+ \begin{cases}
+ V(p_{03}+p_{14},\ p_{01}+\eta p_{03}-p_{34}/8)
+                   \subset\Gr(2,5),&\eta\ne\infty,\\
+ V(p_{03}+p_{14},\ p_{03})\subset\Gr(2,5),&\eta=\infty
+ \end{cases}
+\end{equation}
+と置く。この多様体自体は $u,v$ に依存しない。
+
+\begin{theorem}\label{thm:fivefold-new17-leaf-closures}
+各 $u,v$ と各 $\eta\in\mathbf P^1$ について、
+$Y_\eta$ はある四次元シンプレクティック葉のZariski閉包である。
+$\eta^2\ne1/2$ または $\eta=\infty$ なら、$Y_\eta$ は整・正規な
+次数五のGorenstein Fano四様体で、$K_{Y_\eta}=\OO(-3H)$ を満たす。
+その特異点集合は交わらない二本の $\mathbf P^1$ であり、各点の全完成局所環は
+\begin{equation}\label{eq:fivefold-new17-generic-leaf-node}
+ \C[[t,p,q,r,s]]/(ps-qr)
+\end{equation}
+である。
+
+$Q_\eta\subset Q$ を対応する超平面切断とし、
+$\mathcal S_\eta=\mathcal S|_{Q_\eta}$ とする。この場合
+$Q_\eta\simeq\mathbf P^1\times\mathbf P^1$ であり、
+\begin{equation}\label{eq:fivefold-new17-small-resolution}
+ Z_\eta=\mathbf P_{\mathrm{lines}}
+             (\OO\oplus\mathcal S_\eta^*)\longrightarrow Y_\eta
+\end{equation}
+は射影的な小さいcrepant解消である。
+例外集合は交わらない二つの $\mathbf P^1\times\mathbf P^1$ で、
+それぞれ一方の射影によって特異直線へ写る。特に $Y_\eta$ は有理的である。
+\end{theorem}
+
+\begin{proof}
+$Q$ の座標を $(q_{01},q_{03},q_{04},q_{13},q_{34})$ とすると、
+その方程式は $q_{01}q_{34}+q_{03}^2+q_{04}q_{13}=0$ である。
+有限 $\eta$ で $q_{01}$ を消去すると
+\begin{equation}\label{eq:fivefold-new17-quadric-pencil}
+ Q_\eta:\quad
+ q_{03}^2-\eta q_{03}q_{34}+q_{34}^2/8+q_{04}q_{13}=0
+                \quad\text{in }\mathbf P^3.
+\end{equation}
+二次形式の行列式は $(2\eta^2-1)/32$ である。
+$\eta=\infty$ では $q_{03}=0$ 上の
+$q_{01}q_{34}+q_{04}q_{13}=0$ となり、やはり滑らかである。
+$Y_\eta\setminus\Sigma$ は正確に
+$\operatorname{Tot}(\mathcal S_\eta^*)$ である。
+これは既約な四次元開部分で、残りの $\Sigma$ は三次元である。
+$Y_\eta$ は滑らかな $Y_5$ 内のCartier因子なので純四次元であり、
+従って既約である。一般点で被約でありCohen--Macaulayでもあるので整となる。
+
+特異点と解消を調べるため、$W$ 上の二つの交代形式を
+\[
+ \omega=e_0^*\wedge e_3^*+e_1^*\wedge e_4^*,\qquad
+ \beta_\eta=e_0^*\wedge e_1^*+\eta e_0^*\wedge e_3^*
+                         -\tfrac18 e_3^*\wedge e_4^*
+\]
+と書く。
+\[
+ \Pf(\beta_\eta-\lambda\omega)
+     =-\lambda^2+\eta\lambda-\tfrac18
+\]
+の二根が異なる場合、$T=\omega^{-1}\beta_\eta$ は相異なる二固有値を持ち、
+それぞれの固有空間 $W_+,W_-$ は二次元のシンプレクティック空間となる。
+実際、直接 $T^2-\eta T+I/8=0$ であり、$T$ は $\omega$ に関して自己共役である。
+従って異なる固有空間は直交し、制限形式は非退化となる。
+無限遠の場合も二根は $0,1$ で同じ議論が成り立つ。
+二つの方程式の基底を変えると、$Y_\eta$ の条件は
+\[
+                 \omega_+|_L=0,\qquad \omega_-|_L=0
+\]
+となる。ここで $V=K\oplus W_+\oplus W_-$ である。
+根基を含まない二平面の $W$ への像は、
+それぞれ $W_+,W_-$ の直線 $\ell_+,\ell_-$ の直和となる。
+これが $Q_\eta=\mathbf P(W_+)\times\mathbf P(W_-)$ の表示である。
+
+閉軌道上の点 $K\oplus\ell$ が特異であるための必要十分条件は、
+二つの交代形式のある非零線形結合の根基に $K\oplus\ell$ が入ることである。
+これはGrの接空間上の二つの微分が従属する条件そのものである。
+従って特異点集合は
+$\ell\subset W_+$ または $\ell\subset W_-$ の二本の直線である。
+例えば $K\oplus\C e_+$ の近くで二平面を
+\[
+ \begin{pmatrix}1&0\\0&1\\x&t\\p&r\\q&s\end{pmatrix}
+\]
+と書くと、二つの交代形式の方程式は $-x=0,ps-qr=0$ となる。
+これで\eqref{eq:fivefold-new17-generic-leaf-node}が全局所方程式として得られる。
+特異点の余次元は三なので、整な完全交叉の $S_2$ 性と合わせて正規性も従う。
+
+解消は $L\in Q_\eta$ と二平面 $M\subset K\oplus L$ の組を取る接続多様体である。
+各fiberは $\Gr(2,3)=\mathbf P^2$ であり、
+\[
+ \mathbf P_{\mathrm{lines}}\bigl(\bigwedge^2(K\oplus\mathcal S_\eta)\bigr)
+ \simeq\mathbf P_{\mathrm{lines}}(\OO\oplus\mathcal S_\eta^*)
+\]
+となる。射は組から $M$ だけを取り、$M\not\supset K$ なら同型である。
+$M=K\oplus\ell$ でも、$\ell$ の $W_+,W_-$ 成分が共に非零なら
+両直線が一意に定まるため同型となる。
+$\ell\subset W_+$ の場合だけ $\ell_-$ が自由となり、
+$\mathbf P(W_+)\times\mathbf P(W_-)$ が第一例外曲面となる。
+他方も同様で、二曲面は交わらない。
+例外集合の余次元が二なので射は小さい。
+
+随伴公式は $K_{Y_\eta}=-3H$ を与える。
+また $\xi=\OO_{\mathbf P(\OO\oplus\mathcal S_\eta^*)}(1)$ とすると、
+引戻し偏極は $H=\xi+\OO_{Q_\eta}(1,1)$ である。
+$\det\mathcal S_\eta^*=\OO(1,1)$ と射影束の標準計算から
+\[
+ K_{Z_\eta}=-3\xi-3\OO_{Q_\eta}(1,1)=-3H
+\]
+となり、crepant性を直接確認できる。
+次数はGrの線形切断なので五で、$-K_{Y_\eta}$ はampleである。
+$Z_\eta$ は有理曲面上の射影束なので有理的である。
+
+最後に葉との関係を述べる。
+各 $Y_\eta$ の素idealはPoisson idealである。
+pencilの基点を除く稠密開ではCasimir恒等式からHamilton場が接し、
+その接性は整な $Y_\eta$ 上の正則恒等式として全体へ延びるからである。
+従って、開集合内の葉が基点を通じて $Y_\eta$ の外へ出ることはない。
+有限 $\eta$ の各fiberには、前節の対数型開表示によって
+階数四の非空開集合がある。
+無限遠fiberでは標準チャートの原点が階数四で、$h^{-1}$ は原点近傍で正則である。
+各fiberの滑らかな階数四部分は既約多様体の非空Zariski開であり、解析的に連結である。
+そこでHamilton分布はfiberの全接束に一致するので、一つの葉の開部分をなす。
+そのZariski閉包は $Y_\eta$ 全体となる。
+\end{proof}
+
+\subsection{二つの特異pencil member}
+
+\begin{proposition}\label{prop:fivefold-new17-special-leaf-members}
+$\eta=\pm1/\sqrt2$ のときも $Y_\eta$ は整・正規である。
+その被約特異点集合は一つの $\mathbf P^2$ であり、
+その中に閉軌道 $\Sigma$ と交わる直線 $\mathbf P^1$ がある。
+この直線の外での全完成局所環は
+\[
+ \C[[s_1,s_2,x,y,z]]/(xy-z^2)
+\]
+である。一方、直線上の各点では
+\begin{equation}\label{eq:fivefold-new17-special-leaf-local-ring}
+ \widehat{\OO}_{Y_\eta,p}
+      \simeq\C[[r,y,P,z,q]]/(yP-zq^2).
+\end{equation}
+この表示におけるJacobian特異スキームのidealは
+$(y,P,q^2,zq)$ であり、その被約台 $(y,P,q)$ と区別する。
+\end{proposition}
+
+\begin{proof}
+重根を $\lambda_0=\eta/2$ とすると、
+$N=\omega^{-1}\beta_\eta-\lambda_0I$ は階数二で $N^2=0$ となる。
+$\ker N=\im N=:L_0$ はLagrange二平面である。
+実際、自己共役性から
+$\omega(Nx,Ny)=\omega(x,N^2y)=0$ となる。
+従ってDarboux基底を選び、二つの交代形式の基底を変えることで
+\[
+ \omega=a_1^*\wedge b_1^*+a_2^*\wedge b_2^*,\qquad
+ \beta=a_1^*\wedge a_2^*,\qquad
+ L_0=\langle b_1,b_2\rangle
+\]
+とできる。後者の非零交代形式は $W/L_0$ 上の二形式なので、倍率の正規化だけでよい。
+根基を持つ非零pencil memberはこれ一つである。
+Grの接空間による同じ従属性判定から、特異点集合は
+\[
+             \Gr(2,K\oplus L_0)\simeq\mathbf P^2
+\]
+であり、$K$ を含む部分がその中の直線となる。
+
+この直線の外では、二平面の $L_0$ への射影が同型である。
+グラフ座標で $\omega=0$ は二次行列の対称性、$\beta=0$ はその行列式零となるので、
+全方程式は $xy-z^2=0$ と二つの自由変数である。
+直線上では基底を $K,b_1,a_1,a_2,b_2$ の順に取り、二平面を
+\[
+ \begin{pmatrix}1&0\\0&1\\x&p\\y&q\\z&r\end{pmatrix}
+\]
+と書く。方程式は正確に $x+yr-zq=0,xq-yp=0$ である。
+$x=zq-yr$ と $P=p+rq$ を代入すると $yP-zq^2=0$ を得る。
+この座標で特異点の被約台は $y=P=q=0$、
+その中の閉軌道直線は $z=0$ となる。
+Jacobian idealは微分を取ると表示どおりである。
+$Y_\eta$ の整性は既約なquadric cone上の二階束の稠密性と
+完全交叉性から従い、特異点の余次元二と $S_2$ 性から正規性が従う。
+\end{proof}
+
+\subsection{計算と幾何的証明の分担}
+
+\path{scripts/verify_fivefold_qstar_new17_pencil.py} は全Eulerテンソルを再構成し、
+Casimir恒等式、五Pfaffian、斉次二次式、既約性に使う係数、
+pencilの判別式、自己共役作用素の二次恒等式、
+一般・特殊memberの正確なGrチャート方程式を有理数上で再計算する。
+証明書は \path{certificates/fivefold_qstar_new17_pencil.json} である。
+葉の閉包の同定、正規性、射影束からの小さいcrepant解消は上の幾何的証明を用いる。
+表示族外の全境界Poisson構造や、射影境界の全低次元葉を尽くした結果ではない。
+\par

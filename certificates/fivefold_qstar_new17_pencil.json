@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-10",
+  "version": "v0.49",
+  "field": "Q",
+  "all_126_Euler_tensor_reconstructed": true,
+  "Casimir": "(a*c - b**2 - 1/8)/b",
+  "Pluecker_Casimir": "(p34/8-p01)/p03",
+  "degeneracy_quadric": "(p34+v*p03)*(8*p01+2*u*p03-p34)+4*p23*(p24+v*p02)",
+  "affine_common_factor": "-8*a*b*c*v + 8*a*c - 4*a*e**2*v + 8*b**3*v + 2*b**2*u*v - 8*b**2 + 4*b*d*e*v - 2*b*u + b*v - 4*d*e - 1",
+  "Pfaffian_factors_in_omitted_index_order": [
+    "8*b*c",
+    "8*a*c + 8*b**2 - 1",
+    "8*a*b",
+    "0",
+    "0"
+  ],
+  "all_parameter_irreducibility_proof_inputs": {
+    "coefficient_c": "8*a*(-b*v + 1)",
+    "coefficient_d": "-4*e*(-b*v + 1)",
+    "constant_at_b_inverse_v": "-4*a*e**2*v",
+    "boundary_value_no_extra_divisor": "4"
+  },
+  "quotient_quadric": "-h*q*r + q**2 + r**2/8 + s*t",
+  "quotient_quadric_Gram_determinant": "(2*h**2 - 1)/32",
+  "alternating_pencil_Pfaffian": "(8*h*lambda - 8*lambda**2 - 1)/8",
+  "selfadjoint_quadratic_identity": "T^2-h*T+I/8=0",
+  "both_double_root_nilpotents_rank_two_square_zero": true,
+  "infinity_has_distinct_pencil_roots": true,
+  "generic_closed_orbit_local_equations": [
+    "-x",
+    "p*s - q*r"
+  ],
+  "special_closed_orbit_local_equations": [
+    "-q*s + r*y + x",
+    "-p*y + q*x"
+  ],
+  "special_eliminated_equation": "y*P-z*q^2",
+  "geometric_conclusions_require_manuscript_proofs": true
+}

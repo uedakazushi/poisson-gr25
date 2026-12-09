@@ -1,10 +1,28 @@
 # 五様体の再現手順
 
-2026-12-09 / v0.48
+2026-12-10 / v0.49
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はq*の全33相対137式と全29正模型、既知35rank4成分の共通点、L′の通常交叉Ξ8、Ω8のrank4全軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
 
 [課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、認証済み36成分と全局所環を踏まえ、Q000外の定数層を含む成分捕捉と残る全正fiberを調べることである。Q000の局所次元17〜24はその点での結果であり、新16二成分はこの点を含まずq*を含む。全尽性は未決。
+
+## 22変数開の標本・新17幾何・捕捉閉集合
+
+```sh
+python scripts/verify_fivefold_qstar_open.py
+python scripts/verify_fivefold_qstar_new17.py
+python scripts/verify_fivefold_qstar_new17_pencil.py
+python scripts/verify_fivefold_constant_capture_reduction.py
+```
+
+全て無指定は通常照合、`--write` は対応する小証明書の再生成。Python・SymPy・python-flintを使い、探索用Singular出力・build・旧会話には依存しない。
+
+- `qstar_open`：全137式を再構成して基点を確認し、全Euler共役、全126接とG/H軌道、10法と104像の直和、全55組の括弧から14二次障害を再計算する。七平面への包含と標数0のHilbert次元4を確認する。逆包含は本文の全場合分け、全局所上界16は初期ideal包含を使う。七平面を全高次枝と認証する検算ではない。
+- `qstar_new17`：全二平面のJacobi・全チャート括弧、対数座標と逆変換、全パラメータのLie非零minor、normalizer全係数・同型の十分性・有限代表の平方を確認する。全同型・群の必要性と有理不変体は本文の証明を用いる。
+- `qstar_new17_pencil`：独立にEulerテンソルからCasimir・全五Pfaffian・大域二次式・既約性の係数を再計算し、pencil判別式・二次作用素恒等式・一般/特殊葉閉包の全Grチャート方程式を確認する。小さいcrepant解消、正規性、葉の閉包は本文の幾何的証明による。
+- `constant_capture_reduction`：Segreの15小行列式のlex消去、七生成素idealとの両包含、追加元の6積と導手の27恒等式、Hilbert級数、半単純横断での正確な二平面idealを確認する。正規性・導手の逆包含・全étale完成環は本文の証明を併用する。
+
+正本は [開標本](../../notes/fivefold_qstar_open.md)・[新17幾何](../../notes/fivefold_qstar_new17.md)・[捕捉閉集合](../../notes/fivefold_constant_capture_reduction.md)。全成分下界36、q*の全局所次元17〜24は維持し、今回の別点上界16と混同しない。
 
 ## 四pencil・全定数交叉・三次適合の検証
 

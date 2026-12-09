@@ -1,0 +1,388 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.49
+\section{新十七次元成分の全表示族：中心、同型条件、全安定化群}
+\label{sec:fivefold-qstar-new17-geometry}
+
+式\eqref{eq:fivefold-qstar-new17-plane}の二平面 $\Pi(u,v)$ を調べる。
+以下の有理座標変換と表示族内の同型条件は、一般パラメータに限らず、
+指定した除外条件を明記して全 $(u,v)\in\C^2$ に適用する。
+全成分 $C^q_{17}$ の表示族外の境界軌道まで分類した結果ではない。
+全表示パラメータに二次元の大域 $H$ moduli が残る一方、
+各 $\Pi(u,v)$ のPoisson有理関数体は同一の対数模型に移る。
+
+\subsection{全パラメータに共通の対数模型}
+
+標準チャート $(a,b,c,d,e)$ における上三角括弧は次である。
+\begin{align}
+ \{a,b\}&=8ab(bv-1),&
+ \{a,c\}&=(bv-1)(8ac+8b^2-1),\notag\\
+ \{a,d\}&=-4ad,&
+ \{a,e\}&=4ae(2bv-1),\notag\\
+ \{b,c\}&=8bc(bv-1),&
+ \{b,d\}&=-8abev,&\{b,e\}&=0,\notag\\
+ \{c,d\}&=-8acev-8b^2ev+4cd+ev,&
+ \{c,e\}&=-4ce(2bv-1),\notag\\
+ \{d,e\}&=-8ac+8ae^2v+8b^2+2bu+4de+1.
+ \label{eq:fivefold-new17-chart-brackets}
+\end{align}
+
+\begin{theorem}\label{thm:fivefold-new17-rational-model}
+任意の $(u,v)\in\C^2$ に対し、次を定める。
+\begin{align}
+ h&=\frac{ac-b^2-1/8}{b},&
+ Y&=v-\frac1b,& Z&=\frac eb,\notag\\
+ D_0&=d-\frac{vae}{bv-1},&
+ W&=ZD_0-2h+\frac u2,& X&=\frac aW.
+ \label{eq:fivefold-new17-log-coordinates}
+\end{align}
+$U_{u,v}=\{abe(bv-1)W\ne0\}$ 上では、これらが同型
+\begin{equation}\label{eq:fivefold-new17-log-open}
+ U_{u,v}\simeq
+ \A^1_h\times\{(X,Y,Z,W)\in\mathbb G_m^4:Y\ne v\}
+\end{equation}
+を与える。右辺のPoisson括弧は
+\begin{equation}\label{eq:fivefold-new17-log-normal-form}
+             \{X,Y\}=8XY,\qquad \{Z,W\}=-4ZW
+\end{equation}
+のみが非零で、$h$ は中心元である。従って
+\[
+ Z_{\mathrm{Pois}}\C(Y_5,\Pi(u,v))=\C(h).
+\]
+この有理関数体に $\{f,g\}=1$ となる有理Darboux対は存在しない。
+$U_{u,v}$ のシンプレクティック葉は正確に $h=\kappa$ の各ファイバーであり、
+全 $u,v,\kappa\in\C$ で非空かつ連結である。
+\end{theorem}
+
+\begin{proof}
+まず $(a,Y,Z,D_0,h)$ での非零括弧を直接計算すると、
+\[
+ \{a,Y\}=8aY,\quad \{a,Z\}=4aZ,\quad
+ \{a,D_0\}=-4aD_0,\quad
+ \{Z,D_0\}=-4ZD_0+8h-2u
+\]
+となる。他の括弧は零である。$W=ZD_0-2h+u/2$ と置けば
+$\{Z,W\}=-4ZW$, $\{a,W\}=\{Y,W\}=0$ であり、
+$X=a/W$ が $\{a,Z\}$ の交差項を消す。
+これで式\eqref{eq:fivefold-new17-log-normal-form}を得る。
+
+変換は体の有限拡大を経由しない。実際、その逆は
+\begin{align}
+ b&=\frac1{v-Y},& e&=\frac Z{v-Y},&a&=XW,\notag\\
+ c&=\frac{b^2+hb+1/8}{XW},&
+ d&=\frac{W+2h-u/2}{Z}+\frac{vXWZ}{Y}.
+ \label{eq:fivefold-new17-log-inverse}
+\end{align}
+分母は式\eqref{eq:fivefold-new17-log-open}の指定開で全て可逆である。
+逆に $abe(bv-1)W\ne0$ から $X,Y,Z,W\ne0$, $Y\ne v$ が従う。
+両方向の合成は恒等写像なので、体の同型だけでなく表示した開集合の同型を得る。
+$\mathbb G_m\setminus\{v\}$ は任意の複素数 $v$ について非空かつ連結であるため、
+開集合も各 $h$ ファイバーも非空かつ連結となる。
+
+中心の尽性はHamilton微分から直ちに従う。
+中心元 $f\in\C(h)(X,Y,Z,W)$ に対し、$X,Y,Z,W$ との括弧を順に取ると
+$\partial_Xf=\partial_Yf=\partial_Zf=\partial_Wf=0$ となる。
+標数零なので $f\in\C(h)$ である。
+ファイバー上の四次元対数Poisson行列は非退化であるため、
+連結な各ファイバー全体が一枚の葉となる。
+
+Darboux対の不存在には、基礎体 $\C(h)$ 上で
+補題\ref{lem:fivefold-log-torus-centre}の定数項の証明をそのまま適用できる。
+反復Laurent級数体の対数微分 $\delta_i=z_i\partial_{z_i}$ と定数項写像に対し、
+反対称行列 $\Lambda$ の可換微分表示から
+\[
+ \operatorname{ct}\{f,g\}
+   =-\operatorname{ct}\bigl(f\sum_{i,j}\Lambda_{ij}\delta_i\delta_jg\bigr)=0
+\]
+である。一方 $\operatorname{ct}(1)=1$ なので $\{f,g\}=1$ は不可能である。
+これはGoodearl--Launois
+\cite[Proposition~5.2(a), Corollary~5.3]{GoodearlLaunois2011}の
+既知の一般的障害の具体的な適用でもある。
+\end{proof}
+
+この定理の葉の記述は $U_{u,v}$ に限る。
+$Y_5$ 全体でのCasimir pencilの基点、退化葉、射影境界を
+この対数開だけから推定しない。
+
+\subsection{全安定化Lie直線とnormalizer}
+
+\begin{proposition}\label{prop:fivefold-new17-full-lie}
+全 $(u,v)\in\C^2$ で、$G$ および $H$ の安定化群の単位成分は
+\[
+ T=\{T_t=\operatorname{diag}(t,t^{-1},1,t^{-1},t):t\in\mathbb G_m\}
+\]
+である。軌道次元は常に $\dim G\Pi(u,v)=14$, $\dim H\Pi(u,v)=15$ であり、
+$H$ 軌道の接空間と表示二平面の接空間の和は十七次元である。
+全Poissonスキームの接空間が全パラメータで十七次元であるとは主張しない。
+\end{proposition}
+
+\begin{proof}
+$T$ が全族を固定することは全Euler係数での恒等式である。
+その生成元を $S=\operatorname{diag}(1,-1,0,-1,1)$ とする。
+全十五Lie方向を $S$ の重さで分けると、零重み以外のblockの次元は
+$3,3,2,2$、零重みblockは五次元である。
+各blockの作用行列に、順に三次、三次、二次、二次、四次の
+パラメータに依存しない非零minorがある。
+最後のblockでは $S$ の一方向だけが核に残る。
+従って全Lie核は全パラメータで正確に $\C S$ となる。
+証明書には用いた全Euler行、Lie列、各小行列を格納する。
+
+全群微分の $E_{62}$ 係数は零である一方、$\Pi(u,v)$ の同係数は $-1$ である。
+よってPoissonスカラー方向は常に $G$ 軌道から独立である。
+さらに零重みLie四列と二法方向 $E_{29},8E_{15}+E_{88}$ の
+Euler行 $(15,26,29,41,55,103)$ のminorは $81920$ である。
+これで $H$ と二平面の和の階数も全パラメータで十七と分かる。
+安定化群は標数零で滑らかであり、既に $T$ を含むので単位成分は $T$ に等しい。
+\end{proof}
+
+任意の二つの表示点の同型は、この単位成分 $T$ を共役する。
+従って必要な全群計算は $N_G(T)$ へ帰着する。
+$S$ の零固有空間は根基直線、$+1$ と $-1$ の固有空間はそれぞれ二次元である。
+$S$ の直線を保存する共役は $S$ を $S$ または $-S$ に移すので、
+$N_G(T)$ は中央化群とその一つのcosetに尽くされる。
+
+$\delta=AD-BC\ne0$, $\rho\ne0$ に対し中央化群の行列代表を
+\begin{equation}\label{eq:fivefold-new17-centralizer}
+ C(A,B,C,D;\rho)=
+ \begin{pmatrix}
+ A&0&0&0&B\\
+ 0&A/\delta&0&B/\delta&0\\
+ 0&0&\rho&0&0\\
+ 0&C/\delta&0&D/\delta&0\\
+ C&0&0&0&D
+ \end{pmatrix}
+\end{equation}
+と書く。ここでは行列名と左下の変数 $C$ を文脈で区別する。
+もう一つのcosetの代表には
+\[
+ J_0=\begin{pmatrix}
+ 0&0&0&-1&0\\0&0&0&0&-1\\0&0&1&0&0\\
+ 1&0&0&0&0\\0&1&0&0&0
+ \end{pmatrix}
+\]
+を取り、$N_G(T)$ の全元は $C(A,B,C,D;\rho)$ または
+$C(A,B,C,D;\rho)J_0$ で表される。
+いずれも交代形式を保存し、行列式は $\rho$ であり、中心 $\{\pm I\}$ で割って $G$ の元とする。
+
+\subsection{全複素パラメータの同型条件}
+
+次の多項式と有理変換を置く。
+\begin{align}
+ R(u,v)&=v^2+2uv+8,&N(u,v)&=(v^2+8)u+16v,\notag\\
+ \sigma(u,v)&=(-u,-v),&
+ \tau(u,v)&=\left(-\frac{N(u,v)}{R(u,v)},v\right).
+ \label{eq:fivefold-new17-parameter-involutions}
+\end{align}
+$\tau$ を同型の変換として使う範囲は $(v^2-8)R(u,v)\ne0$ である。
+
+\begin{theorem}\label{thm:fivefold-new17-all-equivalences}
+全 $(u,v),(u',v')\in\C^2$ について次が成り立つ。
+\begin{enumerate}
+\item $\Pi(u,v)$ と $\Pi(u',v')$ が $G$ 同型であるための必要十分条件は
+      $(u',v')=(u,v)$ または $\sigma(u,v)$ である。
+\item 両者が $H$ 同型であるための必要十分条件は、上記の二つの場合、または
+      $(v^2-8)R(u,v)\ne0$ の下で
+      $(u',v')=\tau(u,v)$ または $\sigma\tau(u,v)$ となることである。
+\end{enumerate}
+後二つの同型では $G$ 作用後のPoisson倍率が $-1$、前二つでは $+1$ となる。
+特に一般の $H$ 軌道と表示二平面との交叉は四点、一般の $G$ 軌道との交叉は二点である。
+\end{theorem}
+
+\begin{proof}
+前命題により、$g^*\Pi(u,v)=\lambda\Pi(u',v')$ を満たす全 $g$ は上のnormalizerに属する。
+中央化群cosetでは $E_{62}$ 係数が常に $-1$ なので $\lambda=1$ である。
+全Euler作用には $\rho^{-2}$ の指標も含める。
+この作用の係数を $c_i$ と書くと
+\[
+ c_{119}=\frac{C(8B^2-D^2)(Bv-D)}{\delta^2},\qquad
+ c_{125}=\frac{D(8B^2-D^2)(Bv-D)}{\delta^2}.
+\]
+目標の $c_{125}=1$, $c_{119}=0$ から $D\ne0$, $C=0$ が従う。
+さらに
+\[
+ c_{55}=-\frac{D(8AB-CD)(Bv-D)}{\delta^2}=0
+\]
+から $B=0$ を得る。残る係数を照合すると、正確に
+\[
+ D=\varepsilon A,\qquad \rho^2=\varepsilon,\qquad
+ (u',v')=(\varepsilon u,\varepsilon v),\qquad \varepsilon=\pm1
+\]
+となる。逆にこれらを代入すれば全126係数が目標と一致する。
+
+第二cosetでは $E_{62}$ 係数が $+1$ なので $\lambda=-1$ である。
+この場合の必要な係数は
+\begin{align*}
+ c_{125}&=-\frac{C(8A^2-C^2)(Av-C)}{\delta^2}=-1,\\
+ c_{119}&=\frac{C(8A^2-C^2)(Bv-D)}{\delta^2}=0,\\
+ c_{55}&=-\frac{C(8AB-CD)(Av-C)}{\delta^2}=0.
+\end{align*}
+第一式の非零性から $C(Av-C)\ne0$ であり、続く二式から
+$D=Bv$, $8AB=CD$ を得る。
+$\delta\ne0$ より $B\ne0$ なので $A=Cv/8$ となり、
+さらに $v^2\ne8$ が必要である。
+$c_{125}=-C^2/B^2=-1$ から $C=\varepsilon B$ と分かる。
+$E_{26}$ と $E_{103}$ の照合は
+\[
+ \rho^2=\frac{\varepsilon R(u,v)}{v^2-8}
+\]
+を与えるため $R(u,v)\ne0$ も必要である。
+残る係数は全て
+\[
+           (u',v')=\left(-\frac{\varepsilon N(u,v)}{R(u,v)},\varepsilon v\right)
+\]
+と同値になる。複素数上では必要な非零 $\rho$ を選べるので、これらの条件は十分でもある。
+以上はnormalizerの全二cosetの計算であり、有限群成分をLie核だけから推定していない。
+
+$\tau^2=1$, $\sigma\tau=\tau\sigma$ は有理恒等式である。
+一般パラメータでは四つの像が相異なるため、最後の交叉数も従う。
+\end{proof}
+
+\subsection{有限跳躍と非分裂の全安定化群}
+
+$N_{\mathrm{ns}}$ を、$T$ と一元 $j$ で生成され、関係
+\[
+                  jT_tj^{-1}=T_{t^{-1}},\qquad j^2=T_{-1}
+\]
+を持つ二成分代数群とする。
+これは $SL_2$ の極大トーラスのnormalizerと同型であり、
+$1\to T\to N_{\mathrm{ns}}\to\mu_2\to1$ は分裂しない。
+
+\begin{theorem}\label{thm:fivefold-new17-full-groups}
+全表示族の全安定化群は次の通りである。
+$G$ 安定化群は $(u,v)\ne(0,0)$ では $T$、原点では $T\times\mu_2$ である。
+$H$ 安定化群は以下の表で尽くされる。
+\begin{center}
+\begin{tabular}{c|c}
+パラメータ&全 $H$ 安定化群\\\hline
+$(u,v)=(0,0)$&$(T\rtimes\mu_2)\times\mu_2$\\
+$v=0$, $u\ne0$&$T\rtimes\mu_2$\\
+$u+v=0$, $v\ne0$, $v^2\ne8$&$T\rtimes\mu_2$\\
+$uv+8=0$, $v^2\ne8$&$N_{\mathrm{ns}}$\\
+その他&$T$
+\end{tabular}
+\end{center}
+半直積では非自明元が $T$ を反転する。
+特に $u=-v$, $v^2=8$ の二点では安定化群は $T$ のままである。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:fivefold-new17-all-equivalences}で目標を元の点と等しくする。
+中央化群の $\varepsilon=-1$ が固定するのは原点だけである。
+第二cosetの $\varepsilon=1$ が固定する条件は
+\[
+ uR(u,v)+N(u,v)=2(u+v)(uv+8)=0
+\]
+であり、同型の存在条件 $v^2\ne8$, $R\ne0$ も保持する。
+$\varepsilon=-1$ は $v=0$ の全ての点を固定する。
+これで有限成分の数とパラメータ層は確定する。
+
+群の分裂性には実際の行列の平方を使う。
+$T$ と可換な原点の追加元には
+\[
+ R_0=\operatorname{diag}(i,i,i,-i,-i),\qquad R_0^2=-I
+\]
+を取れる。これは射影群では位数二である。
+$v=0$ の追加元には $(0,1)$ と $(3,4)$ を同時に交換する置換行列を取れ、
+平方は $I$ で、$T$ を反転する。
+ここから得られる $H$ 安定化元のPoissonスカラーは $-1$ である。
+
+残る二曲線では、次の行列を用いる。
+\[
+ J(v,\rho)=\begin{pmatrix}
+ 0&1&0&-v/8&0\\
+ 8/(v^2-8)&0&0&0&-v/(v^2-8)\\
+ 0&0&\rho&0&0\\
+ 8v/(v^2-8)&0&0&0&-8/(v^2-8)\\
+ 0&v&0&-1&0
+ \end{pmatrix}.
+\]
+$J$ は $T$ を反転し、
+\[
+             J(v,\rho)^2=\operatorname{diag}(-1,-1,\rho^2,-1,-1)
+\]
+を満たす。$u=-v$ では $\rho=i$ を取れるので、射影群で $J^2=1$ となり分裂する。
+$uv=-8$ では $\rho=1$ を取れ、$J^2=T_{-1}\ne1$ となる。
+反転作用のため、第二成分の任意の元 $JT_t$ の平方も $T_{-1}$ である。
+従って位数二の持ち上げは存在せず、拡大は非分裂である。
+
+原点では $R_0$ と $J(0,i)$ は可換であり、それぞれ射影的な平方は一である。
+前者は $T$ と可換、後者は $T$ を反転するので、表の直積表示を得る。
+全群成分をnormalizerから尽くしたため、これ以外の有限成分は存在しない。
+\end{proof}
+
+\subsection{一般商体と双有理Poisson型の区別}
+
+\begin{corollary}\label{cor:fivefold-new17-rational-moduli}
+$r=(u+v)/(uv+8)$ と置く。新成分の一般 $H$ 商体は有理曲面の体
+\[
+                   \C(C^q_{17})^H=\C(v^2,r^2)
+\]
+である。$s\Pi(u,v)$, $s\ne0$ とスカラーを戻すと、一般 $G$ 商体は
+\[
+                   \C(C^q_{17})^G=\C(v^2,r^2,sv/r)
+\]
+となり、有理三次元体である。これらは一般不変関数体の記述であり、
+全パラメータの幾何学的商の存在を主張しない。
+\end{corollary}
+
+\begin{proof}
+$H$ 飽和が成分に稠密であり、表示族内の一般同型が前定理で尽くされるので、
+一般不変関数はその有限同値関係の不変関数と同じである。
+$(v,r)$ は有理座標であり、$\tau$ と $\sigma$ はそれぞれ
+\[
+          (v,r)\mapsto(v,-r),\qquad (v,r)\mapsto(-v,-r)
+\]
+として作用する。その不変体は $\C(v^2,r^2)$ である。
+$G$ について $s$ を戻すと、第二cosetのPoisson倍率が $-1$ であるため
+\[
+ \sigma:(v,r,s)\mapsto(-v,-r,s),\qquad
+ \tau:(v,r,s)\mapsto(v,-r,-s).
+\]
+表示した三つの有理関数は不変で、$v,r$ の平方根の選択に対応する
+次数四の拡大が正確にこの四元群を持つ。従って表示した不変体に尽きる。
+\end{proof}
+
+定理\ref{thm:fivefold-new17-rational-model}により、$\Pi(u,v)$ の全表示族は
+同じPoisson有理関数体を持つ。従って上の大域moduliは、
+有理中心や有理Poisson体の同型類だけからは復元できない。
+一方、その対数型は、有理Darboux対を持つ既知の加法模型とは
+双有理Poisson同型にならない。
+
+\begin{corollary}\label{cor:fivefold-new17-birational-scalars}
+任意の $u,v,u',v'\in\C$ と $s,s'\in\C^*$ について、
+$s\Pi(u,v)$ と $s'\Pi(u',v')$ が $\C$ 線形な双有理Poisson同型を持つための
+必要十分条件は $s'=s$ または $s'=-s$ である。
+従って、一般 $G$ 商の三次元moduliのうち、双有理Poisson型に残るのは
+符号を除いたスカラーの一次元だけである。
+\end{corollary}
+
+\begin{proof}
+$K_s=\C(h)(X,Y,Z,W)$ に
+$\{X,Y\}=8sXY$, $\{Z,W\}=-4sZW$ を入れる。
+定理\ref{thm:fivefold-new17-rational-model}から、表示パラメータにかかわらず
+$s\Pi(u,v)$ の体は $K_s$ と同型である。
+Poisson体の $\C$ 線形同型で保存される集合
+\[
+ \mathcal L(K_s)=\{\alpha\in\C:
+       \exists f,g\in K_s^*,\ \{f,g\}=\alpha fg\}
+\]
+は正確に $4s\Z$ である。
+実際、基礎体 $\C(h)$ 上の反復Laurent展開で $f,g$ の最低指数を
+$m,n\in\Z^4$ とすると、$\{f,g\}/(fg)$ が定数 $\alpha$ の場合、
+その最低係数の比較から $\alpha=m^{\mathsf T}\Lambda_s n\in4s\Z$ となる。
+逆に $f=Z^k,g=W$ とすれば全ての $-4sk$ を得る。
+この最低指数の議論は
+\cite[Proposition~5.2(b)]{GoodearlLaunois2011}の具体的な場合でもある。
+中心の自己同型を許しても $\C$ は固定されるので、この集合は変わらない。
+
+従って同型があれば $4s\Z=4s'\Z$、すなわち $s'=\pm s$ である。
+$s'=s$ の十分性は共通模型から従う。
+$s'=-s$ では $Y,W$ を同時に逆数へ移し、$h,X,Z$ を固定すれば
+二つの非零括弧が共に符号反転するため、必要な同型を得る。
+\end{proof}
+
+\paragraph{検証と範囲.}
+\texttt{scripts/verify\_fivefold\_qstar\_new17.py} は、全Euler族からチャート括弧、
+全パラメータJacobi、対数変換と双方向の逆写像、全Lie方向の定数非零minor、
+normalizerの全係数、同型条件の十分性、有限代表の平方・トーラス反転を再計算する。
+必要性、中心の尽性、有限成分の尽性、不変体の同定は本文の代数的証明を使う。
+表示族外の全境界軌道、全特殊点のPoisson局所環、包括的新規性の確認は残る。

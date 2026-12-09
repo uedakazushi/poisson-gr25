@@ -1,6 +1,14 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-09 / v0.48。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-10 / v0.49。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 新17成分の対数体と大域pencilの比較
+
+2026-12-10に Goodearl–Launois, *The Dixmier–Moeglin equivalence and a Gel’fand–Kirillov problem for Poisson polynomial algebras*, *Bull. Soc. Math. France* 139 (2011), 1–39 の [刊行一次PDF](https://www.numdam.org/item/BSMF_2011__139_1_1_0.pdf) を再読した。印刷頁32のProposition 5.2(a),(b)と頁34のCorollary 5.3を確認。基礎体は標数0であり、対数Poisson体での有理Darboux対不存在と、定数対数括弧係数が整数行列の合同変換で得られるという入力である。新17族では基礎体C(h)、対数係数8s,−4sに適用する。本文にはLaurent定数項と最低指数による短い直接証明も置く。全表示族の双有理同型はs'=±sで必要十分だが、これは本研究の具体的座標同型と一般的な既知障害の組合せである。一般的な障害そのものを新規結果としない。BibTeXキーは GoodearlLaunois2011。
+
+新17族のCasimirは一次Plücker pencilで、飽和葉層の正規束はO(2H)、標準束はO(−2H)となる。したがって数値的自明な標準束を仮定する葉層構造定理の直接の適用対象ではない。この仮定の区別の確認には、J. V. Pereira, *Holomorphic Foliations with Numerically Trivial Canonical Bundle*, ICM 2026 Proceedings, Vol.3, 603–618, [DOI:10.1137/25M1805813](https://doi.org/10.1137/25M1805813) の一次公開本文§4.2と§7.2を2026-12-10に参照した。Poisson二乗の零因子と飽和葉層の標準束の関係は§4.2、§7.2の構造定理は数値的自明性とcanonical singularitiesを要する。これを未知全成分の捕捉証明として用いていない。
+
+素ideal・全安定化群・具体的moduli・葉閉包の小解消について包括的な先行性調査は未了である。二次曲面やSegre錐の一般論、射影束の標準束公式は既知であり、主張するのはこのPoisson族への具体的同定である。
 
 ## T*型表示族の全同型判定に用いる極大トーラスの共役性
 
