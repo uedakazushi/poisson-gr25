@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-10 / v0.52
+% 2026-12-10 / v0.53
 \section{共通境界の全群と二つの十五次元成分への接続}
 \label{sec:fivefold-qstar-boundary-groups}
 
@@ -333,12 +333,113 @@ $b_*\rightsquigarrow p_a$ の収縮と $p_o\sim_Gp_a$ により残る二点に�
 また四成分で通過成分が尽くされるとは主張しない。
 \end{proof}
 
+\subsection{共通境界における二つの正則十五次元形式枝}
+
+九法座標を式\eqref{eq:fivefold-boundary-normal-basis}と同じ
+$x_0,\ldots,x_8$ とし、十三軌道方向を除いた全完成環を
+$A=\mathbb C[[x_0,\ldots,x_8]]/I$ と書く。
+既に証明した全局所次元から $\dim A=2$ である。
+次の結果は二つの大域成分の完成の中に特定の最小素を与える。
+各大域成分がこの点で単枝であるとはまだ主張しない。
+
+\begin{theorem}\label{thm:fivefold-boundary-two-smooth-surfaces}
+$A$ は次の二つの相異なる最小素を持つ。
+\begin{align*}
+\mathfrak p_{\mathrm S}
+ &= (x_0,x_2,x_3,x_4,x_5,x_8,2x_6-x_7),\\
+\mathfrak p_{\mathrm T}
+ &= (x_0,x_4,x_5,x_8,2x_6+x_7,
+       x_2-\alpha(x_7)x_3,x_1-\beta(x_7)x_3^2),
+\end{align*}
+ただし右辺は $\mathbb C[[x_0,\ldots,x_8]]$ における逆像を表し、
+\begin{align*}
+ \alpha(t)&=\frac{2(4t^2-t-2)}{(t-1)(t+2)},\\
+ \beta(t)&=\frac{(3t+2)(2t^3-7t^2-8t-4)}{(t-1)^2(t+2)^3}.
+\end{align*}
+分母は原点で単元で、$\alpha(0)=2$, $\beta(0)=-1$ である。
+両商環は正則二次元であり、軌道方向を戻した正則十五次元形式枝は
+それぞれ $C^{0,\mathrm{Sp}}_{15,1}$ と $C^{0,T}_{15,\mathrm n}$ に属する。
+その接平面は、六次必要イデアルの根基に現れた二つの二次元平面に一致する。
+\end{theorem}
+
+\begin{proof}
+まず命題\ref{prop:fivefold-boundary-quartic-Sp1}の全Euler実曲線を
+$Q(t,K)$ とする。各Euler項の $R$ 重みは零または四である。
+重み四の項に新変数 $z$ を掛け、零重み項をそのままにして
+$\mathcal S(z,t,K)$ を作る。
+制約は同じ
+\[
+ 4K^2-4(t^2+2t+2)K+t^3(t+4)=0
+\]
+で、$K$ 微分が原点で $-8$ なので $K=K(t)$ は一意の形式級数となる。
+$z=s^4$ では $\mathcal S$ は $s^2R(s)^*Q(t,K)$ に一致する。
+従って全Jacobi式は制約の下で恒等的に零である。
+全百二十六Euler係数を軌道・法・像の既存直和へ分解すると、
+軌道係数は全て零で、法座標は厳密に
+\[
+ (x_1,x_6,x_7)=(z,t/2,t),\qquad x_i=0\quad(i\ne1,6,7)
+\]
+となる。全像方向の陰関数解の一意性から、この実曲面の形式像は
+$\mathfrak p_{\mathrm S}$ で定義される。
+
+同様に命題\ref{prop:fivefold-boundary-rho-torus-regular}の有理Euler曲線
+$\mathcal Q_T(t)$ の重みは零、二、四、六である。
+各重み $w$ の項に $z^{w/2}$ を掛けて $\mathcal T(z,t)$ を作る。
+共通分母 $(1-t)^3(1+t/2)^4$ は原点で一で、全多項式分子のJacobiは恒等零である。
+この曲面も同じ線形切片に厳密に入り、法座標は
+\[
+ x_1=\beta(t)z^2,\quad x_2=\alpha(t)z,\quad x_3=z,
+ \quad x_6=-t/2,\quad x_7=t,
+ \quad x_0=x_4=x_5=x_8=0
+\]
+となる。したがって $I\subset\mathfrak p_{\mathrm T}$ である。
+両形式像の二つの接ベクトルは独立であり、商環は
+$\mathbb C[[z,t]]$ に等しい。
+
+それぞれの形式像の次元は全横断環の次元二に等しい。
+より小さい素イデアルがあれば、そこから極大イデアルへの素鎖の長さが三以上となる。
+従って両素は $I$ の最小素である。
+$z\ne0$ の族は既知実曲線の $H$ 飽和に属するので、
+大域帰属は上の二つの命題から従う。
+接平面はそれぞれ
+\[
+ (x_0,x_2,x_3,x_4,x_5,x_8,2x_6-x_7),\qquad
+ (x_0,x_1,x_4,x_5,x_8,x_2-2x_3,2x_6+x_7)
+\]
+で定義される。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-boundary-five-reduced-intersections}
+上で指定した十五次元二形式枝同士、およびその各々と
+$C^{q,1}_{14}$, $C^{q,2}_{14}$ の各完成との五つの交叉は、
+全て被約で正則な十三次元軌道の完成に等しい。
+十五次元二枝の被約和集合の全完成環は
+\[
+ \frac{\mathbb C[[s_1,\ldots,s_{13},a,b,c,d]]}{(ac,ad,bc,bd)}
+\]
+である。これは指定二枝の和集合の環であり、全Poisson環ではない。
+\end{corollary}
+
+\begin{proof}
+各対の法イデアルの和は $(x_0,\ldots,x_8)$ に等しい。
+十四次元二成分には命題\ref{prop:fivefold-boundary-fourteen-smooth-branches}の
+同一切片における二つのグラフ表示を使う。
+従って全交叉は十三軌道方向だけである。
+二つの正則二次元法枝の和集合は、その局所環の原点上のfiber product
+$\mathbb C[[a,b]]\times_{\mathbb C}\mathbb C[[c,d]]$ で与えられ、表示環を得る。
+十四次元二成分同士の交叉は既証明の横断長さ二のままである。
+十五次元大域成分の別の形式枝の有無は、この計算では排除していない。
+\end{proof}
+
 \paragraph{検証範囲.}
 \path{scripts/verify_fivefold_qstar_boundary_groups.py} と
 \path{certificates/fivefold_qstar_boundary_groups.json} は、全Lie核、全中心化群のEuler残差、
 九法の有限群作用、全百二十六方向の直和と階数、三法の全二次余核、
 二つの実曲線の全Jacobi、次数八の全多項式曲線、正則標本と全Euler共役、
 $q_T$ から $b_*$ への全Euler収縮を再計算する。
+\path{scripts/verify_fivefold_qstar_boundary_surfaces.py} は二実曲面の
+全Jacobi恒等式、同じ線形切片への所属、九法の正確なグラフ表示と
+五交叉のイデアル和を再計算する。
 全群の尽性には上記の極大トーラス還元、全局所idealには実曲線とNakayamaの証明を用いる。
 $b_*$ 自体の九法全局所ideal、$q$ の全有限安定化群、
 第一Sp成分の全境界におけるnilradicalは本節で尽くしていない。

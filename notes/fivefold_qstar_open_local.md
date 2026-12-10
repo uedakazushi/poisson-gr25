@@ -1,6 +1,6 @@
 # 開標本の五次初期障害と全局所次元15
 
-2026-12-10 / v0.52
+2026-12-10 / v0.53
 
 証明の正本は主原稿 `sec:fivefold-qstar-open-local`。全方向の入力と法基底は [開標本](fivefold_qstar_open.md)、計算は [検証器](../scripts/verify_fivefold_qstar_open_local.py) と [証明書](../certificates/fivefold_qstar_open_local.json) に置く。
 

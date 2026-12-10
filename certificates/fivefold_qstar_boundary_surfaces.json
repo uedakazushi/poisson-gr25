@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-10",
+  "version": "0.53",
+  "field": "Q",
+  "source_sha256": {
+    "scripts/verify_fivefold_qstar_boundary_surfaces.py": "4f58e7c0bac525c97735aa065ba0d81bd01c95d3c49358511b8b1e6a6d84c18e",
+    "scripts/verify_fivefold_qstar_boundary_intersection.py": "9a1a5059f9c7c63aa1b74f72cdcd0af28fb0e9ac188b8ffd248d802817485500",
+    "certificates/fivefold_qstar_boundary_groups.json": "e1545cf828affc354f12134c9000741f96cdf874e77854102d22e1e0c9efe3c0",
+    "certificates/fivefold_qstar_open_local_structure.json": "9b046aa7132ea61728ff8ea814325607b8b8e4100061d6e68a42725bc7edb6cf"
+  },
+  "full_model_dimensions": {
+    "Euler": 126,
+    "image": 104,
+    "orbit": 13,
+    "normal": 9,
+    "normal_local_dimension_from_prior_proof": 2
+  },
+  "Euler_curve_source": "certificates/fivefold_qstar_boundary_groups.json",
+  "weight_steps": {
+    "Sp1": 4,
+    "rho_torus": 2
+  },
+  "Sp1_algebraic_parameter_equation": "4*K**2 - K*(4*t**2 + 8*t + 8) + t**3*(t + 4)",
+  "Sp1_entire_Jacobi_remainders_zero": true,
+  "torus_denominator": "(1 - t)**3*(t/2 + 1)**4",
+  "torus_denominator_at_origin": 1,
+  "torus_functions": {
+    "f": "(8*t**2 - 2*t - 4)/((t - 1)*(t + 2))",
+    "k": "(3*t + 2)*(2*t**3 - 7*t**2 - 8*t - 4)/((t - 1)**2*(t + 2)**3)",
+    "f_at_zero": 2,
+    "k_at_zero": -1
+  },
+  "surfaces": [
+    {
+      "component": "Sp1",
+      "normal_coordinates": [
+        [
+          1,
+          "z"
+        ],
+        [
+          6,
+          "t/2"
+        ],
+        [
+          7,
+          "t"
+        ]
+      ],
+      "group_coordinates_identically_zero": true,
+      "entire_Jacobi_verified": true,
+      "normal_tangent_matrix": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/2"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "normal_tangent_rank": 2,
+      "formal_image_regular_dimension": 2,
+      "formal_image_is_a_minimal_prime_uses_full_dimension_two": true,
+      "all_branches_of_this_global_component_exhausted": false
+    },
+    {
+      "component": "rho_torus",
+      "normal_coordinates": [
+        [
+          1,
+          "z**2*(3*t + 2)*(2*t**3 - 7*t**2 - 8*t - 4)/((t - 1)**2*(t + 2)**3)"
+        ],
+        [
+          2,
+          "2*z*(4*t**2 - t - 2)/((t - 1)*(t + 2))"
+        ],
+        [
+          3,
+          "z"
+        ],
+        [
+          6,
+          "-t/2"
+        ],
+        [
+          7,
+          "t"
+        ]
+      ],
+      "group_coordinates_identically_zero": true,
+      "entire_Jacobi_verified": true,
+      "normal_tangent_matrix": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "normal_tangent_rank": 2,
+      "formal_image_regular_dimension": 2,
+      "formal_image_is_a_minimal_prime_uses_full_dimension_two": true,
+      "all_branches_of_this_global_component_exhausted": false
+    }
+  ],
+  "normal_graph_ideals": {
+    "Sp1_branch": [
+      "x0",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x8",
+      "2*x6 - x7"
+    ],
+    "torus_branch": [
+      "x0",
+      "x4",
+      "x5",
+      "x8",
+      "2*x6 + x7",
+      "x2*(x7**2 + x7 - 2) - x3*(8*x7**2 - 2*x7 - 4)",
+      "x1*(x7**5 + 4*x7**4 + x7**3 - 10*x7**2 - 4*x7 + 8) - x3**2*(6*x7**4 - 17*x7**3 - 38*x7**2 - 28*x7 - 8)"
+    ],
+    "C14_I": [
+      "x0**4/4 + x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8"
+    ],
+    "C14_II": [
+      "3*x0**4/16 + x1",
+      "-x0**2 + x2",
+      "-x0**2/2 + x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8"
+    ]
+  },
+  "graph_equations_with_denominators_are_localized_at_units": true,
+  "pairwise_intersections": [
+    {
+      "left": "Sp1_branch",
+      "right": "torus_branch",
+      "normal_intersection_length": 1,
+      "full_intersection": "C[[s1,...,s13]]"
+    },
+    {
+      "left": "Sp1_branch",
+      "right": "C14_I",
+      "normal_intersection_length": 1,
+      "full_intersection": "C[[s1,...,s13]]"
+    },
+    {
+      "left": "Sp1_branch",
+      "right": "C14_II",
+      "normal_intersection_length": 1,
+      "full_intersection": "C[[s1,...,s13]]"
+    },
+    {
+      "left": "torus_branch",
+      "right": "C14_I",
+      "normal_intersection_length": 1,
+      "full_intersection": "C[[s1,...,s13]]"
+    },
+    {
+      "left": "torus_branch",
+      "right": "C14_II",
+      "normal_intersection_length": 1,
+      "full_intersection": "C[[s1,...,s13]]"
+    }
+  ],
+  "union_of_two_selected_15_branches_normal_ring": "C[[a,b,c,d]]/(a*c,a*d,b*c,b*d)",
+  "known_two_14_components_remain_contact_two": true,
+  "entire_full_Poisson_ring_determined": false,
+  "all_global_component_formal_branches_determined": false,
+  "formal_proof_assistant_used": false
+}

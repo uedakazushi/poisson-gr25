@@ -1,6 +1,6 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-10 / v0.52
-\section{共通境界の全九法模型の六次初期イデアル}
+% 2026-12-10 / v0.53
+\section{共通境界の全九法模型と八次障害}
 \label{sec:fivefold-qstar-boundary-local}
 
 本節は $b_*=p_a+E_{115}$ における\emph{全Poissonスキーム}の高次障害を扱う。
@@ -147,6 +147,7 @@ $(1-t)^6$ を約すると式\eqref{eq:fivefold-boundary-K6-Hilbert-series}を得
 $\dim A=2$ である一方、$\dim\C[x]/K_6=3$ である。
 従って $K_6$ は全初期イデアルと\emph{等しくない}。
 七次以上の初期式によって三次元平面 $V(\mathfrak p)$ はさらに切られなければならない。
+次の命題は、実際にこれを切る八次式を与える。
 この三次元平面を全Poissonスキームの十六次元成分として数えることも、
 二平面 $V(\mathfrak a),V(\mathfrak b)$ をそのまま十五次元成分として数えることもできない。
 十四次元成分二つの単枝性・正則性と交叉環の決定は実曲線と群作用による別の結果であり、
@@ -154,13 +155,80 @@ $\dim A=2$ である一方、$\dim\C[x]/K_6=3$ である。
 本節は全 $b_*$ 局所環の最小素・埋込素・nilradicalを決定していない。
 \end{remark}
 
+\subsection{残る三次元平面を切る八次式}
+
+\begin{proposition}\label{prop:fivefold-boundary-octic-obstruction}
+全九法イデアルの初期イデアルは
+\[
+                  x_0^4x_7x_8^3\in\operatorname{in}_{\mathfrak m}(I)
+\]
+を含む。したがって必要イデアル
+$K'_8=K_6+(x_0^4x_7x_8^3)$ の根基は正確に
+\begin{equation}\label{eq:fivefold-boundary-five-necessary-planes}
+ \sqrt{K'_8}
+ =\mathfrak a\cap\mathfrak b\cap
+  (\mathfrak p+(x_0))\cap(\mathfrak p+(x_6))\cap(\mathfrak p+(x_8))
+\end{equation}
+である。これらは相異なる五つの二次元線形素イデアルである。
+全接錐の被約支持は、この五平面の和集合に含まれる。
+$K'_8$ が八次までの全初期式を生成するとも、全接錐の根基が
+式\eqref{eq:fivefold-boundary-five-necessary-planes}に等しいとも主張しない。
+\end{proposition}
+
+\begin{proof}
+前の再帰を八次まで実行し、全残余の有限商
+$\Q[x]/\mathfrak m^9$ におけるイデアルを考える。
+新しい式の $R$ 重みは一であるから、この重みの全単項式倍を集めれば十分である。
+全次数二から八の重み一の単項式は720個ある。
+各残余式の重みを $w$、最低次数を $d$ とすると、
+次数 $\le8-d$・重み $1-w$ の全単項式倍を加え、九次以上を捨てる。
+全残余から直接作る行列は13524行720列であり、有理階数は656となる。
+
+最低次数を優先する行簡約から、最低次数八の斉次式 $F$ を取り出す。
+検証器はその全係数を再構成し、$K_6$ のGr\"obner基底による剰余が
+非零定数倍の $x_0^4x_7x_8^3$ であることを確認する。
+定数倍で正規化した $F$ は小さい証明書に保存する。
+有限商のイデアルの元は全 $I$ の元に持ち上がり、
+$K_6\subset\operatorname{in}_{\mathfrak m}(I)$ なので主張の帰属が従う。
+
+新式は $V(\mathfrak a)$ と $V(\mathfrak b)$ 上で零となる。
+一方 $V(\mathfrak p)$ 上の制限は
+\[
+                         -2x_0^4x_6x_8^3
+\]
+である。従って既知の $\sqrt{K_6}$ に零点集合の交叉を取ると、
+三次元平面だけが三つの座標平面へ分かれる。
+各平面は七個の独立な一次式で定義されるので、根基の等式と次元二を得る。
+\end{proof}
+
+定理\ref{thm:fivefold-boundary-two-smooth-surfaces}の二実曲面は
+$V(\mathfrak a)$ と $V(\mathfrak b)$ を接平面として実現する。
+残る三平面の一つ $V(\mathfrak p+(x_0))$ は、次の零・負切片に現れる
+実二次元法面の接平面となる。
+接平面の個数から形式枝や大域成分を数える議論は用いない。
+
+\begin{corollary}\label{cor:fivefold-boundary-dimension-from-octic}
+八次障害と実曲面だけからも、$b_*$ における全Poisson局所次元が十五であることを再証明できる。
+\end{corollary}
+\begin{proof}
+Noether局所環の次元は極大イデアルに関する随伴次数環の次元に等しい。
+これはHilbert--Samuel多項式による次元判定と、標準次数付き環のHilbert多項式による
+次元判定から従う\cite{Stacks00KD,Stacks00P6}。
+従って $K'_8\subset\operatorname{in}_{\mathfrak m}(I)$ と
+$\dim\C[x]/K'_8=2$ により $\dim A\le2$ である。
+定理\ref{thm:fivefold-boundary-two-smooth-surfaces}の証明で直接構成した実曲面は、
+次元判定より前に $A\twoheadrightarrow\C[[z,t]]$ を与えるので下界二を得る。
+十三軌道因子を戻せば十五となる。
+実曲面が最小素であるという結論を下界の入力には使っておらず、循環はない。
+\end{proof}
+
 \paragraph{検証と次の入力.}
 \path{scripts/verify_fivefold_qstar_boundary_local.py} は全126方向から法基底を再構成し、
 六次消去、有限イデアルの積閉包、三十七最小生成元、
 根基の両包含とHilbert級数を有理数で再計算する。
 \path{certificates/fivefold_qstar_boundary_local.json} には小さい生成系と認証値だけを保存し、
 巨大なjet展開とMacaulay行列は再生成する。
-全環の認識へ進むには、零重み二方向を残した相対消去と、
-正負重みが共存する $V(\mathfrak p)$ 上の追加適合条件が必要である。
-零固定部分の小さい全Jacobi入力は
-\path{notes/fivefold_qstar_boundary_local.md} に記す。
+\path{scripts/verify_fivefold_qstar_boundary_octics.py} は八次の全像消去と
+重み一の全Macaulayブロックから追加式を認証する。
+必要台を五平面まで絞る結果と、全局所イデアルの決定は区別する。
+零・負切片の全環と実枝は次節に置き、今後は正負を同時に残す全残余を扱う。

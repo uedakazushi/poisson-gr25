@@ -1,0 +1,323 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.53
+\section{共通境界の零固定切片と非正切片の全局所環}
+\label{sec:fivefold-qstar-boundary-zero}
+
+$b_*=p_a+E_{115}$ の全九法模型
+$A=\C[[x_0,\ldots,x_8]]/I$ に対し、重み零だけ、または非正重みだけを
+残した\emph{閉切片}を
+\[
+ A_0=A/(x_0,\ldots,x_5,x_8),\qquad
+ A_{\le0}=A/(x_0,\ldots,x_5)
+\]
+と置く。法基底は式\eqref{eq:fivefold-boundary-normal-basis}の順序を用い、
+\begin{equation}\label{eq:fivefold-boundary-zero-coordinates}
+ a=x_6,\qquad b=x_7,\qquad c=x_8,\qquad
+ g=2a+b,\qquad h=b-2a
+\end{equation}
+と書く。本節はこれら二つの閉切片の\emph{全}完成環を決める。
+零重みを含むため形式消去は有限重みだけでは停止しないが、
+実際の代数曲線と有限厚みの族への全包含を使えば全残余イデアルを認識できる。
+
+\begin{theorem}\label{thm:fivefold-boundary-zero-nonpositive-full-rings}
+式\eqref{eq:fivefold-boundary-zero-coordinates}の座標において、
+追加の形式座標変換をせずに
+\begin{equation}\label{eq:fivefold-boundary-zero-nonpositive-full-rings}
+ A_0=\C[[g,h]]/(hg^3),\qquad
+ A_{\le0}=\C[[g,h,c]]/(cg^2,hg^3)
+\end{equation}
+である。従って零固定切片は一般重複度一と三の二つの被約直線を持つ。
+非正切片の被約台は正則二次元平面と正則一次元直線の和であり、
+両者の一般重複度はそれぞれ二と一である。
+これらは閉切片の重複度であり、全Poissonスキームの一般重複度を表すとは限らない。
+\end{theorem}
+
+\subsection{実族による全残余イデアルへの包含}
+
+全Euler空間の像補空間は、前節までと同じ104個の選択Euler方向を用いる。
+重み零の全Euler空間は17次元で、選択像の零部分は
+\[
+ \mathcal J_0=(55,69,70,85,86,88,89,99,100,104,107)
+\]
+の11方向である。零軌道四方向を除く線形横断空間は
+\[
+ b_*+aE_{116}+bE_{118}+\sum_{i\in\mathcal J_0}y_iE_i
+\]
+と取れ、全内在的Jacobi条件は18個の二次以下の式になる。
+特に全イデアルは
+\[
+ a-b-y_{85},\qquad y_{86}+y_{99}+2y_{104},\qquad
+ y_{69}+y_{89}+y_{100}+2y_{107}
+\]
+を含む。残る像変数を形式的に消去したものが $A_0$ である。
+非正切片ではこれに重み $-1$ の選択像
+$E_{90},E_{105},E_{106},E_{108},E_{109}$ と、重み $-2$ の選択像 $E_{110}$ を加える。
+
+\begin{lemma}\label{lem:fivefold-boundary-actual-image-inclusion}
+選択した法座標を $x$、像座標を $y$ とする。
+全Jacobi式の選択像方程式の $y$ 微分が原点で可逆であるとする。
+ある完備局所商 $\C[[x]]/J$ 上で、
+法射影が正確に $x$ である実際のJacobi解
+\[
+                   b_*+\sum_i x_iM_i+Q(x)
+\]
+が存在し、$Q(x)$ が選択像方向だけに属して二次以上で消えるなら、
+全残余イデアルは $I\subset J$ を満たす。
+この結論は $\C[[x]]/J$ が非被約の場合にも成立する。
+\end{lemma}
+
+\begin{proof}
+像方程式は原点の可逆微分により、任意の上記完備局所商上でも
+形式的陰関数定理で一意に解ける。
+従って与えられた $Q(x)$ は、全像消去で得る形式解の $J$ を法とする像に等しい。
+全Jacobi条件がこの商で零であることから、全残余係数も $J$ に属する。
+\end{proof}
+
+\subsection{零固定切片を認識する単純枝と三重族}
+
+まず $h=0$ 上の実曲線を与える。
+第\ref{sec:fivefold-qstar-boundary-groups}節の重み四軸から得られた曲線の
+重み零部分は
+\begin{align*}
+ Q_+(t,K)={}&b_*+\tfrac t2M_6+tM_7+C(t,K),\\
+ C(t,K)={}&KE_{55}-\tfrac{Kt}{4}E_{69}+\tfrac{K^2}{4}E_{70}
+       +\tfrac{K-t^2}{2}E_{86}+\tfrac{K(t-1)}2E_{89}\\
+ &+\tfrac{t^2-K}{2}E_{99}-\tfrac{K(t+2)}4E_{100}+\tfrac K2E_{107}
+\end{align*}
+であり、
+\begin{equation}\label{eq:fivefold-boundary-zero-simple-curve}
+              4K^2-4(t^2+2t+2)K+t^3(t+4)=0
+\end{equation}
+を法として全Jacobi式を満たす。
+$K$ 微分の原点値は $-8$ なので、$K(0)=0$ を満たす一意な形式解 $K(t)$ があり、
+$K(t)\in(t^3)$ である。像補正 $C(t,K(t))$ は二次以上で、全て選択像に属する。
+法座標は $(a,b)=(t/2,t)$、従って $h=0$ である。
+補題\ref{lem:fivefold-boundary-actual-image-inclusion}より $I_0\subset(h)$ を得る。
+
+次に $g^3=0$ 上の実際の三重族を構成する。
+$\Delta=a^2+a+1$ と置き、選択像に属する $C_1(a),C_2(a)$ を次の係数で定める。
+記載のない係数は零である。
+\[
+\begin{array}{c|l}
+ i&4\Delta\,(C_1)_i\\\hline
+ 55&a(4a-1)\\
+ 86&2a(a-1)(a+1)\\
+ 88&2a(4a^2+8a+9)\\
+ 99&-2a(a^2+2)\\
+ 104&3a
+\end{array}
+\]
+\[
+\begin{array}{c|l}
+ i&16\Delta^3\,(C_2)_i\\\hline
+ 55&(a-1)(6a^5+14a^4+17a^3-8a^2-4a-1)\\
+ 69&-a(a+2)(5a^3+6a^2+21a+16)\Delta\\
+ 86&-a^2(9a^4+31a^3+60a^2+39a+5)\\
+ 88&2(4a^6+14a^5+21a^4-25a^3-50a^2-27a-9)\\
+ 89&a(3a+1)(2a^3+5a^2+7a-2)\Delta\\
+ 99&9a^6+19a^5+30a^4+21a^3+41a^2+18a+6\\
+ 100&-a(a-1)^2(a^2+a+2)\Delta\\
+ 104&3(a-1)(2a^4+7a^3+10a^2+4a+1)\\
+ 107&-a(a+3)(a^2-7a-6)\Delta
+\end{array}
+\]
+
+\begin{lemma}\label{lem:fivefold-boundary-zero-triple-ribbon}
+\begin{equation}\label{eq:fivefold-boundary-zero-triple-ribbon}
+ Q_0(a,g)=b_*+aM_6+(g-2a)M_7+gC_1(a)+g^2C_2(a)
+\end{equation}
+は $\Spec\C[a,g,\Delta^{-1}]/(g^3)$ 上の全Jacobi解である。
+法射影は正確に $(a,b)=(a,g-2a)$ であり、従って $I_0\subset(g^3)$ である。
+\end{lemma}
+
+\begin{proof}
+$g=0$ では
+\[
+ b_*+a(M_6-2M_7)=b_*+a(3E_{85}+E_{116}-2E_{118})
+\]
+というPoisson直線になる。
+$g$ の一次と二次の係数について11像変数の線形系を順に解くと、上の $C_1,C_2$ を得る。
+それぞれの係数行列は原点で階数11であり、選択小行列式の値は $16777216$ である。
+これは有限標本による存在推定ではなく、$\Q(a)$ 上の全係数線形系の解である。
+さらに $16\Delta^3Q_0$ を全126 Euler方向へ戻してJacobi式を計算すると、
+全係数が多項式として $g^3$ で割り切れる。
+原点で $16\Delta^3=16$、$C_1(0)=0$ なので、形式原点での像補正は二次以上である。
+補題\ref{lem:fivefold-boundary-actual-image-inclusion}を適用する。
+\end{proof}
+
+\subsection{非正切片上の平方零族}
+
+式\eqref{eq:fivefold-boundary-negative-family}の実二族を $Q_-(a,c)$ と書く。
+その法座標は $(a,b,c)=(a,-2a,c)$ であり、
+\[
+ Q_-(a,0)=b_*+a(M_6-2M_7),\qquad
+ Q_-(0,c)=b_*+cM_8-\tfrac13c^2E_{110}
+\]
+を満たす。命題\ref{prop:fivefold-boundary-negative-actual-family}の全式は、
+以下の平方零族の基底としても使える。
+
+$d=a+1$、$k=2a-1$、$e=3a-1$ と略記し、次の六係数を定める。
+\[
+\begin{array}{c|l}
+ i&Z_i(a)\\\hline
+ 90&-\dfrac{4a^3+17a^2+26a+1}{8k\Delta}\\[4pt]
+ 105&-\dfrac{36a^5-42a^4+35a^3+21a^2+a-3}{6d^3ke^2\Delta}\\[4pt]
+ 106&-\dfrac{4a^3+3a^2+2a-1}{8dke\Delta}\\[4pt]
+ 108&-\dfrac{108a^4+153a^3-205a^2-33a+25}{24dke^2\Delta}\\[4pt]
+ 109&\dfrac{36a^3+91a^2-30a-1}{24ke\Delta}\\[4pt]
+ 110&\dfrac{(3a+1)(4a^3+21a^2+2a-3)}{12d^2ke^2\Delta}
+\end{array}
+\]
+
+\begin{lemma}\label{lem:fivefold-boundary-nonpositive-double-ribbon}
+次の式は、表示分母を逆にした環上で $g^2$ を法とする全Jacobi解である。
+\begin{equation}\label{eq:fivefold-boundary-nonpositive-double-ribbon}
+\begin{split}
+ Q_{\le0}(a,c,g)={}&Q_-(a,c)+g\bigl(M_7+C_1(a)\bigr)\\
+ &+gc\!\sum_{i\in\{90,105,106,108,109\}}\!Z_i(a)E_i
+       +gc^2Z_{110}(a)E_{110}.
+\end{split}
+\end{equation}
+法射影は正確に $(a,b,c)=(a,g-2a,c)$ であり、全非正残余イデアルは
+$I_{\le0}\subset(g^2)$ を満たす。
+\end{lemma}
+
+\begin{proof}
+$g$ の一次係数は六つの像補正だけを未知数とする線形系であり、
+全Jacobi係数から得る七条件を全て解くと上の $Z_i$ を得る。
+係数行列は原点で階数六で、非零小行列式の値は $41085390865563648$ である。
+共通分母
+\[
+                    24(a+1)^3(2a-1)(3a-1)^2\Delta
+\]
+の原点値は $-24$ である。
+この分母を払った式\eqref{eq:fivefold-boundary-nonpositive-double-ribbon}を
+全126 Euler方向で括弧に代入すると、全Jacobi係数が $g^2$ で割り切れる。
+補正は選択像方向だけに属し、原点の二次以上なので、
+補題\ref{lem:fivefold-boundary-actual-image-inclusion}から結論を得る。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-boundary-zero-nonpositive-full-rings}の証明]
+まず二つの零実族により
+\[
+                         I_0\subset(h)\cap(g^3)=(hg^3)
+\]
+である。全二次・三次零余核は消え、全四次消去には
+\[
+                -\frac1{16}(b-2a)(2a+b)^3=-\frac1{16}hg^3
+\]
+を最低次部分とする全残余係数がある。
+この全残余係数は、既に得た包含により $hg^3$ と単元の積であるから、
+$I_0=(hg^3)$ を得る。四次以降の全係数が消えることを仮定していない。
+
+次に $c=0$ への制限と補題\ref{lem:fivefold-boundary-nonpositive-double-ribbon}から
+\[
+ I_{\le0}\subset(c,hg^3)\cap(g^2)=(cg^2,hg^3)=:J
+\]
+である。全三変数の像消去の三次・四次部分には、それぞれ
+\[
+                           \frac5{32}cg^2,\qquad -\frac1{16}hg^3
+\]
+を最低次部分とする二つの全残余係数 $F,G$ がある。
+後者に三次項がないことも全係数で確認する。
+$F,G\in J$ だから
+\[
+ \begin{pmatrix}F\\G\end{pmatrix}
+ =\begin{pmatrix}\alpha&\beta\\\gamma&\delta\end{pmatrix}
+        \begin{pmatrix}cg^2\\hg^3\end{pmatrix}
+\]
+と書ける。最低次数と $c=0$ への制限により
+\[
+             \alpha(0)=\tfrac5{32},\qquad \gamma(0)=0,
+                         \qquad\delta(0)=-\tfrac1{16}
+\]
+であり、係数行列は可逆である。
+従って $J=(F,G)\subset I_{\le0}$ となり、逆包含と合わせて全イデアルが一致する。
+これは実族による全包含とNakayamaの議論であり、有限jetの安定性による外挿ではない。
+\end{proof}
+
+\subsection{全準素構造と冪零部分}
+
+\begin{proposition}\label{prop:fivefold-boundary-zero-nonpositive-primary}
+零固定切片は一次元完全交叉で、深さ一、Hilbert--Samuel重複度四であり、
+\[
+                  (hg^3)=(h)\cap(g^3)
+\]
+が全準素分解である。その被約化は通常のnodeで、
+冪零根基は $(hg)/(hg^3)$、その最小冪零指数は三である。
+
+非正切片の全準素分解は
+\begin{equation}\label{eq:fivefold-boundary-nonpositive-primary}
+              (cg^2,hg^3)=(g^2)\cap(c,h)\cap(c,g^3)
+\end{equation}
+である。最小素は $(g)$ と $(c,h)$、埋込随伴素は $(c,g)$ である。
+次元二、深さ一、埋込次元三、Hilbert--Samuel重複度二であり、
+\[
+                  H_{A_{\le0}}(t)=\frac{1+t+t^2-t^4}{(1-t)^2}.
+\]
+冪零根基 $N$ について
+\[
+             N=(cg,hg)/J,\qquad N^2=(h^2g^2)/J\ne0,\qquad N^3=0
+\]
+である。
+\end{proposition}
+
+\begin{proof}
+いずれも表示イデアルの通常の交叉で確かめられる。
+式\eqref{eq:fivefold-boundary-nonpositive-primary}の三項は、それぞれ
+$(g)$、$(c,h)$、$(c,g)$ 準素であり、どの一項を除いても交叉は変わる。
+従って表示は既約な準素分解である。
+根基は $(g)\cap(c,h)=(cg,hg)$ で、その二乗と三乗を $J$ で割ると上の冪零式を得る。
+
+$S=\C[[g,h,c]]$ とすれば、$J$ の二生成元の全関係は
+\[
+                        hg\,(cg^2)-c\,(hg^3)=0
+\]
+で生成される。従って最小自由分解の長さは二、$S/J$ の深さは一である。
+生成元の次数は三・四、関係の次数は五だから、Hilbert級数は
+$(1-t^3-t^4+t^5)/(1-t)^3$ であり、表示した形に約分される。
+零切片の主イデアルと冪零根基についても同様に直接計算できる。
+\end{proof}
+
+\subsection{全Poisson環に属する負の正則形式枝}
+
+閉切片の厚みとは別に、その被約二面は全環の一つの最小形式枝を与える。
+\begin{proposition}\label{prop:fivefold-boundary-negative-formal-branch}
+九法の全形式べき級数環において
+\[
+                \mathfrak n=(x_0,x_1,x_2,x_3,x_4,x_5,2x_6+x_7)
+\]
+は $I$ の最小素であり、$\C[[x]]/\mathfrak n\simeq\C[[a,c]]$ である。
+十三群方向を戻すと、これは全Poissonスキームの正則十五次元被約形式枝になる。
+この枝は新成分 $C^{q,-}_{15}$ の一形式枝である。
+\end{proposition}
+
+\begin{proof}
+実族 $Q_-(a,c)$ は法射影 $(0,\ldots,0,a,-2a,c)$ を持つので、
+補題\ref{lem:fivefold-boundary-actual-image-inclusion}から $I\subset\mathfrak n$ である。
+その形式像は二次元の正則閉部分である。
+命題\ref{prop:fivefold-fourteen-common-boundary-dimension}より全横断環の次元は二なので、
+この二次元形式像を真に含む高次元の通過形式枝は存在せず、$\mathfrak n$ は最小素となる。
+大域帰属と既知成分からの分離は
+定理\ref{thm:fivefold-boundary-negative-new-component}による。
+\end{proof}
+
+定理\ref{thm:fivefold-boundary-two-smooth-surfaces}の第一Sp正面とトーラス型正面の
+接平面は、それぞれ
+\[
+ \langle M_1,M_6+2M_7\rangle,\qquad
+ \langle 2M_2+M_3,M_6-2M_7\rangle
+\]
+であり、上の負面の接平面 $\langle M_8,M_6-2M_7\rangle$ と異なる。
+従って $b_*$ には少なくとも三つの相異なる正則十五次元形式枝がある。
+各大域成分の完成環に他の形式枝がないことまでは、この構成から結論しない。
+
+\paragraph{検証と適用範囲.}
+\path{scripts/verify_fivefold_qstar_boundary_zero.py} は、全126方向から法基底と
+零13変数18式を再構成し、三つの係数線形系と負面の像補正を解き直す。
+単純零曲線・三重零族・負面・非正平方零族を全Eulerテンソルへ代入し、
+全Jacobi恒等式と原点での単元性を確認する。
+三次・四次の独立な最低次係数、準素交叉、冪零指数も再計算する。
+全環の両包含は上記の実族と形式解の一意性を併用する。
+全 $b_*$ Poisson環の準素分解、全通過形式枝の尽性、全nilradicalは依然として未決であり、
+式\eqref{eq:fivefold-boundary-zero-nonpositive-full-rings}の閉切片の厚みを外挿しない。

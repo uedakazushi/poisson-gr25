@@ -1,6 +1,22 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-10 / v0.52。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-10 / v0.53。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 八次障害・零負全環・追加成分の位置づけ
+
+2026-12-10に [Stacks Tag 00KD](https://stacks.math.columbia.edu/tag/00KD) Proposition 10.60.9と
+[Tag 00P6](https://stacks.math.columbia.edu/tag/00P6) Lemma 10.117.1の一次本文を確認した。
+Noether局所環のHilbert–Samuel次数とKrull次元、標準次数付き体上代数のHilbert多項式と次元の対応を使う。
+これにより全初期idealの必要部分K8′の次元2と実二曲面から、b*の全局所次元15を独立に再証明できる。
+八次の具体的初期式、全零環(hg³)、全非正環(cg²,hg³)、実ribbonと追加十五次元成分は本研究の計算・証明である。
+一般可換環論自体や初期idealからの次元上界に新規性を主張しない。
+
+同日に [Hua–Polishchuk arXiv:2404.03935v2](https://arxiv.org/abs/2404.03935v2) の版情報・訂正記載と、
+[Pym arXiv:1701.08852](https://arxiv.org/abs/1701.08852) の対象範囲を再確認した。
+前者は標準括弧のトーラスtwistを含む葉の分類、後者は射影Poisson幾何の構成・分類のサーベイである。
+これらをY5の全126方向の成分尽性定理として扱わない。
+追加Ga型・ker(bρ)型成分の既知成分一覧からの分離は、全Jacobi・一般軌道・安定化表現による本稿内の証明である。
+外部の先行研究に同等の構成が存在しないことまで、この限定的な検索で保証していない。
 
 ## 共通境界の形式枝・正確な交叉の標準的入力
 
@@ -77,7 +93,7 @@ Winfried Bruns and Udo Vetter, *Determinantal Rings*, Lecture Notes in Mathemati
 四様体の全56方向のJacobi零点集合の被約台を正確33成分へ分解する結果の正本は `fourfold-full-classification.tex` である。DKM24のvector group compactificationと群作用、KuznetsovのHankel開軌道上の同変Poisson直線を既知の入力とし、全幾何点の被約成分分解を本研究の成果として区別する。2026-12-07に [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf) Theorem 1.1・Corollary 3.14、および [Kuznetsov arXiv:2611.07079v1](https://arxiv.org/html/2611.07079v1) §3・Lemma 3.3・Corollary 3.5を一次本文で確認した。後者はスカラー倍を除く同変Poisson構造の一意性であり、全56方向の成分分解ではない。一次資料を対象とする今回の検索ではY4全Poisson成分の競合する尽性定理を確認できなかったが、不存在や包括的な新規性を保証しない。五様体の全成分尽性も、これらの文献からは得られない。
 
 
-五様体の新しい17・16・16次元成分の正本は `fivefold-radical-direction.tex` と `fivefold-kernel-boundary.tex`。全126方向の接上界と実族・軌道の次元下界から認証し、既存トーラス固定二成分との分離には全点G軌道≤12、二つの新16成分の分離にはEuler外積縮約階数32/28を使う。指定交点の全完成環、crs≠0での全同型条件J/(J,c⁴)と有限群μ3/S3、三次切断Casimirによる全中心C(f)も本稿の具体的構成として扱う。さらに `fivefold-affine-nonintegrable.tex` と `fivefold-cubic-thickness.tex` で、全有理中心C・稠密葉を持つ別の17次元成分と、一般重複度3の15次元成分を構成した。非可積分17成分の全Artin横断環・重複度15、指定開での全同型と安定化群、rho族の全同型と全接層、二共鳴点と負共鳴三枝の全完成環、四つの追加15成分、稠密四軌道の全有限群、十五次元五成分の全中心・有理な一般葉の閉包を現行本文で証明した。さらに二トーラス型の三成分と非正規な節点自己交叉、k=0とk=1の全局所次元15/17を証明した。既存T型三成分と追加Sp型二成分の全表示族の中心・葉を決定し、零共鳴点の全被約十枝と六大域通過成分の尽性も得た。k=1の全125式を六正法枝へ分解し、零切断を加えた正確七形式枝・七大域通過成分と、新しい16・15・15次元成分を得た（`fivefold-one-positive.tex`）。これらの一般安定化単位成分Gm/Gm/Gaに加え、Mのδ≠0とL/Vの稠密H軌道で全同型・有限部分を含む全群を決めた。Mの反転z↔1/zと有限jump、L/Vの倍率二乗による商、三成分の全中心C(h)と有理葉、L/Vの双有理Poisson分離も本稿の具体的構成である。これらの群を既知の自己同型群の記述だけから推定せず、全正規化群のEuler係数を比較して証明する。さらに E/F の全 Euler 二平面から、一般安定化単位成分が Ga² の相異なる十五次元成分を二つ認証した。二成分の分離には平方零 pencil の等方性を用い、正評価三次元族の稠密開の有理一次化、全二平面の有理中心と葉、H 有理商の有理性、全有限パラメータの接次元跳躍も現行本文で証明する。正本と適用範囲は [E/F 幾何ノート](fivefold_ef_geometry.md)。全二平面の完全同型・全安定化群・明示商体、F Jordanと負共鳴の全局所環も決定した。さらに全normalizerの非共役障害で新E′成分を、L/V接跳躍の全三枝環と稠密軌道評価fiberの成分唯一性で新L′成分を分離した。元E/F交点には全81変数303二次式の有限模型を与える。[q*の新17成分](fivefold_qstar_local.md) を含む全成分の現在の認証済み下界は三十六（21,17×3,16×7,15×25）であり、既知rank4の35成分は全てq*を通る。全空間の尽性や包括的新規性を主張しない。2026-12-07に次の一次資料の適用範囲を再確認した。
+五様体の新しい17・16・16次元成分の正本は `fivefold-radical-direction.tex` と `fivefold-kernel-boundary.tex`。全126方向の接上界と実族・軌道の次元下界から認証し、既存トーラス固定二成分との分離には全点G軌道≤12、二つの新16成分の分離にはEuler外積縮約階数32/28を使う。指定交点の全完成環、crs≠0での全同型条件J/(J,c⁴)と有限群μ3/S3、三次切断Casimirによる全中心C(f)も本稿の具体的構成として扱う。さらに `fivefold-affine-nonintegrable.tex` と `fivefold-cubic-thickness.tex` で、全有理中心C・稠密葉を持つ別の17次元成分と、一般重複度3の15次元成分を構成した。非可積分17成分の全Artin横断環・重複度15、指定開での全同型と安定化群、rho族の全同型と全接層、二共鳴点と負共鳴三枝の全完成環、四つの追加15成分、稠密四軌道の全有限群、十五次元五成分の全中心・有理な一般葉の閉包を現行本文で証明した。さらに二トーラス型の三成分と非正規な節点自己交叉、k=0とk=1の全局所次元15/17を証明した。既存T型三成分と追加Sp型二成分の全表示族の中心・葉を決定し、零共鳴点の全被約十枝と六大域通過成分の尽性も得た。k=1の全125式を六正法枝へ分解し、零切断を加えた正確七形式枝・七大域通過成分と、新しい16・15・15次元成分を得た（`fivefold-one-positive.tex`）。これらの一般安定化単位成分Gm/Gm/Gaに加え、Mのδ≠0とL/Vの稠密H軌道で全同型・有限部分を含む全群を決めた。Mの反転z↔1/zと有限jump、L/Vの倍率二乗による商、三成分の全中心C(h)と有理葉、L/Vの双有理Poisson分離も本稿の具体的構成である。これらの群を既知の自己同型群の記述だけから推定せず、全正規化群のEuler係数を比較して証明する。さらに E/F の全 Euler 二平面から、一般安定化単位成分が Ga² の相異なる十五次元成分を二つ認証した。二成分の分離には平方零 pencil の等方性を用い、正評価三次元族の稠密開の有理一次化、全二平面の有理中心と葉、H 有理商の有理性、全有限パラメータの接次元跳躍も現行本文で証明する。正本と適用範囲は [E/F 幾何ノート](fivefold_ef_geometry.md)。全二平面の完全同型・全安定化群・明示商体、F Jordanと負共鳴の全局所環も決定した。さらに全normalizerの非共役障害で新E′成分を、L/V接跳躍の全三枝環と稠密軌道評価fiberの成分唯一性で新L′成分を分離した。元E/F交点には全81変数303二次式の有限模型を与える。[q*の新17成分](fivefold_qstar_local.md) を含む全成分の現在の認証済み下界は四十（21,17×3,16×7,15×27,14×2）であり、既知rank4の39成分は全てq*を通る。全空間の尽性や包括的新規性を主張しない。2026-12-07に次の一次資料の適用範囲を再確認した。
 
 - [DKM24刊行版](https://api.algebraicgeometry.nl/Article/20578/2024-4-018.pdf)、Corollary 3.10、p.603：五様体の全自己同型群を与える既知入力であり、Poisson成分分類ではない。
 - [Mayanskiy arXiv:1303.5916](https://arxiv.org/pdf/1303.5916)、Theorem 3、および [LPT著者本文](https://w3.impa.br/~jvp/fano.pdf)、Theorem 7.1・§9：対象はFano三様体。quintic del Pezzo threefold V5の分類をY5へ流用しない。

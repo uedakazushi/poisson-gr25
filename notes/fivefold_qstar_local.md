@@ -1,6 +1,6 @@
 # q* の全相対模型・全正模型・既知成分の共通点
 
-2026-12-10 / v0.52
+2026-12-10 / v0.53
 
 再開は [研究方針](../00_research_plan.md) から行う。
 証明の正本は [全相対模型](../papers/sections/fivefold-qstar-full-local.tex)、
@@ -17,9 +17,9 @@ q_*=e_a\wedge e_c+e_d\wedge e_e=E_{125}-E_{103}.
 
 既知の一般階数4の37成分は**全てこの一点を通る**。
 30成分は全定数空間W0=A10を含む。残る既知rank4の7成分の通常定数交叉は、L/V/L′のΞ8、Fの十次超曲面、E型新16第一のΞ6、E型新16第二と新17成分のΩ8であり、全て決定済みである。
-全大域成分の下界は38であり、未知成分が必ずq*を通ることは未証明である。
-[新14二成分](fivefold_qstar_open_fourteen.md)もp_oへの全Euler収縮を介してq*を含む。新二成分の[通常定数交叉](fivefold_qstar_fourteen_constants.md)は全W0。認証済み38成分内のQ000通過34・全W0包含30を得る。
-新14二成分の[全群](fivefold_qstar_fourteen_groups.md)は、第一G=H=Ga²×μ2、第二G=Ga²・H=Ga²⋊μ2で、スカラーのG同型条件はs′=s／±sである。[共通境界](fivefold_qstar_open_local_structure.md)の非定数13次元開軌道では、両被約成分は正則14次元、全交叉はC[[13,u]]/(u²)、被約和集合はA3型となる。Γ13はSp1にも含まれ、開軌道の全Poisson局所次元15・非被約・非CMを得る。[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[九法の六次必要ideal](fivefold_qstar_boundary_local.md)を入力に、零負重み方向を戻した全枝・nilを決める。正切片Qの全正則15点は既知トーラス型C^{0,T}_{15,n}に属し、b_*とp_oにも同成分が通るため、Sp1と14二成分を合わせ既知通過成分は少なくとも四つとなる。六次必要台の3次元部分は全横断次元2と一致せず、全初期idealの代用にはしない。
+全大域成分の下界は40であり、未知成分が必ずq*を通ることは未証明である。
+[新14二成分](fivefold_qstar_open_fourteen.md)もp_oへの全Euler収縮を介してq*を含む。新二成分の[通常定数交叉](fivefold_qstar_fourteen_constants.md)は全W0。定数交叉を決定済みの38成分内のQ000通過34・全W0包含30を得る。
+新14二成分の[全群](fivefold_qstar_fourteen_groups.md)は、第一G=H=Ga²×μ2、第二G=Ga²・H=Ga²⋊μ2で、スカラーのG同型条件はs′=s／±sである。[共通境界](fivefold_qstar_open_local_structure.md)の非定数13次元開軌道では、両被約成分は正則14次元、全交叉はC[[13,u]]/(u²)、被約和集合はA3型となる。Γ13はSp1にも含まれ、開軌道の全Poisson局所次元15・非被約・非CMを得る。[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[九法の六次必要ideal](fivefold_qstar_boundary_local.md)を入力に、零負重み方向を戻した全枝・nilを決める。正切片Qの全正則15点は既知トーラス型C^{0,T}_{15,n}に属し、b_*とp_oにも同成分が通るため、新Ga成分も加え、既知通過成分は少なくとも五つとなる。六次必要台の3次元部分は全横断次元2と一致せず、全初期idealの代用にはしない。
 
 L′の被約成分との通常のscheme交叉も正確にΞ8である。
 L,Vについても非負grading補題を使うと同じ通常のscheme等式が成立する。

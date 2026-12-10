@@ -1,0 +1,237 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.53
+\section{非正切片からの新しい加法安定化十五次元成分}
+\label{sec:fivefold-qstar-boundary-negative-geometry}
+
+共通境界 $b_*=p_a+E_{115}$ の非正切片に現れる二次元被約面は、
+第一Sp成分や二トーラス成分の別の形式枝ではない。
+本節では、その $H$ 飽和が既知三十八成分のいずれとも異なる全十五次元成分となることを示す。
+成分性には $b_*$ における\emph{全}局所次元十五を使い、
+分離には一般軌道次元と安定化Lie代数の冪零性を使う。
+閉切片の二重構造から全Poisson空間の一般重複度を推定することはしない。
+
+\subsection{全Jacobiを満たす二変数族}
+
+$U=\{(a,c)\in\A^2:(a+1)(3a-1)\ne0\}$ 上で
+\begin{equation}\label{eq:fivefold-boundary-negative-family}
+\begin{aligned}
+ Q_-(a,c)={}&(1+3a)E_{85}-E_{103}
+ -\frac{2(3a+1)c}{3(a+1)^2(3a-1)}E_{105}
+ +\frac{c}{3(a+1)}E_{106}+\frac{c}{3a-1}E_{108}\\
+ &+\frac{c^2}{3(a+1)(3a-1)}E_{110}
+ +E_{115}+aE_{116}+(1-2a)E_{118}+cE_{120}-E_{121}
+\end{aligned}
+\end{equation}
+と置く。これは $(a,c)=(0,0)$ で定義され、そこで $b_*$ に一致する。
+
+\begin{proposition}\label{prop:fivefold-boundary-negative-actual-family}
+族 $Q_-$ は全 $U$ 上で内在的Jacobi方程式を満たす。
+式\eqref{eq:fivefold-boundary-normal-basis}の九法座標では厳密に
+\[
+ x_6=a,\qquad x_7=-2a,\qquad x_8=c,
+ \qquad x_0=\cdots=x_5=0
+\]
+となり、選択した十三群方向への射影は恒等的に零である。
+また $R(s)=\operatorname{diag}(s,s,1,s^{-1},s^{-1})$ に対して
+\begin{equation}\label{eq:fivefold-boundary-negative-scaling}
+                 s^2R(s)^*Q_-(a,c)=Q_-(a,c/s)
+\end{equation}
+が成り立つ。
+\end{proposition}
+
+\begin{proof}
+共通分母 $D=3(a+1)^2(3a-1)$ を払うと全Euler係数が多項式となる。
+全百二十六Euler方向から構成した内在的Schouten括弧へ代入して
+$[DQ_-,DQ_-]=0$ を得る。$D(0)=-3$ なので、この計算は原点近傍の全Jacobi恒等式を保つ。
+九法・十三軌道・百四像の直和に全係数を射影すると、表示した法座標と
+群成分零を得る。残る補正は選択像補空間だけに属する。
+スカラーを含む $R$ 重みは、この族のEuler成分では零、負一、負二であり、
+各々 $c$ の次数零、一、二に対応するため、式\eqref{eq:fivefold-boundary-negative-scaling}を得る。
+\end{proof}
+
+\subsection{一般安定化型と全成分性}
+
+\begin{theorem}\label{thm:fivefold-boundary-negative-new-component}
+\[
+ C^{q,-}_{15}
+   :=\overline{H\cdot\{Q_-(a,1):(a+1)(3a-1)\ne0\}}_{\mathrm{red}}
+\]
+は $\mathcal P(Y_5)$ の十五次元既約成分である。
+一般Poisson階数は四、一般 $G/H$ 軌道次元は十四／十四であり、
+一般 $G$ 安定化群の単位成分は $\mathbb G_a$ である。
+そのLie代数は、代表族上では五次元表現における階数一の平方零行列 $e_{03}$ で張られる。
+この成分は以前に認証した三十八成分の全てと相異なり、
+$b_*,p_a,p_o,q_*$ を含む。通常の定数空間との交叉は正確に $W_0$ であり、
+特に $Q_{000}$ も含む。
+\end{theorem}
+
+\begin{proof}
+$N=e_{03}$ とすると $N^2=0$、$\operatorname{rank}N=1$ であり、
+全 $a$ について $\mathcal L_NQ_-(a,1)=0$ が成り立つ。
+さらに、$a(a+1)(3a-1)\ne0$ で
+\[
+ K(a)=\begin{pmatrix}
+ 1/2&\alpha&0&0&\gamma\\
+ 0&1/6&0&\gamma&\beta\\
+ 0&0&1/6&\delta&\epsilon\\
+ 0&0&0&-1/2&0\\
+ 0&0&0&-\alpha&-1/6
+ \end{pmatrix},
+\]
+\[
+\begin{gathered}
+ \alpha=\frac1{12a},\qquad
+ \beta=\frac1{18a(a+1)^2(3a-1)},\qquad
+ \gamma=-\frac{5a+1}{18a(a+1)^4(3a-1)},\\
+ \delta=-\frac{9a+1}{18a(a+1)^3(3a-1)},\qquad
+ \epsilon=-\frac1{18a(a+1)^2}
+\end{gathered}
+\]
+と置くと、全Euler係数について
+\begin{equation}\label{eq:fivefold-boundary-negative-H-relation}
+             \mathcal L_{K(a)}Q_-(a,1)+Q_-(a,1)=0
+\end{equation}
+となる。$K(a)$ は $\omega=e_0^*\wedge e_3^*+e_1^*\wedge e_4^*$ を保つLie行列であり、
+根基方向の成分も含めて許された $G$ のLie代数に属する。
+従って一般軌道次元は $G$ で高々十四、$H$ でも高々十四である。
+
+標本 $Q_-(2,1)$ の全Jacobi微分は階数百八、全 $G/H$ 作用列の階数は十四／十四である。
+$G$ の全Lie核は $\C N$ であり、$H$ の全Lie核は上記二方向で張られる。
+さらに $\partial_a Q_-(2,1)$ を $H$ 作用列に加えた階数は十五で、
+選択した十五小行列式は $-6912$ である。
+従って一般 $G/H$ 軌道次元は正確に十四／十四で、
+$H$ と一変数族の像の既約閉包は次元十五となる。
+$\exp(zN)=I+zN$ という実際の一次元加法群が全代表族を固定し、
+一般 $G$ 安定化Lie代数も一次元なので、その単位成分はこの $\mathbb G_a$ に一致する。
+全有限拡大についてはここでは主張しない。
+
+式\eqref{eq:fivefold-boundary-negative-scaling}から、$c\ne0$ の $Q_-(a,c)$ は
+定義に用いた族の $H$ 飽和に属する。$U$ 上の正則性と閉性により全 $Q_-(U)$ が
+$C^{q,-}_{15}$ に入り、特に $b_*$ を含む。
+命題\ref{prop:fivefold-fourteen-common-boundary-dimension}の全局所次元十五から、
+この十五次元既約閉集合を真に含む成分は存在しない。
+よって $C^{q,-}_{15}$ は全Poissonスキームの既約成分である。
+$Q_-(2,1)$ のチャート点 $(1,1,1,1,1)$ では、最初の四座標のPoisson行列式が
+$108241/225$ なので一般階数は四である。
+
+既知成分との分離を全て確認する。既知三十八成分のうち、十五次元でない十三成分は次元で異なる。
+残る二十五個の一般軌道型は次の表で尽くされる。
+\begin{center}
+\begin{tabular}{c|c|c}
+ 成分群&個数&一般 $G/H$ 軌道次元\\\hline
+ $C^\rho_{15}$&1&14/14\\
+ $\rho$ の四つの稠密軌道成分&4&15/15\\
+ $L,V,L'$&3&14/15\\
+ 零共鳴の $T$ 型と $\mathrm{Sp}$ 型&5&13/14\\
+ $E,F,E',F+$&4&13/14\\
+ $T^*$ 型&8&13/14
+\end{tabular}
+\end{center}
+この全内訳と一般型は、定理\ref{thm:fivefold-cubic-thickness}、
+\ref{thm:fivefold-rho-resonant-completions}、命題\ref{prop:fivefold-rho-negative-component}、
+定理\ref{thm:fivefold-negative-point}、\ref{thm:fivefold-one-three-new-components}、
+命題\ref{prop:fivefold-Lprime-canonical-stabilizer}、
+定理\ref{thm:fivefold-rho-zero-torus-global}、\ref{thm:fivefold-zero-two-global}、
+\ref{thm:fivefold-EF-global-components}、\ref{thm:fivefold-F-minus-new-component}、
+\ref{thm:fivefold-F-plus-new-component}、\ref{thm:fivefold-skew-torus-eight-components}に記載されている。
+軌道次元が一致する唯一の既知候補 $C^\rho_{15}$ は一般 $G$ 安定化群が $\mathbb G_m$ であり、
+そのLie直線の非零生成元は半単純である。
+本族では非零生成元が冪零なので、五次元表現における全 $G$ 共役を許しても一致しない。
+同じ既約成分の二つの稠密構成可能部分なら非空開で交わるため、この差は成分自体を分離する。
+したがって本形式枝が既知大域成分の別の形式枝である可能性も排除される。
+
+最後に、全Eulerで確かめられる既存の収縮
+\[
+ T(s)^*b_*=p_a+s^2E_{115},\qquad
+ T(s)=\operatorname{diag}(1,s^2,s^{-1},1,s^{-2})
+\]
+から $p_a$ が含まれる。
+$g_o^*p_o=p_a$ を実現する行列は、$(1,4)$ 行列部分を
+$\left(\begin{smallmatrix}1&1/2\\-1&1/2\end{smallmatrix}\right)$ とし、他を単位行列としたものである。
+従って $p_o$ も含まれる。
+さらに $D(s)=\operatorname{diag}(s,s,s,s^{-1},s^{-1})$ とすると
+\[
+ s^4D(s)^*p_o=q_*-s^2E_{48}+s^2E_{85}-s^4E_{111}
+\]
+が全Euler係数で成立し、$s=0$ の極限から $q_*$ も含まれる。
+これは他成分の $q_*$ 包含を流用した推論ではない。
+定数交叉の主張は次の命題で証明する。
+\end{proof}
+
+\subsection{通常の定数交叉}
+
+\begin{proposition}\label{prop:fivefold-boundary-negative-constant-intersection}
+一つの軌道閉包 $\overline{H\cdot Q_-(2,1)}$ が全定数空間 $W_0$ を含む。
+特に、被約成分と定数空間との通常のスキーム論的交叉は
+\[
+                         C^{q,-}_{15}\cap W_0=W_0
+\]
+である。
+\end{proposition}
+
+\begin{proof}
+$\pi=Q_-(2,1)$、標準チャート点 $z=(1,2,3,4,5)$ を取る。
+補題\ref{lem:fivefold-constant-evaluation-dominance}の七つの線形等方方向と
+五つの評価微分を、定数二重ベクトルの十座標で並べる。
+その $10\times12$ 行列の、零始まりの列
+$(0,1,2,3,4,5,6,8,9,10)$ に対応する小行列式は
+\[
+                           \frac{757256192}{22143375}\ne0
+\]
+である。族のパラメータ微分は加えていない。
+従って一つの $H$ 軌道からの定数評価が優越し、同補題の実際の評価収縮と閉性から
+$W_0\subset\overline{H\cdot\pi}$ を得る。
+被約閉集合 $C^{q,-}_{15}$ の全多項式idealは、この包含により $I(W_0)$ に含まれるので、
+$\bigl(I(C^{q,-}_{15})+I(W_0)\bigr)/I(W_0)=0$ となる。
+よって通常の交叉自体が $W_0$ であり、根基だけの等式ではない。
+\end{proof}
+
+\subsection{指定された正形式枝との交叉}
+
+\begin{proposition}\label{prop:fivefold-boundary-negative-branch-intersections}
+$C^{q,-}_{15}$ の上記正則形式枝と、定理\ref{thm:fivefold-boundary-two-smooth-surfaces}の
+指定された二つの正則十五次元形式枝との交叉を考える。
+トーラス型正枝との交叉は、十三軌道方向と零固定直線の積という正則十四次元germである。
+第一Sp正枝との交叉、および $C^{q,1}_{14},C^{q,2}_{14}$ との交叉は、
+いずれも十三軌道方向だけの正則十三次元germである。
+これらの交叉には厚みがない。
+\end{proposition}
+
+\begin{proof}
+同じ九法環で負枝の素idealは
+\[
+ \mathfrak p_-=(x_0,x_1,x_2,x_3,x_4,x_5,2x_6+x_7).
+\]
+正二面の素idealを $\mathfrak p_{\mathrm{Sp}},\mathfrak p_T$ とすると、明示graph式から
+\[
+ \mathfrak p_-+\mathfrak p_{\mathrm{Sp}}=(x_0,\ldots,x_8),\qquad
+ \mathfrak p_-+\mathfrak p_T=(x_0,\ldots,x_5,2x_6+x_7,x_8).
+\]
+後者の商は零固定座標一つの形式冪級数環である。
+二つの十四次元成分の全形式枝は既に正則で、法曲線のgraphに $x_0=0$ を加えると原点となるため、
+それぞれとのidealの和も $(x_0,\ldots,x_8)$ である。
+十三平滑因子を戻せば結論を得る。
+十四次元交叉全体を一つの十四次元 $H$ 軌道と同一視してはいない。
+また、十五次元大域成分の他の形式枝は未排除なので、
+指定した正則枝同士の交叉を、その大域成分の完成全体の交叉へ拡張しない。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-boundary-negative-count}
+従来の三十八成分に $C^{q,-}_{15}$ を加えると、相異なる三十九成分を得る。
+この三十九成分のうち、一般階数四の三十八成分は全て $q_*$ を含む。
+認証済み集合内の $Q_{000}$ 通過は三十五成分、全 $W_0$ 包含は三十一成分となる。
+$b_*,p_a,p_o$ を通る既知大域成分は少なくとも五つとなる。
+これらはいずれも下界であり、全尽性を意味しない。
+\end{corollary}
+
+\paragraph{残る範囲と再現.}
+$Q_-(2,1)$ の全接次元十八は標本での結果である。
+本節では全一般完成環・一般重複度・nilradicalを決定していない。
+$b_*$ における本成分の正則十五次元形式枝は構成できるが、
+同じ大域成分の他の形式枝の不存在も未証明である。
+全有限安定化群と族の全同型条件、成分の他の境界層は残る。
+\path{scripts/verify_fivefold_qstar_boundary_negative_geometry.py} は、
+全二変数Jacobi、全パラメータの安定化恒等式、全百二十六方向の標本階数と非零minor、
+全九法射影、三つの収縮、全定数評価の優越minorを再計算する。
+既知二十五個の十五次元成分の一般型と証明箇所も証明書へ保持する。
+形式証明器、外部査読、包括的な新規性調査は未実施である。

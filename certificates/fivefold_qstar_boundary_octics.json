@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-10",
+  "version": "0.53",
+  "field": "Q",
+  "source_sha256": {
+    "scripts/verify_fivefold_qstar_boundary_octics.py": "8a00d1f51a6e58acf930158608a8896c0901a61c847da847b330d38636c8ce95",
+    "scripts/verify_fivefold_qstar_boundary_local.py": "1d5776aa80bebde9bf9564aa8b1e33639e81d7066cf36e9a65414ecd131c5380",
+    "scripts/verify_fivefold_qstar_open_local.py": "d8cb4d0b1d190d85d1a5f749ddb7c7ef4d1bcd3af8adf29ab523c80f995a25a3",
+    "certificates/fivefold_qstar_boundary_local.json": "3c841f46546fc2a30669d0d8f30ca8d467a162b7fae94ec88ffbedafdb38f6fc"
+  },
+  "full126_image_rank": 104,
+  "normal_dimension": 9,
+  "orbit_dimension": 13,
+  "normal_R_weights": [
+    1,
+    4,
+    2,
+    2,
+    1,
+    1,
+    0,
+    0,
+    -1
+  ],
+  "ordinary_truncation_order": 8,
+  "Kuranishi_statistics": [
+    {
+      "degree": 2,
+      "rows": 240,
+      "terms": 775
+    },
+    {
+      "degree": 3,
+      "rows": 1042,
+      "terms": 10543
+    },
+    {
+      "degree": 4,
+      "rows": 1400,
+      "terms": 54063
+    },
+    {
+      "degree": 5,
+      "rows": 1409,
+      "terms": 162758
+    },
+    {
+      "degree": 6,
+      "rows": 1409,
+      "terms": 369872
+    },
+    {
+      "degree": 7,
+      "rows": 1409,
+      "terms": 720064
+    },
+    {
+      "degree": 8,
+      "rows": 1409,
+      "terms": 1261885
+    }
+  ],
+  "complete_Macaulay_target_weight": 1,
+  "Macaulay_rows": 13524,
+  "Macaulay_columns": 720,
+  "exact_rational_rank": 656,
+  "homogeneous_degree_eight_witness_in_finite_ideal": "x0**4*x7*x8**3",
+  "witness_remainder_mod_K6": "x0**4*x7*x8**3",
+  "new_initial_form": "x0**4*x7*x8**3",
+  "restriction_to_previous_three_plane": "-2*x0**4*x6*x8**3",
+  "necessary_ideal": "K6+(x0^4*x7*x8^3)",
+  "exact_radical_linear_primes_of_necessary_ideal": [
+    [
+      "x0",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6 - x7/2",
+      "x8"
+    ],
+    [
+      "x0",
+      "x1",
+      "x2 - 2*x3",
+      "x4",
+      "x5",
+      "x6 + x7/2",
+      "x8"
+    ],
+    [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6 + x7/2"
+    ],
+    [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6 + x7/2",
+      "x8"
+    ]
+  ],
+  "necessary_support_dimension": 2,
+  "necessary_support_plane_count": 5,
+  "full_tangent_cone_support_contained_in_five_planes": true,
+  "full_degree_eight_initial_ideal_claimed": false,
+  "full_tangent_cone_radical_equality_claimed": false,
+  "full_completed_ideal_claimed": false,
+  "new_global_components_inferred_from_planes": false,
+  "formal_proof_assistant_used": false
+}

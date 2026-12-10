@@ -1,6 +1,6 @@
 # q* と開標本を通る二つの十四次元二重成分
 
-2026-12-10 / v0.52
+2026-12-10 / v0.53
 
 証明の正本は主原稿 `sec:fivefold-qstar-open-fourteen`。
 全126方向の検証器は [verify_fivefold_qstar_open_fourteen.py](../scripts/verify_fivefold_qstar_open_fourteen.py)、
@@ -14,8 +14,8 @@
 - 一般Poisson階数は4。チャート点 `(a,b,c,d,e)=(0,0,0,0,1)` における五Pfaffianは、両代表とも `(0,0,−2,0,0)`。
 - 全 G 安定化Lie代数は平方零行列の二次元pencil。射影pencil内のrank1行列が第一には一つ、第二にはないため、全 H 同型も不可能。
 - 両成分は `p_a`、その Sp4 共役 `p_o`、さらに `q*` を含む。全Eulerの明示収縮で確認した。
-- 五様体の成分下界は **38**、次元分布は **21×1、17×3、16×7、15×25、14×2**。
-- 既知rank4全37成分の q* 通過を認証。[通常定数交叉](fivefold_qstar_fourteen_constants.md)は両者とも全W0で、認証済み38成分内のQ000通過は34、全W0包含は30。
+- 本節の新二成分までの集計は38である。現行全体では新Ga・S型を加え **40**、次元分布は **21×1、17×3、16×7、15×27、14×2**（主原稿 `cor:fivefold-forty-components`）。
+- 既知rank4全37成分の q* 通過を認証。[通常定数交叉](fivefold_qstar_fourteen_constants.md)は両者とも全W0で、新Ga成分の全W0包含も加えると、定数交叉を決定済みの39成分内のQ000通過は35、全W0包含は31。
 - 既知Sp1成分（次元15）も p_o を通るため、p_o と p_a の全局所環・完成環は非被約かつ非CM。
 
 ## 構成と証明の依存

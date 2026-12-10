@@ -1,6 +1,6 @@
 # 新14二成分の全安定化群とスカラー商
 
-2026-12-10 / v0.52
+2026-12-10 / v0.53
 
 対象は [新14二成分](fivefold_qstar_open_fourteen.md) の稠密H軌道代表 `r1,r2`。
 証明の正本は主原稿の `thm:fivefold-fourteen-full-groups` と

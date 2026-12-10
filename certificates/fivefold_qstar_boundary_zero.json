@@ -1,0 +1,791 @@
+{
+  "date": "2026-12-10",
+  "version": "0.53",
+  "field": "Q",
+  "source_sha256": {
+    "scripts/verify_fivefold_qstar_boundary_zero.py": "4fcce52734b538c6e21f40648ce6dafcf5d2f00646c07f997ac22db435f00cf4",
+    "scripts/verify_fivefold_qstar_boundary_local.py": "1d5776aa80bebde9bf9564aa8b1e33639e81d7066cf36e9a65414ecd131c5380",
+    "scripts/verify_fivefold_qstar_open.py": "da5035426172d21a8bc0b38575c15366f674f4da5d2830ae3f20e7e33d67bf55",
+    "scripts/verify_fivefold_qstar_open_local.py": "d8cb4d0b1d190d85d1a5f749ddb7c7ef4d1bcd3af8adf29ab523c80f995a25a3",
+    "certificates/fivefold_qstar_boundary_groups.json": "e1545cf828affc354f12134c9000741f96cdf874e77854102d22e1e0c9efe3c0"
+  },
+  "base_Euler": [
+    [
+      85,
+      "1"
+    ],
+    [
+      103,
+      "-1"
+    ],
+    [
+      115,
+      "1"
+    ],
+    [
+      118,
+      "1"
+    ],
+    [
+      121,
+      "-1"
+    ]
+  ],
+  "normal_Euler_basis": [
+    [
+      [
+        50,
+        "1"
+      ],
+      [
+        51,
+        "-1"
+      ],
+      [
+        53,
+        "1"
+      ],
+      [
+        114,
+        "1"
+      ]
+    ],
+    [
+      [
+        26,
+        "1"
+      ],
+      [
+        37,
+        "1"
+      ],
+      [
+        38,
+        "-1"
+      ],
+      [
+        40,
+        "1"
+      ],
+      [
+        71,
+        "1"
+      ]
+    ],
+    [
+      [
+        19,
+        "-1/4"
+      ],
+      [
+        29,
+        "-3/8"
+      ],
+      [
+        32,
+        "-1/4"
+      ],
+      [
+        44,
+        "-1/4"
+      ],
+      [
+        48,
+        "-3/8"
+      ],
+      [
+        49,
+        "1/4"
+      ],
+      [
+        62,
+        "1/4"
+      ],
+      [
+        81,
+        "1"
+      ]
+    ],
+    [
+      [
+        19,
+        "1/2"
+      ],
+      [
+        29,
+        "-1/4"
+      ],
+      [
+        32,
+        "1/2"
+      ],
+      [
+        44,
+        "3/2"
+      ],
+      [
+        48,
+        "-1/4"
+      ],
+      [
+        49,
+        "-1/2"
+      ],
+      [
+        62,
+        "-1/2"
+      ],
+      [
+        92,
+        "1"
+      ]
+    ],
+    [
+      [
+        34,
+        "-1"
+      ],
+      [
+        50,
+        "2"
+      ],
+      [
+        51,
+        "1"
+      ],
+      [
+        53,
+        "1"
+      ],
+      [
+        54,
+        "-1"
+      ],
+      [
+        79,
+        "2"
+      ],
+      [
+        83,
+        "-1"
+      ],
+      [
+        84,
+        "-1"
+      ],
+      [
+        94,
+        "1"
+      ]
+    ],
+    [
+      [
+        34,
+        "1/2"
+      ],
+      [
+        51,
+        "-1"
+      ],
+      [
+        64,
+        "-1/2"
+      ],
+      [
+        79,
+        "-3/2"
+      ],
+      [
+        83,
+        "1"
+      ],
+      [
+        97,
+        "1/2"
+      ],
+      [
+        102,
+        "1"
+      ]
+    ],
+    [
+      [
+        55,
+        "-1/2"
+      ],
+      [
+        85,
+        "1"
+      ],
+      [
+        88,
+        "1"
+      ],
+      [
+        99,
+        "1"
+      ],
+      [
+        104,
+        "-1/2"
+      ],
+      [
+        116,
+        "1"
+      ]
+    ],
+    [
+      [
+        55,
+        "-1/4"
+      ],
+      [
+        85,
+        "-1"
+      ],
+      [
+        88,
+        "1/2"
+      ],
+      [
+        99,
+        "1/2"
+      ],
+      [
+        104,
+        "-1/4"
+      ],
+      [
+        118,
+        "1"
+      ]
+    ],
+    [
+      [
+        105,
+        "2/3"
+      ],
+      [
+        106,
+        "1/3"
+      ],
+      [
+        108,
+        "-1"
+      ],
+      [
+        120,
+        "1"
+      ]
+    ]
+  ],
+  "coordinates": {
+    "a": "x6",
+    "b": "x7",
+    "c": "x8",
+    "g": "2*a+b",
+    "h": "b-2*a"
+  },
+  "full_zero_Euler_input": {
+    "weight_zero_Euler_dimension": 17,
+    "zero_orbit_dimension": 4,
+    "linear_slice_Euler_indices": [
+      55,
+      69,
+      70,
+      85,
+      86,
+      88,
+      89,
+      99,
+      100,
+      104,
+      107,
+      116,
+      118
+    ],
+    "zero_image_indices": [
+      55,
+      69,
+      70,
+      85,
+      86,
+      88,
+      89,
+      99,
+      100,
+      104,
+      107
+    ],
+    "full_polynomial_equations": [
+      "-2*a*y107 + 2*a*y89 + 2*b*y100 - 2*b*y107 + 2*b*y69 + 4*y100 - 8*y104*y55 - 4*y104*y88 + 2*y107*y85 + 4*y55*y86 + 4*y55*y99 + 4*y69 - 2*y85*y89 + 2*y86*y88 + 2*y88*y99 - 4*y89",
+      "-2*a*y104 + 2*a*y55 + 2*a*y99 - 2*b*y104 - 2*b*y55 + 2*b*y86 - 2*y100 + 2*y104*y85 + 4*y107 - 2*y55*y85 - 8*y55 - 2*y69 - 2*y85*y99 + 4*y86 - 2*y89 - 4*y99",
+      "2*a*y70 - 2*b*y70 - 2*y100*y104 - 2*y100*y55 + 2*y100*y86 - 2*y104*y69 + 2*y104*y89 + 4*y107*y55 - 2*y107*y86 + 2*y107*y99 - 2*y55*y69 - 2*y55*y89 + 2*y69*y86 - 2*y70*y85 - 8*y70 - 2*y89*y99",
+      "-2*a*y104 - 2*a*y99 + 2*b*y104 + 2*b*y55 - 2*b*y86 + 2*y100 + 4*y104*y85 + 6*y104 + 2*y107 + 2*y55*y85 + 2*y55 + 2*y69 + 2*y85*y99 + 4*y99",
+      "-4*a*y85 - 4*a - 2*b*y85 - 2*b - 2*y104 - 2*y55 + 4*y86 + 2*y88",
+      "2*b*y100 + 4*y100*y85 + 8*y100 + 2*y104*y86 + 2*y55*y86 + 2*y70 - 2*y86*y99",
+      "-4*a*y104 - 2*a*y55 + 2*y104*y85 + 2*y104 + 2*y107 - 2*y55 + 4*y86 + 2*y89",
+      "4*b*y107 + 2*b*y69 - 2*b*y89 + 4*y104*y55 + 2*y104*y88 + 2*y107*y85 + 6*y107 + 4*y55*y99 + 4*y69 + 2*y70 - 2*y85*y89 + 2*y86*y88 + 2*y86*y99 + 2*y88*y99 - 2*y89",
+      "-2*a*y88 - 2*a*y99 + 2*y100 - 2*y107 + 4*y55*y85 + 4*y55 - 2*y69 - 2*y85*y99 + 2*y88 + 4*y89",
+      "2*a*y70 + 4*b*y70 + 4*y100*y55 + 2*y100*y86 + 2*y100*y88 + 2*y107*y86 - 2*y69*y86 + 2*y70*y85 + 8*y70",
+      "-2*a*y107 + 2*a*y89 + 2*b*y100 + 2*b*y107 + 2*b*y89 + 4*y100 + 4*y104*y55 + 2*y104*y88 + 2*y107 + 4*y55*y86 - 2*y70 - 2*y86*y99 + 6*y89",
+      "2*a - 2*b - 2*y85",
+      "-4*y100*y85 - 4*y100 - 2*y104*y88 - 2*y104*y99 + 2*y107*y85 + 2*y107 + 2*y55*y88 + 2*y55*y99 - 2*y70 - 2*y85*y89 + 2*y86*y88 + 2*y86*y99 - 2*y89",
+      "2*b*y70 - 2*y100*y104 + 2*y100*y88 - 4*y104*y69 + 2*y107*y55 + 4*y107*y99 + 2*y55*y69",
+      "-2*a*y70 - 4*y100*y104 + 2*y100*y55 - 2*y100*y86 - 2*y100*y88 - 2*y104*y69 - 2*y104*y89 + 2*y107*y55 + 2*y107*y86 + 2*y107*y99 + 2*y55*y89 - 2*y69*y86 + 2*y70*y85 + 2*y89*y99",
+      "2*y100*y107 - 4*y100*y69 + 2*y100*y89 - 2*y104*y70 + 2*y55*y70 + 4*y70*y99",
+      "-4*y104 - 2*y86 - 2*y99",
+      "-2*y100 - 4*y107 - 2*y69 - 2*y89"
+    ],
+    "linear_equations": [
+      "a - b - y85",
+      "2*y104 + y86 + y99",
+      "y100 + 2*y107 + y69 + y89"
+    ],
+    "variable_order": [
+      "a",
+      "b",
+      "y55",
+      "y69",
+      "y70",
+      "y85",
+      "y86",
+      "y88",
+      "y89",
+      "y99",
+      "y100",
+      "y104",
+      "y107"
+    ],
+    "full_equation_count": 18
+  },
+  "simple_zero_branch": {
+    "normal_coordinates": [
+      "t/2",
+      "t"
+    ],
+    "implicit_equation": "4*K**2 - K*(4*t**2 + 8*t + 8) + t**3*(t + 4)",
+    "implicit_derivative_K_at_origin": -8,
+    "implicit_K_order_at_least": 3,
+    "whole_zero_Euler_row": [
+      [
+        55,
+        "-(-2*K + t)/2"
+      ],
+      [
+        69,
+        "-K*t/4"
+      ],
+      [
+        70,
+        "K**2/4"
+      ],
+      [
+        85,
+        "-(t - 2)/2"
+      ],
+      [
+        86,
+        "-(-K + t**2)/2"
+      ],
+      [
+        88,
+        "t"
+      ],
+      [
+        89,
+        "K*(t - 1)/2"
+      ],
+      [
+        99,
+        "(-K + t**2 + 2*t)/2"
+      ],
+      [
+        100,
+        "-K*(t + 2)/4"
+      ],
+      [
+        103,
+        "-1"
+      ],
+      [
+        104,
+        "-t/2"
+      ],
+      [
+        107,
+        "K/2"
+      ],
+      [
+        115,
+        "1"
+      ],
+      [
+        116,
+        "t/2"
+      ],
+      [
+        118,
+        "t + 1"
+      ],
+      [
+        121,
+        "-1"
+      ]
+    ],
+    "all_corrections_in_selected_zero_image": true,
+    "denominator": "4",
+    "denominator_at_origin": "4",
+    "full126_intrinsic_Jacobi_checked": true
+  },
+  "triple_zero_ribbon": {
+    "normal_coordinates": [
+      "a",
+      "g-2*a"
+    ],
+    "first_image_corrections": [
+      [
+        55,
+        "a*(4*a - 1)/(4*(a**2 + a + 1))"
+      ],
+      [
+        86,
+        "a*(a - 1)*(a + 1)/(2*(a**2 + a + 1))"
+      ],
+      [
+        88,
+        "a*(4*a**2 + 8*a + 9)/(2*(a**2 + a + 1))"
+      ],
+      [
+        99,
+        "-a*(a**2 + 2)/(2*(a**2 + a + 1))"
+      ],
+      [
+        104,
+        "3*a/(4*(a**2 + a + 1))"
+      ]
+    ],
+    "second_image_corrections": [
+      [
+        55,
+        "(a - 1)*(6*a**5 + 14*a**4 + 17*a**3 - 8*a**2 - 4*a - 1)/(16*(a**2 + a + 1)**3)"
+      ],
+      [
+        69,
+        "-a*(a + 2)*(5*a**3 + 6*a**2 + 21*a + 16)/(16*(a**2 + a + 1)**2)"
+      ],
+      [
+        86,
+        "-a**2*(9*a**4 + 31*a**3 + 60*a**2 + 39*a + 5)/(16*(a**2 + a + 1)**3)"
+      ],
+      [
+        88,
+        "(4*a**6 + 14*a**5 + 21*a**4 - 25*a**3 - 50*a**2 - 27*a - 9)/(8*(a**2 + a + 1)**3)"
+      ],
+      [
+        89,
+        "a*(3*a + 1)*(2*a**3 + 5*a**2 + 7*a - 2)/(16*(a**2 + a + 1)**2)"
+      ],
+      [
+        99,
+        "(9*a**6 + 19*a**5 + 30*a**4 + 21*a**3 + 41*a**2 + 18*a + 6)/(16*(a**2 + a + 1)**3)"
+      ],
+      [
+        100,
+        "-a*(a - 1)**2*(a**2 + a + 2)/(16*(a**2 + a + 1)**2)"
+      ],
+      [
+        104,
+        "3*(a - 1)*(2*a**4 + 7*a**3 + 10*a**2 + 4*a + 1)/(16*(a**2 + a + 1)**3)"
+      ],
+      [
+        107,
+        "-a*(a + 3)*(a**2 - 7*a - 6)/(16*(a**2 + a + 1)**2)"
+      ]
+    ],
+    "first_linear_system": {
+      "rows": 17,
+      "rank": 11,
+      "pivot_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "minor_at_origin": "16777216"
+    },
+    "second_linear_system": {
+      "rows": 17,
+      "rank": 11,
+      "pivot_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "minor_at_origin": "16777216"
+    },
+    "convenient_common_denominator": "16*(a**2+a+1)**3",
+    "Jacobi_divisible_by": "g^3",
+    "denominator": "16*(a**2 + a + 1)**3",
+    "denominator_at_origin": "16",
+    "full126_intrinsic_Jacobi_checked": true
+  },
+  "negative_surface": {
+    "normal_coordinates": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "a",
+      "-2*a",
+      "c"
+    ],
+    "negative_weight_one_image": [
+      [
+        105,
+        "-2*a*(3*a**2 + 5*a + 4)/(3*(a + 1)**2*(3*a - 1))"
+      ],
+      [
+        106,
+        "-a/(3*(a + 1))"
+      ],
+      [
+        108,
+        "3*a/(3*a - 1)"
+      ]
+    ],
+    "negative_weight_two_image": [
+      [
+        110,
+        "1/(3*(a + 1)*(3*a - 1))"
+      ]
+    ],
+    "first_linear_system": {
+      "rows": 6,
+      "rank": 5,
+      "pivot_rows": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "minor_at_origin": "-576"
+    },
+    "second_linear_system": {
+      "rows": 1,
+      "rank": 1,
+      "pivot_rows": [
+        0
+      ],
+      "minor_at_origin": "-8"
+    },
+    "whole_Euler_row": [
+      [
+        85,
+        "3*a + 1"
+      ],
+      [
+        103,
+        "-1"
+      ],
+      [
+        105,
+        "-2*c*(3*a + 1)/(3*(a + 1)**2*(3*a - 1))"
+      ],
+      [
+        106,
+        "c/(3*(a + 1))"
+      ],
+      [
+        108,
+        "c/(3*a - 1)"
+      ],
+      [
+        110,
+        "c**2/(3*(a + 1)*(3*a - 1))"
+      ],
+      [
+        115,
+        "1"
+      ],
+      [
+        116,
+        "a"
+      ],
+      [
+        118,
+        "1 - 2*a"
+      ],
+      [
+        120,
+        "c"
+      ],
+      [
+        121,
+        "-1"
+      ]
+    ],
+    "denominator": "3*(a + 1)**2*(3*a - 1)",
+    "denominator_at_origin": "-3",
+    "full126_intrinsic_Jacobi_checked": true
+  },
+  "nonpositive_double_ribbon": {
+    "normal_coordinates": [
+      "a",
+      "g-2*a",
+      "c"
+    ],
+    "mixed_negative_weight_one_image": [
+      [
+        90,
+        "-(4*a**3 + 17*a**2 + 26*a + 1)/(8*(2*a - 1)*(a**2 + a + 1))"
+      ],
+      [
+        105,
+        "-(36*a**5 - 42*a**4 + 35*a**3 + 21*a**2 + a - 3)/(6*(a + 1)**3*(2*a - 1)*(3*a - 1)**2*(a**2 + a + 1))"
+      ],
+      [
+        106,
+        "-(4*a**3 + 3*a**2 + 2*a - 1)/(8*(a + 1)*(2*a - 1)*(3*a - 1)*(a**2 + a + 1))"
+      ],
+      [
+        108,
+        "-(108*a**4 + 153*a**3 - 205*a**2 - 33*a + 25)/(24*(a + 1)*(2*a - 1)*(3*a - 1)**2*(a**2 + a + 1))"
+      ],
+      [
+        109,
+        "(36*a**3 + 91*a**2 - 30*a - 1)/(24*(2*a - 1)*(3*a - 1)*(a**2 + a + 1))"
+      ]
+    ],
+    "mixed_negative_weight_two_image": [
+      [
+        110,
+        "(3*a + 1)*(4*a**3 + 21*a**2 + 2*a - 3)/(12*(a + 1)**2*(2*a - 1)*(3*a - 1)**2*(a**2 + a + 1))"
+      ]
+    ],
+    "mixed_linear_system": {
+      "rows": 7,
+      "rank": 6,
+      "pivot_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_at_origin": "41085390865563648"
+    },
+    "Jacobi_divisible_by": "g^2",
+    "denominator": "24*(a + 1)**3*(2*a - 1)*(3*a - 1)**2*(a**2 + a + 1)",
+    "denominator_at_origin": "-24",
+    "full126_intrinsic_Jacobi_checked": true
+  },
+  "initial_witnesses": {
+    "quadratic_obstructions_zero": true,
+    "cubic_witness": "5*c*(2*a + b)**2/32",
+    "cubic_ratio_to_cg_squared": "5/32",
+    "quartic_witness_with_no_cubic_term": "(2*a - b)*(2*a + b)**3/16",
+    "quartic_ratio_to_hg_cubed": "-1/16",
+    "zero_slice_first_obstruction_order": 4,
+    "Nakayama_matrix_diagonal_at_origin": [
+      "5/32",
+      "-1/16"
+    ]
+  },
+  "full_slice_rings_by_actual_inclusions_and_Nakayama": {
+    "zero_full_ring": "C[[g,h]]/(h*g^3)",
+    "zero_primary_ideals": [
+      [
+        "h"
+      ],
+      [
+        "g^3"
+      ]
+    ],
+    "zero_dimension_embedding_depth_multiplicity": [
+      1,
+      2,
+      1,
+      4
+    ],
+    "zero_nilradical": "(h*g)/(h*g^3)",
+    "zero_nilpotence_index": 3,
+    "nonpositive_full_ring": "C[[g,h,c]]/(c*g^2,h*g^3)",
+    "nonpositive_primary_ideals": [
+      [
+        "g^2"
+      ],
+      [
+        "c",
+        "h"
+      ],
+      [
+        "c",
+        "g^3"
+      ]
+    ],
+    "minimal_prime_ideals": [
+      [
+        "g"
+      ],
+      [
+        "c",
+        "h"
+      ]
+    ],
+    "embedded_prime_ideal": [
+      "c",
+      "g"
+    ],
+    "nonpositive_dimension_embedding_depth_multiplicity": [
+      2,
+      3,
+      1,
+      2
+    ],
+    "nonpositive_Hilbert_numerator_over_one_minus_t_squared": "1+t+t^2-t^4",
+    "nonpositive_nilradical_generators": [
+      "c*g",
+      "h*g"
+    ],
+    "nonpositive_nil_square_generator": "h^2*g^2",
+    "nonpositive_nilpotence_index": 3,
+    "generic_multiplicities_on_plane_and_line": [
+      2,
+      1
+    ],
+    "scope": "zero and nonpositive closed normal slices only; not the whole Poisson germ"
+  },
+  "negative_surface_full_normal_prime": [
+    "x0",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "2*x6+x7"
+  ],
+  "negative_surface_minimality_uses_existing_full_transverse_dimension": 2,
+  "negative_surface_reduced_formal_branch_dimension_with_orbit": 15,
+  "whole_Poisson_primary_structure_claimed": false,
+  "whole_Poisson_generic_multiplicity_inferred_from_closed_slice": false
+}

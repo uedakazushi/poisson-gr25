@@ -1,6 +1,6 @@
 # 共通境界の全群と二つの十五次元成分への接続
 
-2026-12-10 / v0.52
+2026-12-10 / v0.53
 
 対象は `b*=p_a+E115` と、そこでの九法基底の index 1 を用いた
 `q=b*+ν1`, `ν1=E26+E37−E38+E40+E71` である。
@@ -90,10 +90,36 @@ nilradical `(a,b)` は平方零で、軌道の完成環 `C[[u1,…,u14]]` 上自
 この補正による有限jetの延長は全実曲線を与える証明ではなく、
 P1の全ideal・全局所次元・大域帰属は未認証として残す。
 
+## 二つの正則十五次元形式枝
+
+主原稿 `thm:fivefold-boundary-two-smooth-surfaces` は、同じ九法線形sliceで二つの実曲面を構成する。
+Sp1実曲線の重みは0/4だけなので、重み4項にzを掛けると、法座標が厳密に
+`x1=z, x6=t/2, x7=t`、他は0の全実曲面となる。制約Kの陰関数は前述の実曲線と同じ。
+Torus実曲線の重みは0/2/4/6なので、重みw項に `z^(w/2)` を掛ける。
+法座標は `x3=z, x6=−t/2, x7=t, x2=α(t)z, x1=β(t)z²`、他は0である。
+
+```text
+α(t)=2(4t²−t−2)/((t−1)(t+2)),
+β(t)=(3t+2)(2t³−7t²−8t−4)/((t−1)²(t+2)³).
+```
+
+両方とも群方向の補正が恒等的に0で、選択像方向だけの補正を持つ。
+全Jacobi恒等式を再計算し、法への射影が正則二変数グラフであることを確認した。
+全横断環の次元2が既証明なので、各像は全環の**最小素**であり、
+Sp1と `C^{0,T}_{15,n}` の完成内に正則15次元形式枝を一つずつ与える。
+六次必要idealの二つのA2はこれらの接平面である。
+両大域成分の完成がそれぞれこの一枝だけからなることは、まだ証明していない。
+
+指定した二枝同士、および各枝と14二成分との五交叉は全て正確に被約の13軌道である。
+二つの15枝の被約和集合は `C[[13,a,b,c,d]]/(ac,ad,bc,bd)`。
+14二成分同士の交叉は既知の横断長さ2を持つ。
+これらを全Poisson環や15大域成分の全交叉の表示へ読み替えない。
+
 ## 再現と残る範囲
 
 ```sh
 python3 scripts/verify_fivefold_qstar_boundary_groups.py
+python3 scripts/verify_fivefold_qstar_boundary_surfaces.py
 ```
 
 [検証器](../scripts/verify_fivefold_qstar_boundary_groups.py) と
@@ -102,6 +128,9 @@ python3 scripts/verify_fivefold_qstar_boundary_groups.py
 [既存境界模型](fivefold_qstar_open_local_structure.md) の証明書と一致させる。
 `q_T` の全多項式Jacobi、原点の全接/G/H/H+曲線階数15/13/14/15は、
 別の短い検算でも独立に照合した。
+[二曲面の検証器](../scripts/verify_fivefold_qstar_boundary_surfaces.py) と
+[証明書](../certificates/fivefold_qstar_boundary_surfaces.json) は、既存の全Euler実曲線を入力として
+全Jacobi・同一slice・グラフ表示・五交叉を検証する。巨大な展開を入力へ複製しない。
 全群の理論的尽性と全環認識の証明は原稿に記載する。
 形式証明器・外部査読・包括的な新規性調査は未実施。
 
