@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-10 / v0.57
+2026-12-10 / v0.58
 
 研究の再開は [研究方針](00_research_plan.md) → [課題別ノート](notes/research_notes.md) → 必要な計算の順に進む。本書は環境と実行規則の入口であり、全検証器の一括再実行を再開条件にしない。
 
@@ -68,13 +68,17 @@ TEXMFVAR="$PWD/build/texmf-var" TEXMFCACHE="$PWD/build/tex-cache" latexmk
 
 | 検証器 | 生成・照合と確認内容 |
 | --- | --- |
+| [b*の正則枝と軸一意性](scripts/verify_fivefold_bstar_branches.py) | 証明書生成・担当の通常完全比較・root通常比較PASS。正五軸・全126階数・重みと四つのGa交叉idealを再生成。本文のexcellent軸一意性・同変グラフ・14枝の全排除をrootと別担当が独立点検 |
+| [負軸全接錐とb*六枝尽性](scripts/verify_fivefold_s45_boundary.py) | 証明書生成・担当の通常完全比較・root通常比較PASS。全五次理想閉包・七生成GB・自由階数11・実枝微分を再計算。重複度上下界一致、有限長核の消滅、符号付き曲線、全六枝と四平面支持をrootと二担当が独立点検 |
+| [Ga型のArtin変形](scripts/verify_fivefold_ga_artin_variation.py) | 生成・通常完全比較・root通常比較PASS。Q上rank7/8と非零minor、全30非斉次変換のrank12/13を確認。独立なSymPy微分実装と全関係監査もPASS。重み射影・係数環直線化による抽象積の不存在を別担当とrootが点検 |
+| [零pencilの全群と共鳴](scripts/verify_fivefold_s_zero_boundary.py) | 生成・通常完全比較・root通常比較PASS。全Q[t]行加群・単元Smith・12共鳴点・無限遠、全群生成元とEuler恒等式を確認。極大トーラスと全normalizerからの全同型・群尽性をrootが独立点検 |
 | [S型の二つの全node](scripts/verify_fivefold_s_pair_local.py) | 生成・通常完全比較・root通常比較PASS。全39式の二つの単元pivot chart、全11+16+99、全非零層のH共役、二枝の帰属、正規化と導手、全G/H群と旧型有限元の法作用を確認。rootと別担当が全ideal復元・完成全体の単枝性・群の尽性を独立点検 |
 | [S3/S4・S4/S5とS4特別値](scripts/verify_fivefold_s_intersections.py) | 生成・通常完全比較・root通常比較PASS。二つの拡大固定chartの全飽和両包含、全39残差、全126分解、全非零層の(rz²)、t=1の全二重環、t=0/−1/2の全Euler共役、primary・nil・二種類の交叉を確認。独立読解で指定開と零境界を区別 |
 | [S2/S4の全非Gorenstein環](scripts/verify_fivefold_s24_local.py) | 生成・通常完全比較・root通常比較PASS。全固定39式の可逆pivot、(jr,jz,z²)の両包含と単元係数、全T/G/H17/13/14、全直和minor−17280、P12/P15帰属、primary・Hilbert–Burch・長さ3/socle2を確認。t=±1の全有限群をQ(i)上で再計算。rootと別担当が本文・全代数を独立点検 |
-| [b*残る平面の正則枝排除](scripts/verify_fivefold_bstar_residual_branch.py) | 生成・通常完全比較・root通常比較PASS。全零族と104像frame、Q(a)上の全重み1〜5消去、二つの二次式・Sylvester終結式を確認。rootはF(0,q),G(0,q)と終結式40/9を別計算。二担当がR同変グラフ、x8=g=0、相対局所化零による矛盾を独立点検。特異枝・全接錐の尽性は未主張 |
+| [b*残る平面の正則枝排除](scripts/verify_fivefold_bstar_residual_branch.py) | 生成・通常完全比較・root通常比較PASS。全零族と104像frame、Q(a)上の全重み1〜5消去、二つの二次式・Sylvester終結式を確認。rootはF(0,q),G(0,q)と終結式40/9を別計算。二担当がR同変グラフ、x8=g=0、相対局所化零による矛盾を独立点検。この検証器単独では全枝を尽くさない。全六枝・四平面支持は上記の新二検証器と本文で確定 |
 | [全S固定分解とS4/S5](scripts/verify_fivefold_s_fixed_decomposition.py) | 証明書生成・通常照合・root通常照合PASS。全39二次式、17幾何学的素ideal、86交叉生成元の平方所属、全固定開idealの両包含、S4の11+16+99分解と一般全二重環、S5の正則性、両族H+family15・定数評価rank10、八5次元成分のT3帰属と全接16を再計算。rootは定数評価と八族帰属を別実装でも確認。固定部と全空間の区別、飽和8成分の尽性、一般二重環の論証を独立読解 |
 | [六S型の一般同型・全群・商](scripts/verify_fivefold_s_torus_moduli.py) | 証明書生成・通常照合・root通常照合PASS。全normalizerの126-Euler作用、標準化、六残余作用、六標本の全Lie核、旧型の有限元を確認。rootと別担当がtransporter還元・全同型・六商体・全安定化群を独立点検。全Lie核が正確Sとなる非空開と追加非消失条件に限定 |
-| [S3の第四境界枝と交叉](scripts/verify_fivefold_s3_boundary.py) | 証明書生成・通常照合・root通常照合PASS。既存の全有理曲線の極消滅、二軸全式・群補正、法微分rank2、H込みrank15、同変形式チャート、軸交叉を再計算。rootが実曲面からの全形式逆・最小素性・五つの交叉idealを読解。全S3完成の単枝性や全b*準素構造は未主張 |
+| [S3の第四境界枝と交叉](scripts/verify_fivefold_s3_boundary.py) | 証明書生成・通常照合・root通常照合PASS。既存の全有理曲線の極消滅、二軸全式・群補正、法微分rank2、H込みrank15、同変形式チャート、軸交叉を再計算。rootが実曲面からの全形式逆・最小素性・五つの交叉idealを読解。全S3完成の単枝性は上記の全六枝尽性で確定。全b*非被約準素構造は未決 |
 | [P1の全成分排除](scripts/verify_fivefold_p1_component_exclusions.py) | 証明書生成・通常照合・root通常照合PASS。根基shear四方向のrank4 minor、E/F/E′/F+全表示族の固定恒等式、Ξ8評価行列・四三次minor・F十次式を確認。全成分への閉条件の適用と一般被約性の議論は本文を独立点検 |
 | [二つのS型全15成分](scripts/verify_fivefold_s_torus_components.py) | 証明書生成・通常照合・root通常照合PASS。五変数全Jacobiの正確な因子分解、全126接・軌道・族rank、全normalizerとr²不変、二つの定数評価rank10 minorを再計算。根基文字を保つ全normalizerの尽性・全成分分離は二担当で独立読解。rootも評価微分を別実装で確認 |
 | [実有理退化・P1全環・S3](scripts/verify_fivefold_p1_complete_local.py) | 証明書生成・通常照合・root通常照合と別担当の独立通常照合PASS。Poisson直線、全接15/G13/H14と族rank15、x75の全normalizer半不変、Cayley行列・全126重み・極消滅・P1極限・法微分(1,−3/7)、全W0評価とb*/p_a/p_o接続を再計算。独立なチャートLie微分と重み変換でも一致。全環認識・唯一成分・準素分解・nil・Fitting・43成分の計数を独立点検。有限jetの安定性による存在推定を用いない |
@@ -156,6 +160,6 @@ E/F二成分の全成分性と分離には、全正則点・実際の族・一�
 
 q*の全相対準素分解・正確な局所次元・未知成分を含む捕捉、Ω8外と水平零rank2の定数軌道、新16二成分の一般点・境界の全群・同型・中心・葉、T*型第1/6/7共通平面のuw=0と他の境界局所環・第6・7以外の除外パラメータと射影境界の全葉、L/Vのh=0特殊部分とk=0,A=±B層、頂点の低次元枝・埋込素、E′の全群・葉、F+の全群・全大域同型・射影境界の葉、E/F/E′の表示族外の特殊軌道、L′境界の全局所環、全x19開・全正fiberの尽性、全零重み相対primary構造は未決である。E型θ_E=0,±1は全uの全環・全通過成分まで解決済みである。全Poissonの一般nodeを、P+の正確node開全体へ延長したとは主張しない。包括的新規性確認・外部査読・VS Code UIでの操作も未実施である。
 
-現行v0.57では六S型の五つの非零交叉軌道とS4の特別値の全完成環、t=±1の全有限群、b*の残る接平面の正則形式枝としての非実現を統合した。新四検証器の生成・通常完全比較・root通常比較に成功した。証明は全126同変分解と全固定idealの等式、又は全相対重み式の終結式と同変形式グラフを用いる。包括的新規性確認・全既存証明の一括監査・形式証明器・外部査読は未実施である。
+現行v0.58ではb*の全六枝と四接平面支持、負軸の全接錐とCM性・nil四乗零、Ga一般Artin族の非自明性、S4零pencilの全同型・全群・12共鳴点を統合した。新四検証器と独立な数学的点検の範囲は上表のとおりである。包括的新規性確認・全既存証明の一括監査・形式証明器・外部査読は未実施である。
 
-主原稿と全分割節201ファイルの1636ラベルに重複・参照・文献・inputの欠落はなく、700個の証明環境を保持する。更新Markdown17文書のローカル参照455件に欠落はない。LuaLaTeX・latexmkによる最終744頁とSyncTeX出力を確認した。最終ログの警告・未定義参照・未定義文献・欠落字形・overfull/underfullは0件。追加四節の代表頁と主要な数式・表・証明を表示し、要旨・目次・45成分の系も確認した。全頁の目視確認ではない。
+主原稿と全分割節205ファイルの1664ラベルに重複・参照・文献・inputの欠落はなく、718個の証明環境を保持する。更新Markdown27文書のローカル参照567件に欠落はない。LuaLaTeX・latexmkによる最終757頁とSyncTeX出力を確認した。最終ログの警告・未定義参照・未定義文献・欠落字形・overfull/underfullは0件。追加四節の定理・主要数式・表・証明と要旨の代表頁を表示して確認した。全頁の目視確認ではない。

@@ -1,0 +1,155 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.58
+\section{加法群型の冪零厚化に残る非自明な変形}
+\label{sec:fivefold-ga-artin-variation}
+
+定理\ref{thm:fivefold-qstar-negative-local}の長さ十の相対代数は、
+平滑な被約基底に沿って非自明に変形する。
+本節では重みを忘れた代数の一次変形を調べ、係数のパラメータ依存を
+座標変換で消せないことを証明する。
+
+式\eqref{eq:fivefold-negative-local-relations}の三式を $R_i(a)$ と書き、
+\[
+ A_a=\C[x,y,z]/(R_0(a),R_1(a),R_2(a),M_4),
+ \qquad \operatorname{wt}(x,y,z)=(1,1,2)
+\]
+と置く。$M_4$ は式\eqref{eq:fivefold-negative-local-weight-four}のidealである。
+係数が定義され、前節の全局所環の定理が成立する $a=2$ の開近傍を用いる。
+
+\begin{theorem}\label{thm:fivefold-ga-nonisotrivial}
+$a=2$ を含む非空Zariski開 $U'$ を取ると、各 $a_0\in U'$ における
+族 $A_{a_0+\epsilon}$ のKodaira--Spencer類は、
+重みを忘れた可換代数の変形としても零でない。
+従って $A_{a_0+t}$ は $\C[[t]]$ 上の定数Artin代数族と同型でない。
+
+さらに $q(a_0)$ における全Poisson完成局所環は、
+いかなる有限次元局所 $\C$ 代数 $D$ に対しても
+\[
+                   \C[[s_1,\ldots,s_{14},t]]\otimes_{\C}D
+\]
+と同型でない。この結論は基底の座標と冪零方向を混ぜる
+抽象的な完備局所 $\C$ 代数の同型も許したものである。
+長さ十、Cohen--Macaulay型三、冪零連続商の階数が一定であることと両立する。
+\end{theorem}
+
+\subsection{全ての一次座標変換からの障害}
+
+重み三の商空間 $(A_a)_3$ は
+\[
+                           (x^2y,xy^2,y^3)
+\]
+を基底とする。重み零の無限小座標変換は、次の八つの変化で張られる。
+\begin{equation}\label{eq:fivefold-ga-eight-changes}
+ (\delta x,\delta y,\delta z)=
+ (x,0,0),(y,0,0),(0,x,0),(0,y,0),
+ (0,0,z),(0,0,x^2),(0,0,xy),(0,0,y^2).
+\end{equation}
+各変化を三つの $R_i$ に作用させ、上の基底で還元し、三行を縦に並べる。
+得られる $9\times8$ 行列を $T(a)$ とし、
+$\partial_aR_i$ を同じ順序で並べた九次元列を $v(a)$ とする。
+重み付きEuler変換から、恒等的に
+\begin{equation}\label{eq:fivefold-ga-euler-kernel}
+                  T(a)(1,0,0,1,2,0,0,0)^t=0
+\end{equation}
+である。
+
+\begin{proposition}\label{prop:fivefold-ga-ks-rank}
+$a=2$ では
+\[
+              \operatorname{rank}T(2)=7,\qquad
+              \operatorname{rank}[T(2)\mid v(2)]=8.
+\]
+同じ等式は $a=2$ の非空開近傍で成り立つ。
+\end{proposition}
+
+\begin{proof}
+前節の有理関係行列をそのまま入力とし、分子・分母の商の微分によって
+$v(2)$ を有理数体上で計算する。
+独立に下界を検査できる小さい証明書を示す。
+全分母は $1009$ を法として可逆であり、$T(2)$ と $v(2)$ の還元は
+\[
+\left[\begin{array}{rrrrrrrr|r}
+754&447&562&754&255&954&1&0&399\\
+0&744&410&663&173&912&0&1&9\\
+709&917&567&900&709&69&0&0&243\\
+115&0&134&0&447&1&0&0&83\\
+764&115&911&764&245&0&1&0&58\\
+0&764&136&847&81&0&0&1&723\\
+954&3&196&55&0&0&0&0&765\\
+815&110&512&194&0&0&0&0&267\\
+207&97&768&802&0&0&0&0&477
+\end{array}\right].
+\]
+零始まりの行番号 $0,\ldots,6$、列番号 $(0,1,2,3,5,6,7)$ の
+七次小行列式は $202$ である。行番号 $0,\ldots,7$ と、これに最終列を加えた
+列番号 $(0,1,2,3,5,6,7,8)$ の八次小行列式は $350$ である。
+従って標数零でもそれぞれ階数七以上、八以上である。
+式\eqref{eq:fivefold-ga-euler-kernel}が上界七と八を与えるので等号となる。
+二つの小行列式と係数の分母を可逆にした開集合上で同じ結論が成り立つ。
+検証器はこの有限体下界に加えて有理数体上の階数と左零化ベクトルも再計算する。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-ga-nonisotrivial}の一次変形に関する主張]
+一次変形が自明なら、特殊fiberで恒等となるように同型を調整した後、
+生成元の像を $x+\epsilon f_x,y+\epsilon f_y,z+\epsilon f_z$ と書ける。
+ここで $f_x,f_y,f_z\in A_{a_0}$ は任意であり、重み保存は仮定しない。
+関係式への代入から
+\[
+ \partial_aR_i+f_x\partial_xR_i+f_y\partial_yR_i+f_z\partial_zR_i=0
+ \quad\text{in }A_{a_0}
+\]
+が必要となる。これは通常の一次変形を導分で割る記述
+\cite[Section~91.2]{Stacks08S3}の直接的な表示である。
+
+$A_{a_0}$ は重み付き同次代数であり、$\partial_aR_i$ の重みは三である。
+従って上式の重み三成分だけを取ると、$f_x,f_y$ の重み一成分と
+$f_z$ の重み二成分しか残らない。これらはまさに
+式\eqref{eq:fivefold-ga-eight-changes}の八変化である。
+従って $v(a_0)$ が $T(a_0)$ の像に属することが必要となり、命題に反する。
+高い次数の座標変換も、異なる重みの座標変換も、この重み零の障害を消せない。
+一次で非自明なので形式的な定数族との同型も存在しない。
+\end{proof}
+
+\subsection{基底を混ぜた抽象的な積表示も存在しないこと}
+
+\begin{lemma}\label{lem:fivefold-artin-product-section}
+$B=\C[[u_1,\ldots,u_d]]$、$D$ を有限次元局所 $\C$ 代数、
+$D_{\mathrm{red}}=\C$ とする。$B\otimes D$ への局所連続写像
+$j:B\to B\otimes D$ が被約化上で $B$ の自己同型を誘導するとき、
+$B\otimes D$ の自己同型によって $j$ を標準の係数環埋込みへ移せる。
+\end{lemma}
+
+\begin{proof}
+被約基底の自己同型を合成して、$j(u_i)=u_i+n_i$、
+$n_i\in B\otimes\operatorname{rad}(D)$ としてよい。
+$u_i\mapsto j(u_i)$ とし、$D$ の各元を固定する写像は
+$B\otimes D$ の連続自己準同型を与える。
+その極大idealの余接空間への作用は対角ブロックが恒等である三角行列となる。
+従って完備性とNakayamaの補題から全射であり、Noether環の全射自己準同型なので
+同型である。この同型の逆を合成すればよい。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-ga-nonisotrivial}の積表示に関する主張]
+全完成環は定理\ref{thm:fivefold-qstar-negative-local}により
+$B=\C[[s_1,\ldots,s_{14},t]]$ 上の相対代数で、その被約化は $B$ である。
+仮に抽象的な同型 $\Phi:\widehat{\mathcal O}\simeq B\otimes D$ があれば、
+元の係数環 $B$ の像は補題の $j$ を与える。
+補題で同型を調整すると $\Phi$ は $B$ 線形にできる。
+$s_1=\cdots=s_{14}=t=0$ で特殊化すれば $D\simeq A_{a_0}$ である。
+さらに $s_1=\cdots=s_{14}=0$、$t^2=0$ とすると
+$A_{a_0+\epsilon}\simeq A_{a_0}\otimes\C[\epsilon]/(\epsilon^2)$ となり、
+既に証明した一次変形の非自明性に反する。
+\end{proof}
+
+\paragraph{確認範囲と再現.}
+\path{scripts/verify_fivefold_ga_artin_variation.py} と
+\path{certificates/fivefold_ga_artin_variation.json} は、既存の全局所環証明書の
+有理行列から微分、全八変化、二つの階数、有限体小行列式、有理左零化ベクトルを再生成する。
+入力行列の出典とSHA256も保持する。$a=3$ でも同じ代数的階数を照合するが、
+これを前節の全Poisson定理の開集合への所属証明には使わない。
+独立な確認として、十元基底による全三十個の非同次生成元変化を、
+三つの重み三関係と九つの重み四関係の全てに作用させる。
+この $120\times30$ 行列は $a=2$ で階数十二、パラメータ微分を加えると階数十三である。
+この確認では係数の微分も別の記号微分で計算する。
+本節は一般非自明性を決定するもので、全パラメータの代数同型分類、
+特殊値の全局所環、$b_*$ の準素分解は決定していない。

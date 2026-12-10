@@ -1,10 +1,11 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-10 / v0.56
-\section{第三S型成分の共通境界における正則形式枝}
+% 2026-12-10 / v0.58
+\section{第三S型成分の共通境界における正則完成}
 \label{sec:fivefold-s3-boundary}
 
 本節では $C^{S,3}_{15}$ の $b_*$ における一つの正則十五次元形式枝を構成する。
-同成分の完成全体がこの一枝だけからなることは主張しない。
+定理\ref{thm:fivefold-bstar-six-branches-exhaustive}の全六枝の尽性により、
+同成分の完成全体はこの一枝だけからなることも確定する。
 九法座標、全横断完成環 $A=\C[[x_0,\ldots,x_8]]/I$、
 重み $w=(1,4,2,2,1,1,0,0,-1)$ は
 第\ref{sec:fivefold-qstar-boundary-local}節と同じものを用いる。
@@ -183,7 +184,7 @@ $1\le j\le7$ の重みは全て非負である。一方、$c$ だけの非定数
 上の全形式枝の存在や最小素性の証明には不要である。
 正負両重みを持つため、七つの混合形式級数全体が有限次数で止まるとは主張しない。
 
-\subsection{指定された既知枝との五つの全交叉}
+\subsection{五つの通過成分との全交叉}
 
 \begin{corollary}\label{cor:fivefold-s3-boundary-intersections}
 上の $S3$ 形式枝と、定理\ref{thm:fivefold-boundary-two-smooth-surfaces}の
@@ -192,14 +193,17 @@ Ga枝、二つの十四次元成分の各完成とのscheme交叉は次の通り
 \[
 \begin{array}{c|c|c}
  \text{相手}&\C[[a,c]]\text{ 内の交叉イデアル}&\text{全交叉環}\\\hline
- \text{第一Sp指定枝}&(a,c)&\C[[s_1,\ldots,s_{13}]]\\
- \text{トーラス指定枝}&(a,c)&\C[[s_1,\ldots,s_{13}]]\\
- \text{Ga指定枝}&(a)&\C[[s_1,\ldots,s_{13},c]]\\
+ \text{第一Sp枝}&(a,c)&\C[[s_1,\ldots,s_{13}]]\\
+ \text{トーラス枝}&(a,c)&\C[[s_1,\ldots,s_{13}]]\\
+ \text{Ga枝}&(a)&\C[[s_1,\ldots,s_{13},c]]\\
  C^{q,1}_{14}&(c,a^2)&\C[[s_1,\ldots,s_{13},a]]/(a^2)\\
  C^{q,2}_{14}&(c,a^2)&\C[[s_1,\ldots,s_{13},a]]/(a^2)
 \end{array}
 \]
-従って $b_*$ には少なくとも四つの相異なる正則十五次元形式枝が存在する。
+これら四つの正則十五次元形式枝は相異なる。
+定理\ref{thm:fivefold-bstar-six-branches-exhaustive}を合わせると、
+十五次元形式枝はこの四つで尽くされ、
+表は各被約大域成分の完成全体同士の通常の交叉を与える。
 \end{corollary}
 
 \begin{proof}
@@ -224,6 +228,9 @@ $x_3=a^2$ により残るイデアルは $(a^2)$ となる。
 実有理曲線の負係数の消滅次数、両軸の全Jacobi恒等式、二つの群補正、
 軌道を加えた階数十五、十四次元二枝との全軸交叉を有理係数で再計算する。
 全形式グラフと最小素の認識には上記の形式逆写像および全局所次元を用いる。
-$C^{S,3}_{15}$ の完成全体の単枝性、他の大域成分の別形式枝、
-必要平面 $\mathfrak p+(x_8)$ の実現・非実現、全 $b_*$ 環の準素構造は
-この構成だけでは決まらない。形式証明器および外部査読による確認は行っていない。
+$C^{S,3}_{15}$ を含む全六通過成分の完成の単枝性は
+定理\ref{thm:fivefold-bstar-six-branches-exhaustive}で証明する。
+必要平面 $\mathfrak p+(x_8)$ の正則枝としての非実現は
+系\ref{cor:fivefold-bstar-no-residual-regular-branch}による。
+全被約環と全十五組の通常交叉は確定するが、全 $b_*$ 環の準素生成元・埋込素・nilの詳細は未決である。
+形式証明器および外部査読による確認は行っていない。

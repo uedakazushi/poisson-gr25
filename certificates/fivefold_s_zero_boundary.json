@@ -1,0 +1,1209 @@
+{
+  "date": "2026-12-10",
+  "version": "v0.58",
+  "field": "Q[t] and Q(iota), iota^2=-1",
+  "source_sha256": {
+    "scripts/verify_fivefold_s_zero_boundary.py": "e4e619700029198e5fea29dbe8351e2d38bbb20481fa310c48d3de62e0182bd9",
+    "scripts/verify_fivefold_s_fixed_decomposition.py": "0cc66f22ae2d83f87138aec01e287e4a2dad0ca387e1bfbf8e184e474860388c",
+    "scripts/verify_fivefold_s_torus_moduli.py": "21a5bb9844636bdc5991293f42a02a070a9b7426911239ed68b7b0d9693ce485",
+    "scripts/verify_fivefold_qstar_boundary_groups.py": "38b9e3aa7fce3ee813c0abdaea6a5761acc6bc9de969ddc2e70c536dd139c87a"
+  },
+  "pencil": "c*E43+i*E73; [c:i] in P1, (c,i)!=(0,0)",
+  "entire_Jacobi_differential": {
+    "all126_directions": true,
+    "S_weight_blocks": [
+      {
+        "shape": [
+          3,
+          2
+        ],
+        "compressed_matrix_sha256": "ba237df8658c7036a8379c59d7c6e38e0e0932b1c86f15238e72427edf48caf2",
+        "left_transform_sha256": "3f11ff4a58c98cedf566c61d0720f3332aabd02750e5c7712c50635a2990a50b",
+        "right_transform_sha256": "1348e8001c831f3a716f07254f9fbbb253153385e980de9f8a41b81e1919cd1b",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 2,
+        "monic_diagonal": [
+          "1",
+          "t - 2"
+        ],
+        "weight": [
+          -3,
+          -1
+        ],
+        "Euler_indices": [
+          115,
+          122
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          1,
+          1
+        ],
+        "compressed_matrix_sha256": "e4416090f66efce9cf20dae8ed69868370c47d4060da79c58c8421ec9a625b2f",
+        "left_transform_sha256": "98a74302d8fed0f0e4992ae14f00ed94759d20c73ffd8ef4d02c31635b921663",
+        "right_transform_sha256": "e28610836ab702cd35495751839961e9fae54fec4ee18dc4b314862c18c3d104",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 1,
+        "monic_diagonal": [
+          "t - 2"
+        ],
+        "weight": [
+          -3,
+          1
+        ],
+        "Euler_indices": [
+          124
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          5,
+          3
+        ],
+        "compressed_matrix_sha256": "25d2feedff55c883af936c0e97c4e2736cccd61f40aeb98b1f9df3f78ab5d12b",
+        "left_transform_sha256": "dcc3c8c27d571ba195610ef7398bf56313a0a0e43517a3570d4c844646d8d77e",
+        "right_transform_sha256": "652666921328ab2ae7614bcca8485a389144f40679c54d0be25196c71de0722d",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 3,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "t - 1"
+        ],
+        "weight": [
+          -2,
+          -2
+        ],
+        "Euler_indices": [
+          50,
+          111,
+          113
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          9,
+          7
+        ],
+        "compressed_matrix_sha256": "f8499940f49039ade9a8e15190b1a71eb76a3fc878b4968bbb4b5d1fc5c32592",
+        "left_transform_sha256": "87d6d5f01420727857f381c3b9b00449d87aa760e85dc4f9f88c46ece2aacbab",
+        "right_transform_sha256": "9b2e4ee052c103073b7e891bfc7fa715044d65d0a74c987b5239d04ad543e38a",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 6,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "t - 1",
+          "t**2 - t",
+          "0"
+        ],
+        "weight": [
+          -2,
+          0
+        ],
+        "Euler_indices": [
+          85,
+          105,
+          114,
+          116,
+          118,
+          121,
+          123
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          3,
+          2
+        ],
+        "compressed_matrix_sha256": "060efc771dd8a063d822e841d56661a5bd218b0a9dd7001c3f96a06678b4c334",
+        "left_transform_sha256": "20cef8b2be185e69cbb7d036c805109f96132b128309813853ee9cf302855513",
+        "right_transform_sha256": "4cab747021c2d4aa17429ff6b299d8245975d1f48035ac44dfa288add1321a94",
+        "left_transform_determinant": "1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 2,
+        "monic_diagonal": [
+          "1",
+          "1"
+        ],
+        "weight": [
+          -2,
+          2
+        ],
+        "Euler_indices": [
+          120,
+          125
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          6,
+          4
+        ],
+        "compressed_matrix_sha256": "831281f983dac2e7c6a881a65181a93ba858a7699ecd207229a429eab5e0844b",
+        "left_transform_sha256": "6954ae32af252dbfd9d08b474919819b52b9c5a9d5643504d6172fdbcb856ca0",
+        "right_transform_sha256": "6a899a981016dab63cd5fef6c6879ae399b95f9187843036af5e1867798568de",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "-1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 3,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight": [
+          -1,
+          -3
+        ],
+        "Euler_indices": [
+          37,
+          39,
+          46,
+          48
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          17,
+          13
+        ],
+        "compressed_matrix_sha256": "8fe5d533ded30d62f26529731dc115bbba003ad5806255fa0aa530c827cfb463",
+        "left_transform_sha256": "9e063493034ab6c261350493766f980f525d5d938b3a21d0f953d2219d329b3c",
+        "right_transform_sha256": "4128eb60d2fb8d0148b8c9d6f6e52885eb63a3f42175992448c01f09d2110fd6",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "-1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 10,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight": [
+          -1,
+          -1
+        ],
+        "Euler_indices": [
+          44,
+          49,
+          51,
+          53,
+          72,
+          74,
+          81,
+          83,
+          92,
+          94,
+          101,
+          103,
+          112
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          15,
+          11
+        ],
+        "compressed_matrix_sha256": "5a8aa3a4befa8c1c8e0b26205cdca99a4979abff5a97c7c0e84795127e8f7924",
+        "left_transform_sha256": "f06df82f48031ab3047ae3933b15945cf8406757678fef33212f62a43116b889",
+        "right_transform_sha256": "f915b3219144e59528d2e31c88a60408b45fb82a3bb6e63121cd25194fdbeac6",
+        "left_transform_determinant": "1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 10,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "t**3 + 11*t**2/4 + 3*t/2",
+          "0"
+        ],
+        "weight": [
+          -1,
+          1
+        ],
+        "Euler_indices": [
+          55,
+          79,
+          84,
+          86,
+          88,
+          99,
+          104,
+          106,
+          108,
+          117,
+          119
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          4,
+          2
+        ],
+        "compressed_matrix_sha256": "b3832fcbdd82b7057c02baed2253f1b824f78a55becc97dbe438cc8400a1deed",
+        "left_transform_sha256": "c2e6fe160feb829118ee6163112b45b2068e9fe0f14a194529c0e6ca7436035c",
+        "right_transform_sha256": "4cab747021c2d4aa17429ff6b299d8245975d1f48035ac44dfa288add1321a94",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 2,
+        "monic_diagonal": [
+          "1",
+          "1"
+        ],
+        "weight": [
+          -1,
+          3
+        ],
+        "Euler_indices": [
+          90,
+          110
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          1,
+          1
+        ],
+        "compressed_matrix_sha256": "1ed356200e0b670c18a79b48fff71910b2d483c149ca54bd20660ba8d887dc71",
+        "left_transform_sha256": "e28610836ab702cd35495751839961e9fae54fec4ee18dc4b314862c18c3d104",
+        "right_transform_sha256": "e28610836ab702cd35495751839961e9fae54fec4ee18dc4b314862c18c3d104",
+        "left_transform_determinant": "1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 1,
+        "monic_diagonal": [
+          "t + 1"
+        ],
+        "weight": [
+          0,
+          -4
+        ],
+        "Euler_indices": [
+          36
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          12,
+          10
+        ],
+        "compressed_matrix_sha256": "298d2ebbcd827d8cb8f2fd52ba096b97f769e070ed94866d9c8182510d4b65fb",
+        "left_transform_sha256": "9c3d370e018a0cb7c96f5d881f7defdf0ee3654e2f8883aa0c7ffbe8d3fa4248",
+        "right_transform_sha256": "4806435ee646af520cae47d7918b15343dfd605f1cde7678dedd4adac05b8f9f",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 7,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "t**2 + 2*t + 1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight": [
+          0,
+          -2
+        ],
+        "Euler_indices": [
+          12,
+          14,
+          27,
+          29,
+          38,
+          40,
+          42,
+          47,
+          71,
+          91
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          18,
+          16
+        ],
+        "compressed_matrix_sha256": "82e6f3e22278b12b095768ee8b599de57f48497adb96acaf194979bdebaea678",
+        "left_transform_sha256": "d7dedf24e0069c73713131a0935e6aacda17020c75ee3207ff132e49e676663f",
+        "right_transform_sha256": "eeafdd36beac65bc371c2449723635a57d7598c7c26e6300311c5d4b6a98261a",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 11,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "t + 1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight": [
+          0,
+          0
+        ],
+        "Euler_indices": [
+          19,
+          34,
+          43,
+          45,
+          52,
+          54,
+          62,
+          64,
+          73,
+          75,
+          77,
+          82,
+          93,
+          95,
+          97,
+          102
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          10,
+          9
+        ],
+        "compressed_matrix_sha256": "d99542a022372ced9fe08dd78bdad072e10912a5c49790b8f97f2578921daa7b",
+        "left_transform_sha256": "9c257992748b871538b228cae09bfb2d03540a52a93561e7a8d98a7f7867ed5e",
+        "right_transform_sha256": "2009a54628287b839b6245f0eca71a31b2abd19b423db3eaab509c88c87e5d20",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "-1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 7,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "t**3 + 2*t**2 + 2*t + 1",
+          "0",
+          "0"
+        ],
+        "weight": [
+          0,
+          2
+        ],
+        "Euler_indices": [
+          69,
+          78,
+          80,
+          87,
+          89,
+          98,
+          100,
+          107,
+          109
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          6,
+          4
+        ],
+        "compressed_matrix_sha256": "831281f983dac2e7c6a881a65181a93ba858a7699ecd207229a429eab5e0844b",
+        "left_transform_sha256": "6954ae32af252dbfd9d08b474919819b52b9c5a9d5643504d6172fdbcb856ca0",
+        "right_transform_sha256": "6a899a981016dab63cd5fef6c6879ae399b95f9187843036af5e1867798568de",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "-1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 3,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight": [
+          1,
+          -3
+        ],
+        "Euler_indices": [
+          6,
+          11,
+          21,
+          26
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          17,
+          13
+        ],
+        "compressed_matrix_sha256": "cb681c3ba2024eb047562a0b985348dc6ad17a1dd5993588899a55972947225c",
+        "left_transform_sha256": "4d06957864deec67dabcbb3869545bd816da7320fd1bfc4fc3d5aab5bbcbe4a6",
+        "right_transform_sha256": "b47e7bfc9e1b8660adcc6b1db8f2618ad13e76aedff7245f84ff068aff5fc562",
+        "left_transform_determinant": "1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 10,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "t",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight": [
+          1,
+          -1
+        ],
+        "Euler_indices": [
+          8,
+          10,
+          13,
+          15,
+          17,
+          23,
+          25,
+          28,
+          30,
+          32,
+          41,
+          56,
+          61
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          15,
+          11
+        ],
+        "compressed_matrix_sha256": "1307c80ac656e990de0754ac887429fde04be0246494911d29ac91016f0a4e8d",
+        "left_transform_sha256": "9edb8f5c7e96271674d8223824be3868ea3488ac77e8f61cd36a246daef81dea",
+        "right_transform_sha256": "2c84727dcc213e6d8a59e6e794c4466d61fcd58cac26aea849c6cc255e65e3e3",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "-1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 10,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "t**3 + 11*t**2/6 + 2*t/3",
+          "0"
+        ],
+        "weight": [
+          1,
+          1
+        ],
+        "Euler_indices": [
+          18,
+          20,
+          33,
+          35,
+          58,
+          60,
+          63,
+          65,
+          67,
+          76,
+          96
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          4,
+          2
+        ],
+        "compressed_matrix_sha256": "b3832fcbdd82b7057c02baed2253f1b824f78a55becc97dbe438cc8400a1deed",
+        "left_transform_sha256": "c2e6fe160feb829118ee6163112b45b2068e9fe0f14a194529c0e6ca7436035c",
+        "right_transform_sha256": "4cab747021c2d4aa17429ff6b299d8245975d1f48035ac44dfa288add1321a94",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 2,
+        "monic_diagonal": [
+          "1",
+          "1"
+        ],
+        "weight": [
+          1,
+          3
+        ],
+        "Euler_indices": [
+          68,
+          70
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          5,
+          3
+        ],
+        "compressed_matrix_sha256": "25d2feedff55c883af936c0e97c4e2736cccd61f40aeb98b1f9df3f78ab5d12b",
+        "left_transform_sha256": "dcc3c8c27d571ba195610ef7398bf56313a0a0e43517a3570d4c844646d8d77e",
+        "right_transform_sha256": "652666921328ab2ae7614bcca8485a389144f40679c54d0be25196c71de0722d",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 3,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "t - 1"
+        ],
+        "weight": [
+          2,
+          -2
+        ],
+        "Euler_indices": [
+          1,
+          7,
+          22
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          9,
+          7
+        ],
+        "compressed_matrix_sha256": "12ad5f42609f8406195134d62380b0455dc616bbd15b1a1504ead4b53affa0b4",
+        "left_transform_sha256": "4634465f7e14675d795f7cddecee07deca38acb08a6e79df253cb105fdb37174",
+        "right_transform_sha256": "2d99065d2b6b5381f00bea3b2009c2f7472fde026fcd614bc5af7484bc2c4323",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 6,
+        "monic_diagonal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "t - 1",
+          "t - 1",
+          "0"
+        ],
+        "weight": [
+          2,
+          0
+        ],
+        "Euler_indices": [
+          3,
+          5,
+          9,
+          16,
+          24,
+          31,
+          57
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          3,
+          2
+        ],
+        "compressed_matrix_sha256": "dc6ae73f45abf0bbae3cbab12f1e586f1b954eb5e903e2e59e0765b402a7b4cb",
+        "left_transform_sha256": "e0c8d2e63fa76d6cbc2bbeb6083e55f2c7c3469d9ae821ec61459b80371c5085",
+        "right_transform_sha256": "1348e8001c831f3a716f07254f9fbbb253153385e980de9f8a41b81e1919cd1b",
+        "left_transform_determinant": "1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 2,
+        "monic_diagonal": [
+          "1",
+          "t"
+        ],
+        "weight": [
+          2,
+          2
+        ],
+        "Euler_indices": [
+          59,
+          66
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          3,
+          2
+        ],
+        "compressed_matrix_sha256": "80879bb99dd0cc6d8e89d49848b2f7365bd0438d07e07650aa5c3ad946f62a99",
+        "left_transform_sha256": "5b50ee6118711f043d2b7578f5bb8a37648ce49175b066232a10ad5729a3f53d",
+        "right_transform_sha256": "1348e8001c831f3a716f07254f9fbbb253153385e980de9f8a41b81e1919cd1b",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 2,
+        "monic_diagonal": [
+          "1",
+          "t - 1/2"
+        ],
+        "weight": [
+          3,
+          -1
+        ],
+        "Euler_indices": [
+          0,
+          2
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      },
+      {
+        "shape": [
+          1,
+          1
+        ],
+        "compressed_matrix_sha256": "20cbaf42105aa2edb94c46fa9ae2b701fa851b39ccd4b70867dac07a11183a9b",
+        "left_transform_sha256": "98a74302d8fed0f0e4992ae14f00ed94759d20c73ffd8ef4d02c31635b921663",
+        "right_transform_sha256": "e28610836ab702cd35495751839961e9fae54fec4ee18dc4b314862c18c3d104",
+        "left_transform_determinant": "-1",
+        "right_transform_determinant": "1",
+        "exact_left_times_matrix_times_right_equals_diagonal": true,
+        "both_transforms_unimodular_over_Q_t": true,
+        "nonzero_diagonal_rank": 1,
+        "monic_diagonal": [
+          "t - 1/2"
+        ],
+        "weight": [
+          3,
+          1
+        ],
+        "Euler_indices": [
+          4
+        ],
+        "constant_rational_row_compression_both_spans_checked": true
+      }
+    ],
+    "different_weights_have_disjoint_coefficient_support": true,
+    "generic_rank": 104,
+    "generic_tangent_dimension": 22,
+    "maximal_nonzero_minor_ideal_generator_up_to_Q_unit": "t**5*(t - 2)**2*(t - 1)**6*(t + 1)**5*(t + 2)*(2*t - 1)**2*(2*t + 1)*(3*t + 4)*(4*t + 3)*(t**2 + t + 1)",
+    "polynomial_affine_discriminant_degree": 26,
+    "affine_specializations": [
+      {
+        "name": "generic",
+        "t": "3",
+        "tangent_dimension": 22
+      },
+      {
+        "name": "zero",
+        "t": "0",
+        "tangent_dimension": 27
+      },
+      {
+        "name": "one",
+        "t": "1",
+        "tangent_dimension": 28
+      },
+      {
+        "name": "minus_one",
+        "t": "-1",
+        "tangent_dimension": 26
+      },
+      {
+        "name": "two",
+        "t": "2",
+        "tangent_dimension": 24
+      },
+      {
+        "name": "half",
+        "t": "1/2",
+        "tangent_dimension": 24
+      },
+      {
+        "name": "minus_two",
+        "t": "-2",
+        "tangent_dimension": 23
+      },
+      {
+        "name": "minus_half",
+        "t": "-1/2",
+        "tangent_dimension": 23
+      },
+      {
+        "name": "minus_three_quarters",
+        "t": "-3/4",
+        "tangent_dimension": 23
+      },
+      {
+        "name": "minus_four_thirds",
+        "t": "-4/3",
+        "tangent_dimension": 23
+      }
+    ],
+    "irreducible_nonreal_resonance": {
+      "polynomial": "t**2 + t + 1",
+      "tangent_dimension": 23
+    },
+    "infinity_tangent_dimension": 27,
+    "infinity_justification": "W swaps E43 and E73; all126 action is invertible",
+    "no_other_complex_resonance_parameters": true
+  },
+  "whole_groups_and_isomorphisms": {
+    "all15_orbit_differential": {
+      "shape": [
+        20,
+        15
+      ],
+      "compressed_matrix_sha256": "481968d63bacebbc43294ee2289b1b97d7bf6e5e29745b2e52a795277b43115f",
+      "left_transform_sha256": "ad46365bb4711035f6c44b3ebb3560a6b881613e13d8cfb90e2d5fa9424b5e23",
+      "right_transform_sha256": "bfc619e4782a4f50a8dcc22ad7be9a4864dff7952e7c6fdcbcb8e72c5c71e585",
+      "left_transform_determinant": "1",
+      "right_transform_determinant": "-1",
+      "exact_left_times_matrix_times_right_equals_diagonal": true,
+      "both_transforms_unimodular_over_Q_t": true,
+      "nonzero_diagonal_rank": 12,
+      "monic_diagonal": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "t - 1",
+        "t**2 - t",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "generic_G_Lie_kernel": [
+      [
+        [
+          5,
+          "1"
+        ]
+      ],
+      [
+        [
+          12,
+          "1"
+        ]
+      ],
+      [
+        [
+          13,
+          "5"
+        ],
+        [
+          14,
+          "1"
+        ]
+      ]
+    ],
+    "extra_Lie_indices_at_zero": [
+      6
+    ],
+    "extra_Lie_indices_at_one": [
+      3,
+      7
+    ],
+    "infinity_full126_dimensions": [
+      27,
+      11,
+      11
+    ],
+    "root_subgroups": [
+      {
+        "Lie_index": 5,
+        "parameter": null,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "S_character": "vv**2",
+        "full_Euler_action_fixes_point": true
+      },
+      {
+        "Lie_index": 6,
+        "parameter": 0,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "S_character": "vv/ss",
+        "full_Euler_action_fixes_point": true
+      },
+      {
+        "Lie_index": 0,
+        "parameter": "infinity",
+        "matrix": [
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0"
+          ]
+        ],
+        "S_character": "ss*vv",
+        "full_Euler_action_fixes_point": true
+      },
+      {
+        "Lie_index": 3,
+        "parameter": 1,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "S_character": "ss**2",
+        "full_Euler_action_fixes_point": true
+      },
+      {
+        "Lie_index": 7,
+        "parameter": 1,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "S_character": "ss**(-2)",
+        "full_Euler_action_fixes_point": true
+      }
+    ],
+    "zero_and_infinity_unipotent_radicals_abelian": true,
+    "one_SL2_root_bracket_checked": true,
+    "all_pencil_Poisson_and_S_fixed": true,
+    "torus_scalar_Weyl_shear_actions_all_Euler_checked": true,
+    "S_is_maximal_torus": "the S-centralizer in the full stabilizer Lie algebra is exactly Lie(S)",
+    "full_G_and_H_isomorphism_condition": "[c:i] is equal to [cprime:iprime] or [iprime:cprime]",
+    "full_G_stabilizers": {
+      "outside_zero_one_minus_one_infinity": "S semidirect U41; connected",
+      "zero": "S semidirect (U41 x U(E31+E40)); connected",
+      "infinity": "S semidirect (U41 x U(E01-E43)); connected",
+      "one": "group generated by S, U41 and SL2 on span(e0,e3); connected",
+      "minus_one": "(S semidirect U41) semidirect mu2"
+    },
+    "minus_one_finite_generator": [
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "I",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "I",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-I"
+      ]
+    ],
+    "minus_one_generator_square_is_minus_I": true,
+    "minus_one_finite_action": "(s,v,u) -> (s^-1,v,-u)",
+    "whole_H_stabilizer": "whole_G_stabilizer x Gm via (T_chi,chi^-1)",
+    "normalizer_reduction_uses_maximal_tori_not_equality_of_identity_component_to_S": true
+  },
+  "generic_Poisson_rank": {
+    "endpoints_square_zero_identically": true,
+    "affine_evaluation": [
+      2,
+      3,
+      5,
+      7,
+      11
+    ],
+    "mixed_Pfaffian": "-84*t",
+    "rank4_exactly_when": "c*i != 0",
+    "rank2_exactly_when": "[c:i] in {[0:1],[1:0]}"
+  },
+  "H_saturated_zero_locus": {
+    "irreducible_closure_dimension": 13,
+    "generic_G_and_H_orbit_dimension": 12,
+    "rational_G_and_H_quotient": "C(t+1/t)",
+    "all_orbit_dimensions_at_most": 12,
+    "bstar_not_in_closure": true,
+    "exclusion_reason": "the rank<=12 full H orbit locus is closed, whereas bstar has H orbit dimension13"
+  },
+  "scope": {
+    "full126_tangent_resonances_all_parameters": true,
+    "full_groups_including_finite_parts": true,
+    "whole_G_H_isomorphisms_between_pencil_points": true,
+    "full_completed_local_ideals_determined": false,
+    "all_passing_global_components_classified": false,
+    "tangent_dimensions_are_local_dimensions": false,
+    "Fitting_multiplicities_are_Poisson_primary_multiplicities": false
+  }
+}

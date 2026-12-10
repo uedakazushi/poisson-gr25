@@ -1,6 +1,6 @@
 # S 固定全根基・被約飽和と二つの新成分
 
-2026-12-10 / v0.57
+2026-12-10 / v0.58
 
 証明の正本は `papers/sections/fivefold-s-fixed-decomposition.tex`。全式・有限認証は `scripts/verify_fivefold_s_fixed_decomposition.py` と `certificates/fivefold_s_fixed_decomposition.json`。本ノートは再開に必要な座標と未解決点をまとめる。
 
@@ -77,8 +77,14 @@ python scripts/verify_fivefold_s_fixed_decomposition.py --singular /path/to/Sing
 
 `Singular` が PATH にあれば `--singular` は不要。配布済み runtime を使う場合はその共有ライブラリのディレクトリを LD_LIBRARY_PATH に加える。証明書再生成時のみ `--write`。標準 Euler 模型から全39式と全126階数を再計算し、通常実行では既存証明書と完全一致を検証する。今回の検証は exact QQ の計算・原稿の同変復元証明であり、形式証明器による検証ではない。
 
-次は、S3/S4 の `D=0,c+2i=0` 交叉、`ci(c−i)(c+i)=0` の外側、さらに17素の境界における全準素構造・埋込素を扱う。全根基の尽性と一般環を、これら全特殊層の厚みや他の大域成分の不存在へ外挿しない。
+S3/S4 の `D=0,c+2i=0` を含む指定五非零交叉は、下記の全完成環まで決定済みである。
+次は零パラメータの全局所ideal、表示族外の特殊層、17素の境界における全準素構造・埋込素を扱う。
+全根基の尽性と一般環を、未決の特殊層の厚みや他の大域成分の不存在へ外挿しない。
 
-## 非零境界層の全完成環への接続
+## 全局所構造と境界への接続
 
-[旧型/S2・S1/S2](fivefold_s_pair_local.md)、[S3/S4・S4/S5とS4特別値](fivefold_s_intersections.md)、[S2/S4](fivefold_s24_local.md) は全126方向の完成環を決定した。指定五交叉層とS4のt=1を一般点の結論から外挿せず、全固定idealの別pivotと全同変分解で証明している。零パラメータと表示族外は未決である。
+[旧型/S2・S1/S2](fivefold_s_pair_local.md)、[S3/S4・S4/S5とS4特別値](fivefold_s_intersections.md)、[S2/S4](fivefold_s24_local.md) は全126方向の完成環を決定した。指定五交叉層とS4のt=1を一般点の結論から外挿せず、全固定idealの別pivotと全同変分解で証明している。
+
+[零境界pencil](fivefold_s_zero_boundary.md) `cE43+iE73` では、全G/H同型 `t~1/t`、有限部分を含む全群、全126接階数の正確な十二例外点を決定した。一般全接次元22、軌道次元12で、十法方向のうち七つは非零S重みを持つ。従ってこの固定チャートだけでは零境界の全完成局所idealは決まらない。
+
+[b*の全六枝](fivefold_s45_boundary.md) は負軸の全接錐と符号付き曲線によって尽くされた。S3完成は正則十五次元の一枝だけからなり、S4/S5はb*を含まない。この全被約尽性と、未決の全b*準素生成元・埋込構造を区別する。

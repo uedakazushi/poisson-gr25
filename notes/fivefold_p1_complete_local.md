@@ -1,6 +1,6 @@
 # P1の全局所環と第三の新S型成分
 
-2026-12-10 / v0.57
+2026-12-10 / v0.58
 
 ## 確定した結論
 
@@ -40,9 +40,9 @@ raw exterior actionと実射影作用を区別する。λのsimilitudeはtなの
 
 新S3成分の通常定数交叉は全W0。七線形等方方向と五評価方向の微分が、Qの評価点(2,3,5,7,11)でrank10となることから優越性を証明する。全定数収縮と被約成分idealの消滅を使い、有限標本の下界だけで交叉を推測しない。
 
-境界トーラス `diag(s,s,1,s^−1,s^−1)` とPoissonスカラーs²により、P1からb*へ全Euler多項式収縮がある。さらにdiag(1,s²,s⁻¹,1,s⁻²)によるb*→p_a収縮とp_a≃p_oの全Euler共役を確認した。従ってb*,p_a,p_oの三点に新S3成分が通り、各既知通過成分の下界は6。b*全局所次元15・非被約・非CMという既存結果は保持し、全準素構造は未決。
+境界トーラス `diag(s,s,1,s^−1,s^−1)` とPoissonスカラーs²により、P1からb*へ全Euler多項式収縮がある。さらにdiag(1,s²,s⁻¹,1,s⁻²)によるb*→p_a収縮とp_a≃p_oの全Euler共役を確認した。従ってb*,p_a,p_oの三点に新S3成分が通る。[全六枝の尽性](fivefold_s45_boundary.md)により、b*の全通過成分はSp1・Torus・Ga・S3と14次元二成分の正確六つで、各被約成分の完成全体は一つの正則枝である。p_a,p_oでは既知通過成分の下界6に留まる。b*の全Poisson環は次元15・重複度13・非被約・非CMであり、全非被約準素構造は未決。
 
-三つの新S型を合わせると大域成分下界は43、既知rank4のq*通過42。認証済み43成分内でQ000包含39、全W0包含34が正確。旧S成分の二形式枝も保持されるのでq*の全被約形式成分下界は43。大域・形式成分数を同一視せず、五様体の全尽性は未決。
+S4/S5を含む [全S固定分解](fivefold_s_fixed_decomposition.md) まで合わせると大域成分下界は45、既知rank4の全44成分はq*を通る。認証済み45成分内でQ000包含41、全W0包含36が正確。旧S成分の二形式枝も保持されるのでq*の全被約形式成分下界は45。大域・形式成分数を同一視せず、五様体の全尽性は未決。
 
 ## 再現と次の課題
 
@@ -52,4 +52,4 @@ python scripts/verify_fivefold_p1_complete_local.py
 
 [検証器](../scripts/verify_fivefold_p1_complete_local.py)・[証明書](../certificates/fivefold_p1_complete_local.json)はmainの入力のみを用いる。新S1/S2の[ノート](fivefold_s_torus_components.md)と、全normalizerの証明を併用する。生成・通常照合と独立点検の実施状況はREPRODUCIBILITY.mdへ記録する。形式証明器による認証ではない。
 
-b*におけるS3の一つの正則15形式枝と既知五枝との全交叉は [S3境界枝](fivefold_s3_boundary.md)、全S固定16方向39式の被約17成分・飽和8成分は [全固定分解](fivefold_s_fixed_decomposition.md)、六S型の一般同型・全群・商体は [一般モジュライ](fivefold_s_torus_moduli.md) で決定した。六S型の五つの非零交叉層は [二node](fivefold_s_pair_local.md)・[二重交叉](fivefold_s_intersections.md)・[S2/S4](fivefold_s24_local.md) で全環を決定した。b*の残る平面の正則枝実現は [排除済み](fivefold_bstar_residual_branch.md)。全S3完成の単枝性、全九法準素構造、零境界、その他の特殊層の群・葉は未決である。
+b*におけるS3の全正則15次元完成と他の五成分との全交叉は [S3境界](fivefold_s3_boundary.md)、六枝の尽性とS4/S5・旧Cbrhoのb*非帰属は [六枝定理](fivefold_s45_boundary.md) による。全S固定16方向39式の被約17成分・飽和8成分は [全固定分解](fivefold_s_fixed_decomposition.md)、六S型の一般同型・全群・商体は [一般モジュライ](fivefold_s_torus_moduli.md) で決定した。六S型の五つの非零交叉層は [二node](fivefold_s_pair_local.md)・[二重交叉](fivefold_s_intersections.md)・[S2/S4](fivefold_s24_local.md) で全環を決定した。b*の全九法非被約準素構造は未決。[零境界pencil](fivefold_s_zero_boundary.md)の全群・同型・接共鳴層は決定したが、その全局所idealとその他の特殊層の群・葉は未決である。

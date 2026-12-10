@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-10 / v0.53
+% 2026-12-10 / v0.58
 \section{共通境界の零固定切片と非正切片の全局所環}
 \label{sec:fivefold-qstar-boundary-zero}
 
@@ -310,7 +310,9 @@ $(1-t^3-t^4+t^5)/(1-t)^3$ であり、表示した形に約分される。
 \]
 であり、上の負面の接平面 $\langle M_8,M_6-2M_7\rangle$ と異なる。
 従って $b_*$ には少なくとも三つの相異なる正則十五次元形式枝がある。
-各大域成分の完成環に他の形式枝がないことまでは、この構成から結論しない。
+第\ref{sec:fivefold-s3-boundary}節の実曲面が第四の枝を与え、
+定理\ref{thm:fivefold-bstar-six-branches-exhaustive}により全形式枝は正確に十五次元四本・十四次元二本となる。
+各大域成分の完成全体も対応する一枝に一致する。
 
 \paragraph{検証と適用範囲.}
 \path{scripts/verify_fivefold_qstar_boundary_zero.py} は、全126方向から法基底と
@@ -319,5 +321,5 @@ $(1-t^3-t^4+t^5)/(1-t)^3$ であり、表示した形に約分される。
 全Jacobi恒等式と原点での単元性を確認する。
 三次・四次の独立な最低次係数、準素交叉、冪零指数も再計算する。
 全環の両包含は上記の実族と形式解の一意性を併用する。
-全 $b_*$ Poisson環の準素分解、全通過形式枝の尽性、全nilradicalは依然として未決であり、
+全通過形式枝の尽性とは別に、全 $b_*$ Poisson環の非被約準素分解・全nilradical・埋込素は未決であり、
 式\eqref{eq:fivefold-boundary-zero-nonpositive-full-rings}の閉切片の厚みを外挿しない。

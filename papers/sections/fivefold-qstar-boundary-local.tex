@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-10 / v0.53
+% 2026-12-10 / v0.58
 \section{共通境界の全九法模型と八次障害}
 \label{sec:fivefold-qstar-boundary-local}
 
@@ -152,7 +152,8 @@ $\dim A=2$ である一方、$\dim\C[x]/K_6=3$ である。
 二平面 $V(\mathfrak a),V(\mathfrak b)$ をそのまま十五次元成分として数えることもできない。
 十四次元成分二つの単枝性・正則性と交叉環の決定は実曲線と群作用による別の結果であり、
 本節の必要初期錐の支持の分解から得たものではない。
-本節は全 $b_*$ 局所環の最小素・埋込素・nilradicalを決定していない。
+全 $b_*$ 局所環の最小素は定理\ref{thm:fivefold-bstar-six-branches-exhaustive}で別に決定する。
+全非被約環の埋込素・nilradicalは未決である。
 \end{remark}
 
 \subsection{残る三次元平面を切る八次式}
@@ -173,6 +174,8 @@ $K'_8=K_6+(x_0^4x_7x_8^3)$ の根基は正確に
 全接錐の被約支持は、この五平面の和集合に含まれる。
 $K'_8$ が八次までの全初期式を生成するとも、全接錐の根基が
 式\eqref{eq:fivefold-boundary-five-necessary-planes}に等しいとも主張しない。
+全接錐の被約支持が四平面に等しいことは、系\ref{cor:fivefold-bstar-four-plane-tangent-support}で
+全形式枝の尽性から証明する。
 \end{proposition}
 
 \begin{proof}
@@ -205,6 +208,8 @@ $K_6\subset\operatorname{in}_{\mathfrak m}(I)$ なので主張の帰属が従う
 $V(\mathfrak a)$ と $V(\mathfrak b)$ を接平面として実現する。
 残る三平面の一つ $V(\mathfrak p+(x_0))$ は、次の零・負切片に現れる
 実二次元法面の接平面となる。
+さらに $V(\mathfrak p+(x_6))$ は第\ref{sec:fivefold-s3-boundary}節の実曲面の接平面であり、
+定理\ref{thm:fivefold-bstar-six-branches-exhaustive}が全四本の十五次元枝と二本の十四次元枝を尽くす。
 接平面の個数から形式枝や大域成分を数える議論は用いない。
 
 \begin{corollary}\label{cor:fivefold-boundary-dimension-from-octic}
@@ -231,4 +236,6 @@ $\dim\C[x]/K'_8=2$ により $\dim A\le2$ である。
 \path{scripts/verify_fivefold_qstar_boundary_octics.py} は八次の全像消去と
 重み一の全Macaulayブロックから追加式を認証する。
 必要台を五平面まで絞る結果と、全局所イデアルの決定は区別する。
-零・負切片の全環と実枝は次節に置き、今後は正負を同時に残す全残余を扱う。
+零・負切片の全環と実枝は次節に置く。
+全被約環の六枝は定理\ref{thm:fivefold-bstar-six-branches-exhaustive}で確定し、
+正負を同時に残す全九法環の非被約準素構造・nilradical・埋込素が残る。

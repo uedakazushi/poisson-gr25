@@ -1,6 +1,6 @@
 # q* の全相対模型・全正模型・既知成分の共通点
 
-2026-12-10 / v0.56
+2026-12-10 / v0.58
 
 再開は [研究方針](../00_research_plan.md) から行う。
 証明の正本は [全相対模型](../papers/sections/fivefold-qstar-full-local.tex)、
@@ -19,7 +19,11 @@ q_*=e_a\wedge e_c+e_d\wedge e_e=E_{125}-E_{103}.
 36成分は全定数空間W0=A10を含む。残る8成分の通常定数交叉は、L/V/L′のΞ8三つ、Fの十次超曲面、E型新16第一のΞ6、E型新16第二と新17成分のΩ8二つ、S型の六次超曲面であり、全て決定済みである（[S型の正規化・導手](fivefold_brho_constants.md)）。
 全大域成分の下界は45であり、未知成分が必ずq*を通ることは未証明である。S型の次数零正規化を成分全体へ有限双有理に延長すると、q*で同成分が少なくとも二つの15次元形式枝を持つことが分かる。従って全Poisson完成環の形式枝数は少なくとも45。正確な枝数や全枝の正則性は未決である。
 [新14二成分](fivefold_qstar_open_fourteen.md)もp_oへの全Euler収縮を介してq*を含む。新二成分の[通常定数交叉](fivefold_qstar_fourteen_constants.md)は全W0。Ga型と六つのS型を含む認証済み全45成分内でQ000包含41・全W0包含36は正確である。[新S1/S2](fivefold_s_torus_components.md)と[P1のS3](fivefold_p1_complete_local.md)は全W0を含み、P1の全環・唯一の通過成分も決定した。
-新14二成分の[全群](fivefold_qstar_fourteen_groups.md)は、第一G=H=Ga²×μ2、第二G=Ga²・H=Ga²⋊μ2で、スカラーのG同型条件はs′=s／±sである。[共通境界](fivefold_qstar_open_local_structure.md)の非定数13次元開軌道では、両被約成分は正則14次元、全交叉はC[[13,u]]/(u²)、被約和集合はA3型となる。Γ13はSp1にも含まれ、開軌道の全Poisson局所次元15・非被約・非CMを得る。[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[九法の六次必要ideal](fivefold_qstar_boundary_local.md)を入力に、零負重み方向を戻した全枝・nilを決める。正切片Qの全正則15点は既知トーラス型C^{0,T}_{15,n}に属し、b_*とp_oにも同成分が通るため、新Ga成分とS3も加え、既知通過成分は少なくとも六つとなる。S3の第四指定正則形式枝と全交叉は [境界枝](fivefold_s3_boundary.md)、新S4/S5を含む固定部の尽性は [全S固定分解](fivefold_s_fixed_decomposition.md) に記す。六次必要台の3次元部分は全横断次元2と一致せず、全初期idealの代用にはしない。
+新14二成分の[全群](fivefold_qstar_fourteen_groups.md)は、第一G=H=Ga²×μ2、第二G=Ga²・H=Ga²⋊μ2で、スカラーのG同型条件はs′=s／±sである。[共通境界](fivefold_qstar_open_local_structure.md)の非定数13次元開軌道では、両被約成分は正則14次元、全交叉はC[[13,u]]/(u²)、被約和集合はA3型となる。
+
+[全六枝の尽性](fivefold_s45_boundary.md)により、b*を通る全大域成分はSp1・Torus・Ga・S3の15次元四成分と14次元二成分に尽きる。各被約成分の完成全体は一つの正則枝であり、全15組の交叉も決定した。S3の全完成と交叉は [境界枝](fivefold_s3_boundary.md) に記す。S4/S5と旧Cbrhoはb*を含まない。b*の全Poisson環は次元15・重複度13・非被約・非CMだが、全非被約環の準素生成元・埋込素・nilの詳細は未決である。p_a,p_oの既知通過成分は依然として少なくとも六つで、尽性は未証明である。
+
+新S4/S5を含む固定部の尽性は [全S固定分解](fivefold_s_fixed_decomposition.md) に記す。[九法の六次必要ideal](fivefold_qstar_boundary_local.md)の3次元部分は全横断次元2と一致せず、全初期idealの代用にはしない。b*での尽性をq*の全局所環へ延長するものではない。
 
 L′の被約成分との通常のscheme交叉も正確にΞ8である。
 L,Vについても非負grading補題を使うと同じ通常のscheme等式が成立する。

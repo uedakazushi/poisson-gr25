@@ -1,0 +1,216 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.58
+\section{共通境界の正則形式枝の尽性}
+\label{sec:fivefold-bstar-branches}
+
+本節では $b_*$ の全九法環
+$A=\C[[x_0,\ldots,x_8]]/I$ において、正則な二次元形式枝を尽くす。
+さらに一次元形式枝は既知の二本だけであることを示す。
+全環の次元は二であり、十三平滑軌道因子を戻すと、それぞれ
+十五次元と十四次元の形式枝になる。
+特異枝も含めた全被約枝の尽性は、第\ref{sec:fivefold-s45-boundary}節で
+本節の軸一意性と負軸の全接錐を組み合わせて得る。
+全準素分解は別の課題である。
+
+\subsection{滑らかな代数的軸を含む形式枝の一意性}
+
+次の補題では、切片を代数化する必要はない。
+後の適用では $X=\mathcal P(Y_5)_{\mathrm{red}}$ とし、
+全Euler空間内の実際の代数的曲線を用いる。
+
+\begin{lemma}\label{lem:fivefold-bstar-smooth-axis-unique-branch}
+$X$ を有限型被約 $\C$ スキーム、$b\in X$ を閉点とする。
+$b$ を通る整曲線 $C\subset X$ が $b$ で滑らかであり、
+その一般点 $\eta_C$ で $X$ が正則であると仮定する。
+このとき $\widehat C_b$ を含む $\widehat X_b$ の形式既約成分は
+正確に一つである。
+\end{lemma}
+
+\begin{proof}
+$B=\mathcal O_{X,b}$、$J=I_{C,b}$ と置く。
+$B$ はexcellentなので $B\to\widehat B$ は正則準同型であり、
+被約性も完備化で保たれる\cite{Stacks07QS,Stacks0AH2}。
+また
+\[
+ \widehat B/J\widehat B=\widehat{B/J}\simeq\C[[t]]
+\]
+だから $\widehat J=J\widehat B$ は素イデアルである。
+その収縮は $J$ であり、局所化した写像
+\[
+                    B_J\longrightarrow\widehat B_{\widehat J}
+\]
+も正則である\cite{Stacks07C0}。仮定より $B_J=\mathcal O_{X,\eta_C}$ は正則で、
+平坦性と正則fiberから $\widehat B_{\widehat J}$ も正則となる
+\cite{Stacks031E}。
+従ってこの局所環は整域であり、$\widehat J$ に含まれる
+$\widehat B$ の最小素は一つだけである。
+これは主張された形式枝の一意性である。
+\end{proof}
+
+ここで $X$ は被約化である。
+全Poisson環が一般軸上で非被約でも、その被約環が正則なら補題を適用できる。
+以下の $L$ 軸と $P_1$ 軸ではこの区別が必要になる。
+
+\subsection{五つの正軸とその通過枝}
+
+命題\ref{prop:fivefold-boundary-exact-signed-slices}の正切片において、
+被約支持は正確に五曲線である。
+それらの九法座標を同じ表にまとめる。
+表中で省略した座標は零である。
+\[
+\begin{array}{c|rrrr|c}
+ &x_0&x_1&x_2&x_3&\text{非零点の全被約環}\\\hline
+ L&0&z&0&0&\C[[s_1,\ldots,s_{15}]]\\
+ Q&0&-z^2&2z&z&\C[[s_1,\ldots,s_{15}]]\\
+ P_0&z&-z^4/4&0&0&\C[[s_1,\ldots,s_{14}]]\\
+ P_{1/2}&z&-3z^4/16&z^2&z^2/2&\C[[s_1,\ldots,s_{14}]]\\
+ P_1&z&-z^4&2z^2&z^2&\C[[s_1,\ldots,s_{15}]]
+\end{array}
+\]
+全正像消去は最大Euler重み六により有限多項式として停止するので、
+各曲線は全百二十六Euler座標で代数的である。
+$L,Q$ はそれぞれ $x_1,x_3$ を、残る三本は $x_0$ を逆座標に持ち、
+$b_*$ でも滑らかである。
+各非零部分は一つの $R$ 軌道である。
+
+\begin{proposition}\label{prop:fivefold-bstar-positive-axis-branches}
+$L,Q,P_1$ のそれぞれの形式完成を含む全Poisson形式枝は、
+正確に一つである。それらは既に構成した第一Sp枝、
+$C^{0,T}_{15,n}$ 枝、$C^{S,3}_{15}$ 枝である。
+$P_0,P_{1/2}$ の形式完成を含む十五次元形式枝は存在しない。
+\end{proposition}
+
+\begin{proof}
+$L$ の非零点では定理\ref{thm:fivefold-boundary-quartic-full-ring}より、
+全環は
+\[
+ \C[[s_1,\ldots,s_{14},t,a,b]]/(a^2,ab,b^2,at,bt)
+\]
+であり、被約環は正則十五次元である。
+$Q$ の非零点は命題\ref{prop:fivefold-boundary-rho-torus-regular}により
+全Poissonスキームの正則十五次元点である。
+$P_1$ の非零点の全環は第\ref{sec:fivefold-p1-complete-local}節より
+$\C[[s_1,\ldots,s_{14},u,v]]/(uv,v^2)$ であり、
+被約環は正則十五次元である。
+従って三曲線に補題\ref{lem:fivefold-bstar-smooth-axis-unique-branch}を適用できる。
+既存の三つの正則形式枝は各軸を実際に含むので、それらが唯一の枝である。
+十三軌道因子の形式分離は、軌道パラメータを零とする全Euler多項式曲線を
+この軸へ送る。従って補題の適用に、九法切片の代数化は使っていない。
+
+$P_0,P_{1/2}$ の非零点では
+定理\ref{thm:fivefold-fourteen-punctured-double-germs}により全局所次元が十四である。
+もし十五次元の形式最小素がこれらの軸を含めば、その収縮に対応する
+大域成分も代数的軸を含む。
+完備化は次元を保ち、最小素への商はその収縮による商の完備化の商なので、
+その大域成分の次元は少なくとも十五である。
+これは軸の非零点の全局所次元十四に反する。
+\end{proof}
+
+\subsection{正則十五次元枝は正確に四つ}
+
+\begin{theorem}\label{thm:fivefold-bstar-exact-four-regular-branches}
+$\widehat{\mathcal P(Y_5)}_{b_*}$ の正則十五次元被約形式枝は正確に四つであり、
+既知の第一Sp枝、$C^{0,T}_{15,n}$ 枝、$C^{q,-}_{15}$ 枝、
+$C^{S,3}_{15}$ 枝で尽くされる。
+それぞれの九法接平面とパラメータの重みは
+\[
+\begin{array}{c|c|c}
+ \text{枝}&\text{接平面}&\text{重み}\\\hline
+ \mathrm{Sp1}&\langle M_1,M_6+2M_7\rangle&(4,0)\\
+ \mathrm{Torus}&\langle2M_2+M_3,M_6-2M_7\rangle&(2,0)\\
+ \mathrm{Ga}&\langle M_8,M_6-2M_7\rangle&(-1,0)\\
+ S3&\langle M_0,M_8\rangle&(1,-1)
+\end{array}
+\]
+である。従って、これらと同じ接平面を持つ別の正則十五次元形式枝も存在しない。
+\end{theorem}
+
+\begin{proof}
+全環の最小素は有限個なので、連結トーラス $R$ は各最小素を保つ。
+正則二次元横断枝の接錐は二平面であり、
+式\eqref{eq:fivefold-boundary-five-necessary-planes}の五平面の和集合に含まれる。
+既約性と次元により、接平面はその五つのいずれかに等しい。
+第五の平面 $\langle M_0,M_6-2M_7\rangle$ は
+系\ref{cor:fivefold-bstar-no-residual-regular-branch}によって排除済みである。
+残る四平面を順に扱う。
+
+正則枝では、接平面上で独立な二つの座標を正則パラメータに取れる。
+この射影と形式逆写像は $R$ 同変であり、他の座標は指定重みの形式級数になる。
+
+第一Sp平面では $(z,a)=(x_1,x_6)$ の重みが $(4,0)$ である。
+正重み一・二および負重みの座標は、この二変数でその重みの単項式を持たないため零である。
+$a=0$ では零重み座標も原点値の零になるので、枝は正確な $L$ 軸を含む。
+命題\ref{prop:fivefold-bstar-positive-axis-branches}により、既存の第一Sp枝に一致する。
+
+トーラス平面では $(z,a)=(x_3,x_6)$ の重みが $(2,0)$ であり、
+$x_0=x_4=x_5=x_8=0$ である。
+$a=0$ の軸は全正切片に入り、$x_3=z$ は零ではない。
+五曲線の分類より、この軸は $Q$ に一致する。
+同じ命題からトーラス枝の一意性を得る。
+
+Ga平面では $(c,a)=(x_8,x_6)$ の重みが $(-1,0)$ である。
+全ての正重み座標は零で、$x_7$ は $a$ だけの級数になる。
+全非正切片の式 $cg^2=0$、$g=2x_6+x_7$ を用いると、
+枝の環が整域で $c\ne0$ なので $g=0$ である。
+従ってこの枝の全素イデアルは
+\[
+             (x_0,x_1,x_2,x_3,x_4,x_5,2x_6+x_7)
+\]
+に等しく、既存のGa枝そのものである。
+
+最後にS3平面では $(z,c)=(x_0,x_8)$ の重みが $(1,-1)$ である。
+$c=0$ の軸上で、零重み座標は零となる。
+重み一の $x_4,x_5$ は $z$ の定数倍だが、指定された接平面によりその係数は零である。
+従ってこの軸は全正切片に入り、$x_0=z$ が非零なので
+$P_0,P_{1/2},P_1$ のいずれかになる。
+最初の二つは十五次元枝に含まれないので、$P_1$ である。
+命題\ref{prop:fivefold-bstar-positive-axis-branches}から既存のS3枝に一致する。
+四つの枝の存在は既に実際のPoisson曲面から証明されているので、尽性を得る。
+\end{proof}
+
+\subsection{十四次元枝の全尽性}
+
+\begin{proposition}\label{prop:fivefold-bstar-exact-two-fourteen-branches}
+$b_*$ における十四次元被約形式枝は正確に二つであり、
+$C^{q,1}_{14}$ と $C^{q,2}_{14}$ の既知の正則な完成である。
+\end{proposition}
+
+\begin{proof}
+十三平滑因子を除いた最小形式枝が一次元であると仮定し、
+その被約整局所環を $D$ とする。
+正規化は $\C[[t]]$ であり、連結トーラス $R$ の作用を持つ。
+線形簡約性により一様化元 $t$ を固有ベクトルに取れ、その重みを $m$ とする。
+
+$m>0$ なら零・負重み座標は零であり、枝は全正切片の五曲線のいずれかである。
+$m<0$ なら零・正重み座標は零であり、枝は全負切片の唯一の曲線である。
+$m=0$ なら $R$ の作用は自明であり、枝は全零切片
+$\C[[g,h]]/(hg^3)$ の被約二直線のいずれかである。
+これは一次元枝についての重み議論であり、二次元枝へ外挿していない。
+
+五つの正曲線のうち $L,Q,P_1$ は、既知の二次元横断枝に含まれる。
+負曲線はGa二面に含まれる。
+二つの零直線 $h=0$ と $g=0$ も、それぞれ第一Sp二面とGa二面に含まれる。
+従って、これら六曲線を全環の一次元最小形式枝とすることはできない。
+残るのは $P_0,P_{1/2}$ の二本だけである。
+両者は命題\ref{prop:fivefold-boundary-fourteen-smooth-branches}により
+既知の十四次元二成分の完成全体であり、実際に最小形式枝である。
+\end{proof}
+
+全九法環の零次元最小形式枝は存在しない。零次元の閉点は既存の曲線・曲面に含まれるからである。
+従って本節の論法が残す追加候補は、二次元かつ特異な形式枝に限られる。
+第\ref{sec:fivefold-s45-boundary}節では、符号付き曲線の存在と負軸での
+全局所結果によって、この候補も排除する。
+各通過大域成分の完成全体の単枝性も、その全尽性から従う。
+全非被約環の準素生成元は決定していない。
+
+\paragraph{再現と確認範囲.}
+全正切片の全イデアル、五曲線の被約尽性、負曲線、各代表の全百二十六階数、
+候補平面の重みと零軸の包含は、次の検証器で再計算する。
+\begin{flushleft}\small
+\path{scripts/verify_fivefold_bstar_branches.py}\\
+\path{certificates/fivefold_bstar_branches.json}
+\end{flushleft}
+軸上の全局所環は、既存の証明と証明書を入力として明記する。
+本節の全次数の尽性は、excellent完備化、同変形式グラフ、全閉切片の結果を
+組み合わせた上記の証明に依存し、階数値だけから結論するものではない。
+形式証明器および外部査読による確認は行っていない。

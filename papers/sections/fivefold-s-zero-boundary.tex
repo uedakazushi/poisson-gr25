@@ -1,0 +1,244 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.58
+\section{第四S型の零境界pencil：全同型・群と接階数共鳴}
+\label{sec:fivefold-s-zero-boundary}
+
+第四族の第二パラメータを零にした
+\[
+ q_t=Q_4(t,0)=tE_{43}+E_{73}
+\]
+を調べる。無限遠の点を $q_\infty=E_{43}$ とする。
+より対称には、非零対 $(c,i)$ に対して
+\[
+ q_{[c:i]}=cE_{43}+iE_{73}
+\]
+を考え、スカラー倍を群作用で同一視する。
+この記法は射影点から一つの双ベクトルへの写像を選んだという意味ではない。
+実際、$T_\chi=\operatorname{diag}(1,1,\chi,1,1)$ によって
+$T_\chi^*q_{[c:i]}=\chi q_{[c:i]}$ となり、非零スカラー倍は既に $G$ 同型である。
+本節ではこのpencilに現れる構造の全同型、全安定化群、全接階数を決定する。
+全完成局所環と全通過大域成分の決定は含まない。
+
+\subsection{全パラメータの接階数}
+
+\begin{theorem}\label{thm:fivefold-s-zero-resonances}
+全Poissonスキーム $\mathcal P_5$ の $q_t$ における接空間次元、
+$G,H$ 軌道次元、一般Poisson階数は次の表で尽くされる。
+\[
+\begin{array}{c|c|c|c}
+ t&\dim T_{q_t}\mathcal P_5&\dim Gq_t=\dim Hq_t&\operatorname{rank}_{\mathrm{gen}}q_t\\ \hline
+ \text{下記以外}&22&12&4\\
+ 0,\infty&27&11&2\\
+ 1&28&10&4\\
+ -1&26&12&4\\
+ 2,1/2&24&12&4\\
+ -2,-1/2,-3/4,-4/3&23&12&4\\
+ t^2+t+1=0&23&12&4
+\end{array}
+\]
+従って接次元が一般値二十二より増える点は、複素数体上で正確に十二点である。
+\end{theorem}
+
+証明に用いる全Jacobi微分を $D_t=[q_t,-]$ と書く。
+第\ref{sec:fivefold-s-fixed-decomposition}節の全百二十六個の $S$ 指標による分解を使う。
+各重み空間の行列は $D_t=D_0+tD_1$ の形で、係数は有理数である。
+係数対 $(D_0,D_1)$ の行空間を有理数体上で圧縮してから、
+$\Q[t]$ 上の単元行列 $U,V$ により
+\begin{equation}\label{eq:fivefold-s-zero-diagonalization}
+                         UD_tV=\operatorname{diag}(d_1,\ldots,d_r,0,\ldots,0)
+\end{equation}
+と対角化する。非零有理定数を除いた非単元対角因子は次の通りである。
+記載のない重みでは全ての非零対角因子が単元である。
+\[
+\begin{array}{c|l@{\qquad}c|l}
+ S\text{重み}&\text{非単元因子}&S\text{重み}&\text{非単元因子}\\ \hline
+ (-3,-1)&t-2&(-3,1)&t-2\\
+ (-2,-2)&t-1&(-2,0)&t-1,\ t(t-1)\\
+ (-1,1)&t(t+2)(4t+3)&(0,-4)&t+1\\
+ (0,-2)&(t+1)^2&(0,0)&t+1\\
+ (0,2)&(t+1)(t^2+t+1)&(1,-1)&t\\
+ (1,1)&t(2t+1)(3t+4)&(2,-2)&t-1\\
+ (2,0)&t-1,\ t-1&(2,2)&t\\
+ (3,-1)&2t-1&(3,1)&2t-1
+\end{array}
+\]
+
+\begin{proof}[定理\ref{thm:fivefold-s-zero-resonances}の証明]
+全Euler基底に対する実際の対角作用で $S$ 指標を確認し、
+全百二十六方向の $[E_{73},E_j]$ と $[E_{43},E_j]$ を再生成する。
+異なる $S$ 重みの係数の台は交わらず、全行列はこれらのブロックの直和である。
+係数対への定数行操作は全パラメータで有効であり、原行と圧縮行の両方向の線形包を照合する。
+式\eqref{eq:fivefold-s-zero-diagonalization}は生成した $U,V$ を掛け戻して検証し、
+両行列式が非零有理定数であることも確認する。
+従って特殊化後も可逆であり、零でない対角因子の数が正確な階数となる。
+一般階数は百四である。表の全因子の零点と、その点で零になる因子の個数から、
+全有限 $t$ の接次元が従う。$t^2+t+1$ の二根では、この多項式による剰余で
+消失因子が正確に一つであることを確認する。
+
+既存のWeyl元 $W$ は全Euler係数について
+\begin{equation}\label{eq:fivefold-s-zero-W-action}
+                 W^*(cE_{43}+iE_{73})=iE_{43}+cE_{73}
+\end{equation}
+を満たす。従って無限遠の接次元は $t=0$ と同じである。
+無限遠の全百二十六方向の階数も別に再計算する。
+
+全十五方向の軌道微分も同じ定数圧縮と単元対角化により、
+一般階数十二、非単元対角因子 $t-1,t(t-1)$ を持つ。
+従って全 $G$ 軌道次元が表の値となる。
+スカラー方向は $T_\chi$ の軌道方向に含まれるので、全 $H$ 軌道も同じ次元を持つ。
+
+一般Poisson階数については $E_{43}^2=E_{73}^2=0$ を全多項式として確認する。
+大セルの点 $(2,3,5,7,11)$ における一つの $4\times4$ Pfaffianは $-84ci$ となる。
+従って $ci\ne0$ で一般階数四、両端点では非零双ベクトルで平方が零なので一般階数二である。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-s-zero-fitting}
+全 $104\times104$ 小行列式が生成する $\Q[t]$ のイデアルは、非零有理定数を除き
+\begin{align*}
+ \Delta(t)={}&t^5(t-2)^2(t-1)^6(t+1)^5(t+2)(2t-1)^2\\
+             &\qquad\cdot(2t+1)(3t+4)(4t+3)(t^2+t+1)
+\end{align*}
+で生成される。対角因子の積から従う。
+これは微分行列のFitting退化の多重度であり、全Poisson局所環の準素重複度ではない。
+例えば $t=-1$ での次数五と接次元の増分四は異なる。
+\end{remark}
+
+\subsection{零境界における全同型条件}
+
+\begin{theorem}\label{thm:fivefold-s-zero-isomorphisms}
+このpencilの二点 $q_t,q_{t'}$ が $G$ 同型であるための必要十分条件は
+\[
+                              t'=t\quad\text{又は}\quad t'=t^{-1}
+\]
+である。$H$ 同型条件も同じであり、$0$ と $\infty$ は交換される。
+一般 $G,H$ 不変体は共に $\C(t+t^{-1})$ である。
+\end{theorem}
+
+\begin{proof}
+全点で $S$ は安定化群に含まれる。
+軌道微分の全核を計算すると、一般の核は
+\[
+                  \langle X_5,H_a,5H_b+H_r\rangle
+\]
+であり、$t=0$ で $X_6$、$t=1$ で $X_3,X_7$ が追加される。
+無限遠では $X_0$ が追加される。ここで $X_j$ は既存の十五個のLie基底である。
+追加した根方向はいずれも非零 $S$ 指標を持つから、全安定化Lie代数の
+$S$ 中央化部分は全点で正確に $\operatorname{Lie}(S)$ である。
+従って $S$ は各安定化群の最大トーラスである。
+
+任意の $G$ transporterは、移送先の連結安定化群の元を掛けることで $S$ を保つものにできる。
+これは連結代数群の最大トーラスの共役性による。
+単位成分が $S$ に等しいことを仮定する必要はない。
+従って全 $G$ 同型の問題を、既知の全normalizer $N_G(S)$ へ還元できる。
+このnormalizerは $T_3,U_{24},W$ で生成される。
+
+$U_{24}(\tau)$ の作用は全Euler係数で
+\begin{align*}
+ U_{24}(\tau)^*q_{[c:i]}={}&cE_{43}+iE_{73}
+ +\tau c(E_{45}+E_{52})+\tau^2cE_{54}\\
+ &-\tau iE_{82}+\tau iE_{93}-\tau^2iE_{102}
+\end{align*}
+となる。移送先もpencil上にあるためには、$\tau c=\tau i=0$、すなわち $\tau=0$ が必要である。
+トーラスは $c,i$ を同じ非零係数倍し、$W$ は式\eqref{eq:fivefold-s-zero-W-action}で交換する。
+従って記載した条件以外の同一視はない。
+逆向きの実現は $W$ と $T_\chi$ から従う。
+非零スカラー倍は全て既に $G$ 同型なので、$H$ 同型でも条件は変わらない。
+一般不変体は反転による $\C(t)$ の固定体である。
+\end{proof}
+
+\subsection{有限部分を含む全安定化群}
+
+以下の $\mathsf E_{ij}$ は零始まりの $5\times5$ 行列単位であり、
+Euler基底番号 $E_k$ と区別する。
+\[
+ S(s,v)=\operatorname{diag}(s,v^{-1},v,s^{-1},v),\qquad
+ U(u)=I+u\mathsf E_{41}
+\]
+の $\PGL_5$ における像を用いる。
+さらに $L_a$ を $\langle e_0,e_3\rangle$ 上の $\operatorname{SL}_2$ とする。
+
+\begin{proposition}\label{prop:fivefold-s-zero-full-groups}
+全 $G$ 安定化群は次の通りである。
+\[
+\begin{array}{c|l}
+ t&\Stab_G(q_t)\\ \hline
+ t\notin\{0,\infty,1,-1\}&S\ltimes U\quad\text{（連結）}\\
+ 0&S\ltimes\langle U,I+w(\mathsf E_{31}+\mathsf E_{40})\rangle\quad\text{（連結）}\\
+ \infty&S\ltimes\langle U,I+w(\mathsf E_{01}-\mathsf E_{43})\rangle\quad\text{（連結）}\\
+ 1&\langle S,U,L_a\rangle\quad\text{（連結五次元）}\\
+ -1&(S\ltimes U)\rtimes\mu_2
+\end{array}
+\]
+$0,\infty$ の二つの単冪根基はいずれも $\mathbb G_a^2$ である。
+$t=-1$ の有限元は、$\iota^2=-1$ を一つ選んで
+\[
+                  \eta=\operatorname{diag}(1,\iota,\iota,1,-\iota)W
+\]
+と取れる。$\eta^2=-I_5$、$\eta^*q_{-1}=q_{-1}$ であり、共役作用は
+\[
+                      (s,v,u)\longmapsto(s^{-1},v,-u)
+\]
+である。
+全 $H$ 安定化群は、各全 $G$ 安定化群と $\mathbb G_m$ の直積である。
+この追加因子は $(T_\chi,\chi^{-1})$ として実現する。
+\end{proposition}
+
+\begin{proof}
+上記根部分群が対応する点を保つことを、パラメータを残した全Euler作用で検証する。
+$S$ の被覆パラメータに関する指標は、$U$ が $v^2$、
+$\mathsf E_{31}+\mathsf E_{40}$ が $v/s$、
+$\mathsf E_{01}-\mathsf E_{43}$ が $sv$ である。
+$L_a$ の二根は $s^2,s^{-2}$ を持ち、その括弧は $H_a$ である。
+$U$ はこれらの $L_a$ および二つの追加単冪方向と可換である。
+従って表の連結部分群が存在し、全軌道微分から得たLie核と同じLie代数を持つ。
+標数零の閉部分群として、これは安定化群の単位成分を尽くす。
+
+有限部分は定理\ref{thm:fivefold-s-zero-isomorphisms}と同じ最大トーラス還元で扱う。
+全normalizer内の安定化元のうちWeyl側にあるものは、正確に $t=\pm1$ で現れる。
+$t=1$ では $W\in L_a$ なので単位成分に既に含まれる。
+$t=-1$ では記載した $\eta$ を用いる。
+全Euler作用と行列積によって $\eta^2=-I_5$ と各共役公式を確認する。
+$S\ltimes U$ の内部には $S$ の $s$ 方向を反転する元がないため、
+これは異なる連結成分を与える。normalizerの全尽性から追加成分はない。
+
+最後に $T_\chi$ は表の全群の各生成元と可換である。
+スカラーを伴う任意の安定化元は $(T_\chi,\chi^{-1})$ によって
+$G$ 安定化元へ一意に移せるので、全 $H$ 群の直積表示が従う。
+\end{proof}
+
+\subsection{十三次元零境界とb*への退化の制約}
+
+\begin{corollary}\label{cor:fivefold-s-zero-bstar-exclusion}
+このpencilの全 $H$ 飽和の閉包を $Z_{\mathrm{zero}}$ とする。
+これは $C^{S,4}_{15}$ に含まれる既約十三次元部分多様体であり、
+\[
+                              b_*\notin Z_{\mathrm{zero}}
+\]
+が成り立つ。
+\end{corollary}
+
+\begin{proof}
+有限 $t$ のpencilは実際の曲線 $Q_4(t,u)$ の $u=0$ であるため
+$C^{S,4}_{15}$ に含まれる。無限遠点も
+$E_{43}+\epsilon E_{73}\longrightarrow E_{43}$ と群による非零スカラー同一視から含まれる。
+一般軌道次元十二と、全同型条件による一次元のパラメータから、飽和閉包の次元は十三である。
+連結群と既約なpencilの像の閉包なので既約である。
+このpencilの全点で $H$ 軌道次元は十二以下である。
+全 $H$ 軌道行列の十三次小行列式の消失は閉条件なので、
+同じ上界は $Z_{\mathrm{zero}}$ 全体で成立する。
+定理\ref{thm:fivefold-boundary-full-groups}では $\dim Hb_*=13$ なので、
+$b_*$ はこの閉包に含まれない。
+これは $C^{S,4}_{15}$ 自体の $b_*$ への非帰属を主張するものではない。
+\end{proof}
+
+\paragraph{再現と適用範囲.}
+検証器は
+\begin{flushleft}\small
+\path{scripts/verify_fivefold_s_zero_boundary.py}\\
+\path{certificates/fivefold_s_zero_boundary.json}
+\end{flushleft}
+である。全重みの有理多項式行列と単元対角化、全群の行列恒等式と全Euler作用を再生成する。
+一般零境界では全接次元二十二、全軌道次元十二なので法方向は十である。
+固定部の接次元五と固定軌道次元二を除いても、非零 $S$ 重みの法方向が七つ残る。
+従って非零第二パラメータでの全二重環をこの境界へ適用することはできない。
+全完成局所ideal、局所次元、nilradical、埋込成分、全通過大域成分は未決である。

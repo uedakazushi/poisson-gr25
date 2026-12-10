@@ -1,6 +1,6 @@
 # 根基文字を共有する十五次元成分と境界P1の位置
 
-2026-12-10 / v0.55
+2026-12-10 / v0.58
 
 証明の正本は主原稿の節 `sec:fivefold-qstar-boundary-p1`。
 成分性と分離は `thm:fivefold-brho-component`、q*通過は `prop:fivefold-brho-qstar`。
@@ -23,8 +23,8 @@ H飽和の被約閉包 `C15^(bρ)` は真正な15次元全既約成分で、一�
 
 射影Gで定義される共役不変量 `dim Hom(R,V/R)^S` は1。
 既知Sp/T/T*の二トーラス型では0であり、他の既知15成分とは一般群の次元またはトーラス階数が異なる。
-S型以外の既知成分と一般加法安定化型から分離される。同じSを一般安定化群に持つ三つの別成分との分離には、[全正規化群](fivefold_s_torus_components.md)と[P1の新S3成分](fivefold_p1_complete_local.md)の議論を用いる。
-全有限安定化商と全表示族の同型分類は未決。
+S型以外の既知成分と一般加法安定化型から分離される。同じSを一般安定化群に持つ五つの別成分との分離には、[全正規化群](fivefold_s_torus_components.md)、[P1の新S3成分](fivefold_p1_complete_local.md)、[全S固定分解](fivefold_s_fixed_decomposition.md)の議論を用いる。
+[一般モジュライ](fivefold_s_torus_moduli.md)では、明示非消失開の全G/H同型と全安定化群を決定した。旧Cbrhoの全G群はS、全H群はS⋊μ2。表示族全体の特殊層まで含む分類は未決である。
 
 ## q*への厳密な接続
 
@@ -58,7 +58,9 @@ S型以外の既知成分と一般加法安定化型から分離される。同�
 
 [全局所環の定理](fivefold_p1_complete_local.md)により、現在は全完成環が正確に `C[[s1,…,s14,u,v]]/(uv,v²)`、唯一の通過大域成分が新 `C15^(S,3)` と確定している。正則なS固定Poisson直線からCayley自己同型族と逆重み作用で実有理曲線を構成し、P1での正則延長と法微分 `(1,−3/7)` を全Euler方向で確認した。有限jetの安定性を全環の証明に用いていない。
 
-[全評価不変式による排除](fivefold_qstar_p1_local.md)は **P1∉C15^(bρ)** という特定成分の排除である。評価点(0,0,1,0,0)でΨ=−320となるが、一般安定化群がSである全成分を排除するものではない。b*のC15^(bρ)帰属はなお未決であり、新S3のb*通過とは別問題である。
+[全評価不変式による排除](fivefold_qstar_p1_local.md)は **P1∉C15^(bρ)** という特定成分の排除である。評価点(0,0,1,0,0)でΨ=−320となるが、一般安定化群がSである全成分を排除するものではない。
+
+別に、[b*の全六枝の尽性](fivefold_s45_boundary.md)（`thm:fivefold-bstar-six-branches-exhaustive`）と既知成分の相異性により **b*∉C15^(bρ)** も確定した。b*を通る全成分はSp1・Torus・Ga・S3と14次元二成分であり、各被約成分の完成全体は一つの正則枝となる。S4/S5もb*を含まない。全非被約環の準素生成元・埋込素・nilの詳細は未決で、p_a,p_oの通過成分数は少なくとも六つという下界に留まる。
 
 ## 再現
 
@@ -68,4 +70,4 @@ python3 scripts/verify_fivefold_qstar_boundary_p1.py
 
 [検証器](../scripts/verify_fivefold_qstar_boundary_p1.py) と
 [証明書](../certificates/fivefold_qstar_boundary_p1.json) はmain資産だけから再現できる。
-全群の有限部分、形式証明器、外部査読、包括的な新規性確認は未実施。
+一般開の全群と同型の検証資産は [一般モジュライ](fivefold_s_torus_moduli.md) に記す。形式証明器、外部査読、包括的な新規性確認は未実施。

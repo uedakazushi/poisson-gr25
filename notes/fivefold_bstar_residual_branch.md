@@ -1,6 +1,6 @@
 # 残る必要接平面は正則形式枝としては実現しない
 
-2026-12-10 / v0.57
+2026-12-10 / v0.58
 
 ## 結論と範囲
 
@@ -8,7 +8,7 @@ b* の八次必要初期台の残る平面
 
 `P=p+(x8)=span(M0,M6−2M7)`
 
-を接平面に持つ**十五次元正則形式枝は存在しない**。既知の Sp1/Torus/Ga/S3 の四つの指定正則枝は保持する。これだけから全正則枝が四つだけであることや、Pが全接錐に現れないことは結論しない。特異枝の接錐の一成分としてPが現れる可能性は未決である。
+を接平面に持つ**十五次元正則形式枝は存在しない**。この全相対障害を入力とする [正則枝の分類](fivefold_bstar_branches.md) により、正則15次元枝は Sp1/Torus/Ga/S3 の四本に限られる。さらに [全六枝の尽性](fivefold_s45_boundary.md) の `thm:fivefold-bstar-six-branches-exhaustive` は、特異枝や同じ接平面を持つ別枝も排除し、全形式枝が15次元四本・14次元二本であることを証明する。その結果、全接錐の被約支持も既知四接平面の和集合となり、Pはその成分として現れない。これら後二つの結論には、本ノートの相対障害に加えて正負軸の全局所解析を使う。
 
 証明の正本は [原稿](../papers/sections/fivefold-bstar-residual-branch.tex) の `prop:fivefold-bstar-relative-positive-obstruction` と `cor:fivefold-bstar-no-residual-regular-branch`。
 
@@ -65,4 +65,4 @@ python scripts/verify_fivefold_bstar_residual_branch.py
 
 [検証器](../scripts/verify_fivefold_bstar_residual_branch.py) と [証明書](../certificates/fivefold_bstar_residual_branch.json) は、全126入力からの相対消去、重み2の線形帰結、重み3/4の一意な代入、全重み5二式と終結式を再計算する。計算は exact Q(a)。全形式枝排除の論理は原稿に記載し、形式証明器による検証とは区別する。
 
-S4/S5がb*を通るか、特異枝が残る平面を接錐成分として持つか、全形式枝・準素構造の尽性は未決。正則枝を排除した結果を全接錐の平面排除へ読み替えない。
+S4/S5はb*を通らず、全形式枝と全接錐の被約支持は上記の全六枝定理で確定した。全九法環の非被約準素構造、nilradical、埋込素は未決である。相対障害そのものの計算的主張は `B[1/(a x0)]=0` であり、全六枝の尽性との依存を区別する。

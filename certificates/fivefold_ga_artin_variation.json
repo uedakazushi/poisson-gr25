@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-10",
+  "version": "v0.58",
+  "input_certificate": "certificates/fivefold_qstar_negative_local.json",
+  "input_certificate_sha256": "603caa98f7523eeabbf6bc239403367744de91b5900062420ec6fa26abb93b52",
+  "input_producer": "scripts/verify_fivefold_qstar_negative_local.py",
+  "scope": "relative length-ten Artin family; full Poisson conclusion uses the existing local-ring theorem on its open U",
+  "samples": [
+    {
+      "parameter": "2",
+      "base_relation_matrix_sha256": "fb325da036edf199934bf4b1f38e4acc0f7505344f55ee15f1c106d1ce104483",
+      "all_denominators_nonzero_at_parameter": true,
+      "coordinate_change_columns": [
+        [
+          "x",
+          "0",
+          "0"
+        ],
+        [
+          "y",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "x",
+          "0"
+        ],
+        [
+          "0",
+          "y",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "z"
+        ],
+        [
+          "0",
+          "0",
+          "x**2"
+        ],
+        [
+          "0",
+          "0",
+          "x*y"
+        ],
+        [
+          "0",
+          "0",
+          "y**2"
+        ]
+      ],
+      "quotient_basis": [
+        "x^2*y",
+        "x*y^2",
+        "y^3"
+      ],
+      "row_order": "R0 basis coefficients, R1 basis coefficients, R2 basis coefficients",
+      "coordinate_change_matrix_mod_prime": [
+        [
+          754,
+          447,
+          562,
+          754,
+          255,
+          954,
+          1,
+          0
+        ],
+        [
+          0,
+          744,
+          410,
+          663,
+          173,
+          912,
+          0,
+          1
+        ],
+        [
+          709,
+          917,
+          567,
+          900,
+          709,
+          69,
+          0,
+          0
+        ],
+        [
+          115,
+          0,
+          134,
+          0,
+          447,
+          1,
+          0,
+          0
+        ],
+        [
+          764,
+          115,
+          911,
+          764,
+          245,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          764,
+          136,
+          847,
+          81,
+          0,
+          0,
+          1
+        ],
+        [
+          954,
+          3,
+          196,
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          815,
+          110,
+          512,
+          194,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          207,
+          97,
+          768,
+          802,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "parameter_velocity_mod_prime": [
+        399,
+        9,
+        243,
+        83,
+        58,
+        723,
+        765,
+        267,
+        477
+      ],
+      "prime": 1009,
+      "weighted_Euler_kernel": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "exact_Q_coordinate_change_rank": 7,
+      "exact_Q_augmented_rank": 8,
+      "rank_seven_minor": {
+        "rows_zero_based": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "columns_zero_based": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "determinant_mod_prime": 202
+      },
+      "rank_eight_minor": {
+        "rows_zero_based": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "columns_zero_based": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        "determinant_mod_prime": 350
+      },
+      "exact_Q_left_annihilator": [
+        "-3040306664546131751459311083435876775194189656903595245591133783239153774404413540277/101394653120618754526851248506290167828257649745333023325958990574674132693962582008992896",
+        "449178343676542944635598762689009986176736987869803874892720177722478100723290489285/85349034613315449938426976857146605916041792714926787311413291729523680718823722229792",
+        "10391694024257769978457801143807793195822269985071246933463426783161913164312082075/11973770288063334727613212241462767384405414241712512249075938794826554534066178764",
+        "11279772577432948777608955742729392361349817298199664444683820080299114050310324899169809/10841116311656557234010935490292544744197307910771006854011535272244158267638479268401520440320",
+        "3040306664546131751459311083435876775194189656903595245591133783239153774404413540277/101394653120618754526851248506290167828257649745333023325958990574674132693962582008992896",
+        "-449178343676542944635598762689009986176736987869803874892720177722478100723290489285/85349034613315449938426976857146605916041792714926787311413291729523680718823722229792",
+        "-114045851044934593690015647521655896782369765068030745562695395770987516482311177583/6985412059125520456270065070153368043723658629941924556737695007624706011213251075355",
+        "1",
+        "0"
+      ],
+      "annihilator_on_parameter_velocity": "5390425807032516699407903801912662098443334224296127181721895079031742546807060325593/1195008411778721035495032571681276977975893729141424917770230960344373706750273287963130560",
+      "nonzero_ungraded_Kodaira_Spencer_class": true
+    },
+    {
+      "parameter": "3",
+      "base_relation_matrix_sha256": "80993ede7083b5c13e476facbca29a67a318951d9966647efc303821afc144f6",
+      "all_denominators_nonzero_at_parameter": true,
+      "coordinate_change_columns": [
+        [
+          "x",
+          "0",
+          "0"
+        ],
+        [
+          "y",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "x",
+          "0"
+        ],
+        [
+          "0",
+          "y",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "z"
+        ],
+        [
+          "0",
+          "0",
+          "x**2"
+        ],
+        [
+          "0",
+          "0",
+          "x*y"
+        ],
+        [
+          "0",
+          "0",
+          "y**2"
+        ]
+      ],
+      "quotient_basis": [
+        "x^2*y",
+        "x*y^2",
+        "y^3"
+      ],
+      "row_order": "R0 basis coefficients, R1 basis coefficients, R2 basis coefficients",
+      "coordinate_change_matrix_mod_prime": [
+        [
+          131,
+          815,
+          240,
+          131,
+          878,
+          481,
+          1,
+          0
+        ],
+        [
+          0,
+          299,
+          584,
+          796,
+          611,
+          970,
+          0,
+          1
+        ],
+        [
+          793,
+          749,
+          381,
+          648,
+          793,
+          311,
+          0,
+          0
+        ],
+        [
+          388,
+          0,
+          281,
+          0,
+          815,
+          1,
+          0,
+          0
+        ],
+        [
+          972,
+          388,
+          64,
+          972,
+          37,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          972,
+          587,
+          307,
+          351,
+          0,
+          0,
+          1
+        ],
+        [
+          481,
+          3,
+          787,
+          528,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          931,
+          47,
+          673,
+          78,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          933,
+          39,
+          750,
+          76,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "parameter_velocity_mod_prime": [
+        269,
+        31,
+        803,
+        292,
+        190,
+        981,
+        729,
+        823,
+        834
+      ],
+      "prime": 1009,
+      "weighted_Euler_kernel": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "exact_Q_coordinate_change_rank": 7,
+      "exact_Q_augmented_rank": 8,
+      "rank_seven_minor": {
+        "rows_zero_based": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "columns_zero_based": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "determinant_mod_prime": 353
+      },
+      "rank_eight_minor": {
+        "rows_zero_based": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "columns_zero_based": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        "determinant_mod_prime": 975
+      },
+      "exact_Q_left_annihilator": [
+        "74767371865613380012178481817527107808204889756022035794924871/67021934130142827274127681770605402493145933848815929335660079923200",
+        "707249654530905393116988619688440083795108502989294867600451/808038364802069194566547089248232572496454642274497604837722800",
+        "180180974380174508167091921482178487746412770120663423581984/623486392594189193338385099728574515815165619038964201263675",
+        "368949301057865813627847977486616891613807416968707446055089761239/116740413394301899973930175172402984592221423080279957299156783052147916800",
+        "-74767371865613380012178481817527107808204889756022035794924871/67021934130142827274127681770605402493145933848815929335660079923200",
+        "-707249654530905393116988619688440083795108502989294867600451/808038364802069194566547089248232572496454642274497604837722800",
+        "-33501975805097497473460254145708522460692869105698966767259/229842023765921904232262283163941709510102653802523763153841152",
+        "1",
+        "0"
+      ],
+      "annihilator_on_parameter_velocity": "588884464650096344980210401512611818013779861525937358976194491/133448117734684384972485339703249868075241681618975717077225403580416",
+      "nonzero_ungraded_Kodaira_Spencer_class": true
+    }
+  ],
+  "independent_full_ungraded_audit": {
+    "all_30_ungraded_generator_substitutions_used": true,
+    "all_three_weight_three_and_nine_weight_four_relations_used": true,
+    "basis": [
+      "1",
+      "x",
+      "y",
+      "x**2",
+      "x*y",
+      "y**2",
+      "z",
+      "x**2*y",
+      "x*y**2",
+      "y**3"
+    ],
+    "matrix_shape": [
+      120,
+      30
+    ],
+    "coordinate_change_rank_over_Q": 12,
+    "augmented_rank_over_Q": 13,
+    "coefficient_derivative_method": "independent symbolic differentiation at a=2"
+  },
+  "formal_nontriviality_at_a2": true,
+  "generic_nonisotriviality": true,
+  "ungraded_coordinate_changes_handled": "project arbitrary first-order substitutions to weight zero in the homogeneous quotient",
+  "generic_full_completed_ring_not_product_with_fixed_Artin_algebra": true,
+  "abstract_product_argument": "straighten any coefficient-ring lift inside a putative product by a triangular formal automorphism, then use the nonzero relative first-order class",
+  "a3_used_as_full_Poisson_open_membership_certificate": false,
+  "all_parameter_isomorphism_classification_claimed": false,
+  "special_parameter_or_bstar_completion_claimed": false
+}

@@ -1,0 +1,333 @@
+% !TeX root = ../poisson-gr25.tex
+\section{負軸の全接錐と共通境界における六形式枝の尽性}
+\label{sec:fivefold-s45-boundary}
+
+本節では共通境界 $b_*$ の全被約完成環を決定する。
+要点は、前節までの正則枝の分類に加えて、特異な十五次元形式枝も
+一つの負軸へ帰着できることである。この負軸の非零点では、全接錐を
+重複度の上下界から決定する。全 Poisson 理想の準素生成元まで
+決定したという主張とは区別する。
+
+\subsection{負軸非零点の全接錐}
+
+第\ref{sec:fivefold-qstar-boundary-negative-geometry}節の実族を用い、
+$q_-=Q_-(0,1)$ と置く。その全 Euler 表示は
+\[
+ q_-=E_{85}-E_{103}+\frac23E_{105}+\frac13E_{106}
+       -E_{108}-\frac13E_{110}+E_{115}+E_{118}+E_{120}-E_{121}
+\]
+である。全接空間、$G$ 軌道、$H$ 軌道の次元はそれぞれ $18,13,14$ である。
+十四軌道方向を除いた全完成環を
+\[
+ A_-=\mathbb C[[a,b,c,d]]/K
+\]
+とする。四法方向は検証器が全百二十六方向から再生成する基底の順に取る。
+以下の $a,b,c,d$ は、この点の法座標であって $b_*$ の九法座標ではない。
+
+\begin{theorem}\label{thm:fivefold-negative-axis-full-cone}
+$\theta=a-b+5c/9+d$、$\beta=18b+c$ と置く。
+$A_-$ の全接錐は、通常次数を全変数について一とする次の斉次環である。
+\begin{equation}\label{eq:fivefold-negative-axis-cone}
+ \operatorname{gr}_{\mathfrak m} A_-
+ \simeq \mathbb C[\theta,\beta,c,d]/J,
+ \qquad
+ \begin{aligned}
+ J=(&\theta^2,\theta\beta,\theta c,
+       \beta(2\beta^2-8\beta c+5c^2),\\
+     &\beta^2c^2,\beta c^3,c^4(c+12d)).
+ \end{aligned}
+\end{equation}
+この環は $\mathbb C[d]$ 上自由階数十一であり、Hilbert 級数は
+\[
+ \frac{1+3t+3t^2+3t^3+t^4}{1-t}
+\]
+である。十四平滑軌道因子を戻した全完成環は次元十五、接次元十八、重複度十一の
+Cohen--Macaulay 環で、埋込随伴素を持たない。
+
+$q_-$ を通る大域既約成分は正確に $C^{q,-}_{15}$ と $C^{S,3}_{15}$ である。
+各被約成分の完成全体は正則十五次元であり、全被約完成環は
+\begin{equation}\label{eq:fivefold-negative-axis-reduced-node}
+ \widehat{\mathcal O}_{\mathcal P(Y_5),q_-}^{\,\mathrm{red}}
+ \simeq \mathbb C[[s_1,\ldots,s_{14},u,v]]/(uv)
+\end{equation}
+となる。これらの結論は負軸の全非零点 $Q_-(0,t)$、$t\ne0$ で成り立つ。
+\end{theorem}
+
+\begin{proof}
+全 Jacobi 微分の階数は百八である。十四軌道方向、四法方向、百八像方向が
+全百二十六方向の直和になることを有理係数の非零小行列式で確認する。
+像方向を陰関数として消去し、全 Jacobi 余核の五次までの式を計算する。
+同じ Jacobi 係数の異なる次数項を先に足し、
+$\mathbb Q[a,b,c,d]/\mathfrak m^6$ で全理想倍を閉じる。
+次数二、三、四、五における初期関係の線形空間の次元は
+\[
+ 3,\quad10,\quad24,\quad45
+\]
+である。これらの空間は、次の七斉次式が作る各次数部分と正確に一致する。
+\begin{align*}
+ &c^5+12c^4d,\qquad b^2c^2-c^4/324,\qquad bc^3+c^4/18,\\
+ &b^3-b^2c/18-5bc^2/648-c^3/11664,\\
+ &a^2+2ad-b^2+10bc/9-25c^2/81+d^2,\\
+ &ab-b^2+5bc/9+bd,\qquad ac-bc+5c^2/9+cd.
+\end{align*}
+従って各式は全形式理想 $K$ の元の初項である。
+上の線形座標変換で、これらは式\eqref{eq:fivefold-negative-axis-cone}の
+$J$ を生成する。この段階では $J\subset\operatorname{in}(K)$ という包含だけを使う。
+
+元の $a,b,c,d$ の順の grevlex 基底は表示した七式そのものであり、先頭単項式は
+\[
+ c^5,\quad b^2c^2,\quad bc^3,\quad b^3,\quad a^2,\quad ab,\quad ac
+\]
+である。いずれも $d$ を含まないので、商は
+\[
+ 1,a,b,c,b^2,bc,c^2,b^2c,bc^2,c^3,c^4
+\]
+を基底として $\mathbb C[d]$ 上自由階数十一となる。
+特に必要錐は一次元 Cohen--Macaulay で、重複度は十一である。
+従って $\dim A_-\le1$ を得る。
+
+一方、$q_-$ は実族 $Q_-(a,1)$ により $C^{q,-}_{15}$ に属し、
+第\ref{sec:fivefold-s3-boundary}節の実曲面の全負軸と二つの全 Euler 群補正により
+$C^{S,3}_{15}$ にも属する。両大域成分は相異なる。
+この実際の十五次元成分の通過から $\dim A_-=1$ である。
+従って先の同次元の斉次全射から $e(A_-)\le11$ を得る。
+それぞれの一般全 Poisson 環の長さは、既存の全局所環の証明により十と一である。
+有限型 $\mathbb C$ 代数の excellence と正則形式 fiber により、
+完成後の各極小素での長さも、この一般長を保つ。
+重複度の結合公式\cite{Stacks0AZX}から
+\[
+ e(A_-)\ \ge\ 10\cdot1+1\cdot1=11
+\]
+となる。従って等号が成り立ち、これ以外の極小素はなく、
+各被約完成成分は重複度一の一次元整局所環である。
+一次元整局所環は Cohen--Macaulay なので、重複度一から正則性が従う。
+同じ公式は、各大域成分から来る形式枝が一つだけであることも与える。
+
+さらに $\mathbb C[\theta,\beta,c,d]/J$ から
+$\operatorname{gr}_{\mathfrak m}A_-$ への全射の核は、次元と重複度の一致から
+有限長である。一次元 Cohen--Macaulay 環は非零有限長理想を持たないため、
+この核は零である。これが全接錐の等式を証明する。
+従って $d$ の初項は非零因子であり、$A_-$ は
+$\mathbb C[[d]]$ 上自由階数十一となる。特に全環は Cohen--Macaulay である。
+全接錐の等式は五次 jet の安定性から推定したものではなく、
+実在する二成分の一般長と必要錐の重複度が一致することから導いた。
+
+接錐の被約台は
+\[
+ (\theta,\beta,c)\ \cap\ (\theta,\beta,c+12d)
+\]
+という相異なる二直線である。実族 $Q_-(a,1)$ の法微分は
+元の四座標で $(-1,0,0,1)$ となり、第一の直線に一致する。
+他方は $S3$ 枝の接直線である。従って二つの正則枝の接直線は相異なり、
+その通常交叉は十四平滑軌道そのものとなる。
+二つの形式的に滑らかな曲線を独立な接方向に同時に直線化することで
+式\eqref{eq:fivefold-negative-axis-reduced-node}を得る。
+
+この横断性は実曲面からも確認できる。$b_*$ での十三軌道方向に対し、
+$Ga$ 面の法接は $M_6-2M_7,M_8$、$S3$ 面の法接は $M_0,M_8$ である。
+それぞれの全作用込み階数は十五、合併した階数は十六である。
+階数条件の開性と、全非零負軸が一つの $R$ 軌道であることから、
+同じ二つの滑らかな部分芽と横断性を各非零負軸点に得る。
+最後に $R$ の全 Euler 恒等式によって、全非零点は互いに $H$ 同型である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-negative-axis-nilradical}
+十四平滑因子を除いた環 $A_-$ の nilradical を $N$ とすると、
+\[
+ N^4=0,\qquad N^3\ne0.
+\]
+$N,N^2,N^3$ は $\mathbb C[[d]]$ 上、それぞれ階数 $9,6,3$ の自由加群である。
+全環は Gorenstein ではない。
+\end{corollary}
+\begin{proof}
+二つの被約枝上で $d$ は一様化元である。
+$Ga$ 枝の一般全環は長さ十、nil の冪の次元は $9,6,3,0$ であり、
+$S3$ 枝の一般全環は被約である。
+従って $N^4$ は両極小素で零になる。
+$A_-$ は一次元 Cohen--Macaulay で埋込素を持たないため、$N^4=0$ である。
+同じ一般環から $N^3\ne0$ が従う。
+$A_-$ は $\mathbb C[[d]]$ 上有限自由なので、その部分加群 $N^i$ は有限自由であり、
+一般点での計算が記載した階数を与える。
+$Ga$ 枝の一般局所環は Cohen--Macaulay 型三である。
+Gorenstein 性は局所化で保たれるため、全環は Gorenstein ではない。
+この議論は nil の successive quotient の自由性や準素理想の生成元を決定しない。
+\end{proof}
+
+\subsection{特異な形式枝にも符号付き曲線が存在すること}
+
+再び $b_*$ の九法環
+$\mathcal A=\mathbb C[[x_0,\ldots,x_8]]/I$ を用いる。
+$R$ 重みは $(1,4,2,2,1,1,0,0,-1)$ である。
+零固定切片の全環は
+\[
+ \mathbb C[[x_6,x_7]]/
+ \bigl((x_7-2x_6)(x_7+2x_6)^3\bigr)
+\]
+と決定済みである。
+
+\begin{lemma}\label{lem:fivefold-bstar-every-surface-signed-curve}
+$\mathfrak p$ を $\mathcal A$ の極小素とし、
+$D=\mathcal A/\mathfrak p$ が二次元であるとする。
+$D$ の形式芽は、全正切片又は全負切片に含まれる
+非自明な $R$ 不変形式曲線を含む。
+$D$ の正則性は仮定しない。
+\end{lemma}
+
+\begin{proof}
+連結トーラス $R$ は有限個の極小素をそれぞれ保つので、$D$ に作用する。
+$x_6$ の像が非零なら $f=x_6$、それが零で $x_7$ の像が非零なら $f=x_7$ とする。
+両方が零なら、$D$ に非零に写るいずれかの残る座標を $f$ とする。
+いずれの場合も $f$ は非零非単元の固有関数である。
+$D$ は二次元完備整局所環なので、$D/(f)$ は一次元である。
+
+第一の場合、その $R$ 固定点閉部分スキームは
+$\mathbb C[[x_7]]/(x_7^4)$ の閉部分であり、
+第二の場合は $\mathbb C[[x_6]]/(x_6^4)$ の閉部分である。
+第三の場合は、もともと零重み座標が全て零である。
+従ってどの場合も $D/(f)$ の固定点集合は零次元である。
+
+$D/(f)$ の一次元極小素を一つ取り、その被約整商を $C$ とする。
+これも $R$ 不変である。一次元完備整局所環の正規化は有限であり、
+剰余体が $\mathbb C$ なので $\widetilde C\simeq\mathbb C[[t]]$ となる。
+$R$ の作用は正規化に延びる。線形簡約性を用いて
+極大イデアルの余接空間から固有ベクトルを持ち上げると、
+一様化元 $t$ を重み $m$ の固有ベクトルに取れる。
+$m=0$ なら $R$ は $\mathbb C[[t]]$、従って $C$ に自明に作用し、
+上の固定点集合の零次元性に矛盾する。従って $m\ne0$ である。
+
+$m>0$ なら、負又は零重みの座標の像は $\mathbb C[[t]]$ で零であり、
+曲線は全正切片に入る。$m<0$ なら、正又は零重みの座標の像は零であり、
+全負切片に入る。これが結論である。
+\end{proof}
+
+\subsection{全被約完成環と通過大域成分}
+
+\begin{theorem}\label{thm:fivefold-bstar-six-branches-exhaustive}
+$b_*$ における全 Poisson 完成環の形式既約成分は正確に六つである。
+十五次元の四枝は $Sp1$、既知トーラス型、$Ga$ 型、$S3$ 型に属し、
+十四次元の二枝は既知の二つの十四次元成分に属する。
+各被約形式枝は正則である。
+各通過大域被約成分の完成全体は、この対応する一枝だけからなる。
+
+従って $b_*$ を通る大域既約成分は正確に
+\[
+ C^{0,\mathrm{Sp}}_{15,1},\quad C^{0,T}_{15,\mathrm n},\quad
+ C^{q,-}_{15},\quad C^{S,3}_{15},\quad C^{q,1}_{14},\quad C^{q,2}_{14}
+\]
+の六つである。特に $S4$ と $S5$ は $b_*$ を含まない。
+全完成環は次元十五、接次元二十二、Hilbert--Samuel 重複度十三であり、
+非被約かつ非 Cohen--Macaulay である。
+\end{theorem}
+
+\begin{proof}
+全九法環の次元は二である。一次元の極小枝は
+命題\ref{prop:fivefold-bstar-exact-two-fourteen-branches}により既知二枝に尽きる。
+零次元の極小枝は、閉点が既存の曲線・曲面に含まれるため存在しない。
+
+二次元の極小枝 $D$ を取る。
+補題\ref{lem:fivefold-bstar-every-surface-signed-curve}により、
+$D$ は正又は負の全切片の曲線を含む。
+正の場合、全正切片の被約五曲線の一つである。
+命題\ref{prop:fivefold-bstar-positive-axis-branches}により、
+十四次元成分の曲線二本は二次元横断枝には入らず、
+残る $L,Q,P1$ を含む枝はそれぞれ既知の $Sp1$、トーラス、$S3$ 枝だけである。
+
+負の場合、全負切片は正確に既知の負軸一本である。
+定理\ref{thm:fivefold-negative-axis-full-cone}により、
+その全非零点を通る大域成分は $Ga$ と $S3$ に尽き、
+両被約成分はそこで正則である。
+補題\ref{lem:fivefold-bstar-smooth-axis-unique-branch}を
+各被約大域成分に適用すると、負軸を含む $b_*$ の形式枝も
+各々一つしかない。既存の $Ga$ と $S3$ 枝は全負軸を含むので、
+この二つが全候補を尽くす。
+これで全二次元横断枝が既知四枝で尽くされ、特異な追加枝も排除された。
+
+完成環の極小素の収縮と忠実平坦性により、大域成分の一覧もこれに一致する。
+四つの最高次元枝は被約正則十五次元であり、一般全長は順に $1,1,10,1$ である。
+重複度の結合公式\cite{Stacks0AZX}から、全環の重複度は $1+1+10+1=13$ となる。
+十四次元枝は最高次元の重複度には寄与しない。
+非被約性は一般に二重な十四次元枝又は一般長十の $Ga$ 枝から従い、
+異なる次元の真正成分の共存から非 Cohen--Macaulay 性が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-bstar-four-plane-tangent-support}
+十三軌道因子を除いた $b_*$ の全接錐の被約台は、次の四平面の和集合に正確に一致する。
+\[
+ \begin{aligned}
+ L_{\mathrm{Sp}}&=\langle M_1,M_6+2M_7\rangle,&
+ L_T&=\langle2M_2+M_3,M_6-2M_7\rangle,\\
+ L_-&=\langle M_8,M_6-2M_7\rangle,&
+ L_{S3}&=\langle M_0,M_8\rangle.
+ \end{aligned}
+\]
+従って以前の必要初期台に残った平面
+$\langle M_0,M_6-2M_7\rangle$ は、全接錐の台の成分としても現れない。
+\end{corollary}
+\begin{proof}
+定理\ref{thm:fivefold-bstar-six-branches-exhaustive}の四つの正則曲面枝の接平面は、
+既存の全グラフから表示した四平面となる。
+二つの十四次元枝の法接は共に $\langle M_0\rangle$ であり、$L_{S3}$ に含まれる。
+有限個の素イデアルの積はその交叉に含まれ、各初期イデアルの積は
+積イデアルの初期イデアルに含まれる。この二つの包含により、
+有限和集合の接錐の台は各枝の接錐の台の和集合となる。
+さらに根基のある冪は元の理想に含まれるので、非被約構造は接錐の台を変えない。
+全接錐のスキーム構造や埋込構造は、この結論からは決めない。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-bstar-all-pair-intersections}
+六つの被約大域成分の $b_*$ における通常のスキーム論的交叉は、
+全十五組について次の表で尽くされる。
+$O=\mathbb C[[s_1,\ldots,s_{13}]]$ とし、成分名は上の定理の略記を用いる。
+\begin{center}
+\begin{tabular}{lll}
+\hline
+成分の組 & 組数 & 完成交叉環\\
+\hline
+$T/Ga$, $Ga/S3$ & $2$ & $O[[t]]$\\
+$S3/C^{q,1}_{14}$, $S3/C^{q,2}_{14}$,
+ $C^{q,1}_{14}/C^{q,2}_{14}$ & $3$ & $O[\epsilon]/(\epsilon^2)$\\
+残る全ての組 & $10$ & $O$\\
+\hline
+\end{tabular}
+\end{center}
+\end{corollary}
+\begin{proof}
+定理\ref{thm:fivefold-bstar-six-branches-exhaustive}により、
+従来の指定形式枝は各被約大域成分の完成全体である。
+従って系\ref{cor:fivefold-s3-boundary-intersections}、
+系\ref{cor:fivefold-boundary-five-reduced-intersections}、
+定理\ref{thm:fivefold-fourteen-intersection-generically-nonreduced}の全イデアル計算は、
+そのまま全成分の交叉を与える。
+残る $Ga$ との交叉では、同じ九法座標における
+\[
+ \mathfrak p_-=(x_0,x_1,x_2,x_3,x_4,x_5,2x_6+x_7)
+\]
+を既知の各素イデアルへ加える。
+トーラス枝との和は零固定直線 $2x_6+x_7=0$ を残し、
+$Sp1$ 又は十四次元各枝との和は九法原点の極大イデアルとなる。
+これで全十五組を得る。
+\end{proof}
+
+既存の同じ九法座標における四曲面と二曲線の素イデアルを
+$\mathfrak p_{\mathrm{Sp}},\mathfrak p_T,\mathfrak p_-,\mathfrak p_{S3},
+\mathfrak p_{14,I},\mathfrak p_{14,II}$ と書くと、上の定理は全被約完成環を
+\[
+ \mathbb C[[s_1,\ldots,s_{13}]]\widehat\otimes_{\mathbb C}
+ \frac{\mathbb C[[x_0,\ldots,x_8]]}
+ {\mathfrak p_{\mathrm{Sp}}\cap\mathfrak p_T\cap\mathfrak p_-
+  \cap\mathfrak p_{S3}\cap\mathfrak p_{14,I}\cap\mathfrak p_{14,II}}
+\]
+として決定する。$S3$ の混合級数は既存の実曲面と一意の形式逆写像による定義を用いる。
+全非被約環の準素生成元、埋込素、nil の $b_*$ での詳細はなお未決である。
+また $b_*\to p_a\simeq p_o$ の収縮からは六成分の通過を得るが、
+$p_a,p_o$ の全通過成分まで六つに尽くすとは主張しない。
+
+\paragraph{検証範囲.}
+全四法五次 jet の理想倍、全有理階数、七式の Gröbner 基底、
+十一元の自由基底、$Ga$ 実微分、実二曲面の接階数を次で再計算する。
+\begin{small}\begin{flushleft}
+\path{scripts/verify_fivefold_s45_boundary.py}\\
+\path{certificates/fivefold_s45_boundary.json}
+\end{flushleft}\end{small}
+全接錐の等式と枝の尽性には、本文の重複度・excellence・符号付き曲線の証明を併用する。
+全五様体の既約成分の尽性や、$q_*$ の全局所環の分類へは拡張しない。
