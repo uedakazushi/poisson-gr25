@@ -15,14 +15,16 @@
 
 [十八次元成分の有理幾何](notes/fivefold_s_zero_geometry.md)を決定した。六パラメータ族の `(t+1)(t-cu)≠0` 上では二組の有理Darboux対と中心変数hがあり、全有理中心は `C(h)`。大セルの `z(rz-sy)≠0` 上の全葉はhの非空・連結・有理四次元fiberであり、射影閉包も有理となる。hはPlücker二次pencilで表示できる。大域G/H同型・有限安定化群・射影境界の葉は残る。
 
-[十二変数切断の認証](notes/fivefold_qstar_bound.md)により、q*の全正模型は次元10以下、零重み4方向と軌道9方向を戻した全局所次元は**18以上23以下**となる。Q000は新18成分を含むが、そちらの独立な上界は24のままである。
+[十三変数切断の認証](notes/fivefold_qstar_bound.md)により、q*の全正模型は次元9以下、零重み4方向と軌道9方向を戻した全局所次元は**18以上22以下**となる。Q000は新18成分を含むが、そちらの独立な上界は24のままである。
+
+[p_a側の対角P1の全局所環](notes/fivefold_pa_p1_local.md)は `C[[s1,…,s13,u,v,w]]/(uv,u²w)` である。通過成分は正則15次元のS3と正則14次元のC14^(q,3)の正確二つで、通常交叉は正則13次元。平方零nilは14次元支持上自由階数1となる。これは旧b*側のP1とは異なる点であり、p_a自身の全枝の尽性や成分数下界47の増加を意味しない。
 
 Ga型の厚化は[二つの完全有理不変量](notes/fivefold_ga_artin_invariants.md)で、判別式とtraceが非零の開上の抽象代数同型を判定できる。さらに二不変量の写像次数132・199の互いに素性から `C(I,J)=C(a)` を証明した。a=2を含む明示的な非空開では `A_a≅A_b ⇔ a=b` となり、一般パラメータを復元できる。全Poisson完成環や大域構造の同型分類へは拡張しない。
 
 | 対象 | 確定している範囲 | 残る核心・課題別の入口 |
 | --- | --- | --- |
 | 四様体 | 全Poisson空間の**被約成分は正確33個**。一般階数2が4個、階数4が29個 | 全スキームの厚み、交叉、特殊軌道。[四様体](notes/topics/fourfold.md) |
-| 五様体 | 少なくとも47全成分（21,18,17×3,16×7,15×32,14×3）。既知rank4の46成分は全てq*を通る。新17成分と四pencilの全帰属を認証。q*の全33法137式・局所次元18〜23、非空22変数開。rank4の全46成分の定数交叉を決定 | **全33相対模型の準素分解と未知成分の捕捉**。[五様体](notes/topics/fivefold.md)・[q*の全模型](notes/fivefold_qstar_local.md) |
+| 五様体 | 少なくとも47全成分（21,18,17×3,16×7,15×32,14×3）。既知rank4の46成分は全てq*を通る。新17成分と四pencilの全帰属を認証。q*の全33法137式・局所次元18〜22、非空22変数開。rank4の全46成分の定数交叉を決定 | **全33相対模型の準素分解と未知成分の捕捉**。[五様体](notes/topics/fivefold.md)・[q*の全模型](notes/fivefold_qstar_local.md) |
 | 六様体 Gr(2,5) | 相異なる全成分を**少なくとも33個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
 | 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長など | 四・五様体の全Poisson延長可能性等。[制限・延長](notes/topics/extensions.md) |
 
@@ -44,7 +46,7 @@ Ga型の一般全環は正則十五次元基底上自由階数10、CM型3、nil�
 
 S4の零パラメータpencil q_t=Q4(t,0), t∈P1では、全G/H同型がt↔1/tで尽くされ、両有理商体はC(t+1/t)となる。全安定化群と全126接階数を決定し、一般接22から跳ぶ点は正確12点、商上7値である。H飽和閉包は13次元でb*を含まない。零pencilのq3を含む非空開では、全局所次元18・接次元22・重複度1を確定し、C18の完成全体は正則18次元となる。一方、全Poisson環はS4の15次元二重成分も含むので非被約・非CMである。低次元枝の尽性と全準素構造は未決であり、接共鳴のFitting重数を全Poisson環の準素重数とは解釈しない。 [零pencil](notes/fivefold_s_zero_boundary.md) を参照する。
 
-q*の全完成環は九平滑因子と全33法137式で表示済みであり、局所次元18〜23、非被約・非Cohen–Macaulayである。[全相対模型](notes/fivefold_qstar_local.md) の準素分解と、未知成分を含めた共通点への捕捉が全分類の核心である。個別成分の一般元・同型・群・中心・葉、既知の全局所環と反例は [五様体ノート](notes/topics/fivefold.md) から参照する。
+q*の全完成環は九平滑因子と全33法137式で表示済みであり、局所次元18〜22、非被約・非Cohen–Macaulayである。[全相対模型](notes/fivefold_qstar_local.md) の準素分解と、未知成分を含めた共通点への捕捉が全分類の核心である。個別成分の一般元・同型・群・中心・葉、既知の全局所環と反例は [五様体ノート](notes/topics/fivefold.md) から参照する。
 
 ## 資料の役割
 
@@ -74,6 +76,6 @@ latexmk
 必要な環境と並行実行時のキャッシュ分離は [再現手順](REPRODUCIBILITY.md) を参照する。
 `.latexmkrc` と `.vscode/` はLaTeX Workshopにも対応する。
 
-現行の重点成果は [新18成分](notes/fivefold_s_zero_component.md)、[一般正則14成分と十曲線](notes/fivefold_qstar_open_rays.md)、[q*の次元18〜23](notes/fivefold_qstar_bound.md)、[Artin代数の二不変量](notes/fivefold_ga_artin_invariants.md)。次は新18成分の一般幾何、零pencilとp_aの全枝の認識をq*の相対分解へ接続し、未知成分捕捉を進める。有効な成果・証明・再現資産は [課題別ノート](notes/research_notes.md) から参照する。
+現行の重点成果は [新18成分](notes/fivefold_s_zero_component.md)、[一般正則14成分と十曲線](notes/fivefold_qstar_open_rays.md)、[q*の次元18〜22](notes/fivefold_qstar_bound.md)、[Artin代数の二不変量](notes/fivefold_ga_artin_invariants.md)。次は新18成分の全同型・群と二次pencilの射影境界、零pencilとp_aの残る対角L・負斜線の全局所環をq*の相対分解へ接続し、未知成分捕捉を進める。有効な成果・証明・再現資産は [課題別ノート](notes/research_notes.md) から参照する。
 
 実際の証明書生成・通常照合、独立点検、組版、保存の確認範囲は [REPRODUCIBILITY.md](REPRODUCIBILITY.md) に記す。全既存証明の一括再監査・形式証明器・包括的な新規性確認・外部査読は完了していない。

@@ -1,0 +1,214 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-11 / v0.60
+
+\section{開標本の対角点における十五次元成分と十四次元成分の接続}
+\label{sec:fivefold-pa-p1-local}
+
+本節の点 $p=P^{a}_{1}$ は、命題\ref{prop:fivefold-open-exact-ray-cuts}の
+$p_a$ における対角曲線 $P_1$ のパラメータ一の点である。
+定理\ref{thm:fivefold-p1-complete-local-ring}の $b_*$ 側の点 $P_1$ とは異なる。
+具体的には
+\begin{align*}
+ p={}&p_a+2E_6-2E_{11}+E_{14}+E_{26}-E_{29}+E_{38}+E_{40}
+       -E_{42}-2E_{47}\\
+    &-E_{51}+E_{53}-E_{71}-E_{72}+2E_{81}+E_{92}+E_{114},\\
+ p_a={}&E_{85}-E_{103}+E_{118}-E_{121}
+\end{align*}
+である。本節では全百二十六方向を保って、その完成環を決定する。
+
+\begin{theorem}\label{thm:fivefold-pa-p1-full-ring}
+$p$ における全Poissonスキームの完成局所環は
+\begin{equation}\label{eq:fivefold-pa-p1-full-ring}
+ \widehat{\mathcal O}_{\operatorname{Pois}(Y_5),p}
+ \simeq \C[[s_1,\ldots,s_{13},u,v,w]]/(uv,u^2w)
+\end{equation}
+である。通過する被約大域既約成分は正確に
+$C^{S,3}_{15}$ と $C^{q,3}_{14}$ の二つであり、両成分の完成全体は
+それぞれ正則十五次元環と正則十四次元環となる。
+両成分の通常のscheme交叉は $p$ の十三次元 $H$ 軌道に沿って被約かつ正則である。
+
+全環は次元十五、接次元十六、深さ十四、Hilbert--Samuel重複度一である。
+nilradicalは平方零で、十四次元の軌道境界の完成上の自由階数一加群となる。
+この結果は既知の二成分の接続を決めるもので、大域成分数の下界を増やさない。
+\end{theorem}
+
+\subsection{全三法模型と実際の二つの軸}
+
+全Jacobi微分の階数は百十、$G$ と $H$ の軌道次元はいずれも十三である。
+全Euler空間から十三軌道方向と百十像方向を分離し、法方向を $N_0,N_1,N_2$ とする。
+その係数は検証器の有理行基本変形で指定する。順序はEuler係数の
+$E_{102},E_{115},E_{120}$ に対応し、特に
+\begin{equation}\label{eq:fivefold-pa-p1-positive-normal}
+ N_1=3E_{36}+2E_{37}-2E_{39}+E_{46}-E_{48}+E_{50}+E_{115}.
+\end{equation}
+これらと選択した十三軌道方向・百十像方向の直和が全百二十六方向を張ることも、
+有理数上の非零小行列式で確認する。
+
+点 $p$ を固定する $H$ の一径数群に関する、共通因子二を除いた法重みは
+\[
+               \operatorname{wt}(x_0,x_1,x_2)=(-1,1,-1).
+\]
+全Euler重みは $-3$ 以上 $1$ 以下である。
+同変な像消去を行うと、三法環を
+$R=\C[[x_0,x_1,x_2]]/I$ と書ける。
+二次・三次の全イデアル倍を $\mathfrak m^4$ を法として閉じた結果は
+\begin{equation}\label{eq:fivefold-pa-p1-initial-necessary}
+ \bigl(x_2(x_0-2x_2),\ x_1(x_0^2-4x_2^2)\bigr)
+                  \subset \operatorname{in}(I)
+\end{equation}
+であり、次数二、三の初期関係の線形次元はそれぞれ一、四である。
+この段階では包含を等号としない。
+
+\begin{lemma}\label{lem:fivefold-pa-p1-actual-axes}
+次の二つの全Euler族が存在する。
+\begin{enumerate}
+\item 正方向の全切片は実Poisson直線 $p+wN_1$ である。
+その $w=1$ の点は $b_*$ 側の旧 $P_1$ に正確に一致し、全非零部分は一つの
+$H$ 軌道をなす。全接次元は全ての $w\ne0$ で十六である。
+\item 負方向の全切片は
+\[
+                         \C[[x,y]]/(xy-2y^2)
+\]
+であり、その $y=0$ の曲線 $\Gamma(t)$ は $\Gamma(0)=p$,
+$\Gamma'(0)=N_0$ を満たす。非零部分は $C^{q,3}_{14}$ の稠密 $G$ 軌道に含まれる。
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+正方向のEuler重みの上限は一なので、像補正は存在し得ない。
+式\eqref{eq:fivefold-pa-p1-positive-normal}を代入すると、全Jacobi係数は恒等的に零である。
+$w=1$ の全係数は定理\ref{thm:fivefold-p1-complete-local-ring}の点の全係数と一致する。
+一径数作用で $w\mapsto s^2w$ とでき、非零部分の軌道主張と接次元が従う。
+
+負方向は $x_0=x$, $x_2=y$, $x_1=0$ とする。
+全Euler重みの下限が $-3$ なので、像消去は通常次数三で正確に停止する。
+得られた全Euler多項式を元の全Jacobiに再代入し、像成分が恒等的に零であることと、
+残余係数の全イデアルが $(xy-2y^2)$ であることを確認する。
+これは三次jetの安定性による結論ではなく、有限重み上限と全再代入による全切片の計算である。
+
+$r=\Gamma(1)$ では全接・$G$ 軌道・$H$ 軌道の次元が全て十四である。
+その帰属は次の行列による全Euler恒等式で確認できる。
+\[
+ g=\begin{pmatrix}
+ 1/2&-1/4&0&1/6&1\\
+ 3/8&-1/16&0&-1/8&-1/4\\
+ -1&-1/2&4&5/3&-2\\
+ -3/8&-7/16&0&1/8&-7/4\\
+ 7/2&1/4&0&7/6&-1
+ \end{pmatrix}.
+\]
+$g^t\omega g=\omega$, $\det g=4$ であり、
+定理\ref{thm:fivefold-open-third-fourteen-component}の代表 $r_3$ に対し
+$g^*r=r_3$ が成り立つ。従って $r\in C^{q,3}_{14}$ である。
+さらに
+\[
+ T(s)=\operatorname{diag}(s,s^{-1},s,s^{-1},s),\qquad
+                   \Gamma(s^2)=s^2T(s)^*r
+\]
+が全百二十六係数で成立する。右辺は $s^2$ の三次多項式であり、零での値は $p$ である。
+$r_3$ の全非零スカラー倍は $G$ 同型なので、$\Gamma$ の全非零部分は同じ稠密 $G$ 軌道に入る。
+\end{proof}
+
+\subsection{包含の両方向からの全イデアルの決定}
+
+\begin{proof}[定理\ref{thm:fivefold-pa-p1-full-ring}の証明]
+まず $u_0=x_0-2x_2$, $v_0=x_2$, $w_0=x_1$ と置く。
+式\eqref{eq:fivefold-pa-p1-initial-necessary}の必要初期イデアルは
+\[
+                         J_0=(u_0v_0,u_0^2w_0)
+\]
+となる。その台の最高次元部分は平面 $u_0=0$ だけで、そこでの一般長は一である。
+他の被約部分は直線 $v_0=w_0=0$ である。従って $\dim R\le2$。
+
+一方、正軸の非零部分は旧 $P_1$ の軌道なので、$p\in C^{S,3}_{15}$ である。
+従って全局所次元は十五、$\dim R=2$ となり、必要初期イデアルから
+$e(R)\le e(\C[u_0,v_0,w_0]/J_0)=1$ を得る。
+重複度の結合公式から $C^{S,3}_{15}$ の被約局所環の重複度も一である。
+これは有限型複素被約成分であり、その完成は被約かつ等次元なのでunmixedである。
+従って重複度一の正則性判定\cite[Chapitre II, Th\'eor\`eme 7, p.~189]{Samuel1951}
+により、同成分は $p$ で正則であり、その完成全体は一つの十五次元正則枝となる。
+この標準的判定は、一般の線形パラメータで得る有限Noether正規化の階数が一であることと、
+正則局所環の整閉性からも従う。全環 $R$ に同判定を適用しているわけではない。
+
+三法空間内のこの正則曲面のイデアルを、重み $-1$ の形式座標 $u$ で生成する。
+$u=u_0+O(\mathfrak m^2)$ と選べる。
+トーラスの線型簡約性により、この選択と以下の座標変更は同変に行える。
+$u_0v_0$ を初期項とする真の重み $-2$ の関係 $f\in I$ を取り、
+$I\subset(u)$ なので $v=f/u$ と定める。
+すると $v=v_0+O(\mathfrak m^2)$ は重み $-1$ の形式座標で、$f=uv$ となる。
+$w=x_1$ をそのまま取り、$(u,v,w)$ は正則形式座標系となる。
+
+負軸 $\Gamma$ 上では $u$ が非零の一様化元となる。
+$f=uv$ が消えるので $v=0$、また $w$ の重みが正で軸の重みが負であるため $w=0$ である。
+従ってこの実際の曲線のイデアルは正確に $(v,w)$ であり、
+\begin{equation}\label{eq:fivefold-pa-p1-two-containments}
+                            I\subset(u),\qquad I\subset(v,w)
+\end{equation}
+を得る。正軸では同じ重みの理由により $u=v=0$ となり、$w$ がその座標である。
+
+次に正軸上の全接次元を使う。
+原点で選んだ十三軌道方向は同軸の形式近傍でも独立であり、像消去を含む局所座標写像は
+同軸上の形式的な一般点でも\'etaleである。
+正軸の全非零点の全接次元は十六なので、三法残余イデアルの全ての微分は同軸上で零である。
+任意の $F\in I$ は $F=uH$ と書け、
+\[
+                  0=\partial_uF(0,0,w)=H(0,0,w)
+\]
+が $\C((w))$ 上、従って $\C[[w]]$ 上で成立する。
+よって $H\in(u,v)$ であり、
+\[
+ I\subset(u^2,uv)\cap(v,w)=(uv,u^2w)=:J.
+\]
+ここでは旧 $P_1$ の抽象的な局所環表示を、現在の座標の準素idealと同一視していない。
+全接次元だけで必要な消滅を得ている。
+
+最後に真の二次関係 $f=uv$ と、
+式\eqref{eq:fivefold-pa-p1-initial-necessary}の第二式を初期項とする真の三次関係を取る。
+後者の初期項は $u^2w+4uvw$ である。
+既に $I\subset J$ が証明されているので、これら二式の像は $J/\mathfrak mJ$ を張る。
+Nakayamaの補題により $I=J$ となり、全完成環\eqref{eq:fivefold-pa-p1-full-ring}を得る。
+
+その最小素は $(u)$ と $(v,w)$ である。
+前者は $C^{S,3}_{15}$、後者は $\Gamma$ の非零部分を含むので $C^{q,3}_{14}$ に対応する。
+後者も正則な十四次元枝であり、excellenceと各大域成分の等次元性から、
+それぞれの成分の完成全体がこの一枝に一致する。
+従って別の通過成分も別の形式枝も存在しない。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-pa-p1-primary}
+十三平滑因子を省略すると、全準素分解は
+\[
+ (uv,u^2w)=(u)\cap(v,w)\cap(v,u^2)
+\]
+である。第三因子は埋込素 $(u,v)$ に属する。
+nilradicalは $(uw)$ であり、
+\[
+                 (uw)^2=0,\qquad \operatorname{Ann}(uw)=(u,v).
+\]
+従ってnilは正軸と十三軌道方向を合わせた十四次元支持上の自由階数一加群である。
+二つの被約成分の通常交叉は $(u,v,w)$ で与えられる十三次元正則環である。
+\end{corollary}
+
+\begin{proof}
+準素分解は単項式idealの直接の交叉計算であり、冗長な因子はない。
+被約idealは $(uv,uw)$ なので、nilの生成元と消滅idealが従う。
+三変数正則局所環上の最小自由分解は、関係式の関係 $(uw,-v)$ を用いて
+長さ二となる。従って横断環の深さは一、全環の深さは十四である。
+横断Hilbert級数は $(1+t-t^3)/(1-t)^2$ であり、重複度は一となる。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-pa-p1-scope}
+$p$ での全二成分の尽性は、さらに特殊化した $p_a$ での全枝の尽性を意味しない。
+本節は命題\ref{prop:fivefold-open-exact-ray-cuts}の十曲線のうち、対角 $P_1$ の
+非零部分を解決する。対角 $L$、負斜線、十三次元以下の未知枝などは別に残る。
+新しい大域成分は追加していない。
+
+再現資産は次の検証器と証明書である。
+\begin{quote}\small
+\path{scripts/verify_fivefold_pa_p1_local.py}\\
+\path{certificates/fivefold_pa_p1_local.json}
+\end{quote}
+全百二十六微分、全軌道・法・像の直和、三次までの全ideal倍、両軸の全Jacobi、
+$r$ と $r_3$ の全Euler共役、準素交叉とHilbert関数を有理数上で再計算する。
+全形式idealの同定には上の幾何学的包含とNakayamaを用い、有限jetの安定性を用いない。
+\end{remark}

@@ -1,50 +1,49 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-10 / v0.59
-\section{\texorpdfstring{$q_*$}{qstar}の十二変数切断と全局所次元上界二十三}
+% 2026-12-11 / v0.60
+\section{\texorpdfstring{$q_*$}{qstar}の十三変数切断と全局所次元上界二十二}
 \label{sec:fivefold-qstar-bound}
 
-第\ref{sec:fivefold-qstar-compatibility}節の全三次適合錐を使い、
-全正模型の次元上界を十へ改善する。
+全三次適合条件に十三変数の線形切断を施すと、
+全正模型の次元を九以下に抑えられる。
 零重み四方向は最後に戻すため、閉正fiberを全相対模型と同一視しない。
 
-\begin{theorem}\label{thm:fivefold-qstar-twelve-section-bound}
+\begin{theorem}\label{thm:fivefold-qstar-thirteen-section-bound}
 式\eqref{eq:fivefold-qstar-all-compatibility}の必要適合錐 $Z_*$ と
 全正模型 $P_*^+$ について
 \[
-                  \dim Z_*\le10,\qquad \dim P_*^+\le10
+                  \dim Z_*\le9,\qquad \dim P_*^+\le9
 \]
-である。全三十三法相対模型の四零重み方向と九軌道因子を含む全局所環は
+である。全三十三法相対模型の零重み四方向と九軌道因子を含む全局所環は
 \[
-                       \dim_{q_*}\mathcal P(Y_5)\le23
+                       \dim_{q_*}\mathcal P(Y_5)\le22
 \]
-を満たす。正確な局所次元や全成分の尽性は、この上界からは決まらない。
+を満たす。定理\ref{thm:fivefold-s-zero-eighteen}の十八次元成分 $C^z_{18}$ が
+全 $W_0$ を含むことと合わせ、現在の範囲は
+\[
+                      18\le\dim_{q_*}\mathcal P(Y_5)\le22
+\]
+となる。正確な局所次元、全準素分解、未知成分の捕捉はこの上界からは決まらない。
 \end{theorem}
 
-定理\ref{thm:fivefold-s-zero-eighteen}の真正十八次元成分 $C^z_{18}$ は全 $W_0$ を含み、
-特に $q_*$ を通る。従って、この独立な下界と合わせた現在の範囲は
-\[
-                      18\le\dim_{q_*}\mathcal P(Y_5)\le23
-\]
-である。
+\subsection{有理関係式と次数六の全単項式}
 
-\subsection{十二変数上の有理関係式}
-
-検証器と証明書に保持した $22\times12$ 整数行列 $A$ を取り、
-$x=Au$、$S=\Q[u_0,\ldots,u_{11}]$ とする。
-$A$ の階数は十二である。
-全重み三式 $M(x)y+c(x)$ の $M_A=M(Au)$、$c_A=c(Au)$ に対し、係数写像
+検証器と証明書に保持した $22\times13$ 整数行列 $A$ を取り、
+$x=Au$、$S=\Q[u_0,\ldots,u_{12}]$ とする。
+$A$ は階数十三である。
+全重み三式を $M(x)y+c(x)$ と書き、$M_A=M(Au)$、$c_A=c(Au)$ と置く。
+係数写像
 \[
  \Phi_A:S_2^{49}\longrightarrow S_3^7,\qquad r\longmapsto rM_A
 \]
 の行列を $K$ と書く。
-単項式は変数添字の非減少列の辞書式順に並べ、直和の成分番号を先に並べる。
+単項式は変数添字の非減少列の辞書式順、直和の成分番号を先に並べる。
 \[
-       \dim S_2=78,\quad\dim S_3=364,\quad
-       K\in\operatorname{Mat}_{2548\times3822}(\Q).
+       \dim S_2=91,\quad\dim S_3=455,\quad
+       K\in\operatorname{Mat}_{3185\times4459}(\Q).
 \]
 
-\begin{lemma}\label{lem:fivefold-qstar-twelve-rational-relations}
-$\Phi_A$ は全射であり、以下の1274本の有理二次syzygy $r_j$ で定めるideal
+\begin{lemma}\label{lem:fivefold-qstar-thirteen-rational-relations}
+$\Phi_A$ は全射であり、以下の1274本の有理二次syzygy $r_j$ によって定まるideal
 \[
  J_A=(f_0(Au),\ldots,f_6(Au),r_j(u)c_A(u))\subset S
 \]
@@ -52,90 +51,113 @@ $\Phi_A$ は全射であり、以下の1274本の有理二次syzygy $r_j$ で定
 \end{lemma}
 
 \begin{proof}
-素数を $p=32003$ とする。
-全入力係数の分母は $p$ と互いに素である。
-証明書の2548列集合 $P$ に対して
-$\det K_P\equiv11384\pmod p$ であり、非零である。
-従って $K_P$ は $\Z_{(p)}$ 上で可逆であり、$\Phi_A$ は $\Q$ 上で全射である。
+$p=32003$ とする。全入力係数の分母は $p$ の倍数でない。
+証明書の3185列集合 $P$ に対して $\det K_P\equiv24586\pmod p$ であり、非零である。
+従って $K_P$ は $\Z_{(p)}$ 上で可逆であり、$\Phi_A$ は $\Q$ 上で全射となる。
 非pivot列 $j$ ごとに
 \[
-             r_j=e_j-\sum_{a=1}^{2548}(K_P^{-1}K_j)_a e_{P_a}
+             r_j=e_j-\sum_{a=1}^{3185}(K_P^{-1}K_j)_a e_{P_a}
 \]
 と\emph{有理数上で}定義する。
-これらは $\ker\Phi_A$ の基底であり、本数は $3822-2548=1274$ である。
-各 $r_jc_A$ は次数五の多項式で、係数は $\Z_{(p)}$ に属する。
+これらは $\ker\Phi_A$ の基底で、本数は $4459-3185=1274$ である。
+各 $r_jc_A$ は次数五の関係式であり、係数は $\Z_{(p)}$ に属する。
 
-七二次式の全三次単項式倍2548本と、この1274五次式を列とする次数五係数行列を
+七二次式の全三次単項式倍3185本と、この1274五次式を列とする係数行列を
 \[
-                     B\in\operatorname{Mat}_{4368\times3822}(\Z_{(p)})
+                     B\in\operatorname{Mat}_{6188\times4459}(\Z_{(p)})
 \]
-と書く。$4368=\dim S_5$ である。
-証明書の行集合 $P_5$ と列集合 $Q_5$ はともに3570個であり、
-$\det B[P_5,Q_5]\equiv31277\pmod p$ であり、非零となる。
-ここでも有理数上で
-\begin{equation}\label{eq:fivefold-qstar-degree-five-rational-basis}
+と書く。$6188=\dim S_5$ である。
+証明書の行集合 $P_5$、列集合 $Q_5$ はともに4186個であり、
+$\det B[P_5,Q_5]\equiv20974\pmod p$ も非零となる。
+有理数上で
+\[
  R=\bigl(B[P_5,Q_5]^{\mathsf t}\bigr)^{-1}B[:,Q_5]^{\mathsf t}
-\end{equation}
-と定義する。
-各行が表す次数五多項式 $R_i(u)$ は $J_A$ に属し、全係数は $\Z_{(p)}$ に属する。
-3570を $B$ の\emph{有理数上の階数上界}とする必要はない。
-選択した小行列式の可逆性だけで、この3570本の有理関係式が定義される。
-
-証明書に記録した14153組 $(i,k)$ について $u_kR_i(u)$ を並べる。
-その次数六係数行列は $14153\times12376$ であり、
-有限体上の厳密な行簡約により
-\[
-             \operatorname{rank}_{\mathbf F_{32003}}=12376=\dim S_6
 \]
-を得る。
-これは式\eqref{eq:fivefold-qstar-degree-five-rational-basis}で有理数上に定義した関係式の還元である。
-従ってある $12376\times12376$ 小行列式が $p$ の単元となり、
-同じ係数写像は $\Q$ 上でも全射である。
-全ての次数六単項式が $J_A$ に属するので、$S_6\subset J_A$ が従う。
-有限体での消失から標数零の階数上界を推論する操作は含まない。
+と定義する。
+各行の表す多項式 $R_i(u)$ は $J_A$ に属し、係数は $\Z_{(p)}$ に属する。
+4186を $B$ の有理数上の階数上界とする必要はない。
+選択小行列式の非零性だけで、4186本の実際の有理関係式が定義される。
+
+$R$ の $\mathbf F_p$ 上の還元は、先に指定した単項式順で階段形となる。
+各一次単項式倍 $u_kR_i$ について先頭単項式を取り、
+同じ先頭単項式が現れたときは最初の一行だけを選ぶ。
+得られる先頭単項式は13559個であり、残る次数六単項式は
+\[
+                         18564-13559=5005
+\]
+個である。
+先頭単項式の列を先に、残る列を後に並べると、選択行の行列は $(T\ U)$ となり、
+$T$ は13559次の上三角単位行列である。
+ここで「上三角単位」とは対角成分が全て一であることを意味する。
+
+別に選択した10000本の一次倍の行列を $(V_P\ V_F)$ とする。
+単位三角消去を行うと全選択行の階数は
+\[
+                  13559+\operatorname{rank}_{\mathbf F_p}
+                    (V_F-V_PT^{-1}U)
+\]
+となる。検証器はこの $10000\times5005$ 行列の階数が正確に5005であることを
+有限体上の厳密な計算で確認する。
+従って全選択積は $S_6\otimes\mathbf F_p$ を張る。
+もとの積は $\Z_{(p)}$ 上に定義された $J_A$ の元なので、
+ある $18564\times18564$ 小行列式は $p$ の単元であり、$\Q$ 上でも全階数である。
+これにより $S_6\subset J_A$ が従う。
+有限体上の消失から標数零の階数上界を推論してはいない。
 \end{proof}
 
-\subsection{適合錐から全相対環への次元上界}
+\subsection{全接錐と全相対環への上界}
 
-\begin{proof}[定理\ref{thm:fivefold-qstar-twelve-section-bound}の証明]
+\begin{proof}[定理\ref{thm:fivefold-qstar-thirteen-section-bound}の証明]
 $u\ne0$ とし、$u_\ell\ne0$ を選ぶ。
 $\Phi_A$ の全射性から各標準行ベクトル $e_k$ について
-$s_{\ell k}M_A=u_\ell^3e_k$ を満たす二次行ベクトルがある。
+$s_{\ell k}M_A=u_\ell^3e_k$ となる二次行ベクトルがある。
 従って $\operatorname{rank}M_A(u)=7$ である。
 もし $Au\in Z_*$ なら、全拡大小行列式の消失により
-$M_A(u)y+c_A(u)=0$ は可解であり、全 $r_j(u)c_A(u)$ は零となる。
-七二次式も消えるので、前補題の $S_6\subset J_A$ に矛盾する。
+$M_A(u)y+c_A(u)=0$ は可解であり、全 $r_j(u)c_A(u)$ は零になる。
+七二次式も零になるため、前補題の $S_6\subset J_A$ に矛盾する。
 従って
 \[
-                  \operatorname{Proj}Z_*\cap\PP^{11}=\varnothing
+                  \operatorname{Proj}Z_*\cap\PP^{12}=\varnothing
                        \quad\text{in }\PP^{21}.
 \]
-射影次元定理から $\dim\operatorname{Proj}Z_*\le9$、すなわち $\dim Z_*\le10$ を得る。
+射影次元定理から $\dim\operatorname{Proj}Z_*\le8$、すなわち $\dim Z_*\le9$ を得る。
 
 全正idealを $I_*^+$ とする。
-$[M\mid c]$ の最後の列へ前七列の $y$ による線形結合を加えると $My+c$ となるため、
-その全 $8\times8$ 小行列式は $I_*^+$ に属する。
+$[M\mid c]$ の最後の列へ前七列の $y$ による線形結合を加えると $My+c$ となる。
+従って全 $8\times8$ 小行列式は $I_*^+$ に属する。
 これらは $x$ だけの通常十次同次式であり、全通常初期idealにも属する。
-通常二次障害の $xx,xy,yy$ 型の全式も用いると、
-$y=0$ 上の全接錐の台は $Z_*$ に含まれるので次元は高々十である。
+通常二次障害の $xx,xy,yy$ 型の全式を併せて用いると、
+$y=0$ 上の全接錐の台は $Z_*$ に含まれ、次元は高々九である。
 $y\ne0$ 上は第\ref{sec:fivefold-qstar-positive}節の四つの $y$ 直線に限られ、
-対応する $xy$ の $x$ に関する階数は $16,16,15,17$ である。
-従ってこれらの層の次元は高々 $7,7,8,6$ となる。
-全接錐、従って原点での全正模型の次元は高々十である。
-正のgradingにより全成分が原点を通るので、$\dim P_*^+\le10$ も従う。
+$xy$ の $x$ に関する階数は $16,16,15,17$ である。
+これらの層の次元は高々 $7,7,8,6$ となるため、全接錐の次元は高々九である。
+正のgradingによって全成分は原点を通るので、$\dim P_*^+\le9$ となる。
 
 全三十三法相対環を零重み四座標で割ると、この全正模型の完成となる。
-四元での商は次元を高々四しか下げないため、全相対環の次元は高々十四である。
-定理\ref{thm:fivefold-qstar-full-model}の九軌道因子を戻して上界二十三を得る。
-零重み方向に沿った平坦性や、全相対模型が閉正fiberとの積であることは仮定していない。
+四元での商は次元を高々四しか下げないので、全相対環の次元は高々十三である。
+定理\ref{thm:fivefold-qstar-full-model}の九軌道因子を戻すと上界二十二を得る。
+零重み方向の平坦性や、全相対模型が閉正fiberとの積であることは仮定しない。
 \end{proof}
 
-\paragraph{再現と適用範囲.}
+\paragraph{計算の厳密性と再現.}
 \path{scripts/verify_fivefold_qstar_bound.py} と
-\path{certificates/fivefold_qstar_bound.json} は、整数切断、二段階の可逆小行列式、
-次数六の選択積と全階数を保持する。
-全137式は126 Euler方向から再構成し、既存証明書の係数ハッシュと照合する。
-巨大な有理逆行列・展開ideal・次数六係数行列は保存せず再生成する。
-最終行列の大きさは固定しており、数分の実行時間と約3 GBのメモリを使う。
-本結果は $q_*$ の全局所次元上界であり、$Q_{000}$ の上界へは移していない。
-全相対idealの準素分解、正確な次元、未知成分の捕捉と全尽性は未決である。
+\path{certificates/fivefold_qstar_bound.json} に、整数切断、二つの可逆小行列式、
+次数六の選択積、圧縮行列のhashと階数を保持する。
+全137式は126 Euler方向から再構成し、既存証明書の係数hashと照合する。
+巨大な有理逆行列や展開idealを入力としない。
+
+三角消去の加速ではNumPyのbinary64配列に整数剰余のみを入れ、積和を計算する。
+各因子は $0,\ldots,32002$、各積和の長さは18564以下であり、
+各積と全ての部分和、および一つの剰余を加減した値は
+\[
+                 18564\cdot32002^2+32002<2^{45}<2^{53}
+\]
+の範囲にある。従って全演算は正確に表現可能な整数の積和である。
+除算は行わず、int64へ変換した後に剰余を取る。
+各積和の四成分をPython整数演算でも照合し、最終階数はFLINTの有限体演算で求める。
+\texttt{--integer-dot} は全積和をint64で行う別経路であり、同じ上界によりoverflowしない。
+近似数値計算による階数判定ではない。
+
+通常照合と \texttt{--write} による再生成を提供する。
+四零重み方向を復元した全 $q_*$ の上界であり、$Q_{000}$ の上界へは移さない。
+全相対idealの準素構造、正確な次元、未知成分の捕捉と全尽性は残る。

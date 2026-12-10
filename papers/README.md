@@ -17,7 +17,7 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 `sec:fivefold-ga-artin-variation` はGa型の長さ10のArtin族について非零Kodaira–Spencer類を計算し、基底とnilを混ぜる抽象的同型も含め固定Artin環との積を排除する。`sec:fivefold-s-zero-boundary` は零pencilの全同型t↔1/t・全群・正確12接共鳴点と13次元飽和閉包のb*非帰属を決定する。残る核心はq*全相対環の準素分解・未知成分捕捉、b*の全非被約構造と零pencilの全局所環である。
 
 
-`sec:fivefold-qstar-open-rays` は第三の一般正則14成分を構成し、全群Ga/Ga⋊Gm・全W0包含・p_a/p_oの下界7・b*非包含を証明する。次元14以上の全形式枝を六半直線切片の十実曲線へ還元するが、全枝の尽性とはしない。`sec:fivefold-s-zero-component` は零pencilから新しい一般正則18成分を得て、全W0包含と、q3を含む零pencilの非空開における局所次元18を認証する。`sec:fivefold-qstar-bound` は二段階の有理持ち上げと次数6の全列階数により全q*上界23を与える。新18成分と合わせた範囲は18〜23、Q000は18〜24である。`sec:fivefold-ga-artin-invariants` は内在的filtrationと二元三次形式の三根を使い、指定開の抽象Artin代数同型を二つの有理不変量で完全判定する。
+`sec:fivefold-qstar-open-rays` は第三の一般正則14成分を構成し、全群Ga/Ga⋊Gm・全W0包含・p_a/p_oの下界7・b*非包含を証明する。次元14以上の全形式枝を六半直線切片の十実曲線へ還元するが、全枝の尽性とはしない。`sec:fivefold-s-zero-component` は零pencilから新しい一般正則18成分を得て、全W0包含と、q3を含む零pencilの非空開における局所次元18を認証する。`sec:fivefold-pa-p1-local` はp_a側の対角P1の全環C[[13,u,v,w]]/(uv,u²w)、正確二成分と13次元交叉・14次元nil支持を決める。旧b*側P1の一成分の全環と区別する。`sec:fivefold-qstar-bound` は十三変数切断と二段階の有理持ち上げと次数6の全列階数により全q*上界22を与える。新18成分と合わせた範囲は18〜22、Q000は18〜24である。`sec:fivefold-ga-artin-invariants` は内在的filtrationと二元三次形式の三根を使い、指定開の抽象Artin代数同型を二つの有理不変量で完全判定する。
 
 ## 五部の役割
 
