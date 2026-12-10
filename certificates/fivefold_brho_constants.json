@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-10",
+  "version": "v0.54",
+  "field": "Q and rational function fields",
+  "source_sha256": {
+    "scripts/verify_fivefold_brho_constants.py": "9684ed6f7a9a0dbeff7cdb4c832002847871da8f45210c11165f366a9da961d4",
+    "scripts/verify_fivefold_qstar_boundary_p1.py": "96d6925839ebdbc4332f6229d6dfb8df524cc0c0df5c906f2577624e24767b1e",
+    "scripts/verify_fivefold_qstar_capture.py": "79e6bcdda2c5825861ca6d5edb22d6cb9dacd6d3b812788500e2e40eb5747dad"
+  },
+  "constant_order": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+  ],
+  "signed_Pfaffians": [
+    "C*J - F*I + G*H",
+    "-B*J + D*I - E*H",
+    "A*J - D*G + E*F",
+    "-A*I + B*G - C*E",
+    "A*H - B*F + C*D"
+  ],
+  "sextic": {
+    "kernel_cubic": "p0*p4**2 - p1*p3*p4 + p2*p3**2",
+    "expanded_degree": 6,
+    "expanded_terms": 61,
+    "expanded_sha256": "7179d96bbc9655f4cb62d496347ad07a0306fb0053b8ddd646b9d2f437d8b9b9",
+    "relative_character": "lambda^4*det(g)^10",
+    "generating_subgroup_checks": [
+      {
+        "subgroup": "upper",
+        "kernel_matrix": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-2*t",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "t**2",
+            "-t",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-t",
+            "1"
+          ]
+        ],
+        "character": "1"
+      },
+      {
+        "subgroup": "lower",
+        "kernel_matrix": [
+          [
+            "1",
+            "-t",
+            "t**2",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "-2*t",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "-t"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "character": "1"
+      },
+      {
+        "subgroup": "diagonal",
+        "kernel_matrix": [
+          [
+            "lambda**2*r**2*s**4",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "lambda**2*r**3*s**3",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "lambda**2*r**4*s**2",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "lambda*r**3*s**4",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "lambda*r**4*s**3"
+          ]
+        ],
+        "character": "lambda**4*r**10*s**10"
+      },
+      {
+        "subgroup": "shear",
+        "kernel_matrix": [
+          [
+            "1",
+            "0",
+            "0",
+            "-u",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "-v",
+            "-u"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "-v"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "character": "1"
+      }
+    ],
+    "all_seven_Lie_eigenvalues": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "10",
+      "10",
+      "-20"
+    ],
+    "semisimple_normal_form": "x*y*z*w-x*z^3-y^3*w-y*z*h"
+  },
+  "whole_family_evaluation": {
+    "common_Pfaffian_factor": "4*alpha*(a*(3*alpha + e + gamma) - b*d)*(-3*alpha - beta + e)",
+    "kernel_vector": [
+      "0",
+      "c*d",
+      "-b*d",
+      "-b*c",
+      "b^2"
+    ],
+    "all_parameters_and_chart_variables_identity": true,
+    "Casimir": "e - c*d/b",
+    "Casimir_identity": true
+  },
+  "dominance_witness": {
+    "family_parameters": [
+      1,
+      0,
+      0
+    ],
+    "point": [
+      2,
+      3,
+      5,
+      7,
+      11
+    ],
+    "matrix": [
+      [
+        "157",
+        "0",
+        "0",
+        "0",
+        "117",
+        "39",
+        "0",
+        "-12",
+        "34",
+        "0",
+        "9",
+        "0"
+      ],
+      [
+        "300",
+        "78",
+        "0",
+        "0",
+        "314",
+        "314",
+        "0",
+        "-10",
+        "83",
+        "17",
+        "15",
+        "9"
+      ],
+      [
+        "-252",
+        "0",
+        "0",
+        "39",
+        "-84",
+        "0",
+        "140",
+        "-14",
+        "0",
+        "0",
+        "-4",
+        "0"
+      ],
+      [
+        "0",
+        "-28",
+        "39",
+        "157",
+        "336",
+        "168",
+        "-840",
+        "0",
+        "56",
+        "0",
+        "24",
+        "21"
+      ],
+      [
+        "0",
+        "157",
+        "0",
+        "0",
+        "150",
+        "450",
+        "0",
+        "0",
+        "50",
+        "30",
+        "0",
+        "15"
+      ],
+      [
+        "-686",
+        "-28",
+        "-39",
+        "0",
+        "-420",
+        "-210",
+        "1050",
+        "0",
+        "-70",
+        "0",
+        "-30",
+        "-21"
+      ],
+      [
+        "-560",
+        "-42",
+        "0",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-560",
+        "-420",
+        "-157",
+        "-150",
+        "-686",
+        "-1372",
+        "3430",
+        "0",
+        "-112",
+        "-70",
+        "-50",
+        "-101"
+      ],
+      [
+        "0",
+        "-686",
+        "-150",
+        "0",
+        "0",
+        "-1680",
+        "2800",
+        "0",
+        "0",
+        "-112",
+        "0",
+        "-110"
+      ],
+      [
+        "0",
+        "0",
+        "378",
+        "686",
+        "784",
+        "784",
+        "-7840",
+        "0",
+        "0",
+        "0",
+        "112",
+        "154"
+      ]
+    ],
+    "minor_rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "minor_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": 9,
+    "minor": "-249599508480000"
+  },
+  "intersection": {
+    "equation": "Psi=0",
+    "dimension": 9,
+    "degree": 6,
+    "integral": true,
+    "Q000_contained": true,
+    "Q000_J_derivative": -1,
+    "all_W0_contained": false,
+    "nonzero_test": {
+      "A": 1,
+      "I": 1,
+      "J": 1,
+      "other_coefficients": 0,
+      "Psi": 1
+    },
+    "reduced_singular_locus": "Omega8=(p3,p4)",
+    "nonnormal": true,
+    "reduced_component_nonnormal_by_degree_zero_normality": true
+  },
+  "normalization": {
+    "adjoined_generator": "zeta, of degree2",
+    "matrix": [
+      [
+        "p0",
+        "p1 - zeta",
+        "p3"
+      ],
+      [
+        "zeta",
+        "p2",
+        "p4"
+      ]
+    ],
+    "relations": [
+      "p0*p2 - p1*zeta + zeta**2",
+      "p0*p4 - p3*zeta",
+      "p1*p4 - p2*p3 - p4*zeta"
+    ],
+    "generic_elimination_Groebner_basis": [
+      "p0*p2 - p1*zeta + zeta**2",
+      "-p0*p4 + p3*zeta",
+      "-p1*p4 + p2*p3 + p4*zeta",
+      "p0*p4**2 - p1*p3*p4 + p2*p3**2"
+    ],
+    "finite_module_generators": [
+      "1",
+      "zeta"
+    ],
+    "birational_formula": "zeta=p0*p4/p3",
+    "conductor": "(p3,p4)",
+    "normalization_quotient": "C[Omega8](-2)",
+    "conductor_preimage": "C[Omega8][zeta]/(zeta^2-p1*zeta+p0*p2)",
+    "branch_discriminant": "p1^2-4*p0*p2",
+    "Hilbert_series": "-(t + 1)*(2*t**2 + 1)/(t - 1)**9",
+    "normality_uses_rank4_smooth_pullback_Hilbert_Burch_and_codim2_complement": true,
+    "normalization_of_full_Poisson_component_claimed": false
+  },
+  "qstar": {
+    "signed_Pfaffians": [
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    "Pfaffian_jacobian": [
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "minor_columns": [
+      0,
+      1,
+      2,
+      5,
+      6
+    ],
+    "minor": "1",
+    "conductor_discriminant": 1,
+    "constant_intersection_complete_ring": "C[[8,u,v]]/(u*v)",
+    "normalization_fibre_equation": "zeta**2 + zeta",
+    "normalization_fibre_roots": [
+      -1,
+      0
+    ],
+    "normalization_fibre_idempotents": [
+      "zeta+1",
+      "-zeta"
+    ],
+    "full_component_formal_branch_lower_bound": 2,
+    "full_component_formal_branch_dimension": 15,
+    "proof_uses_degree_zero_finite_birational_extension_and_excellence": true,
+    "exact_full_component_branch_count_claimed": false,
+    "full_Poisson_formal_branch_lower_bound": 40,
+    "certified_global_rank4_component_count_input": 39
+  },
+  "formal_proof_assistant_used": false,
+  "finite_sample_upper_bound_used": false
+}

@@ -80,6 +80,10 @@ J. S. Milne, *Fields and Galois Theory*, version 5.10, September 2022。2026-12-
 
 Winfried Bruns and Udo Vetter, *Determinantal Rings*, Lecture Notes in Mathematics 1327, Springer-Verlag, 1988。2026-12-08に [著者公開の一次本文](https://www.home.uni-osnabrueck.de/wbruns/brunsw/detrings.pdf) の表紙・書誌と§16.F、pp.217–218のHilbert–Burch完全性判定、§6のTheorem 6.3（p.65）の一般行列式環の正規性を確認した。4×3行列の最大小行列式idealが高さ2であることを別途示し、最小自由分解とCohen–Macaulay性に適用する。L/Vとの交叉の同定、正規化・導手・三単根領域の完成環は本稿の具体的証明であり、この既知定理そのものの新規性は主張しない。さらに同日にCorollary 5.17（p.60）のCohen–Macaulay性、Corollary 8.9（p.98）の一般行列式環のGorenstein判定を一次本文で確認した。新定数交叉Ξ6は3×3一般行列のrank≤1錐とA1の積であり、m=n=3、r=1、基礎体Cとして適用する。Segre錐のこれらの性質は既知で、本研究の主張はPoisson成分との具体的な交叉の同定である。具体的同定の包括的新規性は未確認。BibTeXキーはBV88。
 
+S型の六次定数交叉の全正規化には、同書 Theorem 2.16（p.18）の最大minor idealの完全性を用いる。2026-12-10に著者公開一次本文で、gradeが期待値 n−m+1 のときEagon–Northcott複体が完全となることを確認した。ここでは正則11変数環内の2×3行列、高さ2であり、階数4開の平滑性と余次元2の補集合を別途示す。正規性の最後の判定には [Stacks, Tag 031S](https://stacks.math.columbia.edu/tag/031S) のR1+S2判定を適用し、同日に一次本文を再確認した。六次式・正規化の具体的同定・導手の最小性は本稿の証明である。
+
+成分全体の形式枝下界には [Stacks, Lemma 15.110.8, Tag 0C2E](https://stacks.math.columbia.edu/tag/0C2E) を用いる（既存BibTeXキー Stacks0C27）。2026-12-10に一次本文を確認した。excellent局所整域の有限正規化を完備化すると、上方各点の正規局所整域の完成の積となり、それらが元の完成環の極小素に対応する。本稿はEuler次数零正規化BをA[B]として有限双有理に延長し、q*上の二点を先に構成して適用する。定数交叉のnodeだけから成分全体の二枝を推測していない。一般定理自体の新規性は主張しない。
+
 ## 局所重複度と対数正準Poisson体の入力
 
 2026-12-08に [Stacks Project, Lemma 43.15.3, Tag 0AZX](https://stacks.math.columbia.edu/tag/0AZX) を確認した。Noether局所環の有限加群に対するHilbert–Samuel重複度の結合公式を、零共鳴点の十最小素に適用する。七正則・三pinch枝、rho一般長さ3・他1から全重複度15、被約化13を得る。十最小素の尽性と各一般長さは本稿の結果であり、この既知公式の主張に含めない。

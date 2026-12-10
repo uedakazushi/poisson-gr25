@@ -1,0 +1,214 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.54
+\section{加法安定化成分の一般全完成環と重複度十}
+\label{sec:fivefold-qstar-negative-local}
+
+前節の $C^{q,-}_{15}$ の一般点では、閉非正切片からは見えない三つの
+冪零法方向が残る。本節では零重みの実パラメータを保持し、
+全百二十六方向の相対消去によって全完成環を決定する。
+一般重複度は十であり、閉切片の二重構造とは異なる。
+
+\subsection{標準代表と相対局所代数}
+
+$a$ の非空開上で、式\eqref{eq:fivefold-boundary-negative-family}の
+$Q_-(a,1)$ は全 $G$ 作用により
+\begin{equation}\label{eq:fivefold-negative-local-canonical}
+\begin{aligned}
+ q(a)={}&(3a+1)E_{85}-E_{103}
+ +\frac{E_{106}}{3(a+1)}+\frac{E_{108}}{3a-1}
+ +\frac{E_{110}}{3(a+1)(3a-1)}\\
+ &+aE_{116}+(1-2a)E_{118}+E_{120}-E_{121}
+\end{aligned}
+\end{equation}
+へ移る。この代表を固定する $H$ のトーラスは
+\[
+ R(s)=\operatorname{diag}(s^3,s,s,s^{-3},s^{-1}),
+ \qquad\text{Poissonスカラー }s^6
+\]
+である。以下ではこのトーラスの重みを二で割って記す。
+
+三変数 $x,y,z$ に重み $(1,1,2)$ を与え、
+\begin{equation}\label{eq:fivefold-negative-local-weight-four}
+ M_4=(x^4,x^3y,x^2y^2,xy^3,y^4,x^2z,xyz,y^2z,z^2)
+\end{equation}
+と置く。これは重み四以上の全単項式が生成するidealでもある。
+次の三つの重み三式を用いる。
+\begin{equation}\label{eq:fivefold-negative-local-relations}
+ \begin{pmatrix}R_0\\R_1\\R_2\end{pmatrix}
+ =\begin{pmatrix}xz\\yz\\x^3\end{pmatrix}
+   +A(a)\begin{pmatrix}x^2y\\xy^2\\y^3\end{pmatrix},
+ \qquad A(a)\in\operatorname{Mat}_3(\Q(a)).
+\end{equation}
+行列 $A(a)$ の曖昧さのない有限構成は下の命題に与える。
+全係数とEuler持ち上げは
+\path{certificates/fivefold_qstar_negative_local.json}
+の \texttt{weight\_three\_relation\_matrix} と
+\texttt{Euler\_ribbon\_rows} に保持する。
+
+\begin{theorem}\label{thm:fivefold-qstar-negative-local}
+$a=2$ を含む非空Zariski開 $U\subset\A^1$ が存在し、
+$a_0\in U$ に対して、$q(a_0)$ における\emph{全}Poissonスキームの完成環は
+\begin{equation}\label{eq:fivefold-negative-local-full-ring}
+ \widehat{\mathcal O}_{\mathcal P(Y_5),q(a_0)}
+ \simeq
+ \frac{\C[[s_1,\ldots,s_{14},t]][x,y,z]}
+ {(R_0(a_0+t),R_1(a_0+t),R_2(a_0+t),M_4)}
+\end{equation}
+である。これは $\C[[s_1,\ldots,s_{14},t]]$ 上自由階数十であり、
+唯一の被約形式枝は正則十五次元である。全環の不変量は
+\[
+ \dim=15,\qquad \operatorname{edim}=18,\qquad
+ e=10,\qquad \operatorname{depth}=15,\qquad
+ \operatorname{type}=3.
+\]
+従って一般点ではCohen--MacaulayであるがGorensteinではなく、埋込素を持たない。
+
+冪零根基 $\mathcal N=(x,y,z)$ は $\mathcal N^4=0$、$\mathcal N^3\ne0$ を満たす。
+被約基底上の $\mathcal N/\mathcal N^2$、
+$\mathcal N^2/\mathcal N^3$、$\mathcal N^3$ は各々自由階数三である。
+幾何学的一般点における局所長も十である。
+係数の $t$ 依存性は保っており、固定された一つのArtin環との自明な積は主張しない。
+\end{theorem}
+
+\subsection{全Jacobi消去と有限厚化族}
+
+\begin{proposition}\label{prop:fivefold-qstar-negative-relative-ideal}
+$K=\Q(a)$ 上で $D_a(v)=[q(a),v]$ と置く。
+全Euler空間の $D_a$ による像は次元百八で、像補空間として
+\[
+ W=\langle E_i:i\in I\rangle_K,\qquad
+ I=\{0,\ldots,97,99,100,101,102,103,105,106,107,108,113\}
+\]
+を取れる。$a=2$ で全Jacobi係数を成分番号とチャート単項式の辞書順に並べて
+選んだ百八pivot行を固定し、$K$ 上でもこれらの行を優先して
+列を順に掃き出した像射影を $\Pi_a$ とし、
+\[
+ L_a=(D_a|_W)^{-1}\Pi_a,\qquad P_a=1-D_aL_a
+\]
+とする。$j=104,111,112$ に対して
+\[
+ N_j=E_j-L_aD_a(E_j)
+\]
+と置くと、その三つの重みは $1,1,2$ である。
+全接空間は十四軌道方向、実族の速度 $\partial_aq$、
+この三法方向の直和である。
+
+次の有限再帰を行う。
+\begin{equation}\label{eq:fivefold-negative-local-recursion}
+ \begin{aligned}
+ r_1&=xN_{104}+yN_{111},\\
+ r_2&=zN_{112}-\tfrac12L_a[r_1,r_1],\\
+ r_3&=-L_a[r_1,r_2].
+ \end{aligned}
+\end{equation}
+このとき $P_a[r_1,r_1]=0$ である。
+$P_a[r_1,r_2]$ の全係数が張る $K$ 線形空間は三次元であり、
+単項式順 $(xz,yz,x^3,x^2y,xy^2,y^3)$ での被約行階段行列は
+$[I_3\mid A(a)]$ となる。これが式\eqref{eq:fivefold-negative-local-relations}の定義である。
+
+重み四の消去残余と $xR_i,yR_i$ の張る空間は、$a=2$ で九次元である。
+以上の掃き出しと三つのpivotは $a=2$ で全て正則かつ非零である。
+適当な $a=2$ のZariski近傍上で、相対全Kuranishi idealは正確に
+\[
+                         (R_0,R_1,R_2)+M_4
+\]
+に等しい。
+\end{proposition}
+
+\begin{proof}
+まず標準代表への共役を全Euler係数で確かめる。
+その行列は、対角成分一と次の非対角成分を持つ。
+\[
+\begin{aligned}
+ g_{01}&=-\frac1{4a},& g_{43}&=\frac1{4a},\\
+ g_{03}&=\frac{21a^2+6a+1}{576a^3(a+1)^4(3a-1)},&
+ g_{04}&=\frac{21a^2+6a+1}{48a^2(a+1)^4(3a-1)},\\
+ g_{13}&=\frac{19a^2+2a-1}{48a^2(a+1)^4(3a-1)},&
+ g_{14}&=-\frac1{6a(a+1)^2(3a-1)},\\
+ g_{23}&=\frac{39a^2+6a-1}{48a^2(a+1)^3(3a-1)},&
+ g_{24}&=\frac1{6a(a+1)^2}.
+\end{aligned}
+\]
+$g^t\omega g=\omega$、$\det g=1$、
+$g^*Q_-(a,1)=q(a)$ である。
+トーラスについては $\det R(s)=s$ によるEuler作用の正規化も含めて計算する。
+
+次の表は、全百二十六方向から $K$ 上で行う厳密消去の結果である。
+\begin{center}
+\begin{tabular}{c|c}
+ 対象&階数または次元\\\hline
+ 全Jacobi微分&108\\
+ 全 $G/H$ 軌道&14/14\\
+ 軌道と $\partial_aq$&15\\
+ 全正法方向&3、重み $(1,1,2)$\\
+ 重み二の全障害&0\\
+ 重み三の全障害&3\\
+ $a=2$ の重み四障害と $xR_i,yR_i$&9
+\end{tabular}
+\end{center}
+重み三の三行は $K$ 上の恒等的な行空間の計算であり、
+一つの標本での階数から上界を推定してはいない。
+重み四では全単項式の数自体が九である。
+証明書に保持した $9\times9$ 非零小行列式は、
+その全空間がidealに入ることを $a=2$ の近傍で保証する。
+ここでの開集合は、表示族の全パラメータとは区別する。
+
+全形式環への移行を説明する。
+十四軌道方向、実族 $q(a)$、三法方向、百八像方向は全Euler空間の直和を与える。
+従って群作用と形式的陰関数定理により、十四平滑因子を除いた相対全環を得る。
+この像射影は $a=2$ で作った射影と特殊化後に全係数で一致し、
+全係数の分母もそこで非零である。
+零重み方向は $a=a_0+t$ として実族に吸収し、固定していない。
+像補空間と法方向はトーラス安定なので、像変数の一意な消去は同変である。
+正重み変数だけから負重みの項は生じず、零重みの補正も実族上で零となる。
+そのため相対残余idealは正重みに関して斉次である。
+
+低重みの計算により全残余idealは三つの $R_i$ を含み、
+重み四のunit minorにより $M_4$ も含む。
+逆包含には次の\emph{実際の}有限局所代数上のEuler族を使う。
+\[
+ \widetilde q=q(a)+r_1+r_2+r_3
+ \quad\text{over}\quad
+ B[x,y,z]/(R_0,R_1,R_2,M_4),\qquad B=\C[[t]].
+\]
+Jacobi式の重み零、一は $q(a)$ と $N_j$ の性質から零、
+重み二は式\eqref{eq:fivefold-negative-local-recursion}と障害零から消える。
+重み三は三つの $R_i$ で消え、重み四以上の全項は $M_4$ で消える。
+従ってこれは全Jacobiを満たす。
+像解の一意性から全残余idealも上記idealに含まれるので、両包含を得る。
+高次jetの安定を仮定した議論ではない。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-qstar-negative-local}の証明]
+命題の両包含から式\eqref{eq:fivefold-negative-local-full-ring}を得る。
+三つのpivotが単位なので、基底として
+\[
+ 1,x,y,z,x^2,xy,y^2,x^2y,xy^2,y^3
+\]
+を取れる。重みに関するHilbert関数は $(1,2,4,3)$ で、自由階数は十である。
+全冪零根基は $(x,y,z)$、その商は十五変数の正則形式環となる。
+従って被約形式枝は唯一であり、既知の成分 $C^{q,-}_{15}$ に属する。
+被約基底のパラメータ系は全環上の正則列となるためCohen--Macaulayである。
+最高次元の唯一の素への局所長、従ってHilbert--Samuel重複度は十である。
+
+表示基底と三つの関係から、冪零根基の二乗の基底は
+$x^2,xy,y^2,x^2y,xy^2,y^3$、三乗の基底は
+$x^2y,xy^2,y^3$ である。従って各冪の自由階数は順に $9,6,3,0$ となる。
+$a=2$ の上記十基底に対する $x,y,z$ の乗法行列から、socle次元は三と分かる。
+これを与える階数七の非零minorは開条件である。
+重み三の三次元空間は全パラメータでsocleに含まれ、
+それ以上のsocleがないことはこのminorで保証される。
+通常の極大idealに関する横断Hilbert関数は
+$(1,3,3,3)$ で、三つの冪零連続商は自由階数三である。
+socle次元三は全環のCohen--Macaulay型でもある。
+同次元Cohen--Macaulay環に埋込素はない。
+\end{proof}
+
+\paragraph{範囲と再現.}
+\path{scripts/verify_fivefold_qstar_negative_local.py} は、
+共役、全Euler重み、$\Q(a)$ 上の全微分と重み三までの恒等式、
+実有限厚化族の全Jacobi、重み四のunit minor、長さとsocleを再計算する。
+ここで決めたのは一般全完成環であり、$a=0,1,-1/3$ などの特殊層や
+$b_*$ 自体の全準素分解への延長は含まない。
+一般全有限安定化群、表示族の全同型条件、相対Artin代数の同型による分類も別の問題である。
+形式証明器による検証、共同研究者による確認、外部査読を行ったという主張ではない。

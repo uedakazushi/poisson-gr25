@@ -1,0 +1,370 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.54
+\section{根基文字を共有する成分の六次定数交叉と正規化}
+\label{sec:fivefold-brho-constants}
+
+定理\ref{thm:fivefold-brho-component}の成分 $C^{b\rho}_{15}$ の
+通常の定数交叉を決定する。その方程式は交代行列の核を与える五つのPfaffianから
+構成され、交叉は非正規な六次超曲面になる。以下の正規化はこの九次元交叉の
+正規化であり、十五次元成分全体の正規化ではない。
+
+\subsection{全評価族を消す相対不変式}
+
+定数係数の順序は式\eqref{eq:fivefold-E-zero-constant-varieties}に従う。
+五次交代行列 $Q$ の符号付きPfaffianを
+\begin{align}
+ p_0&=CJ-FI+GH,&p_1&=-BJ+DI-EH,\notag\\
+ p_2&=AJ-DG+EF,&p_3&=-AI+BG-CE,\notag\\
+ p_4&=AH-BF+CD
+ \label{eq:fivefold-brho-Pfaffians}
+\end{align}
+と置く。すなわち $p_i=(-1)^i\operatorname{Pf}(Q_{\widehat i})$ であり、
+$Q(p_0,\ldots,p_4)^{\mathsf T}=0$ である。次の六次式を用いる。
+\begin{equation}\label{eq:fivefold-brho-sextic}
+                  \Psi=p_0p_4^2-p_1p_3p_4+p_2p_3^2.
+\end{equation}
+
+\begin{lemma}\label{lem:fivefold-brho-sextic-identity}
+$\Psi$ は全原点安定化群の一次jet像 $L$ に対する相対不変式である。
+shearに対しては不変であり、線形部分 $(g,\lambda)$ に対する指標は
+$\lambda^4\det(g)^{10}$ である。
+式\eqref{eq:fivefold-brho-family}の全三パラメータ族を
+チャート点 $(a,b,c,d,e)$ で評価すると、恒等式
+\begin{equation}\label{eq:fivefold-brho-evaluation-kernel}
+ \begin{aligned}
+ p\bigl(\Pi(\alpha,\beta,\gamma)(a,b,c,d,e)\bigr)
+ &=K(0,cd,-bd,-bc,b^2),\\
+ K&=4\alpha(e-3\alpha-\beta)
+              \{a(3\alpha+e+\gamma)-bd\}
+ \end{aligned}
+\end{equation}
+が成り立つ。従って、この全評価族で $\Psi$ は恒等的に消える。
+\end{lemma}
+
+\begin{proof}
+任意の可逆一次変換 $L$ に対して
+\[
+             p(LQL^{\mathsf T})=\det(L)L^{-\mathsf T}p(Q)
+\]
+である。第\ref{sec:fivefold-constant-intersection}節の
+全一次jet像にこの式を適用する。
+$GL_2$ の上下冪零部分群、対角部分群、垂直乗数、二つのshearについて
+式\eqref{eq:fivefold-brho-sextic}へ代入すれば、表示した指標を得る。
+これらは $L$ を生成する。全七Lie方向でも同じ計算ができ、
+四冪零方向での微分は零、対角三方向の固有値は $10,10,-20$ となる。
+Poissonスカラー $Q\mapsto\mu Q$ に対する指標は $\mu^6$ である。
+
+式\eqref{eq:fivefold-brho-evaluation-kernel}は全Euler表示の五Pfaffianを
+$\Q[\alpha,\beta,\gamma,a,b,c,d,e]$ 上で展開して得る恒等式である。
+右辺を式\eqref{eq:fivefold-brho-sextic}へ代入すると零になる。
+有限個の評価点から多項式恒等式を推測しているわけではない。
+\end{proof}
+
+この核ベクトルには幾何的な解釈がある。開集合 $b\ne0$ 上で
+\[
+                         f=e-\frac{cd}{b}
+\]
+と置くと、族の交代行列と $df$ の積は全パラメータで零になる。
+式\eqref{eq:fivefold-brho-evaluation-kernel}の核ベクトルは $b^2df$ である。
+
+\begin{lemma}\label{lem:fivefold-brho-Pfaffian-smooth}
+階数四の交代行列の開集合 $U\subset\A^{10}$ 上で、Pfaffian写像
+\[
+                p:U\longrightarrow\A^5\setminus\{0\}
+\]
+は平滑かつ全射であり、幾何的に整な五次元ファイバーを持つ。
+$\Psi$ は $\C[A,\ldots,J]$ の既約多項式である。
+\end{lemma}
+
+\begin{proof}
+五次元空間を、階数四交代形式の非退化な四次元部分と一次元核に分解する。
+Pfaffian写像の微分は、体積形式による同一視の下で
+$\delta Q\mapsto Q\wedge\delta Q$ である。
+四次元部分の二形式から一次元、核方向を含む二形式から四次元の像を得るので、
+微分の階数は五である。
+非零の $p$ を固定すると核の超平面が固定され、ファイバーは
+四次交代行列のPfaffianを指定された非零値に固定するアフィン二次超曲面になる。
+これは平滑かつ幾何的に整で、次元五を持つ。任意の非零 $p$ に対して非空である。
+
+独立変数 $\kappa_0,\kappa_1,\kappa_2,\lambda_0,\lambda_1$ の三次式
+\begin{equation}\label{eq:fivefold-brho-universal-cubic}
+ F=\kappa_0\lambda_1^2-\kappa_1\lambda_0\lambda_1
+                                   +\kappa_2\lambda_0^2
+\end{equation}
+は $\kappa_0$ について一次であり、その二係数は互いに素だから既約である。
+その非頂点部分の $p$ による逆像は、平滑性と幾何的に整なファイバーにより
+整な九次元多様体となる。
+一方、$p=0$ は階数二以下の交代行列の錐
+$\operatorname{Cone}\operatorname{Gr}(2,5)$ で、次元七である。
+超曲面の既約成分がこの七次元集合だけに支えられることはない。
+従って $V(\Psi)$ は既約であり、階数四開内で被約だから
+$\Psi$ 自体が既約多項式である。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-brho-constant-sextic}
+通常のscheme交叉として
+\[
+                      C^{b\rho}_{15}\cap W_0=V(\Psi)
+\]
+が成り立つ。この交叉は整な九次元六次超曲面である。
+$Q_{000}$ はその平滑点であり、$C^{b\rho}_{15}$ は全 $W_0$ を含まない。
+\end{theorem}
+
+\begin{proof}
+全族の全チャート評価は補題\ref{lem:fivefold-brho-sextic-identity}によって
+$V(\Psi)$ に入る。全原点安定化群の一次jet像とPoissonスカラーに対する
+相対不変性を用いると、全 $H$ 飽和の原点評価にも同じ式が成り立つ。
+チャート外の移動点と飽和の境界には閉性で延長する。
+これは全評価族に対する上界であり、指定した閉切片内だけの上界ではない。
+従って $C^{b\rho}_{15}\cap W_0\subset V(\Psi)$ である。
+
+逆に、$\Pi(1,0,0)$ を $(2,3,5,7,11)$ で評価し、
+全七線形等方方向と五評価点方向を合わせると、十行十二列の微分の階数は九である。
+非零九次小行列式は $-249599508480000$ となる。
+これらの評価定数は定数収縮によって成分に属するので、交叉の次元は九以上である。
+補題\ref{lem:fivefold-brho-Pfaffian-smooth}の既約性により集合として一致し、
+補題\ref{lem:fivefold-constant-intersection-grading}の整性によりschemeとしても一致する。
+
+半単純正規形
+$(A,B,C,D,E,F,G,H,I,J)=(0,1,0,x,0,y,z,0,w,h)$ への制限は
+\begin{equation}\label{eq:fivefold-brho-sextic-normal}
+                      \Psi=xyzw-xz^3-y^3w-yzh
+\end{equation}
+である。$Q_{000}$ は $(x,y,z,w,h)=(0,1,1,0,0)$ に対応し、$\Psi=0$ かつ
+$\partial\Psi/\partial J=-1$ なので平滑である。
+他方、$A=I=J=1$、残りを零とした定数では $\Psi=1$ である。
+\end{proof}
+
+\subsection{正規化と導手の全域表示}
+
+式\eqref{eq:fivefold-E-zero-constant-varieties}の
+$\Omega_8$ は、ここでの符号では $V(p_3,p_4)$ である。
+その整性・次元・完全交叉性は
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}で確認した。
+
+\begin{theorem}\label{thm:fivefold-brho-normalization}
+$R=\C[A,\ldots,J]/(\Psi)$ と置く。その正規化は、次数二の元 $\zeta$ を加えた
+\begin{equation}\label{eq:fivefold-brho-normalization}
+ \widetilde R=
+ \frac{\C[A,\ldots,J,\zeta]}
+ {I_2\!\begin{pmatrix}p_0&p_1-\zeta&p_3\\\zeta&p_2&p_4\end{pmatrix}}
+\end{equation}
+である。導手と正規化商は
+\begin{equation}\label{eq:fivefold-brho-conductor}
+ \operatorname{Ann}_R(\widetilde R/R)=(p_3,p_4),\qquad
+                    \widetilde R/R\simeq\C[\Omega_8](-2)
+\end{equation}
+となる。十定数係数の次数を一としたHilbert級数は
+\[
+ H_{\widetilde R}(t)
+  =\frac{1-3t^4+2t^6}{(1-t)^{10}(1-t^2)}
+  =\frac{(1-t^2)(1+2t^2)}{(1-t)^{10}}.
+\]
+\end{theorem}
+
+\begin{proof}
+表示行列の三小行列式は
+\begin{equation}\label{eq:fivefold-brho-normalization-relations}
+ \zeta^2-p_1\zeta+p_0p_2,\qquad
+ p_0p_4-p_3\zeta,\qquad
+ p_1p_4-p_2p_3-p_4\zeta.
+\end{equation}
+第二式の $p_4$ 倍から第三式の $p_3$ 倍を引くと $\Psi$ になる。
+最初の式がモニックなので、表示環は $R$ 上で $1,\zeta$ により生成される有限加群である。
+$p_3\ne0$ 上では $\zeta=p_0p_4/p_3$ と解けるため、$R$ と双有理である。
+
+まず $p_0,\ldots,p_4$ を独立変数とする普遍模型を考える。
+$p_1-\zeta$ を新変数にすると表示行列は一般二行三列行列であり、
+小行列式の零点集合は $\PP^1\times\PP^2$ のSegre錐である。
+その非頂点部分は平滑かつ整である。
+補題\ref{lem:fivefold-brho-Pfaffian-smooth}の平滑写像で引き戻すと、
+階数四開上の表示環は平滑かつ整で、次元九となる。
+
+階数二以下の交代行列上では全 $p_i=0$ であり、
+式\eqref{eq:fivefold-brho-normalization-relations}の台は $\zeta=0$ になる。
+従って、この補集合の台は次元七である。
+小行列式イデアルは十一変数の正則環で高さ二を持つので、
+最大小行列式の完全複体により表示環はCohen--Macaulayかつ九次元で純次元である
+\cite[Theorem~2.16, p.~18]{BV88}。
+七次元補集合上に別の極小成分はなく、階数四開の整性と一般被約性から全表示環は整域となる。
+同じ七次元補集合は余次元二であり、その外では平滑だから $R_1$ を満たす。
+Cohen--Macaulay性から $S_2$ も満たすので、Serreの判定法\cite{Stacks031S}により正規である。
+従って、この有限双有理環は $R$ の正規化である。
+
+$I=(p_3,p_4)\subset R$ と置く。
+後二つの関係式は $I\zeta\subset R$ を与えるので、$I$ は導手に含まれる。
+一方、
+\[
+ \widetilde R/I\widetilde R
+   \simeq(R/I)[\zeta]/(\zeta^2-p_1\zeta+p_0p_2)
+\]
+は $R/I$ 上で基底 $1,\zeta$ を持つ自由加群である。
+$r\zeta\in R$ なら、この商で $\zeta$ の係数を比較して $r\in I$ と分かる。
+従って導手は正確に $I$ であり、$\zeta$ の次数が二であることから
+式\eqref{eq:fivefold-brho-conductor}の商表示も従う。
+
+各小行列式の次数は四、二つの行syzygyの次数は六である。
+最大小行列式の分解から表示したHilbert級数を得る。
+同じ式は $H_R+t^2H_{\Omega_8}$ からも得られる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-brho-nonnormal}
+定数交叉の被約特異 locus は正確に $\Omega_8$ である。
+従って $V(\Psi)$ は非正規なCohen--MacaulayかつGorenstein超曲面であり、
+被約十五次元成分 $C^{b\rho}_{15}$ 自体も非正規である。
+正規化写像による導手の逆像は、$\Omega_8$ 上の有限平坦二重被覆
+\[
+ \operatorname{Spec}\!\left(
+  \C[\Omega_8][\zeta]/(\zeta^2-p_1\zeta+p_0p_2)\right)
+                  \longrightarrow\Omega_8
+\]
+である。その判別式は $p_1^2-4p_0p_2$ で、この式が非零の開ではエタールである。
+\end{corollary}
+
+\begin{proof}
+普遍三次式\eqref{eq:fivefold-brho-universal-cubic}の特異 locus は
+$\lambda_0=\lambda_1=0$ である。
+階数四開ではPfaffian写像が平滑なので、その逆像は $p_3=p_4=0$ になる。
+階数二以下では全 $p_i=0$ であり、三次式の微分も消えるので、
+全域の被約特異 locus は $\Omega_8$ に一致する。
+これは余次元一であるから、超曲面は正規でない。
+
+正規な非負次数付き整域の次数零部分環は正規である。
+実際、その分数体の元が次数零部分環上整なら全整域にも属し、
+次数零であることから次数零部分環に属する。
+補題\ref{lem:fivefold-constant-intersection-grading}によれば
+$\C[C^{b\rho}_{15}]_0=R$ なので、$R$ の非正規性は成分自体の非正規性を意味する。
+被覆の主張は導手で割ったモニック二次式から従う。
+有限平坦次数二という記述は導手の逆像に関するものであり、
+双有理な正規化写像全体の次数を述べているわけではない。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-brho-qstar-constant-node}
+共通定数点 $q_*$ における通常の定数交叉の完備局所環は
+\[
+ \widehat{\mathcal O}_{C^{b\rho}_{15}\cap W_0,q_*}
+             \simeq\C[[u_1,\ldots,u_8,r,s]]/(rs)
+\]
+である。正規化による $q_*$ の逆像は二点である。
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:fivefold-brho-Pfaffians}によれば
+$p(q_*)=(0,-1,0,0,0)$ である。
+Pfaffian写像の微分はこの点でも階数五を持ち、形式的に五つの平滑方向を分離できる。
+残る普遍三次式は $p_3,p_4$ の二次式で、
+係数環 $\C[[p_0,p_1+1,p_2]]$ 上の判別式 $p_1^2-4p_0p_2$ は単元である。
+この完備局所環で二次式は相異なる二一次式に分解し、その二一次式は
+$p_3,p_4$ に関する可逆な形式的座標変換を与える。
+よって五つと三つの平滑方向を合わせ、表示した環を得る。
+導手上の二次式は $q_*$ で $\zeta(\zeta+1)$ となるので、正規化の逆像は二点である。
+\end{proof}
+
+この命題は九次元定数交叉の形式的二枝を記述する。
+十五次元成分の局所環や全Poisson局所環、別々の大域成分の存在を結論していない。
+
+\subsection{次数零正規化が分離する成分全体の形式枝}
+
+定数交叉の正規化を成分全体へ有限双有理に延長すると、
+十五次元成分自身の形式枝に対する下界を得られる。
+以下の次数は補題\ref{lem:fivefold-constant-intersection-grading}のEuler次数であり、
+定数係数と $\zeta$ のEuler次数は零である。
+
+\begin{proposition}\label{prop:fivefold-brho-full-formal-branches}
+$C^{b\rho}_{15}$ の $q_*$ における完備局所環は、
+少なくとも二つの相異なる十五次元形式既約枝を持つ。
+\end{proposition}
+
+\begin{proof}
+$A=\C[C^{b\rho}_{15}]=\bigoplus_{d\ge0}A_d$ と置くと、$A_0=R$ である。
+$B=\widetilde R\subset\operatorname{Frac}(R)\subset\operatorname{Frac}(A)$ と置き、
+\[
+                             D=A[B]
+\]
+をこの分数体内で生成する。$B$ は $R$ 上有限であるから $D$ は $A$ 上有限であり、
+$A\subset D\subset\operatorname{Frac}(A)$ は双有理な整拡大である。
+$B$ の分母は $R$ 内に取れるので、共通分母を払って次数を比較すると
+\[
+                   D=\bigoplus_{d\ge0}A_dB,\qquad D_0=B
+\]
+が従う。特に $D_+=A_+D$ である。
+
+$q_*$ に対応する極大イデアルを
+$\mathfrak m=\mathfrak m_0\oplus A_+$、
+$\mathfrak m_0\subset R$ と書く。次数零と正次数を分離すると
+\[
+ D/\mathfrak mD
+   \simeq B/\mathfrak m_0B
+   \simeq\C[\zeta]/(\zeta(\zeta+1))
+   \simeq\C\times\C.
+\]
+従って $\operatorname{Spec}D$ の $q_*$ 上には相異なる二点がある。
+全成分の正規化環を $\overline A$ とすると、
+$D\subset\overline A$ は整拡大なので、lying overにより
+$\operatorname{Spec}\overline A$ の $q_*$ 上にも少なくとも二点がある。
+
+$A$ は有限型 $\C$ 整域なのでexcellentであり、正規化は有限である。
+excellent局所環の正規化上方点と完備局所環の形式枝の対応
+\cite[Lemma~15.110.8]{Stacks0C27}を適用する。
+具体的には、$\overline A$ の $\mathfrak m$ 上の極大イデアルを $\mathfrak n$ とすると
+\[
+ \overline A\otimes_A\widehat{A_{\mathfrak m}}
+       \simeq\prod_{\mathfrak n\mid\mathfrak m}
+                       \widehat{\overline A_{\mathfrak n}}
+\]
+であり、各因子は正規局所整域である。
+これらの因子は $\widehat{A_{\mathfrak m}}$ の相異なる極小素イデアルに対応する。
+各 $\mathfrak n$ は十五次元アフィン整多様体の閉点であるため、
+$\overline A_{\mathfrak n}$ とその完成環は十五次元である。
+有限拡大で次元は保存されるので、対応する形式枝も十五次元となる。
+\end{proof}
+
+この命題は形式枝数の下界を与える。正確な枝数、各枝の正則性、
+十五次元成分の正規化全体の方程式は未決である。
+また、二枝は同じ大域既約成分 $C^{b\rho}_{15}$ に属する。
+
+\begin{corollary}\label{cor:fivefold-brho-constant-counts}
+認証済み四十成分の全てについて通常の定数交叉が決定した。
+そのうち $Q_{000}$ を含む成分は正確に三十六、全 $W_0$ を含む成分は正確に三十一である。
+一般Poisson階数四の三十九成分は全て $q_*$ を含む。
+この個数は認証済み集合内の個数であり、全成分分類の完了を意味しない。
+\end{corollary}
+
+\begin{proof}
+本成分を除く三十九成分の定数交叉に、
+定理\ref{thm:fivefold-brho-constant-sextic}を加える。
+一般階数二のGaussian成分については、
+定理\ref{thm:fivefold-constant-common-core}の
+$(D_5\cap W_0)_{\mathrm{red}}=\operatorname{Cone}\operatorname{Gr}(2,5)$ と
+補題\ref{lem:fivefold-constant-intersection-grading}の整性により、
+通常のscheme交叉も正確に同じ階数二以下のPfaffian錐である。
+本成分は $Q_{000}$ を含むが全 $W_0$ は含まないので、
+それぞれ既存の三十五・三十一に一・零を加える。
+$q_*$ 通過は命題\ref{prop:fivefold-brho-qstar}とも整合する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-qstar-forty-formal-branches}
+全Poisson完備局所環 $\widehat{\mathcal O}_{\mathcal P_5,q_*}$ の被約台は、
+少なくとも四十個の形式既約成分を持つ。
+\end{corollary}
+
+\begin{proof}
+$q_*$ を通る認証済みの一般階数四の大域成分は三十九個ある。
+そのうち $C^{b\rho}_{15}$ は命題\ref{prop:fivefold-brho-full-formal-branches}によって
+少なくとも二枝を与え、残る三十八成分はそれぞれ少なくとも一枝を与える。
+局所環から完成環への写像は忠実平坦である。
+従って各大域極小素イデアルから来る形式枝は完成環の極小素イデアルであり、
+その収縮は元の大域極小素イデアルに一致するため、異なる大域成分の枝は異なる。
+よって下界は $2+38=40$ となる。
+一般階数二のGaussian成分は階数四の $q_*$ を通らず、この和には含めない。
+\end{proof}
+
+\paragraph{再現と確実性.}
+\path{scripts/verify_fivefold_brho_constants.py} と
+\path{certificates/fivefold_brho_constants.json} は、
+全八変数の評価恒等式、全 $L$ の生成部分群と七Lie方向での共変性、
+階数九の非零小行列式、正規化の小行列式関係と普遍消去、
+導手商、Hilbert級数、$Q_{000}$ と $q_*$ の値を正確に再計算する。
+既約性、正規性、導手の最小性、完備局所環の同定には本節の論証も用いる。
+成分全体の形式枝下界は次数零正規化の有限双有理延長とexcellent性から従う。
+形式証明器・外部査読・包括的な新規性確認は未実施である。

@@ -1,6 +1,6 @@
 # 非正境界面からの新しいGa型十五次元成分
 
-2026-12-10 / v0.53
+2026-12-10 / v0.54
 
 証明の正本は主原稿 `sec:fivefold-qstar-boundary-negative-geometry`、中心定理は `thm:fivefold-boundary-negative-new-component`。
 
@@ -12,7 +12,7 @@
 - 一般G安定化群の単位成分はGa。代表族のLie核は `e03`、rank1・平方零である。全有限部分は未決。
 - `b*,p_a,p_o,q*` を含む。三つの明示収縮・共役を全126Euler係数で再検証した。
 - 通常の定数交叉は正確W0。固定標本Q_−(2,1)一つのH軌道閉包が全W0を含み、Q000も含む。
-- 以前の38成分に本成分を加えると39成分、rank4でq*通過が認証されたものは38、Q000通過35・全W0包含31となる。同時に他の新成分を追加する場合の最新総数は [五様体の現行整理](topics/fivefold.md) を正本とする。
+- S型も含む既知全40成分のうち、rank4の39成分はq*を通り、Q000通過36・全W0包含31が正確である。[五様体の現行整理](topics/fivefold.md) と [S型の六次交叉](fivefold_brho_constants.md) を参照する。
 - b*における本成分の一つの正則15次元形式枝が明示される。他の形式枝の不存在は未証明。
 
 ## 小さい代表族と成分性
@@ -47,7 +47,7 @@ Q_−(a,c)=(1+3a)E85−E103
 
 指定された二つの正15形式枝と比較すると、トーラス型正枝とは零固定直線に沿う14次元交叉、Sp1正枝とは軌道13次元交叉になる。これは指定枝同士の記述であり、全大域成分の完成全体の交叉ではない。
 
-残る優先課題は、一般全完成環と厚み、表示族の全同型と全群、b*の全準素分解である。(2,1)の全接18を全パラメータの定数性へ拡張していない。新しい全一般環の計算には、この標本のH法4方向・全二次余核を使える。二次idealは `(x2(105x0+2x3),x1x2,x2²)` であり、被約3平面は高次でさらに切られる必要がある。
+[全一般完成環](fivefold_qstar_negative_local.md)は、a=2を含む非空開で正則15基底上自由階数10、全接18、CM型3、nil四乗零と決定した。全126方向の相対消去で零重みの実パラメータも保持する。残る優先課題は表示族の全同型と全群、aの特殊層、b*の全準素分解である。一般開を全パラメータへ延長しない。二次ideal `(x2(105x0+2x3),x1x2,x2²)` の被約3平面は全初期台ではなく、高次によって一般の被約一法方向へ切られる。
 
 ## 再現と確認範囲
 
@@ -56,4 +56,4 @@ python scripts/verify_fivefold_qstar_boundary_negative_geometry.py --write
 python scripts/verify_fivefold_qstar_boundary_negative_geometry.py
 ```
 
-依存は既存のEuler/Schoutenと群作用、SymPy、python-flint。全族・安定化の恒等式、全標本階数、rank4の非零minor、全九法射影・収縮・全定数評価の優越minorを再計算する。必要な入力と既知25成分の証明箇所は [証明書](../certificates/fivefold_qstar_boundary_negative_geometry.json) に収録する。全局所環や包括的な新規性調査は未完了である。
+依存は既存のEuler/Schoutenと群作用、SymPy、python-flint。全族・安定化の恒等式、全標本階数、rank4の非零minor、全九法射影・収縮・全定数評価の優越minorを再計算する。必要な入力と既知25成分の証明箇所は [証明書](../certificates/fivefold_qstar_boundary_negative_geometry.json) に収録する。全一般環は別検証器・別節で決定したが、全特殊層の局所環と包括的な新規性調査は未完了である。

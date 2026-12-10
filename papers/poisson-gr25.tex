@@ -1,4 +1,4 @@
-% 2026-12-10 / v0.53
+% 2026-12-10 / v0.54
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月10日\quad v0.53}
+\date{2026年12月10日\quad v0.54}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -67,7 +67,7 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、内在的なJacobi方程式によっ
 全局所環は非被約かつ非Cohen--Macaulayであり、その次元は十七以上二十四以下である。
 全二十九正方向の模型、任意補正でも消えない三次障害、純重み二閉部分の四直線と平方零socleも決定する。
 四直線の非零点の全局所環と大域帰属を決定し、その一つから新しい十七次元成分を構成する。
-その通常の定数交叉も上記八次元完全交叉となる。階数四三十八成分の定数交叉を決定し、
+その通常の定数交叉も上記八次元完全交叉となる。階数四三十九成分の定数交叉を決定し、
 E・$E'$ は全定数空間を含み、Fの交叉は既約十次超曲面となる。
 F交叉の半単純横断模型の正規化・導手を明示し、被約F成分の非正規性を証明する。
 任意の定数点の軌道閉包が $q_*$ を含むための必要十分条件も与える。
@@ -77,8 +77,8 @@ F交叉の半単純横断模型の正規化・導手を明示し、被約F成分
 $\C[[s_1,\ldots,s_{14},z]]/(z^2)$ と決定する。
 両成分を安定化Lie環内の階数一行列の有無で分離し、標本の全局所環が非被約・非Cohen--Macaulayであることも示す。
 両被約成分の通常定数交叉は全定数十次元空間である。
-後述の加法群型成分も含め、定数交叉を決定した三十九成分内の
-$Q_{000}$ 通過は三十五成分、全定数空間包含は三十一成分と決定する。
+後述の加法群型とトーラス型も含む既知四十成分内で、
+$Q_{000}$ 通過は正確三十六成分、全定数空間包含は正確三十一成分と決定する。
 二成分の交叉には相異なる二つの十三次元境界があり、非定数側の開軌道では両被約成分は正則十四次元となる。
 全交叉の横断環は $\C[[u]]/(u^2)$、被約和集合は $v(v-u^2)=0$ という $A_3$ 型である。
 全正負切片と同変形式枝の尽性により証明し、正規化の導手と $\delta=2$ も決定する。
@@ -90,10 +90,17 @@ $Q_{000}$ 通過は三十五成分、全定数空間包含は三十一成分と�
 共通境界と開標本を通る既知大域成分が少なくとも五つあることも示す。
 零固定二法の全環は $\C[[g,h]]/(hg^3)$、零・負三法の全環は
 $\C[[g,h,c]]/(cg^2,hg^3)$ と決定し、実ribbonにより厚みを認証する。
-負の被約面から一般連結安定化が $\mathbb G_a$ の新十五次元成分を構成し、
+負の被約面から一般連結安定化が $\mathbb G_a$ の新十五次元成分を構成する。
+その一般全環は正則十五変数基底上自由階数十で、横断Hilbert関数は $(1,3,3,3)$、
+Cohen--Macaulay型は三、冪零根基は四乗零となる。零重みパラメータを保持した全相対環を決定する。
 独立に $\ker(b\rho)$ 型トーラスを一般連結安定化に持つ正則十五次元成分を構成する。
 両者を既知の全成分から分離し、共通点 $q_*$ への包含も示す。
-加法群型の通常定数交叉は全定数十次元空間であり、トーラス型の通常定数交叉は未決である。
+加法群型の通常定数交叉は全定数十次元空間であり、トーラス型はPfaffianの三次式で表される六次超曲面となる。
+後者の全正規化と導手を明示し、被約大域成分自体の非正規性を証明する。
+共通点 $q_*$ の定数交叉はnodeであり、次数零正規化の有限双有理拡張を通じて、
+大域トーラス成分自体もこの点で少なくとも二つの十五次元形式枝を持つ。
+従って全Poisson完成環の被約台は少なくとも四十形式枝を持つ。
+同じ六次不変式により、正切片の点 $P_1$ がこのトーラス成分に属さないことも示す。
 共通境界の正則十五次元形式枝を三つ明示し、
 八次初期式 $x_0^4x_7x_8^3$ によって全接錐の必要台を五平面へ絞る。
 全九法の準素分解や全通過成分の尽性はまだ決定していない。
@@ -1085,11 +1092,13 @@ $L/V$ の交叉は同じ $\Xi_8$ であり、全正規化・導手を決定す�
 \end{tabular}
 \end{center}
 
-定数交叉を決定した三十九成分のうち三十五成分は $Q_{000}$ を通る。
+既知四十成分のうち正確三十六成分は $Q_{000}$ を通る。
 三十一成分は定数十次元空間全体を含み、$L/V/L'$ の通常の定数交叉はそれぞれ $\Xi_8$ である。
 $E,E'$ は全定数空間を含み、$F$ の通常の定数交叉は整九次元の十次超曲面である
 （定理\ref{thm:fivefold-EF-exact-constant-intersections}）。
 新十六次元二成分の定数交叉は $\Xi_6\subset\Omega_8$ であり、ともに $q_*$ を含む。
+$C^{b\rho}_{15}$ の定数交叉は六次超曲面であり、その全正規化・導手と
+大域成分の $q_*$ における複数形式枝を第\ref{sec:fivefold-brho-constants}節で決定する。
 さらに認証済みの階数四の三十九成分は全て $q_*$ を通るが、
 未知成分も $q_*$ を通るという捕捉定理は未証明である。
 $L/V$ に所属する全正法の実曲線は $x_4=0$、$x_{19}\ne0$ のチャートに入り、
@@ -1212,7 +1221,10 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-qstar-boundary-local}
 \input{sections/fivefold-qstar-boundary-zero}
 \input{sections/fivefold-qstar-boundary-negative-geometry}
+\input{sections/fivefold-qstar-negative-local}
 \input{sections/fivefold-qstar-boundary-p1}
+\input{sections/fivefold-brho-constants}
+\input{sections/fivefold-qstar-p1-local}
 
 \begin{corollary}\label{cor:fivefold-forty-components}
 五様体の全Poissonスキームには相異なる四十個以上の既約成分があり、
@@ -1222,9 +1234,10 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
                      \quad15^{\times27},\quad14^{\times2}
 \]
 である。そのうち一般階数四の三十九成分は全て $q_*$ を含む。
-この集合内で $Q_{000}$ を含む成分は三十五個以上、
-全定数空間 $W_0$ を含む成分は三十一個以上である。
-$C^{b\rho}_{15}$ を除く三十九成分内では、後二つの個数は正確に三十五・三十一である。
+この集合内で $Q_{000}$ を含む成分は正確に三十六、
+全定数空間 $W_0$ を含む成分は正確に三十一である。
+大域成分の個数と形式枝の個数は異なり、$q_*$ での全完成環の被約台は
+少なくとも四十個の形式既約成分を持つ。
 \end{corollary}
 
 \begin{proof}
@@ -1234,8 +1247,8 @@ $C^{b\rho}_{15}$ を除く三十九成分内では、後二つの個数は正確
 両成分は既知三十八成分からも分離されている。
 共通点への包含は系\ref{cor:fivefold-boundary-negative-count}と
 命題\ref{prop:fivefold-brho-qstar}による。
-定数包含の正確な部分集計は系\ref{cor:fivefold-boundary-negative-count}を用いる。
-新トーラス型成分の定数交叉が未決なので、全四十成分では下界とする。
+定数包含の正確な個数は系\ref{cor:fivefold-brho-constant-counts}による。
+形式枝の下界は系\ref{cor:fivefold-qstar-forty-formal-branches}による。
 \end{proof}
 \input{sections/fivefold-qstar-open-pencil}
 \input{sections/fivefold-e-resonance}
@@ -1774,8 +1787,11 @@ $M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 第\ref{sec:fivefold-qstar-boundary-local}節の八次障害で必要台は五平面へ絞られた。
 三つの正則十五次元形式枝と指定枝の交叉は決定したが、
 全九法ideal、残る二接平面の実枝、全通過成分・nilは未決である。
-第\ref{sec:fivefold-qstar-boundary-p1}節の新 $\ker(b\rho)$ 成分と正曲線 $P_1$ の接続、
-新Ga成分の一般全環、新S成分の通常定数交叉、両成分の全同型を次に調べる。
+第\ref{sec:fivefold-brho-constants}節でS型の通常定数交叉・正規化・導手を決定し、
+第\ref{sec:fivefold-qstar-p1-local}節で $P_1$ のS型への非帰属を証明した。
+従って $P_1$ の非線形横断曲線・全局所環・正しい大域帰属、
+第\ref{sec:fivefold-qstar-negative-local}節で全一般環を決定したGa型の特殊層、
+両成分の全群と同型条件を次に調べる。
 必要台の五平面を五形式枝や五大域成分へ読み替えない。
 新十七次元表示族の全群と同型条件、共通有理模型、
 葉の閉包は第\ref{sec:fivefold-qstar-new17-geometry}・\ref{sec:fivefold-new17-global-pencil}節で決定済みであり、
