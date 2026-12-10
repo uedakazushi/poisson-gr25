@@ -1,6 +1,6 @@
 # 新14二成分の全安定化群とスカラー商
 
-2026-12-10 / v0.51
+2026-12-10 / v0.52
 
 対象は [新14二成分](fivefold_qstar_open_fourteen.md) の稠密H軌道代表 `r1,r2`。
 証明の正本は主原稿の `thm:fivefold-fourteen-full-groups` と
@@ -50,5 +50,5 @@ python3 scripts/verify_fivefold_qstar_fourteen_groups.py
 共通核による放物群への還元とnormalizer全被覆も独立に点検した。
 形式証明器・外部査読・包括的な新規性調査は未実施。
 
-残る課題は、境界における有限成分の跳躍、全特殊軌道、一般葉の大域幾何とPoisson双有理分類。
+共通境界Γ13の開軌道の全群は[境界群](fivefold_qstar_boundary_groups.md)で決定した。残る課題は他の境界層における有限成分の跳躍、全特殊軌道、一般葉の大域幾何とPoisson双有理分類。
 本結果のスカラー条件は大域G同型の条件であり、有理Poisson体の同型条件とは区別する。

@@ -1,4 +1,4 @@
-% 2026-12-10 / v0.51
+% 2026-12-10 / v0.52
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月10日\quad v0.51}
+\date{2026年12月10日\quad v0.52}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -78,9 +78,16 @@ $\C[[s_1,\ldots,s_{14},z]]/(z^2)$ と決定する。
 両成分を安定化Lie環内の階数一行列の有無で分離し、標本の全局所環が非被約・非Cohen--Macaulayであることも示す。
 両被約成分の通常定数交叉は全定数十次元空間であり、既知三十八成分内の
 $Q_{000}$ 通過は三十四成分、全定数空間包含は三十成分と決定する。
-二成分の交叉には相異なる二つの十三次元境界があり、非定数側では一般に非被約である。
-非定数境界は既知の十五次元成分にも含まれ、その開軌道の全局所次元は十五で、非被約・非Cohen--Macaulayである。
-明示二曲面の交叉は二重直線で、原点を除く指定域の全Poisson環も二重な平滑十四次元環となる。
+二成分の交叉には相異なる二つの十三次元境界があり、非定数側の開軌道では両被約成分は正則十四次元となる。
+全交叉の横断環は $\C[[u]]/(u^2)$、被約和集合は $v(v-u^2)=0$ という $A_3$ 型である。
+全正負切片と同変形式枝の尽性により証明し、正規化の導手と $\delta=2$ も決定する。
+非定数境界は既知の十五次元成分にも含まれ、その開軌道の全Poisson局所次元は十五で、非被約・非Cohen--Macaulayである。
+その全安定化群と九法表現を決定し、重み四方向の非零点では
+全完成環 $\C[[u_1,\ldots,u_{14},t,a,b]]/(a^2,ab,b^2,at,bt)$ を得る。
+唯一の被約枝は第一Sp成分であり、平方零nilは十四次元軌道上自由階数二となる。
+別の正曲線上の全正則十五次元点を既知トーラス型成分へ同定し、
+共通境界と開標本を通る既知大域成分が少なくとも四つあることも示す。
+明示二曲面の原点を除く指定域では、全Poisson環が二重な平滑十四次元環となる。
 稠密軌道の全安定化群を有限部分まで決定し、第一成分ではスカラーそのもの、
 第二成分では符号を除くスカラーが大域同型の不変量となる。
 そのCasimir pencilの有限葉閉包は非正規な次数十の四様体となり、正規化・導手と非$\Q$-Gorenstein点を明示する。
@@ -1191,6 +1198,8 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-qstar-fourteen-constants}
 \input{sections/fivefold-qstar-fourteen-groups}
 \input{sections/fivefold-qstar-open-local-structure}
+\input{sections/fivefold-qstar-boundary-groups}
+\input{sections/fivefold-qstar-boundary-local}
 \input{sections/fivefold-qstar-open-pencil}
 \input{sections/fivefold-e-resonance}
 \input{sections/fivefold-f-jordan-local}
@@ -1719,10 +1728,14 @@ $M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 二十二変数開の標本では全局所次元十五と既知Sp成分への帰属を決定したので、
 全準素構造と他の通過成分を調べる。
 新十四次元二成分では全定数交叉・全稠密軌道安定化群とスカラー同型を決定した。
-相異なる十三次元共通境界のうち非定数側の交叉は一般に非被約である。
-この境界は既知Sp成分にも含まれ、その開軌道の全局所次元は十五と決定した。
-第\ref{sec:fivefold-qstar-open-local-structure}節の共通境界代表の全九法模型を用い、
-横断環 $B$ の正確な長さ・全イデアルと通過成分を次に決める。
+非定数十三次元共通境界の開軌道では、両被約成分の正則性、
+長さ二の全交叉と $A_3$ 型被約和集合を第\ref{sec:fivefold-qstar-open-local-structure}節で決定した。
+この境界は既知Sp成分にも含まれ、その開軌道の全Poisson局所次元は十五である。
+第\ref{sec:fivefold-qstar-boundary-groups}節の全境界群・九法表現とSp特殊軌道の全環、
+第\ref{sec:fivefold-qstar-boundary-local}節の六次必要idealを入力に、
+零重み二方向と負方向を保つ全消去から、既知Sp成分・トーラス型成分の二次元横断枝、
+十四次元二成分との交叉、および残る高次障害・全通過成分・nilを決める。
+必要idealに残る三次元支持は、二次元の全横断環の枝を表していない。
 新十七次元表示族の全群と同型条件、共通有理模型、
 葉の閉包は第\ref{sec:fivefold-qstar-new17-geometry}・\ref{sec:fivefold-new17-global-pencil}節で決定済みであり、
 表示族外の境界と他成分との交叉が次の課題となる。

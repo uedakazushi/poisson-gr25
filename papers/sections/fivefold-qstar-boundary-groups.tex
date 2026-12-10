@@ -1,0 +1,345 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.52
+\section{共通境界の全群と二つの十五次元成分への接続}
+\label{sec:fivefold-qstar-boundary-groups}
+
+共通境界の代表 $b_*=p_a+E_{115}$ を調べる。
+本節ではその全安定化群と九法表現を決め、さらに一つの非零法方向上で
+全Poisson完成環と唯一の通過大域成分を決定する。
+九法全体について正重みを与える安定化トーラスは存在しないが、
+以下の三法局所環は実際の曲線とNakayamaの補題から有限式で決まる。
+
+\subsection{全安定化群と九法表現}
+
+元の順序 $(e_0,e_1,e_2,e_3,e_4)$ において
+\[
+ A=e_{01}-e_{43},\qquad B=e_{03},\qquad
+ U(x,y)=I+xA+yB,\qquad
+ R(s)=\operatorname{diag}(s,s,1,s^{-1},s^{-1})
+\]
+と置く。$A^2=B^2=AB=BA=0$ である。
+式\eqref{eq:fivefold-boundary-normal-basis}の九法基底 $M_i$ を、
+本節では他の点の法基底と区別して $\nu_i=M_i$ と書く。
+その剰余類は $\mathcal N=T_{b_*}\mathcal P(Y_5)/T_{b_*}(Hb_*)$ の基底である。
+
+\begin{theorem}\label{thm:fivefold-boundary-full-groups}
+全安定化群は
+\[
+ H_{b_*}=U\rtimes\{(R(s),s^2):s\in\C^\times\}
+          \simeq\mathbb G_a^2\rtimes\mathbb G_m,
+ \qquad
+ G_{b_*}=U\times\langle R(-1)\rangle
+          \simeq\mathbb G_a^2\times\boldsymbol\mu_2.
+\]
+$H_{b_*}$ は連結であり、半直積の共役作用は
+$A\mapsto A$, $B\mapsto s^2B$ である。
+安定化条件は従来通り $\lambda g^*b_*=b_*$ とする。
+特に $b_*$ の非零スカラー倍は全て互いに $G$ 同型である。
+
+全九法表現における $(R(s),s^2)$ の重みは
+\[
+\begin{array}{c|rrrrrrrrr}
+ i&0&1&2&3&4&5&6&7&8\\\hline
+ \operatorname{wt}(\nu_i)&1&4&2&2&1&1&0&0&-1
+\end{array}
+\]
+である。$U(x,y)$ の作用は $I+xD$ であり、$D^2=0$、
+\[
+ D\nu_2=-\tfrac12\nu_2-\tfrac14\nu_3,\qquad
+ D\nu_3=\nu_2+\tfrac12\nu_3,\qquad D\nu_4=-\nu_0
+\]
+以外の $D\nu_i$ は零である。従って $B$ の加法部分群は九法全体に自明に作用する。
+\end{theorem}
+
+\begin{proof}
+全百二十六方向のJacobi微分は階数百四、全 $G/H$ 軌道はともに十三次元である。
+全十五Lie方向とスカラー方向の核は
+\[
+ \mathfrak g_{b_*}=\langle A,B\rangle,\qquad
+ \mathfrak h_{b_*}=\langle(A,0),(B,0),(\tfrac12D_R,1)\rangle,
+ \quad D_R=\operatorname{diag}(1,1,0,-1,-1).
+\]
+全Euler作用により $U$ と $(R(s),s^2)$ が実際に $b_*$ を固定する。
+従って表示した連結三次元群は $H_{b_*}^0$ に等しい。
+
+全安定化群を尽くすため、任意の $h\in H_{b_*}$ を取る。
+$h$ は単位成分を正規化する。極大トーラス共役定理
+\cite[Theorem~17.10]{MilneAG2022}により、$H_{b_*}^0$ の元を掛けて
+$T_H=\{(R(s),s^2)\}$ を正規化すると仮定できる。
+$H$ のスカラー成分は中心なので、$T_H$ 上の指標 $s^2$ は共役で不変である。
+従って $s\mapsto s^{-1}$ は許されず、この元は $T_H$ を中心化する。
+射影代表に関しても、$G$ が保つ根基 $\C e_2$ 上で $R(s)$ が自明なことから、
+中心化に射影スカラーの曖昧さは残らない。
+
+$R(s)$ の重み空間の次元は二、一、二なので、交代形式を保つ代表は
+\[
+ g=\operatorname{diag}(P,\rho,P^{-T}),\qquad
+ P=\begin{pmatrix}a&b\\c&d\end{pmatrix},\quad
+ \Delta=ad-bc\ne0,\quad\rho\ne0
+\]
+となる。全残差 $F_i=(\lambda g^*b_*-b_*)_i$ のうち
+\[
+ F_{70}=\frac{\lambda c^4}{\Delta^3},\qquad
+ F_{121}\big|_{c=0}=1-\frac\lambda{a^2},\qquad
+ F_{115}\big|_{c=0,\,\lambda=a^2}=-1+\frac da,\qquad
+ F_{103}=1-\frac\lambda{\rho^2\Delta}
+\]
+から、順に $c=0$, $\lambda=a^2$, $d=a$, $\rho^2=1$ を得る。
+これらの条件下では残る全百二十六係数も零である。
+交代形式を保つ代表の共通符号 $\pm I$ を除けば $\rho=1$ とでき、
+$b$ は $A$ の加法部分群、$a$ は表示したトーラスを与える。
+従って元の $h$ は $H_{b_*}^0$ に属し、全群の尽性が従う。
+スカラー射影の核は $s^2=1$ であり、$R(-1)$ は $U$ を中心化する。
+
+九法基底と十三軌道方向、百四像補方向の直和は全百二十六次元を満たす。
+各 $\nu_i$ はEuler空間そのものにおいて $(R(s),s^2)$ の上記固有ベクトルである。
+$U(x,y)^*\nu_i$ を全Euler係数で計算し、十三軌道方向で割ると
+表示した $I+xD$ を得る。特に有限の $x,y$ を全て保持した恒等式である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-boundary-no-contracting-stabilizer}
+$H_{b_*}$ から来る一径数部分群で九法全体を狭義正重みにするものは存在しない。
+\end{corollary}
+
+\begin{proof}
+$H_{b_*}$ のトーラス階数は一であり、任意の一径数部分群は $T_H$ 内のものに共役である。
+表示した重みには正、負、零が共存するため、その整数倍から狭義正重みは得られない。
+\end{proof}
+これは当該安定化群からのgradingに関する障害である。
+別の形式的自己同型によるgradingの不存在は主張しない。
+特にこのトーラスだけから、九法全局所環の有限次数上限を与えることはできない。
+
+\subsection{非零第四重み方向の全完成環}
+
+次に
+\[
+ q=b_*+\nu_1
+ =p_a+E_{115}+E_{26}+E_{37}-E_{38}+E_{40}+E_{71}
+\]
+を取る。これは実際のPoisson構造である。
+$\nu_1$ の重みが四であるため
+\begin{equation}\label{eq:fivefold-boundary-quartic-orbit}
+ s^2R(s)^*(b_*+c\nu_1)=b_*+s^4c\nu_1
+\end{equation}
+であり、$c\ne0$ の全点は一つの $H$ 軌道に属する。
+
+\begin{theorem}\label{thm:fivefold-boundary-quartic-full-ring}
+$q$ における全Poisson完成環は
+\begin{equation}\label{eq:fivefold-boundary-quartic-full-ring}
+ \widehat{\mathcal O}_{\mathcal P(Y_5),q}
+ \simeq\C[[u_1,\ldots,u_{14},t,a,b]]/
+                 (a^2,ab,b^2,at,bt).
+\end{equation}
+全局所次元は十五、全接次元は十七、深さは十四、Hilbert--Samuel重複度は一である。
+唯一の被約形式枝は正則十五次元であり、通過する唯一の大域既約成分は
+既知の第一Sp成分 $C^{0,\mathrm{Sp}}_{15,1}$ である。
+nilradical $(a,b)$ は平方零で、$\C[[u_1,\ldots,u_{14}]]$ 上自由階数二、
+その台は十四次元軌道 $Hq$ の形式的近傍である。
+形式的な随伴素は $(a,b)$ と $(a,b,t)$ の二つである。
+同じ結論は $b_*+c\nu_1$, $c\ne0$ の全点で成立する。
+\end{theorem}
+
+\begin{proof}
+全Jacobi微分、十五 $G$ 方向、スカラーを加えた $H$ 方向の階数は
+それぞれ百九、十三、十四である。全三法基底として次を取れる。
+\begin{align*}
+ A_0={}&E_{102}+\tfrac12E_{34}-\tfrac12E_{64}+E_{83}-E_{51}
+       +E_{11}+\tfrac12E_1-\tfrac32E_{22}-\tfrac32E_{79}
+       -\tfrac32E_8+\tfrac12E_{97},\\
+ A_1={}&E_{118}+E_{88}+E_{40}-E_{41}+E_{23}-\tfrac12E_{10}
+       -\tfrac12E_{56}-\tfrac12E_{55}+E_{99}-\tfrac12E_{104}\\
+      &\hspace{5mm}+\tfrac12E_{116}+\tfrac12E_{38}-\tfrac12E_{85}
+       -\tfrac12E_{12},\\
+ A_2={}&E_{120}+E_{43}+\tfrac13E_{106}+\tfrac23E_{105}
+       +\tfrac13E_{25}-\tfrac13E_{28}-\tfrac43E_{39}-\tfrac23E_{14}\\
+      &\hspace{5mm}+\tfrac13E_{30}-\tfrac23E_{42}-E_{108}
+       -\tfrac23E_{61}+\tfrac23E_{91}+\tfrac43E_{47}.
+\end{align*}
+十四軌道方向、これら三方向、Jacobi微分の百九像補方向は全Euler空間の直和となる。
+群作用の形式的逆関数定理により十四軌道方向を平滑因子として除き、
+百九像変数を形式的に消去すると
+\[
+ \widehat{\mathcal O}_{\mathcal P(Y_5),q}
+ \simeq\bigl(\C[[x_0,x_1,x_2]]/J\bigr)[[u_1,\ldots,u_{14}]],
+ \qquad J\subset(x_0,x_1,x_2)^2
+\]
+を得る。全六組のSchouten括弧を全微分像で割った二次障害は正確に
+\begin{equation}\label{eq:fivefold-boundary-quartic-quadrics}
+       (x_0^2,x_0x_1,x_0x_2,x_1x_2,x_2^2)
+\end{equation}
+を生成する。ここで全idealを二次式だけから推定せず、次の実曲線を用いる。
+
+二変数 $t,K$ に対し
+\[
+ F(t,K)=4K^2-4(t^2+2t+2)K+t^3(t+4),\qquad
+ Q(t,K)=q+tA_1+\sum_i c_i(t,K)E_i
+\]
+と置く。補正の全非零係数は次の八対である。
+\[
+\begin{array}{c|c@{\qquad}c|c}
+ i&c_i&i&c_i\\\hline
+ 3,100&-K(t+2)/4&4,70&K^2/4\\
+ 10,55&K&13,86&(K-t^2)/2\\
+ 16,89&K(t-1)/2&23,99&(t^2-K)/2\\
+ 24,69&-tK/4&57,107&K/2
+\end{array}
+\]
+全チャートJacobi係数を $F$ で割った余りは零である。
+また $F_K(0,0)=-8$ なので、$F(t,K)=0$ は原点で滑らかな曲線であり、
+唯一の形式解 $K=K(t)$ は $K(0)=K'(0)=0$ を満たす。
+表の全十六Euler方向は、上で選んだ百九像補方向の中に含まれる。
+従って消去後の法座標は厳密に $(x_0,x_1,x_2)=(0,t,0)$ であり、
+\[
+ J\subset(x_0,x_2)\cap(x_0,x_1,x_2)^2
+   =(x_0^2,x_0x_1,x_0x_2,x_1x_2,x_2^2)=:I_0.
+\]
+$\mathfrak m=(x_0,x_1,x_2)$ とすると
+$I_0\cap\mathfrak m^3=\mathfrak m I_0$ である。
+式\eqref{eq:fivefold-boundary-quartic-quadrics}の五つの二次初項は
+$I_0/\mathfrak m I_0$ を張るため、$J+\mathfrak m I_0=I_0$ となる。
+有限生成加群 $I_0/J$ にNakayamaの補題を適用して $J=I_0$ を得る。
+$a=x_0,t=x_1,b=x_2$ とすれば式\eqref{eq:fivefold-boundary-quartic-full-ring}である。
+この議論は全Jacobi実曲線からの消滅を使っており、有限jetの外挿ではない。
+
+環の記述から被約部分は $\C[[u_1,\ldots,u_{14},t]]$、
+nilradicalは $\C[[u_1,\ldots,u_{14}]]a\oplus
+\C[[u_1,\ldots,u_{14}]]b$ となる。
+三法部分には二次元のsocleがあるため深さは零、
+十四平滑因子を戻した深さは十四である。さらに
+\[
+ (a^2,ab,b^2,at,bt)=(a,b)\cap(a,b,t)^2
+\]
+は既約な準素分解であり、随伴素の記述と重複度一も従う。
+大域成分の同定は次の実際の共役で行う。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-boundary-quartic-Sp1}
+上の実曲線の $H$ 飽和の被約閉包は $C^{0,\mathrm{Sp}}_{15,1}$ である。
+\end{proposition}
+
+\begin{proof}
+実曲線を
+\[
+ d=1-2z-z^2,\qquad
+ t=\frac{2z}{d},\qquad K=\frac{2z^3(z+2)}{d^2}
+\]
+で有理表示できる。$F(t,K)=0$ は恒等的に成立し、
+$\Theta(z)=d^4Q(t,K)$ は全Jacobi恒等式を満たす次数八のEuler多項式曲線である。
+$\Theta(0)=q$, $\Theta'(0)=2A_1-8q$ なので、その $H$ 飽和は十五次元以上である。
+
+$z=2$ に対応する
+\[
+ q_2=Q(-4/7,64/49)
+\]
+の全接次元は十五、$G/H$ 軌道次元は十三／十四である。
+交代形式を保つ行列
+\[
+ g=\begin{pmatrix}
+ i&-i&0&-7/24&7/24\\
+ -8i/7&-4i/7&0&-1/6&-1/3\\
+ 0&0&1&0&0\\
+ 8/7&-4/7&0&-i/6&i/3\\
+ 1&1&0&7i/24&7i/24
+ \end{pmatrix},\qquad
+ \rho=\frac7{8\sqrt{30}},\qquad D_\rho=\operatorname{diag}(1,1,\rho,1,1)
+\]
+に対して、全百二十六Euler係数の恒等式
+\begin{equation}\label{eq:fivefold-boundary-quartic-Sp1-conjugacy}
+              (gD_\rho)^*q_2=\frac{240i}{49}R_1(7/40)
+\end{equation}
+が成立する。ここで $R_1$ は第\ref{sec:fivefold-sp-geometry}節の第一Sp成分の表示直線であり、
+\[
+ R_1(s)=-sE_{19}-8E_{29}-sE_{45}+(2s-1)E_{52}+sE_{62}
+ +(1-2s)E_{77}+(8s-1)E_{82}+sE_{93}+(1-4s)E_{95}.
+\]
+従って $q_2$ は同成分上の全Poisson正則点である。
+$H\Theta(\A^1)$ の被約閉包は既約であり、$q_2$ を含む
+唯一の十五次元成分に含まれる。その次元は十五以上なので同成分に一致する。
+特に $q$ も第一Sp成分に属する。
+式\eqref{eq:fivefold-boundary-quartic-full-ring}は唯一の被約形式枝を持つため、
+$q$ を通る別の大域既約成分はない。
+最後に式\eqref{eq:fivefold-boundary-quartic-orbit}により $c\ne0$ 全体へ結論が延びる。
+\end{proof}
+
+\subsection{二トーラス成分への別の正則接続}
+
+正重み切片の点
+\[
+ q_T=b_*+2E_6+E_{26}-E_{29}+3E_{37}+E_{38}+3E_{40}
+          +E_{44}-E_{48}-E_{71}+2E_{81}+E_{92}
+\]
+を取る。前節の六正重み座標では $(0,-1,2,1,0,0)$ である。
+
+\begin{proposition}\label{prop:fivefold-boundary-rho-torus-regular}
+$q_T$ は全Poissonスキームの正則十五次元点であり、
+\[
+             \widehat{\mathcal O}_{\mathcal P(Y_5),q_T}\simeq\C[[u_1,\ldots,u_{15}]].
+\]
+通過する唯一の大域既約成分は、定理\ref{thm:fivefold-rho-zero-torus-global}の
+$C^{0,T}_{15,\mathrm n}$ である。
+\end{proposition}
+
+\begin{proof}
+全百二十六方向の接次元は十五、$G/H$ 軌道次元は十三／十四である。
+再現入力 \texttt{RHO\_POLYNOMIAL\_COEFFICIENTS} に記す四十個の有理係数多項式
+$f_i(t)$ と
+\[
+ D(t)=(1-t)^3(1+t/2)^4,\qquad
+ \mathcal Q_T(t)=D(t)^{-1}\sum_i f_i(t)E_i
+\]
+を用いる。全 $f_i$ の次数は八以下であり、全多項式テンソル
+$\sum_i f_i(t)E_i$ のJacobi係数は恒等的に零である。
+$D(0)=1$, $\mathcal Q_T(0)=q_T$ であり、
+$\mathcal Q_T'(0)$ を十四軌道方向へ加えた全階数は十五となる。
+従って $H$ 作用とこの実曲線が $q_T$ を通る十五次元の形式的平滑部分を与え、
+全接次元十五と合わせて全局所環の正則性を得る。
+ここでも曲線の全Jacobi恒等式を検証しており、有限級数一致を実曲線の代用にしていない。
+
+大域帰属には $t=3$ の標本と、交代形式を保つ有理行列
+\[
+ g_T=\begin{pmatrix}
+ 7/5760&50/77&0&-600/7&0\\
+ 0&300/77&0&0&0\\
+ 0&0&1&0&0\\
+ 7/1920&-180/77&0&3960/7&0\\
+ -77/57600&1&0&-300/7&77/300
+ \end{pmatrix}
+\]
+を使う。全Euler係数で
+\[
+                g_T^*\mathcal Q_T(3)=-\frac{132}{5}\ell_3(7/11)
+\]
+が成立する。右辺は既知の $C^{0,T}_{15,\mathrm n}$ 上にあり、
+$\mathcal Q_T(3)$ の全接次元も十五である。
+実曲線の $H$ 飽和の既約閉包はこの唯一の成分に一致するので、$q_T$ も同成分に属する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-boundary-four-known-components}
+$b_*,p_a,p_o$ はそれぞれ相異なる既知大域成分
+\[
+ C^{0,\mathrm{Sp}}_{15,1},\qquad C^{0,T}_{15,\mathrm n},\qquad
+ C^{q,1}_{14},\qquad C^{q,2}_{14}
+\]
+の全てに属する。従って各点を通る既知全成分は少なくとも四つである。
+\end{corollary}
+
+\begin{proof}
+$s^2R(s)^*q_T$ は $s$ の多項式Euler族であり、その $s=0$ の値は $b_*$ である。
+よって前命題の成分の閉性から $b_*\in C^{0,T}_{15,\mathrm n}$ を得る。
+命題\ref{prop:fivefold-fourteen-second-common-divisor}の
+$b_*\rightsquigarrow p_a$ の収縮と $p_o\sim_Gp_a$ により残る二点にも包含が延びる。
+他の三成分への包含と四成分の相違は既に証明されている。
+これは通過する既知成分を追加同定する結果であり、全成分下界三十八を増やさない。
+また四成分で通過成分が尽くされるとは主張しない。
+\end{proof}
+
+\paragraph{検証範囲.}
+\path{scripts/verify_fivefold_qstar_boundary_groups.py} と
+\path{certificates/fivefold_qstar_boundary_groups.json} は、全Lie核、全中心化群のEuler残差、
+九法の有限群作用、全百二十六方向の直和と階数、三法の全二次余核、
+二つの実曲線の全Jacobi、次数八の全多項式曲線、正則標本と全Euler共役、
+$q_T$ から $b_*$ への全Euler収縮を再計算する。
+全群の尽性には上記の極大トーラス還元、全局所idealには実曲線とNakayamaの証明を用いる。
+$b_*$ 自体の九法全局所ideal、$q$ の全有限安定化群、
+第一Sp成分の全境界におけるnilradicalは本節で尽くしていない。
+形式証明器による検証および包括的な新規性確認は未実施である。

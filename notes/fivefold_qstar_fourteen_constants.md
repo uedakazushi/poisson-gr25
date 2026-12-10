@@ -1,6 +1,6 @@
 # 十四次元二成分の全定数交叉と共通十三次元境界
 
-2026-12-10 / v0.51
+2026-12-10 / v0.52
 
 証明の正本は主原稿 `sec:fivefold-qstar-fourteen-constants`。
 成分の構成・相互分離・一般二重環は [十四次元二成分](fivefold_qstar_open_fourteen.md) を入力とする。
@@ -10,7 +10,7 @@
 - 被約大域成分 `C14^(q,1),C14^(q,2)` の `W0=A10` との通常のscheme交叉は、両方とも **全W0**。
 - 両成分はQ000を含む。認証済み38成分中、Q000を通るものは34成分、全W0を含むものは30成分となる。
 - 既知rank4の37成分の通常定数交叉は、W0が30個、Ξ8が3個（L/V/L′）、Ξ6が1個、Ω8が2個、Fの十次超曲面が1個。全既知成分について決定したが、未知成分の不存在は未証明。
-- `Σ13=closure(G.W0)` と `Γ13=closure(H.(p_a+E115))` は新14二成分に共通する、相異なる二つの既約な余次元1境界。二成分の被約交叉は正確13次元で、少なくともこの二つの既約成分を持つ。[Γ13側の全交叉](fivefold_qstar_open_local_structure.md)は一般に非被約・長さ2以上。正確な長さと他の交叉成分は未決。
+- `Σ13=closure(G.W0)` と `Γ13=closure(H.(p_a+E115))` は新14二成分に共通する、相異なる二つの既約な余次元1境界。二成分の被約交叉は正確13次元で、少なくともこの二つの既約成分を持つ。[Γ13開軌道の全交叉](fivefold_qstar_open_local_structure.md)は正確C[[13,u]]/(u²)、横断長さ2。両被約成分はこの軌道上で正則14次元、被約和集合はA3型となる。他の交叉成分の不存在は未証明。
 - `p_a,p_o` はΓ13に属するがΣ13には属さない。Σ13上では全H軌道次元≤10なのに対し、`p_a,p_o` では12となるため。`p_a+E115` の全T/G/H次元は22/13/13。[Sp1からの明示退化](fivefold_qstar_open_local_structure.md)によりΓ13は既知15次元Sp1成分にも含まれ、開軌道の全Poisson局所次元は正確15・非被約・非CMとなる。
 
 ## 有限証人と論理
@@ -55,4 +55,4 @@ SymPyの記号的行列に加え、疎多項式の直接微分・評価とFlint�
 証明書は [fivefold_qstar_fourteen_constants.json](../certificates/fivefold_qstar_fourteen_constants.json)。
 形式証明器・外部査読・包括的な新規性確認は未実施。
 
-次の課題は、新二成分の全共通境界がΣ13とΓ13だけで尽くされるか、Γ13の開軌道における有限長横断環Bの正確なidealと長さ、p_o近傍の交叉・nilradical・primary構造を決めること。[九法模型と二曲面の接触](fivefold_qstar_open_local_structure.md)を入力とする。定数交叉と共通境界の構成だけから、これらを結論しない。
+次の課題は、新二成分の全共通境界がΣ13とΓ13だけで尽くされるか、Γ13の小さい境界やp_o近傍での交叉・nilradical・primary構造を決めること。Γ13開軌道での交叉は[全正負切片と同変形式枝](fivefold_qstar_open_local_structure.md)から正確に決定済み。[全境界群・九法表現とSp1上の埋込二方向](fivefold_qstar_boundary_groups.md)、[六次必要ideal](fivefold_qstar_boundary_local.md)を入力とする。被約二成分の交叉環と全Poisson環を区別する。

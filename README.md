@@ -4,7 +4,7 @@
 
 **次数5 del Pezzo 四・五・六様体の正則Poisson構造の分類**
 
-2026-12-10 / v0.51
+2026-12-10 / v0.52
 
 研究を再開するときは、まず [現行研究方針](00_research_plan.md) と [作業・保存指示](AGENTS.md) を読み、着手する課題だけを下表から開く。
 正本はこのリポジトリの **main**。本文と証明を持つ主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex) である。
@@ -22,7 +22,7 @@
 E型θ=0では零定数点の全四枝環、非零定数点の全三枝環を決定した。θ=±1ではE/E′の全nodeとE/E′/Vの被約三枝鎖を得る。[非零共鳴](notes/fivefold_e_resonance.md) も参照する。新16二成分の被約構造と定数空間との交叉は、Segre錐×A1のΞ6と二Pfaffian完全交叉Ω8である。q*の全完成環は9平滑因子と全33法変数・137式で表示済みである。全局所環と完成環は非被約・非Cohen–Macaulayで、全局所次元は17〜24。全準素分解と未知成分を含む捕捉は未決である。四つの純2 pencilの全局所環・大域帰属を決定し、第三から新17成分を得た。[E/F/E′の定数交叉](notes/fivefold_ef_constants.md) はW0／十次超曲面／W0で、全W0包含は新14二成分を含め30成分となる。[定数点の捕捉判定](notes/fivefold_constant_boundary.md) は全W0上で必要十分だが、未知成分全体の捕捉は別問題である。Ω8のrank4全軌道とΞ6のrank4四軌道・閉包関係も [分類済み](notes/fivefold_constant_boundary.md) である。
 [22変数開の標本](notes/fivefold_qstar_open.md)では全接22・軌道12・全局所次元15と既知Sp1成分への帰属を決定した。五次初期障害と同変曲線の尽性を使う。[新14二成分](notes/fivefold_qstar_open_fourteen.md)は一般全二重環C[[14,z]]/(z²)を持ち、両者を安定化Lie環の階数一方向で分離した。両成分はp_oとq*を通り、p_oも非被約・非CMとなる。全局所枝・全準素構造は未決。全安定化群、非正規な次数10の葉閉包の正規化・特殊点チャートの導手・非Q-Gorenstein点も決定した。[捕捉閉集合](notes/fivefold_constant_capture_reduction.md)の素ideal・Segre正規化・導手とq*での二つの8次元枝も決定した。[新17表示族](notes/fivefold_qstar_new17.md)では全同型条件・全安定化群・一般G/H商体、有理中心と対数開の葉、スカラーを含めた双有理Poisson分類s′=±s、共通Casimir pencilの射影葉閉包を決定した。全成分下界は38、既知rank4のq*通過認証は37。[新14二成分の通常定数交叉](notes/fivefold_qstar_fourteen_constants.md) はともに全W0である。認証済み38成分内のQ000通過は34、全W0包含は30。q*の局所次元17〜24と未知成分捕捉の未解決性は維持する。
 定理・個別ノートへの詳しい参照、一般元の幾何、反例と未解決点は課題別ノートを正本とする。
-新14二成分の被約交叉は正確13次元であり、定数飽和Σ13とp_oを含む非定数境界Γ13の少なくとも二成分を持つ。[非定数境界の交叉](notes/fivefold_qstar_open_local_structure.md) は一般に非被約で、横断長さは2以上。明示二曲面の交叉は正確な二重直線で、各曲面のu≠0の全Poisson環もC[[14,y]]/(y²)となる。Γ13は既知Sp1成分にも含まれ、その開軌道で全局所次元15・非被約・非CMとなる。全交叉の尽性と正確な長さは未決である。[全群とスカラー分類](notes/fivefold_qstar_fourteen_groups.md) は第一がG=H=Ga²×μ2、第二がG=Ga²・H=Ga²⋊μ2となり、G同型なスカラー倍はそれぞれs′=s、s′=±sに限られる。
+新14二成分の被約交叉は正確13次元で、定数飽和Σ13と非定数境界Γ13の少なくとも二成分を持つ。[Γ13の開軌道での全交叉](notes/fivefold_qstar_open_local_structure.md) は正確C[[13,u]]/(u²)で、横断長さは2。両被約成分はこの軌道上で正則14次元となり、被約和集合の横断環はv(v−u²)=0というA3型である。全正負切片と同変形式枝の尽性により証明し、明示二曲面の交叉だけからは推定しない。Γ13は既知Sp1成分にも含まれ、開軌道の全Poisson局所次元は15・非被約・非CMである。[共通境界の全群と第一Sp成分の局所環](notes/fivefold_qstar_boundary_groups.md) では、H安定化Ga²⋊Gm、G安定化Ga²×μ2と九法表現を決定した。重み4方向の非零点の全環はC[[14,t,a,b]]/(a²,ab,b²,at,bt)で、唯一の被約枝はSp1、平方零nilは14次元軌道上自由階数2となる。正切片の別曲線Qは全正則15次元で、既知トーラス型C^{0,T}_{15,n}へ同定した。従ってb_*とp_oを通る既知成分はSp1・トーラス型・14二成分の少なくとも四つである。[九法の六次必要ideal](notes/fivefold_qstar_boundary_local.md) は全枝分解の入力であり、全初期idealではない。共通境界全体の交叉の尽性、b_*自体の全Poisson準素構造は未決。[新14稠密軌道の全群とスカラー分類](notes/fivefold_qstar_fourteen_groups.md) も保持する。
 各表示族の結果を、その補集合や全スキームへ拡張しない。
 
 ## 資料の役割

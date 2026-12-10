@@ -1,6 +1,6 @@
 # q* の二十二変数開の標本：局所次元15と新14二成分
 
-2026-12-10 / v0.51
+2026-12-10 / v0.52
 
 再開は [研究方針](../00_research_plan.md) から行う。入力は [q* 全模型](fivefold_qstar_local.md) の二十二変数開である。証明の正本は主原稿の `sec:fivefold-qstar-open` と、以下に示す各節。
 
@@ -29,8 +29,7 @@
 
 ## 次の具体的な着手
 
-1. 十法方向の全形式Jacobi環で、既知Sp1・新14二成分以外の枝、交叉、埋込素、nilradicalを認識する。五次必要idealと正確な同変曲線を入力にする。
-2. 新14二成分の通常定数交叉は[全W0](fivefold_qstar_fourteen_constants.md)であり、認証済み38成分内のQ000通過34・全W0包含30を得た。[稠密軌道の全群](fivefold_qstar_fourteen_groups.md) と [非定数共通境界の一般非被約性](fivefold_qstar_open_local_structure.md) も決定済み。Γ13はSp1にも含まれ、開軌道の全Poisson局所次元は15・非被約・非CMである。次はb_*=p_a+E115の全9法を用い、交叉横断環Bの正確な長さ・全ideal、他のPoisson枝と境界群を調べる。
-3. 二十二変数開全体を、重み四・五と零重み依存を保って分解する。p_oの局所次元15を開全体やq*の上界24へ拡張しない。
+1. 十法方向の全形式Jacobi環で、既知Sp1・トーラス型C^{0,T}_{15,n}・新14二成分の局所枝と、それ以外の枝、交叉、埋込素、nilradicalを認識する。五次必要idealと正確な同変曲線を入力にする。
+2. 新14二成分の通常定数交叉は[全W0](fivefold_qstar_fourteen_constants.md)であり、認証済み38成分内のQ000通過34・全W0包含30を得た。[稠密軌道の全群](fivefold_qstar_fourteen_groups.md) と [非定数共通境界の全交叉](fivefold_qstar_open_local_structure.md) も決定済み。Γ13開軌道では両被約成分は正則14次元、交叉はC[[13,u]]/(u²)、被約和集合はA3型。Γ13はSp1にも含まれ、全Poisson局所次元は15・非被約・非CMである。[全境界群・九法重みとSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[六次必要ideal](fivefold_qstar_boundary_local.md)から、零負重みを保持した全九法模型と全通過成分・nilを決める。正切片Qの全正則15点の同定から、既知トーラス型C^{0,T}_{15,n}もb_*とp_oを通る。既知通過成分はSp1と14二成分を合わせ少なくとも四つである。
 
 法重みには正負双方があり、全法空間を正に縮約する単一の重みを仮定しない。固定部分だけの分解を全環へ読み替えない。再現コマンドは [五様体の再現手順](../docs/reproduction/fivefold.md)。

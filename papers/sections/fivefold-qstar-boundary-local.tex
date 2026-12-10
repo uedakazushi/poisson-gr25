@@ -1,0 +1,166 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.52
+\section{共通境界の全九法模型の六次初期イデアル}
+\label{sec:fivefold-qstar-boundary-local}
+
+本節は $b_*=p_a+E_{115}$ における\emph{全Poissonスキーム}の高次障害を扱う。
+第\ref{sec:fivefold-qstar-open-local-structure}節で決定した二つの十四次元成分の完成環や、
+その正負切片の枝の尽性とは対象を区別する。
+命題\ref{prop:fivefold-fourteen-common-boundary-dimension}より全局所次元は十五である。
+十三群方向を分離した全横断完成環を
+\[
+ A=\C[[x_0,\ldots,x_8]]/I,\qquad I\subset(x_0,\ldots,x_8)^2
+\]
+と書くと、$\dim A=2$、埋込次元は九である。
+座標は式\eqref{eq:fivefold-boundary-normal-basis}の九法基底 $M_0,\ldots,M_8$ に対応するものを用い、
+式\eqref{eq:fivefold-boundary-normal-weights}の重みは
+\[
+                         (1,4,2,2,1,1,0,0,-1)
+\]
+である。零重みと両符号の重みが共存するため、全九法の形式消去を
+正切片の有限重みの議論だけで停止させることはできない。
+
+\subsection{六次までの全初期式}
+
+$\mathfrak m=(x_0,\ldots,x_8)$ とし、$f\in I$ の最低全次数の斉次部分を
+$\operatorname{in}_{\mathfrak m}(f)$ と書く。次を定める。
+\[
+ K_6=\bigl(\operatorname{in}_{\mathfrak m}(f):
+                   f\in I,\ \operatorname{ord}_{\mathfrak m}(f)\le6\bigr)
+          \subset\C[x_0,\ldots,x_8].
+\]
+これは六次までの\emph{全}初期式が生成するイデアルであり、
+$K_6\subset\operatorname{in}_{\mathfrak m}(I)$ である。
+個々のJacobi式の最低次項だけを集める定義ではなく、式同士の相殺と
+任意の多項式倍から生じる六次以下の初期式も含める。
+
+\begin{proposition}\label{prop:fivefold-boundary-six-jet}
+$K_6$ の最小斉次生成元は三十七個であり、各次数の個数は次の通りである。
+\[
+\begin{array}{c|rrrrr}
+ d&2&3&4&5&6\\\hline
+ \text{最小生成元数}&15&9&3&7&3\\
+ \dim(K_6)_d&15&116&427&1204&2905\\
+ \dim(A\text{ の次数 }d\text{ の随伴次数部分})&30&49&68&83&98
+\end{array}
+\]
+従って、全横断環 $A$ について
+\[
+ \bigl(\dim_\C\mathfrak m_A^d/\mathfrak m_A^{d+1}\bigr)_{d=0}^6
+                 =(1,9,30,49,68,83,98),\qquad
+                    \operatorname{length}(A/\mathfrak m_A^7)=338
+\]
+である。$K_6$ のgrevlex Gr\"obner基底は五十五本である。
+\end{proposition}
+
+\begin{proof}
+全Euler空間の微分 $D=[b_*,-]$ の階数は104、全軌道階数は13、
+接核の次元は22である。九法基底と104個の選択像方向を軌道に加えた階数が126なので、
+形式逆写像定理で十三群方向を分離した後、104像方程式を消去できる。
+ここで使う像方向と余核への射影は、検証器で全126列から決定する。
+
+$Q_1=\sum_{i=0}^8x_iM_i$ と置き、$d\ge2$ に対し
+\[
+ B_d=\frac12\sum_{i+j=d}[Q_i,Q_j]
+\]
+の像成分を $D Q_d$ で打ち消す。像補空間における逆を使うので $Q_d$ は一意であり、
+残る余核成分を $F_d$ とする。この再帰を $d=6$ まで全Jacobi係数で行う。
+得られる全残余式は $F_2+\cdots+F_6$ であり、
+$I\bmod\mathfrak m^7$ を正確に与える。
+
+これらの式の有理数線形包を取り、各 $x_i$ による積を七次以上で切り捨てて加える操作を、
+線形包が不変になるまで反復する。これは有限次元代数
+$\Q[x_0,\ldots,x_8]/\mathfrak m^7$ 内のイデアル生成そのものである。
+式は上記トーラス重みに関して斉次なので、計算を重みごとの行列に分けても
+異なる重み間で失われる相殺はない。最初の行空間と各反復後の階数は
+\[
+                       345, 3430, 4598, 4664, 4667, 4667
+\]
+となる。最後の同階数は、この\emph{有限商}で積に閉じたことだけを表す。
+
+全次数を第一順序として行簡約し、各次数の最低次部分から、既得生成元の
+単項式倍の線形包を差し引くと、表の最小生成数と次数別階数を得る。
+全三十七式は証明書に収録し、有理係数のGr\"obner計算で五十五本の基底を確認する。
+全形式イデアルの六次以下の最低次部分は有限商への射影で保存され、
+有限商のイデアルの元は全イデアルの元に持ち上がるため、
+この計算は $K_6$ の定義の両包含を確認している。
+各次数の全単項式数 $\binom{d+8}{8}$ から表の階数を引き、
+定数と一次部分を加えるとHilbert関数と長さ338を得る。
+\end{proof}
+
+\subsection{必要初期錐の全被約支持と、その限界}
+
+\begin{proposition}\label{prop:fivefold-boundary-K6-radical}
+次の三つの線形素イデアルを置く。
+\begin{equation}\label{eq:fivefold-boundary-K6-primes}
+\begin{split}
+ \mathfrak p={}&(x_1,x_2,x_3,x_4,x_5,2x_6+x_7),\\
+ \mathfrak a={}&(x_0,x_2,x_3,x_4,x_5,x_8,2x_6-x_7),\\
+ \mathfrak b={}&(x_0,x_1,x_4,x_5,x_8,x_2-2x_3,2x_6+x_7).
+\end{split}
+\end{equation}
+このとき
+\[
+                      \sqrt{K_6}=\mathfrak p\cap\mathfrak a\cap\mathfrak b.
+\]
+従って $V(K_6)_{\mathrm{red}}$ の全成分は、
+$(x_0,x_6,x_8)$ を自由座標とする一つの $\A^3$ と、
+それぞれ $(x_1,x_6)$、$(x_3,x_6)$ を自由座標とする二つの $\A^2$ である。
+さらに
+\begin{equation}\label{eq:fivefold-boundary-K6-Hilbert-series}
+ H_{\C[x]/K_6}(t)
+ =\frac{1+6t+6t^2-15t^3+2t^4-4t^5+4t^6+t^7}{(1-t)^3}.
+\end{equation}
+特に $K_6$ の次元は三、最高次元次数は一であり、
+三次元平面 $V(\mathfrak p)$ に沿う一般重複度は一である。
+\end{proposition}
+
+\begin{proof}
+三十七式は三つの線形空間のそれぞれで零となるので、
+$K_6\subset\mathfrak p\cap\mathfrak a\cap\mathfrak b$ である。
+逆の根基包含は有限のイデアル帰属計算で確認できる。
+三素イデアルの交叉の生成元と、$K_6$ に属する冪を以下に示す。
+\[
+\begin{array}{c|c@{\qquad}c|c}
+ f&f^{\,n}\in K_6\text{ となる }n&f&f^{\,n}\in K_6\text{ となる }n\\\hline
+ x_0x_1&1&x_0x_3&3\\
+ x_0(x_6+x_7/2)&3&x_1x_3&1\\
+ x_1(x_6-x_7/2)&2&x_1x_8&2\\
+ x_2-2x_3&2&x_3(x_6+x_7/2)&2\\
+ x_3x_8&3&x_4&3\\
+ x_5&3&x_6^2-x_7^2/4&4\\
+ x_8(x_6+x_7/2)&3&&
+\end{array}
+\]
+交叉生成元は消去変数を用いる通常のイデアル交叉で求め、各冪の帰属は
+$K_6$ の有理係数Gr\"obner基底による零剰余で確認する。
+交叉の各因子は線形素イデアルなので根基であり、所要の等式が従う。
+
+Hilbert級数は五十五個の先頭単項式が生成する単項式イデアルから計算する。
+最後の変数の指数ごとに標準単項式を分ける再帰で分子を求め、
+$(1-t)^6$ を約すると式\eqref{eq:fivefold-boundary-K6-Hilbert-series}を得る。
+約分後の分子の $t=1$ での値は一である。
+唯一の最高次元支持は次数一の三次元平面なので、その一般重複度も一となる。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-boundary-K6-not-full-cone}
+$\dim A=2$ である一方、$\dim\C[x]/K_6=3$ である。
+従って $K_6$ は全初期イデアルと\emph{等しくない}。
+七次以上の初期式によって三次元平面 $V(\mathfrak p)$ はさらに切られなければならない。
+この三次元平面を全Poissonスキームの十六次元成分として数えることも、
+二平面 $V(\mathfrak a),V(\mathfrak b)$ をそのまま十五次元成分として数えることもできない。
+十四次元成分二つの単枝性・正則性と交叉環の決定は実曲線と群作用による別の結果であり、
+本節の必要初期錐の支持の分解から得たものではない。
+本節は全 $b_*$ 局所環の最小素・埋込素・nilradicalを決定していない。
+\end{remark}
+
+\paragraph{検証と次の入力.}
+\path{scripts/verify_fivefold_qstar_boundary_local.py} は全126方向から法基底を再構成し、
+六次消去、有限イデアルの積閉包、三十七最小生成元、
+根基の両包含とHilbert級数を有理数で再計算する。
+\path{certificates/fivefold_qstar_boundary_local.json} には小さい生成系と認証値だけを保存し、
+巨大なjet展開とMacaulay行列は再生成する。
+全環の認識へ進むには、零重み二方向を残した相対消去と、
+正負重みが共存する $V(\mathfrak p)$ 上の追加適合条件が必要である。
+零固定部分の小さい全Jacobi入力は
+\path{notes/fivefold_qstar_boundary_local.md} に記す。

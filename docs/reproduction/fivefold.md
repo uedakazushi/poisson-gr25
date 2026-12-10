@@ -1,6 +1,6 @@
 # 五様体の再現手順
 
-2026-12-10 / v0.51
+2026-12-10 / v0.52
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はq*の全33相対137式と全29正模型、既知37rank4成分の共通点、L′の通常交叉Ξ8、Ω8のrank4全軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
 
@@ -12,6 +12,9 @@
 python scripts/verify_fivefold_qstar_fourteen_constants.py
 python scripts/verify_fivefold_qstar_fourteen_groups.py
 python scripts/verify_fivefold_qstar_open_local_structure.py
+python scripts/verify_fivefold_qstar_boundary_intersection.py
+python scripts/verify_fivefold_qstar_boundary_groups.py
+python scripts/verify_fivefold_qstar_boundary_local.py
 ```
 
 無指定で証明書照合、`--write`で再生成する。元の全Euler代表のJacobi、全原点安定化群の線形像7方向と評価5方向からなる10行12列行列を再計算し、二つの非零minor `120`、`986175/512` を確認する。SymPyと疎多項式・Flintの別経路を照合し、rootの独立SymPy行列計算でも列符号を除き一致した。優越性から全W0への退化・通常scheme交叉を得る論証は本文を用いる。
@@ -20,9 +23,15 @@ python scripts/verify_fivefold_qstar_open_local_structure.py
 
 `fourteen_groups` は全normalizerの二固有線保存／交換と三剪断変数を保持する。第二型の三乗根による全六枝から四枝を全Euler係数83で排除し、残る有限元の全126作用・位数2・共役・一次元法接作用を確認する。全群の尽性とスカラー分類は本文のnormalizer全被覆を併用する。有限代表と排除係数は別compound determinant実装でも一致した。
 
-`open_local_structure` は二曲面の全u≠0における一定接階数と全二次余核、全グラフ差ideal(u²)、共通接Mを加えた軌道階数13→14を確認する。共通境界b_*の全九法・独立二次15式・grevlex33式、既知Sp1から共通軸への全二変数Euler退化も再生成する。Sp1帰属から下界15、p_aへの収縮から上界15となり、開軌道の全局所次元が正確15と決まる。全二重Poisson環は一定階数から全残余idealを認識する本文の補題による。被約二成分の交叉の一般非被約性・長さ≥2は、被約支持の正則性と非軌道接方向を併用し、閉じた二曲面の長さ2だけからは結論しない。
+`open_local_structure` は二曲面の全u≠0における一定接階数と全二次余核、全グラフ差ideal(u²)、共通接Mを加えた軌道階数13→14を確認する。共通境界b_*の全九法・独立二次15式・grevlex33式、既知Sp1から共通軸への全二変数Euler退化も再生成する。Sp1帰属から下界15、p_aへの収縮から上界15となり、開軌道の全局所次元が正確15と決まる。全二重Poisson環は一定階数から全残余idealを認識する本文の補題による。二つの被約成分の全交叉は、次の全正負切片と形式枝の尽性を加えて決定する。
 
-正本は [全定数交叉と共通境界](../../notes/fivefold_qstar_fourteen_constants.md)・[全群](../../notes/fivefold_qstar_fourteen_groups.md)・[全二重環と交叉](../../notes/fivefold_qstar_open_local_structure.md)。全成分交叉の正確な長さ、共通境界の全Poisson環と全通過成分は未決である。
+`boundary_intersection` は全126方向のR重み・直和を確認し、正六法の像消去を次数6まで行って全Jacobiへ再代入する。全正idealの15原始生成元・重み付きgrevlex24本・被約5曲線、全負切片の正確な多項式曲線を再生成する。六代表の全接・G/H軌道・全Lie核共同像、既知二曲面との全Euler一致、二素idealの和と交叉を有理数上で照合する。本文のR同変形式枝の尽性と合わせ、両被約成分の正則14次元性、全交叉C[[13,u]]/(u²)、被約和集合のA3型、導手・δ=2を得る。証明書には全正Euler多項式行と小生成系・階数証人を保持し、202中間式は再計算して個数・hash・生成性を照合する。
+
+`boundary_groups` は全H/G安定化群、九法の有限トーラス・冪単作用、全中心化群残差を再計算する。重み4軸の非零点では全126方向の接17/G13/H14、全三法二次5式、実曲線F(t,K)=0への全Jacobi消滅、次数8多項式曲線、正則15次元標本とSp1への全126係数共役を確認する。実曲線への消滅と二次余核・Nakayamaで全ideal(a²,ab,b²,at,bt)を認識する。全群の尽性には本文の極大トーラス共役と中心化群還元を用いる。正切片Qの実有理曲線についても、全Jacobi・全接15・H14＋横断導関数の階数15、t=3標本の全Euler共役から既知C^{0,T}_{15,n}への帰属を確認する。曲線の分子40係数は検証器に固定入力として収録し、分母の原点値1と全多項式恒等式を再計算する。b_*への重み収縮と既存p_a/p_oへの退化により既知四成分通過を得る。
+
+`boundary_local` は全九法Kuranishi再帰を6次まで行い、Q[x]/m^7の全残余idealを単項式倍で閉じる。R重みごとのexact Macaulay行列から最小生成数15/9/3/7/3、各次数初期部分の階数15/116/427/1204/2905、jet Hilbert関数1,9,30,49,68,83,98を再計算する。37式のgrevlex基底・Hilbert級数と、A3および二つのA2の素idealの交叉を求め、根基の両包含をべき乗所属でも確認する。これは全初期idealの次数6以下を生成する必要idealK6であり、全初期idealや全Poisson枝の認証ではない。巨大な全jet展開や探索キャッシュを入力にせず、コードから再生成する。
+
+正本は [全定数交叉と共通境界](../../notes/fivefold_qstar_fourteen_constants.md)・[稠密軌道の全群](../../notes/fivefold_qstar_fourteen_groups.md)・[全交叉とA3型和集合](../../notes/fivefold_qstar_open_local_structure.md)・[境界群とSp1局所環](../../notes/fivefold_qstar_boundary_groups.md)・[六次必要ideal](../../notes/fivefold_qstar_boundary_local.md)。全交叉の尽性、b_*自体の全Poisson環と全通過成分は未決である。
 
 ## 開標本の次元15・新14二成分・群・葉閉包
 

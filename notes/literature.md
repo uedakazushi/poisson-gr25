@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-10 / v0.50。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-10 / v0.52。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 共通境界の形式枝・正確な交叉の標準的入力
+
+2026-12-10にStacks Projectの [Tag 07QS](https://stacks.math.columbia.edu/tag/07QS)、[Tag 0C1R](https://stacks.math.columbia.edu/tag/0C1R)、[Tag 0C27](https://stacks.math.columbia.edu/tag/0C27) の一次本文を確認した。有限型複素局所環と完備局所環はexcellent、特にNagataである（Proposition 15.53.3、Lemma 15.53.5）。被約一次元Nagata局所環の正規化は有限で、完備化の正規化は完備DVRの有限積となる（Lemma 33.41.2）。完成の平坦性とgoing downにより、整な局所環の完備化の各最小素は元の環の零素へ収縮する（Section 15.110、Lemma 15.110.1の証明）。これにより新14成分の一般H軌道の非零minorは各形式枝上でも非零のままである。
+
+本研究では軌道13方向をR同変に除き、残る被約一次元形式枝の正規化C[[t]]に作用を持ち上げる。トーラスの線形簡約性で固有一様化変数を取り、非自明重みから正または負の全切片へ帰着する。全正切片5曲線・全負切片1曲線の分類と全群不変量による排除を併用して、追加形式枝の不存在を証明する。具体的な全交叉C[[13,u]]/(u²)、被約和集合のA3型、第一Sp成分上の全Poisson環は本研究の全Jacobi計算と証明であり、標準可換環論そのものに新規性を主張しない。これら具体結果の包括的先行性調査は未了である。BibTeXキーは Stacks07QS、Stacks0C1R、Stacks0C27。
 
 ## 開標本の次元15・新14成分と葉閉包の入力
 

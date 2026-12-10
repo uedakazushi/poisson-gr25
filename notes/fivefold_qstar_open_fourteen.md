@@ -1,6 +1,6 @@
 # q* と開標本を通る二つの十四次元二重成分
 
-2026-12-10 / v0.51
+2026-12-10 / v0.52
 
 証明の正本は主原稿 `sec:fivefold-qstar-open-fourteen`。
 全126方向の検証器は [verify_fivefold_qstar_open_fourteen.py](../scripts/verify_fivefold_qstar_open_fourteen.py)、
@@ -54,7 +54,7 @@
 ## 残る核心
 
 両成分の通常定数交叉は全W0と決定済み。軌道境界・二成分の相互交叉の厚み、p_o・q*の全準素分解が残る。
-稠密軌道の全有限部分は [全群とスカラー分類](fivefold_qstar_fourteen_groups.md) で決定した。第一G=H=Ga²×μ2、第二G=Ga²・H=Ga²⋊μ2で、有限元の倍率は1/−1。境界の全群はLie核だけから推定しない。
+稠密軌道の全有限部分は [全群とスカラー分類](fivefold_qstar_fourteen_groups.md) で決定した。第一G=H=Ga²×μ2、第二G=Ga²・H=Ga²⋊μ2で、有限元の倍率は1/−1。共通境界開軌道の全群は[境界群](fivefold_qstar_boundary_groups.md)で決定した。他の境界群をLie核だけから推定しない。
 一般二重環を境界の全点へ拡張せず、他の14以下成分の不存在も主張しない。
 
-[二曲面上の全二重環と交叉](fivefold_qstar_open_local_structure.md) では、全u≠0の13次元軌道境界まで同じ全二重環を証明した。二曲面の通常交叉は(u²)、全被約二成分の交叉はΓ13上で一般に非被約・長さ2以上となるが、u=0の全Poisson環は未決である。
+[二曲面上の全二重環と交叉](fivefold_qstar_open_local_structure.md) では、全u≠0の13次元軌道境界まで同じ全二重環を証明した。二曲面の通常交叉は(u²)である。さらに全正負切片と同変形式枝の尽性から、Γ13の開軌道で両被約成分は正則14次元、全交叉はC[[13,u]]/(u²)、被約和集合はA3型と決定した。共通境界b_*自体の全Poisson準素構造は未決である。[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[六次必要ideal](fivefold_qstar_boundary_local.md)を次の入力とする。
