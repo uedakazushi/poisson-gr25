@@ -1,0 +1,258 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.56
+\section{六つの\texorpdfstring{$S$}{S}型成分の一般同型と全安定化群}
+\label{sec:fivefold-s-torus-moduli}
+
+本節では
+\[
+ C_0=C^{b\rho}_{15},\qquad C_i=C^{S,i}_{15}\quad(1\le i\le5)
+\]
+と書く。最初の四成分は定理\ref{thm:fivefold-brho-component}、
+\ref{thm:fivefold-s-two-new-components}、
+\ref{thm:fivefold-p1-third-S-component}で構成され、
+後二成分は命題\ref{prop:fivefold-s-fixed-double}、
+\ref{prop:fivefold-s-fixed-fifth}で構成される。
+以下の商体は各被約成分の関数体の不変部分を意味する。
+特に、$C_4$ に沿う全Poissonスキームの一般二重構造を、
+被約成分の関数体へ含めるものではない。
+
+\subsection{一般開と二パラメータ標準形}
+
+式\eqref{eq:fivefold-s-new-family}の $\Theta$ を用いて、
+次の六族を定める。
+\begin{align}
+ Q_0(a,j)={}&-aE_{45}+aE_{52}+E_{75}
+ +\frac j2(E_{77}+E_{95})+a(E_{82}+E_{93})
+ +\left(\frac j2+3a\right)^2E_{97},\label{eq:fivefold-s-moduli-Q0}\\
+ Q_1(d,F)={}&\Theta(1,1,d/2,-d/2,F/4),\label{eq:fivefold-s-moduli-Q1}\\
+ Q_2(r,d)={}&\Theta(1,r,d/2,-d/2,0),\label{eq:fivefold-s-moduli-Q2}\\
+ Q_3(p,q)={}&-2E_{43}+E_{73}+pE_{45}+qE_{52}
+ +p(p-q)E_{54}-q(E_{77}+E_{95})\notag\\
+ &\hspace{13mm}+\frac{p+q}{2}E_{82}+\frac{p(p-q)}2E_{102},
+ \label{eq:fivefold-s-moduli-Q3}\\
+ Q_4(t,a)={}&tE_{43}+E_{73}+(t+1)aE_{45}+(t-1)aE_{52}
+ +ta^2E_{54}\notag\\
+ &\hspace{13mm}+3a(E_{77}+E_{95})-2aE_{82}-a^2E_{102},
+ \label{eq:fivefold-s-moduli-Q4}\\
+ Q_5(\delta,n)={}&E_{43}+\frac\delta2E_{45}-\frac\delta2E_{52}
+ -\left(\frac\delta2-\frac n3\right)^2E_{54}
+ +n(E_{77}+E_{95})-\frac n3(E_{82}+E_{93}).
+ \label{eq:fivefold-s-moduli-Q5}
+\end{align}
+全て全パラメータでPoissonかつ $S$ 固定である。ただし $Q_2$ では $r\ne0$ とする。
+第 $i$ 族の $G$ 飽和は $C_i$ で稠密である。
+
+以後は、各族上で次の共通条件と表の条件を課す。
+\begin{equation}\label{eq:fivefold-s-moduli-Lie-open}
+ \operatorname{Lie}\Stab_G(Q_i)=\operatorname{Lie}S.
+\end{equation}
+\[
+\begin{array}{c|c|c}
+ i&\text{追加の非消失条件}&\text{条件を満たす標本}\\\hline
+0&a\ne0&(a,j)=(1,5)\\
+1&dF\ne0&(d,F)=(-1,45)\\
+2&rd(r^2-1)\ne0&(r,d)=(2,-1)\\
+3&q\ne0&(p,q)=(4/7,4/7)\\
+4&ta(t^2-1)(t+2)(2t+1)\ne0&(t,a)=(2/3,-1)\\
+5&\delta\ne0&(\delta,n)=(-1,4)
+\end{array}
+\]
+条件\eqref{eq:fivefold-s-moduli-Lie-open}は、全十五Lie方向から
+全百二十六Euler方向への軌道微分の階数が十三となる条件である。
+従ってこれは開条件であり、表示した標本の有理数上の計算により非空である。
+本節はこの共通条件を追加非消失条件だけから推測しない。
+各標本の全 $G/H$ 軌道次元は $13/14$、全接次元は
+$i=4$ で十六、他の五族で十五である。
+
+\subsection{全正規化群と標準化の一意性}
+
+\begin{lemma}\label{lem:fivefold-s-moduli-transporter}
+条件\eqref{eq:fivefold-s-moduli-Lie-open}を満たす二つの $S$ 固定点を移す
+任意の $G$ 同型は $N_G(S)$ に属する。
+$H$ 同型の場合も、その $G$ 成分は $N_G(S)$ に属する。
+\end{lemma}
+
+\begin{proof}
+$S$ は連結で両点を固定し、仮定から両点の $G$ 安定化群の単位成分は正確に $S$ である。
+同型はこの単位成分を共役する。Poissonテンソルの非零スカラー倍は
+$G$ 安定化群を変えないので、$H$ の場合も同じ議論が成り立つ。
+\end{proof}
+
+全正規化群は補題\ref{lem:fivefold-s-new-normalizer}の
+$T_3$, $U_{24}$, $w$ で生成される。
+$T_3/S$ の文字を $\chi=b\rho$、$U_{24}$ のパラメータを $\tau$ とする。
+全 $S$ 固定空間上で、$T_3$ は
+\[
+ x_{43},x_{73},x_{75}\mapsto\chi(x_{43},x_{73},x_{75}),\qquad
+ x_{34},x_{54},x_{64},x_{97},x_{102}
+ \mapsto\chi^{-1}(x_{34},x_{54},x_{64},x_{97},x_{102})
+\]
+と作用し、他の八座標を固定する。
+標準化に必要なshearの作用は
+\begin{align*}
+ x_{45}&\mapsto x_{45}+\tau x_{43},&
+ x_{52}&\mapsto x_{52}+\tau x_{43},\\
+ x_{77}&\mapsto x_{77}-\tau x_{75},&
+ x_{95}&\mapsto x_{95}+\tau x_{75},\\
+ x_{82}&\mapsto x_{82}-\tau x_{73},&
+ x_{93}&\mapsto x_{93}+\tau x_{73};
+\end{align*}
+$x_{43},x_{73},x_{75}$ はこの作用で固定される。
+従って以下の標準化は $Z_G(S)/S$ の元を一意に決める。
+\[
+\begin{array}{c|c}
+\text{族}&\text{標準化条件}\\\hline
+Q_0&x_{75}=1,\ x_{77}=x_{95}\\
+Q_1,Q_2&x_{75}=1,\ x_{45}+x_{52}=0\\
+Q_3,Q_4&x_{73}=1,\ x_{93}=0\\
+Q_5&x_{43}=1,\ x_{45}+x_{52}=0
+\end{array}
+\]
+
+標準化の具体式も記しておく。
+旧族\eqref{eq:fivefold-brho-family}では
+$\tau=(\beta-\gamma)/2$ により $Q_0(\alpha,\beta+\gamma)$ を得る。
+$\Theta(k,r,u,v,z)$ では先に
+$\tau=(u+v)/(2rk)$、次に $\chi=1/k$ と置くと、
+\[
+ \Theta\left(1,r,\frac{u-v}{2},-\frac{u-v}{2},
+        \frac{4kr^2z+(u+v)^2}{4r^2}\right)
+\]
+となる。
+$x_{75}=0$ の三族では、$c=x_{43}$, $i=x_{73}$,
+$d=x_{45}$, $e=x_{52}$, $m=x_{93}$ と置く。
+$c=-2i$ の族は $\tau=-m/i$, $\chi=1/i$ により
+$Q_3(d+2m,e+2m)$ になる。
+$cd-ce+2cm-di-ei=0$ の族は同じ標準化で
+$Q_4(c/i,(d-e)/2)$ になる。
+$c\ne0$, $i=0$ の第五族は
+$\tau=-(d+e)/(2c)$, $\chi=1/c$ により
+$Q_5(d-e,x_{77})$ になる。
+いずれも全Euler係数での等式である。
+
+\begin{theorem}\label{thm:fivefold-s-generic-moduli}
+上の共通条件と追加非消失条件の下で、同じ族内の全 $G$ 同型条件は次表の
+有限同一視に尽きる。全 $H$ 同型条件は、この同一視と右欄の
+$\sigma\in\C^*$ の作用を合わせたものである。
+また、異なる行の標準点の間には $G/H$ 同型は存在しない。
+\[
+\begin{array}{c|c|c}
+\text{族}&G\text{ による残余同一視}&H\text{ の正規化したスカラー作用}\\\hline
+Q_0(a,j)&(a,j)\sim(-a,-j)&(a,j)\mapsto(\sigma a,\sigma j)\\
+Q_1(d,F)&\text{なし}&(d,F)\mapsto(\sigma d,\sigma^2F)\\
+Q_2(r,d)&(r,d)\sim(-r,-d)&(r,d)\mapsto(r,\sigma d)\\
+Q_3(p,q)&\text{なし}&(p,q)\mapsto(\sigma p,\sigma q)\\
+Q_4(t,a)&(t,a)\sim(t^{-1},-a)&(t,a)\mapsto(t,\sigma a)\\
+Q_5(\delta,n)&\text{なし}&(\delta,n)\mapsto(\sigma\delta,\sigma n)
+\end{array}
+\]
+従って全 $G/H$ 不変体は次の通りである。
+\[
+\begin{array}{c|c|c}
+\text{成分}&\C(C_i)^G&\C(C_i)^H\\\hline
+C_0&\C(a^2,j/a)&\C(j/a)\\
+C_1&\C(d,F)&\C(F/d^2)\\
+C_2&\C(r^2,rd)&\C(r^2)\\
+C_3&\C(p,q)&\C(p/q)\\
+C_4&\C(t+t^{-1},a(t-t^{-1}))&\C(t+t^{-1})\\
+C_5&\C(\delta,n)&\C(n/\delta)
+\end{array}
+\]
+特に各成分の一般 $G$ 商は有理曲面、一般 $H$ 商は有理曲線である。
+\end{theorem}
+
+\begin{proof}
+補題\ref{lem:fivefold-s-moduli-transporter}により全同型を正規化群の作用へ還元できる。
+中央化群については上の一意な標準化を用いる。
+残る $w$ は $Q_0(a,j)$ を $Q_0(-a,-j)$、
+$Q_2(r,d)$ を $Q_2(-r,-d)$ に移す。
+$Q_4$ では $w$ の後に
+\[
+ \tau=-\frac{(t+1)a}{t},\qquad\chi=\frac1t
+\]
+で再標準化すると $Q_4(t^{-1},-a)$ を得る。
+一方、$Q_1$ では $r=1$ から $r=-1$、
+$Q_3$ では $c/i=-2$ から $c/i=-1/2$、
+$Q_5$ では $c\ne0,i=0$ から $c=0,i\ne0$ へ移る。
+いずれも中央化群では元の選択した表示族へ戻せない。
+この三族では、Weyl共役な二つの固定成分のうち一方を選ぶことで、残余同一視はなくなる。
+
+Poisson倍率 $\sigma$ を施した後 $\chi=1/\sigma$ とすれば、
+標準化条件を保ったまま表の右欄の変換を得る。
+これで必要性と十分性の両方が従う。
+行相互の分離も全正規化群から従う。
+$x_{75}$ の零・非零で最初の三行と後の三行が分かれ、
+前者では $x_{43}=x_{73}=0$ が旧族を分け、
+残る二行は $(x_{73}/x_{75})^2=1$ か否かで分かれる。
+後者では $x_{43}x_{73}=0$ が第五族を分け、
+第三・第四族は比 $x_{43}/x_{73}$ が
+$\{-2,-1/2\}$ に属するか否かで分かれる。
+これらの条件はPoissonスカラーでも保たれる。
+
+不変体はこの有限作用とスカラー作用から計算する。
+例えば $Q_4$ で $T=t+t^{-1}$, $B=a(t-t^{-1})$ とすると、
+$t$ は $X^2-TX+1=0$ を満たし、
+$a=B/(t-t^{-1})$ で復元される。
+従って $\C(t,a)$ の $\C(T,B)$ 上の次数は二であり、
+表示した反転がその非自明な自己同型となる。
+他の五行も同じ直接計算で従う。
+各標準族の飽和が稠密で、全同型が表示したものに尽きるので、
+これらは固定族だけの不変体でなく、各成分の全 $G/H$ 不変体である。
+\end{proof}
+
+\subsection{有限部分を含む全安定化群}
+
+\begin{proposition}\label{prop:fivefold-s-generic-stabilizers}
+同じ開集合上で、新しい五成分の標準点は全安定化群
+\[
+ \Stab_G(Q_i)=\Stab_H(Q_i)=S\qquad(1\le i\le5)
+\]
+を持つ。旧成分では
+\[
+ \Stab_G(Q_0)=S,\qquad \Stab_H(Q_0)=S\rtimes\mu_2.
+\]
+後者の非自明な有限成分のPoisson倍率は $-1$ であり、
+$S(s,t)$ の被覆パラメータへの共役作用は $(s,t)\mapsto(s^{-1},t)$ である。
+\end{proposition}
+
+\begin{proof}
+中央化群による標準化の一意性から、スカラーを伴わない中央化群内の安定化群は正確に $S$ である。
+$Q_0$ の反転は $a\ne0$ で固定点を持たず、
+$Q_2$ の反転は $r\ne0$ で固定点を持たない。
+$Q_4$ の反転にも $t^2\ne1$ では固定点がない。
+残り三族は $w$ により別の固定成分へ移る。
+従って全 $G$ 安定化群は六族とも $S$ である。
+
+$H$ について、中央化群側で点を保つ正規化スカラーは、
+それぞれ $a,d,d,q,a,\delta$ の非消失から $\sigma=1$ に限られる。
+新五族では $w$ 側の上記の障害はスカラーを伴っても消えない。
+旧族だけは $\sigma=-1$ と反転を組み合わせることで点を保つ。
+その有限成分が分裂することは、$\sqrt{-1}$ を一つ選び
+\[
+ \eta=\operatorname{diag}(1,\sqrt{-1},\sqrt{-1},1,-\sqrt{-1})\,w
+\]
+と置けば直接分かる。
+実際、$\eta$ は交代形式を保ち、
+$\eta^*Q_0=-Q_0$、$\eta^2=-I_5$ である。
+従って射影群では位数二であり、Poisson倍率 $-1$ と組み合わせて
+$H$ 安定化群の位数二の元を得る。
+また
+\[
+ \eta S(s,t)\eta^{-1}=S(s^{-1},t)
+\]
+である。被覆 $(s,t)\mapsto S(s,t)$ の核は
+$\{(1,1),(-1,-1)\}$ であり、この共役作用は射影像へ降りる。
+これで有限部分を含めた全群が決まる。
+\end{proof}
+
+\paragraph{再現と範囲.}
+全十六固定座標への作用、六標準族の全Jacobi恒等式、標準化、残余作用、
+六標本の全Lie核と有限生成元を次の資産で有理数および $\Q(\sqrt{-1})$ 上再計算する。
+
+\noindent
+\path{scripts/verify_fivefold_s_torus_moduli.py} と
+\path{certificates/fivefold_s_torus_moduli.json}。
+
+全群・全同型の尽性は、計算に加えて本節の正規化群への還元と
+標準化の一意性を使う。式\eqref{eq:fivefold-s-moduli-Lie-open}を外した層の
+安定化群の跳躍、表の非消失条件の外側、および各成分の全境界軌道は本節の分類範囲に含めない。

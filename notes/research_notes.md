@@ -1,6 +1,6 @@
 # 研究ノートの入口
 
-2026-12-10 / v0.55
+2026-12-10 / v0.56
 
 全体の目標と優先順位は [研究方針](../00_research_plan.md)、作業・保存規則は [AGENTS.md](../AGENTS.md) を正本とする。本書は、着手する問題に必要な数学的資料を選ぶための索引である。各分野の概況をすべて読んでから作業する必要はない。
 
@@ -16,13 +16,13 @@
 
 ## 五様体の現在の重点
 
-全成分の認証下界は43、既知rank4の42成分は全てq*を通る。既知43成分内ではQ000包含39・全W0包含34が正確である。詳細な一覧は [五様体](topics/fivefold.md)、全33法137式と未解決の準素分解は [q*の全模型](fivefold_qstar_local.md) を正本とする。
+全成分の認証下界は45、既知rank4の44成分は全てq*を通る。既知45成分内ではQ000包含41・全W0包含36が正確である。詳細な一覧は [五様体](topics/fivefold.md)、全33法137式と未解決の準素分解は [q*の全模型](fivefold_qstar_local.md) を正本とする。
 
-一般安定化群が `S=ker(bρ)` の成分は、旧 `C^{bρ}_{15}` と新三成分を区別する。[S固定部の二族](fivefold_s_torus_components.md) と [P1を含む第三族](fivefold_p1_complete_local.md) は全126方向の正則標本・実族・全normalizerで認証し、いずれも全W0を含む。旧成分は [六次定数交叉・正規化・導手](fivefold_brho_constants.md) を持ち、q*で少なくとも二つの形式枝に分かれる。全q*の形式成分下界は43である。
+全S固定部の被約17成分とH飽和閉包の正確8成分（六S型15成分と既知Z0/Z1）は [全固定分解](fivefold_s_fixed_decomposition.md) で決定した。新S4は一般全二重環C[[15,ε]]/(ε²)、S5は一般正則15である。六S型の [一般同型・全安定化群・商体](fivefold_s_torus_moduli.md) を使って境界を調べる。旧C^{bρ}_{15}の通常交叉は [六次超曲面・正規化・導手](fivefold_brho_constants.md)、新S1〜S5は全W0。全q*の形式成分下界は45である。
 
 P1の全完成環は `C[[s1,…,s14,u,v]]/(uv,v²)`、唯一の通過大域成分は `C^{S,3}_{15}` と確定した。被約枝は正則十五次元、平方零nilは十四次元H軌道上に支持される。[旧成分排除・非直線性](fivefold_qstar_p1_local.md) と [全成分への閉条件](fivefold_p1_component_exclusions.md) は実曲線構成の障害として保持し、旧 `C^{bρ}` への非帰属をS型全体へ広げない。
 
-次の入口はb*の [全境界群・九法表現](fivefold_qstar_boundary_groups.md)、[零・非正切片の全環](fivefold_qstar_boundary_zero.md)、[八次必要初期台](fivefold_qstar_boundary_local.md) である。[Ga型の一般全環](fivefold_qstar_negative_local.md) は長さ10・CM型3・nil四乗零と解決済みだが、その特殊層とb*の全準素構造へは延長していない。新C^{S,3}_{15}はb*・p_a・p_oを全Euler収縮と共役により含むため、三点の既知通過大域成分は少なくとも六つである。新S型の境界と全S固定十六方向のJacobi模型をここへ接続する。
+次の入口はb*の [全境界群・九法表現](fivefold_qstar_boundary_groups.md)、[零・非正切片の全環](fivefold_qstar_boundary_zero.md)、[八次必要初期台](fivefold_qstar_boundary_local.md) である。[Ga型の一般全環](fivefold_qstar_negative_local.md) は長さ10・CM型3・nil四乗零と解決済みだが、その特殊層とb*の全準素構造へは延長していない。新C^{S,3}_{15}はb*・p_a・p_oを全Euler収縮と共役により含むため、三点の既知通過大域成分は少なくとも六つである。[S3の正負実曲面](fivefold_s3_boundary.md) は第四の指定正則15形式枝を与え、既知五枝との全交叉を決定した。残る必要平面p+(x8)、S3完成の単枝性、S4/S5の境界と全九法準素構造を調べる。
 
 ## 保持する主要入力
 

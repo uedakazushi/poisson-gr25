@@ -1,0 +1,229 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.56
+\section{第三S型成分の共通境界における正則形式枝}
+\label{sec:fivefold-s3-boundary}
+
+本節では $C^{S,3}_{15}$ の $b_*$ における一つの正則十五次元形式枝を構成する。
+同成分の完成全体がこの一枝だけからなることは主張しない。
+九法座標、全横断完成環 $A=\C[[x_0,\ldots,x_8]]/I$、
+重み $w=(1,4,2,2,1,1,0,0,-1)$ は
+第\ref{sec:fivefold-qstar-boundary-local}節と同じものを用いる。
+全局所次元十五、すなわち $\dim A=2$ は既証明である。
+
+\subsection{正負二方向を持つ実際の曲面}
+
+命題\ref{prop:fivefold-p1-actual-rational-limit}の実際の有理Poisson曲線を
+$\Gamma(t)$ とする。これは $\Gamma(0)=P_1$ を満たし、全曲線が
+$C^{S,3}_{15}$ に属する。そこで使った一径数群 $\lambda$ と、以下の
+$b_*$ を固定する一径数群 $R$ の重みを混同しない。
+本節では
+\[
+ R(s)=\operatorname{diag}(s,s,1,s^{-1},s^{-1}),\qquad
+ \rho_R(s)Q=s^2R(s)^*Q
+\]
+と書く。全Euler空間上の $\rho_R$ の重みを $W_i$ とすると
+$-2\le W_i\le6$ であり、九法上では上記の $w$ になる。
+
+\begin{lemma}\label{lem:fivefold-s3-actual-boundary-surface}
+次の有理式は原点近傍で正則な実際のPoisson曲面を定める。
+\begin{equation}\label{eq:fivefold-s3-actual-boundary-surface}
+ \Phi_i(z,u)=z^{W_i}\Gamma_i(zu),\qquad
+ \Phi(z,u)=\rho_R(z)\Gamma(zu)\quad(z\ne0).
+\end{equation}
+その像は $C^{S,3}_{15}$ に含まれ、$\Phi(0,0)=b_*$ である。
+原点での微分は
+\[
+ \partial_z\Phi=M_0,\qquad
+ \partial_u\Phi=-\frac37M_8+\frac{23739}{6272}E_{122}.
+\]
+$E_{122}$ は第十Lie基底の $b_*$ における軌道方向である。
+従って九法への微分の像は $\langle M_0,M_8\rangle$ である。
+\end{lemma}
+
+\begin{proof}
+$\Gamma(t)$ は既に構成された全有理曲線である。
+その分母は $t=0$ で単元であり、Cayley行列の
+$\det(1-tX/2)$ および逆行列に現れる行列式の原点値はいずれも一である。
+負の $R$ 重みに属する全Euler添字は
+\[
+\begin{array}{c|l}
+ W_i=-2&110,124,125\\
+ W_i=-1&90,105,106,108,109,120,122,123
+\end{array}
+\]
+である。全126係数から
+\[
+ (\Gamma(0))_{W<0}=0,\qquad
+ (\Gamma'(0))_{W=-2}=0
+\]
+を確認する。従って $W_i=-1$ なら $t\mid\Gamma_i(t)$、
+$W_i=-2$ なら $t^2\mid\Gamma_i(t)$ が原点の有理局所環で成立する。
+式\eqref{eq:fivefold-s3-actual-boundary-surface}の負冪はこれで全て消え、
+残る分母は $(z,u)=(0,0)$ で単元となる。
+これは既存の実曲線の有理式が正則に延びることの証明であり、
+有限jetのPoisson解を全解へ延長する推測ではない。
+
+$z\ne0$ では実際の群作用で得たPoisson構造なので、
+正則延長後も全Jacobi多項式は恒等的に零である。
+大域成分 $C^{S,3}_{15}$ の閉性から全像の帰属も従う。
+$P_1$ の重み零部分は $b_*$、重み一部分は $M_0$ であり、
+$\Gamma'(0)$ の重み $-1$ 部分は正確に
+\[
+ -\frac27E_{105}-\frac17E_{106}+\frac37E_{108}
+ -\frac37E_{120}+\frac{23739}{6272}E_{122}
+\]
+である。式\eqref{eq:fivefold-s3-actual-boundary-surface}を微分すると主張を得る。
+\end{proof}
+
+二本の軸は全体を明示できる。正軸 $\Phi(z,0)=\rho_R(z)P_1$ は
+既存の軌道・法・像の直和において軌道係数が恒等的に零であり、
+法座標は
+\begin{equation}\label{eq:fivefold-s3-positive-axis}
+ (x_0,x_1,x_2,x_3,x_4,x_5,x_6,x_7,x_8)
+   =(z,-z^4,2z^2,z^2,0,0,0,0,0)
+\end{equation}
+となる。負軸は
+\begin{equation}\label{eq:fivefold-s3-negative-axis}
+ \Phi(0,u)=b_*+u\left(-\frac37M_8+\frac{23739}{6272}E_{122}\right)
+       +u^2\left(-\frac3{49}E_{110}-\frac{168009}{307328}E_{124}\right).
+\end{equation}
+重みの下限が $-2$ であるため、この式は負軸の全体であり二次近似ではない。
+係数の再計算には
+$\log\operatorname{Cayley}(tX)=tX+t^3X^3/12+O(t^5)$ と
+式\eqref{eq:fivefold-p1-weighted-actual-curve}の有界な重みを用いる。
+
+行列添字を零から数え、
+\[
+ g_1(u)=1-\frac{23739}{6272}u\,e_{23},\qquad
+ g_2(u)=1+\frac{165255}{307328}u^2(e_{04}+e_{13})
+\]
+と置く。両者は交代形式を保つ行列式一の行列であり、全Euler恒等式として
+\begin{equation}\label{eq:fivefold-s3-negative-axis-gauge}
+ g_2(u)^*g_1(u)^*\Phi(0,u)
+       =b_*-\frac37uM_8-\frac3{49}u^2E_{110}
+\end{equation}
+が成立する。右辺は既存の負曲線 $b_*+cM_8-c^2E_{110}/3$ の
+$c=-3u/7$ における値である。
+
+\subsection{九法における全形式グラフと最小素}
+
+全軌道方向の $R$ 重み基底を指数化した十三変数の形式群チャートを固定する。
+具体的には既存Lie基底の添字 $1,2,4,5,6,7,8,9,10,11,12,13,14$ を
+この順に指数化した積を用いる。
+これと既存の線形補空間
+$\langle M_0,\ldots,M_8\rangle\oplus\langle E_j:j\text{ は選択像添字}\rangle$
+との作用写像を $\Theta$ とする。
+全126方向の直和と形式逆写像定理により $\Theta$ は形式的同型である。
+全ての補空間が $R$ 安定なので、指数チャートを重み同変に選び、
+$\Theta$ とその逆を $R$ 同変にできる。
+以下の表示はこの固定したチャートによる厳密な形式表示である。
+
+\begin{theorem}\label{thm:fivefold-s3-boundary-regular-branch}
+$\psi(z,u)$ を $\Theta^{-1}\Phi(z,u)$ の九法座標とする。
+写像
+\[
+ (z,u)\longmapsto(a,c):=(\psi_0(z,u),\psi_8(z,u))
+\]
+は形式的同型である。その逆で再パラメータ化し、
+$\varphi_j(a,c)=\psi_j(z(a,c),u(a,c))$ と置けば
+\begin{equation}\label{eq:fivefold-s3-formal-prime}
+ \mathfrak s_3=(x_j-\varphi_j(x_0,x_8):1\le j\le7)
+\end{equation}
+は $I$ の最小素である。商環は正則二次元環 $\C[[a,c]]$ であり、
+十三軌道方向を戻すと $C^{S,3}_{15}$ に属する正則十五次元形式枝を与える。
+その接平面は
+\[
+ (x_1,x_2,x_3,x_4,x_5,x_6,x_7),
+\]
+すなわち式\eqref{eq:fivefold-boundary-five-necessary-planes}の
+$\mathfrak p+(x_6)$ である。
+
+全形式グラフは重み同変であり、両軸上では厳密に
+\begin{align}
+ (\varphi_1,\ldots,\varphi_7)(a,0)
+       &=(-a^4,2a^2,a^2,0,0,0,0),\label{eq:fivefold-s3-graph-positive-axis}\\
+ (\varphi_1,\ldots,\varphi_7)(0,c)&=(0,0,0,0,0,0,0).
+       \label{eq:fivefold-s3-graph-negative-axis}
+\end{align}
+式\eqref{eq:fivefold-s3-formal-prime}は実有理曲面と一意の形式逆写像により
+定義されており、混合係数の有限次近似から全イデアルを外挿した表示ではない。
+\end{theorem}
+
+\begin{proof}
+補題\ref{lem:fivefold-s3-actual-boundary-surface}より
+$(\psi_0,\psi_8)$ の微分は $\operatorname{diag}(1,-3/7)$ である。
+従って二変数の形式逆写像が存在し、$\psi$ の形式像は上記の正則グラフとなる。
+$\Theta$ は群作用と線形切片からなるためPoisson条件を保ち、
+像方向の陰関数解の一意性によって $I\subset\mathfrak s_3$ である。
+全横断次元は二なので、この正則二次元閉部分を真に含む
+より大きい通過形式枝は存在せず、$\mathfrak s_3$ は最小素である。
+全十三軌道方向と実曲面の二接ベクトルの階数は十五であり、
+大域帰属も補題から従う。
+
+式\eqref{eq:fivefold-s3-actual-boundary-surface}は
+\[
+ \Phi(sz,s^{-1}u)=\rho_R(s)\Phi(z,u)
+\]
+を満たす。よって $a,c$ の重みは $1,-1$、$\varphi_j$ の重みは $w_j$ である。
+正軸は既に固定した線形切片に入るので、$\Theta^{-1}$ の一意性と
+式\eqref{eq:fivefold-s3-positive-axis}から
+式\eqref{eq:fivefold-s3-graph-positive-axis}を得る。
+$1\le j\le7$ の重みは全て非負である。一方、$c$ だけの非定数単項式の
+重みは負であり、$\varphi_j(0,0)=0$ であるから
+式\eqref{eq:fivefold-s3-graph-negative-axis}が従う。
+これは式\eqref{eq:fivefold-s3-negative-axis-gauge}とも一致する。
+\end{proof}
+
+例えば最初の混合係数は
+\[
+ \varphi_6(a,c)=\frac16ac+O((a,c)^3),\qquad
+ \varphi_7(a,c)=-\frac73ac+O((a,c)^3)
+\]
+である。これらは実曲面を固定した軌道チャートで射影した二次係数であり、
+上の全形式枝の存在や最小素性の証明には不要である。
+正負両重みを持つため、七つの混合形式級数全体が有限次数で止まるとは主張しない。
+
+\subsection{指定された既知枝との五つの全交叉}
+
+\begin{corollary}\label{cor:fivefold-s3-boundary-intersections}
+上の $S3$ 形式枝と、定理\ref{thm:fivefold-boundary-two-smooth-surfaces}の
+第一Sp枝・トーラス枝、命題\ref{prop:fivefold-boundary-negative-formal-branch}の
+Ga枝、二つの十四次元成分の各完成とのscheme交叉は次の通りである。
+\[
+\begin{array}{c|c|c}
+ \text{相手}&\C[[a,c]]\text{ 内の交叉イデアル}&\text{全交叉環}\\\hline
+ \text{第一Sp指定枝}&(a,c)&\C[[s_1,\ldots,s_{13}]]\\
+ \text{トーラス指定枝}&(a,c)&\C[[s_1,\ldots,s_{13}]]\\
+ \text{Ga指定枝}&(a)&\C[[s_1,\ldots,s_{13},c]]\\
+ C^{q,1}_{14}&(c,a^2)&\C[[s_1,\ldots,s_{13},a]]/(a^2)\\
+ C^{q,2}_{14}&(c,a^2)&\C[[s_1,\ldots,s_{13},a]]/(a^2)
+\end{array}
+\]
+従って $b_*$ には少なくとも四つの相異なる正則十五次元形式枝が存在する。
+\end{corollary}
+
+\begin{proof}
+Sp枝とトーラス枝のイデアルはいずれも $x_0,x_8$ を含むので、
+$S3$ グラフへの制限は厳密に $(a,c)$ である。
+Ga枝のイデアルは
+$(x_0,x_1,x_2,x_3,x_4,x_5,2x_6+x_7)$ であり、
+式\eqref{eq:fivefold-s3-graph-negative-axis}からその制限は $(a)$ である。
+
+十四次元二成分のイデアルはどちらも $x_8$ を含む。
+従ってまず $c=0$ として、式\eqref{eq:fivefold-s3-graph-positive-axis}を代入すればよい。
+第一のグラフは $x_1=-x_0^4/4$, $x_i=0$ $(2\le i\le8)$ であり、
+$x_3=a^2$ により残るイデアルは $(a^2)$ となる。
+第二は $x_1=-3x_0^4/16$, $x_2=x_0^2$, $x_3=x_0^2/2$、
+残りが零であり、$x_2-x_0^2=a^2$ によって同じ結論を得る。
+十三平滑軌道因子を戻せば表の全交叉環となる。
+四つの十五次元枝の接平面は相異なるので枝も相異なる。
+\end{proof}
+
+\paragraph{確認範囲と未解決点.}
+\path{scripts/verify_fivefold_s3_boundary.py} は全126方向の重みと微分、
+実有理曲線の負係数の消滅次数、両軸の全Jacobi恒等式、二つの群補正、
+軌道を加えた階数十五、十四次元二枝との全軸交叉を有理係数で再計算する。
+全形式グラフと最小素の認識には上記の形式逆写像および全局所次元を用いる。
+$C^{S,3}_{15}$ の完成全体の単枝性、他の大域成分の別形式枝、
+必要平面 $\mathfrak p+(x_8)$ の実現・非実現、全 $b_*$ 環の準素構造は
+この構成だけでは決まらない。形式証明器および外部査読による確認は行っていない。

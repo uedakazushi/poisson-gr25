@@ -1,0 +1,961 @@
+{
+  "date": "2026-12-10",
+  "version": "0.56",
+  "field": "Q",
+  "source_sha256": {
+    "scripts/verify_fivefold_s3_boundary.py": "b060fc51f106a84779c35861980e0436957538f86868e3a2163f60e96582ca62",
+    "scripts/verify_fivefold_p1_complete_local.py": "66e8a66b6dc12e49af2e6d8d47e42926125fcf0f3680a63f1b002b2c6eebb803",
+    "scripts/verify_fivefold_qstar_boundary_intersection.py": "9a1a5059f9c7c63aa1b74f72cdcd0af28fb0e9ac188b8ffd248d802817485500",
+    "scripts/verify_fivefold_qstar_boundary_surfaces.py": "4f58e7c0bac525c97735aa065ba0d81bd01c95d3c49358511b8b1e6a6d84c18e",
+    "certificates/fivefold_p1_complete_local.json": "4160a025c78499a8cf874514f60422f7d018e6541d5e3fccd7de9f126218e84e",
+    "certificates/fivefold_qstar_boundary_surfaces.json": "32200e9b93e5cf0e859f40683d69b8dc06fe97ea962ef5a00b9e93968ce408d3",
+    "certificates/fivefold_qstar_open_local_structure.json": "9b046aa7132ea61728ff8ea814325607b8b8e4100061d6e68a42725bc7edb6cf",
+    "certificates/fivefold_qstar_boundary_zero.json": "4c58240111137f8a1e3e62112245293d0a28dda2195f34ae44d8d268cfac7f23"
+  },
+  "full_model_dimensions": {
+    "Euler": 126,
+    "orbit": 13,
+    "normal": 9,
+    "image": 104,
+    "full_normal_local_dimension_from_prior_proof": 2
+  },
+  "actual_source_component": {
+    "name": "C15_S3",
+    "source_full_T_G_H": [
+      15,
+      13,
+      14
+    ],
+    "source_plus_H_rank": 15,
+    "entire_transverse_line_Poisson": true
+  },
+  "actual_surface": {
+    "formula": "Phi_i(z,u)=z^w_i*Gamma_i(z*u)",
+    "Gamma_exact_definition": "Gamma_i(t)=t^(1-w_i)*(h^*inverse B(t))_i",
+    "Gamma_source": "certificates/fivefold_p1_complete_local.json",
+    "Cayley_denominator": "(833324354021*t**4 + 62224776992*t**2 + 47225249792)/47225249792",
+    "all126_R_weights": [
+      6,
+      5,
+      5,
+      4,
+      4,
+      3,
+      6,
+      6,
+      5,
+      5,
+      4,
+      5,
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      3,
+      2,
+      2,
+      5,
+      5,
+      4,
+      4,
+      3,
+      4,
+      3,
+      3,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1,
+      5,
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      3,
+      2,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0,
+      4,
+      4,
+      3,
+      3,
+      2,
+      3,
+      2,
+      2,
+      1,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      4,
+      3,
+      3,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -1,
+      3,
+      2,
+      2,
+      1,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      -2,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      -2,
+      -2
+    ],
+    "negative_weight_Euler_indices": {
+      "-2": [
+        110,
+        124,
+        125
+      ],
+      "-1": [
+        90,
+        105,
+        106,
+        108,
+        109,
+        120,
+        122,
+        123
+      ]
+    },
+    "Gamma0_all_negative_weights_zero": true,
+    "Gamma1_weight_minus2_identically_zero": true,
+    "negative_weight_t_divisibility": {
+      "-1": "t",
+      "-2": "t^2"
+    },
+    "extension_has_only_unit_denominators_at_origin": true,
+    "Gamma1_weight_minus1": [
+      [
+        105,
+        "-2/7"
+      ],
+      [
+        106,
+        "-1/7"
+      ],
+      [
+        108,
+        "3/7"
+      ],
+      [
+        120,
+        "-3/7"
+      ],
+      [
+        122,
+        "23739/6272"
+      ]
+    ],
+    "Gamma2_weight_minus2": [
+      [
+        110,
+        "-3/49"
+      ],
+      [
+        124,
+        "-168009/307328"
+      ]
+    ],
+    "regular_value_is_bstar": true,
+    "entire_Poisson_reason": "actual rational curve, genuine H action, regular extension",
+    "equivariance": "Phi(s*z,s^-1*u)=s^2 R(s)^*Phi(z,u)",
+    "normal_differential": {
+      "z": [
+        [
+          0,
+          "1"
+        ]
+      ],
+      "u": [
+        [
+          8,
+          "-3/7"
+        ]
+      ]
+    },
+    "H_orbit_plus_surface_rank": {
+      "rank": 15,
+      "selected_columns": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "selected_rows": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          12,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "nonzero_minor": "-103680/7"
+    }
+  },
+  "positive_axis": {
+    "whole_Euler_row": [
+      [
+        6,
+        "2*z**6"
+      ],
+      [
+        11,
+        "-2*z**5"
+      ],
+      [
+        14,
+        "z**3"
+      ],
+      [
+        26,
+        "z**4"
+      ],
+      [
+        29,
+        "-z**2"
+      ],
+      [
+        36,
+        "3*z**5"
+      ],
+      [
+        37,
+        "2*z**4"
+      ],
+      [
+        38,
+        "z**4"
+      ],
+      [
+        39,
+        "-2*z**3"
+      ],
+      [
+        40,
+        "z**4"
+      ],
+      [
+        42,
+        "-z**3"
+      ],
+      [
+        46,
+        "z**3"
+      ],
+      [
+        47,
+        "-2*z**3"
+      ],
+      [
+        48,
+        "-z**2"
+      ],
+      [
+        50,
+        "z"
+      ],
+      [
+        51,
+        "-z"
+      ],
+      [
+        53,
+        "z"
+      ],
+      [
+        71,
+        "-z**4"
+      ],
+      [
+        72,
+        "-z**3"
+      ],
+      [
+        81,
+        "2*z**2"
+      ],
+      [
+        85,
+        "1"
+      ],
+      [
+        92,
+        "z**2"
+      ],
+      [
+        103,
+        "-1"
+      ],
+      [
+        114,
+        "z"
+      ],
+      [
+        115,
+        "1"
+      ],
+      [
+        118,
+        "1"
+      ],
+      [
+        121,
+        "-1"
+      ]
+    ],
+    "normal_graph": [
+      [
+        0,
+        "z"
+      ],
+      [
+        1,
+        "-z**4"
+      ],
+      [
+        2,
+        "2*z**2"
+      ],
+      [
+        3,
+        "z**2"
+      ]
+    ],
+    "orbit_coordinates_identically_zero": true,
+    "entire_Jacobi_zero": true
+  },
+  "negative_axis": {
+    "whole_Euler_row": [
+      [
+        85,
+        "1"
+      ],
+      [
+        103,
+        "-1"
+      ],
+      [
+        105,
+        "-2*u/7"
+      ],
+      [
+        106,
+        "-u/7"
+      ],
+      [
+        108,
+        "3*u/7"
+      ],
+      [
+        110,
+        "-3*u**2/49"
+      ],
+      [
+        115,
+        "1"
+      ],
+      [
+        118,
+        "1"
+      ],
+      [
+        120,
+        "-3*u/7"
+      ],
+      [
+        121,
+        "-1"
+      ],
+      [
+        122,
+        "23739*u/6272"
+      ],
+      [
+        124,
+        "-168009*u**2/307328"
+      ]
+    ],
+    "entire_Jacobi_zero": true,
+    "first_gauge": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "-23739*u/6272",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "second_gauge": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "165255*u**2/307328"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "165255*u**2/307328",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "gauge_order": "g2^* (g1^* Phi(0,u))",
+    "normalized_whole_Euler_row": [
+      [
+        85,
+        "1"
+      ],
+      [
+        103,
+        "-1"
+      ],
+      [
+        105,
+        "-2*u/7"
+      ],
+      [
+        106,
+        "-u/7"
+      ],
+      [
+        108,
+        "3*u/7"
+      ],
+      [
+        110,
+        "-3*u**2/49"
+      ],
+      [
+        115,
+        "1"
+      ],
+      [
+        118,
+        "1"
+      ],
+      [
+        120,
+        "-3*u/7"
+      ],
+      [
+        121,
+        "-1"
+      ]
+    ],
+    "normal_graph": [
+      [
+        8,
+        "-3*u/7"
+      ]
+    ],
+    "exact_polynomial_equality_with_known_negative_curve": true
+  },
+  "specified_formal_branch": {
+    "exact_primitive_map": "psi=pr_slice Theta^-1 Phi; reparametrize by a=x0,c=x8",
+    "Theta_definition": "fixed R-equivariant 13-group-chart times the original orbit-complement slice",
+    "Theta_ordered_exponential_Lie_indices": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "Theta_slice_image_Euler_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      93,
+      96,
+      97,
+      98,
+      99,
+      100,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      117
+    ],
+    "formal_inverse_exists": true,
+    "prime": "(x_j-phi_j(x0,x8):1<=j<=7)",
+    "phi_definition": "the unique graph of the exact primitive map, not a finite-jet fit",
+    "normal_regular_dimension": 2,
+    "full_regular_dimension": 15,
+    "minimal_prime_reason": "actual closed regular2 image and full normal dimension2",
+    "global_component": "C15_S3",
+    "tangent_plane": "(x1,x2,x3,x4,x5,x6,x7)",
+    "necessary_plane_label": "p+(x6)",
+    "positive_axis_phi": [
+      "-a^4",
+      "2*a^2",
+      "a^2",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "negative_axis_phi": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mixed_quadratic_phi": {
+      "phi6": "a*c/6",
+      "phi7": "-7*a*c/3"
+    },
+    "mixed_coefficients_used_to_infer_full_prime": false
+  },
+  "specified_branch_intersections": [
+    {
+      "component": "Sp1 specified branch",
+      "restricted_ideal": [
+        "a",
+        "c"
+      ],
+      "full_intersection_ring": "C[[s1,...,s13]]"
+    },
+    {
+      "component": "torus specified branch",
+      "restricted_ideal": [
+        "a",
+        "c"
+      ],
+      "full_intersection_ring": "C[[s1,...,s13]]"
+    },
+    {
+      "component": "Ga specified branch",
+      "restricted_ideal": [
+        "a"
+      ],
+      "full_intersection_ring": "C[[s1,...,s13,c]]"
+    },
+    {
+      "component": "C14_I",
+      "restricted_positive_axis_equations": [
+        "-3*a**4/4",
+        "2*a**2",
+        "a**2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_graph_intersection_ideal": [
+        "c",
+        "a^2"
+      ],
+      "full_intersection_ring": "C[[s1,...,s13,a]]/(a^2)"
+    },
+    {
+      "component": "C14_II",
+      "restricted_positive_axis_equations": [
+        "-13*a**4/16",
+        "a**2",
+        "a**2/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_graph_intersection_ideal": [
+        "c",
+        "a^2"
+      ],
+      "full_intersection_ring": "C[[s1,...,s13,a]]/(a^2)"
+    }
+  ],
+  "scope": {
+    "at_least_four_distinct_regular15_formal_branches": true,
+    "whole_S3_completion_unibranch_claimed": false,
+    "all_bstar_formal_branches_exhausted": false,
+    "full_bstar_primary_structure_claimed": false,
+    "remaining_necessary_plane": "p+(x8)"
+  }
+}
