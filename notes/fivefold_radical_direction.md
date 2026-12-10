@@ -1,6 +1,6 @@
 # 特別三空間の全閉制限と新しい17・16次元成分
 
-2026-12-09 / v0.48。
+2026-12-10 / v0.59。
 証明の正本は `papers/sections/fivefold-radical-direction.tex`、
 `prop:fivefold-kernel-full-restriction`、`thm:fivefold-kernel-components`、
 `prop:fivefold-radical-full-restriction` と `prop:fivefold-radical-not-free`。
@@ -70,7 +70,7 @@
 この上界は飽和閉包にも残る。
 新標本のG軌道15は既知二成分への所属を排除する。
 新17成分・Gaussian21成分との分離は次元による。
-この二族からの五成分の認証に加え、[共通点の全完成環](fivefold_kernel_boundary.md) で追加16次元成分 C^{K,28}_16 を分離した。さらに [非可積分17成分](fivefold_affine_nonintegrable.md) と [三重構造を持つ15成分](fivefold_cubic_thickness.md) を合わせると、この構成は相異なる八成分、次元21,17,17,16,16,16,16,15を与える。追加認証を含む五様体全体の現行下界は [36成分](topics/fivefold.md) である。
+この二族からの五成分の認証に加え、[共通点の全完成環](fivefold_kernel_boundary.md) で追加16次元成分 C^{K,28}_16 を分離した。さらに [非可積分17成分](fivefold_affine_nonintegrable.md) と [三重構造を持つ15成分](fivefold_cubic_thickness.md) を合わせると、この構成は相異なる八成分、次元21,17,17,16,16,16,16,15を与える。追加認証を含む五様体全体の現行下界は [47成分](topics/fivefold.md) である。
 共通点 (r,s,c)=(0,1,1) を通る全成分は正確にこの17/16/16の三つで、全完成環は C[[u1,…,u15,X,Y,Z,T]]/(XY,XZ,XT,YZ,ZT)。各二成分の交叉はそこで滑らかな15次元となる。
 [有理正規化](fivefold_kernel_stabilizers.md) と [全同型分類](fivefold_kernel_moduli.md) により、17成分のcrs≠0全体では J=(8c−r)(8c−s)/(rs) の一致がH同型の必要十分条件、(J,c⁴)の一致がG同型の必要十分条件であり、全G/H安定化群はμ3/S3となる。これはJ=3,−1も含み、crs=0境界は含まない。[全有理中心](fivefold_kernel_casimirs.md) はK由来三成分でC(G/F³)であり、表示チャートF≠0の一般ファイバーは一枚の滑らかな葉となる。証明は `thm:fivefold-kernel-full-moduli` と `thm:fivefold-casimir-field`。全成分の尽性、他の交叉・境界、二16成分の全有限群、特殊ファイバーは未決。
 

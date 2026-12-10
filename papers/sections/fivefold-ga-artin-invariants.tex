@@ -1,0 +1,213 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.59
+\section{加法群型の厚化を分類する二つの有理不変量}
+\label{sec:fivefold-ga-artin-invariants}
+
+前節では長さ十の代数族の一次変形が非自明であることを示した。
+本節ではその開部分の\emph{重みを忘れた}代数同型を、
+二つの有理不変量の一致として判定する。
+全Poisson構造の大域同型や、異なる基点における全完成環の抽象同型の分類ではない。
+level局所代数の同型を逆系の座標変換により扱う一般論は
+\cite[Section~2.3]{DeStefani2012}にある。
+同論文のTheorem~3.3はcompressedなsocle次数三の代数を仮定する。
+本族のHilbert関数 $(1,3,3,3)$ は最大値 $(1,3,6,3)$ ではないので、
+通常次数付き代数への同型をこの定理から推論せず、別の内在的filtrationを構成する。
+
+\subsection{代数に内在する重みfiltration}
+
+$U=\langle x,y\rangle$ とし、零でない二元三次形式 $F$ と二元三次形式 $p,q$ に対し
+\begin{equation}\label{eq:fivefold-ga-artin-binary-algebra}
+ B(F,p,q)=\C[x,y,z]/(F,xz-p,yz-q,M_4)
+\end{equation}
+と置く。$M_4$ は式\eqref{eq:fivefold-negative-local-weight-four}のidealである。
+この代数は長さ十、通常のHilbert関数 $(1,3,3,3)$ を持つ。
+$p,q$ は $F$ の定数倍を加えても代数を変えない。
+
+\begin{lemma}\label{lem:fivefold-ga-intrinsic-weight-filtration}
+$B=B(F,p,q)$ の極大idealを $\mathfrak m$ とする。
+積
+\[
+ \operatorname{Sym}^2(\mathfrak m/\mathfrak m^2)
+       \longrightarrow\mathfrak m^2/\mathfrak m^3
+\]
+のradical $L=\{v:v(\mathfrak m/\mathfrak m^2)=0\}$ は一次元であり、
+$z$ の類で張られる。
+\[
+ \mathcal F^0B=B,\quad\mathcal F^1B=\mathfrak m,\quad
+ \mathcal F^2B=\text{$L$ の $\mathfrak m$ 内の逆像},\quad
+ \mathcal F^3B=\mathfrak m^3,\quad\mathcal F^4B=0
+\]
+は代数に内在する乗法的filtrationである。
+その随伴次数環は、重み $(1,1,2)$ を持つ元の表示代数と同型である。
+従って二つの表示代数が抽象的な $\C$ 代数として同型であることと、
+重みを保つ同型が存在することは同値である。
+\end{lemma}
+
+\begin{proof}
+重み三以下では $xz,yz$ を $p,q$ に置き換え、三次形式の唯一の関係を $F$ とする。
+これにより重み別のベクトル空間は
+\[
+ \C,\qquad U,\qquad \operatorname{Sym}^2U\oplus\C z,
+       \qquad \operatorname{Sym}^3U/\langle F\rangle
+\]
+である。重み四以上は零なので、これらに別の関係は生じない。
+通常の $\mathfrak m^2/\mathfrak m^3$ は $x^2,xy,y^2$ を基底とし、
+$z$ の積は全てその商で零になる。
+$\operatorname{Sym}^2U$ への積には関係がないため、radicalは正確に $\C\bar z$ である。
+上のfiltrationは表示上の「重み以上」のfiltrationに一致する。
+特に $\mathcal F^1\mathcal F^2\subset\mathcal F^3$、
+$(\mathcal F^2)^2=\mathcal F^1\mathcal F^3=0$ である。
+任意の抽象同型はこの内在的filtrationを保ち、随伴次数環の同型を誘導する。
+逆は重みを忘れればよい。
+これは通常の $\mathfrak m$ 進随伴次数環が元の代数に同型という主張ではない。
+\end{proof}
+
+\subsection{二元三次形式と三点上の値}
+
+重みを保つ生成元変換は
+\[
+ (x,y)\longmapsto g(x,y),\qquad
+ z\longmapsto\lambda z+r(x,y),
+ \quad g\in GL_2(\C),\quad\lambda\in\C^*,\quad r\in\operatorname{Sym}^2U
+\]
+で尽くされる。二次式 $r$ の自由度を除くため
+\begin{equation}\label{eq:fivefold-ga-artin-quartic-class}
+ T=yp-xq\quad\text{in }\operatorname{Sym}^4U/(F U)
+\end{equation}
+を用いる。
+
+\begin{lemma}\label{lem:fivefold-ga-artin-quartic-quotient}
+写像
+\[
+ (\operatorname{Sym}^3U/\langle F\rangle)^2
+       \longrightarrow \operatorname{Sym}^4U/(FU),\qquad
+ (p,q)\longmapsto yp-xq
+\]
+は全射で、その核は正確に $(xr,yr)$、$r\in\operatorname{Sym}^2U$ の像である。
+従って $B(F,p,q)$ の同型類は $(\langle F\rangle,[T])$ を
+$GL_2$ の変数変換と $T$ の非零定数倍で割ったものにより決まる。
+$T=0$ は、$\langle F\rangle$ の $GL_2$ 軌道ごとに別に扱う。
+\end{lemma}
+
+\begin{proof}
+二元四次形式は $x,y$ の倍数の和に書けるので全射である。
+定義域の次元は六、値域の次元は三である。
+$(xr,yr)$ は核に入り、その三次元像は単射である。
+実際 $xr=\alpha F,yr=\beta F$ なら
+$(\alpha y-\beta x)F=0$ より $\alpha=\beta=0,r=0$ となる。
+従って核を尽くす。
+この核は $z$ の二次式による変更そのものであり、$z$ のスカラー変更は $T$ のスカラー変更となる。
+$GL_2$ 変更では $T$ は変数変換と行列式の因子を受けるが、後者は非零スカラーに吸収される。
+\end{proof}
+
+$F$ の判別式が非零であると仮定し、その三つの相異なる射影零点を
+$D_F=\{P_1,P_2,P_3\}\subset\mathbf P^1$ とする。
+\[
+ H_F=\det\begin{pmatrix}F_{xx}&F_{xy}\\F_{xy}&F_{yy}\end{pmatrix}
+\]
+は二元二次形式であり、各 $P_i$ で非零である。
+例えば $P_i=(1:0)$ で $F=\alpha x^2y+\beta xy^2+\gamma y^3$ と書けば
+$H_F(1,0)=-4\alpha^2\ne0$ となる。
+従って
+\begin{equation}\label{eq:fivefold-ga-artin-three-values}
+ \rho_i=\frac{T(P_i)}{H_F(P_i)^2}\qquad(1\le i\le3)
+\end{equation}
+は射影座標の代表によらない。
+$T$ の $FU$ による変更にもよらない。
+
+\begin{theorem}\label{thm:fivefold-ga-artin-complete-invariants}
+$\operatorname{disc}(F)\ne0$、$T\ne0$ の範囲で、
+$B(F,p,q)$ の抽象 $\C$ 代数同型類は
+\[
+               [\rho_1:\rho_2:\rho_3]\quad\text{modulo }\mathfrak S_3
+\]
+と一対一に対応する。
+さらに $s_1=\rho_1+\rho_2+\rho_3\ne0$ の開部分では、
+\begin{equation}\label{eq:fivefold-ga-artin-two-invariants}
+ I=\frac{\rho_1\rho_2+\rho_1\rho_3+\rho_2\rho_3}{s_1^2},\qquad
+ J=\frac{\rho_1\rho_2\rho_3}{s_1^3}
+\end{equation}
+が完全な同型不変量となる。
+すなわちこの開部分の二つの代数は、$I,J$ が共に一致するとき、かつそのときに限り同型である。
+\end{theorem}
+
+\begin{proof}
+$F$ の非零スカラー変更と $GL_2$ の変数変更に対して、
+Hessianは連鎖律により共変的に変換する。
+$T$ も変数変更と共通スカラーで変換するので、三つの比は共通非零スカラーと置換だけを受ける。
+任意の相異なる順序付き三点の配置は $PGL_2$ により他の順序付き配置へ一意に移せる。
+固定した三点の集合を保つ群は、その任意の置換を実現する $\mathfrak S_3$ である。
+また評価
+\[
+ \operatorname{Sym}^4U/(F U)\longrightarrow H^0(D_F,\mathcal O_{D_F}(4))
+\]
+は同型である。左辺は三次元であり、三点全てで消える四次形式は正確に $FU$ だからである。
+$H_F^2$ で割れば右辺を三つの値で自明化できる。
+従って三つの値がスカラーと置換を除いて一致すれば、
+適当な変数変換後の二つの $T$ は商空間で比例し、前補題から代数同型を得る。
+内在的filtrationの補題により、これは抽象同型も尽くす。
+
+$s_1\ne0$ では三つの値を和一に正規化する。
+その無順序三つ組は、根を持つ単位的多項式
+$u^3-u^2+Iu-J$ と同じ情報である。
+従って二つの数値 $I,J$ が完全不変量となる。
+\end{proof}
+
+\subsection{Poisson族への適用と有限計算法}
+
+式\eqref{eq:fivefold-negative-local-relations}に対して
+\[
+ F_a=R_2(a),\qquad P_a=xz-R_0(a),\qquad Q_a=yz-R_1(a),
+       \qquad T_a=yP_a-xQ_a
+\]
+と置く。ここで $P_a,Q_a$ は二元三次形式である。
+$F_a(x,1)$ は単位的三次式なので、三次分離代数
+\[
+ L_a=\Q(a)[u]/(F_a(u,1))
+\]
+内で $\rho=T_a(u,1)/H_{F_a}(u,1)^2$ を計算できる。
+その乗法行列を $M_\rho$ とすると、明示的な有理関数は
+\begin{equation}\label{eq:fivefold-ga-artin-trace-algorithm}
+ s_1=\operatorname{tr}M_\rho,\qquad
+ s_2=\frac{s_1^2-\operatorname{tr}(M_\rho^2)}2,\qquad
+ s_3=\det M_\rho,\qquad I(a)=s_2/s_1^2,\quad J(a)=s_3/s_1^3
+\end{equation}
+で定まる。根の数値近似や根のラベルの選択は不要である。
+関係行列、三次式によるEuclid互除法、三次行列の積・行列式という有限の有理演算だけで評価できる。
+
+\begin{corollary}\label{cor:fivefold-ga-artin-family-isomorphism}
+関係行列の全分母、$\operatorname{disc}(F_a)$、$s_1(a)$ が非零となる
+明示的Zariski開 $U_{\mathrm{alg}}\subset\A^1$ は $2,3$ を含む。
+任意の $a,b\in U_{\mathrm{alg}}(\C)$ について
+\[
+ A_a\simeq A_b\quad\Longleftrightarrow\quad
+              I(a)=I(b)\ \text{かつ}\ J(a)=J(b).
+\]
+$A_2$ と $A_3$ は同型でない。
+Poisson全完成環への適用範囲は、定理\ref{thm:fivefold-qstar-negative-local}の開 $U$ との交叉である。
+$a=3$ がこの $U$ に属するという追加主張はしない。
+\end{corollary}
+
+\begin{proof}
+有理関係行列から式\eqref{eq:fivefold-ga-artin-trace-algorithm}を厳密に計算する。
+$a=2,3$ では判別式と $s_1$ が有理数として非零である。
+二つの不変量は、分母が可逆な法 $1009$ で
+\[
+ \begin{array}{c|cc}
+ a&I(a)&J(a)\\\hline
+ 2&397&317\\
+ 3&489&455
+ \end{array}
+\]
+となる。従って有理数としても一致しない。
+開部分での同型条件は前定理から従う。
+\end{proof}
+
+\paragraph{検証と限界.}
+\path{scripts/verify_fivefold_ga_artin_invariants.py} は既存の有理関係行列を入力に、
+判別式、Hessianの逆元、乗法行列、二不変量、非零分母を有理数上で計算する。
+さらに $GL_2$ 変換、$z$ の二次式変更、$F$ のスカラー変更後の不変量の一致を確認する。
+同型の尽性と内在的filtrationの正当性は本文の証明による。
+一般の長さ十の局所代数や、判別式零の層を分類したものではない。
+本節はこのPoisson族に現れる表示代数の開部分の具体的同型判定であり、
+Artin代数一般の分類に対する新規性は別に確認を要する。

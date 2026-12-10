@@ -1,6 +1,6 @@
 # 根基文字を共有する十五次元成分と境界P1の位置
 
-2026-12-10 / v0.58
+2026-12-10 / v0.59
 
 証明の正本は主原稿の節 `sec:fivefold-qstar-boundary-p1`。
 成分性と分離は `thm:fivefold-brho-component`、q*通過は `prop:fivefold-brho-qstar`。
@@ -60,7 +60,7 @@ S型以外の既知成分と一般加法安定化型から分離される。同�
 
 [全評価不変式による排除](fivefold_qstar_p1_local.md)は **P1∉C15^(bρ)** という特定成分の排除である。評価点(0,0,1,0,0)でΨ=−320となるが、一般安定化群がSである全成分を排除するものではない。
 
-別に、[b*の全六枝の尽性](fivefold_s45_boundary.md)（`thm:fivefold-bstar-six-branches-exhaustive`）と既知成分の相異性により **b*∉C15^(bρ)** も確定した。b*を通る全成分はSp1・Torus・Ga・S3と14次元二成分であり、各被約成分の完成全体は一つの正則枝となる。S4/S5もb*を含まない。全非被約環の準素生成元・埋込素・nilの詳細は未決で、p_a,p_oの通過成分数は少なくとも六つという下界に留まる。
+別に、[b*の全六枝の尽性](fivefold_s45_boundary.md)（`thm:fivefold-bstar-six-branches-exhaustive`）と既知成分の相異性により **b*∉C15^(bρ)** も確定した。b*を通る全成分はSp1・Torus・Ga・S3と14次元二成分であり、各被約成分の完成全体は一つの正則枝となる。S4/S5もb*を含まない。全非被約環の準素生成元・埋込素・nilの詳細は未決で、p_a,p_oの通過成分数は少なくとも七つという下界に留まる。
 
 ## 再現
 

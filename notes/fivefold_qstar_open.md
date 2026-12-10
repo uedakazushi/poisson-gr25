@@ -1,6 +1,6 @@
 # q* の二十二変数開の標本：局所次元15と新14二成分
 
-2026-12-10 / v0.55
+2026-12-10 / v0.59
 
 再開は [研究方針](../00_research_plan.md) から行う。入力は [q* 全模型](fivefold_qstar_local.md) の二十二変数開である。証明の正本は主原稿の `sec:fivefold-qstar-open` と、以下に示す各節。
 
@@ -30,6 +30,6 @@
 ## 次の具体的な着手
 
 1. 十法方向の全形式Jacobi環で、既知Sp1・トーラス型C^{0,T}_{15,n}・新14二成分の局所枝と、それ以外の枝、交叉、埋込素、nilradicalを認識する。五次必要idealと正確な同変曲線を入力にする。
-2. 新14二成分の通常定数交叉は[全W0](fivefold_qstar_fourteen_constants.md)であり、Ga型と四つのS型を含む認証済み全43成分内でQ000包含39・全W0包含34が正確である。[稠密軌道の全群](fivefold_qstar_fourteen_groups.md) と [非定数共通境界の全交叉](fivefold_qstar_open_local_structure.md) も決定済み。Γ13開軌道では両被約成分は正則14次元、交叉はC[[13,u]]/(u²)、被約和集合はA3型。Γ13はSp1にも含まれ、全Poisson局所次元は15・非被約・非CMである。[全境界群・九法重みとSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[六次必要ideal](fivefold_qstar_boundary_local.md)から、零負重みを保持した全九法模型と全通過成分・nilを決める。正切片Qの全正則15点の同定から、既知トーラス型C^{0,T}_{15,n}もb_*とp_oを通る。新Ga成分と[P1から収縮する新S3成分](fivefold_p1_complete_local.md)も含め、b*,p_a,p_oの既知通過成分は少なくとも六つである。P1自体は全環 `C[[14,u,v]]/(uv,v²)` と唯一のS3帰属まで確定し、b*でのS3形式枝と全九法準素構造を次に調べる。
+2. 新14二成分の通常定数交叉は[全W0](fivefold_qstar_fourteen_constants.md)であり、新18成分と第三14成分を含む認証済み全47成分内でQ000包含43・全W0包含38が正確である。[稠密軌道の全群](fivefold_qstar_fourteen_groups.md) と [非定数共通境界の全交叉](fivefold_qstar_open_local_structure.md) も決定済み。Γ13開軌道では両被約成分は正則14次元、交叉はC[[13,u]]/(u²)、被約和集合はA3型。Γ13はSp1にも含まれ、全Poisson局所次元は15・非被約・非CMである。[全境界群・九法重みとSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[六次必要ideal](fivefold_qstar_boundary_local.md)から、零負重みを保持した全九法模型と全通過成分・nilを決める。正切片Qの全正則15点の同定から、既知トーラス型C^{0,T}_{15,n}もb_*とp_oを通る。新Ga成分と[P1から収縮する新S3成分](fivefold_p1_complete_local.md)も含め、b*の全通過成分は正確六つであり、p_a,p_oには[第三の正則14成分](fivefold_qstar_open_rays.md)も通るので下界七つとなる。P1自体は全環 `C[[14,u,v]]/(uv,v²)` と唯一のS3帰属まで確定し、b*でのS3形式枝と全九法準素構造を次に調べる。
 
 法重みには正負双方があり、全法空間を正に縮約する単一の重みを仮定しない。固定部分だけの分解を全環へ読み替えない。再現コマンドは [五様体の再現手順](../docs/reproduction/fivefold.md)。

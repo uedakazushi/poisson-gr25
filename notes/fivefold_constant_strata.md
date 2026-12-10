@@ -1,12 +1,12 @@
 # 五様体の定数軌道・全接層・Bianchi縮約
 
-2026-12-09 / v0.48。証明は `papers/sections/fivefold-constant-strata.tex`。
+2026-12-10 / v0.59。証明は `papers/sections/fivefold-constant-strata.tex`。
 本ノートは定数層と全模型の入口を扱う。基礎となる二十成分（21,17×2,16×5,15×12）の定数模型を保持する。追加認証を含む現行下界は36（21,17×3,16×7,15×25）であり、全体の到達点と未解決部分は [五様体の現行整理](topics/fivefold.md) を正本とする。全尽性は未解決。
 [共通定数退化](fivefold_constant_core.md) により、この基礎構成の一般階数4の十九成分は全てQ000を通り、
 そのうちL/V以外の十七個の成分は全定数空間A10を含む。[新16二成分](fivefold_e_zero_constants.md) はQ000を含まずq*を含む。正確な定数交叉Ξ6⊂Ω8とΩ8のrank4全軌道は [決定済み](fivefold_constant_boundary.md) である。全rank4成分の尽性には本モデル外の定数層も必要である。
 残るL/Vの [被約定数交叉](fivefold_constant_intersection.md) は同じΞ8であり、全相対模型ではα=β=0に支持される。[全正規化と導手](fivefold_constant_determinantal.md) はΞ8についての結果で、定数正規形全体の軌道分類や全Poisson局所環とは区別する。
 [全拡大小行列式の適合上界](fivefold_compatibility_bound.md) と既知十七次元成分から、
-現在の全局所次元の範囲は **17≤dim_Q000 P(Y5)≤24** である。
+現在の全局所次元の範囲は **18≤dim_Q000 P(Y5)≤24** である。
 
 ## 定数空間の具体的な軌道分類
 

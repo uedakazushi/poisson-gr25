@@ -1,6 +1,6 @@
 # 開標本の五次初期障害と全局所次元15
 
-2026-12-10 / v0.53
+2026-12-10 / v0.59
 
 証明の正本は主原稿 `sec:fivefold-qstar-open-local`。全方向の入力と法基底は [開標本](fivefold_qstar_open.md)、計算は [検証器](../scripts/verify_fivefold_qstar_open_local.py) と [証明書](../certificates/fivefold_qstar_open_local.json) に置く。
 
@@ -25,4 +25,4 @@
 
 全局所環のprimary構造と全枝帰属は未決である。三つの実曲線はN6という同じ接方向を持つ。接方向、形式局所型、安定化群の型だけでは大域帰属を決定できない。正確な成分帰属には全Euler共役や成分の閉条件を使う。
 
-次は通過する15/14次元枝の全交叉・primary構造・nilradicalと正確なdepthを調べる。既知Sp1・トーラス型C^{0,T}_{15,n}・新14二成分が通ることを認証した。トーラス型の帰属は正切片Qの全正則15点・実有理曲線・全Euler共役とb_*からp_aへの収縮による。これら四つが全通過成分を尽くすとは主張しない。新14二成分の[通常定数交叉](fivefold_qstar_fourteen_constants.md)は全W0であり、相異なる13次元共通境界Σ13・Γ13を持つ。[非定数側の全交叉](fivefold_qstar_open_local_structure.md)はΓ13の開軌道でC[[13,u]]/(u²)、両被約成分の完成環は正則14次元、その被約和集合はA3型と決定した。全交叉の尽性とp_o・b_*での全Poisson準素構造は未決。[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[九法の六次必要ideal](fivefold_qstar_boundary_local.md)を次の入力とする。q*自身の次元範囲17〜24は、この別点の正確な局所次元15で置き換わらない。
+次は通過する15/14次元枝の全交叉・primary構造・nilradicalと正確なdepthを調べる。既知Sp1・トーラス型C^{0,T}_{15,n}・新14二成分が通ることを認証した。トーラス型の帰属は正切片Qの全正則15点・実有理曲線・全Euler共役とb_*からp_aへの収縮による。これら四つが全通過成分を尽くすとは主張しない。新14二成分の[通常定数交叉](fivefold_qstar_fourteen_constants.md)は全W0であり、相異なる13次元共通境界Σ13・Γ13を持つ。[非定数側の全交叉](fivefold_qstar_open_local_structure.md)はΓ13の開軌道でC[[13,u]]/(u²)、両被約成分の完成環は正則14次元、その被約和集合はA3型と決定した。全交叉の尽性とp_o・b_*での全Poisson準素構造は未決。[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[九法の六次必要ideal](fivefold_qstar_boundary_local.md)を次の入力とする。q*自身の次元範囲18〜23は、この別点の正確な局所次元15で置き換わらない。
