@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-10 / v0.53。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-10 / v0.55。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 二法局所環の認識と既知のg-stretched環
+
+Do Van Kien and Hop D. Nguyen, *Koszul property and finite linearity defect over g-stretched local rings*, [arXiv:2505.07248v2](https://arxiv.org/abs/2505.07248v2)（2025年5月19日版）の Theorem 5.3 と Corollary 5.5 を2026-12-10に一次本文で確認した。極大idealの二乗が単項生成となる一次元の完備局所環を扱い、最小正則表示 S/I では I=Q·n、Qはdim(S)−1個の正則パラメータが生成するidealとなる。二変数の場合は C[[u,v]]/(uv,v²) である。BibTeXキーは `KienNguyen2025`。
+
+本稿のP1で全二次初期idealが(uv,v²)を含むことから、横断環の極大idealの二乗はNakayamaにより単項生成となる。したがって、局所次元が15（横断次元1）なら得られる抽象環型は、この既知定理の特別な場合でもある。本文では重複度1とNakayamaによる短い直接証明を保持する。局所次元の確定、全126方向からの認識、具体的なPoisson曲線・大域帰属は別の本研究固有の証明義務であり、既知の抽象環分類を新規成果として扱わない。
 
 ## 八次障害・零負全環・追加成分の位置づけ
 

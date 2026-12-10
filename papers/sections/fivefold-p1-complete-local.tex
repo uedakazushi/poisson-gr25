@@ -1,0 +1,246 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.55
+\section{正六法点の実有理退化と全局所環}
+\label{sec:fivefold-p1-complete-local}
+
+点 $P_1=(1,-1,2,1,0,0)$ の次元十四の可能性を排除する。
+そのために別の二次元トーラス成分を構成し、正則点を通る実際の
+Poisson 族と自己同型の有理族から $P_1$ への退化を与える。
+有限 jet は明示した実有理族の極限を計算するためにだけ用いる。
+
+\subsection{第三の新しいトーラス成分}
+
+Euler 基底により
+\begin{align}
+ Q&=\frac47(E_{45}+E_{52}+E_{82}-E_{77}-E_{95})
+       +\frac{32}{245}(E_{73}-2E_{43}),\label{eq:fivefold-p1-smooth-source}\\
+ N&=-4E_{45}-2E_{52}-2E_{82}+E_{93}
+\end{align}
+と置く。
+
+\begin{theorem}\label{thm:fivefold-p1-third-S-component}
+全直線 $Q+zN$ は Poisson であり、$S=\ker(b\rho)$ に固定される。
+被約閉包
+\[
+ C^{S,3}_{15}=\overline{H\cdot\{Q+zN:z\in\mathbb A^1\}}_{\mathrm{red}}
+\]
+は全 Poisson スキームの十五次元既約成分である。
+$Q$ は全スキームの正則点で、一般 $G/H$ 軌道次元は $13/14$、
+一般 $G$ 安定化群の単位成分は $S$ である。
+この成分は既知の四十成分、および
+定理 \ref{thm:fivefold-s-two-new-components} の二成分のいずれとも異なる。
+\end{theorem}
+
+\begin{proof}
+全 Euler 表示で $[Q,Q]=[Q,N]=[N,N]=0$ を計算する。
+$\operatorname{diag}(s,t^{-1},t,s^{-1},t)$ の全作用も直線を固定する。
+$Q$ で全 Jacobi 微分の階数は百十一、全接次元は十五で、
+$G/H$ 軌道次元は $13/14$ である。
+$N$ は軌道に横断し、$H$ 軌道と実直線の微分を合わせた階数は十五となる。
+従って実像による次元下界と全接次元上界が一致し、$Q$ は正則十五次元である。
+既約な $H\times\mathbb A^1$ の像の被約閉包は、$Q$ を通る唯一の成分となる。
+$Q$ の安定化 Lie 代数は $S$ の Lie 代数と一致するので、
+全直線の固定性と階数の開条件から一般連結安定化群も $S$ である。
+
+既知の $S$ 型以外とは、一般安定化群の共役型による既存の分離を使う。
+$S$ 型同士には補題 \ref{lem:fivefold-s-new-normalizer} の全 normalizer を使う。
+全 $S$ 固定十六方向上で座標 $x_{75}$ は、対角群により $b\rho$ 倍、
+根基 shear により不変、Weyl 元により不変となる。
+従って $x_{75}=0$ は全 $N_H(S)$ に保たれる。
+本直線では $x_{75}=0$、他の三つの $S$ 型の稠密表示族では $x_{75}\ne0$ である。
+二つの飽和閉包が同一成分なら、一般連結安定化群が $S$ である
+両構成可能開が交わり、二つの表示点を結ぶ群元は $S$ を正規化する。
+これは $x_{75}$ の零・非零に矛盾する。
+\end{proof}
+
+\subsection{自己同型の有理族による極限}
+
+以下の行列は $\omega_{03}=\omega_{14}=1$ の交代形式について記述する。
+\[
+ h=\begin{pmatrix}
+ -1&3/5&0&-7/8&35/8\\
+ 1/7&9/35&0&-5/8&5/8\\
+ -2&2/5&1&0&0\\
+ 15/7&-7/5&0&11/8&-75/8\\
+ 1&1&0&-7/8&35/8
+ \end{pmatrix},\qquad
+ \lambda(t)=\operatorname{diag}(1,t,1,t,1).
+\]
+$h^T\omega h=\omega$、$\det h=1$、
+$\lambda(t)^T\omega\lambda(t)=t\omega$ である。
+次の行列 $X$ は $X^T\omega+\omega X=0$ を満たす。
+\[
+\small
+ X=\begin{pmatrix}
+ 0&-2589/1960&0&727/448&-5875/448\\
+ -1145/56&4301/392&0&-5875/448&37775/448\\
+ 103/7&-1571/245&0&111/14&-400/7\\
+ -1511/343&4929/1715&0&0&1145/56\\
+ 4929/1715&-9879/8575&0&2589/1960&-4301/392
+ \end{pmatrix}.
+\]
+従って Cayley 族
+\[
+ g(t)=(1+tX/2)(1-tX/2)^{-1}
+\]
+は $t=0$ で正則な実際の自己同型族である。
+逆行列の分母は原点で $1$ であり、恒等的に $g(t)^T\omega g(t)=\omega$ となる。
+実 Poisson 族を
+\begin{equation}\label{eq:fivefold-p1-actual-source-curve}
+ B(t)=\left(1-\frac{3t}{49}\right)
+             g(t)^*\left(Q-\frac{2t}{49}N\right)
+\end{equation}
+と置く。ここで $*$ は Euler 表示上の実際の射影自己同型作用である。
+
+\begin{proposition}\label{prop:fivefold-p1-actual-rational-limit}
+式 \eqref{eq:fivefold-p1-actual-source-curve} から
+\[
+ \Gamma(t)=t\,\bigl((\lambda(t)h)^{-1}\bigr)^*B(t)
+ \qquad (t\ne0)
+\]
+で定める有理 Poisson 族は、$t=0$ で正則に延長し、
+$\Gamma(0)=P_1$ を満たす。
+その一次微分の全二法成分は $(1,-3/7)$ であり、$H$ 軌道に横断する。
+従って $P_1\in C^{S,3}_{15}$ である。
+\end{proposition}
+
+\begin{proof}
+$\lambda(t)^*E_i=t^{w_i}E_i$ と書くと、全百二十六方向で
+$-2\le w_i\le2$ である。
+この重みは実際の射影作用の重みであり、similitude 係数 $t$ を含む。
+実装の raw exterior 表示を $\mathcal A_g$ とすれば、
+$\lambda(t)^*=t\mathcal A_{\lambda(t)}$ である。
+従って余分なスカラーの曖昧さを除いた成分表示は
+\begin{equation}\label{eq:fivefold-p1-weighted-actual-curve}
+ \Gamma_i(t)=t^{1-w_i}\bigl((h^{-1})^*B(t)\bigr)_i
+\end{equation}
+となる。
+
+$B(t)=Q+tR+O(t^2)$ と置くと
+\[
+ R=-\frac3{49}Q-\frac2{49}N+\mathcal L_XQ.
+\]
+全 exterior 表示を直接微分したものと、チャート上の Lie 微分が
+全 Euler 係数で一致することを確認する。
+さらに全係数の有限計算により、
+$(h^{-1})^*Q$ の重み二成分は零であり、
+\begin{equation}\label{eq:fivefold-p1-limit-identity}
+ P_1=
+ \sum_{w_i=1}\bigl((h^{-1})^*Q\bigr)_iE_i+
+ \sum_{w_i=2}\bigl((h^{-1})^*R\bigr)_iE_i
+\end{equation}
+が成り立つ。
+必要な $Q,R,h,X$、全重み、両変換の全係数を証明書に保持し、
+式 \eqref{eq:fivefold-p1-limit-identity} は百二十六係数すべてで照合する。
+
+式 \eqref{eq:fivefold-p1-weighted-actual-curve} の唯一あり得る負冪は
+$(h^{-1})^*Q$ の重み二成分から生じる $t^{-1}$ であり、それは零である。
+$O(t^2)$ の残余は外側の $t$ と逆作用の最悪の重み $t^{-2}$ を合わせて
+$O(t)$ となるので、極限は式 \eqref{eq:fivefold-p1-limit-identity} に等しい。
+族全体の Jacobi 恒等式は、実 Poisson 直線、自己同型作用、Poisson スカラーから従う。
+有限 jet の安定性による実曲線の存在推定は用いていない。
+Cayley 族は二次まで $\exp(tX)$ と一致するので、$B(t)$ の二次係数は
+\[
+ \frac12\mathcal L_X^2Q-\frac2{49}\mathcal L_XN
+ -\frac3{49}\mathcal L_XQ+\frac6{2401}N.
+\]
+これを同じ重み公式へ代入し、全接空間から軌道方向を除くと、
+$\Gamma'(0)$ の二法成分は正確に $(1,-3/7)$ となる。
+$t\ne0$ の非空開で $\Gamma(t)$ は $C^{S,3}_{15}$ に属し、
+同成分の閉性から $P_1$ も属する。
+\end{proof}
+
+\subsection{全局所環と大域帰属}
+
+\begin{theorem}\label{thm:fivefold-p1-complete-local-ring}
+$P_1$ における全 Poisson スキームの局所次元は十五であり、
+全完備局所環は
+\[
+ \widehat{\mathcal O}_{\operatorname{Pois}(Y_5),P_1}
+ \simeq\mathbb C[[s_1,\ldots,s_{14},u,v]]/(uv,v^2)
+\]
+である。$P_1$ を通る大域既約成分は正確に $C^{S,3}_{15}$ 一つである。
+\end{theorem}
+
+\begin{proof}
+系 \ref{cor:fivefold-p1-component-restrictions} は局所次元上界十五を与える。
+命題 \ref{prop:fivefold-p1-actual-rational-limit} により、
+十五次元成分 $C^{S,3}_{15}$ が $P_1$ を通るので下界も十五である。
+系 \ref{cor:fivefold-p1-dimension-fifteen-ring} を適用すると表示環を得る。
+被約完備環は正則十五次元で最小素は一つしかない。
+完備化の忠実平坦性により、元の局所環の最小素も一つであるから、
+通過する大域既約成分は既に構成した $C^{S,3}_{15}$ に限られる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-p1-primary-structure}
+$P_1$ における全完備局所環は、次元十五、埋込次元十六、
+深さ十四、Hilbert--Samuel重複度一である。
+正則な周囲環 $\C[[s_1,\ldots,s_{14},u,v]]$ における全準素分解は
+\[
+ (uv,v^2)=(v)\cap(u,v)^2
+\]
+であり、冪零根基 $\mathcal N=(v)$ は $\mathcal N^2=0$、
+$\operatorname{Ann}(\mathcal N)=(u,v)$ を満たす。
+従って $\mathcal N$ は十四次元の形式 $H$ 軌道上で自由階数一である。
+連続Kähler微分による特異部分のFittingイデアルは
+\[
+ \operatorname{Fitt}_{15}
+ \bigl(\widehat\Omega_{\widehat{\mathcal O}/\C}\bigr)=(u,v)
+\]
+となる。特に全環は非被約かつ非Cohen--Macaulayだが、被約成分は
+$P_1$ で正則であり、十四次元の埋込構造は第二の大域成分を与えない。
+\end{corollary}
+
+\begin{proof}
+準素分解は単項式idealの交叉を取れば従い、
+$(u,v)^2$ は素ideal $(u,v)$ に関する準素idealである。
+表示環の任意の元は一意に
+$f(s_1,\ldots,s_{14},u)+v\,g(s_1,\ldots,s_{14})$
+と書けるので、冪零根基とそのannihilatorが従う。
+軌道平滑因子を除いた環の極大ideal $(u,v)$ は $v$ を零化し、
+深さは零である。十四平滑因子を戻すと深さ十四となる。
+被約十五次元正則成分の一般長さは一であり、埋込構造の次元は十四なので、
+重複度の加法式から全Hilbert--Samuel重複度は一である。
+最後に全二関係 $uv,v^2$ のJacobi行列の非零成分は $u,v,2v$ であり、
+十六生成元を持つ連続微分加群の第十五Fittingイデアルは $(u,v)$ となる。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-p1-S3-constants-boundary}
+通常のスキーム論的交叉として $C^{S,3}_{15}\cap W_0=W_0$ である。
+特に $q_*,Q_{000}$ を含む。
+また $b_*,p_a,p_o\in C^{S,3}_{15}$ であり、各点を通る既知大域成分は少なくとも六つである。
+\end{proposition}
+
+\begin{proof}
+$Q$ をチャート点 $(2,3,5,7,11)$ で評価する。
+七つの線形等方方向と五つの評価点方向による $10\times12$ 微分は階数十であり、
+証明書に保持する十次小行列式は
+\[
+ -\frac{677134700922342444367872}{726970356210021875}\ne0
+\]
+である。従って評価像は $W_0$ に優越する。
+全族の定数収縮により $W_0\subset C^{S,3}_{15}$ であり、
+被約成分のイデアルは全 $W_0$ 上で消えるため、通常の交叉も全 $W_0$ に一致する。
+
+$b_*$ への接続には、既存の境界トーラス
+$R(s)=\operatorname{diag}(s,s,1,s^{-1},s^{-1})$ を使う。
+全 Euler 係数で $s^2R(s)^*P_1$ は $s$ の多項式となり、$s=0$ で $b_*$ に等しい。
+$s\ne0$ では $P_1$ の $H$ 軌道上なので、成分の閉性から $b_*$ の包含を得る。
+さらに $\operatorname{diag}(1,s^2,s^{-1},1,s^{-2})$ の作用は
+$b_*$ を $p_a+s^2E_{115}$ に移し、$p_a$ へ収縮する。
+$p_a$ と $p_o$ の既存の全 Euler 共役も再確認する。
+従って三点とも本成分に属する。
+既知の少なくとも五つの通過成分とは本成分が異なるため、各下界は六となる。
+$b_*$ 自身の全準素構造や、他の通過成分の不存在は結論していない。
+\end{proof}
+
+\paragraph{再現と範囲.}
+実曲線の式と全係数の照合は次の検証器から再現できる。
+
+\noindent
+\path{scripts/verify_fivefold_p1_complete_local.py} は、全直線の偏極 Jacobi、
+全百二十六接・軌道・族の階数、全 normalizer による $x_{75}$ の半不変性、
+Cayley 行列の正確な自己同型条件、独立な Euler 微分、全重み、実族の極限、
+定数評価の小行列式、$b_*$ への全収縮を有理数上で再計算する。
+三つの新しい $S$ 型を既知四十成分へ加えるが、全五様体成分の尽性は主張しない。
+形式証明器・外部査読・包括的新規性確認は未実施である。

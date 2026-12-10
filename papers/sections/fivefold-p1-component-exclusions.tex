@@ -1,0 +1,133 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.55
+\section{\texorpdfstring{$P_1$}{P1}の帰属を制限する閉条件}
+\label{sec:fivefold-p1-component-exclusions}
+
+点 $P_1$ は第\ref{sec:fivefold-qstar-p1-local}節のものとする。
+全接次元と二法の二次障害から得た局所次元の上下界に、
+根基へのshearの安定化条件と定数評価条件を加える。
+これらの条件は表示族の一部だけでなく、その全 $H$ 飽和閉包に適用される。
+
+\subsection{正規部分群による安定化の閉条件}
+
+交代形式の根基を $R\subset V$ と書き、
+\[
+ U_R=\operatorname{Hom}(V/R,R)\simeq\mathbb G_a^4
+\]
+を $I+u$ により $G$ の正規部分群とみなす。
+行列基底ではそのLie代数は $E_{20},E_{21},E_{23},E_{24}$ であり、
+既存のLie基底の番号 $8,9,10,11$ に対応する。
+
+\begin{lemma}\label{lem:fivefold-normal-subgroup-stabilizer-closed}
+正規部分群 $U\triangleleft G$ と $G$ 表現 $W$ に対し、
+\[
+ Z_U=\{q\in W:\operatorname{Lie}\operatorname{Stab}_G(q)
+                       \cap\operatorname{Lie}U\ne0\}
+\]
+は $G\times\mathbb G_m$ 不変閉集合である。
+\end{lemma}
+\begin{proof}
+作用の微分 $\operatorname{Lie}U\to W$, $X\mapsto Xq$ の行列成分は
+$q$ の線形関数である。核が非零となる条件は最大小行列式の消滅なので閉じている。
+$U$ の正規性と非零スカラー作用により不変性も従う。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-p1-radical-shear-exclusion}
+$P_1$ は四成分 $C^E_{15},C^F_{15},C^{E'}_{15},C^{F,+}_{15}$ のいずれにも属さない。
+\end{proposition}
+\begin{proof}
+E二平面では $\frac34E_{23}+E_{24}$、F二平面、E$'$曲線、F$+$曲線では
+$E_{23}+E_{24}$ が全表示パラメータでテンソルを固定する。
+全Euler係数でこの恒等式を確認する。従って四つの表示族は $Z_{U_R}$ に入り、
+補題\ref{lem:fivefold-normal-subgroup-stabilizer-closed}によりその $H$ 飽和閉包も入る。
+各閉包が表示した成分に一致することは、
+定理\ref{thm:fivefold-EF-global-components}、
+\ref{thm:fivefold-F-minus-new-component}、
+\ref{thm:fivefold-F-plus-new-component}による。
+
+一方、$P_1$ における $U_R$ の四作用方向をEuler座標で表示し、
+行 $11,12,36,37$ を取ると、
+\[
+ \begin{pmatrix}
+ -1&0&0&-2\\
+ -1&0&0&0\\
+ -2&-1&-2&0\\
+ 0&-1&0&0
+ \end{pmatrix}
+\]
+を得る。この行列式は $4$ であり、作用の階数は四である。
+従って $P_1\notin Z_{U_R}$ となる。
+\end{proof}
+
+この議論は抽象群としての $\mathbb G_a^2$ の比較より強い。
+安定化群の根基への作用を全成分に延長可能な閉条件として使用している。
+
+\subsection{定数評価による追加排除}
+
+\begin{proposition}\label{prop:fivefold-p1-LVLprime-exclusion}
+$P_1$ は $C^{1,L}_{15},C^{1,V}_{15},C^{L'}_{15}$ に属さない。
+またF型の十次不変式は、F成分への非帰属の独立な証人を与える。
+\end{proposition}
+\begin{proof}
+命題\ref{prop:fivefold-p1-not-brho}と同じチャート点
+$(a,b,c,d,e)=(0,0,1,0,0)$ で評価する。
+式\eqref{eq:fivefold-constant-incidence-matrix}の行列は
+\[
+ \mathcal A(U,T)=
+ \begin{pmatrix}
+ -1&0&0\\-2&-1&2\\-3&-2&-6\\0&-3&4
+ \end{pmatrix}
+\]
+となり、四つの三次小行列式は順に $-10,-2,26,58$ である。
+従って評価定数は $\Xi_8$ に入らない。
+全評価定数が成分に入るという定数収縮と、
+定理\ref{thm:fivefold-LV-constant-intersection}・
+\ref{thm:fivefold-Lprime-constant-intersection}により三成分への帰属が排除される。
+
+同じ定数を定理\ref{thm:fivefold-EF-exact-constant-intersections}の
+F型十次不変式 $\Phi$ に代入すると $\Phi=56960\ne0$ である。
+これはF成分の閉包全体への非帰属を別途証明する。
+\end{proof}
+
+\subsection{一般非被約成分からの排除}
+
+\begin{corollary}\label{cor:fivefold-p1-generic-reduced-restriction}
+$P_1$ を通る十五次元成分があれば、それは唯一であり、
+全Poissonスキームはその一般点で被約である。
+従って一般非被約な既知十五次元成分は $P_1$ を通らない。
+系\ref{cor:fivefold-forty-components}の四十成分に限定すると、
+この必要条件だけで残る候補は一般被約な十四個のトーラス由来成分である。
+\end{corollary}
+\begin{proof}
+十五次元成分が通るなら局所次元の上下界から局所次元は十五である。
+系\ref{cor:fivefold-p1-dimension-fifteen-ring}により全完備局所環は
+\[
+ \C[[s_1,\ldots,s_{14},u,v]]/(uv,v^2)
+\]
+となる。この環の唯一の極小素は $(v)$ であり、その素で局所化すると
+$u$ が可逆となって $v=0$ になる。
+従って唯一の十五次元成分は一般被約である。
+全成分の一般厚みはこの局所化と両立するので、一般非被約成分は排除される。
+
+同系の二十七個の十五次元成分から、一般非被約なrho型三個、
+F$+$、$T^*$第1、新Ga型を除く。
+さらに前二命題によるE/F/E$'$、L/V/L$'$と、既に排除した $C^{b\rho}_{15}$ を除く。
+残るのはrho型 $p_4,p_-$ の二成分、T型三成分、Sp型二成分、
+$T^*$第2--8の七成分の計十四である。
+\end{proof}
+
+この必要条件だけでは新しい成分の存在は排除されない。
+実際、定理\ref{thm:fivefold-p1-complete-local-ring}で全局所環を決定すると、
+唯一の通過成分はこの四十成分に含まれない $C^{S,3}_{15}$ であると分かる。
+本節の閉条件は、その結論に依存しない成分排除の方法を与えている。
+
+\paragraph{再現と確実性.}
+全パラメータの恒等式と評価条件は次の資産から再現できる。
+
+\noindent
+\path{scripts/verify_fivefold_p1_component_exclusions.py} と
+\path{certificates/fivefold_p1_component_exclusions.json} は、全四shear作用の階数、
+四表示族の全パラメータ固定恒等式、評価行列・四小行列式・十次式の値を
+有理数と有理係数多項式上で確認する。
+閉包への延長と一般非被約成分からの排除は本文の証明による。
+この検証器自体は $P_1$ の局所次元を決定しない。

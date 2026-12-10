@@ -1,6 +1,6 @@
 # 公表用原稿の構成
 
-2026-12-10 / v0.54
+2026-12-10 / v0.55
 
 主原稿は [poisson-gr25.tex](poisson-gr25.tex) です。日本語 LuaLaTeX の本文を持つ総合原稿として、四・五・六様体の共通構成と証明依存を保持します。独立した別論文には分割していません。研究の再開は [研究方針](../00_research_plan.md) から、数学的な読み始めは次の表から選びます。
 
@@ -8,9 +8,13 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 
 `sec:fivefold-qstar-geometry` では既知34rank4成分のq*通過を示し、新17成分を加えた35成分の共通点は `cor:fivefold-thirtysix-components` で得る。同節はL/V/L′の通常の定数交叉Ξ8、全定数接層を証明する。`sec:fivefold-qstar-full-local` は零重み4方向を保つ全33法137式の完成環表示と非被約・非CM性、`sec:fivefold-qstar-positive` は全29正模型・7二次CI・三次延長障害・純重み2閉cutの全準素分解を与える。`sec:fivefold-qstar-pencils` は四pencilの全正則局所環・大域帰属と新17成分・下界36・通常交叉Ω8を与える。`sec:fivefold-qstar-compatibility` は有理syzygyによる全局所上界24と、重み4・5も保持する非空22変数開。`sec:fivefold-EF-constant-intersections` はE/E′の全W0包含・Fの十次交叉・横断正規化と導手・被約F成分の非正規性。`sec:fivefold-qstar-constant-capture` は全定数点からのq*捕捉の必要十分条件である。`sec:fivefold-constant-capture-normalization` は捕捉閉集合の七生成素ideal・Segre正規化・導手・q*での全二枝環。`sec:fivefold-qstar-open` は22変数開の標本の二次上界16と共役アフィン開の全葉。続く全群・Sp1帰属・五次初期障害の三節で全局所次元15を証明する。`sec:fivefold-qstar-open-fourteen` で一般全二重環を持つ相異なる新14二成分とp_o/q*通過を証明し、下界38・既知rank4共通37へ更新する。`sec:fivefold-qstar-fourteen-constants` で両新14成分の通常交叉が全W0であることを証明し、定数交叉を決定済みの38成分内のQ000通過34・全W0包含30と二つの13次元共通境界を決定する。`sec:fivefold-qstar-fourteen-groups` は全normalizerから新14二成分の全群・有限倍率・スカラー分類を、`sec:fivefold-qstar-open-local-structure` は全正負切片・同変形式枝の尽性により、非定数共通境界開軌道で二つの被約成分の正則性、横断長さ2の全交叉、A3型被約和集合と導手を証明する。二曲面の全u≠0の全二重環とSp1からの明示退化、開軌道の全局所次元15・非被約非CM性も保持する。`sec:fivefold-qstar-boundary-groups` は共通境界の全群・九法表現と重み4軸上のSp1単枝・埋込二方向の全環と、別の正曲線Qの全正則性・既知トーラス型帰属、`sec:fivefold-qstar-boundary-local` は全九法の六次必要idealとその全被約支持を与える。後者を全初期idealや全局所枝へ読み替えない。大域pencilの節で非正規な次数10の葉閉包と非Q-Gorenstein正規化を決定する。`sec:fivefold-qstar-new17-geometry` は新17表示族の全G/H同型・全群・商体と有理Poisson体、`sec:fivefold-new17-global-pencil` は共通Casimir pencil・二次退化因子・射影葉閉包と小さいcrepant解消を与える。全相対準素分解と未知成分捕捉は未決である。
 
-共通境界では `sec:fivefold-qstar-boundary-zero` が零固定全環 C[[g,h]]/(hg³) と非正三法全環 C[[g,h,c]]/(cg²,hg³) を実ribbonで認証する。`sec:fivefold-qstar-boundary-negative-geometry` は負面から一般安定化Gaの新15成分を構成し、既知38成分との分離、b*/p_a/p_o/q*通過、通常定数交叉が全W0であることを証明する。`sec:fivefold-qstar-boundary-p1` は一般安定化S=ker(bρ)の正則15成分を構成し、既知トーラス型との分離とq*通過を証明する。これで全下界40、既知rank4全39成分がq*を共有する。`sec:fivefold-brho-constants` でS型の六次通常交叉・全正規化・導手・q*でのnodeを決定する。既知40成分内でQ000通過36・全W0包含31が正確となる。次数零正規化の有限双有理延長によりS型自身がq*で二形式枝以上を持ち、全Poisson完成の形式枝下界40を与える。`sec:fivefold-qstar-negative-local` はGa型一般全環を、零重みの実パラメータを保持して長さ10・CM型3・nil四乗零と決定する。
+共通境界では `sec:fivefold-qstar-boundary-zero` が零固定全環 C[[g,h]]/(hg³) と非正三法全環 C[[g,h,c]]/(cg²,hg³) を実ribbonで認証する。`sec:fivefold-qstar-boundary-negative-geometry` は負面から一般安定化Gaの新15成分を構成し、既知38成分との分離、b*/p_a/p_o/q*通過、通常定数交叉が全W0であることを証明する。`sec:fivefold-qstar-boundary-p1` は一般安定化S=ker(bρ)の正則15成分を構成し、既知トーラス型との分離とq*通過を証明する。これらは基礎40成分・rank4共通39成分を与える。`sec:fivefold-brho-constants` でS型の六次通常交叉・全正規化・導手・q*でのnodeを決定する。この40成分内ではQ000通過36・全W0包含31が正確である。次数零正規化の有限双有理延長によりS型自身がq*で二形式枝以上を持ち、他の成分も合わせると全Poisson完成の形式枝下界43を与える。`sec:fivefold-qstar-negative-local` はGa型一般全環を、零重みの実パラメータを保持して長さ10・CM型3・nil四乗零と決定する。
 
-`sec:fivefold-qstar-boundary-groups` の二実曲面と負面の節により、Sp1・既知トーラス型・新Ga成分に属する三つの指定15次元形式枝を得る。同じ九法座標で素idealと指定枝同士の交叉を決定し、各大域成分の他の形式枝は排除していない。`sec:fivefold-qstar-boundary-local` は八次初期式 x0^4 x7 x8³ を追加し、全接錐の必要台を五つの二平面へ絞る。このうち三平面は実枝で実現し、残る二平面と全九法準素構造は未決である。`sec:fivefold-qstar-p1-local` の評価不変式によりP1はS成分に属さない。P1の実曲線・全環・大域帰属を次課題とする。
+`sec:fivefold-qstar-boundary-groups` の二実曲面と負面の節により、Sp1・既知トーラス型・新Ga成分に属する三つの指定15次元形式枝を得る。同じ九法座標で素idealと指定枝同士の交叉を決定し、各大域成分の他の形式枝は排除していない。`sec:fivefold-qstar-boundary-local` は八次初期式 x0^4 x7 x8³ を追加し、全接錐の必要台を五つの二平面へ絞る。このうち三平面は実枝で実現し、残る二平面と全九法準素構造は未決である。`sec:fivefold-qstar-p1-local` の評価不変式によりP1は旧C15_brhoに属さない。同節は非直線性と全二法環を認識する補題も与える。
+
+`sec:fivefold-p1-component-exclusions` は正規根基shear・定数評価・一般被約性による全成分排除を証明する。`sec:fivefold-s-torus-components` はS固定全パラメータ族のJacobi因子分解と全normalizerの不変量から相異なるS1/S2の15次元成分を分離する。`sec:fivefold-p1-complete-local` は第三成分S3とCayley族による実有理退化を構成し、P1の全局所次元15、全環C[[14,u,v]]/(uv,v²)、唯一の通過大域成分S3、全準素分解・平方零nil・深さ14・Fitting特異部分を決定する。S3はb*・p_a・p_oも含み、各既知通過成分の下界は6。新三成分の通常定数交叉はいずれも全W0である。`cor:fivefold-fortythree-components` が現行の全下界43、rank4共通42、認証43内のQ000通過39・全W0包含34、q*形式枝下界43をまとめる。
+
+残る核心はb*の全九法準素構造と全通過成分、S固定十六方向の全分解・境界、q*全相対環の準素分解・未知成分捕捉である。P1の全局所問題は解決済みであり、b*の全環と混同しない。
 
 
 ## 五部の役割
