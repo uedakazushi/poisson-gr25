@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-11",
+  "version": "v0.60",
+  "field": "Q(t,a,b,c,d,u)",
+  "source_sha256": {
+    "scripts/verify_fivefold_s_zero_geometry.py": "cb97c19c04aa5a0bcb6f42013656ec35fcb33ed869f1f152d01f61f2627cb6d0",
+    "scripts/verify_fivefold_s_zero_component.py": "e8b5de26913e67445f178d70320e1cc147df9b632b81bd0c7fa632ff84b2d33c"
+  },
+  "parameter_open": "(t+1)*(t-c*u) != 0",
+  "chart_open": "z*(r*z-s*y) != 0 in the original p34 chart",
+  "all_Euler_family_used": [
+    [
+      6,
+      "a"
+    ],
+    [
+      36,
+      "-c*d/(t + 1)"
+    ],
+    [
+      37,
+      "b"
+    ],
+    [
+      38,
+      "c"
+    ],
+    [
+      40,
+      "d"
+    ],
+    [
+      43,
+      "t"
+    ],
+    [
+      73,
+      "1"
+    ],
+    [
+      75,
+      "d*u/(t + 1)"
+    ],
+    [
+      78,
+      "u"
+    ]
+  ],
+  "straightened_coordinates": [
+    "x - y**2/z",
+    "y/z",
+    "r - s*y/z",
+    "s/z",
+    "1/z"
+  ],
+  "inverse_chart": {
+    "x": "X + Y**2/Q",
+    "y": "Y/Q",
+    "z": "1/Q",
+    "r": "R + W*Y/Q",
+    "s": "W/Q"
+  },
+  "all_ten_chart_brackets": {
+    "0,1": "R*X*(1 - t)",
+    "0,2": "R**3*u",
+    "0,3": "R**2*(W*u + 1)",
+    "1,2": "R**2*(W*u + t)",
+    "1,3": "R*(W**2*u + W*(t + 1) + c)",
+    "2,3": "0",
+    "0,4": "-R*Y*(d*u/(t + 1) + 1) + W*X*(t - 1) - X*d",
+    "1,4": "-X*a - Y*(W*d*u/(t + 1) + W + c + d) + b",
+    "2,4": "R*(-d/(t + 1) + (W - d/(t + 1))*(W*u + t))",
+    "3,4": "-R*a + (W - d/(t + 1))*(W**2*u + W*(t + 1) + c)"
+  },
+  "four_variable_Pfaffian": "R**4*(-c*u + t)",
+  "canonical_momenta": [
+    "-Y*(W*u + 1)/(R**2*(-c*u + t)) + X*(W**2*u + W*(t + 1) + c)/(R**3*(-c*u + t))",
+    "Y*u/(R*(-c*u + t)) + X*(-W*u - t)/(R**2*(-c*u + t))"
+  ],
+  "canonical_inverse_X_Y": {
+    "X": "-R**3*pr*u - R**2*pw*(W*u + 1)",
+    "Y": "R**2*pr*(-W*u - t) - R*pw*(W**2*u + W*(t + 1) + c)"
+  },
+  "canonical_four_by_four_matrix": [
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      -1,
+      0
+    ]
+  ],
+  "Q_derivation_base_velocities": [
+    "R*(-d/(t + 1) + (W - d/(t + 1))*(W*u + t))",
+    "-R*a + (W - d/(t + 1))*(W**2*u + W*(t + 1) + c)"
+  ],
+  "linear_cotangent_Hamiltonian_residue": [
+    "0",
+    "b",
+    "0",
+    "0"
+  ],
+  "rational_correction": "-b*(W*u + 1)/(R*(-c*u + t))",
+  "Hamiltonian_in_canonical_coordinates": "R*pr*(-d/(t + 1) + (W - d/(t + 1))*(W*u + t)) + pw*(-R*a + (W - d/(t + 1))*(W**2*u + W*(t + 1) + c)) - b*(W*u + 1)/(R*(-c*u + t))",
+  "Casimir_in_straightened_coordinates": "Q - (-R**2*Y*a*t*u - R**2*Y*a*u + R*W*X*a*t*u + R*W*X*a*u + R*W*Y*c*t*u + R*W*Y*c*u + R*W*Y*d*u - R*W*Y*t**2 - R*W*Y*t - R*W*b*t*u - R*W*b*u + R*X*a*t**2 + R*X*a*t - R*Y*c*d*u + R*Y*d*t + R*Y*d - R*b*t - R*b - W**2*X*d*u - W*X*d*t - W*X*d - X*c*d)/(R**2*(t + 1)*(-c*u + t))",
+  "Casimir_original_chart_quadratic_Plucker_numerator": "-a*(r*z - s*y)*(t*(x*z - y**2) + u*(-r*y + s*x)) + b*(r*z - s*y)*(s*u + z) + d*((c*z + s*t)*(x*z - y**2) + (-r*y + s*x)*(s*u + z))/(t + 1) + (-c*u + t)*(r*z - s*y)*(-d*y/(t + 1) + r)",
+  "Casimir_original_chart_denominator": "(-c*u + t)*(r*z - s*y)**2",
+  "quadratic_Plucker_pencil_identity_checked": true,
+  "all_generator_Casimir_brackets_zero": true,
+  "full_rational_center": "C(h), h=Q-H",
+  "birational_Poisson_model": "C(R,pr,W,pw,h), {R,pr}={W,pw}=1",
+  "entire_explicit_open_model": "R != 0 and h+H(R,W,pr,pw) != 0",
+  "restricted_symplectic_leaves": "connected fibers h=lambda, for every lambda in C",
+  "each_finite_fiber_nonempty_and_rational": true,
+  "rank_on_entire_explicit_open": 4,
+  "U41_straightened_velocity": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "1"
+  ],
+  "U41_action_on_Casimir": "h -> h+v",
+  "scope": {
+    "full_projective_boundary_classification": false,
+    "parameter_delta_zero_classification": false,
+    "global_G_or_H_isomorphism_classification": false,
+    "formal_proof_assistant_used": false
+  }
+}

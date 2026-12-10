@@ -1,6 +1,6 @@
 # 五様体の再現手順
 
-2026-12-10 / v0.59
+2026-12-11 / v0.60
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はq*の全33相対137式と全29正模型、既知46rank4成分の共通点、L′の通常交叉Ξ8、Ω8のrank4全軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
 
@@ -13,6 +13,8 @@ python scripts/verify_fivefold_s_zero_component.py
 python scripts/verify_fivefold_qstar_open_rays.py
 python scripts/verify_fivefold_qstar_bound.py
 python scripts/verify_fivefold_ga_artin_invariants.py
+python scripts/verify_fivefold_ga_artin_parameter.py
+python scripts/verify_fivefold_s_zero_geometry.py
 ```
 
 無指定で通常完全比較、`--write` で再生成する。Python・SymPy・python-flintを用いる。
@@ -20,6 +22,8 @@ python scripts/verify_fivefold_ga_artin_invariants.py
 `open_rays` は六つの全半直線切片、十実曲線、全126接・G/H・全群、定数評価rank10を扱う。
 `s_zero_component` は全六パラメータJacobi、全接18とH+族rank18、評価rank10、零pencilの十法必要初期式を扱う。
 `ga_artin_invariants` は既存の有理関係行列から三次代数の乗法行列と二つの有理不変量を計算し、非斉次同型を内在的filtrationへ帰着する本文の証明と併用する。
+`ga_artin_parameter` はQ(a)上で二不変量を特殊化・補間なしに計算し、既約分子分母の次数132/199とa=2での対角除去resultantの法1009非零値777を確認する。体拡大次数の乗法性とresultantによる単射開の証明を本文で併用する。
+`s_zero_geometry` は全Euler族から十括弧を有理式として再構成し、Darboux表示と双方向逆写像、Hamiltonian補正、Casimir、Plücker二次pencil、U41の平行移動を検証する。全有理中心と明示開の全葉の尽性には本文の偏微分・連結性の証明を併用する。
 
 新14/18標本はrootが独立にdense有理行列を組み、Jacobi階数112/108、G/H階数14/14と14/15、後者のH+族階数18を確認した。全曲線・六パラメータ族のJacobi恒等式と評価rank10、rank4のPfaffianも別計算で確認した。q*の上界をQ000へ移さず、一般Artin同型を全Poisson完成環の同型へ移さない。
 

@@ -1,12 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-10 / v0.59。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-11 / v0.60。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 長さ十のArtin代数の同型と次数付き構造
 
-Alessandro De Stefani, *Artinian level algebras of low socle degree*, [arXiv:1208.3506v1](https://arxiv.org/abs/1208.3506v1)（2012年8月16日版）。2026-12-10に一次本文の§2.3とTheorem 3.3・その証明冒頭を確認した。§2.3はlevel局所代数の同型をMacaulay逆系と座標変換で扱う。Theorem 3.3はsocle次数3のcompressed level局所代数が通常の随伴次数環と同型となることを示す。埋込次元m・型τでは圧縮条件によりh2=min(τm,binom(m+1,2))となる。
+Alessandro De Stefani, *Artinian level algebras of low socle degree*, [arXiv:1208.3506v1](https://arxiv.org/abs/1208.3506v1)（2012年8月16日版）。2026-12-11に一次本文の§2.3とTheorem 3.3・その証明冒頭を再確認した。§2.3はlevel局所代数の同型をMacaulay逆系と座標変換で扱う。Theorem 3.3はsocle次数3のcompressed level局所代数が通常の随伴次数環と同型となることを示す。埋込次元m・型τでは圧縮条件によりh2=min(τm,binom(m+1,2))となる。
 
-本族の(1,3,3,3)ではh2=3で、同じm=τ=3の最大値6を満たさない。したがってこの通常次数付き化定理は直接使えない。本稿では二次積のradicalから重み(1,1,2)のfiltrationを内在的に復元し、三次形式Fと四次剰余Tの三根上の値によって指定開を分類する。一般の長さ十の代数全体の分類、新規性の包括確認、全Poisson完成環の抽象同型分類は主張しない。BibTeXキーはDeStefani2012。
+本族の(1,3,3,3)ではh2=3で、同じm=τ=3の最大値6を満たさない。したがってこの通常次数付き化定理は直接使えない。本稿では二次積のradicalから重み(1,1,2)のfiltrationを内在的に復元し、三次形式Fと四次剰余Tの三根上の値によって指定開を分類する。一般の長さ十の代数全体の分類、新規性の包括確認、全Poisson完成環の抽象同型分類は主張しない。BibTeXキーはDeStefani2012。 二不変量の写像次数132・199と一般パラメータ復元は本研究の具体的な関係行列についての計算と直接証明であり、同文献の結果とは区別する。
 
 
 ## 六枝の尽性とArtin変形に使う一般原理

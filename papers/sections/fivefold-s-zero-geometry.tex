@@ -1,0 +1,167 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-11 / v0.60
+\section{十八次元成分の有理Darboux座標と葉}
+\label{sec:fivefold-s-zero-geometry}
+
+定理\ref{thm:fivefold-s-zero-eighteen}の六パラメータ族は、
+全自己同型群による同型分類とは別に、Poisson関数体として統一的に記述できる。
+本節の結論は零pencilの一般点も含むパラメータ開上で成立する。
+
+\begin{theorem}\label{thm:fivefold-s-zero-rational-center}
+式\eqref{eq:fivefold-s-zero-six-family}で
+\[
+            (t+1)(t-cu)\ne0
+\]
+を仮定する。Poisson関数体は
+\begin{equation}
+ \bigl(\C(R,p_R,W,p_W,h),\quad
+       \{R,p_R\}=\{W,p_W\}=1\bigr)
+ \label{eq:fivefold-s-zero-darboux-field}
+\end{equation}
+に同型であり、表示しない生成元間の括弧は全て零である。
+特に全有理Poisson中心は正確に $\C(h)$ で、
+二組の有理Darboux対が存在する。
+
+大セル $p_{34}\ne0$ の座標を $(x,y,z,r,s)$ とすると、
+この同型は
+\[
+              U=\{z(rz-sy)\ne0\}
+\]
+上で正則なPoisson同型となる。その像は
+\[
+ \{R\ne0,\ h+H(R,W,p_R,p_W)\ne0\}
+       \subset T^*(\mathbb G_m\times\mathbb A^1)\times\mathbb A^1_h
+\]
+であり、$H$ は下記の明示有理関数である。
+$U$ 上のPoisson階数は全て四、シンプレクティック葉は
+$h=\lambda$、$\lambda\in\C$ の連結fiberである。
+各fiberは非空かつ既約で、その $Y_5$ 内の閉包は有理四様体である。
+共通安定化部分群 $U_{41}$ は $h$ に平行移動として作用する。
+\end{theorem}
+
+\begin{proof}
+以下では族の係数 $a,b,c,d$ と大セル座標を区別する。
+新座標を
+\begin{equation}
+ X=x-\frac{y^2}{z},\quad Y=\frac yz,\quad
+ R=r-\frac{sy}{z},\quad W=\frac sz,\quad Q=\frac1z
+ \label{eq:fivefold-s-zero-straightened-chart}
+\end{equation}
+と置く。逆変換は
+\[
+ x=X+Y^2/Q,\quad y=Y/Q,\quad z=1/Q,\quad
+ r=R+WY/Q,\quad s=W/Q
+\]
+である。略記
+\[
+ \Delta=t-cu,\quad k=\frac d{t+1},\quad
+ A=uW+t,\quad B=uW+1,\quad P=uW^2+(t+1)W+c
+\]
+を用いる。全Euler族の括弧を座標変換すると
+\begin{align*}
+ \{X,Y\}&=(1-t)RX,& \{X,R\}&=uR^3,&
+ \{X,W\}&=R^2B,\\
+ \{Y,R\}&=R^2A,& \{Y,W\}&=RP,& \{R,W\}&=0,\\
+ \{X,Q\}&=(t-1)WX-dX-RY(1+ku),\\
+ \{Y,Q\}&=b-aX-Y(W+c+d+kuW),\\
+ \{R,Q\}&=R((W-k)A-k)=:v_R,\\
+ \{W,Q\}&=(W-k)P-aR=:v_W
+\end{align*}
+を得る。この十恒等式は全パラメータの有理式として確認する。
+最初の四変数のPoisson行列のPfaffianは $R^4\Delta$ である。
+
+\begin{equation}
+ p_R=\frac{PX}{\Delta R^3}-\frac{BY}{\Delta R^2},
+ \qquad
+ p_W=-\frac{AX}{\Delta R^2}+\frac{uY}{\Delta R}
+ \label{eq:fivefold-s-zero-rational-momenta}
+\end{equation}
+と置くと、直接代入により
+\[
+ \{R,p_R\}=\{W,p_W\}=1,\qquad
+ \{R,W\}=\{R,p_W\}=\{W,p_R\}=\{p_R,p_W\}=0.
+\]
+逆変換も
+\[
+ X=-uR^3p_R-BR^2p_W,\qquad
+ Y=-AR^2p_R-PRp_W
+\]
+と有理的である。
+
+ここで
+\begin{equation}
+ H=v_Rp_R+v_Wp_W-\frac{bB}{\Delta R},\qquad h=Q-H
+ \label{eq:fivefold-s-zero-casimir}
+\end{equation}
+と定める。$H_0=v_Rp_R+v_Wp_W$ とすれば、
+各 $f=X,Y,R,W$ について
+\[
+ \{f,Q\}-\{f,H_0\}=(0,b,0,0)_f.
+\]
+補正項 $-bB/(\Delta R)$ のHamiltonベクトル場はこの残差と一致する。
+従って $\{f,Q\}=\{f,H\}$ が四生成元全てについて成立し、
+$\{h,f\}=0$ を得る。
+$H$ は $Q$ を含まないので $\{H,Q\}=\{H,H\}=0$、従って $\{h,Q\}=0$ でもある。
+これで関数体の同型が証明された。
+有理中心の元は、四つの標準括弧によって $R,p_R,W,p_W$ に関する偏微分が全て零となる。
+標数零なので、中心は正確に $\C(h)$ である。
+
+全逆変換の分母はパラメータの単元 $\Delta,t+1$ と $R,Q$ だけであり、
+$Q=h+H$ である。従って主張した開集合の同型も成り立つ。
+固定した $\lambda$ に対するfiberは、四変数空間の
+$R(\lambda+H)\ne0$ という開集合である。
+$v_R=R(uW^2+(t-ku)W-d)$ は恒等的に零ではない。
+実際、零なら $u=t=d=0$ となって $\Delta\ne0$ に反する。
+従って $H$ は $p_R$ に非自明に依存し、$\lambda+H$ はどの $\lambda$ でも恒等的に零ではない。
+各fiberは非空な既約有理四様体となる。複素解析的にも連結であり、
+標準Poisson行列はfiber上で非退化なので、これが $U$ の一枚の葉である。
+その閉包も同じ関数体を持ち、有理である。
+
+最後に $\mathsf e_{41}$ の大セル上の基本ベクトル場は
+\[
+ -y^2\partial_x-yz\partial_y-z^2\partial_z
+       -sy\partial_r-sz\partial_s.
+\]
+新座標では $\partial_Q$ となる。$H$ は $Q$ を含まないから、
+実際の有理群作用は $h\mapsto h+v$ である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-s-zero-quadratic-pencil}
+上の $h$ はPl\"ucker二次式の比として表示できる。
+大セルで
+\[
+ A_0=xz-y^2,\qquad B_0=xs-yr,\qquad C_0=rz-sy
+\]
+と置けば
+\begin{align*}
+ N={}&\Delta C_0(r-ky)-aC_0(uB_0+tA_0)\\
+    &\quad+k\bigl((us+z)B_0+(ts+cz)A_0\bigr)
+        +bC_0(us+z)
+\end{align*}
+により
+\[
+                         h=\frac{N}{\Delta C_0^2}
+\]
+が成り立つ。従って葉を定める有理写像 $Y_5\dashrightarrow\mathbb P^1$ は
+二次式のpencil $[N:\Delta C_0^2]$ で与えられる。
+\end{corollary}
+
+\begin{proof}
+式\eqref{eq:fivefold-s-zero-casimir}へ逆座標変換を代入し、分母を払う。
+恒等式 $C_0+sy=rz$ と $sA_0-yC_0=zB_0$ を使えば表示を得る。
+この大セルでは
+\[
+ (A_0,B_0,x,-C_0,-z,y,-s,r,1)
+\]
+が、順に既存の九つのPl\"ucker sectionである。
+従って $N$ と $\Delta C_0^2$ はともに $\mathcal O_{Y_5}(2)$ のsectionとなる。
+各有限葉の閉包は、対応するpencilのfiberのうち $U$ に交わる唯一の成分である。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-s-zero-geometry-scope}
+このPoisson双有理同型は、$Y_5$ の大域自己同型による同型ではない。
+同じPoisson関数体を持つことから、成分の商モジュライが一点であるとは結論しない。
+$\Delta=0$ の特殊層、$U$ の補集合に含まれる葉、無限fiber、
+pencilの全基底schemeと射影境界の成分はここでは分類していない。
+とくに二次式のfiber全体が既約であるとの主張ではない。
+\end{remark}

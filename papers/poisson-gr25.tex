@@ -1,4 +1,4 @@
-% 2026-12-10 / v0.59
+% 2026-12-11 / v0.60
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月10日\quad v0.59}
+\date{2026年12月11日\quad v0.60}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -59,6 +59,8 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方�
 成分性は全接空間と実際のPoisson族の比較から、相異性は群作用の不変量と全normalizerから証明する。
 特に、零pencilからの六パラメータ族により一般正則十八次元成分を、
 非定数境界のトーラス曲線により一般正則十四次元成分を得る。
+十八次元族の明示開には二組の有理Darboux対と一つのCasimirがあり、
+全有理中心と、二次Plücker pencilで与えられる有理四次元の葉を決定する。
 
 五様体では認証済みの階数四の四十六成分が共通定数点 $q_*$ を通る。
 この点の全完成環を九平滑因子と三十三法変数・百三十七式で表示し、
@@ -79,6 +81,8 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方�
 そのArtin族のKodaira--Spencer類は非零であり、基底と冪零変数を混ぜる同型を許しても
 固定Artin環との積にはならない。
 さらに三次形式の判別式とtraceが非零の開上では、二つの有理不変量がArtin代数の抽象同型を完全に判定する。
+その写像次数132と199の互いに素性から一般パラメータを復元でき、
+明示的な非空開では代数同型はパラメータ一致と同値となる。
 指定トーラスの固定部分は被約十七成分、その群飽和閉包は正確八成分で尽くされる。
 対応する六つの十五次元成分について、一般同型・全群・商体、五つの非零交叉軌道の全完成環を求める。
 零pencilでは全同型 $t\sim t^{-1}$、全安定化群、正確十二点の接共鳴を決定する。
@@ -1225,6 +1229,7 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-s24-local}
 \input{sections/fivefold-s-zero-boundary}
 \input{sections/fivefold-s-zero-component}
+\input{sections/fivefold-s-zero-geometry}
 \input{sections/fivefold-s3-boundary}
 \input{sections/fivefold-bstar-residual-branch}
 \input{sections/fivefold-bstar-branches}
@@ -1814,7 +1819,8 @@ $P_1$ の非線形横断曲線・全局所環・唯一の通過成分 $C^{S,3}_{
 $S4$ の特別パラメータの全環を決定した。
 零pencilの全同型・全群・十二共鳴点は第\ref{sec:fivefold-s-zero-boundary}節で決定済みであり、
 第\ref{sec:fivefold-s-zero-component}節で新十八次元成分と零pencil一般点の局所次元十八を得た。
-この新成分の一般同型・全群・葉、および零pencilの全非被約準素構造と共鳴七軌道型を調べる。
+第\ref{sec:fivefold-s-zero-geometry}節で同成分の全有理中心・二組の有理Darboux対と明示開の全葉を決定した。
+残る一般同型・全群・二次pencilの射影境界、および零pencilの全非被約準素構造と共鳴七軌道型を調べる。
 $b_*$ では $S3$ の他枝はなく、$S4,S5$ は通過しない。
 第\ref{sec:fivefold-qstar-open-rays}節で、一般に全Poisson環が正則な第三の十四次元成分を得たため、
 $p_a,p_o$ の通過成分下界は七となる。
@@ -1823,6 +1829,7 @@ Ga型の一般全環とその非自明なArtin変形は
 第\ref{sec:fivefold-qstar-negative-local}・\ref{sec:fivefold-ga-artin-variation}節で決定した。
 第\ref{sec:fivefold-ga-artin-invariants}節では、内在的filtrationと三つの根上の値により、
 判別式とtraceが非零の開上の抽象Artin代数同型を二つの有理不変量で判定した。
+定理\ref{thm:fivefold-ga-artin-parameter-recovery}により、明示的な非空開ではその同型条件をパラメータ一致へ簡約した。
 残る特殊層、全有限群、全Poisson完成環および大域構造の同型分類へ進む。
 新十七次元表示族の全群と同型条件、共通有理模型、
 葉の閉包は第\ref{sec:fivefold-qstar-new17-geometry}・\ref{sec:fivefold-new17-global-pencil}節で決定済みであり、

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "version": "v0.60",
+  "scope": "abstract isomorphisms of the Ga Artin family on an explicit nonempty open",
+  "input_certificate": "certificates/fivefold_qstar_negative_local.json",
+  "input_sha256": "603caa98f7523eeabbf6bc239403367744de91b5900062420ec6fa26abb93b52",
+  "sample_certificate": "certificates/fivefold_ga_artin_invariants.json",
+  "sample_sha256": "889837a44b2bce2775d3bdd2eb8a1cca59da3a11fce9c76cdcf01d87b8ca8b34",
+  "arithmetic": "exact Q(a); no interpolation or modular vanishing inference",
+  "invariants_I_J": [
+    {
+      "numerator_degree": 132,
+      "denominator_degree": 132,
+      "rational_map_degree": 132,
+      "numerator_denominator_coprime_over_Q": true,
+      "primitive_integral_pair_sha256": "0fc5096b2c5d121fc9d1bf421baae4281dfffdf25175abe616b466c4f82bc55f"
+    },
+    {
+      "numerator_degree": 199,
+      "denominator_degree": 199,
+      "rational_map_degree": 199,
+      "numerator_denominator_coprime_over_Q": true,
+      "primitive_integral_pair_sha256": "55326494554668f88e24a6537e694a507a4a4e6bbb2318f5f49b5d2f95040fa2"
+    }
+  ],
+  "independent_sample_checks": [
+    {
+      "parameter": 2,
+      "exact_match_to_independent_Q_quotient_calculation": true
+    },
+    {
+      "parameter": 3,
+      "exact_match_to_independent_Q_quotient_calculation": true
+    }
+  ],
+  "field_degree_divides_coprime_degrees": [
+    132,
+    199
+  ],
+  "C_I_J_equals_C_a": true,
+  "explicit_open": "U_alg intersect D(E), where E(a)=Res_b((NI(b)DI(a)-NI(a)DI(b))/(b-a),(NJ(b)DJ(a)-NJ(a)DJ(b))/(b-a))",
+  "nonempty_open_witness": {
+    "prime": 1009,
+    "parameter": 2,
+    "primitive_integral_pair_convention": "joint integer content one; denominator leading coefficient positive",
+    "degree_checks": [
+      {
+        "numerator_degree": 132,
+        "denominator_degree": 132,
+        "diagonal_removed_difference_degree": 131,
+        "denominator_at_parameter": 522
+      },
+      {
+        "numerator_degree": 199,
+        "denominator_degree": 199,
+        "diagonal_removed_difference_degree": 198,
+        "denominator_at_parameter": 811
+      }
+    ],
+    "diagonal_removed_resultant_mod_prime": 777,
+    "diagonal_removed_polynomials_coprime_mod_prime": true
+  },
+  "isomorphism_on_explicit_open": "A_a is isomorphic to A_b if and only if a=b; b may be anywhere in U_alg",
+  "full_Poisson_completed_ring_isomorphism_classification_claimed": false,
+  "extension_of_local_model_to_excluded_parameters_claimed": false,
+  "formal_proof_assistant_used": false
+}

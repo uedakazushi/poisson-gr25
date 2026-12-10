@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-10 / v0.59
+% 2026-12-11 / v0.60
 \section{加法群型の厚化を分類する二つの有理不変量}
 \label{sec:fivefold-ga-artin-invariants}
 
@@ -203,11 +203,101 @@ $a=2,3$ では判別式と $s_1$ が有理数として非零である。
 開部分での同型条件は前定理から従う。
 \end{proof}
 
+\subsection{一般パラメータの復元と明示的な例外集合}
+
+前の同型条件は二つの有理関数の等値条件として与えられたが、
+本族では一般にパラメータそのものを復元できる。
+ここで有理関数の次数は、既約表示の分子と分母の次数の最大値、
+すなわち $\mathbf P^1\to\mathbf P^1$ の写像次数を意味する。
+分子次数と分母次数の差ではない。
+
+\begin{theorem}\label{thm:fivefold-ga-artin-parameter-recovery}
+式\eqref{eq:fivefold-ga-artin-trace-algorithm}の二つの有理関数について
+\[
+ \deg I=132,\qquad \deg J=199,\qquad
+                  \C(I(a),J(a))=\C(a)
+\]
+が成り立つ。さらに $2$ を含む明示的な非空Zariski開
+$U_{\mathrm{inj}}\subset U_{\mathrm{alg}}$ が存在し、
+任意の $a\in U_{\mathrm{inj}}$、$b\in U_{\mathrm{alg}}$ に対して
+\[
+                      A_a\simeq A_b\quad\Longleftrightarrow\quad a=b
+\]
+となる。従ってこの代数族の一般同型類の関数体は、元のパラメータ体そのものである。
+これは全Poisson完成環の同型分類を主張するものではない。
+\end{theorem}
+
+\begin{proof}
+まず関係行列から $I,J\in\Q(a)$ を、特殊化や補間を使わずに厳密に計算する。
+$F_a(x,1)=x^3+Ax^2+Bx+C$ と書けば、二元Hessianの非斉次化は
+\[
+ H(x,1)=(12B-4A^2)x^2+(36C-4AB)x+12AC-4B^2
+\]
+である。三次商代数の基底 $1,x,x^2$ について、
+$H^2$ の乗法行列 $M_{H^2}$ を作り、
+$M_{H^2}\rho=T$ をCramerの公式で解く。
+これにより $\rho=T/H^2$ の三係数を有理関数として求め、
+その乗法行列から $s_1,s_2,s_3$ と $I,J$ を計算する。
+各演算後に一変数多項式の最大公約元を除くと、正確に
+\[
+\begin{array}{c|ccc}
+ &\deg N&\deg D&\gcd(N,D)\\\hline
+ I=N_I/D_I&132&132&1\\
+ J=N_J/D_J&199&199&1
+\end{array}
+\]
+を得る。入力は既存の三行六列の有理関係行列のみであり、
+\path{scripts/verify_fivefold_ga_artin_parameter.py} がこの計算を再実行する。
+得られた $a=2,3$ での値は、前節の独立な有理数体上の計算と完全一致する。
+
+非定数有理関数 $f=N/D$ の既約表示に対して
+$[\C(a):\C(f)]=\max\{\deg N,\deg D\}$ である。
+実際、$N(X)-tD(X)$ は $\C(t)[X]$ 上既約であり、
+$t=f(a)$ と同一視すれば $a$ の最小多項式を与える。
+既約性は $t$ に関する一次性と $N,D$ の互いに素性から従う。
+中間体 $K=\C(I,J)$ を取ると、体拡大の次数の乗法性により
+\[
+ [\C(a):K]\mid132,\qquad [\C(a):K]\mid199.
+\]
+両整数は互いに素なので、この次数は一である。
+
+次に明示的な開を定める。
+各 $N_I,D_I$ と $N_J,D_J$ は整数係数とし、
+各組の全係数の最大公約数を一、分母の最高次係数を正に規格化する。
+\begin{align*}
+ B_I(a,b)&=\frac{N_I(b)D_I(a)-N_I(a)D_I(b)}{b-a},\\
+ B_J(a,b)&=\frac{N_J(b)D_J(a)-N_J(a)D_J(b)}{b-a},\\
+ E(a)&=\operatorname{Res}_b(B_I(a,b),B_J(a,b))\in\Z[a]
+\end{align*}
+と置く。分子は $b-a$ で割り切れるため、二つの $B$ は多項式である。
+$a=2$、法 $1009$ で、それぞれの $b$ 次数は $131,198$ のままであり、
+\[
+ D_I(2)\equiv522,\quad D_J(2)\equiv811,\quad
+                       E(2)\equiv777\pmod{1009}
+\]
+を得る。係数は整数で、次数落ちもないので、これは $E(2)\ne0$ の証明である。
+展開した巨大な $E$ は入力とせず、上のresultant表示と整数演算で再生成する。
+従って $U_{\mathrm{inj}}=U_{\mathrm{alg}}\cap D(E)$ は $2$ を含む。
+
+$a\in U_{\mathrm{inj}}$、$b\in U_{\mathrm{alg}}$ で $A_a\simeq A_b$ とすると、
+前定理から $I(a)=I(b)$、$J(a)=J(b)$ である。
+$b\ne a$ なら $B_I(a,b)=B_J(a,b)=0$ となり、$E(a)\ne0$ に反する。
+従って $a=b$ であり、逆は自明である。
+\end{proof}
+
+この結果は $\Q(a)$ 上の有理演算と、一つの非零resultantの証明による。
+有限体上での消失から標数零の次数や同型条件を推測していない。
+$E=0$ の点で追加同型が必ず生じるとは述べず、
+その点が安全な単射開から除かれるという意味だけを持つ。
+また $U_{\mathrm{alg}}$ 外の判別式零・trace零・関係行列の特異層は残る。
+
 \paragraph{検証と限界.}
 \path{scripts/verify_fivefold_ga_artin_invariants.py} は既存の有理関係行列を入力に、
 判別式、Hessianの逆元、乗法行列、二不変量、非零分母を有理数上で計算する。
 さらに $GL_2$ 変換、$z$ の二次式変更、$F$ のスカラー変更後の不変量の一致を確認する。
 同型の尽性と内在的filtrationの正当性は本文の証明による。
+\path{scripts/verify_fivefold_ga_artin_parameter.py} は、さらに $\Q(a)$ 上で
+二つの写像次数、既約分子分母、独立な二標本との一致と単射開の非空性を確認する。
 一般の長さ十の局所代数や、判別式零の層を分類したものではない。
 本節はこのPoisson族に現れる表示代数の開部分の具体的同型判定であり、
 Artin代数一般の分類に対する新規性は別に確認を要する。
