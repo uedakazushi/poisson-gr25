@@ -1,6 +1,6 @@
 # 公表用原稿の構成
 
-2026-12-10 / v0.56
+2026-12-10 / v0.57
 
 主原稿は [poisson-gr25.tex](poisson-gr25.tex) です。日本語 LuaLaTeX の本文を持つ総合原稿として、四・五・六様体の共通構成と証明依存を保持します。独立した別論文には分割していません。研究の再開は [研究方針](../00_research_plan.md) から、数学的な読み始めは次の表から選びます。
 
@@ -10,9 +10,9 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 
 共通境界では `sec:fivefold-qstar-boundary-zero` が零固定全環 C[[g,h]]/(hg³) と非正三法全環 C[[g,h,c]]/(cg²,hg³) を実ribbonで認証する。`sec:fivefold-qstar-boundary-negative-geometry` は負面から一般安定化Gaの新15成分を構成し、既知38成分との分離、b*/p_a/p_o/q*通過、通常定数交叉が全W0であることを証明する。`sec:fivefold-qstar-boundary-p1` は一般安定化S=ker(bρ)の正則15成分を構成し、既知トーラス型との分離とq*通過を証明する。これらは基礎40成分・rank4共通39成分を与える。`sec:fivefold-brho-constants` でS型の六次通常交叉・全正規化・導手・q*でのnodeを決定する。この40成分内ではQ000通過36・全W0包含31が正確である。次数零正規化の有限双有理延長によりS型自身がq*で二形式枝以上を持ち、他の成分も合わせると全Poisson完成の形式枝下界45を与える。`sec:fivefold-qstar-negative-local` はGa型一般全環を、零重みの実パラメータを保持して長さ10・CM型3・nil四乗零と決定する。
 
-`sec:fivefold-qstar-boundary-groups` の二実曲面と負面の節により、Sp1・既知トーラス型・新Ga成分に属する三つの指定15次元形式枝を得る。同じ九法座標で素idealと指定枝同士の交叉を決定し、各大域成分の他の形式枝は排除していない。`sec:fivefold-qstar-boundary-local` は八次初期式 x0^4 x7 x8³ を追加し、全接錐の必要台を五つの二平面へ絞る。S3の正負実曲面により四平面を指定枝で実現し、残るp+(x8)と全九法準素構造は未決である。`sec:fivefold-qstar-p1-local` の評価不変式によりP1は旧C15_brhoに属さない。同節は非直線性と全二法環を認識する補題も与える。
+`sec:fivefold-qstar-boundary-groups` の二実曲面と負面の節により、Sp1・既知トーラス型・新Ga成分に属する三つの指定15次元形式枝を得る。同じ九法座標で素idealと指定枝同士の交叉を決定し、各大域成分の他の形式枝は排除していない。`sec:fivefold-qstar-boundary-local` は八次初期式 x0^4 x7 x8³ を追加し、全接錐の必要台を五つの二平面へ絞る。S3の正負実曲面により四平面を指定枝で実現した。`sec:fivefold-bstar-residual-branch` は零パラメータを残す全相対消去と原点値40/9の終結式から、残るp+(x8)を接平面とする正則15形式枝を排除する。特異枝の接錐成分や既知平面への高次接触枝、全九法準素構造は未決である。`sec:fivefold-qstar-p1-local` の評価不変式によりP1は旧C15_brhoに属さない。同節は非直線性と全二法環を認識する補題も与える。
 
-`sec:fivefold-p1-component-exclusions` は正規根基shear・定数評価・一般被約性による全成分排除を証明する。`sec:fivefold-s-torus-components` はS固定全パラメータ族のJacobi因子分解と全normalizerの不変量から相異なるS1/S2の15次元成分を分離する。`sec:fivefold-p1-complete-local` は第三成分S3とCayley族による実有理退化を構成し、P1の全局所次元15、全環C[[14,u,v]]/(uv,v²)、唯一の通過大域成分S3、全準素分解・平方零nil・深さ14・Fitting特異部分を決定する。S3はb*・p_a・p_oも含み、各既知通過成分の下界は6。新三成分の通常定数交叉はいずれも全W0である。`sec:fivefold-s-fixed-decomposition` は全S固定部の被約17成分と飽和8成分を尽くし、新S4の一般全二重環とS5の一般正則性を証明する。`sec:fivefold-s-torus-moduli` は六S型の一般全同型・全群・商体、`sec:fivefold-s3-boundary` は第四指定15形式枝と五つの全交叉を決定する。`cor:fivefold-fortyfive-components` が現行の全下界45、rank4共通44、認証45内のQ000通過41・全W0包含36、q*形式枝下界45をまとめる。
+`sec:fivefold-p1-component-exclusions` は正規根基shear・定数評価・一般被約性による全成分排除を証明する。`sec:fivefold-s-torus-components` はS固定全パラメータ族のJacobi因子分解と全normalizerの不変量から相異なるS1/S2の15次元成分を分離する。`sec:fivefold-p1-complete-local` は第三成分S3とCayley族による実有理退化を構成し、P1の全局所次元15、全環C[[14,u,v]]/(uv,v²)、唯一の通過大域成分S3、全準素分解・平方零nil・深さ14・Fitting特異部分を決定する。S3はb*・p_a・p_oも含み、各既知通過成分の下界は6。新三成分の通常定数交叉はいずれも全W0である。`sec:fivefold-s-fixed-decomposition` は全S固定部の被約17成分と飽和8成分を尽くし、新S4の一般全二重環とS5の一般正則性を証明する。`sec:fivefold-s-torus-moduli` は六S型の一般全同型・全群・商体、`sec:fivefold-s3-boundary` は第四指定15形式枝と五つの全交叉を決定する。`sec:fivefold-s-pair-local` は旧型/S2・S1/S2の全nodeと全群、`sec:fivefold-s-intersections` はS3/S4・S4/S5の全(rz²)環とS4のt=1二重環、`sec:fivefold-s24-local` はS2/S4の全(jr,jz,z²)環を決定する。全て指定非零層の全126完成で、最後はCM型2・非Gorenstein、各通過成分は正確二つ。`cor:fivefold-fortyfive-components` が現行の全下界45、rank4共通44、認証45内のQ000通過41・全W0包含36、q*形式枝下界45をまとめる。
 
 残る核心はb*の全九法準素構造と全通過成分、S固定十六方向の全分解・境界、q*全相対環の準素分解・未知成分捕捉である。P1の全局所問題は解決済みであり、b*の全環と混同しない。
 

@@ -1,0 +1,300 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.57
+\section{\texorpdfstring{$S$}{S}型の単純枝と二重枝の全交叉環}
+\label{sec:fivefold-s-intersections}
+
+第\ref{sec:fivefold-s-fixed-decomposition}節の一般二重成分 $C^{S,4}_{15}$ が、
+$C^{S,3}_{15}$ および $C^{S,5}_{15}$ と交わる二つの非零パラメータ軌道を扱う。
+一般二重環を特殊点へ延長するのではなく、各交叉標本で全百二十六方向を再計算する。
+標準表示 $Q_3,Q_4,Q_5$ は式\eqref{eq:fivefold-s-moduli-Q3}--\eqref{eq:fivefold-s-moduli-Q5}、
+四変数族 $\Pi_4$ は式\eqref{eq:fivefold-s-fourth-family}による。
+
+\begin{theorem}\label{thm:fivefold-s-pair-full-completions}
+次の二族を考える。
+\begin{align}
+ q_{34}(u)&=Q_3(u,3u)=Q_4(-2,-u),&&u\ne0,
+       \label{eq:fivefold-s34-common-curve}\\
+ q_{45}(u)&=Q_5(u,3u/2)=\Pi_4(1,0,u/2,-u/2),&&u\ne0.
+       \label{eq:fivefold-s45-common-curve}
+\end{align}
+いずれの全非零パラメータについても、全Poissonスキームの完成局所環は
+\begin{equation}\label{eq:fivefold-s-pair-completion}
+ \widehat{\mathcal O}_{\mathcal P_5,q_{ab}(u)}
+ \simeq
+ \mathbb C[[s_1,\ldots,s_{14},r,z]]/(rz^2).
+\end{equation}
+$z=0$ の被約枝は $C^{S,4}_{15}$、$r=0$ の枝はそれぞれ
+$C^{S,3}_{15}$、$C^{S,5}_{15}$ である。
+表示点を通る大域成分はこの二つだけであり、
+各被約成分の完成全体は正則十五次元である。
+単純枝と二重枝の一般重複度は一と二である。
+
+二つの被約大域成分の通常のscheme論的交叉は、各表示点近傍で正則十四次元であり、
+その完成は十四次元 $H$ 軌道の完成に一致する。
+各非零パラメータ族は一つの $H$ 軌道に含まれる。
+\end{theorem}
+
+\subsection{\texorpdfstring{$i=0$}{i=0}を含む全固定チャート}
+
+係数座標 $(a,\ldots,p)$ は第\ref{sec:fivefold-s-fixed-decomposition}節と同じとする。
+特に $c=x_{43}$, $i=x_{73}$, $j=x_{75}$, $m=x_{93}$ である。
+\[
+ \Delta_0=c(c-i)(c+i),\qquad
+ D=cd-ce+2cm-di-ei
+\]
+とおく。
+
+\begin{lemma}\label{lem:fivefold-s-expanded-fixed-chart}
+$D(\Delta_0)$ 上の全三十九固定Jacobi式のイデアルは
+\begin{align}
+ a=b=g=h=o=j&=0,\notag\\
+ l&=m-\frac{i(d+e)}c,
+ & k=n&=\frac{3(cm-ie)}{i-c},\notag\\
+ f&=\frac{(d+m)(ce-cm+di+ei)}{(c+i)^2},
+ &p&=-\frac{i(d+m)(ce-cm+di+ei)}{c(c+i)^2}
+ \label{eq:fivefold-s-expanded-graph}
+\end{align}
+と一つの式
+\begin{equation}\label{eq:fivefold-s-expanded-residual}
+                        i(c+2i)(2c+i)D^2=0
+\end{equation}
+から生成される。ここでは $i$ を可逆にしていない。
+\end{lemma}
+\begin{proof}
+全固定イデアルには $ac,bc,ai+cg,-bi+ch,(c+i)j,co+fj$ が属するため、
+$\Delta_0$ を可逆にすると最初の六変数を消去できる。
+次に $cl-cm+di+ei$ と $c(k-n)$ から $l$ と $k=n$ を求め、
+係数 $i-c$ の線形式から表示した $k$ を得る。
+$cp+fi=0$ から $p=-fi/c$ とし、残る二次式を用いると
+\[
+       \frac{(c+i)^2}{c}f
+       -\frac{(d+m)(ce-cm+di+ei)}{c}=0
+\]
+となるので、$i$ で割らずに $f,p$ を解ける。
+
+全三十九式に同時代入すると、残差は全て零または
+\[
+              \frac{i(c+2i)(2c+i)D^2}{c(c-i)^2(c+i)^2}
+\]
+そのものとなり、非零残差が存在する。
+分母は $D(\Delta_0)$ 上の単元である。
+検証器は標準Euler模型から三十九式を再生成し、
+表示グラフと残差の分母を払ったイデアル $J$ に対して
+\[
+                         I_S:\Delta_0^\infty=J:\Delta_0^\infty
+\]
+を有理数体上のGr\"obner還元で両方向に確認する。
+従ってこれは被約台だけの等式ではなく全局所イデアルの等式である。
+\end{proof}
+
+この表示では各因子の大域帰属も直接確認できる。
+$D=0$ を解いて $m$ を消去すると、グラフ全体は $\Pi_4(c,i,d,e)$ に一致する。
+$c+2i=0$ 上では、shear $U_{24}(-m/i)$ と対角作用 $T_{1/i}$ によって
+$Q_3(d+2m,e+2m)$ へ移る。
+$i=0$ 上では、全グラフは式\eqref{eq:fivefold-s-fifth-family}の
+$\Pi_5(c,d,e,-3m)$ に一致する。
+これら三つの実際の全Euler族が、以下の局所枝の同定を与える。
+
+\subsection{全方向の同変消去と非零パラメータ全体}
+
+\begin{proof}[定理\ref{thm:fivefold-s-pair-full-completions}の証明]
+まず代表点 $q_{34}(1)$ と $q_{45}(2)$ を取る。
+残る固定座標 $(c,i,d,e,m)$ はそれぞれ
+\[
+                         (-2,1,1,3,0),\qquad(1,0,1,-1,-1)
+\]
+であり、$\Delta_0$ の値は $-6$ と $1$ である。
+全百二十六Euler方向に対するJacobi微分、十五Lie作用とスカラー作用を計算すると、
+両点とも
+\[
+ \dim T\mathcal P_5=16,\qquad
+ \dim Gq=13,\qquad\dim Hq=14,\qquad
+ \dim T\mathcal P_5^S=5
+\]
+を得る。全安定化Lie代数は $\operatorname{Lie}(S)$ である。
+
+両点で全非零 $S$ 重み接方向は正確に十一の根軌道方向からなり、
+九十九の非零重みJacobi像方向が残る。
+十一軌道方向・十六固定方向・九十九像方向の全百二十六方向への直和行列式は、順に
+\[
+                              -8640,\qquad -6912
+\]
+である。固定Jacobi微分の階数はいずれも十一である。
+全重み空間ごとの核次元と軌道階数の一致も検証し、
+非零小行列式から階数下界だけを得ているのではない。
+
+十一根部分群の実際の作用とこの線形補空間による写像は基点で\'etaleとなる。
+Schouten写像の同変性によって、十一軌道変数を全Jacobiイデアルから平滑因子として分離できる。
+九十九の非零重み像への同変射影を選び、対応する像変数を $w$ とする。
+残る十六変数は全て $S$ 固定なので、これら九十九式は $w=0$ 上で恒等的に零であり、
+$M(x,w)w$ と書ける。微分の可逆性から $M$ は基点で可逆であるため、
+これらの全イデアルは $(w)$ である。
+残る全方程式は十六固定方向の全 $I_S$ となる。
+従って全完成環は十一平滑因子と、補題\ref{lem:fivefold-s-expanded-fixed-chart}の全固定完成環との積である。
+
+第一の点では $r=c+2i$, $z=D$ とし、平滑固定座標として
+$i-1,d-1,e-3$ を取る。
+第二の点では $r=i$, $z=D$ とし、平滑固定座標として
+$c-1,d-1,e+1$ を取る。
+両方とも
+\[
+             m=\frac{z-cd+ce+di+ei}{2c}
+\]
+によって有理的に逆変換できる。
+新座標から $(c,i,d,e,m)$ へのJacobian行列式はそれぞれ $-1/(2c)$、$1/(2c)$ であり、
+基点で非零である。
+第一の点で残差は
+\[
+                      i(2c+i)\,rz^2
+\]
+となり、先頭係数の値は $-3$ である。
+第二の点では
+\[
+                      (c+2i)(2c+i)\,rz^2
+\]
+となり、先頭係数の値は $2$ である。
+従って全固定完成環は三平滑因子と $(rz^2)$ の商であり、
+十一軌道因子を戻して式\eqref{eq:fivefold-s-pair-completion}を得る。
+
+$r=0$ と $z=0$ は前述の実族から、それぞれ第三／第五成分と第四成分の枝である。
+後述の冗長でない準素分解から他の被約形式枝はない。
+両枝の大域帰属は相異なっているから、完備化の忠実平坦性により、
+通過大域成分も正確にこの二つとなる。
+それぞれの被約成分の完成全体は一つの正則十五次元枝である。
+
+最後に、$T_\chi=\operatorname{diag}(1,1,\chi,1,1)$ とすると、
+全Euler係数の恒等式として
+\[
+ T_{1/\sigma}^{*}(\sigma q_{34}(1))=q_{34}(\sigma),\qquad
+ T_{1/\sigma}^{*}(\sigma q_{45}(2))=q_{45}(2\sigma)
+\]
+が成り立つ。ここで $\sigma\ne0$ であり、左辺は $H$ の実際の作用である。
+従って全非零パラメータへ同じ全局所環を移せる。
+被約二成分の交叉は後述のとおり正則十四次元である。
+共通点の $H$ 軌道は交叉に含まれ、その次元も十四なので、交叉の完成は軌道の完成に一致する。
+\end{proof}
+
+\subsection{準素構造・nilradicalと二種類の交叉}
+
+\begin{proposition}\label{prop:fivefold-s-pair-primary-intersections}
+$A=\mathbb C[[s_1,\ldots,s_{14},r,z]]$ とおく。
+定理\ref{thm:fivefold-s-pair-full-completions}の両環に対して、
+冗長でない全準素分解と根基は
+\[
+             (rz^2)=(r)\cap(z^2),\qquad
+             \sqrt{(rz^2)}=(rz)=(r)\cap(z)
+\]
+である。埋込素は存在しない。
+全nilradicalは $\overline{rz}$ で生成され、平方零であり、
+\[
+               \operatorname{Ann}_{A/(rz^2)}(\overline{rz})=(z)
+\]
+を満たす。従ってnilradicalは被約第四成分の正則環 $A/(z)$ 上の自由階数一加群である。
+
+二つの被約大域成分の通常の交叉と、二つのprimary部分の交叉はそれぞれ
+\[
+ \frac{A}{(r)+(z)}\simeq\mathbb C[[s_1,\ldots,s_{14}]],\qquad
+ \frac{A}{(r)+(z^2)}\simeq\mathbb C[[s_1,\ldots,s_{14},z]]/(z^2)
+\]
+となる。前者は正則、後者はその平方零二重構造である。
+被約二枝の和集合の全環は $A/(rz)$ で、両正則枝は横断的に交わる。
+
+元の全Poisson環は次元十五、接次元十六、depth十五、Hilbert--Samuel重複度三であり、
+Cohen--MacaulayかつGorensteinな超曲面である。
+\end{proposition}
+\begin{proof}
+$(r)$ は素、$(z^2)$ は $(z)$ 準素である。
+両生成元は独立な座標なので、二つのイデアルの交叉は積に等しく、表示した準素分解を得る。
+どちらを除いても交叉が大きくなるため冗長でない。
+根基の計算も同様である。
+
+$rz\notin(rz^2)$ だが $(rz)^2\in(rz^2)$ である。
+正則整域 $A$ で $rz$ を約分すれば
+$h\,rz\in(rz^2)\Longleftrightarrow h\in(z)$ となり、零化イデアルと自由階数一の記述を得る。
+交叉の表示は各定義イデアルの和を取れば従う。
+ここでprimary部分の二重交叉を、被約大域成分同士の通常交叉と取り違えない。
+
+全環は十六次元正則局所環の非零一元による商なので、
+次元・depthは十五で、Cohen--MacaulayかつGorensteinである。
+定義式の最低次数は三であり、随伴次数付き環のHilbert級数は
+\[
+                       \frac{1+t+t^2}{(1-t)^{15}}
+\]
+となる。従って接次元十六、Hilbert--Samuel重複度三を得る。
+全準素イデアルの交叉、nil生成元の積、零化イデアルと二種類の交叉は
+検証器でも有理数体上の有限イデアル演算として確認する。
+\end{proof}
+
+\subsection{第四族の \texorpdfstring{$t=1$}{t=1} における全二重環}
+
+\begin{corollary}\label{cor:fivefold-s4-t-one-double}
+全 $u\ne0$ に対して、$Q_4(1,u)$ を通る大域成分は $C^{S,4}_{15}$ だけであり、
+全完成局所環は
+\[
+          \widehat{\mathcal O}_{\mathcal P_5,Q_4(1,u)}
+          \simeq\mathbb C[[s_1,\ldots,s_{15},z]]/(z^2)
+\]
+である。被約成分の完成全体は正則十五次元で、全環の重複度は二である。
+\end{corollary}
+\begin{proof}
+この点では $c=i=1$ なので、先の $c-i$ を可逆にするチャートは使えない。
+代わりに $c(c+i)\ne0$ 上で $k$ を残し、同じ全三十九式から
+\[
+ m=\frac{ie}{c}+\frac{(i-c)k}{3c},\qquad
+ l=-\frac{id}{c}+\frac{(i-c)k}{3c},\qquad n=k
+\]
+と消去する。$a=b=g=h=o=j=0$ と $f,p$ の式は
+\eqref{eq:fivefold-s-expanded-graph}と同じで、右辺の $m$ を上式へ置き換える。
+$Y=3(d-e)-2k$ とおくと、全三十九式の残差は零または
+\[
+              \frac{i(c+2i)(2c+i)Y^2}{9c(c+i)^2}
+\]
+であり、両者の局所イデアルの一致を $c(c+i)$ による飽和でも検証する。
+ここでは $c-i$ を可逆にしていない。
+
+$Q_4(1,1)$ では $(c,i,d,e,k)=(1,1,2,0,3)$ である。
+$(c-1,i-1,d-2,e,Y)$ は正則局所座標で、
+$k=(3d-3e-Y)/2$ による逆座標Jacobianは $-1/2$ である。
+$i(c+2i)(2c+i)$ の値は九であるから、全固定完成環は四平滑因子と $Y^2=0$ からなる。
+$Y=0$ 上の全グラフは $\Pi_4(c,i,d,e)$ に一致する。
+
+この標本で全接・$G/H$ 軌道次元は $16,13,14$、固定Jacobi階数は十一である。
+十一根軌道・十六固定・九十九非零像方向の全直和行列式は $-2304\ne0$ であり、
+全非零重み接方向は軌道方向である。
+従って先の同変陰関数法により十一平滑因子を戻し、主張する全環を得る。
+被約形式枝は一つだけで、その実際の全族が第四族であることから、
+全通過成分も $C^{S,4}_{15}$ の一つだけとなる。
+全Euler恒等式
+\[
+                    T_{1/\sigma}^{*}(\sigma Q_4(1,1))=Q_4(1,\sigma)
+\]
+によって、全 $u\ne0$ へ結論を移せる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-s4-special-parameters}
+$Q_4(t,u)$ の全 $u\ne0$ に対して、次の特別値で全完成環と全通過成分が決まる。
+表中の $14$、$15$ はそれぞれ独立な平滑変数の個数を表す。
+\[
+\begin{array}{c|c|c}
+ t&\text{全完成環}&\text{全通過大域成分}\\ \hline
+ 0&\mathbb C[[14,r,z]]/(rz^2)&C^{S,4}_{15},\ C^{S,5}_{15}\\
+ -2,\ -1/2&\mathbb C[[14,r,z]]/(rz^2)&C^{S,3}_{15},\ C^{S,4}_{15}\\
+ -1&\mathbb C[[14,r,z,j]]/(jr,jz,z^2)&C^{S,2}_{15},\ C^{S,4}_{15}\\
+ 1&\mathbb C[[15,z]]/(z^2)&C^{S,4}_{15}
+\end{array}
+\]
+\end{corollary}
+\begin{proof}
+$t=-2,1$ は既に証明した。$t=-1$ は定理\ref{thm:fivefold-s24-full-local}による。
+残る二値には、全Euler係数で成立する次の実際の群作用の恒等式を使う。
+\begin{align*}
+ U_{24}(u)^*w^*Q_5(-2u,-3u)&=Q_4(0,u),\\
+ T_{-1/2}^*U_{24}(u/2)^*w^*Q_3(u,3u)&=Q_4(-1/2,u).
+\end{align*}
+ここで $w$ は第\ref{sec:fivefold-s-torus-moduli}節のWeyl元である。
+従って、それぞれ既に決定した第四／第五交叉と第三／第四交叉へ移る。
+\end{proof}
+
+本節の結論は指定した全非零パラメータ軌道と、その $H$ 共役に関する。
+$u=0$、表中以外の全 $t$ にわたる一様性、および他の $S$ 型境界の全完成環は主張しない。
+扱った交叉と二重層は既知成分上のものであり、大域成分数を増やすものではない。

@@ -1,0 +1,212 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.57
+\section{第二・第四S型の交叉と非Gorensteinな全局所環}
+\label{sec:fivefold-s24-local}
+
+本節では標準表示 $Q_4(t,a)$ の $t=-1$ を扱う。
+この交叉は二つの被約枝と一般重複度一・二を持つが、
+第\ref{sec:fivefold-s-intersections}節の超曲面型とは異なる全局所環を持つ。
+固定座標 $a,\ldots,p$ と標準表示のパラメータを区別するため、後者を $u$ と書く。
+
+\begin{theorem}\label{thm:fivefold-s24-full-local}
+全ての $u\ne0$ に対して
+\begin{equation}\label{eq:fivefold-s24-entire-ring}
+ \widehat{\mathcal O}_{\mathcal P(Y_5),Q_4(-1,u)}
+ \simeq\mathbb C[[s_1,\ldots,s_{14},r,z,j]]/(jr,jz,z^2).
+\end{equation}
+この点を通る大域成分は正確に $C^{S,2}_{15}$ と $C^{S,4}_{15}$ であり、
+両被約成分の完成全体は正則十五次元である。
+全環の次元は十五、接次元は十七、深さは十五、Hilbert--Samuel重複度は三である。
+Cohen--Macaulay型は二で、Gorensteinではない。
+\end{theorem}
+
+\subsection{全固定イデアルの別の開表示}
+
+\begin{lemma}\label{lem:fivefold-s24-exact-chart}
+固定十六座標の開集合
+\[
+ U=c i(c-i)(ci+j^2)(c+2i)(2c+i)\ne0
+\]
+において、全固定イデアル $I_S$ は次の消去グラフと
+三式 $(jr,jz,z^2)$ から生成される。
+\begin{align*}
+ a=b=g=h&=0,&o&=-\frac{fj}{c},&p&=-\frac{fi}{c},\\
+ l&=m-\frac{i(d+e)}c,&
+ n&=\frac{3cm-3ie-j(d+e)}{i-c},&
+ k&=n-\frac{j(d+e)}c,\\
+ f&=-\frac{c(e-2d+k)(l+2m+n)}{ci+j^2}.&&&&
+\end{align*}
+残る六座標は $(c,d,e,i,j,m)$ であり、
+\[
+ r=c+i,\qquad z=2c(d+m)-(c+i)(d+e)
+\]
+によって $(c,d,e,r,z,j)$ へ正則に変換できる。
+\end{lemma}
+\begin{proof}
+全三十九式を固定して番号 $0,\ldots,38$ を付ける。
+検証器は順に
+\[
+ (a,38),(b,37),(g,35),(h,34),(o,29),(p,30),
+ (l,33),(k,32),(n,12),(f,7)
+\]
+の変数・式を用いて消去する。各段階の係数は $U$ 上の単元であり、
+最後の式は、それ以前の消去後に
+\[
+ \frac{ci+j^2}{c}f+(e-2d+k)(l+2m+n)=0
+\]
+となる。従ってこの手順は全イデアルを保つ可逆な操作である。
+
+残る第十四式と第九式はそれぞれ $j(c+i)$ と $j(d+m)$ となる。
+\[
+ jz=2c\,j(d+m)-(d+e)j(c+i)
+\]
+なので、これらは $(jr,jz)$ と同じイデアルを生成する。
+第六式は、この二式を法として
+\begin{equation}\label{eq:fivefold-s24-square-unit}
+ -\frac{i(c+2i)(2c+i)}{c(c-i)^2(ci+j^2)}z^2
+\end{equation}
+となる。係数は $U$ 全体で単元である。
+全三十九式の代入後の分子を $(jr,jz,z^2)$ で還元すると全て零となることも確認する。
+以上で全イデアルの両包含を得る。
+座標変換の逆は
+\[
+ i=r-c,\qquad m=\frac{z+r(d+e)}{2c}-d
+\]
+であり、ヤコビアンの行列式は $-1/(2c)$ である。
+\end{proof}
+
+\subsection{全百二十六方向への復元}
+
+\begin{proof}[定理\ref{thm:fivefold-s24-full-local}の局所環と帰属の証明]
+まず $u=1$ の代表を取る。Euler係数は
+\[
+ -E_{43}-2E_{52}-E_{54}+E_{73}
+ +3E_{77}-2E_{82}+3E_{95}-E_{102}
+\]
+である。この点で $U=2$、式\eqref{eq:fivefold-s24-square-unit}の係数は $1/4$ となる。
+全接・$G$ 軌道・$H$ 軌道の次元は $17,13,14$、
+全 $G$ 安定化Lie代数は正確に $\operatorname{Lie}(S)$ である。
+全三法方向は $S$ 固定で、非零 $S$ 重みの接方向は全て群軌道方向である。
+
+十一非零重み軌道方向、十六固定Euler方向、九十九非零重み像方向は
+全百二十六方向の直和を与え、その行列式は $-17280$ である。
+固定Jacobi微分の階数は十である。
+実際の十一根部分群の作用と線形補空間によって定める写像は基点で\'etaleとなる。
+非零重み像への九十九Jacobi式は、像変数を零にした固定部分上で恒等的に消える。
+像変数に関する微分が可逆なので、これらは全イデアルとして九十九像変数を消去する。
+従って全完成環は、全固定環へ十一平滑変数を加えたものである。
+補題\ref{lem:fivefold-s24-exact-chart}の六変数のうち $(c,d,e)$ は平滑変数なので、
+式\eqref{eq:fivefold-s24-entire-ring}を得る。
+
+固定部分の被約枝 $(j,z)$ と $(r,z)$ は、それぞれ
+第\ref{sec:fivefold-s-fixed-decomposition}節の素イデアル $P_{12}$ と $P_{15}$ に入る。
+検証器は消去グラフへの全生成元の代入を確認する。
+両枝は自由四座標のグラフであり、既知の四次元固定成分の開部分に一致する。
+従って全被約枝の大域帰属は $C^{S,4}_{15}$ と $C^{S,2}_{15}$ である。
+全完成環にはこの二つ以外の最小素がないので、通過大域成分もこの二つだけとなり、
+各被約成分の完成全体は正則十五次元である。
+
+最後に、スカラー $\sigma$ とトーラス指標 $\chi=\sigma^{-1}$ の合成が
+\[
+ Q_4(-1,1)\longmapsto Q_4(-1,\sigma)
+\]
+を与えることを全Euler係数の恒等式として確認する。
+従って $u\ne0$ は全て同じ $H$ 軌道であり、結論は全非零パラメータで成立する。
+$u=0$ への延長は主張しない。
+\end{proof}
+
+\subsection{準素構造と二種類の二重交叉の違い}
+
+\begin{proposition}\label{prop:fivefold-s24-primary}
+式\eqref{eq:fivefold-s24-entire-ring}の全準素分解は
+\[
+ (jr,jz,z^2)=(r,z)\cap(j,z^2)
+\]
+であり、埋込associated primeはない。
+nilradicalは $(z)$、その零化イデアルは $(j,z)$ である。
+従ってnilは平方零で、被約 $C^{S,4}_{15}$ の完成上自由階数一となる。
+二つの被約成分の通常交叉も、二つのprimary成分の通常交叉も
+$\mathbb C[[s_1,\ldots,s_{14}]]$ である。
+\end{proposition}
+\begin{proof}
+表示した交叉等式は単項式イデアルの直接計算であり、二つのprimary成分は冗長でない。
+nilとその零化イデアルも単項式の割算から従う。
+二primaryイデアルの和は $(r,z,j)$ である。
+
+横断環では $r+j$ が両最小素を避けるため非零因子であり、その商は
+\[
+ \mathbb C[[r,z]]/(r^2,rz,z^2)
+\]
+となる。このArtinian環は長さ三、socle基底 $(r,z)$ を持つ。
+よって元の一次元横断環はCohen--Macaulay、型二、重複度三である。
+十四平滑因子を戻すと定理の残る数値を得る。
+検証器はHilbert--Burch行列
+\[
+ \begin{pmatrix}z&0\\-r&z\\0&-j\end{pmatrix}
+\]
+の二次小行列式とsyzygyも照合する。
+\end{proof}
+
+\begin{remark}
+$S3/S4$ と $S4/S5$ の全環 $(rz^2)$ も、
+二被約枝が正則で一般重複度一・二という点では同じである。
+しかしそこでは全接次元は十六、環はGorenstein、
+二primary成分の交叉には横断長さ二が残る。
+本節では接次元十七、CM型二で、primary交叉は被約である。
+被約交叉図と各成分の一般重複度だけでは、全スキームの貼り合わさり方は定まらない。
+\end{remark}
+
+\subsection{第四族の二つの特別値における全安定化群}
+
+\begin{corollary}\label{cor:fivefold-s4-special-full-groups}
+$t\in\{-1,1\}$, $u\ne0$ に対して
+\[
+ \Stab_G(Q_4(t,u))=S,\qquad
+ \Stab_H(Q_4(t,u))=S\rtimes\mu_2
+\]
+である。非自明な有限成分のPoisson倍率は $-1$ であり、
+$S(s,v)$ の被覆パラメータへの共役作用は $(s,v)\mapsto(s^{-1},v)$ である。
+\end{corollary}
+\begin{proof}
+$t=-1$ は本節、$t=1$ は系\ref{cor:fivefold-s4-t-one-double}の
+全Lie計算により、全 $G$ 安定化群の単位成分が正確に $S$ である。
+従って補題\ref{lem:fivefold-s-moduli-transporter}により全同型を全正規化群へ還元できる。
+$x_{73}=1$, $x_{93}=0$ による中央化群の標準化は一意であり、
+残余Weyl作用と正規化スカラー作用は
+\[
+ (t,u)\longmapsto(t^{-1},-u),\qquad
+ (t,u)\longmapsto(t,\sigma u)
+\]
+である。この式自体は $t=\pm1$ でも有効である。
+$u\ne0$ なので、$G$ のWeyl側に固定元はなく、
+$H$ の中央化群側では $\sigma=1$、Weyl側では $\sigma=-1$ に限られる。
+従って $G$ の全群は $S$、$H/S$ は正確に二元である。
+
+分裂を具体的に確認する。$\iota=\sqrt{-1}$ と置き、
+添字の符号を $t$ の値に対応させて
+\[
+ \eta_- =\operatorname{diag}(1,-\iota,\iota,1,\iota)w,
+ \qquad
+ \eta_+ =\operatorname{diag}(1,\iota,\iota,1,-\iota)wU_{24}(2u)
+\]
+とする。全Euler係数の恒等式と行列計算により
+\[
+ \eta_\pm^*Q_4(\pm1,u)=-Q_4(\pm1,u),\qquad
+ \eta_\pm^2=-I_5,\qquad
+ \eta_\pm S(s,v)\eta_\pm^{-1}=S(s^{-1},v)
+\]
+が成り立つ。従ってPoisson倍率 $-1$ と組み合わせれば、
+射影群で位数二の有限生成元を得る。
+これは分裂した半直積とその作用を与える。
+結論はこの二つの特別値と $u\ne0$ に限り、$u=0$ へは延長しない。
+\end{proof}
+
+全三十九式、単元pivot列、全百二十六階数証明書、準素計算は、
+次の検証器で再生成し、証明書と完全比較する。
+\begin{flushleft}\small
+\path{scripts/verify_fivefold_s24_local.py}\\
+\path{certificates/fivefold_s24_local.json}
+\end{flushleft}
+有限jet、固定部分だけの次元推定、又は一般点の厚みの外挿は用いない。
+二つの特別値の全有限群は、記号変数 $u$ を残した全Euler恒等式と
+$\mathbb Q(\sqrt{-1})$ 上の行列計算で独立に再検算する。

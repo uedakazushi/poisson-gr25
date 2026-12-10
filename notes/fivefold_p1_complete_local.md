@@ -1,6 +1,6 @@
 # P1の全局所環と第三の新S型成分
 
-2026-12-10 / v0.56
+2026-12-10 / v0.57
 
 ## 確定した結論
 
@@ -52,4 +52,4 @@ python scripts/verify_fivefold_p1_complete_local.py
 
 [検証器](../scripts/verify_fivefold_p1_complete_local.py)・[証明書](../certificates/fivefold_p1_complete_local.json)はmainの入力のみを用いる。新S1/S2の[ノート](fivefold_s_torus_components.md)と、全normalizerの証明を併用する。生成・通常照合と独立点検の実施状況はREPRODUCIBILITY.mdへ記録する。形式証明器による認証ではない。
 
-b*におけるS3の一つの正則15形式枝と既知五枝との全交叉は [S3境界枝](fivefold_s3_boundary.md)、全S固定16方向39式の被約17成分・飽和8成分は [全固定分解](fivefold_s_fixed_decomposition.md)、六S型の一般同型・全群・商体は [一般モジュライ](fivefold_s_torus_moduli.md) で決定した。全S3完成の単枝性、全九法準素構造、S4/S5の境界、特殊層の群・葉は未決である。
+b*におけるS3の一つの正則15形式枝と既知五枝との全交叉は [S3境界枝](fivefold_s3_boundary.md)、全S固定16方向39式の被約17成分・飽和8成分は [全固定分解](fivefold_s_fixed_decomposition.md)、六S型の一般同型・全群・商体は [一般モジュライ](fivefold_s_torus_moduli.md) で決定した。六S型の五つの非零交叉層は [二node](fivefold_s_pair_local.md)・[二重交叉](fivefold_s_intersections.md)・[S2/S4](fivefold_s24_local.md) で全環を決定した。b*の残る平面の正則枝実現は [排除済み](fivefold_bstar_residual_branch.md)。全S3完成の単枝性、全九法準素構造、零境界、その他の特殊層の群・葉は未決である。

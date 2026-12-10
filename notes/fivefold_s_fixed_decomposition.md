@@ -1,6 +1,6 @@
 # S 固定全根基・被約飽和と二つの新成分
 
-2026-12-10 / v0.56
+2026-12-10 / v0.57
 
 証明の正本は `papers/sections/fivefold-s-fixed-decomposition.tex`。全式・有限認証は `scripts/verify_fivefold_s_fixed_decomposition.py` と `certificates/fivefold_s_fixed_decomposition.json`。本ノートは再開に必要な座標と未解決点をまとめる。
 
@@ -78,3 +78,7 @@ python scripts/verify_fivefold_s_fixed_decomposition.py --singular /path/to/Sing
 `Singular` が PATH にあれば `--singular` は不要。配布済み runtime を使う場合はその共有ライブラリのディレクトリを LD_LIBRARY_PATH に加える。証明書再生成時のみ `--write`。標準 Euler 模型から全39式と全126階数を再計算し、通常実行では既存証明書と完全一致を検証する。今回の検証は exact QQ の計算・原稿の同変復元証明であり、形式証明器による検証ではない。
 
 次は、S3/S4 の `D=0,c+2i=0` 交叉、`ci(c−i)(c+i)=0` の外側、さらに17素の境界における全準素構造・埋込素を扱う。全根基の尽性と一般環を、これら全特殊層の厚みや他の大域成分の不存在へ外挿しない。
+
+## 非零境界層の全完成環への接続
+
+[旧型/S2・S1/S2](fivefold_s_pair_local.md)、[S3/S4・S4/S5とS4特別値](fivefold_s_intersections.md)、[S2/S4](fivefold_s24_local.md) は全126方向の完成環を決定した。指定五交叉層とS4のt=1を一般点の結論から外挿せず、全固定idealの別pivotと全同変分解で証明している。零パラメータと表示族外は未決である。

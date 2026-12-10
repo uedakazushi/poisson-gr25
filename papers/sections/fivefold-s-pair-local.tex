@@ -1,0 +1,278 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.57
+\section{\texorpdfstring{$S2$}{S2}に沿う二つの被約交叉の全局所環}
+\label{sec:fivefold-s-pair-local}
+
+標準族 $Q_0,Q_1,Q_2$ は
+式\eqref{eq:fivefold-s-moduli-Q0}--\eqref{eq:fivefold-s-moduli-Q2}による。
+本節では、$C^{S,2}_{15}$ が $C^{S,1}_{15}$ および旧 $C^{b\rho}_{15}$ と交わる
+二つの十四次元軌道における全Poisson完成環を決める。
+固定部分の二枝表示だけで結論せず、全百二十六方向の同変分解を用いる。
+
+\begin{theorem}\label{thm:fivefold-s-two-full-nodes}
+次の二族を考える。
+\begin{align}
+ q_{12}(\delta)&=Q_1(\delta,0)=Q_2(1,\delta),&&\delta\ne0,
+       \label{eq:fivefold-s12-node-family}\\
+ q_{02}(\alpha)&=Q_0(\alpha,-6\alpha),&&\alpha\ne0.
+       \label{eq:fivefold-s02-node-family}
+\end{align}
+いずれの全非零パラメータについても
+\begin{equation}\label{eq:fivefold-s-two-node-ring}
+ \widehat{\mathcal O}_{\mathcal P_5,q}
+ \simeq \mathbb C[[s_1,\ldots,s_{14},x,y]]/(xy)
+\end{equation}
+である。通過する大域成分は、第一族では正確に
+$C^{S,1}_{15},C^{S,2}_{15}$、第二族では正確に
+$C^{b\rho}_{15},C^{S,2}_{15}$ の二つである。
+各被約大域成分の完成全体は正則十五次元であり、
+通常のscheme論的交叉の完成は正則十四次元である。
+この交叉の完成は、共通の十四次元 $H$ 軌道の完成に一致する。
+
+さらに、$kr(u-v)\ne0$, $r^2=1$, $F=0$ を満たす
+全ての $\Theta(k,r,u,v,z)$ は第一族と同じ一つの $H$ 軌道に属する。
+第二族の全 $\alpha\ne0$ も一つの $H$ 軌道に属する。
+従って、式\eqref{eq:fivefold-s-two-node-ring}は両者の指定した非零層全体で成立する。
+\end{theorem}
+
+第二族が $C^{S,2}_{15}$ にも属することは、実際の多項式族で確認できる。
+$Q_2(r,\delta)$ の全Euler表示は
+\[
+ -rE_{43}+\frac\delta2E_{45}-\frac\delta2E_{52}
+ +rE_{73}+E_{75}+\frac{3\delta}{2}(E_{77}+E_{95})
+ -\frac\delta2(E_{82}+E_{93})
+\]
+であり、$r=0$ へ延びる。
+その値は $Q_2(0,-2\alpha)=Q_0(\alpha,-6\alpha)$ である。
+以下では、この曲線だけでなく各点の全局所枝を同定する。
+
+\subsection{二つの全固定イデアルの単元消去}
+
+固定十六座標 $(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p)$ は
+第\ref{sec:fivefold-s-fixed-decomposition}節と同じ順とし、
+特に $i=x_{73}$, $j=x_{75}$, $o=x_{97}$ とする。
+本節の $k$ は係数 $x_{77}$ であり、$\Theta$ の第一パラメータとは異なる。
+
+\begin{lemma}\label{lem:fivefold-s12-full-fixed-chart}
+$ij\ne0$ 上で、全固定Jacobiイデアルは
+\begin{align*}
+ a=b=g=h&=0,&c&=-i,&f=p&=\frac{io}{j},\\
+ l&=e,&m&=-d,&
+ k&=\frac{3(d-e)+(d+e)j/i}{2},\qquad
+ n=\frac{3(d-e)-(d+e)j/i}{2}
+\end{align*}
+と一つの式
+\begin{equation}\label{eq:fivefold-s12-fixed-residual}
+                  (i^2-j^2)\bigl(4i^2o+j(d+e)^2\bigr)=0
+\end{equation}
+から生成される。この表示は全イデアルの等式である。
+従ってこの開集合では全固定スキームが
+$\Theta(j,i/j,d,e,o)$ の族と正確に一致する。
+\end{lemma}
+
+\begin{proof}
+全三十九式を用いて、まず $c,a,b,g,h,f,p$ を順に消去する。
+それぞれの線形pivotは
+\[
+                         j,-i,-i,j,j,j,j
+\]
+である。次に $m,k,l,n$ を順に消去し、pivotは
+$j,-i,j,2i$ となる。全て指定開集合上の単元であり、
+式を商イデアルの中で解く操作は各段階で可逆である。
+全三十九式を最終表示に代入すると、非零の残差は正確に一つだけで、
+\[
+                \frac{(i^2-j^2)(4i^2o+j(d+e)^2)}{4i^2j}
+\]
+となる。これで全イデアルの両包含が従う。
+検証器は元の式の番号、各段階の式、単元pivot、解を記録し、
+前段階までの代入と最後の全三十九式の代入を全て再計算する。
+\end{proof}
+
+旧成分との交叉には $i=0$ を含む別の開集合が必要である。
+
+\begin{lemma}\label{lem:fivefold-s02-full-fixed-chart}
+$\Delta_b=j(j-i)(j+i)$ とし、$T=k-n$, $K=k+n+6m$ と置く。
+$D(\Delta_b)$ 上で全固定イデアルは
+\begin{align*}
+ a=b=g=h&=0,&c&=-i,&d&=-m,\\
+ e=l&=m+\frac{iT}{j},& f=p&=\frac{io}{j},&
+ o&=\frac{j(l+2m+k)(l+2m+n)}{j^2-i^2}
+\end{align*}
+と一つの式
+\begin{equation}\label{eq:fivefold-s02-fixed-residual}
+                          i(jK+3iT)=0
+\end{equation}
+から生成される。ここでは $i$ を可逆にしていない。
+\end{lemma}
+
+\begin{proof}
+$c,a,b,g,h,d,l,e,f,p,o$ の順に消去する。
+最初のpivotは $j$、次の二つは $i-j$、
+その後の七つは $j$、最後の $o$ のpivotは $(i^2-j^2)/j$ である。
+$a$ の消去式は二つの元のJacobi式の差から得る。
+これらは全て $D(\Delta_b)$ 上の単元であり、各段階で全イデアルを保つ。
+最後の $o$ の解を含めて全三十九式へ代入すると、
+非零残差は二つあり、両方とも $i(jK+3iT)/j$ である。
+従って同じ単元消去の論法から主張する全イデアルの等式を得る。
+\end{proof}
+
+これらのチャートでは、枝の帰属も全Euler族から決まる。
+第一チャートの $i=j$ は $S1$、$4i^2o+j(d+e)^2=0$ は $S2$ の族である。
+第二チャートの $i=0$ は、$T_{1/j}$ で標準化すると旧族
+$\Pi(m,k,n)$ になる。
+$jK+3iT=0$ の枝では、$i\ne0$ の稠密開で
+\[
+          \Theta\left(j,\frac ij,-m,m+\frac{iT}{j},-\frac{T^2}{4j}\right)
+\]
+に一致するので、その閉包は $S2$ の枝である。
+この同定は安定化Lie代数の型の一致だけからの推論ではない。
+
+\subsection{全百二十六方向の復元と一様性}
+
+\begin{proof}[定理\ref{thm:fivefold-s-two-full-nodes}の証明]
+代表点として $q_{12}(2)$ と $q_{02}(1)$ を取る。
+全Jacobi微分と全群作用の計算は次の通りである。
+\[
+\begin{array}{c|c|c|c}
+\text{点}&(\dim T,\dim Gq,\dim Hq)&
+\text{全 }H\text{ 法方向の代表}&11+16+99\text{ 分解の行列式}\\\hline
+q_{12}(2)&(16,13,14)&E_{73}-E_{43},\ E_{54}+E_{97}+E_{102}&-6912\\
+q_{02}(1)&(16,13,14)&E_{73}-E_{43},\ E_{77}&6912
+\end{array}
+\]
+両点の全 $G/H$ 安定化Lie代数は正確に $\operatorname{Lie}S$ である。
+固定Jacobi微分の階数は十一であり、非零小行列式はそれぞれ $8192$, $384$ となる。
+全ての非零 $S$ 重みについて、接核は正確に実際の軌道方向に一致する。
+
+従って、十一の非零重み根軌道方向、十六の固定Euler方向、
+九十九の非零重みJacobi像方向で全百二十六方向を分けられる。
+実際の十一根部分群の作用による写像は基点で\'etaleとなり、
+全Jacobiイデアルから十一軌道変数を平滑因子として分離できる。
+残る九十九像変数を $w$ とし、その像への $S$ 同変射影を選ぶ。
+対応する九十九式は、残りの十六変数が全て $S$ 固定であることから
+$w=0$ 上で恒等的に零となり、$M(v,w)w$ と書ける。
+$M$ は基点で可逆なので、それらの全イデアルは $(w)$ に等しい。
+よって残る全方程式は、補題で求めた全十六固定方向のイデアルそのものである。
+
+第一の点では、新座標を
+\[
+ h_+=d+e,\quad\delta=d-e,\quad
+ x=i/j-1,\quad y=4i^2o/j+(d+e)^2
+\]
+とし、$j$ を残す。逆変換は
+\[
+ i=j(1+x),\qquad d=(h_++\delta)/2,\qquad
+ e=(h_+-\delta)/2,\qquad
+ o=\frac{y-h_+^2}{4j(1+x)^2}
+\]
+である。式\eqref{eq:fivefold-s12-fixed-residual}は
+$j^3x(x+2)y$ となり、$j$ と $x+2$ は基点で単元である。
+固定完成環は三平滑因子と $(xy)$ の商になる。
+第二の点では $j,m,T$ を残し、
+\[
+                     x=i,\qquad y=jK+3iT
+\]
+とすれば、$K=(y-3xT)/j$ と $k,n=(K-6m\pm T)/2$ で逆変換できる。
+残差は正確に $xy$ である。
+十一軌道因子を戻すと、両方で式\eqref{eq:fivefold-s-two-node-ring}を得る。
+
+二つの固定枝の全Euler同定により、二つの形式最小素は主張する相異なる大域成分へ収縮する。
+後述の $(xy)=(x)\cap(y)$ によって他の形式最小素はなく、
+完備化の忠実平坦性から他の通過大域成分もない。
+各大域成分の完成全体は、それぞれ一つの正則十五次元枝である。
+
+最後に一様性を確認する。
+$\Theta$ の交叉層では、shear $\tau=(u+v)/(2rk)$ と $\chi=1/k$ により
+$Q_2(r,u-v)$ となる。$r=-1$ ならさらに $w$ を作用させると
+$Q_2(1,r(u-v))$ となる。
+Poissonスカラー $\sigma=2/(r(u-v))$ と $\chi=1/\sigma$ により
+$q_{12}(2)$ を得る。この等式は全Euler係数で成立する。
+
+第二チャートの交叉 $i=K=0$, $jm\ne0$ では、
+$\tau=T/(2j)$ と $\chi=1/j$ により $q_{02}(m)$、
+さらに $\sigma=1/m$, $\chi=m$ により $q_{02}(1)$ となる。
+従って両方とも指定した全非零層が一つの $H$ 軌道である。
+二枝の通常交叉は次の命題により正則十四次元となり、
+そこに含まれる $H$ 軌道も十四次元なので、その完成に一致する。
+\end{proof}
+
+\subsection{準素分解・正規化・全安定化群}
+
+\begin{proposition}\label{prop:fivefold-s-node-primary}
+$A=\mathbb C[[s_1,\ldots,s_{14},x,y]]$ と置く。
+両交叉の全準素分解は
+\[
+                          (xy)=(x)\cap(y)
+\]
+であり、全環は被約、埋込素を持たない。
+二つの大域成分の完成は $A/(x)$ と $A/(y)$、
+通常交叉の完成は $A/(x,y)=\mathbb C[[s_1,\ldots,s_{14}]]$ である。
+全環の特異部分スキームも $(x,y)$ で定義される。
+
+完成環の正規化は
+\[
+ \mathbb C[[s_1,\ldots,s_{14},x]]
+ \oplus\mathbb C[[s_1,\ldots,s_{14},y]]
+\]
+であり、導手は $(x,y)$ である。
+全環は次元・depth十五、接次元十六、Hilbert--Samuel重複度二の
+Cohen--MacaulayかつGorensteinな超曲面である。
+\end{proposition}
+
+\begin{proof}
+$x,y$ は正則環の独立な座標なので、二つの素イデアルの交叉は積に一致する。
+各枝は正則であり、正規化への像は二成分の交叉上の値が一致する組である。
+この表示から導手は $(x,y)$ となる。
+Jacobianイデアルも $(x,y)$ である。
+正則十六次元環の非零一元による商であることから
+次元・depth・Gorenstein性が従い、Hilbert級数
+$(1+t)/(1-t)^{15}$ から重複度二を得る。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-s-node-full-groups}
+表示した全非零パラメータに対して
+\[
+ \Stab_G(q_{12}(\delta))=\Stab_H(q_{12}(\delta))=S,
+\]
+および
+\[
+ \Stab_G(q_{02}(\alpha))=S,\qquad
+ \Stab_H(q_{02}(\alpha))=S\rtimes\mu_2
+\]
+である。後者の有限元のPoisson倍率は $-1$ であり、
+二つの横断法方向への作用は $(x,y)\mapsto(-x,y)$ である。
+\end{proposition}
+
+\begin{proof}
+全Lie核の計算と上の全パラメータ共役から、単位成分は正確に $S$ である。
+従って全安定化群は補題\ref{lem:fivefold-s-moduli-transporter}により全正規化群へ入る。
+第一族では Weyl 元が $i/j=1$ を $-1$ へ移すため点を固定できない。
+中央化群では $x_{75}=1$, $x_{45}+x_{52}=0$ による標準化が一意であり、
+残る正規化スカラーは $\delta\ne0$ から一に限られる。
+
+第二族では命題\ref{prop:fivefold-s-generic-stabilizers}と同じ有限元
+$\eta=\operatorname{diag}(1,\sqrt{-1},\sqrt{-1},1,-\sqrt{-1})w$
+を用いる。$\eta^2=-I_5$、$\eta^*q_{02}=-q_{02}$ であり、
+射影群で位数二の分裂を与える。
+この元とPoisson倍率 $-1$ の組合せは、第二の全固定チャートで
+\[
+                (i,j,m,T,K)\longmapsto(-i,j,m,-T,K)
+\]
+と作用する。従って $x=i$, $y=jK+3iT$ には表示した作用を与える。
+$S$ への共役作用は $(s,t)\mapsto(s^{-1},t)$ であり、
+正規化群の残余二元作用を尽くしているのでこれが全群である。
+\end{proof}
+
+\paragraph{再現と範囲.}
+全三十九式の再構成、二つの単元消去、全百二十六方向の分解、
+全枝の同定、全パラメータ共役と有限元は次の資産で再計算する。
+
+\noindent
+\path{scripts/verify_fivefold_s_pair_local.py} と
+\path{certificates/fivefold_s_pair_local.json}。
+
+Python、SymPy、python-flintを用い、Singularや探索出力を再現入力にしない。
+全環の復元には本文の同変消去を併用し、有限jetの安定性からは推論しない。
+$\delta=0$, $\alpha=0$、各局所化多項式の零点、
+および両大域成分の交叉全体の尽性は本節の結論に含めない。
+二つの交叉は既知成分間のものであり、大域成分数を増やさない。

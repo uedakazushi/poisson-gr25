@@ -1,0 +1,168 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-10 / v0.57
+\section{残る必要接平面に対する相対障害}
+\label{sec:fivefold-bstar-residual-branch}
+
+第\ref{sec:fivefold-s3-boundary}節までに、$b_*$ の八次必要初期台の五平面のうち
+四つを正則十五次元形式枝の接平面として実現した。
+本節では残る平面
+\[
+ P=V(x_1,x_2,x_3,x_4,x_5,x_8,2x_6+x_7)
+   =\langle M_0,M_6-2M_7\rangle
+\]
+を接平面とする\emph{正則}形式枝が存在しないことを証明する。
+$P$ がある特異形式枝の接錐の一成分として現れる可能性まで排除する結果ではない。
+
+\subsection{零直線を保持した全相対方程式}
+
+既存の全九法環を $A=\C[[x_0,\ldots,x_8]]/I$ とし、
+\[
+ a=x_6,\qquad g=2x_6+x_7,\qquad h=x_7-2x_6,
+ \qquad B=A/(x_8,g)
+\]
+と置く。法重みは $(1,4,2,2,1,1,0,0,-1)$ である。
+$B$ の零重みEuler族は正確に
+\[
+ Q_0(a)=b_*+a(M_6-2M_7)
+\]
+であり、全パラメータでPoissonである。
+
+\begin{proposition}\label{prop:fivefold-bstar-relative-positive-obstruction}
+全閉相対環 $B$ において
+\begin{equation}\label{eq:fivefold-bstar-relative-localization-zero}
+ B[(ax_0)^{-1}]=0.
+\end{equation}
+従って $ax_0\in\sqrt{I+(x_8,2x_6+x_7)}$ である。
+この結果は、$a$ を保持した全相対方程式の重み一から五の部分から従う。
+\end{proposition}
+
+\begin{proof}
+全Jacobi微分の既存の104像方向と104個の選択Jacobi係数を固定する。
+$Q_0(0)=b_*$ でその小行列式は非零なので、$Q_0(a)$ 上でも
+原点で単元の小行列式になる。従って像方向は $\C[[a]]$ 上で一意に消去できる。
+負重みの法座標は零、零重み族は $Q_0(a)$ なので、
+各正重みEuler係数は正法変数の有限な重み斉次多項式となる。
+係数は原点で正則な有理関数であり、全Euler重みの上限六までで尽きる。
+
+$a$ と $x_0$ を反転し、各重み $d$ の有限多項式方程式を $x_0^d$ で割る。
+任意の形式級数へ $x_0=1$ を代入するのではなく、次の比を変数に用いて書き直す。
+\[
+ r=\frac{x_4}{x_0},\quad v=\frac{x_5}{x_0},\quad
+ p=\frac{x_2}{x_0^2},\quad q=\frac{x_3}{x_0^2},\quad
+ k=\frac{x_1}{x_0^4}.
+\]
+全重み一方程式の余核は一次元で、正確に
+\[
+ v+\frac{5a^3+9a^2-2a}{5a^3+a^2-5a-1}
+       +\frac{a+2}{a-1}r=0
+\]
+を与える。その下で全重み二方程式は
+\[
+ r=-\frac{a(5a-1)}{(a+1)(5a+1)},\qquad v=0
+\]
+を必要条件として含む。この代入で重み二余核の全係数は零となる。
+対応する重み一Euler方向は六項だけである。
+\[
+\begin{split}
+ Q_1={}&-\frac{7a+1}{(a+1)(3a-1)(5a+1)}E_{50}
+ +\frac{5a^2-2a-1}{(a+1)(5a+1)}E_{51}
+ -\frac{2a-1}{a+1}E_{53}\\
+ &+\frac{3a}{a+1}E_{83}
+ -\frac{a(5a-1)}{(a+1)(5a+1)}E_{94}+E_{114}.
+\end{split}
+\]
+
+次に重み二法変数 $p,q$ と重み四法変数 $k$ を保持する。
+$D_a=[Q_0(a),-]$ とし、重み $d$ の選択像係数を
+\[
+ D_aQ_d+\frac12\sum_{i+j=d,\ i,j>0}[Q_i,Q_j]
+\]
+の選択104係数が零になるように解く。
+重み三の全余核は一式で、$p=p(a,q)$ を一意に決め、$p(0,q)=2q$ である。
+重み四の全余核も一式で、$k=k(a,q)$ を一意に決め、$k(0,q)=3q$ となる。
+いずれも係数は $a=0$ で単元の分母を持つ。
+ここまでで全重み一から四の式を満たす候補を一変数 $q$ まで減らした。
+
+全重み五の余核は二次元であり、次の二式を得る。
+\begin{equation}\label{eq:fivefold-bstar-weight-five-pair}
+ F(a,q)=1+\frac{B_1(a)}{D(a)}q+\frac{A_2(a)}{D(a)}q^2=0,
+ \qquad
+ G(a,q)=q-\frac{C_2(a)}{E(a)}q^2=0,
+\end{equation}
+ただし
+\begin{align*}
+ A_2(a)={}&(a+1)^4(5a+1)^3
+ (118a^5+483a^4-1048a^3-1786a^2-382a+119),\\
+ B_1(a)={}&-2(a+1)(5a+1)
+ (2950a^9+19025a^8-25921a^7-73631a^6-39153a^5\\
+ &\hspace{35mm}+4967a^4+9709a^3+2347a^2-65a-68),\\
+ C_2(a)={}&(a+1)^2(5a+1)
+ (1375a^5+2055a^4+1208a^3+320a^2+33a+1),\\
+ D(a)={}&14750a^{10}+97425a^9-283195a^8-254040a^7+264392a^6\\
+ &\hspace{8mm}+323198a^5+98426a^4+1800a^3-2998a^2-191a+17,\\
+ E(a)={}&6875a^7+15775a^6+13655a^5+5763a^4+1173a^3+49a^2-23a-3.
+\end{align*}
+全ての式は全126Euler方向からの有理係数消去で得られ、
+各段階で余核の線形包と代入後の全消滅を検証する。
+
+二式の正確な終結式は
+\begin{equation}\label{eq:fivefold-bstar-relative-resultant}
+ \operatorname{Res}_q(F,G)
+ =\frac{-8(a-1)(a+1)^3(3a+1)^5(5a+1)^2(11a+5)}{E(a)^2}.
+\end{equation}
+これは $a=0$ で $40/9$ となる単元である。
+実際、特殊化は
+\[
+ F(0,q)=(q+1)(7q+1),\qquad G(0,q)=q(q+3)/3
+\]
+であり、共通零点を持たない。
+終結式のSylvester行列は全係数が $\C[[a]]$ に属し行列式が単元なので、
+その随伴行列から $1\in(F,G)$ という正確なB\'ezout関係が得られる。
+式\eqref{eq:fivefold-bstar-relative-localization-zero}が従う。
+
+重み六以上の未知係数は、既に使った重み一から五のJacobi係数へ寄与しない。
+従ってこれは全相対環の障害であり、通常次数の有限jetが安定したことからの推定ではない。
+原点の有理局所環で単元の分母と $a,x_0$ の冪を払えば、
+ある $N>0$ に対して $(ax_0)^N\in I+(x_8,g)$ を得る。
+\end{proof}
+
+\subsection{第五の正則形式枝の排除}
+
+\begin{corollary}\label{cor:fivefold-bstar-no-residual-regular-branch}
+全Poissonスキームの $b_*$ における十五次元正則形式枝で、
+十三軌道方向を除いた接平面が $P$ であるものは存在しない。
+\end{corollary}
+
+\begin{proof}
+そのような全横断二次元正則枝を仮定する。
+$b_*$ を固定する連結トーラス $R$ は有限個の最小素をそれぞれ保つ。
+枝の接平面は $x_0,x_6$ を座標とするので、形式逆写像定理により
+その枝は $z=x_0,a=x_6$ 上の一意な形式グラフになる。
+この座標の重みは $1,0$ であり、射影も $R$ 同変である。
+従って負重み座標 $x_8$ は恒等的に零である。
+零重み座標 $x_7$ は $a$ だけの形式級数であり、
+その一次項は $-2a$ である。
+
+全零固定切片の式 $h g^3=0$
+（定理\ref{thm:fivefold-boundary-zero-nonpositive-full-rings}）を使う。
+$x_8=0$ では重み零方程式は正重み変数を含まないので、
+同じ式がこの枝でも成立する。
+$h=x_7-2a=-4a+O(a^2)$ は零でなく、枝の環 $\C[[z,a]]$ は整域である。
+従って $g=2a+x_7=0$ となる。
+この枝は $B=A/(x_8,g)$ の商であり、$az$ は非零である。
+命題\ref{prop:fivefold-bstar-relative-positive-obstruction}が $az$ の冪零性を与えるので矛盾する。
+\end{proof}
+
+\paragraph{適用範囲と再現.}
+検証器と証明書は次の二ファイルである。
+\begin{flushleft}\small
+\path{scripts/verify_fivefold_bstar_residual_branch.py}\\
+\path{certificates/fivefold_bstar_residual_branch.json}
+\end{flushleft}
+全零族のJacobi、
+原点で可逆な104像小行列式、全重み一から五の消去、二次式二本と
+式\eqref{eq:fivefold-bstar-relative-resultant}を exact $\Q(a)$ 上で再計算する。
+原稿の正則枝排除は、これに連結群の最小素保存と重み同変形式グラフを組み合わせた結果である。
+全必要平面の個数から全形式枝の個数を数えていない。
+$P$ を接錐成分として持つ特異枝、既知四平面への高次接触を持つ別枝、
+$S4/S5$ の $b_*$ 帰属、全九法の準素分解は依然として未決である。

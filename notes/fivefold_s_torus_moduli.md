@@ -1,6 +1,6 @@
 # S 型六成分の一般同型・全群・商体
 
-2026-12-10 / v0.56。主証明は
+2026-12-10 / v0.57。主証明は
 [公表用原稿](../papers/sections/fivefold-s-torus-moduli.tex)
 の `thm:fivefold-s-generic-moduli` と
 `prop:fivefold-s-generic-stabilizers` にある。
@@ -48,3 +48,7 @@ python scripts/verify_fivefold_s_torus_moduli.py
 上記は今回実行済みの代数計算と原稿中の代数群による証明であり、形式証明器による検証ではない。成分性そのものは各成分の既存証明、および S 固定分解の新節に依存する。本検証器は固定成分数から全成分数を増やす処理を行わない。
 
 残る課題は、全 Lie 核が跳躍する判別式の明示と、その層での全群、表示した非消失開の外側の同型条件、各成分の全境界軌道である。一般点での全群を、これら特殊層へ延長しない。S1 の d=0,F≠0 では正規化スカラー σ=−1 が候補となるため、全 H 群を S とする一般結論をそのまま適用できない。
+
+## 非零境界層の全完成環への接続
+
+[旧型/S2・S1/S2](fivefold_s_pair_local.md)、[S3/S4・S4/S5とS4特別値](fivefold_s_intersections.md)、[S2/S4](fivefold_s24_local.md) は全126方向の完成環を決定した。指定五交叉層とS4のt=1を一般点の結論から外挿せず、全固定idealの別pivotと全同変分解で証明している。零パラメータと表示族外は未決である。

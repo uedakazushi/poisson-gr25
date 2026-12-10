@@ -1,6 +1,6 @@
 # 研究ノートの入口
 
-2026-12-10 / v0.56
+2026-12-10 / v0.57
 
 全体の目標と優先順位は [研究方針](../00_research_plan.md)、作業・保存規則は [AGENTS.md](../AGENTS.md) を正本とする。本書は、着手する問題に必要な数学的資料を選ぶための索引である。各分野の概況をすべて読んでから作業する必要はない。
 
@@ -20,9 +20,11 @@
 
 全S固定部の被約17成分とH飽和閉包の正確8成分（六S型15成分と既知Z0/Z1）は [全固定分解](fivefold_s_fixed_decomposition.md) で決定した。新S4は一般全二重環C[[15,ε]]/(ε²)、S5は一般正則15である。六S型の [一般同型・全安定化群・商体](fivefold_s_torus_moduli.md) を使って境界を調べる。旧C^{bρ}_{15}の通常交叉は [六次超曲面・正規化・導手](fivefold_brho_constants.md)、新S1〜S5は全W0。全q*の形式成分下界は45である。
 
+六S型を結ぶ五つの14次元交叉軌道の**全126方向の完成環**を決定した。[旧型/S2・S1/S2](fivefold_s_pair_local.md) は `C[[14,x,y]]/(xy)`、[S3/S4・S4/S5](fivefold_s_intersections.md) は `C[[14,r,z]]/(rz²)`、[S2/S4](fivefold_s24_local.md) は `C[[14,r,z,j]]/(jr,jz,z²)` である。最後だけCM型2・非Gorensteinとなり、二重成分の接続方法の違いが現れる。各指定非零層の全通過成分・全準素分解・通常交叉を確定した。S4の `t=1,a≠0` でも全二重環が成立する。零パラメータ、表示族外の境界、全b*の尽性は別問題である。
+
 P1の全完成環は `C[[s1,…,s14,u,v]]/(uv,v²)`、唯一の通過大域成分は `C^{S,3}_{15}` と確定した。被約枝は正則十五次元、平方零nilは十四次元H軌道上に支持される。[旧成分排除・非直線性](fivefold_qstar_p1_local.md) と [全成分への閉条件](fivefold_p1_component_exclusions.md) は実曲線構成の障害として保持し、旧 `C^{bρ}` への非帰属をS型全体へ広げない。
 
-次の入口はb*の [全境界群・九法表現](fivefold_qstar_boundary_groups.md)、[零・非正切片の全環](fivefold_qstar_boundary_zero.md)、[八次必要初期台](fivefold_qstar_boundary_local.md) である。[Ga型の一般全環](fivefold_qstar_negative_local.md) は長さ10・CM型3・nil四乗零と解決済みだが、その特殊層とb*の全準素構造へは延長していない。新C^{S,3}_{15}はb*・p_a・p_oを全Euler収縮と共役により含むため、三点の既知通過大域成分は少なくとも六つである。[S3の正負実曲面](fivefold_s3_boundary.md) は第四の指定正則15形式枝を与え、既知五枝との全交叉を決定した。残る必要平面p+(x8)、S3完成の単枝性、S4/S5の境界と全九法準素構造を調べる。
+次の入口はb*の [全境界群・九法表現](fivefold_qstar_boundary_groups.md)、[零・非正切片の全環](fivefold_qstar_boundary_zero.md)、[八次必要初期台](fivefold_qstar_boundary_local.md) である。[Ga型の一般全環](fivefold_qstar_negative_local.md) は長さ10・CM型3・nil四乗零と解決済みだが、その特殊層とb*の全準素構造へは延長していない。新C^{S,3}_{15}はb*・p_a・p_oを全Euler収縮と共役により含むため、三点の既知通過大域成分は少なくとも六つである。[S3の正負実曲面](fivefold_s3_boundary.md) は第四の指定正則15形式枝を与え、既知五枝との全交叉を決定した。[相対終結式の障害](fivefold_bstar_residual_branch.md) により、残る必要平面p+(x8)を接平面に持つ正則15形式枝は存在しない。全相対閉環 `B=A/(x8,2x6+x7)` では `B[1/(x0*x6)]=0` を証明した。特異枝や既知平面に高次で接する別枝の不存在までは示していない。 S3完成の単枝性、S4/S5のb*帰属、特異枝と全九法準素構造を調べる。
 
 ## 保持する主要入力
 

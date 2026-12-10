@@ -1,10 +1,36 @@
 # 五様体の再現手順
 
-2026-12-10 / v0.56
+2026-12-10 / v0.57
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はq*の全33相対137式と全29正模型、既知44rank4成分の共通点、L′の通常交叉Ξ8、Ω8のrank4全軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
 
 [課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、認証済み45成分と全局所環を踏まえ、Q000外の定数層を含む成分捕捉と残る全正fiberを調べることである。Q000の局所次元17〜24はその点での結果であり、新16二成分はこの点を含まずq*を含む。全尽性は未決。
+
+## b*の残る接平面の正則枝実現を排除する
+
+```sh
+python scripts/verify_fivefold_bstar_residual_branch.py
+```
+
+無指定で通常完全比較、`--write` で再生成する。全零直線Q0(a)と原点で可逆な104像frameを再生成し、aを残す有理関数体Q(a)上で重み1〜5の全方程式を消去する。重み2の線形帰結、p/kの一意な消去、二つの二次式とSylvester終結式を検証する。終結式の原点値は40/9。通常次数の有限jetを全環へ延長した計算ではない。
+
+本文ではR同変正則グラフからx8=0、全零式h*g³=0からg=0を導き、`B[1/(a*x0)]=0` と矛盾させる。[相対障害ノート](../../notes/fivefold_bstar_residual_branch.md) を正本とする。特異枝、全接錐、既知接平面への高次接触枝、S4/S5のb*帰属は未決。
+
+## 六S型の五交叉層とS4の特別値
+
+```sh
+python scripts/verify_fivefold_s_pair_local.py
+python scripts/verify_fivefold_s_intersections.py
+python scripts/verify_fivefold_s24_local.py
+```
+
+無指定で証明書との通常完全比較、`--write` で再生成する。`s_intersections` だけはSingularが必要で、PATH・`SINGULAR` または `--singular /path/to/Singular` で指定する。他の二検証器はPython・SymPy・python-flintのみを使う。
+
+- `s_pair_local`：全39固定式を二つの開で単元pivotにより消去し、S1/S2・旧型/S2の全固定idealをそれぞれ因数分解する。全11+16+99分解、非零層全体のH共役、全二node、normalization/導手、旧側有限元の全チャート作用を確認する。
+- `s_intersections`：iを反転しない拡大chartとc−iを反転しない別chartを全飽和両包含で確認する。S3/S4・S4/S5の全(rz²)、S4のt=1全二重環、非零層の全H恒等式、特別t値0/−1/2のWeyl・shear同定を再計算する。
+- `s24_local`：単元pivotで全固定idealを(jr,jz,z²)へ移し、全39式の包含と逆包含、係数の単元性を確認する。全T/G/H17/13/14、全11+16+99、全パラメータのH恒等式、P12/P15帰属、準素分解、Hilbert–Burch、長さ3・socle2のArtinian還元を再計算する。
+
+正本は [二node](../../notes/fivefold_s_pair_local.md)、[二重交叉と特別値](../../notes/fivefold_s_intersections.md)、[S2/S4](../../notes/fivefold_s24_local.md)。全Poisson完成環の認識には実群作用・同変陰関数法を使う。固定部分だけの計算、有限jetの安定性、一般二重環の外挿ではない。各零パラメータと全S型境界の尽性は未決である。
 
 ## 全S固定部・六S型の一般モジュライ・S3の境界枝
 
