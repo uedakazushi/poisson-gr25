@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-12 / v0.61
+2026-12-12 / v0.62
 
 研究の再開は [研究方針](00_research_plan.md) → [課題別ノート](notes/research_notes.md) → 必要な計算の順に進む。本書は環境と実行規則の入口であり、全検証器の一括再実行を再開条件にしない。
 
@@ -8,28 +8,29 @@
 
 | 対象 | 手順と検証範囲 | 計算の入口 |
 | --- | --- | --- |
-| **五様体：優先課題** | [fivefold.md](docs/reproduction/fivefold.md) | q*の七切断、p_aの七枝、十八次元族の同型と葉、Ga Artin不変量 |
-| 四様体 | [fourfold.md](docs/reproduction/fourfold.md) | 全被約33成分の次数別被覆、一般局所環と交叉 |
-| 六様体 | [sixfold.md](docs/reproduction/sixfold.md) | 混合成分の捕捉、P_J中央、小さい全局所問題 |
+| **五様体：優先課題** | [fivefold.md](docs/reproduction/fivefold.md) | q*の六・七切断、p_aの七枝、負軸の準素分解、十八次元族の全同型と葉 |
+| 四様体 | [fourfold.md](docs/reproduction/fourfold.md) | 全被約33成分の次数別被覆、一般局所環、交叉と埋込部分 |
+| 六様体 | [sixfold.md](docs/reproduction/sixfold.md) | 混合成分の捕捉、P_J中央、q30 の既知成分判定 |
 | 線形切断・延長 | [linear-sections.md](docs/reproduction/linear-sections.md) | 全制限核、延長fiber、V5の非被約性・同変障害 |
 
 各手順には通常照合のコマンド、検証器の正確な範囲、証明と計算の依存、未実行部分を置く。計算コードは [scripts](scripts/README.md)、必要な入力・証明書は `certificates/` にある。過去の会話やscratchの探索キャッシュを再現の前提にしない。
 
 ## 今回の追加確認
 
-2026-12-12に次の五つの検証器で証明書の再生成と通常の完全照合を実行した。六様体は `--write-certificate`、他は `--write` を用いる。
+2026-12-12 に次の六つの証明書を再生成し、通常モードで各 JSON と照合した。六様体は `--write-certificate`、他は `--write` を用いる。
 
-- `verify_fourfold_intersection_thickness.py` は U9 の二つの交叉、退化曲線、例外因子上の消去と二つ目の交叉の埋込構造を検査する。
-- `verify_fivefold_qstar_section.py` は四本のpencilと全137式の七超平面切断を検査する。通常のbinary32に加え、`--double` による全照合も行った。別担当が原稿と実装を点検し、四本の評価計算を再確認した。
-- `verify_fivefold_pa_rays.py` は p_a の共通切片、二つの半直線の局所計算と全21組の交叉を検査する。
-- `verify_fivefold_s_zero_moduli.py` は十八次元成分の表示族の同型条件と有理商、アフィン開と境界の葉の座標計算を検査する。
-- `verify_sixfold_q30_dimension.py` は q30 の切断長24・46、接錐への制約と既知成分の通過条件を検査する。
+- `verify_fourfold_ten_boundary.py` は四次十次元成分の低次境界で有理関数体と法101の消去を行う。埋込部分の長さ32は境界の一般点での結論である。
+- `verify_fivefold_qstar_six_section.py` は正模型の全137式に六つの一次式を課し、法31の射影切断の台が曲線一本と八孤立点であることを検査する。
+- `verify_fivefold_qstar_six_rays.py` は全126方向で曲線上の単元消去と残る点の接次元・切断長を検査する。標数零での局所次元上界19には原稿の長さ条件と固有性も使う。
+- `verify_fivefold_negative_primary.py` は負斜線と負軸の切片、準素成分の係数行列とその特殊化を検査する。
+- `verify_fivefold_s_zero_full.py` は一般階数2を含む表示族とアフィン閉包における同型と安定化群の計算を検査する。
+- `verify_sixfold_q30_candidates.py` は外積平方の閉条件、交換子と長さ13の切断、既知26次元成分の正則性に必要な計算を検査する。
 
-既存の `verify_fourfold_cubic_nine_local.py`（Singularを使わない範囲）、`verify_fivefold_s_zero_geometry.py`、`verify_ga3_seventh_degeneration.py` も照合した。各次元の再現手順と原稿に、計算に加えて必要な幾何学・可換環論の議論を示す。
+七切断の検証器 `verify_fivefold_qstar_section.py` に消去行を選択する任意引数を加え、従来の既定動作も再照合した。有限体の台や計算の各行から標数零の結論を導くための幾何学・可換環論の議論は各節の証明に記した。
 
 ## 実行環境
 
-すべてリポジトリ直下から実行する。今回の確認環境は **Python 3.12.14、SymPy 1.14.0、python-flint 0.9.0、NumPy 2.3.5**。Singularを使う保持資産は以前にSingular 4.4.1で確認したが、今回の五検証器はSingularを使わない。Python依存は [requirements.txt](requirements.txt) に固定している。
+すべてリポジトリ直下から実行する。今回の確認環境は **Python 3.12.14、SymPy 1.14.0、python-flint 0.9.0、NumPy 2.3.5**。Singularを使う保持資産は以前にSingular 4.4.1で確認したが、今回の六検証器はSingularを使わない。Python依存は [requirements.txt](requirements.txt) に固定している。
 
 ```sh
 python3 -m pip install -r requirements.txt
@@ -173,7 +174,7 @@ E/F二成分の全成分性と分離には、全正則点・実際の族・一�
 
 中心と葉の全性は、Hamilton分布・整数重み核・指数多項式の独立性を本文で証明した。有理商の存在はRosenlichtの古典定理（BGR17 Theorem 1.1）、商曲線の有理性はMilneFT2022 Theorem 9.19を用い、一次本文を2026-12-08に確認した。現在は全二平面の同型条件と一般有限写像の次数により、G/H商体の明示的な生成元も決定している。
 
-主計算はQ、有理関数体、必要箇所のQ(√3,√6)、Q(i,√2,√13)、Q(i,2^(1/4))、Q(√21,ρ)（ρ²=(-399+209√21)/1797120）上である。十三変数切断の大行列消去では、各積・部分和が2^45未満の整数であることを証明した上でbinary64積和を加速に使い、int64変換後に剰余を取る。七超平面切断では同様に2^24未満の整数に限りbinary32積和も使う。近似値による階数判定は使わない。
+主計算はQ、有理関数体、必要箇所のQ(√3,√6)、Q(i,√2,√13)、Q(i,2^(1/4))、Q(√21,ρ)（ρ²=(-399+209√21)/1797120）上である。十三変数切断の大行列消去では、各積・部分和が2^45未満の整数であることを証明した上でbinary64積和を加速に使い、int64変換後に剰余を取る。六・七超平面切断では同様に2^24未満の整数に限りbinary32積和も使う。近似値による階数判定は使わない。
 
 既存の交叉一般node・大域境界・頂点・七座標閉制限、L/V成分・全評価fiber、共通定数退化・全正規化・全syzygy等の確認範囲は、[五様体の手順](docs/reproduction/fivefold.md)と各証明書に保持する。全既存検証器を今回一括再実行したとは扱わない。E/F三標本の補助検証器も保持し、全族への延長には別の全パラメータ検証器を用いる。
 
@@ -181,4 +182,4 @@ q*の全相対準素分解・正確な局所次元・未知成分を含む捕捉
 
 本版の組版にはLuaHBTeX 1.18.0と日本語組版用のTeX Liveパッケージを用いた。不足分は作業領域にローカル展開し、リポジトリの組版設定は変更していない。全旧証明の一括監査・形式証明器による検証・外部査読は行っていない。
 
-主原稿から読み込む全217 TeXファイル（主原稿を含む）の1751ラベル、2145参照、引用した62文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は762個。今回変更した44 Markdown文書の相対リンク798件のファイルの存在も確認した。LuaLaTeX・latexmkで全802頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表12頁を画像で確認した。全頁の目視確認は行っていない。
+主原稿から読み込む全222 TeXファイル（主原稿を含む）の1784ラベル、2250参照、引用した62文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は782個。今回変更した30 Markdown文書の相対リンク735件のファイルの存在も確認した。LuaLaTeX・latexmkで全822頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表12頁を画像で確認した。全頁の目視確認は行っていない。

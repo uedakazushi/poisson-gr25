@@ -369,7 +369,7 @@ class Quot:
         self.st = {0}
         self.records = []
 
-    def step(self, h, r):
+    def step(self, h, r, *, select_extras=None):
         v = self.var
         st = self.st
         src = {
@@ -414,6 +414,8 @@ class Quot:
         eq = [g for d, t, g in self.fs if h == d and t == r]
         b = len(piv)
         f = len(reg)
+        if select_extras is not None:
+            extras = select_extras(extras, f)
         e = len(extras) + len(eq)
         assert len(pivrow) == b
 
