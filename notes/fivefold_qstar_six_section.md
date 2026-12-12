@@ -1,8 +1,8 @@
 # q* の六超平面切断と二十次元成分の排除
 
-2026-12-12 / v0.64
+2026-12-12 / v0.65
 
-[主原稿の証明](../papers/sections/fivefold-qstar-six-section.tex) は、既知の一般階数4の48成分に共通する点 q* で
+[主原稿の証明](../papers/sections/fivefold-qstar-six-section.tex) は、既知の一般階数4の51成分に共通する点 q* で
 
 **18 ≤ dim₍q*₎ Pois(Y5) ≤ 19**
 

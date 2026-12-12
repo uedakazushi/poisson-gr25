@@ -1,6 +1,6 @@
 # 負軸の全接錐と b* の六形式枝の尽性
 
-2026-12-12 / v0.64
+2026-12-12 / v0.65
 
 証明の正本は [主原稿の節](../papers/sections/fivefold-s45-boundary.tex)。
 検証器は [verify_fivefold_s45_boundary.py](../scripts/verify_fivefold_s45_boundary.py)、
@@ -26,7 +26,7 @@ S3/14I・S3/14II・14I/14II の3組が13平滑因子付き双対数環、
 残る10組が正則13次元軌道である。
 
 p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。
-五様体の大域成分数の下界[49成分](topics/fivefold.md)や、q* の全局所環の未解決性は変わらない。
+五様体の大域成分数の下界[52成分](topics/fivefold.md)や、q* の全局所環の未解決性は変わらない。
 
 ## 負軸での決め手
 

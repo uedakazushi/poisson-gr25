@@ -1,7 +1,9 @@
 # 三次九次元成分の一般同型類・二次元商・全安定化群
 
-2026-12-12 / v0.61。証明の正本は [公表節](../papers/sections/fourfold-cubic-nine-orbits.tex)、主定理は `thm:fourfold-cubic-nine-orbits`。
+2026-12-12 / v0.65。証明の正本は [公表節](../papers/sections/fourfold-cubic-nine-orbits.tex)、主定理は `thm:fourfold-cubic-nine-orbits`。
 前提となる全成分は [R1と三次九次元成分](fourfold_R1_membership.md)、固定最高項の全ファイバーは [Gaussian三次最高項](fourfold_gaussian_cubic_fibers.md) を参照する。
+
+[最高次数三の全軌道と閉包](fourfold_cubic_nine_boundary_orbits.md) で、以下の稠密開の外にある sJ=0 の点も分類した。
 
 ## 結果と範囲
 

@@ -1,13 +1,13 @@
 # 四様体：全被約分類と残る交叉・軌道
 
-2026-12-12 / v0.64
+2026-12-12 / v0.65
 
 **全被約成分は正確33個であり、被約成分の探索をやり直す必要はない。** 個々の成分名・次元・一般階数・一般最高次数の表と尽性の依存先は [全分類ノート](../fourfold_full_classification.md) を正本とする。本書は残る研究の入口を整理する。
 
 ## 次の具体的作業
 
 1. [三次九次元成分の二交叉](../fourfold_intersection_thickness.md) で、r=0 の [九次元境界の一般埋込長32](../fourfold_ten_boundary.md) と [八次元軌道の埋込長22と全準素分解](../fourfold_closed_torsion.md) を決定した。U9 の全通過成分は r=0 が C3_9 と C10、r=−1/2 が C3_9 と E9,4、他は C3_9 のみ。二つの通常交叉はともに正則八次元である。r=−1/2 の埋込構造は決定済み。r=0 の [全六法模型](../fourfold_cubic_nine_intersection.md) は11次までの有理数計算と Hilbert 多項式の上下界から深さ・冪零指数まで求まる。
-2. `sJ=0` と最高次数低下の境界を解析する。[C3_9 の一般局所環](../fourfold_cubic_nine_local.md) のコンパクトな座標表示が適用される非空開と、[商の定義域](../fourfold_cubic_nine_orbits.md) 全体を区別する。二交叉を除く全 U9 で相対自由階数10・CM 型3を得た。
+2. [最高次数三の全軌道と閉包](../fourfold_cubic_nine_boundary_orbits.md) は決定した。`sJ=0` での全局所環と最高次数低下の境界を解析する。[C3_9 の一般局所環](../fourfold_cubic_nine_local.md) のコンパクトな座標表示が適用される非空開と、[商の定義域](../fourfold_cubic_nine_orbits.md) 全体を区別する。二交叉を除く全 U9 で相対自由階数10・CM 型3を得た。
 3. 三次八次元二成分が共有する三重根型七次元境界と、一次成分の modular 根型が変わる境界を調べる。[全アフィン帰属](../fourfold_affine_membership.md)、[三重根四族](../fourfold_affine_cube_membership.md)、[全安定化](../fourfold_affine_stabilizers.md) の具体族を使う。
 4. rank≤2 部分の厚み、成分交叉の全スキーム構造、全特殊軌道を決める。延長 fiber との関係は [制限と延長](extensions.md) の全核模型へ戻す。
 

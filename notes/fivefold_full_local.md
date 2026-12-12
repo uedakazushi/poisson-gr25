@@ -1,12 +1,12 @@
 # 五様体：定数捕捉と全局所有限模型
 
-2026-12-12 / v0.64。主張・証明は `papers/sections/fivefold-full-local.tex`。
+2026-12-12 / v0.65。主張・証明は `papers/sections/fivefold-full-local.tex`。
 本ノートの有限再帰だけから新しい全既約成分の認証や完全分類を主張しない。
 ここでは基礎二十成分（21,17×2,16×5,15×12）を先に扱う。
 [共通定数退化](fivefold_constant_core.md) により、既知の一般階数4の十九成分はQ000を通り、
 L/V以外の十七個の成分は全定数空間A10を含む。
 [十八次元成分](fivefold_s_zero_component.md) の包含を合わせ、現在の全局所次元は **18≤dim_Q000 P(Y5)≤24**。
-[認証済み49成分](topics/fivefold.md) のうち44個がQ000を通るが、通過成分の全尽性は未決。[新第一16成分](fivefold_e_zero_components.md) はQ000を含まないので、本局所模型だけで全rank4成分は捕捉できない。
+[認証済み52成分](topics/fivefold.md) のうち47個がQ000を通るが、通過成分の全尽性は未決。[新第一16成分](fivefold_e_zero_components.md) はQ000を含まないので、本局所模型だけで全rank4成分は捕捉できない。
 
 ## 現在確定した構造
 

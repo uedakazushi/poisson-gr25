@@ -1,0 +1,132 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-12 / v0.65
+\section{三次九次元成分の最高次数三の全軌道とその閉包}
+\label{sec:fourfold-cubic-nine-boundary-orbits}
+
+$\mathcal C^{(3)}_{9,\mathrm{red}}$ のうち、最高次数が三の開部分を $X$ とする。
+閉包は本節ではすべて $X$ 内の被約閉包とする。
+第\ref{sec:fourfold-cubic-nine-orbits}節と同じ表示 $\Psi(u,s,w,z)$ と
+式\eqref{eq:fourfold-cubic-nine-J}の $J$ を使う。
+$U_9$ の外で起こる有限安定化と、軌道閉包の非正規性を決定する。
+
+\begin{theorem}\label{thm:fourfold-cubic-nine-boundary-orbits}
+$X$ の全 $G,H$ 軌道は次表で分類される。各行で表示した不変量の値の
+一致が同型の必要十分条件である。横線はその行が一軌道であることを表す。
+$r=w/s^2$ は任意の複素数、ほかの不変量は非零複素数をとる。
+\[
+\begin{array}{c|l|cc|cc}
+ &\text{条件}&G\text{ 不変量}&H\text{ 不変量}&\dim Gp&\dim Hp\\ \hline
+ 1&sJ\ne0&r,\ \lambda=9s^{11}/J^2&r&7&8\\
+ 2&s\ne0,\ J=0&r&r&7&7\\
+ 3&s=0,\ wz\ne0&\nu=w^7/z^4&-&7&8\\
+ 4&s=z=0,\ w\ne0&-&-&7&7\\
+ 5&s=w=0,\ uz\ne0&\eta=u^7/z^5&-&6&7\\
+ 6&s=w=z=0,\ u\ne0&-&-&6&6\\
+ 7&s=w=u=0,\ z\ne0&-&-&6&6\\
+ 8&s=w=u=z=0&-&-&5&5
+\end{array}
+\]
+一般階数が二の点は第二行の $r=0$、第六行、第八行で尽くされる。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:fourfold-cubic-nine-orbits}の証明の通り、
+最高項の軌道上で固定ファイバーの $P_2$ 枝を貼ったものが $X$ である。
+補題\ref{lem:fourfold-cubic-nine-residual-action}は境界でも適用できる。
+$H$ の二つの対角パラメータを $\rho,\alpha=\chi\rho^2$ とすれば、
+表示族上の全残余作用は自明な $d$ 並進のほかに
+\[
+ \begin{split}
+ (u,s,w,z)&\longmapsto
+    (\alpha^2\rho u,\alpha s,\alpha^2 w,\alpha^3\rho z),\\
+ (u,z)&\longmapsto
+ (u,z)+\tfrac{t}{2}(w-s^2,s(s^2-4w))
+ \end{split}
+\]
+で生成される。$G$ では $\alpha=\rho^2$ とする。
+
+$s\ne0$ では第二の作用で $4su+z=0$ にできる。
+$J=0$ なら $u=z=0$ となり、さらに $s=1$ とできる。
+$s=0,w\ne0$ では $u=0$ にでき、残る $(w,z)$ に対する
+$G$ の重みは $(4,7)$ である。$s=w=0$ なら第二の作用は自明で、
+$(u,z)$ の重みは $(5,7)$ となる。それぞれ重みの対が互いに素なので、
+両成分非零の場合は表示した単項式の比の各ファイバーが一軌道である。
+$H$ では二つの文字が独立なため両成分を任意に指定できる。
+零成分のある場合は非零文字があればその全射性を使う。
+第一行は既知の定理による。階数は第\ref{sec:fourfold-gaussian-cubic-fibers}節の
+$\Pf(P_2)$ が恒等的に消える条件 $w=su+z=0$ から従う。
+
+全安定化群も具体的に記す。第二行では $u=z=0$、第三、四行では $u=0$
+の代表を取る。$T_H$ は次の表で指定する $(\rho,\alpha)$ の部分群、
+$T_G$ はそこに $\alpha=\rho^2$ を課したものとする。
+\[
+\begin{array}{c|l|c}
+ &T_H\text{ の条件}&T_G\\ \hline
+ 1&\rho=\alpha=1&1\\
+ 2&\alpha=1&\mu_2\\
+ 3&\alpha^2=\alpha^3\rho=1&1\\
+ 4&\alpha^2=1&\mu_4\\
+ 5&\rho=\alpha=1&1\\
+ 6&\alpha^2\rho=1&\mu_5\\
+ 7&\alpha^3\rho=1&\mu_7\\
+ 8&\text{条件なし}&\mathbb G_m
+\end{array}
+\]
+第一から第四行の冪単部分 $V$ は $\exp(\C\partial_d)$、
+第五から第八行は $\exp(\C\partial_d)\exp(\C f)\simeq\mathbb G_a^2$ である。
+後二作用は $f$ が最高ウェイト並進 $\partial_d$ と可換なので直積になる。
+従って $G,H$ の全安定化群はそれぞれ $V\rtimes T_G,V\rtimes T_H$ で、
+作用は上の実際の対角元による共役である。
+実際、第二から第四行の代表では対角作用後も正規化条件を満たすため
+第二の作用の $t$ は零に限り、第五行以下ではすべての $t$ が許される。
+これで有限部分を含めて尽くし、軌道次元も得る。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-cubic-nine-orbit-closures}
+各軌道閉包を表示族に戻した被約集合の方程式は次表で与えられる。
+$B_r=(r-1)z+(4r-1)su$ と置く。第一、二行では両列に
+共通の式 $w=rs^2$ を加える。空欄を表す横線は追加条件がないことを意味する。
+\[
+\begin{array}{c|l|l}
+ &G\text{ 軌道閉包}&H\text{ 軌道閉包}\\ \hline
+ 1,\ r\ne1&\lambda B_r^2=9s^7&-\\
+ 1,\ r=1&\lambda u^2=s^5&-\\
+ 2,\ r\ne1&B_r=0&B_r=0\\
+ 2,\ r=1&u=0&u=0\\
+ 3&s=0,\ w^7=\nu z^4&s=0\\
+ 4&s=z=0&s=z=0\\
+ 5&s=w=0,\ u^7=\eta z^5&s=w=0\\
+ 6&s=w=z=0&s=w=z=0\\
+ 7&s=w=u=0&s=w=u=0\\
+ 8&s=w=u=z=0&s=w=u=z=0
+\end{array}
+\]
+$H$ 軌道閉包はすべて正則である。$G$ 軌道閉包は第一、三、五行だけが
+非正規であり、これらの正規化は正則である。
+特に $r=1$ で第一行の横断平面曲線の型は $(2,7)$ から $(2,5)$ に変わる。
+\end{proposition}
+
+\begin{proof}
+閉包を表示族の中で計算できることを確認する。
+純五乗最高項の非零軌道では、純冪の根の座標を一つのアフィン開で取り、
+その一次形式への変換を行列式一の行列に補える。残る最高項の倍率は
+中心の拡大で取り除けるので、最高項を $\Theta_0$ に戻す局所正則切断がある。
+次に第\ref{sec:fourfold-gaussian-cubic-fibers}節の三並進を一意に戻すと、
+局所的に $X$ は最高項の二方向と並進三方向と表示族の直積である。
+各軌道もこの五方向と残余作用の軌道の直積になる。
+従ってその閉包には同じ直積表示が使える。
+
+第一、二行では $J=s^2B_r$ を代入し、$s\ne0$ 上で共通の $s$ の冪を
+全て除く。特に $r=1$ のときは $B_1=3su$ も用いる。
+第三行以下は不変量の式を直接用いる。
+表の各閉集合は既約で、その中で元の軌道は空でない開集合である。
+実際、非線形な式が残る場合も、$r\ne1$ では $z$ を $B_r$ に取り替え、
+定数を吸収すると、互いに素な $m,n>1$ に対する平面曲線
+$y^m=x^n$ とアフィン空間の積である。
+曲線の正規化は $x=t^m,y=t^n$ であり、原点で非正規である。
+これで閉包の尽性と正規性の主張を得る。
+\end{proof}
+
+本節で用いた全残余作用は \path{scripts/verify_fourfold_cubic_nine_orbits.py}
+の全係数恒等式に基づく。最高次数が二以下に落ちる極限と、
+この境界での全 Poisson 環の非被約構造は本節の分類には含めない。
