@@ -110,12 +110,12 @@ def border(B, R):
     return list(cand), Z
 
 
-def commutators(R, Z):
+def commutators(R, Z, start=0, stop=None):
     t, r, c = Z.shape
     rel = []
     masks = [np.flatnonzero(m.any(axis=0)) for m in R]
     rows = [m[:, q] for m, q in zip(R, masks)]
-    for i in range(t):
+    for i in range(start, t if stop is None else stop):
         for j in range(i):
             delta = red(S.dot(rows[i], Z[j, masks[i]]) - S.dot(rows[j], Z[i, masks[j]]))
             active = delta.any(axis=1)
@@ -180,20 +180,26 @@ def nonlinear(J, B, R, Z, L):
     return red(16 * dot(J.reshape(len(J), -1), mat.reshape(-1, c)))
 
 
-def lift(J, A, index, B, R, L, h, steps):
+def lift(J, A, index, B, R, L, h, steps, batches=()):
     cols, rows, inv = index
     cand, Z = border(B, R)
-    C = commutators(R, Z)
-    steps.append(
-        dict(degree=h, old=len(B), candidates=len(cand), commutation_rows=len(C))
-    )
-    free, piv, M = subquot(C)
-    Z = project(Z, free, piv, M)
-    cand = [cand[i] for i in free]
-    steps[-1]["after_commutation"] = len(free)
-    del C
-    if not cand:
-        return
+    steps.append(dict(degree=h, old=len(B), candidates=len(cand)))
+    start = 0
+    for stop in (*batches, len(R)):
+        assert start < stop <= len(R)
+        C = commutators(R, Z, start, stop)
+        free, piv, M = subquot(C)
+        if batches:
+            steps[-1].setdefault("batches", []).append([stop, len(C), len(free)])
+        else:
+            steps[-1]["commutation_rows"] = len(C)
+        del C
+        Z = project(Z, free, piv, M)
+        cand = [cand[i] for i in free]
+        steps[-1]["after_commutation"] = len(free)
+        if not cand:
+            return
+        start = stop
     N = nonlinear(J, B, R, Z, L)
     U = np.zeros((n, len(cand)), np.float32)
     U[cols] = dot(-inv, N[rows])
@@ -212,7 +218,7 @@ def lift(J, A, index, B, R, L, h, steps):
     return B, R, L
 
 
-def trial(J, K, A, d=18, H=11, seed=15):
+def trial(J, K, A, d=18, H=11, seed=15, batches=(), target=0, last=None):
     k = K.shape[1]
     t = k - d
     rng = random.Random(seed)
@@ -231,13 +237,20 @@ def trial(J, K, A, d=18, H=11, seed=15):
     assert len(index[0]) == n - k and 2 <= H < 16
     for h in range(2, H + 1):
         old = len(B)
-        state = lift(J, A, index, B, R, L, h, steps)
+        state = lift(J, A, index, B, R, L, h, steps, batches)
         if state is None:
             hs.append(0)
             break
         B, R, L = state
         hs.append(len(B) - old)
-    assert hs[-1] == 0
+        if batches:
+            print(t, h, hs[-1], flush=True)
+        if hs[-1] <= target and (last is None or h == H):
+            break
+    assert hs[-1] <= target
+    if last is not None:
+        assert hs[-1] > 0
+        last.append(R[:, -sum(hs[-2:]) : -hs[-1], -hs[-1] :].astype(int).tolist())
     return dict(
         tangent=k,
         hilbert=hs,

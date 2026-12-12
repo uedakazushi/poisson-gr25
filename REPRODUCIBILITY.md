@@ -21,7 +21,7 @@
 2026-12-12 に次の証明書を再生成し、既定の比較モードでも再計算した。個別のコマンドは上表の各手順に記す。
 
 - 全次元共通の `verify_intrinsic_weight_ranks.py` と四様体の `verify_fourfold_closed_torsion.py`。全非零ウェイトの分解と四様体の閉点捩れの計算は独立である。
-- 五様体の `verify_fivefold_ab_component.py`、`verify_fivefold_qstar_omega18.py`、`verify_fivefold_qstar_dim18_fiber.py`、`verify_fivefold_qstar_extremes.py`、`verify_fivefold_qstar_five_section.py`、`verify_fivefold_bstar_cone.py`。補助計算 `verify_fivefold_bstar_socle.py` も実行した。復元の整数和を有限体への還元前に浮動小数点に変換しないように変更し、六切断の `verify_fivefold_qstar_six_rays.py` で従来の証明書を照合した。
+- 五様体の `verify_fivefold_ab_component.py`、`verify_fivefold_qstar_omega18.py`、`verify_fivefold_qstar_dim18_fiber.py`、`verify_fivefold_qstar_cut.py` の両点、`verify_fivefold_qstar_degenerations.py`、`verify_fivefold_qstar_113_tangent.py`、`verify_fivefold_qstar_z_chart.py`、`verify_fivefold_qstar_extremes.py`、`verify_fivefold_qstar_five_section.py`、`verify_fivefold_bstar_cone.py`。補助計算 `verify_fivefold_bstar_socle.py` も実行した。復元の整数和を有限体への還元前に浮動小数点に変換しないように変更し、六切断の `verify_fivefold_qstar_six_rays.py` で従来の証明書を照合した。
 - 六様体の `verify_sixfold_q30_new_component.py` は全 Jacobi 式と微分の検査に加え、固定部分の局所計算を含む。全環の準素分解は含まない。
 
 ## 同型判定と関連する切断の確認
@@ -193,4 +193,4 @@ q*の全相対準素分解・未知成分を含む捕捉、Ω8外と水平零ran
 
 本版の組版にはLuaHBTeX 1.18.0と日本語組版用のTeX Liveパッケージを用いた。不足分は作業領域にローカル展開し、リポジトリの組版設定は変更していない。全旧証明の一括監査・形式証明器による検証・外部査読は行っていない。
 
-主原稿から読み込む全233 TeXファイル（主原稿を含む）の1836ラベル、2414参照、引用した63文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は814個。今回変更した86 Markdown文書の相対リンク1341件のファイルの存在も確認した。LuaLaTeX・latexmkで全858頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表12頁を画像で確認した。全頁の目視確認は行っていない。
+主原稿から読み込む全238 TeXファイル（主原稿を含む）の1851ラベル、2477参照、引用した63文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は825個。今回変更した88 Markdown文書の相対リンク1375件のファイルの存在も確認した。LuaLaTeX・latexmkで全870頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表20頁を画像で確認した。全頁の目視確認は行っていない。

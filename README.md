@@ -19,7 +19,7 @@
 
 十八次元成分の六パラメータ族とその[アフィン閉包の全同型・全安定化群](notes/fivefold_s_zero_full.md)を決定した。G は自己同型、H は非零倍率も許す。同閉包の H 飽和は定数点を含まず、成分全体の境界には未分類の軌道がある。[指定開の全同型・安定化群と有理商](notes/fivefold_s_zero_moduli.md)も得ている。一般安定化群はG,HともにGa、商体はそれぞれ超越次数4,3の純超越体である。[表示族全域の葉と有理中心](notes/fivefold_s_zero_geometry.md)も求めた。t−cu≠0なら階数4の点は p12≠0 と一致し、各四次元葉は A⁴ に同型である。
 
-[正模型の七次元枝](notes/fivefold_qstar_omega18.md)から第二の十八次元成分を構成した。定数との通常交叉は Ω8 であり、零pencilの成分の全 W0 と区別できる。[一意性と開近傍の直積](notes/fivefold_qstar_dim18_fiber.md)により、q* を通る18次元成分で通常定数交叉が8次元のものはこの一つで尽きる。9次元の候補は q*+E113 または q*+E115 を通る。[共通境界 b*](notes/fivefold_bstar_cone.md) で全接錐と全準素分解を決定した。冪零指数は7、全完成環の深さは13である。
+[正模型の七次元枝](notes/fivefold_qstar_omega18.md)から第二の十八次元成分を構成した。定数との通常交叉は Ω8 であり、零pencilの成分の全 W0 と区別できる。[一意性と開近傍の直積](notes/fivefold_qstar_dim18_fiber.md)により、q* を通る18次元成分で通常定数交叉が8次元のものはこの一つで尽きる。[評価ファイバーが9次元のもの](notes/fivefold_qstar_z_nine.md) は零pencil成分 Cᶻ₁₈ のみである。未知の18次元成分が q* を通るならば全 W0 を含み、[一般定数点での四切断](notes/fivefold_general_constant_section.md) に現れる。[共通境界 b*](notes/fivefold_bstar_cone.md) で全接錐と全準素分解を決定した。冪零指数は7、全完成環の深さは13である。
 
 **q* の全局所次元は18である。** [正模型](notes/fivefold_qstar_section.md)は次元7、全評価ファイバーは次元10。[五超平面切断](notes/fivefold_qstar_five_section.md)では、安定化トーラスと二点での全局所環の切断を使って四方向を除いた。法31で残る二曲線と純重み二の四点を調べ、19次元成分を排除した。九平滑因子を除いた相対環の次元は9。[六切断](notes/fivefold_qstar_six_section.md)の有限加群 M′ の階数は零である。Q000 での独立な範囲は18〜24である。
 

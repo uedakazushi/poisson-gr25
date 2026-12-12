@@ -22,6 +22,20 @@ python scripts/verify_fivefold_ab_component.py
 
 各証明書の再生成には `--write` を加える。
 
+## 十七切断と九次元評価ファイバー
+
+```bash
+OPENBLAS_NUM_THREADS=1 python scripts/verify_fivefold_qstar_cut.py 18
+OPENBLAS_NUM_THREADS=1 python scripts/verify_fivefold_qstar_cut.py 17
+python scripts/verify_fivefold_qstar_degenerations.py
+python scripts/verify_fivefold_qstar_113_tangent.py
+python scripts/verify_fivefold_qstar_z_chart.py
+```
+
+[二点と特殊ファイバー](../../notes/fivefold_qstar_z_nine.md) の計算である。最初の二引数は法座標の添字であり、18 は E115、17 は E113 に対応する。いずれも十七本で切断する。積表の十次の値は1と3で、後者は十一次の値3と最後の乗法も記録する。単一スレッドで各点に十数分を要し得る。続く三本は両点への有理退化、四つの極限接平面と正重み切片に用いた四恒等式、エタール射影の小行列式と重み三の五係数を検査する。各証明書を作るには `--write` を加える。
+
+重複度の下界には正重み切片の次元、実際の曲線と二次拡大の議論が必要である。[一般定数点の四切断](../../notes/fivefold_general_constant_section.md) は既存の混合行の階数753と重み四の積の階数6からの演繹である。具体的な法 p の全点認証は未実施である。
+
 ## q* の極端な指標と局所切断
 
 ```bash

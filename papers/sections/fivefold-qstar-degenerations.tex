@@ -1,0 +1,61 @@
+\begin{lemma}\label{lem:fivefold-qstar-degenerations}
+定理\ref{thm:fivefold-s-zero-eighteen}の十八次元成分 $C^z_{18}$ は
+$q_*+E_{113}$ と $q_*+E_{115}$ の両方を含む。
+\end{lemma}
+
+\begin{proof}
+式\eqref{eq:fivefold-s-zero-six-family}の六パラメータ族から
+\begin{align*}
+ p_{113}
+ &=\Pi(-4,0,36/5,0,-12,1)
+ =-4E_{43}+E_{73}+\tfrac{36}{5}E_{37}-12E_{40}+E_{78}+4E_{75},\\
+ p_{115}
+ &=\lim_{\tau\to0}\Pi(\tau-1,1,-1/2,2\tau,-1/2,0)\\
+ &=-E_{43}+E_{73}+E_6-\tfrac12(E_{37}+E_{40})+E_{36}
+\end{align*}
+を取る。第二の曲線では $\tau\ne0$ で $-cd/(t+1)=1$、$du/(t+1)=0$ となり、
+全係数が $\tau=0$ まで正則に延びる。従って両点とも $C^z_{18}$ 上にある。
+
+次の二行列は可逆で、定義交代形式
+$e_0^\vee\wedge e_3^\vee+e_1^\vee\wedge e_4^\vee$ を保つ。
+\[
+\setlength{\arraycolsep}{3pt}
+ g_{113}=\begin{pmatrix}
+ 3&9/5&0&-12/5&-1\\
+ 0&0&0&3/5&-1\\
+ -6&-18/5&15/2&-12/5&3/2\\
+ 0&0&0&1/3&0\\
+ 0&1&0&-1/3&0
+ \end{pmatrix},
+ \qquad
+ g_{115}=\begin{pmatrix}
+ 0&0&0&-1&-1\\
+ 1&-1&0&0&0\\
+ 1/2&-1/2&1&0&1\\
+ 0&1&0&0&0\\
+ 0&0&0&1&0
+ \end{pmatrix}.
+\]
+$D$ をEuler係数次数の作用、$T$ を
+$\operatorname{diag}(s,s^{-1},1,s^{-1},s)$ の引戻しに対する指標の作用とする。
+すなわち $E_j$ 上での固有値を $d_j,\chi_j$ とすれば、
+$hD+T$ は大セルの一様拡大 $s^h$ の引戻しにスカラー $s^{2h}$ を掛け、
+さらにこの対角元の引戻しを合成した作用の重み $hd_j+\chi_j$ を与える。
+
+$w_i=c_i(g_i^{-1})^*p_i$ を全百二十六Euler係数で計算すると、
+非零係数の重みの範囲と重み零部分は次の通りである。
+\[
+\begin{array}{c|c|c|c|l}
+ i&c_i&h&hd_j+\chi_j& (w_i)_0\\\hline
+ 113&-1/135&3&0,\ldots,12&q_*-\tfrac{2}{225}E_{113}\\
+ 115&-1&4&0,\ldots,9&q_*-E_{115}
+\end{array}
+\]
+負の重みがないので $s\to0$ の極限は表示した重み零部分である。
+最後にEuler係数次数による倍率を順に $-225/2,-1$ とする。
+$q_*$ は次数零で $E_{113},E_{115}$ は次数一なので、主張の二点を得る。
+各操作で $C^z_{18}$ への帰属は $H$ 不変性と閉性により保たれる。
+\end{proof}
+
+\path{scripts/verify_fivefold_qstar_degenerations.py} は二つの出発点を六パラメータ族から復元し、
+交代形式の保存、全Euler係数の引戻しと各重み、二つの極限を有理数上で検査する。

@@ -68,7 +68,7 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方�
 この点の全完成環を九平滑因子と三十三法変数・百三十七式で表示し、
 非被約・非Cohen--Macaulay性と局所次元十八を得る。
 定数固定後の正模型は七次元で、評価ファイバーは十次元となる。二つの十八次元成分の通常定数交叉はそれぞれ全定数空間と八次元完全交叉である。
-後者はこの点で評価ファイバーが十次元となる唯一の十八次元成分で、そこで正則である。
+この点で評価ファイバーが九次元、十次元となる十八次元成分はそれぞれ前者、後者に尽き、後者は正則である。
 全四十八成分の通常定数交叉を決定し、指定した交叉の正規化・導手、
 定数点の軌道閉包による $q_*$ 捕捉の必要十分条件を与える。
 全完成環は少なくとも四十九の形式枝を持つが、未知成分の捕捉と全尽性は未決である。
@@ -1223,6 +1223,8 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-qstar-five-section}
 \input{sections/fivefold-qstar-omega18}
 \input{sections/fivefold-qstar-dim18-fiber}
+\input{sections/fivefold-qstar-z-nine}
+\input{sections/fivefold-general-constant-section}
 \input{sections/fivefold-qstar-open}
 \input{sections/fivefold-qstar-open-groups}
 \input{sections/fivefold-qstar-open-components}
@@ -1856,8 +1858,9 @@ $M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 定理\ref{thm:fivefold-qstar-five-section}で十九次元成分も排除し、
 局所次元十八と系\ref{cor:fivefold-qstar-six-rank}の有限加群の階数零を得た。
 定理\ref{thm:fivefold-qstar-dim18-fiber}により評価ファイバーが十次元の十八次元成分は
-$C^\Omega_{18}$ のみである。残る候補は評価ファイバーが八次元か九次元の場合で、
-$C^z_{18}$ 以外にそのような十八次元成分があるかを判定する。
+$C^\Omega_{18}$ のみである。定理\ref{thm:fivefold-qstar-dim18-trichotomy}により
+九次元に跳ぶものは $C^z_{18}$ のみで、$q_*$ を通る未知の十八次元成分は全 $W_0$ を含む。
+定理\ref{thm:fivefold-general-constant-section}の四切断でこれらの有無を調べる。
 さらに定理\ref{thm:fivefold-qstar-thirteen-section-bound}の適合錐と
 命題\ref{prop:fivefold-qstar-rational-open}の二十二変数開を使い、全重み四・五と零重み依存を保って分解する。
 定理\ref{thm:fivefold-qstar-full-constant-capture}の必要十分条件は一般の定数点からの普遍的捕捉を否定するので、

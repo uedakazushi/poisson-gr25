@@ -1,0 +1,116 @@
+\begin{lemma}\label{lem:fivefold-qstar-113-positive}
+$p=q_*+E_{113}$ とし、$3D+T$ の正重み部分空間を $W^+$ と書く。
+このとき
+\[
+                   \dim_p\bigl(C^z_{18}\cap(p+W^+)\bigr)\ge11 .
+\]
+\end{lemma}
+
+\begin{proof}
+全Euler座標のうち重みが非正のものは、補題\ref{lem:fivefold-qstar-113-tangent}で
+計算した重みにより次の通りである。
+\[
+\begin{array}{c|l}
+ 3D+T&\text{Euler番号}\\\hline
+ -3&122\\
+ -2&124\\
+ -1&105,123,115\\
+  0&103,125,113,50
+\end{array}
+\]
+番号 $122,124,105,123,103,125$ が定数である。
+六パラメータ族と $H$ 作用の合成写像を考え、同補題の各 $f_i$ を与える
+パラメータ点の近くで、この六定数と第 $113$ 係数だけを $p$ に合わせる。
+他の二係数が自動的に零になることを示す。
+
+\paragraph{混合係数と第百十五係数.}
+大セルの座標を $(x,y,z,r,s)$ とする。負重みの四定数の消滅とは
+原点における
+\[
+            \{x,r\}=\{x,y\}=\{y,r\}=\{x,s\}=0
+\]
+である。第 $115$ 係数は $\{x,y\}$ の $z$ の一次係数の負である。
+実際、この単項式の重みは $-1$ で、該当する一次のEuler基底は
+$E_{115}$ だけであり、その $\{x,y\}$ は $-z$ である。
+
+六パラメータ族の側で式\eqref{eq:fivefold-s-zero-straightened-chart}の
+$(X,Y,Z,R,W)$、ただし $Z=-Q$ を用いる。
+これも大セルの座標であり、行 $1,4$ をそれぞれ元の行 $4$ の負と行 $1$ に
+置き換える交代形式保存変換から得られる。
+群作用を押し出しと非零スカラー倍で書く。
+標的の原点の逆像がこのチャートに入り、そこで $R\ne0$ となる開集合を取る。
+実際、行の入れ替えを与える行列を $J_0$ とすると、$J_0 g_i^{-1}$ の末尾二列に右から下二行の逆行列を掛けたものが逆像を与える。四つの場合とも $R=1$ である。一様拡大は原点を保つ。
+
+この逆像からの変位を対称行列 $S$ と行ベクトル $V$ で表す。
+$S$ の上三角成分は $X,Y,Z$ の変位、$V$ の成分は $R,W$ の変位である。
+並進で逆像を原点に移すと、式\eqref{eq:fivefold-full-point-stabilizer}により
+座標変換は
+\[
+ \begin{pmatrix}x&y\\y&z\end{pmatrix}
+       =A S(I+BS)^{-1}A^{\mathsf t},\qquad
+ (r,s)=(vS+\lambda V)(I+BS)^{-1}A^{\mathsf t}
+\]
+となる。ここで $A$ は可逆、$B$ は対称、$\lambda\ne0$ である。
+$A$ の第一行を $(\alpha,\beta)$ とし、元の族の括弧を用いて
+\[
+ \mathcal Q=\alpha^2\{X,Y\}+\alpha\beta\{X,Z\}+\beta^2\{Y,Z\},
+ \qquad
+ N_i=\{i,\alpha R+\beta W\}\quad(i=X,Y,Z)
+\]
+と書く。以下、特に断らなければ逆像の点で評価する。
+$\{x,y\}=0$ と微分の表示から $\det(A)\mathcal Q=0$ である。
+また $dr$ の水平部分は $dx,dy$ の線形結合である。
+実際、水平変位への三つの線形式は全て $S(\alpha,\beta)^{\mathsf t}$ の二成分の
+線形結合で、$dx,dy$ は独立である。従って $\{x,r\}=\{y,r\}=0$ より
+\[
+            F=\alpha N_X+\beta N_Y=0,\qquad
+            G=\alpha N_Y+\beta N_Z=0 .
+\]
+
+$\{x,y\}$ の $z$ 方向微分を求める。
+$w=(-\beta,\alpha)^{\mathsf t}$ とし、$S=\xi ww^{\mathsf t}$、
+$V=-\lambda^{-1}vS$ とすれば $x=y=r=s=0$ で
+\[
+ z=\frac{\xi(\det A)^2}{1+\xi w^{\mathsf t}Bw}.
+\]
+この曲線に沿った水平変換の微分は
+$A_\xi=A(I+SB)^{-1}$ による合同変換である。
+$A_\xi$ の第一行は一定なので、非零の全体スカラーを除けば
+$\{x,y\}=\det(A_\xi)\mathcal Q$ となる。
+$\mathcal Q$ は逆像の点で零であるため、調べるべき微分は
+\[
+ \left(\beta^2\partial_X-\alpha\beta\partial_Y+\alpha^2\partial_Z
+            +\eta(-\beta\partial_R+\alpha\partial_W)\right)\mathcal Q
+ \qquad(\eta=-\lambda^{-1}vw)
+\]
+である。
+
+定理\ref{thm:fivefold-s-zero-rational-center}の証明にある括弧の恒等式を用いる。
+これらは $t+1\ne0$ だけで成立し、$t-cu$ の逆数は含まない。
+$k=d/(1+t)$、$J=\alpha R+\beta W$ とすると、代入により
+\begin{align*}
+ (-\beta\partial_R+\alpha\partial_W)\mathcal Q&=0,\\
+ (\beta^2\partial_X-\alpha\beta\partial_Y+\alpha^2\partial_Z)\mathcal Q
+    &=\beta^2\bigl(a\beta^2-c\alpha\beta-(t+ku)\alpha J\bigr),\\
+ F&=R\bigl(uJ^2+(1+t)\beta J+c\beta^2\bigr),\\
+ (W-k)F-RG&=R^2\bigl(a\beta^2-c\alpha\beta-(t+ku)\alpha J\bigr).
+\end{align*}
+$R\ne0$ かつ $F=G=0$ なので微分は零、すなわち第 $115$ 係数は零である。
+
+\paragraph{零重みと次元.}
+負重み部分が全て消えたので、$3D+T$ の作用で零重み部分に収縮できる。
+これは $p+\mu E_{50}$ の形のPoisson構造である。
+$E_{50}$ の非零の基本括弧は $\{x,r\}=2y,\ \{y,r\}=z$ であり、
+$E_{113}$ では $\{x,r\}=-y,\ \{x,s\}=-z$ である。
+従って $p+\mu E_{50}$ の $x,y,r$ に関するJacobi式は $\mu=0$ となる。
+
+パラメータ空間 $H\times\{(t,a,b,c,d,u):t+1\ne0\}$ は正則二十二次元で、
+上の七係数に射影した微分の階数は補題\\ref{lem:fivefold-qstar-113-tangent}の行簡約から
+四点とも七である。従って七条件を課した部分は指定点で正則十五次元である。
+同点での写像の微分の階数は補題\ref{lem:fivefold-qstar-113-tangent}の
+二十二行の計算により十八である。従って同点でのファイバーの局所次元は
+接次元四以下で、像の閉包の次元は少なくとも $15-4=11$ である。
+この像は $C^z_{18}\cap(p+W^+)$ に入る。同交叉の各既約成分は
+連結な一径数群に不変で、正重みの収縮により $p$ を含む。
+これで主張を得る。
+\end{proof}

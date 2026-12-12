@@ -1,0 +1,192 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-12 / v0.64
+\section{全定数空間を含む十八次元成分と一般定数点での四切断}
+\label{sec:fivefold-general-constant-section}
+
+$W_0$ 全体を含む十八次元既約成分に限ると、一般の定数点での評価と
+四本の一次式により、全ての候補を通常の $\PP^{17}$ の有限スキーム上で調べられる。
+重み四・五の障害も含め、射影切断の定義式の次数は五以下で足りる。
+以下で成分は被約構造を付けた大域既約成分を指す。
+
+\subsection{一般評価ファイバーの最高次元部分}
+
+式\eqref{eq:fivefold-three-constant-normal}の $Q=Q_{\alpha,\beta,\gamma}$ を用い、
+$Q_{000}$ を含むパラメータ開集合で考える。
+$U_2\simeq\mathbb G_a^3$ を命題\ref{prop:fivefold-fixed-evaluation-product}の部分群とする。
+
+\begin{proposition}\label{prop:fivefold-general-constant-fiber}
+開集合を $Q_{000}$ を残して縮小すれば、全評価ファイバーはスキームとして
+\[
+  \mathcal F_Q=\Pois(Y_5)\cap\operatorname{ev}_o^{-1}(Q)
+    \simeq U_2\times P_Q,\qquad
+  P_Q\subset\A^{22}_x\times\A^3_y,\qquad \deg x=1,\quad\deg y=2
+\]
+と表される。$P_Q$ の射影 $P_Q\to\A^{22}_x$ は有限である。
+成分 $C$ に対して $C\cap\mathcal F_Q=U_2\times B_Q(C)$ と書ける。
+$W_0\subset C$, $\dim C=18$ なら、この開集合のどの $Q$ でも
+$B_Q(C)$ の各既約成分の次元は五以上である。
+
+一般の $Q$ では $\dim P_Q=5$ である。その五次元既約成分はそれぞれ、
+上の条件を満たすただ一つの $C$ の $B_Q(C)$ に属する。
+この条件を満たす各 $C$ について、$B_Q(C)$ の被約台は純五次元となる。
+\end{proposition}
+
+\begin{proof}
+定理\ref{thm:fivefold-constant-tangent-strata}により、$Q_{000}$ の近傍で
+各次数の微分の階数は一定である。一次の核の中の三方向 $[\operatorname{Lie}U_2,Q]$
+とその補空間を、$Q_{000}$ での基底を延長して取る。
+命題\ref{prop:fivefold-fixed-evaluation-product}と同様に、$U_2$ は一次係数の
+軌道三方向に平行移動で作用し、その三係数を一意に零にできる。
+命題\ref{prop:fivefold-bianchi-reduction}の像八十八方向の消去とBianchi恒等式による縮約は、
+$Q$ のみに依存する可逆行列を使い、正変数では多項式のまま行われる。
+従って全閉切片 $P_Q$ において重み二から五の順に
+$3,49,64,11$ 本の式を取れる。以下、切片から全Euler空間への復元を $\Phi_Q$ とする。
+
+定理\ref{thm:fivefold-quadratic-scheme}により、$Q_{000}$ では重み四の式の
+$y_i y_j$ 係数行列が階数六を持つ。この階数が保たれる開集合で六式を
+\begin{equation}\label{eq:fivefold-general-constant-products}
+   y_i y_j=L_{ij}(x,y),\qquad
+   L_{ij}\in\C[x]_4+\sum_{k=0}^2\C[x]_2y_k,\qquad 0\le i\le j\le2
+\end{equation}
+と解く。従って座標環は $\C[x]$ 加群として $1,y_0,y_1,y_2$ で生成される。
+特に $x=0$ 上の台は原点だけである。
+
+連結群 $H$ は各 $C$ を保つので、$U_2$ による分離は $C$ にも制限でき、
+$B_Q(C)=\Phi_Q^{-1}(C)$ は重み付き斉次である。
+$W_0\subset C$ なら $Q\in C$ であり、評価の十個の方程式に高さ定理を用いて
+$\dim C-10-3$ が $B_Q(C)$ の各既約成分の次元の下界となる。
+
+補題\ref{lem:fivefold-constant-intersection-grading}の収縮により
+$\operatorname{ev}_o(C)=C\cap W_0$ である。従って一般の定数点の上に現れるのは
+$W_0$ を含む成分だけである。これらは全て $q_*$ を通るので
+定理\ref{thm:fivefold-qstar-five-section}より次元は高々十八であり、
+定理\ref{thm:fivefold-s-zero-eighteen}の $C^z_{18}$ が等号を達成する。
+ファイバー次元定理を各成分と相異なる二成分の交叉に適用すると、
+一般の定数点では $W_0\subset C$ のとき $B_Q(C)$ の次元は $\dim C-13$、
+二成分の交叉からの部分は高々四次元である。
+ここで $W_0$ 上の一般点での次元条件は、原点を固定して線形に作用する群 $L$ に不変であり、
+定理\ref{thm:fivefold-constant-semisimple-orbits}の正規化から
+三パラメータ族の一般点にも成立する。
+\end{proof}
+
+\subsection{四切断後の射影スキームの消去}
+
+$U\subset\A^{22}_x$ を余次元四の線形部分空間、$R=\C[U]=\C[X_1,\ldots,X_{18}]$ とする。
+$P_Q$ に $x\in U$ を課した重み付き斉次環の $\operatorname{Proj}$ を $Z_{Q,U}$ と書く。
+切断後の重み三の四十九式を
+\[
+             M(X)y+c(X)=0,\qquad M\in R_1^{49\times3},\quad c\in R_3^{49}
+\]
+とし、次の条件を課す。
+\begin{equation}\label{eq:fivefold-general-constant-surj}
+    R_1^{49}\longrightarrow R_2^3,\qquad b\longmapsto bM
+    \quad\text{が全射である。}
+\end{equation}
+
+\begin{theorem}\label{thm:fivefold-general-constant-section}
+条件\eqref{eq:fivefold-general-constant-surj}は $(Q,U)$ の非空開条件である。
+この条件下で $x$ への射影は $Z_{Q,U}$ を $\PP(U)=\PP^{17}$ の閉部分スキームと同一視し、
+その定義式は通常次数五以下に取れる。
+
+一般の $(Q,U)$ では $Z_{Q,U}$ は非空有限である。
+幾何点ごとにその復元像を含む大域成分はただ一つであり、次元十八で $W_0$ を含む。
+逆に $W_0$ を含む十八次元成分は全て現れる。一成分から複数の点が現れ得る。
+\end{theorem}
+
+\begin{proof}
+$Q_{000}$ では、命題\ref{prop:fivefold-bilinear-rank}の三次元空間 $K$ に対し
+$U\cap K=0$ と取る。定理\ref{thm:fivefold-cubic-obstructions}により、
+四十九式の混合部分の行空間は従来の四十八混合行が張るものに等しい。
+補題\ref{lem:fivefold-linear-degree-two-rank}より、
+切断前の四十八混合行による像は、第一成分の $K$ への制限が零である二次式の三つ組全体である。
+$U\oplus K$ から延長すれば $U$ 上で任意の三つ組が得られる。
+よって全射性はこの点で成立し、最大小行列式で開条件になる。
+
+各 $a$ について $B_aM=X_a^2 I_3$ を満たす一次式の行列 $B_a$ を取る。
+まず重み二の三式と、次の五次式を課す。
+\[
+                 X_a^2c-MB_ac=0\qquad(1\le a\le18).
+\]
+$X_a\ne0$ ではこれらにより $y=-B_ac/X_a^2$ が重み三の全式を満たし、
+左逆があるので一意である。式は斉次で、$y$ の重みは二である。
+
+さらに重み四の残り五十八式、重み五の十一式、および
+$y_j(My+c)$ の全成分 $(0\le j\le2)$ に次の置換を施す。
+まず $y_i y_j$ を式\eqref{eq:fivefold-general-constant-products}の $L_{ij}$ に置き換える
+（$L_{ji}=L_{ij}$ とする）。次に二次単項式 $m$ と標準行ベクトル $e_i$ に対して
+$bM=me_i$ を選び、$my_i$ を $-bc$ に置き換える。
+残る $y$ の一次項の係数は次数二以上なので、これで純粋な四次式または五次式を得る。
+
+いずれも元の式の帰結である。逆に $X_a\ne0$ で上の $y$ を復元すると、
+第二の置換は $My+c=0$ により恒等的に正しい。
+従って $y_j(My+c)$ から得た式は $M(L_{\bullet j}-y y_j)=0$ を与え、
+左逆により六つの積の式も全て復元される。これで第一の置換も正当化され、
+元の全式が戻る。$x=0$ の上に射影点はないので、各開の環同型が貼り合わさる。
+
+最後に、前命題の有限射影は各正次元の錐の次元を保つ。
+一般の $Q$ で五次元の錐の像の射影化は四次元であり、一般の余次元四の線形切断と
+非空有限に交わる。四次元以下の錐の像の射影化はこの切断を避ける。
+成分間の交叉にもこれを適用すれば、各点に対応する大域成分が一意に決まる。
+切断が正次元となる条件、および避けるべき閉部分との交叉が非空となる条件は、
+射影的な相対切断の固有性により閉である。
+\end{proof}
+
+\subsection{一つの特殊化による判定条件}
+
+\begin{proposition}\label{prop:fivefold-general-constant-specialization}
+命題\ref{prop:fivefold-general-constant-fiber}の $Q_{000}$ 近傍の開条件と
+式\eqref{eq:fivefold-general-constant-surj}を満たす有理数上の
+$(Q,U)$ を一組取る。一般点における次元や四切断の横断性は仮定しない。
+素数 $p$ と $\overline{\Q}$ 上のその延長付値を選ぶ。
+全Euler空間の内在的Jacobi式による $\Z_{(p)}$ 上の模型を $\mathcal X$ とし、
+上の切断、消去、復元が同環上で定義され、用いた可逆ブロックが法 $p$ でも可逆とする。
+
+法 $p$ で得た $\PP^{17}$ の切断が有限であり、全ての幾何点について
+非零の一座標を一とした復元点 $\bar f$ が次のいずれかを満たすとする。
+\begin{enumerate}
+\item $\dim_{\bar f}\mathcal X_{\overline{\mathbf F}_p}\le17$。
+\item 全百二十六方向のJacobi微分の階数が百八以上であり、
+$\bar f$ が $C^z_{18}$ の付値整な $\overline{\Q}$ 点の還元である。
+\end{enumerate}
+このとき $W_0$ を含む十八次元成分は $C^z_{18}$ だけである。
+逆にこの一意性が成り立てば、ある有理数上の $(Q,U)$ について、
+有限個を除く各素数で全ての幾何点が第二条件を満たす有限切断が得られる。
+\end{proposition}
+
+\begin{proof}
+任意の候補 $C$ に対し、$B_Q(C)$ は次元五以上の錐なので、四切断後にも非零点がある。
+各大域成分は $\overline{\Q}$ 上に降下し、この点も $\overline{\Q}$ 上で選べる。
+射影切断の固有性により法 $p$ の幾何点に特殊化し、そこで非零の座標を一にすれば、
+復元式により $C$ 上の付値整な点が得られる。代表の変更は重み作用なので $C$ を保つ。
+
+成分と必要な点を定義する数体を十分拡大し、指定した付値の離散付値環を $D$ とする。
+$\mathcal X_D$ の $\bar f$ における局所環を $A$ とすると、$C$ の閉包は
+$A$ の十九次元の素商を与える。実際、これは $D$ 上有限型の整な閉包で、
+一般ファイバーの次元が十八なので、特殊ファイバーの閉点での次元公式による。
+第一の場合は $D$ の素元で割った環の次元から $\dim A\le18$ となり矛盾する。
+第二の場合は特殊ファイバーの接次元が高々十八なので、
+$A$ の埋込次元は高々十九である。従って $A$ は十九次元正則局所環である。
+持ち上げの仮定から $C^z_{18}$ の閉包も同じ次元の素商を与えるので、
+両者は同じ素イデアルを定め、一般ファイバーに戻れば $C=C^z_{18}$ を得る。
+
+逆に一意性を仮定する。定理\ref{thm:fivefold-s-zero-eighteen}より
+$C^z_{18}$ で全Poissonスキームが正則でない点は次元十七以下の $H$ 不変閉集合をなす。
+さらに式\eqref{eq:fivefold-s-zero-six-family}の $H$ 飽和は稠密な構成可能集合なので、
+その補集合の閉包も次元十七以下で $H$ 不変である。
+前定理の交叉と同じ議論で一般の四切断は両方の閉集合を避ける。
+パラメータ空間には有理点が稠密なので、有理数上の $(Q,U)$ を選び、
+標数零で切断を有限、全復元点で全Jacobi微分の階数を百八とできる。
+切断の全幾何点と各復元点の表示に必要な群元、パラメータを定義する数体に移り、
+有限個の素点を除いて方程式と各点を延長する。
+この射影切断の台は、さらに有限個の素点を除けば延長した各切断点の像の和集合に等しい。
+実際、一般ファイバーに達しない既約成分は有限個の素点の上にしかない。
+各点の復元式の分母と階数百八を与える小行列式も、有限個の素点を除いて単元である。
+よって第二条件の持ち上げには元の標数零の復元点を使える。
+\end{proof}
+
+第二条件の持ち上げには式\eqref{eq:fivefold-s-zero-six-family}と $H$ 作用の
+付値整な表示を使える。全点の確認には、法 $p$ の斉次商環 $A'$ に対し
+一次式 $\ell$ と $d\ge1$ で $(A'/\ell A')_d=0$, $\dim A'_{d-1}=r$ を示し、
+相異なる $r$ 個の幾何点を与えればよい。実際、次数 $d-1$ 以後は $\ell$ 倍が全射で、
+Hilbert多項式は定数 $r$ 以下となる。本節ではこの判定条件を満たす
+具体的な切断の存在や、十八次元成分の尽性は主張しない。
