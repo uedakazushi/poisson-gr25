@@ -1,6 +1,6 @@
 # 公表用原稿の構成
 
-2026-12-12 / v0.62
+2026-12-12 / v0.63
 
 主原稿は [poisson-gr25.tex](poisson-gr25.tex) です。日本語 LuaLaTeX の本文を持つ総合原稿として、四・五・六様体の共通構成と証明依存を保持します。独立した別論文には分割していません。研究の再開は [研究方針](../00_research_plan.md) から、数学的な読み始めは次の表から選びます。
 
@@ -24,6 +24,8 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 `sec:fourfold-ten-boundary` は九次元境界に沿う埋込部分の長さ32を求める。`sec:fivefold-negative-primary` は二軌道の全完成環と準素分解を、`sec:fivefold-s-zero-full` は六パラメータ表示のアフィン閉包での同型・全群を決定する。`sec:sixfold-q30-candidates` は q30 を通る既知成分を一つに絞る。
 
 ## 五部の役割
+
+第II部の共通節 `sec:intrinsic-orbit-test` は軌道閉包と全点の同型の有限判定を、`sec:intrinsic-weight-lines` は極大トーラスが直線を保つ全Poisson構造の解と同型を扱います。三次元の結果を同じEuler座標の規約で比較できます。
 
 | 部 | 内容と読む順序 | 対応する現行ノート |
 | --- | --- | --- |

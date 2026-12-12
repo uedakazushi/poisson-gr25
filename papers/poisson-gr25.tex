@@ -1,4 +1,4 @@
-% 2026-12-12 / v0.62
+% 2026-12-12 / v0.63
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月12日\quad v0.62}
+\date{2026年12月12日\quad v0.63}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -143,6 +143,11 @@ $Y_n=X\cap\PP^{n+3}$、$n=4,5$である。
 
 全双ベクトル空間の次元は $Y_4,Y_5,Y_6$ の順に $56,126,252$ である。
 各空間上の全Jacobi方程式を用い、固定部分の成分と全Poisson空間の成分を区別する。
+定理\ref{thm:intrinsic-orbit-test}と系\ref{cor:intrinsic-orbit-parameters}では、
+三次元全てで自己同型だけの場合と非零倍率も許す場合の全点の判定を与える。
+その一様な次数上界は大きく、具体的な同型分類には各節の小さい表示を用いる。
+定理\ref{thm:intrinsic-weight-lines}では極大トーラスが直線を保つ構造を分類し、
+零ウェイトに加えて非零ウェイトの十三・十二・四軌道を扱う。
 主要な成分定理の範囲を次の表にまとめる。
 
 \begin{center}
@@ -996,6 +1001,8 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/linear-section-euler}
 \input{sections/linear-section-restriction}
 \input{sections/intrinsic-classification}
+\input{sections/intrinsic-orbit-test}
+\input{sections/intrinsic-weight-lines}
 \input{sections/intrinsic-fourfold}
 \input{sections/fourfold-open-orbits}
 \input{sections/fourfold-quartic-components}

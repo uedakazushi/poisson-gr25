@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-12 / v0.62
+2026-12-12 / v0.63
 
 研究の再開は [研究方針](00_research_plan.md) → [課題別ノート](notes/research_notes.md) → 必要な計算の順に進む。本書は環境と実行規則の入口であり、全検証器の一括再実行を再開条件にしない。
 
@@ -8,6 +8,7 @@
 
 | 対象 | 手順と検証範囲 | 計算の入口 |
 | --- | --- | --- |
+| 全点の同型判定 | [intrinsic-orbits.md](docs/reproduction/intrinsic-orbits.md) | G/H 同型、軌道閉包、全非零ウェイト、入力の書式 |
 | **五様体：優先課題** | [fivefold.md](docs/reproduction/fivefold.md) | q*の六・七切断、p_aの七枝、負軸の準素分解、十八次元族の全同型と葉 |
 | 四様体 | [fourfold.md](docs/reproduction/fourfold.md) | 全被約33成分の次数別被覆、一般局所環、交叉と埋込部分 |
 | 六様体 | [sixfold.md](docs/reproduction/sixfold.md) | 混合成分の捕捉、P_J中央、q30 の既知成分判定 |
@@ -17,7 +18,9 @@
 
 ## 今回の追加確認
 
-2026-12-12 に次の六つの証明書を再生成し、通常モードで各 JSON と照合した。六様体は `--write-certificate`、他は `--write` を用いる。
+三次元共通の `verify_intrinsic_orbit_action.py`、`verify_intrinsic_orbit_test.py`、`verify_intrinsic_weight_lines.py` で `--write` による証明書再生成と通常照合を実行した。極大トーラスの全188非零ウェイトを29代表に分け、Jacobiイデアルと候補素イデアルの交わりの根基の一致を検査した。係数列を与えるコマンドも同型・非同型・Jacobi違反を含む八例で確認した。全次元での行列式1の方程式への代入と、六様体での零点を用いた小さい Gröbner 基底の試験に限る。一般の係数での大規模消去や理論上界までの行列生成は行っていない。
+
+2026-12-12 に次の六つの証明書も再生成し、通常モードで各 JSON と照合した。六様体は `--write-certificate`、他は `--write` を用いる。
 
 - `verify_fourfold_ten_boundary.py` は四次十次元成分の低次境界で有理関数体と法101の消去を行う。埋込部分の長さ32は境界の一般点での結論である。
 - `verify_fivefold_qstar_six_section.py` は正模型の全137式に六つの一次式を課し、法31の射影切断の台が曲線一本と八孤立点であることを検査する。
@@ -30,7 +33,7 @@
 
 ## 実行環境
 
-すべてリポジトリ直下から実行する。今回の確認環境は **Python 3.12.14、SymPy 1.14.0、python-flint 0.9.0、NumPy 2.3.5**。Singularを使う保持資産は以前にSingular 4.4.1で確認したが、今回の六検証器はSingularを使わない。Python依存は [requirements.txt](requirements.txt) に固定している。
+すべてリポジトリ直下から実行する。今回の確認環境は **Python 3.12.14、SymPy 1.14.0、python-flint 0.9.0、NumPy 2.3.5**。Singularを使う保持資産は以前にSingular 4.4.1で確認したが、今回の九検証器はSingularを使わない。Python依存は [requirements.txt](requirements.txt) に固定している。
 
 ```sh
 python3 -m pip install -r requirements.txt
@@ -182,4 +185,4 @@ q*の全相対準素分解・正確な局所次元・未知成分を含む捕捉
 
 本版の組版にはLuaHBTeX 1.18.0と日本語組版用のTeX Liveパッケージを用いた。不足分は作業領域にローカル展開し、リポジトリの組版設定は変更していない。全旧証明の一括監査・形式証明器による検証・外部査読は行っていない。
 
-主原稿から読み込む全222 TeXファイル（主原稿を含む）の1784ラベル、2250参照、引用した62文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は782個。今回変更した30 Markdown文書の相対リンク735件のファイルの存在も確認した。LuaLaTeX・latexmkで全822頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表12頁を画像で確認した。全頁の目視確認は行っていない。
+主原稿から読み込む全224 TeXファイル（主原稿を含む）の1793ラベル、2264参照、引用した63文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は787個。今回変更した35 Markdown文書の相対リンク795件のファイルの存在も確認した。LuaLaTeX・latexmkで全828頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表16頁を画像で確認した。全頁の目視確認は行っていない。

@@ -1,6 +1,14 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-11 / v0.60。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-12 / v0.63。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 全点の同型判定と軌道閉包
+
+Vladimir L. Popov, *Two orbits: When is one in the closure of the other?*, Proceedings of the Steklov Institute of Mathematics **264** (2009), 146–158, [DOI](https://doi.org/10.1134/S0081543809010179)。2026-12-12 に [arXiv:0808.2735v7](https://arxiv.org/abs/0808.2735v7) の §1.1、Theorem 2.12、Remark 2.14、Theorem 3.6 と証明の該当箇所を確認した。書誌キーは Popov2009。
+
+連結線形代数群の表現の軌道閉包への所属を構成的に判定する問題は既知である。Theorem 2.12 は非零の錐状軌道の閉包への所属を線形方程式系の非可解性で判定し、Remark 2.14 は軌道の次数を使って系を小さくできることを述べる。Theorem 3.6 は有理表示の像閉包を消去で記述する。今回の [全点判定](../papers/sections/intrinsic-orbit-test.tex) では、標数零で連結な全自己同型群の Lie 作用を使い、定数座標を付けた対称冪の線形包と五行五列行列の次数から判定次数を直接抑える。非零倍率を許さない G 軌道にも適用する。一般的な軌道閉包判定の発見を主張しない。
+
+全群については DKM24 刊行版の §2.2.2、Corollaries 3.10, 3.14 を再確認した。極大トーラスが直線を保つ場合には、その安定化群内での極大トーラスの共役性を使う。全188非零ウェイトの具体的な分解表の先行性については包括的な確認を終えていない。
 
 ## 長さ十のArtin代数の同型と次数付き構造
 
