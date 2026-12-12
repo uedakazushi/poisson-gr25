@@ -1,0 +1,332 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-12 / v0.61
+\section{開標本を通る七成分の尽性と全被約完成環}
+\label{sec:fivefold-pa-rays}
+
+命題\ref{prop:fivefold-open-exact-ray-cuts}の十曲線を用いる。
+以下の $V,P_0,P_{1/2},P_1,Q,L,A,H_-,H_+,S_-$ は全て $p_a$ から出る曲線であり、
+同じ記号を持つ $b_*$ 側の曲線とは区別する。曲線名を点として用いるときはパラメータ一の点を指す。
+特に $H_+=b_*$ である。
+
+\begin{theorem}\label{thm:fivefold-pa-seven-branches}
+$p_a,p_o$ のそれぞれを通る被約大域既約成分と被約形式枝はともに正確に七つである。
+各被約成分の完成全体が対応する一枝となる。以下では
+\[
+\begin{array}{c|cccc}
+ &\mathrm{Sp1}&\mathrm{Torus}&\mathrm{Ga}&S3\\\hline
+ &C^{0,\mathrm{Sp}}_{15,1}& C^{0,T}_{15,\mathrm n}& C^{q,-}_{15}& C^{S,3}_{15}
+\end{array}
+\]
+と略記し、$\mathrm I,\mathrm{II},\mathrm{III}$ は順に
+$C^{q,j}_{14}$ ($j=1,2,3$) を表す。
+
+十二平滑軌道因子を除いた全被約完成環は、
+十変数 $(V,B,R,C,F,M,U,H,T,Z)$ の形式冪級数環を次表の七素イデアルの交叉で割ったものである。
+ここでの $H,R,V,T$ 等は表の局所座標である。
+各行では自由な座標と表示した式以外の座標を全て零とする。
+\begin{equation}\label{eq:fivefold-pa-seven-graphs}
+\begin{array}{c|l|l}
+ &\text{使用座標}&\text{残る式または他座標の値}\\\hline
+ \mathrm{Sp1}&B,M,H&\\
+ \mathrm{Torus}&V,C,H,T&VH=2CT,\quad B=-C^2\\
+ \mathrm{Ga}&H,T,Z&\\
+ S3&U,H,Z&C=U^2,\quad B=-U^4\\
+ \mathrm I&U,H&B=-U^4/4\\
+ \mathrm{II}&U,H&C=U^2/2,\quad B=-3U^4/16\\
+ \mathrm{III}&U,R&V=2UR,\quad F=-4R,\quad C=U^2,\quad B=-U^4
+\end{array}
+\end{equation}
+トーラス型は三次元の非退化二次錐と十二平滑因子の積であり、他の六枝は正則である。
+全Poisson完成環は次元十五、接次元二十二、Hilbert--Samuel重複度十四、非被約かつ非Cohen--Macaulayである。
+\end{theorem}
+
+\subsection{対角 \texorpdfstring{$L$}{L} の全イデアル}
+
+\begin{proposition}\label{prop:fivefold-pa-L}
+$L$ の非零部分で、十三平滑軌道因子を除いた全Poisson完成環は
+\[
+ \C[[a,b,c,d]]/(9a^2+4d^2,ab,bd,acd,ad^2,cd^2,d^3)
+\]
+である。被約枝は $\mathrm{Sp1}$ の一枝であり、その完成全体は正則である。
+全環は深さ十三であり、nilradicalは三乗零、二乗非零である。
+\end{proposition}
+\begin{proof}
+全百二十六方向を十三軌道・四法・百九像に分ける。法座標を検証器の順に $a,b,c,d$ とする。
+開標本の二重み $(i,j)$ に対し、$L$ を固定する部分群での指標
+$(i-j,i\bmod 4)$ は、四法で
+\[
+                 (-2,3),\ (-2,2),\ (2,2),\ (-2,1)
+\]
+となる。特に位数二の元が $a,d$ のみを反転する。
+像消去後の全イデアルを $I_L$、命題の表示イデアルを $J_L$ とする。
+全残余係数を三次まで求め、各係数の異なる次数を合わせてから極大イデアルの四乗を法として
+全変数倍で閉じると、次数二、三の初期部分の次元は $3,14$ であり、
+$J_L\subset\operatorname{in}(I_L)$ を得る。
+$J_L$ の台は $a=d=0$ で、$b$ を反転するとこの平面に被約に一致する。
+
+$c$ 軸は全Euler空間で $L+c(E_{37}+E_{115})$ というPoisson直線である。
+$c=1$ は式\eqref{eq:fivefold-boundary-quartic-orbit}の旧点であり、
+非零部分は一つの軌道をなす。命題\ref{prop:fivefold-boundary-quartic-Sp1}により
+$\mathrm{Sp1}$ が $L$ を通る。従って局所次元は十五、重複度は上の上界と一致して一である。
+定理\ref{thm:fivefold-pa-p1-full-ring}と同様、被約成分 $\mathrm{Sp1}$ の完成は
+等次元かつ重複度一で正則となる。その法接平面は $a=d=0$ であり、
+$b,c$ がパラメータである。位数二の元はこの二変数を固定するので、枝上で $a=d=0$ が恒等的に成り立つ。
+
+従って $I_L\subset(a,d)$ である。さらに定理\ref{thm:fivefold-boundary-quartic-full-ring}より
+$c$ 軸の全非零点で接次元が十七に保たれる。形式座標で見るには、
+全Jacobi行列の階数がこの直線上で百九であることから、
+百十次小行列式が $\C[[c]]$ 上で全て零であることを用いればよい。
+像消去後の微分は軸上で零となるので、$a,d$ に一次かつ係数が $c$ のみの項は現れない。
+二次初期部分は既知であり、三次以上で $a,d$ を含み、この禁止に触れない単項式は
+全て $J_L$ に入る。実際 $b(a,d)$、$c(a,d)^2$、$(a,d)^3$ は全て $J_L$ に含まれる。
+これで $I_L\subset J_L$ を得る。初期部分の逆包含から等号が従う。
+
+$D=(a,d)$ と置くと全準素分解は
+\[
+ J_L=D\cap (b,D^2)\cap (b,c,9a^2+4d^2,D^3)
+\]
+である。実際、$a,d$ 次数ごとに比較すれば、次数一には $bD$、
+次数二には $(b,c)D^2$ と表示二次式、次数三以上には全単項式が入る。
+第二商は $\C[[c]]$ 上自由で零因子は全て冪零、第三商はArtin局所環である。
+従って横断環では極大イデアルが随伴素となり、nilradicalの二乗は
+$ad,d^2$ の張る二次元空間である。
+\end{proof}
+
+\subsection{負斜線 \texorpdfstring{$S_-$}{S-} の全接錐}
+
+\begin{proposition}\label{prop:fivefold-pa-slant}
+$S_-$ の非零部分の全Poisson環は次元十五、接次元十八、重複度十一のCohen--Macaulay環である。
+十三軌道方向を除いた全接錐のイデアルは、五法 $a,b,c,d,e$ と $\beta=18b+c$ に対し
+\[
+ J_-=(a^2,a\beta,ac,\ \beta(2\beta^2-8\beta c+5c^2),\
+                \beta^2 c^2,\beta c^3,c^4 e)
+\]
+である。通過成分は $\mathrm{Ga},S3$ の二つに尽き、各被約完成全体は正則であり、
+被約和集合の完成は十四平滑因子とnodeの積である。
+\end{proposition}
+\begin{proof}
+全百二十六方向を十三軌道・五法・百八像に分ける。法重み $i-3j$ は
+$(-4,-2,-2,2,0)$ となる。$d$ 軸は全EulerのPoisson直線
+$S_-+d(E_{115}+2E_{105}/3)$ であり、$d=1$ は式\eqref{eq:fivefold-boundary-negative-curve}
+の負軸のパラメータ一の点である。全非零 $d$ はその軌道に属する。
+従って定理\ref{thm:fivefold-negative-axis-full-cone}の両成分が $S_-$ を通る。
+
+全残余係数の五次までの和を極大イデアルの六乗を法として全変数倍で閉じると、
+初期部分の次数二から五の次元は $3,13,37,82$ であり、
+$J_-$ が全初期イデアルに入る。$h=c+e$ と置き、$a,b,c,d,h$ の順の
+次数逆辞書式順序を取ると $J_-$ の先頭単項式イデアルは
+\[
+                    (a^2,ab,ac,b^3,b^2c^2,bc^3,c^5)
+\]
+である。従って商は $\C[d,h]$ 上自由階数十一であり、Hilbert分子は
+$1+3t+3t^2+3t^3+t^4$ である。被約台は $a=\beta=0,\ ce=0$ の二平面である。
+
+一方、両成分の一般全長は十と一なので、重複度の結合公式により下界も十一である。
+定理\ref{thm:fivefold-negative-axis-full-cone}の議論と同様、両被約成分の完成は
+それぞれ重複度一で正則となる。必要錐から全接錐への全射の核は、非零なら
+$\C[d,h]$ 上正の階数を持ち重複度が落ちるので、零である。
+全接錐のCohen--Macaulay性から全環もCohen--Macaulayであり、低次元枝はない。
+二つの正則枝の接平面は上の二平面を一つずつ占める。
+交叉は共通の $d$ 軸を含み、法接次元は一なので交叉自身が正則である。
+従って両枝の環の交叉環上のファイバー積が所望のnodeを与える。
+この計算で全非被約完成イデアルを接錐のイデアルと同一視してはいない。
+\end{proof}
+
+\subsection{二つの線形切片の一致と七つの枝の構成}
+
+まず $p_a$ の十法座標を、順序を変えず
+\[
+ (n_0,\ldots,n_9)=(V,B,R,C,F,M,U,H,T,Z)
+\]
+と書く。最後に接写像が恒等の座標変換を施す。
+二重みは順に
+\[
+ (0,2),(4,4),(-1,1),(2,2),(-1,1),(-2,0),(1,1),(2,0),(0,0),(-3,-1).
+\]
+検証器と同じく、全Jacobi微分の列をEuler添字の昇順に走査し、独立となる列を順に選ぶ。
+$p_a,b_*$ の各百四像添字集合を $D_a,D_b$ とすると
+\[
+ D_a\setminus D_b=\{81,94,116\},\qquad D_b\setminus D_a=\{62,84,104\}.
+\]
+ここで
+\begin{equation}\label{eq:fivefold-pa-common-chart}
+ \langle N_i:i\ne7\rangle+\langle E_j:j\in D_a\rangle
+ =
+ \langle M_0,\ldots,M_8\rangle+\langle E_j:j\in D_b\rangle
+\end{equation}
+が成り立つ。両辺は百十三次元であり、式\eqref{eq:fivefold-boundary-normal-basis}
+の各列と右辺の追加三列が左辺に入ることを確認すればよい。
+従って $p_a$ の像消去前の線形切片で $H=1$ と置いたものは、$b_*$ の線形切片と正確に一致する。
+十法座標は $p_a$ との差のEuler係数
+\[
+                 62,71,84,92,102,104,114,115,118,120
+\]
+から順に読める。特に $H=1$ 上で $U=x_0$, $Z=x_8$ である。
+
+\paragraph{軸の一般点から原点への移し方.}
+$H$ 軸上で他の九座標を零とすると、像補正は零で、実際の直線 $p_a+HE_{115}$ を得る。
+軸の一般点の係数体を $K=\C((H))$ とし、必要なら $\sqrt H$ を添加する。
+二重み $(i,j)$ のEuler係数に $H^{i/2}$ を掛けるトーラス作用で、
+$H=1$ の切片の枝をこの一般点に運べる。
+法座標を決めた後の百四像方向の解は一般点でも一意である。
+実際、$p_a$ で選んだ像方程式のヤコビアン小行列式は軸上で定数項が非零の級数であり、
+$\C[[H]]$ 上可逆である。従って $p_a$ での像消去を他の九変数について整理した級数と、
+移した実際の解は一致する。
+
+以下で作る各候補の座標環は整域であり、$H$ 軸を含む。
+軸の素イデアルで局所化して完備化する写像は単射である。
+よって移したグラフがこの候補の軸一般点での完成に一致すれば、
+全Jacobi式も、帰属先の大域成分を定める全多項式も候補の上で恒等的に零である。
+軌道因子を戻した次元は帰属先の次元に等しいから、
+被約既約成分の完成の等次元性により候補はその一形式枝である。
+ここで $H=1$ を原点での任意の形式級数へ代入する操作は用いていない。
+
+\paragraph{第一Sp、トーラス型、加法型.}
+定理\ref{thm:fivefold-boundary-two-smooth-surfaces}の二曲面と
+式\eqref{eq:fivefold-boundary-negative-family}の加法型曲面について、
+$H=1$ で上記のEuler係数を取ると、零座標を省いて順に
+\[
+ (B,M,T)=(z,-t/2,t),\qquad
+ (V,B,C,T)=(z\gamma(t),z^2\beta(t),z,t),\qquad
+ (T,Z)=(-2t,z)
+\]
+となる。ただし
+\[
+ \gamma(t)=\frac{t(t^2+2t-4)}{(t-1)(t+2)},\qquad
+ \beta(t)=\frac{(3t+2)(2t^3-7t^2-8t-4)}{(t-1)^2(t+2)^3}.
+\]
+重みで移すと、$\mathrm{Sp1}$ は $B,M,H$ 自由で $T=-2MH$、
+$\mathrm{Ga}$ は $H,T,Z$ 自由である。$\mathrm{Torus}$ は
+\begin{equation}\label{eq:fivefold-pa-torus-node}
+               VH=C\gamma(T),\qquad B=C^2\beta(T)
+\end{equation}
+となり、他の法座標は零である。$\gamma'(0)=2$ なので第一式は整な非退化二次錐に同型で、
+$\beta(0)=-1$ である。これらのグラフはいずれも上記の単射の議論を適用できる。
+第一Sp枝は $L,H_-,H_+$ を含み、トーラス型は $V,Q,H_+$ を含む。
+加法型は $S_-,H_+$ と零重みの $T$ 軸を含む。
+
+\paragraph{第三S型.}
+定理\ref{thm:fivefold-s3-boundary-regular-branch}の形式枝を同じ線形切片で読む。
+$H=1$ でのパラメータは $U,Z$ である。
+法座標の重みを $(i,j)$ とし、そのグラフの任意の項 $U^kZ^\ell$ を考えると、
+第二重みから $k-\ell=j$ である。従って移したグラフではこの項に
+\[
+                   H^{(i-k+3\ell)/2}=H^{(i-j)/2+\ell}
+\]
+が掛かる。残る七座標のうち負冪があり得るのは $V,R,F,M$ の $\ell=0$ のみである。
+ところが式\eqref{eq:fivefold-s3-graph-positive-axis}の実際の正軸は
+$p_a$ 座標で $B=-U^4,C=U^2,H=1$ と $U$ 以外の全てが零である。
+これは旧 $P_1$ の全Euler係数からも確認できる。従って全ての負冪が消える。
+式\eqref{eq:fivefold-s3-graph-negative-axis}の負軸は同様に $H,Z$ のみを用いる。
+よって $U,H,Z$ を自由とする正則枝を得る。残る七座標の
+$B=-U^4,C=U^2$ および他の零値からのずれは全て $UZ$ で割り切れる。
+この枝は $P_1,H_+,S_-$ を含む。
+
+\paragraph{三つの十四次元枝.}
+$\mathrm I,\mathrm{II}$ には定理\ref{thm:fivefold-fourteen-punctured-double-germs}の
+実曲面を用いる。$H=1$ での十法への射影と重み移動により、
+最初から表\eqref{eq:fivefold-pa-seven-graphs}の二グラフを得る。
+それぞれ $P_0,H_+$ および $P_{1/2},H_+$ を含む。
+
+$\mathrm{III}$ は $H_+$ を含まないので別の曲面を使う。
+補題\ref{lem:fivefold-pa-p1-actual-axes}の負曲線の点 $r=\Gamma(1)$ を取り、
+その各非零Euler係数 $r_k$ の二重みを $(i,j)$ とする。全て $j\ge |i|$ かつ $i\equiv j\bmod 2$ であり、
+\[
+                   r_k U^{(i+j)/2}(-4R)^{(j-i)/2}
+\]
+を係数とする曲面は多項式である。$UR\ne0$ ではトーラス作用で $r$ から得られるので、
+全曲面が $\mathrm{III}$ に入る。全Euler空間でこの曲面は $p_a$ の線形切片内にあり、
+法射影は表の最終行に一致する。$R=0$ で $P_1$、$U=0$ で $A$ の全曲線を回復する。
+従って正則二次元の横断グラフを得る。
+
+\paragraph{七枝に共通の整形.}
+第三S型の七つのずれを各座標から引く。これは $U,H,Z$ を固定する形式自己同型であり、
+他の六枝では $UZ=0$ なのでその六枝を動かさない。
+次に $T$ を $T+2MH$ に取り替えると第一Sp枝だけで $T=-2MH$ が零になる。
+さらに $B$ を $B-C^2(\beta(T)+1)$ に、$T$ を $\gamma(T)/2$ に取り替える。
+トーラス型以外では $T=0$ または $C=0$ であり、加法型では $T$ は自由変数である。
+これで全ての候補が同時に表\eqref{eq:fivefold-pa-seven-graphs}の形になる。
+
+\subsection{尽性と全交叉}
+
+\begin{proof}[定理\ref{thm:fivefold-pa-seven-branches}の証明]
+次表は各曲線の一般点を通る全被約大域成分であり、
+各成分はその点で正則である。
+\[
+\begin{array}{c|l@{\quad}c|l}
+ V&\mathrm{Torus}&P_0&\mathrm I\\
+ P_{1/2}&\mathrm{II}&P_1&S3,\mathrm{III}\\
+ Q&\mathrm{Torus}&L&\mathrm{Sp1}\\
+ A&\mathrm{III}&H_-&\mathrm{Sp1}\\
+ H_+&\mathrm{Sp1},\mathrm{Torus},\mathrm{Ga},S3,\mathrm I,\mathrm{II}
+     &S_-&\mathrm{Ga},S3
+\end{array}
+\]
+実際、各包含は前項で構成した枝から従う。形式的な包含でも、
+曲線が全Euler空間の多項式曲線なので、大域成分の式は全曲線上で零になる。
+$V,Q,H_-$ では全接次元が十五であり、今得た十五次元成分の存在から全環が正則である。
+$P_0,P_{1/2}$ は定理\ref{thm:fivefold-fourteen-punctured-double-germs}、
+$P_1$ は定理\ref{thm:fivefold-pa-p1-full-ring}、
+$A$ は定理\ref{thm:fivefold-open-third-fourteen-component}、
+$H_+$ は定理\ref{thm:fivefold-bstar-six-branches-exhaustive}、
+$L,S_-$ は本節の二命題による。
+
+系\ref{cor:fivefold-open-ten-curve-reduction}より、
+次元十四以上の任意の形式枝は表の曲線の少なくとも一本の完成を含む。
+その枝の属する大域成分は表の該当欄にある。
+曲線の一般点におけるこの被約成分の正則性により、
+補題\ref{lem:fivefold-bstar-smooth-axis-unique-branch}を適用できる。
+同じ曲線を含むその成分の形式枝は一つだけであり、
+前項で構成した当該枝が既にその曲線を含んでいる。従って追加の枝はない。
+
+横断次元一の極小枝があれば、補題\ref{lem:fivefold-open-torus-ray-curve}の
+正規化と固有一様化元の議論をその枝自身に適用する。
+指標が非零なら十曲線の一つ、零なら唯一の零重み座標 $T$ の軸に一致する。
+後者は全Eulerで $p_a+TN_8$ というPoisson直線である。
+十曲線もこの零軸も、既に構成した横断次元二以上の枝に含まれているので極小ではない。
+閉点自体も同じ理由で極小ではない。これで全枝が尽き、忠実平坦性により通過大域成分も尽きる。
+$p_o$ へは命題\ref{prop:fivefold-qstar-open-affine-geometry}の全Euler共役で移す。
+
+最高次元四枝の一般全長は定理\ref{thm:fivefold-bstar-six-branches-exhaustive}の証明と同じく
+$1,1,10,1$ であり、各被約完成の重複度は $1,2,1,1$ である。
+従って重複度の結合公式\cite{Stacks0AZX}から全環の重複度は $1+2+10+1=14$ となる。
+加法型の一般長と異次元の極小枝の共存から、非被約性と非Cohen--Macaulay性も従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-pa-all-pairs}
+十二平滑因子を除き、被約七成分の全二十一組の通常の交叉環は次の通りである。
+\[
+\begin{array}{l|l}
+ \text{成分対}&\text{交叉の完成環}\\\hline
+ (\mathrm{Torus},\mathrm{Ga}),\ (\mathrm{Ga},S3)
+       &\C[[H,T]],\ \C[[H,Z]]\ \text{の順}\\
+ (S3,\mathrm{III})&\C[[U]]\\
+ (S3,\mathrm I),\ (S3,\mathrm{II}),\ (\mathrm I,\mathrm{II})
+       &\C[[H,U]]/(U^2)\\
+ (\mathrm I,\mathrm{III}),\ (\mathrm{II},\mathrm{III})&\C[[U]]/(U^2)\\
+ (\mathrm{Sp1},\mathrm{III}),\ (\mathrm{Torus},\mathrm{III}),\
+       (\mathrm{Ga},\mathrm{III})&\C\\
+ \text{残る十組}&\C[[H]]
+\end{array}
+\]
+全接錐の被約台は表\eqref{eq:fivefold-pa-seven-graphs}の上四行の接錐と
+最終行の接平面の和集合である。
+\end{corollary}
+\begin{proof}
+交叉には表の各対の素イデアルの和を取る。例えば第三S型と第一、第二の十四次元枝の交叉では、
+$C$ の両表示の差が $U^2$ の非零定数倍となる。最終行との交叉ではさらに $H=0$ が加わり、
+第三S型との対では $C,B$ の表示が一致するため $U$ が自由に残る。
+全二十一組の和の基底を検証器でも計算する。
+
+全接錐の台については、七素の積のある冪が全イデアルに入り、
+各素は全イデアルを含む。積の初期形式が初期形式の積であることから、
+全接錐の台は各被約枝の接錐の台の和集合となる。
+第一・第二の十四次元枝の接平面は第三S型の接空間に含まれるので結論を得る。
+\end{proof}
+
+\paragraph{検証範囲.}
+\path{scripts/verify_fivefold_pa_rays.py} と
+\path{certificates/fivefold_pa_rays.json} に、全方向の分解と初期部分、
+二つの切片の一致、各実族の射影、旧軸との係数一致、第三の十四次元枝の二変数恒等式、
+交叉の計算を置く。全非被約完成環の準素分解と全接錐のスキーム構造は残る。
+この二点の尽性は $q_*$ の尽性を意味しない。

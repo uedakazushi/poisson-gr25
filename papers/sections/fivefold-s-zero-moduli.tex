@@ -1,0 +1,233 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-12 / v0.61
+\section{十八次元成分の全同型条件と有理商}
+\label{sec:fivefold-s-zero-moduli}
+
+式\eqref{eq:fivefold-s-zero-six-family}の族を
+$\Pi=\Pi(t,a,b,c,d,u)$ とし、$k=d/(t+1)$ を用いる。
+本節ではパラメータ開
+\begin{equation}\label{eq:fivefold-z-open}
+ (t^2-1)(1+ku)(t+ku)\ne0
+\end{equation}
+に属する任意の二点を比較する。$\Delta=t-cu$ の非消失やLie核の次元は仮定しない。
+$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とし、
+$g_*\Pi=\lambda\Pi'$、すなわち $\lambda g^*\Pi'=\Pi$ を解く。
+$G$ 同型では $\lambda=1$ とする。
+
+\subsection{水平括弧から三本の直線を復元する}
+
+$V=\C^5$ 上の交代形式を
+$\omega=e_0^\vee\wedge e_3^\vee+e_1^\vee\wedge e_4^\vee$ とする。
+全 $G$ は $\omega$ の直線を保つ射影行列群である
+\cite[Corollary~3.10]{DKM24}。
+$\overline V=V/\C e_2$ とし、その基底にも同じ記号を使う。
+$e_2$ を含まない二平面を $\overline V$ に射影すると、
+\[
+ \varpi\colon Y_5\setminus\{M:e_2\in M\}
+     \longrightarrow B=\operatorname{LG}(2,\overline V)
+\]
+を得る。各fiberは二次元のアフィン空間で、写像は $G$ 同変である。
+$\varpi^{-1}(L)$ 上の写像
+$M\mapsto (\wedge^2 d\varpi)_M\Pi_M\in\wedge^2 T_LB$
+を考える。
+
+\begin{lemma}\label{lem:fivefold-z-lines}
+上の写像は各fiber上でアフィン線形であり、その線形部分の階数が二未満となる
+$L$ の集合は、次の三直線の和である。
+\[
+ \ell_i=\{L:e_i\in L\},\qquad i=0,3,4.
+\]
+このため、二つの表示点を移す任意の $H$ 同型は
+$\overline V$ 内の $\C e_4$ を保ち、$\C e_0,\C e_3$ を置換する。
+\end{lemma}
+
+\begin{proof}
+式\eqref{eq:fivefold-s-zero-straightened-chart}の座標は、
+$p_{13}\ne0$ 全体の二平面表示
+\[
+ \begin{pmatrix}
+ X&Y\\0&1\\R&W\\1&0\\-Y&Q
+ \end{pmatrix}
+\]
+を与える。基底座標は $(X,Y,Q)$、fiber座標は $(R,W)$ である。
+定理\ref{thm:fivefold-s-zero-rational-center}の証明中の十括弧は、
+多項式恒等式として $\Delta=0$ でも使える。
+順に $\{X,Y\},\{X,Q\},\{Y,Q\}$ の線形部分は
+\[
+ \begin{pmatrix}F&0\\J&-F\\0&J\end{pmatrix},
+ \qquad F=(1-t)X,\quad J=-(1+ku)Y.
+\]
+従ってこのチャートでは $X=Y=0$、すなわち $\ell_3$ 上でのみ階数が落ちる。
+$\langle e_0,e_3\rangle$ 上で
+$\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$、
+残りで恒等となる元を $w$ と書く。これを施した座標は
+\begin{equation}\label{eq:fivefold-z-w}
+ (\widehat X,\widehat Y,\widehat R,\widehat W,\widehat Q)
+ =(-1/X,-Y/X,-R/X,W-YR/X,Q+Y^2/X).
+\end{equation}
+$p_{01}\ne0$ では、この座標で
+$F=(t-1)\widehat X$, $J=-(t+ku)\widehat Y$ と置いた同じ行列となり、
+階数低下は $\ell_0$ に一致する。
+
+残りは $p_{13}=p_{01}=0$ であり、Pl\"ucker関係から $p_{03}=p_{14}=0$、
+従って $\ell_4$ に一致する。$p_{34}\ne0$ で基底 $(x,y,z)$、fiber $(r,s)$ に戻すと、
+水平三括弧の線形部分は
+\[
+ \begin{pmatrix}F&0\\J&F\\0&J\end{pmatrix},
+ \qquad F=(1-t)xz+(t+ku)y^2,\qquad J=(1+ku)yz.
+\]
+$p_{04}\ne0$ の場合も $w$ を施した同じ座標で
+$F=(t-1)xz+(1+ku)y^2$, $J=(t+ku)yz$ となる。
+いずれも $\ell_4$ では $y=z=0$ である。
+四チャートの式は座標変換の微分を十括弧へ代入して得られる。
+
+三直線から、その各点が表す二平面の共通部分として三つの一次元部分空間を復元できる。
+このうち $\C e_4$ だけが他の双方と直交する。対応して $\ell_4$ は $\ell_0,\ell_3$ の双方と交わり、$\ell_0$ と $\ell_3$ は交わらない。
+階数条件は非零スカラーで変わらず、全 $G$ は直交性を保つので主張を得る。
+\end{proof}
+
+\subsection{全ての同型行列と安定化群}
+
+\begin{theorem}\label{thm:fivefold-z-transport}
+条件\eqref{eq:fivefold-z-open}の下、全ての同型行列は
+\begin{align*}
+ g&=D(L,O,\rho)\,U_{41}(v)\,S(s)\,w^\epsilon,\qquad \epsilon\in\{0,1\},\\
+ D(L,O,\rho)&=\operatorname{diag}(L,1,\rho,O,LO),\quad
+ U_{41}(v)=I+v\mathsf e_{41},\quad S(s)=I+s\mathsf e_{21}
+\end{align*}
+の形である。ここで $LO\rho\ne0$、$v$ は任意である。
+次の条件が必要十分である。
+\begin{gather}
+ (f,h,a_\epsilon,b_\epsilon)=
+ \begin{cases}
+ (1,t,a,b)&(\epsilon=0),\\
+ (t,1,-b,a)&(\epsilon=1),
+ \end{cases}
+ \quad n=f-us\ne0,\qquad (k+s)n=(-1)^\epsilon k,
+ \label{eq:fivefold-z-s}\\
+ \begin{aligned}
+ t'&=(h-us)/n,& k'&=\rho(k+s),&
+ c'&=\rho\bigl(c-(1+t)s+us^2\bigr)/n,\\
+ u'&=u/(\rho n),& a'&=\rho Oa_\epsilon/n,& b'&=\rho Lb_\epsilon/n,\\
+ d'&=(t'+1)k',&&&\lambda&=nLO/\rho .
+ \end{aligned}\label{eq:fivefold-z-action}
+\end{gather}
+特に $s$ は向きごとに高々二通りである。
+\end{theorem}
+
+\begin{proof}
+補題\ref{lem:fivefold-z-lines}と直交性から $\overline V$ では
+$e_1$ の像は $e_1,e_4$ の線形結合である。
+その $e_1$ 係数を一に正規化し、交代形式の倍率を考慮すると、
+$V$ 上での候補は上の表示で $S(s)$ を
+\[
+ I+p\mathsf e_{20}+s\mathsf e_{21}+q\mathsf e_{23}+j\mathsf e_{24}
+\]
+に置き換えたものに尽きる。
+$w^\epsilon$ の後の座標を $(X_0,Y_0,R_0,W_0,Q_0)$ とする。
+$\{X_0,Y_0\}=(f-h)R_0X_0$ であり、
+候補行列を施した座標は
+\[
+ X'=(L/O)X_0,\quad Y'=LY_0,\quad
+ R'=(\rho/O)(R_0+pX_0+q-jY_0).
+\]
+$\{X',Y'\}=\lambda(1-t')R'X'$ から $p=q=j=0$ となる。
+
+残った $S(s)$ は $W_0$ に $s$ を加え、$U_{41}(v)$ は $Q_0$ に $v$ を加える。
+$D$ の作用は $(X,Y,R,W,Q)$ をそれぞれ
+$(L/O,L,\rho/O,\rho,LO)$ 倍する。従ってまず $S(s)w^\epsilon$ だけを考える。
+移した座標を $(X_1,Y_1,R_1,W_1,Q_1)$ とし、移した括弧をその座標で表す。
+$\{X_1,W_1\}=R_1^2(uW_1+n)$ だから倍率は $n\ne0$ に決まる。
+$\{Y_1,R_1\}$ と $\{Y_1,W_1\}$ から $t',c'$ も決まり、
+\[
+ \{W_1,Q_1\}=
+ (W_1-k-s)\bigl(uW_1^2+(1+t-2us)W_1+c-(1+t)s+us^2\bigr)
+ -a_\epsilon R_1
+\]
+から $k',a'$ が決まる。括弧 $\{Y_1,Q_1\}$ の定数項は $b_\epsilon$ である。
+以上は式\eqref{eq:fivefold-z-action}で $L=O=\rho=1$ とした値である。
+このとき十括弧から倍率 $n$ の目標括弧を引いた差は、
+$\{X_1,Q_1\},\{Y_1,Q_1\},\{R_1,Q_1\}$ 以外では零で、この三つでは
+\[
+ \bigl((k+s)n-(-1)^\epsilon k\bigr)(2X_1,Y_1,R_1)
+\]
+となる。これで必要十分性が従い、対角作用を合成して表示を得る。
+$u=0$ でも $f\ne0$ なので $s$ の条件は一次である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-z-stabilizers}
+同じ開で、全 $H$ 安定化群は $U_{41}$ と次の対角部分の半直積である。
+\[
+ \lambda=LO/\rho,\qquad
+ \begin{cases}
+ \rho=1&\text{if }(u,k,c)\ne(0,0,0),\\
+ \rho O=1&\text{if }a\ne0,\\
+ \rho L=1&\text{if }b\ne0 .
+ \end{cases}
+\]
+各行は右側の条件が成り立つ場合に課す。全 $G$ 安定化群ではさらに $LO=\rho$ を課す。
+共役作用は $v\mapsto LOv$ である。
+特に $ab\ne0$ かつ $(u,k,c)\ne(0,0,0)$ では全 $G,H$ 安定化群はともに
+$U_{41}\simeq\mathbb G_a$ である。
+一方 $ab\ne0$ かつ $u=k=c=0$ では $G$ の対角部分は $\mu_3$ となる。
+\end{corollary}
+
+\begin{proof}
+$t'=t$ で $\epsilon=0$ なら $us=0$、$n=1$ より $s=0$ である。
+$\epsilon=1$ なら $us=t+1$ かつ $n=-1$ となり、
+式\eqref{eq:fivefold-z-s}から $s=0$ となって $t+1\ne0$ に反する。
+従って式\eqref{eq:fivefold-z-action}の対角条件だけが残る。
+\end{proof}
+
+\subsection{一般同型を分離する有理関数}
+
+\begin{theorem}\label{thm:fivefold-z-quotients}
+条件\eqref{eq:fivefold-z-open}と $abu\ne0$ の下で
+\[
+ T=\frac{1+t+2ku}{1-t},\qquad B_0=\frac{ku}{(1-t)^2},\qquad
+ C_0=\frac{t-cu}{(1-t)^2},\qquad D_0=\frac{abu^3}{(1-t)^6}
+\]
+と置く。ここでの $B_0,C_0$ はパラメータの関数である。
+$H$ 同型は $C_0$ の一致と $(T,B_0)$ の同時符号を除いた一致に同値であり、
+$G$ 同型では後者を $(T,B_0,D_0)$ の同時符号を除いた一致に置き換えればよい。
+さらに有理商体は
+\begin{align*}
+ \C(C^z_{18})^H&=\C(T^2,B_0/T,C_0),\\
+ \C(C^z_{18})^G&=\C(T^2,B_0/T,C_0,D_0/T)
+\end{align*}
+で、それぞれ超越次数三、四の純超越拡大である。
+\end{theorem}
+
+\begin{proof}
+$\delta=(-1)^\epsilon$ と置く。
+式\eqref{eq:fivefold-z-action}では $1-t'=\delta(1-t)/n$ であり、
+$T'=\delta T$, $B_0'=\delta B_0$, $C_0'=C_0$ を得る。
+さらに $D_0'=\delta\lambda D_0$ である。
+逆に、指定された一致を仮定し、符号から $\epsilon$ を選ぶ。
+\[
+ n=\delta(1-t)/(1-t'),\qquad
+ s=(f-n)/u,\qquad \rho=u/(nu')
+\]
+と取る。これで $t',u'$ は所望の値になる。
+$T'=\delta T$ は $k'u'=(ku+us)/n$ を与え、
+$B_0'=\delta B_0$ より $(k+s)n=\delta k$ が従う。
+$C_0$ の一致から $c'$ の式も得られる。
+$a',b'$ の式で $O,L$ を一意に選べばよく、
+$G$ の場合は $D_0\ne0$ と $D_0'=\delta D_0$ により自動的に $\lambda=1$ となる。
+
+任意の非零倍率は、表示族の点を動かして対角作用で実現できる。
+実際 $D(L,1,1)$ は $b$ を $Lb$ に変えた点の $L$ 倍へ移す。
+従って表示族の $G$ 飽和も稠密である。
+$T,B_0,C_0,D_0$ は代数的独立である。
+実際 $x=1/(1-t)$ は
+$x^2-(T+1)x/2+B_0=0$ を満たし、
+$x$ と四不変量候補から $t,ku,cu,abu^3$ を復元できる。
+$T\ne0$ の開では表示した商体の生成元の一致は上の同時符号条件と同値である。
+Rosenlichtの有理商\cite[Theorem~1.1]{BGR17}の開と交わる表示族に制限すると、
+この生成元による写像と有理商への写像は同じ一般幾何fiberを持つ。
+従って両写像の像の間の対応は一般に一対一であり、
+標数零で双方に双有理となる。これで成分全体の有理商体を得る。
+\end{proof}
+
+本節は式\eqref{eq:fivefold-z-open}の外や表示族の飽和の外にある
+特殊軌道の全分類を含まない。

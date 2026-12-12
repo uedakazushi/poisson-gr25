@@ -21,7 +21,7 @@ q_*=e_a\wedge e_c+e_d\wedge e_e=E_{125}-E_{103}.
 [新14二成分](fivefold_qstar_open_fourteen.md)もp_oへの全Euler収縮を介してq*を含む。新二成分の[通常定数交叉](fivefold_qstar_fourteen_constants.md)は全W0。Ga型と六つのS型を含む認証済み全47成分内でQ000包含43・全W0包含38は正確である。[新S1/S2](fivefold_s_torus_components.md)と[P1のS3](fivefold_p1_complete_local.md)は全W0を含み、P1の全環・唯一の通過成分も決定した。
 新14二成分の[全群](fivefold_qstar_fourteen_groups.md)は、第一G=H=Ga²×μ2、第二G=Ga²・H=Ga²⋊μ2で、スカラーのG同型条件はs′=s／±sである。[共通境界](fivefold_qstar_open_local_structure.md)の非定数13次元開軌道では、両被約成分は正則14次元、全交叉はC[[13,u]]/(u²)、被約和集合はA3型となる。
 
-[全六枝の尽性](fivefold_s45_boundary.md)により、b*を通る全大域成分はSp1・Torus・Ga・S3の15次元四成分と14次元二成分に尽きる。各被約成分の完成全体は一つの正則枝であり、全15組の交叉も決定した。S3の全完成と交叉は [境界枝](fivefold_s3_boundary.md) に記す。S4/S5と旧Cbrhoはb*を含まない。b*の全Poisson環は次元15・重複度13・非被約・非CMだが、全非被約環の準素生成元・埋込素・nilの詳細は未決である。p_a,p_oの既知通過成分は少なくとも七つで、尽性は未証明である。
+[全六枝の尽性](fivefold_s45_boundary.md)により、b*を通る全大域成分はSp1・Torus・Ga・S3の15次元四成分と14次元二成分に尽きる。各被約成分の完成全体は一つの正則枝であり、全15組の交叉も決定した。S3の全完成と交叉は [境界枝](fivefold_s3_boundary.md) に記す。S4/S5と旧Cbrhoはb*を含まない。b*の全Poisson環は次元15・重複度13・非被約・非CMだが、全非被約環の準素生成元・埋込素・nilの詳細は未決である。p_a,p_oは[七枝と全交叉](fivefold_pa_rays.md)により通過成分も被約形式枝も正確七つである。
 
 新S4/S5を含む固定部の尽性は [全S固定分解](fivefold_s_fixed_decomposition.md) に記す。[九法の六次必要ideal](fivefold_qstar_boundary_local.md)の3次元部分は全横断次元2と一致せず、全初期idealの代用にはしない。b*での尽性をq*の全局所環へ延長するものではない。
 

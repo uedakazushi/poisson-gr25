@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-12",
+  "version": "v0.61",
+  "input_sha256": "3b7e66663e9344323868686da36f98346cc010f4523a8702959a974fa6a78af6",
+  "source_sha256": "2c2fb81e12f03c42b1727d64fd28f977d18752c4b382f1d8f88257ddb3941ad7",
+  "moduli_open": "(t^2-1)(1+ku)(t+ku) != 0",
+  "leaves_open": "t+1 != 0",
+  "transporter_checks": [
+    {
+      "epsilon": 0,
+      "shift_condition": "-k + (k + s)*(-s*u + 1)",
+      "p34_or_p04_horizontal_F_J": [
+        "x*z*(1 - t) + y**2*(k*u + t)",
+        "y*z*(k*u + 1)"
+      ],
+      "ten_brackets_and_four_invariants": true
+    },
+    {
+      "epsilon": 1,
+      "shift_condition": "k + (k + s)*(-s*u + t)",
+      "p34_or_p04_horizontal_F_J": [
+        "x*z*(t - 1) + y**2*(k*u + 1)",
+        "y*z*(k*u + t)"
+      ],
+      "ten_brackets_and_four_invariants": true
+    }
+  ],
+  "leaf_checks": {
+    "p12_ten_brackets": [
+      "0",
+      "-u",
+      "-1",
+      "-eta*k*u",
+      "-t",
+      "-c",
+      "b + c*k*xi - eta*k*(t + 1)",
+      "0",
+      "k*(-tau*u + zeta*(t + 1))",
+      "a + c*k*zeta"
+    ],
+    "p12_central_polynomial": "-a*(-eta*u + t*xi) + b*(-tau*u + zeta) + k*(c*xi*(-tau*u + zeta) + eta*(tau*u - zeta*(-c*u + t + 1))) + q*(-c*u + t)",
+    "delta_zero_split": true,
+    "p13_on_D_vector_field_X_Y_W": [
+      "W*X*(t - 1) - X*k*(t + 1)",
+      "-X*a - Y*(W*(k*u + 1) + c + k*(t + 1)) + b",
+      "(W - k)*(W**2*u + W*(t + 1) + c)"
+    ],
+    "p23_infinity_chart_velocity": true,
+    "p24_full_tensor_polynomial": true,
+    "p24_exceptional_x_z": "-u",
+    "pencil_on_D_in_p13_frame": "X*k*(W**2*u + W*(t + 1) + c)"
+  }
+}

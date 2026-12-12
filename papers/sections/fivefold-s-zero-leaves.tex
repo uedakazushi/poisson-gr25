@@ -1,0 +1,257 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-12 / v0.61
+\section{十八次元族の全シンプレクティック葉と二次pencilの基底}
+\label{sec:fivefold-s-zero-leaves}
+
+本節では式\eqref{eq:fivefold-s-zero-six-family}の全表示点を扱う。
+$t+1\ne0$ のみを仮定し、$k=d/(t+1)$、$\Delta=t-cu$ とする。
+葉は複素解析的な極大連結積分多様体を意味する。
+まず開集合を $p_{12}\ne0$ 全体に広げ、次に補集合の全ての葉を決める。
+
+\subsection{定数四変数括弧と一次の導分}
+
+$D=V(p_{12})\subset Y_5$、$U_{12}=Y_5\setminus D$ と置く。
+$U_{12}$ は次の行列により $\A^5$ に同型である。
+\[
+ M=\begin{pmatrix}
+ \xi&\eta\\0&1\\1&0\\\zeta&\tau\\
+ \xi\tau-\eta\zeta&q
+ \end{pmatrix},\qquad
+ (\xi,\eta,\zeta,\tau,q)=
+ \left(\frac XR,Y-\frac{WX}R,\frac1R,-\frac WR,Q+\frac{WY}R\right).
+\]
+二つ目の式は $p_{13}\ne0$ との共通部分の変換である。
+第\ref{sec:fivefold-s-zero-geometry}節の括弧に代入すると
+\begin{equation}\label{eq:fivefold-z-affine}
+\begin{aligned}
+ \{\xi,\eta\}&=\{\zeta,\tau\}=0,&
+ \begin{pmatrix}\{\xi,\zeta\}&\{\xi,\tau\}\\
+ \{\eta,\zeta\}&\{\eta,\tau\}\end{pmatrix}
+ &=-\begin{pmatrix}u&1\\t&c\end{pmatrix},\\
+ \{\xi,q\}&=-ku\eta,&\{\eta,q\}&=b+ck\xi-k(t+1)\eta,\\
+ \{\zeta,q\}&=k((t+1)\zeta-u\tau),&
+ \{\tau,q\}&=a+ck\zeta.
+\end{aligned}
+\end{equation}
+これは多項式恒等式なので全 $U_{12}$ 上で成立する。
+系\ref{cor:fivefold-s-zero-quadratic-pencil}の分子 $N$ は
+\begin{align}
+ F:=N/p_{12}^2={}&\Delta q-a(t\xi-u\eta)+b(\zeta-u\tau)\nonumber\\
+ &+k\bigl(c\xi(\zeta-u\tau)+\eta(u\tau-(1+t-cu)\zeta)\bigr).
+ \label{eq:fivefold-z-affine-F}
+\end{align}
+$\Delta\ne0$ なら $F=\Delta h$ であり、$\Delta=0$ でも $F$ は中心元である。
+
+\begin{theorem}\label{thm:fivefold-z-affine-leaves}
+$U_{12}$ 上の全ての葉は以下で与えられ、いずれも $Y_5$ の葉である。
+\begin{enumerate}
+\item $\Delta\ne0$ のとき、$U_{12}$ は定数シンプレクティック四次元空間と
+零括弧の直線とのPoisson直積である。各有限 $h$ のfiberは一枚の $\A^4$ の葉となる。
+\item $\Delta=0$ のとき
+\[
+ L=\eta-c\xi,\quad M_0=\zeta-u\tau,\qquad
+ q_0=q-ku(L+c\xi)\tau-(a+ckM_0)\xi
+\]
+と置く。全ての葉は $(\xi,\tau)$ 平面と、次の集合の直積となる。
+\[
+ \begin{cases}
+ \mathcal O\times\A^1_{q_0}&
+ \mathcal O\text{ は }(b-kL)\partial_L+(kM_0-au)\partial_{M_0}
+ \text{ の非定常軌道},\\
+ \{(L,M_0,q_0)\}&b-kL=kM_0-au=0 .
+ \end{cases}
+\]
+特に $k=0$ では並進、$k\ne0$ では中心 $(b/k,au/k)$ を原点とする
+重み $(-1,1)$ の乗法群作用の軌道である。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+$\Delta\ne0$ なら $q$ を $h$ に取り替える変換は多項式自己同型であり、
+最初の四変数のPfaffianは $\Delta$ である。
+$\Delta=0$ の変換も多項式自己同型で、非零の可能性のある括弧は
+\[
+ \{\xi,\tau\}=-1,\qquad
+ \{L,q_0\}=b-kL,\qquad \{M_0,q_0\}=kM_0-au
+\]
+だけとなる。よって各場合の積分多様体が得られる。
+次の定理で $D$ がPoisson部分多様体であることを示すので、
+$U_{12}$ 内での極大性が全体での極大性を与える。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-z-special-center}
+$\Delta=0$ のときも全有理中心を決定できる。
+$k=b=au=0$ なら中心は $\C(L,M_0,q_0)$ で、一般階数は二である。
+その他の場合は一般階数四、全有理中心は
+$\C(F)$、$F=bM_0+auL-kLM_0$ であり、二組の有理Darboux対が存在する。
+\end{corollary}
+
+\begin{proof}
+直積表示から、後者の場合に中心元は $q_0$ に依存せず、
+$(L,M_0)$ 上の表示したベクトル場の不変関数である。
+$A=L$ または $M_0$ を $\{A,q_0\}\ne0$ となるように取れば、
+$\C(L,M_0)=\C(F,A)$、$\{A,q_0/\{A,q_0\}\}=1$ である。
+もう一対は $(\xi,-\tau)$ で、主張が従う。
+\end{proof}
+
+\subsection{射影境界の葉}
+
+$E=\langle e_0,e_3,e_4\rangle$ とし、
+$\Sigma=\{M:e_4\in M\}\simeq\PP^2$、
+$\Sigma_\infty=\{M\in\Sigma:M\subset E\}\simeq\PP^1$ と置く。
+$\Sigma$ は $D$ に含まれる。
+$D^\circ=D\setminus\Sigma$ 上では $M\to V/E$ の階数は一である。
+実際、階数零の等方二平面は $E$ 上の交代形式の根基 $e_4$ を含む。
+次の写像を考える。
+\begin{equation}\label{eq:fivefold-z-leaf-bundle}
+ \psi\colon D^\circ\longrightarrow
+ (\PP(E)\setminus\{[e_4]\})\times\PP(V/E),\qquad
+ M\longmapsto (M\cap E,\im(M\to V/E)).
+\end{equation}
+基底の同次座標を $([l_0:l_3:l_4],[m_1:m_2])$ と書く。
+
+\begin{theorem}\label{thm:fivefold-z-boundary-leaves}
+$D$ は整なPoisson因子で、その上の階数は高々二である。
+$\Delta\ne0$ では $U_{12}$ がちょうど全階数四の開集合となる。
+$D$ 上の葉は次の通りである。
+\begin{enumerate}
+\item $\Sigma_\infty$ 上の全点は零次元葉である。
+$\Sigma\setminus\Sigma_\infty$ は $u\ne0$ なら一枚の $\A^2$ の葉、
+$u=0$ なら全点が零次元葉である。
+\item $\psi$ は $\A^1$ 束である。
+以下の基底上の方向場の各非定常極大積分曲線の逆像は、一枚の二次元葉である。
+方向場の零点の上では各点が零次元葉である。
+$m_1\ne0$ で $W=m_2/m_1$, $P(W)=uW^2+(t+1)W+c$ とし、
+方向場を次で与える。
+\begin{equation}\label{eq:fivefold-z-ode}
+ \dot W=(W-k)P(W),\qquad
+ \frac{d}{ds}\begin{pmatrix}l_0\\l_3\\l_4\end{pmatrix}
+ =
+ \begin{pmatrix}
+ (t-1)W-d&0&0\\
+ 0&0&0\\
+ a&-b&-(1+ku)W-c-d
+ \end{pmatrix}
+ \begin{pmatrix}l_0\\l_3\\l_4\end{pmatrix}.
+\end{equation}
+第二式は射影化して使う。$m_2\ne0$ では $v=m_1/m_2$ とし、
+$\dot v=(kv-1)(u+(t+1)v+cv^2)$、第二式の行列は $v$ 倍して $W=1/v$ を代入する。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+所与の直線 $\ell\subset E$ と $V/E$ 内の直線に対し、後者の局所生成元を
+$V$ へ持ち上げる自由度は $\ell$ を法として $E/\ell$ の二次元である。
+$\ell\ne\C e_4$ なので $\omega$ による $\ell$ との直交条件は独立な一次条件であり、
+$\psi$ は主張した束となる。従って $D^\circ$ は既約四次元である。
+$D$ はCartier因子であり、二次元の $\Sigma$ に別成分を持たず、
+$p_{13}\ne0$ では $R=0$ で被約である。よって $D$ は整である。
+十括弧から $(R)$ はPoissonイデアルなので、稠密性から $D$ 全体がPoissonとなる。
+
+$p_{13}\ne0$ 上の $D$ では
+$[l_0:l_3:l_4]=[X:1:-Y]$、$[m_1:m_2]=[1:W]$ である。
+$Q$ が $\psi$ のfiber座標であり、括弧は式\eqref{eq:fivefold-z-ode}の
+ベクトル場と $\partial_Q$ の外積となる。
+$l_3\ne0$、$m_2\ne0$ では
+\[
+ M=\begin{pmatrix}
+ X&vY\\0&v\\0&1\\1&0\\-Y&g
+ \end{pmatrix}
+\]
+と取れる。共通部分で $v=1/W$, $g=vQ$ なので、$\partial_g$ と組む
+基底ベクトル場は元の場の $v$ 倍となり、表示した式が $v=0$ まで正則に延びる。
+$l_0\ne0$ のチャートへは第一列を $l_0$ で正規化し、
+第二列から第一列の倍数を引いてその $e_0$ 成分を消す。
+このとき $Q$ または $g$ は基底の関数を加えるだけで変わるので、
+射影化した場とfiber方向の外積の記述は保たれる。
+これで $D^\circ$ の全域を覆った。
+非零点でのHamilton分布は基底の積分曲線の接方向の全逆像である。
+各極大積分曲線への束の引戻しは連結なので、その像が一枚の葉となる。
+ここで曲線には解析接続により得るはめ込み曲線を許す。
+
+次に $\Sigma\setminus\Sigma_\infty$ の点は一意に
+$\langle e_2+x e_0+z e_3,e_4\rangle$ と書ける。
+$p_{24}\ne0$ の全チャートは
+\[
+ \begin{pmatrix}
+ x&y\\yz-xw&q_1\\1&0\\z&w\\0&1
+ \end{pmatrix}
+\]
+で与えられ、当該部分は $y=w=q_1=0$ である。
+式\eqref{eq:fivefold-z-affine}から
+\[
+ (x,y,z,w,q_1)=
+ (\xi-\eta J/q,\eta/q,\zeta-\tau J/q,\tau/q,1/q),
+ \qquad J=\xi\tau-\eta\zeta
+\]
+で変換してから制限すると、残る括弧は $\{x,z\}=-u$ だけとなる。
+従って $\Sigma$ 全体がPoissonであり、平面上の定数双ベクトルは
+無限遠直線に沿って消える。これで $\Sigma$ の葉も尽くした。
+Poisson閉部分集合は局所Hamilton流に保たれるので、各層の葉は
+別の層へ延びない。
+\end{proof}
+
+式\eqref{eq:fivefold-z-ode}で第二因子が定常なら第一因子は定数行列の指数の射影軌道である。
+非定常なら、$W$ を独立変数にして第二式を $(W-k)P(W)$ で割る。
+初めに $l_3$ を固定し、$l_0$ を指数積分で求め、次に $l_4$ を定数変化法で求めればよい。
+各初期点からこの解を基底第二因子の非定常開で全ての道に沿って解析接続する。
+この記述はモノドロミーを含み、全ての葉が代数的閉集合になることは仮定しない。
+
+\subsection{有限葉閉包と基底の成分}
+
+\begin{proposition}\label{prop:fivefold-z-pencil-base}
+$\Delta\ne0$ とする。$k\ne0$ なら各有限member $N-\Delta\lambda p_{12}^2=0$
+は整で、一枚の $\A^4$ の葉の閉包に一致する。無限memberは $2D$ である。
+二次pencilの基底スキーム $V(p_{12}^2,N)$ は余次元二の完全交叉である。
+その全既約成分は次の条件の $\psi$ による逆像の閉包で尽くされる。
+\[
+ l_0=0,\qquad l_3=0,\qquad
+ [m_1:m_2]\ \text{が}\ u m_2^2+(t+1)m_1m_2+cm_1^2\ \text{の根}.
+\]
+初めの二成分の一般長は二、各根の成分の一般長は根の多重度の二倍である。
+$k=0$ では固定因子 $D$ を一度除くと線形pencilとなり、各有限memberは
+整な葉閉包、無限memberは $D$ である。
+\end{proposition}
+
+\begin{proof}
+$p_{13}\ne0$ で $R=0$ に制限すると、式\eqref{eq:fivefold-z-affine-F}に
+$p_{12}^2/p_{13}^2=R^2$ を掛けることで
+\[
+ (N/p_{13}^2)|_D=kX P(W)
+\]
+を得る。$p_{01}$、$p_{23}$、$p_{02}$ を用いる他チャートへは、
+それぞれ $X^2$、$W^2$、$X^2W^2$ で割って移す。
+従って $D^\circ$ 上の零因子は表示のものに限られ、各々は束の記述から既約である。
+$k\ne0$ なら $N$ は $D$ 上で恒等的に零ではない。
+よって基底は完全交叉で埋込素がなく、二次元の $\Sigma$ 上に別成分を持たない。
+各一般点で $(N,p_{12})$ による長さは上記制限の消滅次数である。
+$N$ を法として $p_{12}$ は非零因子なので、二乗に変えると長さは二倍になる。
+有限memberは $U_{12}$ 上で整なグラフであり、$D$ を成分に持たない。
+Cartier因子であることから全体も整となる。
+
+$k=0$ では式\eqref{eq:fivefold-z-affine-F}は一次式である。
+$1,\xi,\eta,\zeta,\tau,q$ は $p_{12}$ を分母とする一次Pl\"ucker座標の比なので、
+$N=p_{12}L$ と書ける。$q$ の係数 $\Delta$ が非零のため
+$L$ は $p_{12}$ の定数倍ではない。
+固定因子を除いた有限memberには同じグラフの議論が適用できる。
+さらに固定因子を除いた基底 $V(p_{12},L)$ は被約である。
+実際、$D^\circ$ では $L$ の零条件は
+\[
+ -\Delta m_2l_4-a(tm_1+um_2)l_0+b(m_1+um_2)l_3=0
+\]
+の $\psi$ による逆像である。これは式\eqref{eq:fivefold-z-affine-F}を
+$p_{13}\ne0$ で $R$ 倍して $R=0$ に制限し、他の三チャートへ移せば得られる。
+この双一次式は $at=b=0$ のときだけ階数一で二つの異なる因子に分かれ、
+それ以外は階数二で既約である。
+$\Sigma$ は余次元から基底の成分にはならず、完全交叉なので被約性が従う。
+元の二次pencilの基底イデアルについては、局所的に
+$(p_{12}^2,p_{12}L)=(p_{12})\cap(p_{12}^2,L)$ となる。
+これは $L$ が $p_{12}$ を法として非零因子であることによる。
+\end{proof}
+
+\paragraph{検証と適用範囲.}
+第\ref{sec:fivefold-s-zero-moduli}節と本節の座標計算は
+\path{scripts/verify_fivefold_s_zero_moduli.py} と
+\path{certificates/fivefold_s_zero_moduli.json} で再現する。
+両節の入力は全Euler族から得た十括弧であり、解析接続、全群の尽性、基底の一般長は
+本文の証明による。表示族の飽和の外にある成分境界の構造は扱っていない。

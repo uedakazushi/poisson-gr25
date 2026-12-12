@@ -1,6 +1,6 @@
 # q* と開標本を通る二つの十四次元二重成分
 
-2026-12-10 / v0.59
+2026-12-12 / v0.61
 
 証明の正本は主原稿 `sec:fivefold-qstar-open-fourteen`。
 全126方向の検証器は [verify_fivefold_qstar_open_fourteen.py](../scripts/verify_fivefold_qstar_open_fourteen.py)、
@@ -59,4 +59,4 @@
 
 [二曲面上の全二重環と交叉](fivefold_qstar_open_local_structure.md) では、全u≠0の13次元軌道境界まで同じ全二重環を証明した。二曲面の通常交叉は(u²)である。さらに全正負切片と同変形式枝の尽性から、Γ13の開軌道で両被約成分は正則14次元、全交叉はC[[13,u]]/(u²)、被約和集合はA3型と決定した。
 
-[全六枝の尽性](fivefold_s45_boundary.md)により、b*の全通過成分はSp1・Torus・Ga・S3とこの14次元二成分に尽きる。各被約成分の完成全体は一つの正則枝で、全15組の交叉も決定済み。S4/S5と旧Cbrhoはb*を含まない。p_a,p_oでは少なくとも六成分という下界に留まる。b*の全非被約環の準素生成元・埋込素・nilの詳細は未決であり、[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[六次必要ideal](fivefold_qstar_boundary_local.md)を入力として残す。
+[全六枝の尽性](fivefold_s45_boundary.md)により、b*の全通過成分はSp1・Torus・Ga・S3とこの14次元二成分に尽きる。各被約成分の完成全体は一つの正則枝で、全15組の交叉も決定済み。S4/S5と旧Cbrhoはb*を含まない。p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。b*の全非被約環の準素生成元・埋込素・nilの詳細は未決であり、[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[六次必要ideal](fivefold_qstar_boundary_local.md)を入力として残す。

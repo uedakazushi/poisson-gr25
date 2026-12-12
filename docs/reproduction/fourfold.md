@@ -1,8 +1,8 @@
 # 四様体の再現手順
 
-2026-12-08 / v0.35
+2026-12-12 / v0.61
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.35で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、今回全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
 [課題別ノート](../../notes/topics/fourfold.md) と [全被約分類](../../notes/fourfold_full_classification.md) を参照する。全56方向の内在的Jacobiを用いる。全被約33成分の統合定理は原稿の `thm:fourfold-full-reduced-classification` であり、一つの検証器の出力だけから尽性を得るものではない。
 
@@ -11,7 +11,7 @@
 | 最高次数4の被覆 | `verify_fourfold_quartic_classification.py`、`verify_fourfold_quartic_nonzero.py` |
 | 最高次数3と低次補正 | `verify_fourfold_cubic_classification.py`、`verify_fourfold_gaussian_cubic_fibers.py`、`verify_fourfold_cubic_boundary.py` |
 | 最高次数2以下の帰属 | `verify_fourfold_quadratic_classification.py` と共変量別の補正、`verify_fourfold_affine_membership.py`、`verify_fourfold_affine_cube_membership.py` |
-| 一般局所環・交叉 | `verify_fourfold_cubic_nine_local.py`、`verify_fourfold_cubic_nine_intersection.py` |
+| 一般局所環・交叉 | `verify_fourfold_cubic_nine_local.py`、`verify_fourfold_cubic_nine_intersection.py`、`verify_fourfold_intersection_thickness.py` |
 | rank≤2の尽性 | `verify_fourfold_rank_two_degree.py` から定数因子・純二次・低次補正の検証器へ進む |
 
 ## 通常照合のコマンド
@@ -52,6 +52,7 @@ python3 scripts/verify_fourfold_g7_corrections.py
 python3 scripts/verify_fourfold_lt_corrections.py
 python3 scripts/verify_fourfold_lie_components.py
 python3 scripts/verify_fourfold_cubic_nine_intersection.py --singular Singular
+python3 scripts/verify_fourfold_intersection_thickness.py
 ```
 
 ## 検証器の範囲
@@ -90,7 +91,8 @@ python3 scripts/verify_fourfold_cubic_nine_intersection.py --singular Singular
 | `verify_fourfold_g7_corrections.py` | 全G7最高項の全チャートを射影行列式で覆い、次数0/1の全22方向の階数を一様認証。例外の全213式idealを(sK,sJ,sH)へ同定し、Gaussian A5とC11内A7を確認。正重み収縮の証明と合わせ固定fiber全schemeを決定 |
 | `verify_fourfold_lt_corrections.py` | L3/T3の全16一次・6定数方向、小行列式の全パラメータ恒等式と全十候補値を検証。正確二例外ρ=−3/5,1と全固定fiber A4/A5を多項式正規化の証明と合わせ決定 |
 | `verify_fourfold_lie_components.py` | q2と(e−∂d)∧(h+z)の全56Jacobi接7、全G軌道6/7、ρ込み7を検証。全族安定化・ρ=−3/5への退化・分離の閉安定三空間・P4のJordan(4,1)/(5)と全3-minorsのgcdを認証 |
-| `verify_fourfold_cubic_nine_intersection.py` | p0で全56方向の接14・G7/H8、全六法と42像の直和、C10実二族とC3_9実族、全r Pfaffian恒等式を検証。七次までの全像消去と局所標準基底からHilbert(1,6,17,32,45,63,71,75)、初期根基(x3,x4,x5,x1*x2)を認証し全局所次元10。全完成環・スキーム交叉の厚みは未決 |
+| `verify_fourfold_cubic_nine_intersection.py` | p0で全56方向の接14・G7/H8、全六法と42像の直和、C10実二族とC3_9実族、全r Pfaffian恒等式を検証。七次までの全像消去と局所標準基底からHilbert(1,6,17,32,45,63,71,75)、初期根基(x3,x4,x5,x1*x2)を認証し全局所次元10。通常交叉は次の検証器と本文で扱う |
+| `verify_fourfold_intersection_thickness.py` | U9 の二交叉。C10 の旗のグラフ、E9 の退化曲線と対称二乗の1023次元部分加群、交点での微分階数47、r=−1/2 の全48方向の局所消去と二つの切断長12,23を有理数上で検証。一般相対環の除外35因子で非零小行列式を有限体で認証 |
 
 ## 証明書と確認状態
 
@@ -103,6 +105,8 @@ python3 scripts/verify_fourfold_cubic_nine_intersection.py --singular Singular
 三次の全fiberでは、Smith不変因子、真の階数例外とpivotだけの例外、局所化環上のideal一致、r=1/4と二次無理比率、proper incidenceとB4全境界を点検した。五根の射影変換は順序付き三点像の全60通りを調べる。各根基生成元の三乗所属をnilradical全体の三乗零と読み替えない。
 
 C3_9の一般局所環は、実H8×商一変数を保持する相対Nakayamaと全逆元追跡を併用する。全pivotの非零開はr=1を含まず、この証明書だけから同点の唯一成分性を結論しない。有限自由10元基底・socle次元3を独立監査し、別の20単項式計算でも消去行列式−Dを確認した。指定法切片の長さ10だけを一般重複度の根拠にしない。交点の七次初期idealから局所上界10を得る論理も独立点検済みである。
+
+U9 の検証には Python、SymPy、python-flint を使う。`verify_fourfold_cubic_nine_local.py` の証明書の既約因子一覧を読み、`verify_fourfold_intersection_thickness.py --write` で `certificates/fourfold_intersection_thickness.json` を再生成する。新検証器は生成と通常照合、一般局所環の検証器は Singular オプションなしの通常照合を実行した。有限体での階数下界と一般相対環の自由性から標数零の全除外点を扱う論理、二交叉での通常交叉・準素分解の範囲は [本文](../../papers/sections/fourfold_intersection_thickness.tex) に示す。
 
 アフィン分類では、三単根S3、二重根の重複する跳躍点、三重根五成分、非退化定数項の直交補からの共通因子と型をまたぐ非包含を点検した。R1全族・cube四族は全パラメータ恒等式による帰属である。A7,vertは独立実装で全56方向・128式・全四法idealを再構成し、乗算行列から極大ideal冪の次元11,10,6,1,0とHilbert(1,4,5,1)を確認した。一次二成分では別の密行列微分でも階数47・G軌道7・法2・独立二次障害3が一致する。
 

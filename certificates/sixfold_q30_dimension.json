@@ -1,0 +1,529 @@
+{
+  "field": "Q",
+  "date": "2026-12-12",
+  "version": "v0.61",
+  "yang_baxter": {
+    "partial_maps_checked": 33,
+    "kernel_rank": 24,
+    "quadratic_columns_with_omega_rank": 300,
+    "relation_symmetric_matrix_determinant": "5",
+    "obstruction_triple": [
+      5,
+      6,
+      7
+    ],
+    "obstruction": -1225000
+  },
+  "parameter_cut": {
+    "pfaffians": [
+      {
+        "point": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        "rank_lower_bound": 6,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pfaffian": 2122974000
+      },
+      {
+        "point": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        "rank_lower_bound": 6,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pfaffian": -2231950000
+      }
+    ],
+    "parameter_fiber": {
+      "direction": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "square_zero_u3": false,
+      "stages": [
+        {
+          "degree": 2,
+          "rank_before_residuals": 0,
+          "truncated_ideal_rank": 2,
+          "rref_sha256": "d24d80e4fa4b39565abc9f7399ea8b2eed0837216f3347bc726b5f9247e3a6be"
+        },
+        {
+          "degree": 3,
+          "rank_before_residuals": 8,
+          "truncated_ideal_rank": 17,
+          "rref_sha256": "574da19cb9404f6f2109fdc1da086acf446bb29b424655facc8b90ff72eaf216"
+        },
+        {
+          "degree": 4,
+          "rank_before_residuals": 39,
+          "truncated_ideal_rank": 49,
+          "rref_sha256": "47e5888d69b269d87215d55bea81ac09c9c9996b0a87ebdd9231fb2f3658507f"
+        },
+        {
+          "degree": 5,
+          "rank_before_residuals": 92,
+          "truncated_ideal_rank": 103,
+          "rref_sha256": "2906fc930a63eaa6476c756cbf6006908d156c3bf9fd4d0e02f726dcaebc6387"
+        },
+        {
+          "degree": 6,
+          "rank_before_residuals": 175,
+          "truncated_ideal_rank": 186,
+          "rref_sha256": "b7b7553bdc9a5a34923ac43016c8ed600db261300bf87418879c568e6e16bdbd"
+        },
+        {
+          "degree": 7,
+          "rank_before_residuals": 295,
+          "truncated_ideal_rank": 306,
+          "rref_sha256": "3d38985efe4a8014961d52155e32b7d493e5164194334f018b344b9de1b3642d"
+        }
+      ],
+      "hilbert": [
+        1,
+        4,
+        8,
+        5,
+        3,
+        2,
+        1,
+        0
+      ],
+      "length": 24,
+      "standard_monomials": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "normal_dimension": 4,
+      "full_local_dimension": 26,
+      "lower_bound_dependency": "prop:ga3-seventh-degeneration"
+    },
+    "first_order_fiber": {
+      "direction": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "square_zero_u3": true,
+      "stages": [
+        {
+          "degree": 2,
+          "rank_before_residuals": 1,
+          "truncated_ideal_rank": 3,
+          "rref_sha256": "f631756ec86a3b8173c36f74788205918f436f6eee98f892546f160b9807e9ff"
+        },
+        {
+          "degree": 3,
+          "rank_before_residuals": 16,
+          "truncated_ideal_rank": 26,
+          "rref_sha256": "09b1bd3312fca35f0d6b20767d3424dff7c9d88f6800af9b20f187aa8a6efea4"
+        },
+        {
+          "degree": 4,
+          "rank_before_residuals": 77,
+          "truncated_ideal_rank": 88,
+          "rref_sha256": "4f33c571dddb8314f994304185b1a2e72fa0078a7e7fd00511af250f58aaec47"
+        },
+        {
+          "degree": 5,
+          "rank_before_residuals": 197,
+          "truncated_ideal_rank": 208,
+          "rref_sha256": "33677e4555b9a70ccfc2909ff2dbedd33d448b15f3e8186759ab36bb368e34dd"
+        },
+        {
+          "degree": 6,
+          "rank_before_residuals": 405,
+          "truncated_ideal_rank": 416,
+          "rref_sha256": "4912f293639a985ce4b57da547e75b1fcc75bdb77b4758811a128f678f752e60"
+        },
+        {
+          "degree": 7,
+          "rank_before_residuals": 735,
+          "truncated_ideal_rank": 746,
+          "rref_sha256": "ec34f7dc167d5e391c497050856b664ac774853ba3f462701d902874243de5d3"
+        }
+      ],
+      "hilbert": [
+        1,
+        5,
+        12,
+        12,
+        8,
+        6,
+        2,
+        0
+      ],
+      "length": 46,
+      "standard_monomials": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          3,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "normal_dimension": 4,
+      "full_local_dimension": 26,
+      "lower_bound_dependency": "prop:ga3-seventh-degeneration"
+    }
+  }
+}

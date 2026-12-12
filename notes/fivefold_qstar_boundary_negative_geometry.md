@@ -1,6 +1,6 @@
 # 非正境界面からの新しいGa型十五次元成分
 
-2026-12-10 / v0.59
+2026-12-12 / v0.61
 
 証明の正本は主原稿 `sec:fivefold-qstar-boundary-negative-geometry`、中心定理は `thm:fivefold-boundary-negative-new-component`。
 
@@ -13,7 +13,7 @@
 - `b*,p_a,p_o,q*` を含む。三つの明示収縮・共役を全126Euler係数で再検証した。
 - 通常の定数交叉は正確W0。固定標本Q_−(2,1)一つのH軌道閉包が全W0を含み、Q000も含む。
 - S型も含む認証済み47成分のうち、rank4の46成分はq*を通り、Q000通過43・全W0包含38が正確である。[五様体の現行整理](topics/fivefold.md) と主原稿の `cor:fivefold-fortyseven-components` を参照する。
-- b*における本成分の完成全体は明示した一つの正則15次元形式枝に一致する。[全六枝の尽性](fivefold_s45_boundary.md) により、b*の全通過成分は正確六つである。p_a,p_oについては少なくとも六つという下界である。
+- b*における本成分の完成全体は明示した一つの正則15次元形式枝に一致する。[全六枝の尽性](fivefold_s45_boundary.md) により、b*の全通過成分は正確六つである。p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。
 
 ## 小さい代表族と成分性
 

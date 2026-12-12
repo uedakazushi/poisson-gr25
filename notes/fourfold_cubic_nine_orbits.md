@@ -1,6 +1,6 @@
 # 三次九次元成分の一般同型類・二次元商・全安定化群
 
-2026-12-07 / v0.23。証明の正本は [公表節](../papers/sections/fourfold-cubic-nine-orbits.tex)、主定理は `thm:fourfold-cubic-nine-orbits`。
+2026-12-12 / v0.61。証明の正本は [公表節](../papers/sections/fourfold-cubic-nine-orbits.tex)、主定理は `thm:fourfold-cubic-nine-orbits`。
 前提となる全成分は [R1と三次九次元成分](fourfold_R1_membership.md)、固定最高項の全ファイバーは [Gaussian三次最高項](fourfold_gaussian_cubic_fibers.md) を参照する。
 
 ## 結果と範囲
@@ -117,7 +117,7 @@ Pf(p_r)=3a²/2 · [r(ac−(b−1/2)²)−2a].
 
 全rでrank4である。全G/H軌道次元7/8、群作用にスカラー方向とr微分を加えた階数9も、一変数多項式小行列式のgcdが単元であることから全rで認証した。
 
-**r=0ではw=0なのでP2とP3が交わり、C10にも属する。** 従って被約C3_9上での商・軌道次元の一定性を、全Poissonスキームの局所環の一定性へ読み替えない。相対全法模型の計算では、この境界とその他の階数例外を別に扱う。
+**r=0ではw=0なのでP2とP3が交わり、C10にも属する。** 従って被約C3_9上での商・軌道次元の一定性を、全Poissonスキームの局所環の一定性へ読み替えない。さらに r=−1/2 で E9,4 にも属する。[全 U9 の通過成分と通常交叉](fourfold_intersection_thickness.md) はこの二つの値と他の全点を区別する。
 
 ## 再現と確実性
 

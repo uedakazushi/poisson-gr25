@@ -1,8 +1,8 @@
 # 六様体の再現手順
 
-2026-12-08 / v0.35
+2026-12-12 / v0.61
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.35で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.61で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
 [課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された33成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
@@ -11,6 +11,7 @@
 | 全混合成分を捕捉する代表族 | `verify_mixed_fixed_atlas.py`、`verify_mixed_fixed_pencils.py` |
 | P_J中央・分岐弧 | `verify_mixed_pj_relative.py`、`verify_mixed_pj_cubic.py`、`verify_mixed_pj_integrated.py` |
 | 小さい全局所問題 | `verify_sixfold_local_completion.py`、`verify_sixfold_boundary_completion.py`、`verify_sixfold_q30_completion.py` |
+| q30 の局所次元と r 型の除外 | `verify_sixfold_q30_dimension.py` |
 | q30を含む26成分への実退化 | `verify_ga3_seventh_degeneration.py` |
 | 純部分・既知成分の認証 | 以下の各範囲表 |
 
@@ -23,6 +24,7 @@ python3 scripts/verify_sixfold_intrinsic_step.py
 python3 scripts/verify_sixfold_local_completion.py
 python3 scripts/verify_sixfold_boundary_completion.py
 python3 scripts/verify_sixfold_q30_completion.py
+python3 scripts/verify_sixfold_q30_dimension.py
 python3 scripts/verify_torus.py
 python3 scripts/verify_components.py
 python3 scripts/verify_bd_components.py
@@ -243,9 +245,10 @@ Singularの `sat` と `sat_with_exp` の返り値を区別する。4.4.1では `
 
 | 検証器 | 厳密計算と本文の証明への入力 |
 | --- | --- |
-| `verify_sixfold_q30_completion.py` | 全222像・8法の五次2853残差、全単項式倍530次元、次数別2/24/116/388、六つの真正な五次単項式と法Hilbert関数(1,8,34,96,214,404)をQ上で再生成。根基は不変、全局所次元26/27は未決 |
+| `verify_sixfold_q30_completion.py` | 全222像・8法の五次2853残差、全単項式倍530次元、次数別2/24/116/388、六つの真正な五次単項式と法Hilbert関数(1,8,34,96,214,404)をQ上で再生成。根基は不変、五次だけでは上界27 |
+| `verify_sixfold_q30_dimension.py` | 全222像消去と四線形式の切断でHilbert関数(1,4,8,5,3,2,1,0)・長さ24を再生成。一パラメータを二乗零まで残した切断は長さ46。局所次元26、非CM、最高次元形式枝は高々22。修正古典Yang–Baxter錐の有限射性に用いる階数300と対称行列式5、全33部分写像、q30の分離係数−1225000をQ上で検証 |
 | `verify_sixfold_boundary_completion.py` | r1/r2の全7法三次jet、線形形ℓとa5²、正直線の全224像の定行列式・全252接同型を検証。重み、Nakayama、形式Morseによる全次数の証明と合わせ、全完成環C[[25,u,d,z]]/(uz,zd²)、二primary成分・交叉・nilradical・Hilbert級数を得る |
 
-六様体の四次計算は `verify_sixfold_intrinsic_step.py` に保持する。現在の最上位の再現先は `verify_sixfold_q30_completion.py` であり、全五次初期ideal K5=K4+x7²(x3,x4)³+x4²x6x7(x3,x4) を決定する。法Hilbert関数は(1,8,34,96,214,404)、軌道22方向を加えた全環では(1,30,463,4892,39770,265196)。実装は全法二次括弧と全Jacobi線形化で既存辞書表示との一致を確認し、FLINTで有理数の全計算を行う。標数65521の六次Hilbert値678は有限体の観察にとどまり、標数0の証明書には含めない。全完成環・局所次元26/27は未決。
+六様体の四次計算は `verify_sixfold_intrinsic_step.py` に保持する。全五次の再現先は `verify_sixfold_q30_completion.py` であり、全五次初期ideal K5=K4+x7²(x3,x4)³+x4²x6x7(x3,x4) を決定する。法Hilbert関数は(1,8,34,96,214,404)、軌道22方向を加えた全環では(1,30,463,4892,39770,265196)。実装は全法二次括弧と全Jacobi線形化で既存辞書表示との一致を確認し、FLINTで有理数の全計算を行う。標数65521の六次Hilbert値678は有限体の観察にとどまり、標数0の証明書には含めない。[四線形式の切断](../../notes/sixfold_q30_dimension.md)が与える上界26と、型(3,3)成分への実退化の下界26が一致する。全完成環と通過成分の尽性は未決。
 
 六様体の全二重環・境界環は、全双数族の接同型からのI⊂(d²)、非零二次障害による逆包含、重み付き全像消去・Nakayama・形式Morseを本文と独立監査で確認した。全完成環を有限jetだけから推測しない。全五次jetの通常照合は約5分で、Q上の全再計算と証明書照合がPASSしている。形式証明器・外部査読・包括的新規性確認は未実施。
