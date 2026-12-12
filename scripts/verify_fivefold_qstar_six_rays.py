@@ -45,7 +45,7 @@ def recover(z, x):
     out[103] = 30
     for i, r in enumerate(z):
         out[i] = (
-            out[i]
+            int(out[i])
             + sum(
                 a * prod(pow(t, int(e), p) for t, e in zip(x, k) if e)
                 for k, a in r.items()

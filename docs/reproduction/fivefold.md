@@ -6,6 +6,14 @@
 
 [課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、認証済み47成分と全局所環を踏まえ、Q000外の定数層を含む成分捕捉と残る全正fiberを調べることである。Q000の局所次元18〜24はその点での結果であり、新16二成分はこの点を含まずq*を含む。全尽性は未決。
 
+## q* の極端な指標と局所切断
+
+```bash
+OPENBLAS_NUM_THREADS=1 python scripts/verify_fivefold_qstar_extremes.py
+```
+
+[四方向の除外](../../papers/sections/fivefold-qstar-extremes.tex)では標数零の対角指標と有限元の作用を確認し、法31で全1542行から450行を選ぶ。二点の局所環を18本で切断し、積表を延長して長さ739・796と最終次数8・9での消滅を検証する。3次までは全単項式の計算とも比較する。[証明書](../../certificates/fivefold_qstar_extremes.json) の再生成は `--write` を加える。NumPyの積和の整数範囲は本文に記した。
+
 ## q* の六超平面切断、非零負軸の準素分解、十八次元表示族の全同型
 
 ```sh
