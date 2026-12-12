@@ -1,6 +1,6 @@
 # 四様体の再現手順
 
-2026-12-12 / v0.61
+2026-12-12 / v0.62
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、今回全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
@@ -53,6 +53,7 @@ python3 scripts/verify_fourfold_lt_corrections.py
 python3 scripts/verify_fourfold_lie_components.py
 python3 scripts/verify_fourfold_cubic_nine_intersection.py --singular Singular
 python3 scripts/verify_fourfold_intersection_thickness.py
+python3 scripts/verify_fourfold_ten_boundary.py
 ```
 
 ## 検証器の範囲
@@ -93,10 +94,11 @@ python3 scripts/verify_fourfold_intersection_thickness.py
 | `verify_fourfold_lie_components.py` | q2と(e−∂d)∧(h+z)の全56Jacobi接7、全G軌道6/7、ρ込み7を検証。全族安定化・ρ=−3/5への退化・分離の閉安定三空間・P4のJordan(4,1)/(5)と全3-minorsのgcdを認証 |
 | `verify_fourfold_cubic_nine_intersection.py` | p0で全56方向の接14・G7/H8、全六法と42像の直和、C10実二族とC3_9実族、全r Pfaffian恒等式を検証。七次までの全像消去と局所標準基底からHilbert(1,6,17,32,45,63,71,75)、初期根基(x3,x4,x5,x1*x2)を認証し全局所次元10。通常交叉は次の検証器と本文で扱う |
 | `verify_fourfold_intersection_thickness.py` | U9 の二交叉。C10 の旗のグラフ、E9 の退化曲線と対称二乗の1023次元部分加群、交点での微分階数47、r=−1/2 の全48方向の局所消去と二つの切断長12,23を有理数上で検証。一般相対環の除外35因子で非零小行列式を有限体で認証 |
+| `verify_fourfold_ten_boundary.py` | 四次十次元成分の全 q_s（s≠1）と q∞、[九次元境界](../../notes/fourfold_ten_boundary.md) の一般横断環を検証。Q(w) 上の五次消去と法101の七次消去から埋込長32・nil指数6を確認。p0 の全準素分解は未決 |
 
 ## 証明書と確認状態
 
-通常照合は上記のコマンドを使い、再生成のオプションは各CLIの `--help` で確認する。`verify_fourfold_quartic_ten_component.py` は `--write-certificate`、三次・Gaussian低次fiber・三次境界・零共変量の全局所環・アフィン分類・純二次分類・22変数模型は `--write` を使う。`verify_fourfold_quartic_nonzero.py` は全式を毎回再生成し、別途JSONを保存しない。`verify_fourfold_zero_branch_membership.py` はSingularを必要とせず、`--singular` 引数も受け取らない。
+四次十次元成分の境界の検証器は `--write` による生成と通常照合を実行した。通常照合は上記のコマンドを使い、再生成のオプションは各CLIの `--help` で確認する。`verify_fourfold_quartic_ten_component.py` は `--write-certificate`、三次・Gaussian低次fiber・三次境界・零共変量の全局所環・アフィン分類・純二次分類・22変数模型は `--write` を使う。`verify_fourfold_quartic_nonzero.py` は全式を毎回再生成し、別途JSONを保存しない。`verify_fourfold_zero_branch_membership.py` はSingularを必要とせず、`--singular` 引数も受け取らない。
 
 範囲表の計算には生成時と通常照合の確認がある。全33成分の統合では、最高次数4・3・2・1以下による全点の被覆、例外値、rank≤2分類、一般次数・階数・軌道次元による相異性を独立に点検した。C11の一般最高次数は二で、次数別個数は8/5/16/4である。全schemeの厚み・全特殊軌道の分類はこの被約尽性と別である。
 

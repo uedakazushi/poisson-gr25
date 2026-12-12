@@ -1,0 +1,509 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-12 / v0.62
+\section{十八次元表示族の全同型と安定化群の成分群}
+\label{sec:fivefold-s-zero-full}
+
+式\eqref{eq:fivefold-s-zero-six-family}の六パラメータ族の全ての点について
+$g_*\Pi=\lambda\Pi'$ を解く。$t+1\ne0$ と $t'+1\ne0$ のみを仮定し、
+$k=d/(1+t)$、$k'=d'/(1+t')$ と置く。
+特に $t=1$、$1+ku=0$、$t+ku=0$、一般階数二の層を含む。
+$H$ では $\lambda\ne0$、$G$ では $\lambda=1$ とする。
+最後に表示族のアフィン閉包に加わる点も含めて同じ問題を解く。
+この閉包の飽和外にある成分境界は扱わない。
+
+\subsection{階数二の層も含めた因子の復元}
+
+\begin{lemma}\label{lem:fivefold-z-intrinsic-divisor}
+二つの表示点の任意の $H$ 同型は、因子 $D=V(p_{12})$ を保つ。
+\end{lemma}
+
+\begin{proof}
+まず定理\ref{thm:fivefold-z-affine-leaves}と
+定理\ref{thm:fivefold-z-boundary-leaves}によれば、
+一般階数四の場合に階数低下集合の唯一の因子成分は $D$ である。
+実際 $\Delta\ne0$ なら補集合では階数が落ちず、
+$\Delta=0$ で一般階数四なら補集合での階数低下は空または余次元二である。
+
+一般階数二の場合には
+\[
+ t=cu,\qquad k=b=au=0.
+\]
+$U_{12}$ の座標を式\eqref{eq:fivefold-z-affine}の通りとする。
+葉は
+$\eta-c\xi,\ \zeta-u\tau,\ q-a\xi$
+が一定のアフィン平面である。一次Pl\"ucker切断の部分空間
+\[
+ \mathcal L=
+ \langle p_{12},\ p_{02}+c p_{01},\ p_{13}+u p_{23},\ p_{24}-a p_{01}\rangle
+\]
+を取る。$p_{12}=-1$ の表示で、この系は一と上の三関数を張る。
+任意の同型 $g$ について $g^*\mathcal L'=\mathcal L$ であることをまず示す。
+
+実際、$g^*\mathcal L'$ の元の比は全て有理中心に属する。
+三関数の有理関数体を $K$ とすれば、$K[\xi,\tau]$ 上でこれらの切断を表す
+多項式は互いに $K$ 倍である。また $\mathcal L'$ に共通因子はない。
+$p_{12}$ の零因子は整で、他の独立な一次切断はその上で恒等的に消えないためである。
+従って $U_{12}$ の座標環でも、その局所化 $K[\xi,\tau]$ でも
+引き戻した系に共通非単元因子はない。ゆえに各多項式自体が $K$ に属する。
+これを満たす一次切断は $\mathcal L$ に限る。
+実際、$J=\xi\tau-\eta\zeta$ として、一次切断は
+\[
+ 1,\xi,\eta,\zeta,\tau,q,J,\xi q-\eta J,\zeta q-\tau J
+\]
+で張られる。$\partial_\tau+u\partial_\zeta$ で微分すると
+最後の二項の三次部分の微分は
+$-\eta(\xi-u\eta)$ と $-J-\tau(\xi-u\eta)$ で独立である。
+従ってこの二係数、次いで $J$ の係数が零であり、残りは一次の中心元と定数に限る。
+次元により $g^*\mathcal L'=\mathcal L$ を得た。
+
+以下 $\alpha_i=e_i^\vee$、$\overline V=V/\C e_2$、
+$B=\overline V^\vee$ とし、$p_{ij}=\alpha_i\wedge\alpha_j$ は
+$\omega$ を法として扱う。根基縮約 $\beta\mapsto-\iota_{e_2}\beta$ は
+$\mathcal L$ から $B$ への線形写像で、階数は $u=0$ で三、
+$u\ne0$ で四である。従って両者をまたぐ同型はない。
+
+$u=0$ では像は $B_0=\langle\alpha_0,\alpha_1,\alpha_4\rangle$、
+核は $p_{13}$ の直線である。$p_{13}$ の類の分解可能な持ち上げは一意である。
+実際 $(p_{13}+r\omega)^2=r^2\omega^2$ である。
+従って $\langle\alpha_1,\alpha_3\rangle$ と $B_0$ の交わり
+$\C\alpha_1$ が復元される。これにより $\overline V$ 上で $e_4$ の直線も保たれる。
+また $g^*\alpha_0$ は $B_0$ に属し $e_4$ 上で零なので
+$\langle\alpha_0,\alpha_1\rangle$ に属する。
+ゆえに $\langle p_{01},p_{13}\rangle$ が保たれる。
+$g^*\alpha_2=r\alpha_2+\gamma$、$\gamma\in B$ と書くと、
+$\mathcal L$ は $\alpha_2\wedge B_0+\langle p_{01},p_{13}\rangle$ に含まれ、
+$\mathcal L'$ についても同じなので
+\[
+ \gamma\wedge B_0\subset
+ \langle p_{01},p_{13},\omega\rangle .
+\]
+$\alpha_1,\alpha_0,\alpha_4$ と順に外積を取れば
+$\gamma_4=0$、$\gamma_3=0$、$\gamma_0=\gamma_1=0$ となる。
+従って $p_{12}$ の直線が保たれる。
+
+$u\ne0$ で $t\notin\{0,1\}$ の場合は、水平三括弧の階数低下は
+補題\ref{lem:fivefold-z-lines}の三直線である。
+$t=0,1$ では同じ行列の $p_{13}\ne0$ 上の階数低下だけでも
+それぞれ $X=0$、$Y=0$ の曲面を含む。
+従ってこれらとの同型はなく、両点で $t\notin\{0,1\}$ なら
+定理\ref{thm:fivefold-z-transport}の全行列が $D$ を保つ。
+
+残る $u\ne0$、$t\in\{0,1\}$ を扱う。
+$\alpha(e_2)=1$ を満たす共変ベクトルを選ぶと、縮約の同型により
+$\mathcal L$ は一意に
+\[
+ \{\theta\wedge\alpha+T_\alpha(\theta):\theta\in B\},
+ \qquad T_\alpha:B\longrightarrow \wedge^2 B/\C\omega
+\]
+と書ける。$\rank T_\alpha\le1$ となる $\alpha$ は高々一つである。
+異なる二つの選択の差が与える写像
+$\theta\mapsto\theta\wedge\gamma\bmod\omega$ は、
+$\gamma\ne0$ なら階数三だからである。ここで非零分解可能な二形式は
+$\omega$ の倍数ではない。
+実際の選択と非零の値は次の通りで、表示しない基底での値は零である。
+\[
+\begin{array}{c|c|c}
+ t&\alpha&T_\alpha\\\hline
+ 0&\alpha_2&T_\alpha(\alpha_3)=-p_{13}/u\\
+ 1&\alpha_2+c\alpha_1&T_\alpha(\alpha_4)=c p_{14}
+\end{array}
+\]
+このため $\alpha$ の直線は内在的である。根基の生成元の取り替えは
+規格化を変えるだけである。
+さらに階数一の $T_\alpha$ から $\overline V$ の直線と二形式の類の直線が得られる。
+後者の代表を $\beta\wedge\omega=0$ で一意に選び、前者の生成元で縮約する。
+表の二行でそれぞれ $\iota_{e_3}p_{13}$、
+$\iota_{e_4}(p_{14}-p_{03})/2$ の直線、すなわち同じ $\C\alpha_1$ を得る。
+従って $\alpha_1\wedge\alpha$ の直線が復元され、これは $p_{12}$ の直線である。
+\end{proof}
+
+\subsection{全表示点を比較する有限手順}
+
+$\mathsf e_{ij}$ は行列単位とする。
+$A\in\operatorname{GL}_2$、$\rho\ne0$ に対し、
+$D(A,\rho)$ を $\langle e_0,e_3\rangle$ に $A$、
+$e_1,e_2,e_4$ にそれぞれ $1,\rho,\det A$ で作用する行列とする。
+さらに
+\[
+ T(i,j)=I+i(\mathsf e_{01}-\mathsf e_{43})
+          +j(\mathsf e_{31}+\mathsf e_{40}),\quad
+ U_{41}(v)=I+v\mathsf e_{41},\qquad S(s)=I+s\mathsf e_{21}
+\]
+と置く。全ての行列は射影像で考える。
+
+\begin{theorem}\label{thm:fivefold-z-all-transport}
+任意の二表示点の全同型は、次の行列のうち下記条件を満たすものに尽きる。
+\begin{equation}\label{eq:fivefold-z-all-matrix}
+ g=U_{41}(v)T(i,j)D(A,\rho)S(s).
+\end{equation}
+$v$ は任意である。二つの型をまたぐ同型はない。
+\begin{enumerate}
+\item $t=1,\ k=0$ の型では $t'=1,\ k'=0$ で、
+\[
+ s=i=j=0,\quad u'=u/\rho,\quad c'=\rho c,\quad
+ \binom{b'}{a'}=\rho A\binom ba,\qquad \lambda=\det A/\rho .
+\]
+従って $G,H$ ともに $u',c'$ の二条件を満たす $\rho$ が存在し、
+$(b,a)$ と $(b',a')$ の零・非零が一致することが必要十分である。
+\item その他では
+\[
+ A=\operatorname{diag}(L,O)
+ \begin{pmatrix}0&1\\-1&0\end{pmatrix}^{\!\epsilon},
+ \qquad \epsilon\in\{0,1\}.
+\]
+式\eqref{eq:fivefold-z-s}と式\eqref{eq:fivefold-z-action}を使い、
+$a',b'$ の二式だけを次で置き換える。
+\begin{equation}\label{eq:fivefold-z-all-shift}
+ \begin{aligned}
+ a'&=\rho Oa_\epsilon/n+c'j,&(t'+k'u')j&=0,\\
+ b'&=\rho Lb_\epsilon/n+(c'+d')i,&(1+k'u')i&=0 .
+ \end{aligned}
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+補題\ref{lem:fivefold-z-intrinsic-divisor}により $g^*p_{12}$ は
+$\omega$ を法として $p_{12}$ の非零倍である。
+$p_{12}+r\omega$ は $r\ne0$ で階数四なので、
+分解可能性から $\langle\alpha_1,\alpha_2\rangle$ が保たれる。
+根基の保存により $g^*\alpha_1$ は $\alpha_1$ の倍数である。
+この倍率を一に選ぶ。すると $\overline V$ 上では $e_4$ の直線が保たれ、
+その直交空間をこの直線で割った空間への作用を $A$ とすると、
+交代形式の倍率は $\det A$ である。
+$g e_1$ の $e_0,e_3$ 係数を $i,j$ とすれば、
+直交条件で $g e_0,g e_3$ の $e_4$ 係数も決まり、
+$g^*\alpha_2=\rho(\alpha_2+s\alpha_1)$ と合わせて
+式\eqref{eq:fivefold-z-all-matrix}を得る。
+
+$U_{12}$ で $X=(\xi,\zeta)^t$、$Y=(\eta,\tau)^t$、
+$J=\det(X,Y)$ と書き直す。各行列の作用は
+\[
+\begin{array}{c|ccc}
+ &X&Y&q\\\hline
+ S(s)&X&Y-sX&q-sJ\\
+ D(A,\rho)&AX/\rho&AY&(\det A)q\\
+ T(i,j)&X&Y+(i,j)^t&q+j\eta-i\tau\\
+ U_{41}(v)&X&Y&q+v
+\end{array}
+\]
+である。まず最後の二つを移送先から逆向きに作用させる。
+式\eqref{eq:fivefold-z-affine}で $T(i,j)$ を作用させると、
+移した座標での $\{\xi,q\},\{\zeta,q\}$ にそれぞれ
+$(1+ku)i,(t+ku)j$ が加わり、
+$a,b$ は $a+cj,b+(c+d)i$ に変わる。他の係数は変わらない。
+$D(A,\rho)S(s)$ を施した後の $\{X,q\}$ は原点で零なので、
+逆向きの二定数は零でなければならない。
+従って式\eqref{eq:fivefold-z-all-shift}の右列が必要であり、
+以後 $T$ を除いて比較できる。
+
+$\{X,Y\}$ を二行二列の行列とみると、その対称部分は
+$\frac{t-1}{2}\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ である。
+$S(s)$ は交代部分にしか影響せず、$D(A,\rho)$ は合同変換と非零倍を施す。
+従って $t=1$ と $t'=1$ は同値で、$t\ne1$ なら
+二つの等方直線の保存から $A$ は単項行列となる。
+
+$t=t'=1$ の場合は $\{X,q\}$ の $X$ 係数を比べる。
+$P=\operatorname{diag}(0,1)$ とすると、$S(s)$ を施した座標における
+この係数は
+\[
+ 2kP+s(1-u(k+s))I.
+\]
+$D(A,\rho)$ はこれを $A$ による共役と $\det A$ 倍で変える。
+目標の係数は $2\lambda k' P$ なので、$k=0$ と $k'=0$ は同値である。
+$k\ne0$ なら二つの固有直線を置換するため、やはり $A$ は単項行列となる。
+$k=0$ なら $s(1-us)=0$ であり、
+$\{X,Y\}$ の交代係数が $S(s)$ により $1-us$ 倍されて零にはなれないので、
+$s=0$ となる。この場合に式\eqref{eq:fivefold-z-affine}の全括弧を移せば
+第一の型の条件を得る。非零ベクトルから非零ベクトルへの線形同型は
+もう一本の基底の像を選んで任意の非零行列式を指定できる。
+
+単項行列の場合には $S(s)$ は $w$ と可換である。
+定理\ref{thm:fivefold-z-transport}の証明で
+$S(s)w^\epsilon$ の十括弧を比較した部分は
+式\eqref{eq:fivefold-z-open}を使っていない。
+そこでの $n$ は非零倍率なので、$t=0$ の場合も $n=0$ を除く。
+$T(i,j)$ の作用を戻すと第二の型の必要十分条件を得る。
+\end{proof}
+
+\begin{remark}\label{rem:fivefold-z-all-decision}
+第二の型でも正の次元の方程式を解く必要はない。
+向きと式\eqref{eq:fivefold-z-s}の根を選び、$n\ne0$ と $t'$ の式を調べる。
+$u',c',k'$ の条件から $\rho$ は存在しないか、一意か、任意の非零数である。
+式\eqref{eq:fivefold-z-all-shift}の各行で、並進項を任意に取れれば対応する
+$O$ または $L$ は自由である。並進項が零なら両側の零・非零の一致が必要で、
+両方零なら自由、両方非零なら一意である。
+$H$ ではこれで十分であり、$G$ でも一方が自由なら $LO=\rho/n$ とできる。
+双方が一意の場合の $G$ の追加条件は
+$\rho^3=n^3a'b'/(a_\epsilon b_\epsilon)$ である。
+$\rho$ が自由なら複素数体上で必ず解がある。
+\end{remark}
+
+\begin{corollary}\label{cor:fivefold-z-all-rank-two}
+この表示族中で一般階数二となる点の全 $G$ 同型類と全 $H$ 同型類は一致する。
+代表は次で尽くされる。
+\[
+ \begin{array}{c|c}
+ (t,a,b,c,d,u)&\text{同一視}\\\hline
+ (t,0,0,t,0,1),\quad t\ne-1 &t\sim 1/t\quad (t\ne0)\\
+ (0,0,0,1,0,0),\quad (0,1,0,0,0,0),\quad (0,0,0,0,0,0)&\text{なし}
+ \end{array}
+\]
+\end{corollary}
+
+\begin{proof}
+条件 $t=cu,\ k=b=au=0$ の下で $u\ne0$ なら、
+対角作用で $u=1$ とできる。単項行列の場合 $(k+s)n=0$ から $s=0$ であり、
+向きを換えるときだけ $t'=1/t$ となる。$t=1$ には第一の型を使う。
+$u=0$ なら $t=0$ であり、$s=0$、$\epsilon=0$ に限る。
+$c\ne0$ なら $c'=1$ とし、$j$ で $a'$ を零にできる。
+$c=0$ なら $a$ の零・非零だけが残る。いずれの規格化でも
+$L,O$ の少なくとも一方を自由に選べるので $\lambda=1$ とできる。
+\end{proof}
+
+\subsection{非連結安定化群の全層}
+
+\begin{corollary}\label{cor:fivefold-z-all-components}
+全安定化群は定理\ref{thm:fivefold-z-all-transport}で出発点と移送先を
+同じにしたものであり、非自明な成分群は次の表で尽くされる。
+\[
+\begin{array}{c|c|c}
+ \text{条件}&\pi_0(\Stab_G)&\pi_0(\Stab_H)\\\hline
+ t\ne1,\ u=k=c=0,\ ab\ne0 &\mu_3&1\\
+ t=1,\ ku=-1,\ cu=1 &\mu_4&\mu_4\\
+ t=1,\ ku=-1,\ cu\ne1 &\mu_2&\mu_2\\
+ t=1,\ k\ne0,\ u=0,\ c=-2k,\ (ab\ne0\text{ または }a=b=0)
+ &\mu_2&\mu_2
+\end{array}
+\]
+他の全点では両群とも連結である。
+\end{corollary}
+
+\begin{proof}
+$t=1,\ k=0$ の型は連結である。
+$\rho$ は一または自由で、$(b,a)=0$ なら自由な $\operatorname{GL}_2$、
+または行列式 $\rho$ の行列が残る。$(b,a)\ne0$ なら
+そのベクトルを第一基底に取って上三角行列の第一対角成分を $1/\rho$ とする。
+いずれも $G,H$ で連結である。
+
+単項行列の場合、まず $\epsilon=0$、$s=0$ の部分を調べる。
+$u,k,c$ が全て零でなければ $\rho=1$ となる。
+式\eqref{eq:fivefold-z-all-shift}では $L,O$ の各々は一または自由であり、
+各並進変数は決まるか自由である。$LO=1$ を課しても連結である。
+$u=k=c=0$ なら $t\ne1$ で、$a\ne0$ のとき $\rho O=1$、
+$b\ne0$ のとき $\rho L=1$ となる。
+$H$ では連結であり、$G$ では $ab\ne0$ のときだけ
+$\rho^3=1$ が残る。
+$t\ne1$ なら系\ref{cor:fivefold-z-stabilizers}と同じ $t'=t$ の計算から
+$\epsilon=s=0$ に限る。従って表の第一行が得られる。
+
+以下 $t=1,\ k\ne0$ とする。$\delta=(-1)^\epsilon$ として
+式\eqref{eq:fivefold-z-s}と $k'=k$ から
+\[
+ n=1-us,\qquad \rho=\delta n,\qquad (k+s)n=\delta k
+\]
+となる。
+$u\ne0$ なら $u'=u$ より $n^2=\delta$ で、
+最後の式は $k+s=nk$ を与える。
+$n\ne1$ なら $ku=-1$ が必要である。
+逆に $ku=-1$ のとき、$n=-1$、$s=2/u$、$\rho=-1$ は
+$c'=c$ を満たし、$L=O=1$、$i=j=0$ で $G$ 安定化群に入る。
+$n^2=-1$ なら $c'=c$ は $cu=1$ と同値である。
+この場合 $c$ と $c+d$ はともに非零で両並進が使えるから、
+$LO=-1$ として $\lambda=1$ を実現できる。
+$u=0$ では $n=1$ となる。非自明な候補は
+$\epsilon=1,\rho=-1,s=-2k$ だけであり、$c'=c$ は $c=-2k$ を与える。
+両並進は使えず、$a=Ob,\ b=-La$ だから表の最終行の場合に限る。
+このときも $LO=-1$ とできる。
+
+$\rho$ は $\alpha_1$ の倍率を一に規格化した行列の根基への作用なので群の文字である。
+$t=1,\ k\ne0$ ではその核は最初に調べた連結部分
+$\epsilon=s=0$ である。従って表の後三行は、文字の像としての成分群そのものを与える。
+\end{proof}
+
+\subsection{表示族のアフィン閉包と次数六の成分群}
+
+ここでは $H$ 飽和を取る前の表示族のアフィン閉包を調べる。
+\begin{equation}\label{eq:fivefold-z-closure}
+ \begin{aligned}
+ \widetilde\Pi={}&tE_{43}+E_{73}+aE_6+bE_{37}+cE_{38}+dE_{40}
+              -eE_{36}+uE_{78}+mE_{75},\\
+ &\rank\begin{pmatrix}1+t&c&u\\d&e&m\end{pmatrix}\le1 .
+ \end{aligned}
+\end{equation}
+この式は閉包を正確に表す。実際、階数一以下の行列は列と行の積で表示できるので
+被約台は既約であり、$1+t\ne0$ 上で $(d,e,m)=k(1+t,c,u)$ となる。
+従って全点がPoissonである。追加された $t=-1$ の点は
+\[
+ \mathrm{I}:\ (c,u)\ne(0,0),\quad (d,e,m)=k(0,c,u),
+ \qquad
+ \mathrm{II}:\ c=u=0,\quad (d,e,m)\text{ は任意}
+\]
+に分かれる。以下でこの閉包上の全同型を判定し、さらに
+その飽和が $C^z_{18}$ の全定数点を取り落とすことを示す。
+
+\begin{theorem}\label{thm:fivefold-z-closure}
+第二層とその外の間に同型はない。
+第二層の外では定理\ref{thm:fivefold-z-all-transport}の全条件を、
+第一層との間の同型も含めてそのまま使える。
+第一層では $k$ は $(e,m)=k(c,u)$ により定める。
+第一層の点が $t'\ne-1$ の表示点と同型になる必要十分条件は $ku\ne0$ である。
+
+第二層では式\eqref{eq:fivefold-z-all-matrix}の単項行列型を使い、
+$\delta=(-1)^\epsilon$ として $\lambda=\delta LO/\rho$ とする。
+以下が全条件である。まず表の $s$ の条件を課す。
+\[
+\begin{array}{c|c|ccc|cc}
+ \epsilon&\text{条件}&d_0&e_0&m_0&a_0&b_0\\\hline
+ 0&(1-m)s=0&d-(m+1)s&e-sd+ms^2&m&a&b\\
+ 1&(1+m)s=d&(m-1)s&s^2-e&-m&b&-a
+\end{array}
+\]
+続いて
+\begin{align*}
+ d'&=\rho d_0,\qquad e'=\rho^2e_0,\qquad m'=m_0,\\
+ a'&=\rho Oa_0,\quad b'=\rho Lb_0+d'i,\qquad
+ (1+m')i=(m'-1)j=0
+\end{align*}
+を課す。
+\end{theorem}
+
+\begin{proof}
+式\eqref{eq:fivefold-z-affine}で $k(t+1),ck,ku$ を $d,e,m$ と置き換えた式が
+稠密性により閉包全体で成立する。また $D$ は依然Poisson因子で、
+$D$ 上の階数は高々二である。実際、$D$ 上への接性と外積二乗の消滅は閉条件である。
+第二層の $\Delta$ は $-1$ なので、補題\ref{lem:fivefold-z-intrinsic-divisor}の
+一般階数四の議論が使える。第一層では $k$ を固定して
+$t=-1$ へ延長すればよい。$\Delta=0$ の直積表示と一般階数二での
+一次系の議論はいずれも $t+1$ で割らない。
+一般階数二、$u\ne0$、$t\notin\{0,1\}$ の場合は補題\ref{lem:fivefold-z-lines}の
+三直線の計算と $\{X',Y'\}$ による根基への三方向の消去を使う。
+これらは $k=0,t=-1$ でもそのまま成立する。
+従って全ての同型が $D$ を保つ。
+
+ここからは $t=-1$ の点を出発点に取り、$X,Y$ は式\eqref{eq:fivefold-z-all-matrix}の
+証明で用いた二成分列とする。
+$\{X,Y\}$ の対称部分から $t'\ne1$、$A$ は単項行列である。
+$\{X,X\}$ の比較から $u=0$ と $u'=0$ は同値である。
+$u=0$ なら $\{X,Y\}$ から $t'=-1$ が従い、
+$\{Y,Y\}$ から $c=0$ と $c'=0$ は同値となる。
+従って第二層とその外は分離できた。
+第二層の外での単項行列の比較は
+定理\ref{thm:fivefold-z-transport}と同じ計算である。
+実際 $k$ を決める際に使う $P(W)=uW^2+(1+t)W+c$ が恒等的に零となるのは
+第二層だけである。
+従って閉包内で一般階数二の代表として増えるのは、
+系\ref{cor:fivefold-z-all-rank-two}の第一行を $t=-1$ まで延長した一点だけである。
+
+第一層を出発点に取ると、$n=\delta-us$ で
+$(k+s)n=\delta k$、$t'=(-\delta-us)/n$ である。
+$t'\ne-1$ となるには $us\ne0$ が必要十分で、さらに
+$us=\delta-ku,\ n=ku\ne0$ が必要である。
+逆に $ku\ne0$ なら $\delta\ne ku$ となる符号で移せる。
+$G$ 同型でも $LO=\rho/n$ とできる。
+
+第二層では式\eqref{eq:fivefold-z-affine}の拡張で
+$w^\epsilon S(s)$ を施し、倍率 $\delta$ で割る。
+$\{\xi,q\}$ の $\eta$ 係数と $\xi$ 係数をこの順に比べると
+$\epsilon=0$ で $(1-m)s=0$、$\epsilon=1$ で $(1+m)s=d$ が必要となる。
+この条件の下で全十括弧を比較すると表の五係数を得る。
+対角作用で $d_0,e_0$ はそれぞれ $\rho,\rho^2$ 倍され、
+最後の並進により表示の式を得る。
+\end{proof}
+
+\begin{remark}
+第二層の表で $s$ が自由な場合も判定は有限である。
+$\epsilon=0,\ m=1$ なら $s=(d-d'/\rho)/2$ として
+$e'-d'^2/4=\rho^2(e-d^2/4)$ を調べる。
+$\epsilon=1,\ m=-1,\ d=0$ なら $s=-d'/(2\rho)$ として
+$e'-d'^2/4=-\rho^2e$ を調べる。
+他の場合も $\rho$ の一次・二次の条件だけが残る。
+$L,O$ の選択は注意\ref{rem:fivefold-z-all-decision}と同様で、
+双方が一意のときの $G$ の追加条件は
+$\rho^3=\delta a'b'/(a_0b_0)$ である。
+\end{remark}
+
+\begin{corollary}\label{cor:fivefold-z-closure-groups}
+第一層では、$k=0$ かつ $a=b=0$ なら両群の成分群は $\mu_2$、
+$k=0$ かつ $ab\ne0$ なら $H$ の成分群だけが $\mu_2$、
+その他は両群とも連結である。
+
+第二層では、次の部分群 $\Gamma\subset\C^\times\times\{1,-1\}$ の
+連結成分群がそのまま安定化群の成分群を与える。
+座標を $(\rho,\delta)$ とする。まず次の表により候補を取る。
+\[
+\begin{array}{c|l}
+ \text{場合}&\text{条件}\\\hline
+ \delta=1,\ m=1 &(\rho^2-1)(e-d^2/4)=0\\
+ \delta=1,\ m\ne1 &(\rho-1)d=(\rho^2-1)e=0\\
+ \delta=-1 & m=0,\quad(\rho+1)d=0,\quad
+                  e=\rho^2(d^2-e),\\
+                &ab\ne0\text{ または }a=b=0
+\end{array}
+\]
+$H$ ではこれが全条件で、$G$ では $ab\ne0$ の場合だけ
+$\rho^3=1$ を課す。特に $d=e=m=0,\ ab\ne0$ なら
+$G$ の成分群は $\mu_3\times\mu_2\simeq\mu_6$、$H$ では $\mu_2$ となる。
+\end{corollary}
+
+\begin{proof}
+第一層では $t'=t=-1$ から $us=0$、次いで $s=0$ となる。
+向きを保つ部分では $\rho=1$ で、系\ref{cor:fivefold-z-all-components}と
+同じく連結である。向きを換えるときは $(c,u)\ne0$ から $\rho=-1$、
+従って $k=0$ を要する。このとき両並進は使えず、
+$a=-Ob,\ b=La$ となる。$ab\ne0$ では倍率は $-1$ に固定され、
+$a=b=0$ では一にも取れる。
+
+第二層では行列の文字 $\rho$ と二直線の置換符号 $\delta$ を取る。
+表は $d',e',m'$ を元の値に戻し、$s$ を消去して得られる。
+$\delta=-1$ では $m=0,\ s=d$ であり、
+$a=\rho Ob,\ b=-\rho La$ を要する。
+$\delta=1$ で $b$ を任意に並進できるのは $m=-1,\ d\ne0$ の場合だけで、
+このときは既に $\rho=1$ である。他の場合には $ab\ne0$ なら
+どちらの符号でも倍率は $\rho^{-3}$ となる。
+$ab=0$ で実現可能な場合には片方の対角係数を自由に調整できる。
+よって表示した $\Gamma$ が像である。核では $\rho=\delta=1,\ s=0$ で、
+各対角係数は一または自由、各並進は自由または一意である。
+$LO=1$ を課しても連結なので主張が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-z-missing-constants}
+式\eqref{eq:fivefold-z-closure}のアフィン閉包を $Z$ と書く。
+$H\cdot Z$ 上の任意の点の $G$ 安定化群の冪単部分群は次元二以下である。
+特に
+\[
+ (H\cdot Z)\cap W_0=\varnothing,\qquad
+ \overline{H\cdot Z}_{\mathrm{red}}\cap W_0=W_0.
+\]
+\end{corollary}
+
+\begin{proof}
+共役と非零スカラー倍で主張は変わらないので、$Z$ の点を調べる。
+冪単元の代表は $\alpha_1$ の倍率を一としたので全固有値が一である。
+従って $\rho=1$、$A$ は冪単であり、反対角行列にはなれない。
+$t=1,\ k=0$ の型では $v$ と $A$ だけが残る。
+$\operatorname{GL}_2$ 内の冪単部分群は次元一以下である。
+実際、非自明な元を上三角Jordan形にすると、他の元とその元との積も
+トレース二であることから、他の元の左下成分は零となる。
+
+単項行列の場合には $L=O=1$ でもある。
+$\rho=1$ かつ向きを保つ安定化条件から常に $s=0$ となる。
+実際 $t\ne1$ の第二層以外では $t'=t$ と式\eqref{eq:fivefold-z-s}を使い、
+$t=1,\ k\ne0$ では $k'=k$ を使う。
+第二層では $(1-m)s=0$ と $(1+m)s=0$ を同時に得る。
+残る $i,j$ の双方が自由になるには、第二層以外では
+$1+ku=t+ku=c=c+d=0$ が必要だが、
+$t=1,\ ku=-1$ なら $d=2k\ne0$ である。
+第二層でも $1+m=m-1=0$ は不可能である。
+従って $v$ を含めても次元は二以下である。
+
+全定数点は命題\ref{prop:fivefold-constant-capture}の
+五次元並進群に固定されるので、第一の等式が従う。
+第二の等式は定理\ref{thm:fivefold-s-zero-eighteen}による。
+\end{proof}
+
+\paragraph{再現.}
+\path{scripts/verify_fivefold_s_zero_full.py} と
+\path{certificates/fivefold_s_zero_full.json} で、一般階数二の線形系、
+全行列のチャート作用、閉包を含めた移送条件と非連結層の恒等式を確認する。
+因子の内在性および連結成分の尽性は本文の議論による。

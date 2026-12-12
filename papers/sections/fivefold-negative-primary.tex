@@ -1,0 +1,264 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-12 / v0.62
+\section{負斜線と負軸に共通する全準素分解}
+\label{sec:fivefold-negative-primary}
+
+開標本の負斜線の代表 $S_-$ と、共通境界の負軸の代表 $q_-=Q_-(0,1)$ を扱う。
+命題\ref{prop:fivefold-pa-slant}と定理\ref{thm:fivefold-negative-axis-full-cone}により、
+各点を通る被約成分は加法型 $C^{q,-}_{15}$ と第三S型 $C^{S,3}_{15}$ である。
+両点の $H$ 軌道次元は十三と十四で異なるが、全Poisson完成環は同型である。
+
+\begin{theorem}\label{thm:fivefold-negative-primary}
+$R=\C[[t,x,y,z]]$ とし、下で指定する $\C[[t]]$ 係数の二元三次式 $P,Q,F$ を用いて
+\begin{align*}
+ \mathfrak q&=(z^2,xz-P,yz-Q,x^3-F,(x,y)^4),\\
+ \mathfrak s&=(t,x,z)
+\end{align*}
+と置く。負斜線と負軸の各非零点での全Poisson完成環は
+\[
+             (R/(\mathfrak q\cap\mathfrak s))[[s_1,\ldots,s_{14}]]
+\]
+である。これが全準素分解であり、$\mathfrak q$ は加法型の $(x,y,z)$ 準素イデアル、
+$\mathfrak s$ は第三S型の素イデアルである。両準素部分の通常交叉は十四平滑因子を除いて
+\[
+                       R/(\mathfrak q+\mathfrak s)=\C[[y]]/(y^4)
+\]
+であり、被約二枝の通常交叉の横断長一とは異なる。全環のCohen--Macaulay型は三である。
+\end{theorem}
+
+\subsection{軸パラメータを保つ五法座標}
+
+式\eqref{eq:fivefold-negative-local-canonical}の右辺を $q(t)$ とする。
+次の全Euler族を用いる。
+\[
+ \Psi(t,v)=q(t)+v\left(E_{115}
+             -\frac{2(3t+1)}{3(t+1)^2(3t-1)}E_{105}\right).
+\]
+$\Psi(t,1)=Q_-(t,1)$ であり、$\Psi(0,0)=S_-$、$\Psi(0,1)=q_-$ である。
+開標本の二重み $(i,j)$ に対して $(3j-i)/2$ を重みとする。
+これは共通因子二を除いた式\eqref{eq:fivefold-negative-local-canonical}直後のトーラス重みである。
+$q(t)$ は重み零、括弧内は重み $-1$ なので、$v\ne0$ はトーラス作用で
+$v=1$ に移る。よって全族が加法型に入る。$t=0$ に極を持つ標準化は使わない。
+
+全Jacobi微分の $S_-$ での独立な百八列と百八行を、Euler添字順の列消去と
+チャート成分・単項式の辞書順のpivot行で選ぶ。列の添字集合は
+\[
+ D=\{0,\ldots,97,99,100,101,102,103,105,106,108,112,113\}
+\]
+である。軌道十三方向を分離するための切片を、次のパラメータ表示で取る。
+\begin{equation}\label{eq:fivefold-negative-primary-chart}
+  \Psi(t,v)+\theta E_{107}+bE_{109}+cE_{111}+\sum_{j\in D}w_jE_j .
+\end{equation}
+ここで族の項があるため、切片は一般には非線形である。
+具体的に、命題\ref{prop:fivefold-pa-slant}の五法の順に、
+最初の三方向は像補正後に同命題の第一から第三方向となり、
+$\partial_v\Psi$ は第四方向、$\partial_t\Psi$ は軌道方向を法として第五方向の負に等しい。
+全直和の階数は $13+5+108=126$ である。
+従って軌道因子を分離し、選んだ百八式で $w_j$ を消去できる。
+
+$v$ は軸の全域で保持できる。実際、$t=\theta=b=c=0$ 上の上記像小行列式は
+トーラス同変性により $v$ の斉次多項式で、$v=0$ で非零だから定数である。
+ここでトーラスはチャート座標を対角的に変換するので、各Jacobi成分の各単項式係数が固有関数である。
+従って $w_j$ の一意な解と残余式は $\C[v][[t,\theta,b,c]]$ に属する。
+$v\ne0$ でも切片と適当な十三群方向は横断的である。
+実際、原点で選んだ十三方向による横断性は開条件であり、
+切片がトーラス不変で非零軸上の作用が推移的なので、
+各点でその十三方向を移せばよい。このとき軌道の残る一方向は $v$ 自身が担う。
+
+以下では一旦 $v=0$ で完備化し、
+\[
+         x=18b+c,\qquad y=c,\qquad z=\theta-17y^2/36
+\]
+とする。$(x,y,z,t,v)$ の重みは $(1,1,2,0,-1)$ である。周囲の環を
+$A=\C[[v,t,x,y,z]]$、全残余イデアルを $I$、$\mathfrak d=(x,y,z)$ と書く。
+$\mathfrak d$ は加法型の被約枝を定める。実際、$\Psi$ がこの枝に属し、
+軌道を戻した次元が十五に等しい。
+
+\subsection{長さ十の準素部分と三つの有理係数列}
+
+\begin{lemma}\label{lem:fivefold-negative-D4}
+$\mathfrak q_0=I+\mathfrak d^4$ は加法型の準素イデアルである。
+$A/\mathfrak q_0$ は $B=\C[[v,t]]$ 上自由で、基底は
+\[
+           1,x,y,z,x^2,xy,y^2,x^2y,xy^2,y^3
+\]
+である。積 $xz,yz,x^3$ は末尾三元の $\C[[t]]$ 線形結合であり、$z^2=0$ である。
+\end{lemma}
+\begin{proof}
+$I+\mathfrak d^4$ による商は $B$ 上有限である。
+さらに $v,t$ を零とすると、命題\ref{prop:fivefold-pa-slant}の初期式から
+\[
+ z^2,\quad zx,\quad zy,\quad x^3-4x^2y+5xy^2/2,\quad (x,y)^4
+\]
+が初期イデアルに入る。ここでは二つの切片の接写像の一致を用いた。
+実際、式\eqref{eq:fivefold-negative-primary-chart}と旧切片の間の
+群方向を除く形式座標変換の一次部分は上で与えた通りである。
+従って表示十元が閉ファイバーを張り、Nakayamaにより商を生成する。
+
+一方 $\mathfrak d$ で局所化した全環では、
+定理\ref{thm:fivefold-qstar-negative-local}の一般長十と極大イデアルの四乗零性が成り立つ。
+これは定理\ref{thm:fivefold-negative-axis-full-cone}と同じ正則形式ファイバーの議論による。
+従って $\mathfrak d^4$ を加えてもこの局所化は変わらない。
+$B$ の分数体上の商はこの局所化であり、階数は十であるから、十生成元の間に関係はない。
+この自由加群は分数体上の局所Artin環に単射で写るので $\mathfrak q_0$ は準素である。
+局所化で一致することから加法型の孤立準素成分そのものである。
+
+基底の最大重みは三で、$B$ は正重みの元を持たない。
+分解の一意性と同変性により重み四の $z^2$ は零であり、
+重み三の積の係数は重み零の $\C[[t]]$ に属する。
+\end{proof}
+
+これらの積を順に $P,Q,F$ と書く。次の有限構成で全係数を指定する。
+$v=0$ とし、$D_t=[q(t),-]$ に対し、上記の百八行を読んで
+百八列上に逆に解く写像を $L_t$ とする。$N_i=E_i-L_tD_t(E_i)$ と置く。
+$\Q(t)$ 上で
+\[
+ r_1=\tfrac{x-y}{18}N_{109}+yN_{111},\qquad
+ r_2=(z+17y^2/36)N_{107}-\tfrac12 L_t[r_1,r_1]
+\]
+を取る。重み三の全残余は $(1-D_tL_t)[r_1,r_2]$ である。
+このうち次の三行を読む。添字は検証器の零始まりの成分番号と六指数である。
+\[
+ (4,(0,1,0,0,1,0)),\quad(10,(0,0,0,1,0,0)),\quad(11,(0,0,0,0,1,0)).
+\]
+単項式順 $(xz,yz,x^3,x^2y,xy^2,y^3)$ で行簡約すると $[1_3\mid -M(t)]$ となる。
+左三列の小行列式は $t=0$ で符号を除き $5/171$ である。
+従って補題の基底と $v$ からの独立性により
+\begin{equation}\label{eq:fivefold-negative-primary-matrix}
+ \begin{pmatrix}P\\Q\\F\end{pmatrix}
+ =M(t)\begin{pmatrix}x^2y\\xy^2\\y^3\end{pmatrix},
+ \qquad
+ M(0)=\begin{pmatrix}
+ -5/9&5/24&0\\
+ -5/36&-5/36&0\\
+ 4&-5/2&0
+ \end{pmatrix}.
+\end{equation}
+また $M'(0)$ の第三列は $(-63/8,-143/36,129/2)^{\mathsf t}$ である。
+検証器はこの行列全体を有理関数として出力する。
+表示した四関係と $(x,y)^4$ は全単項式を十基底の線形結合へ落とすので、
+$\mathfrak q_0=\mathfrak q A$ となる。
+
+\subsection{第三S型の直線化と負軸への移動}
+
+\begin{proof}[定理\ref{thm:fivefold-negative-primary}の証明]
+まず $S_-$ で考える。命題\ref{prop:fivefold-pa-slant}の全接錐で
+加法型の接平面は $x=y=z=0$、第三S型の接平面は $x=t=z=0$ である。
+第三S型は正則なので、その素イデアルは $v,y$ 上のグラフで決まる。
+重みと接平面からそのグラフは
+\[
+     x=\xi(v,y)\in(vy^2),\quad
+     t=\tau(v,y)\in(vy),\quad
+     z=\zeta(v,y)\in(y^2)
+\]
+を満たす。さらに $\zeta\in(vy^3)$ であることを示す。
+
+実際、$v=0$ では $x=t=0$ である。
+この切断上の重み三の残余行は
+$yz-Q$ を与える。これは像消去で得た真の関係であり、
+重み四以上の単項式を追加して初めて成り立つ式ではない。
+式\eqref{eq:fivefold-negative-primary-matrix}で $Q(0,y;0)=0$ だから
+$y\zeta(0,y)=0$ となる。重み二を改めて使うと $\zeta\in(vy^3)$ が従う。
+
+$x,t,z$ から順に $\xi,\tau,\zeta$ を引く形式座標変換で
+第三S型の素イデアルを $\mathfrak s A$ に直す。この変換は $\mathfrak q A$ を保つ。
+実際、$x$ の変更は $y^2$ 倍、$t$ の変更は $y$ 倍なので、
+各三次式の変化は $(x,y)^4$ に入る。
+$z$ の変更は $y^3$ 倍であり、$zy^2=yQ=0$ も準素商で成り立つ。
+従って全生成元が準素商で零に保たれる。逆変換についても同様である。
+全環に埋込素がなく、第三S型の一般長は一なので、
+これで座標変換後の全イデアルは
+$(\mathfrak q\cap\mathfrak s)A$ に一致する。
+$t=x=z=0$ の代入で交叉の式も従う。
+
+$v=1$ を含む非零軸への適用を正当化する。
+上述の座標変換は重みを保ち、各 $y$ 次数の係数は $v$ の多項式である。
+従って座標変換とその逆、消去後の全残余式は
+$\C[v][[t,x,y,z]]$ 上で扱える。この環で斉次式同士のイデアル包含は
+$v=0$ での完備化から戻せる。実際、有限個の斉次生成元による表示を
+完備化で取り、各係数の指定重み部分のみを残す。
+$v$ の重みが $-1$ だから、固定した $t,x,y,z$ の単項式について
+$v$ の指数は高々一通りしかない。この表示は元の環に属する。
+全残余式は斉次であり、交叉イデアルにも斉次生成系がある。
+具体的には $z^2,xz-P,yz-Q,x^3-F$ と
+\[
+                  x^4,\quad x^3y,\quad x^2y^2,\quad xy^3,\quad ty^4
+\]
+を取ればよい。最初の四式が $\mathfrak s$ に入ることと、
+$y^4$ が $R/\mathfrak s$ で非零因子であることによる。
+よって両包含が元の環でも成立する。
+各 $v=v_0$ で完備化すると $v-v_0$ は平滑因子となる。
+前項の軌道分離と合わせて十四平滑因子を得る。
+
+最後に、一次元Cohen--Macaulay環 $R/(\mathfrak q\cap\mathfrak s)$ で
+両被約軸上で一様化元となるパラメータ $t+y$ を取る。
+$t=-y$ の商では $y^5=0$ であり、三次式の係数は $M(0),M'(0)$ だけで決まる。
+基底は補題\ref{lem:fivefold-negative-D4}の十元に $y^4$ を加えたもので、
+$x,y,z$ の三つの乗法写像の共通核は
+$\langle x^2y,xy^2,y^4\rangle$ である。検証器で三行列の縦結合の階数八を確認する。
+従って全環の型は三である。
+\end{proof}
+
+\subsection{冪零連続商の捩れと特殊Artin代数}
+
+\begin{corollary}\label{cor:fivefold-negative-primary-filtration}
+十四平滑因子を除いた全環のnilradicalを $N$ とし、$B_0=\C[[t]]$ と置く。
+$B_0$ 加群として
+\[
+\begin{aligned}
+ N/N^2&\simeq B_0^3\oplus (B_0/(t))^2,\\
+ N^2/N^3&\simeq B_0^3\oplus B_0/(t)\oplus B_0/(t^2),\\
+ N^3&\simeq B_0^3,\qquad N^4=0 .
+\end{aligned}
+\]
+\end{corollary}
+\begin{proof}
+$N$ は準素商 $R/\mathfrak q$ への射影でその中の $(x,z,ty)$ に同型に写る。
+実際、他方の商は被約であり、準素商内の冪零元で交叉上零となるものを取ればよい。
+従って $N$ の基底は
+\[
+   x,z,ty,\quad x^2,xy,ty^2,\quad x^2y,xy^2,ty^3
+\]
+である。二乗と三乗について、次の最後の三元をまとめて $W$ と書く。
+\[
+ W=B_0\langle x^2y,xy^2,ty^3\rangle,\qquad
+ N^2=B_0\langle x^2,txy,t^2y^2\rangle\oplus W.
+\]
+実際 $N^2$ は $x^2y,xz,x^3$ を含む。
+これらが $W$ を張るのは、後二元の $xy^2,ty^3$ 係数の行列式が $t=0$ で
+\[
+                  (5/24)(129/2)-(-63/8)(-5/2)=-25/4
+\]
+となるためである。逆包含は積表から従う。
+さらに $N^3$ は $x^3,tx^2y,t^2xy^2,t^3y^3$ で張られる。
+$W$ で $x^3$ の $ty^3$ 係数が単元なので、この元で $ty^3$ を消去すれば、
+$W/N^3$ は $B_0/(t)\oplus B_0/(t^2)$ となる。これで全ての式を得る。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-negative-primary-invariants}
+加法型の準素商の $t=0$ の長さ十の代数は
+定理\ref{thm:fivefold-ga-artin-complete-invariants}の開条件を満たす。
+その二不変量と相対族での微分は
+\[
+             I(0)=-125/676,\qquad J(0)=0,\qquad J'(0)=-16200/2197 .
+\]
+\end{proposition}
+\begin{proof}
+同定理の二元三次形式を $f=x^3-F$、四次式を $T=yP-xQ$ とする。
+$t=0$ で $f$ の判別式は $75/2$、三つの値の和は $-13/129600$、
+第二基本対称式は $-1/537477120$ である。
+式\eqref{eq:fivefold-ga-artin-trace-algorithm}の乗法行列によっても確認できる。
+根 $(0:1)$ で $T$ は零なので、第三基本対称式は零である。
+この単根から出る根を $(u(t):1)$ とすると、$f(u(t),1)=0$ より
+$u'(0)=129/5$ となる。式\eqref{eq:fivefold-ga-artin-three-values}の対応する値の微分は
+$-1/250$ であり、これを第二基本対称式に掛け、和の三乗で割ると $J'(0)$ を得る。
+この特殊代数は二準素部分の交叉環や全環のパラメータ切断とは区別される。
+\end{proof}
+
+\paragraph{再現範囲.}
+\path{scripts/verify_fivefold_negative_primary.py} と
+\path{certificates/fivefold_negative_primary.json} に、
+全百二十六方向での直和、命題\ref{prop:fivefold-pa-slant}の負斜線座標との関係、式\eqref{eq:fivefold-negative-primary-matrix}
+の有理関数行列、型と不変量の計算を置く。
+準素分解は全接錐・一般長・基底の自由性と軸全体での重みを用いた結果であり、
+有限次数の打切りによる外挿を用いない。$b_*$ 自身の全準素分解は別問題である。

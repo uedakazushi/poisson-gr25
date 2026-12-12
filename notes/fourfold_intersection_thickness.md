@@ -1,6 +1,6 @@
 # 四様体の三次九次元成分で起こる二つの交叉
 
-2026-12-12 / v0.61
+2026-12-12 / v0.62
 
 [全商の正規形](fourfold_cubic_nine_orbits.md) の `sJ≠0` に対応する開集合 U9 を扱う。証明は [主原稿の該当節](../papers/sections/fourfold_intersection_thickness.tex) の `thm:fourfold-u9-incidence` と `prop:fourfold-e9-embedded` を参照。C は三次九次元成分、D は四次十次元成分、E は四次九次元成分 E9,4 とする。全点で H 軌道は八次元である。
 
@@ -21,6 +21,6 @@
 
 ## 残る問いと再現
 
-r=0 の非被約全準素分解、sJ=0 と最高次数低下の境界、法代数自体の相互同型判定が残る。r=−1/2 の埋込構造や四乗零を r=0 へ適用しない。
+r=0 の [九次元境界の埋込長32](fourfold_ten_boundary.md) を決定した。八次元軌道上にさらに埋込素があるか、sJ=0 と最高次数低下の境界、法代数自体の相互同型判定が残る。r=−1/2 の埋込構造や四乗零を r=0 へ適用しない。
 
 [検証器](../scripts/verify_fourfold_intersection_thickness.py) と [証明書](../certificates/fourfold_intersection_thickness.json) は、[一般局所環の証明書](../certificates/fourfold_cubic_nine_local.json) の既約因子リストを入力にする。実行方法と確認範囲は [四様体の再現手順](../docs/reproduction/fourfold.md) に記す。

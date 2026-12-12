@@ -1,6 +1,6 @@
 # 十八次元成分の大域同型・全安定化群・有理商体
 
-2026-12-12 / v0.61
+2026-12-12 / v0.62
 
 証明の正本は [公表用原稿](../papers/sections/fivefold-s-zero-moduli.tex)。
 [六パラメータ族](fivefold_s_zero_component.md) の二点を比較する。
@@ -47,4 +47,4 @@ python scripts/verify_fivefold_s_zero_moduli.py --write
 python scripts/verify_fivefold_s_zero_moduli.py
 ~~~
 
-[証明書](../certificates/fivefold_s_zero_moduli.json) の生成と通常照合を実行済み。全群の尽性・商体への降下は本文の証明による。除外パラメータと表示族の飽和の外の全特殊軌道は未決である。
+[証明書](../certificates/fivefold_s_zero_moduli.json) の生成と通常照合を実行済み。全群の尽性・商体への降下は本文の証明による。除外パラメータは [全表示族の同型と全群](fivefold_s_zero_full.md) で解決した。表示族の飽和外の全特殊軌道は未決である。

@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-12",
+  "version": "v0.62",
+  "domain": "entire displayed family and its affine closure",
+  "input_sha256": "6dd1be7767026f4171f4cdc5a2b0a299da82b48abcde9170554acc9c4a441065",
+  "source_sha256": "d6283aad3562360e5acf2213022b79dfeb266560b1b4ae1cfad797c2d2f72475",
+  "rank_two": {
+    "central_linear_system": [
+      "-1",
+      "c*xi - eta",
+      "tau*u - zeta",
+      "-a*xi + q"
+    ],
+    "contraction_columns": [
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-u",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1"
+      ]
+    ],
+    "u_zero_shear_rank": 4,
+    "rank_one_presentations": [
+      0,
+      1
+    ]
+  },
+  "transporters": {
+    "general_matrix_similitude_and_chart": true,
+    "translation_checked": true,
+    "t_one_GL2_checked": true,
+    "monomial_ten_bracket_residual_factors": [
+      "-k + (k + s)*(-s*u + 1)",
+      "k + (k + s)*(-s*u + t)"
+    ]
+  },
+  "disconnected_representatives": [
+    "ku=-1, rho=-1",
+    "ku=-1, cu=1, rho=-I",
+    "ku=-1, cu=1, rho=I",
+    "u=0, c=-2k, zero_pair=False",
+    "u=0, c=-2k, zero_pair=True",
+    "t != 1, u=k=c=0, rho^3=1"
+  ],
+  "affine_closure": {
+    "extended_vertex_shift_constraints": [
+      "(1-m)*s=0",
+      "d=(1+m)*s"
+    ],
+    "all_ten_residuals_in_principal_ideals": true,
+    "mu6_reversing_involution": [
+      "-b*zeta/a",
+      "-b*tau/a",
+      "-a*xi/b",
+      "-a*eta/b",
+      "-q"
+    ]
+  }
+}

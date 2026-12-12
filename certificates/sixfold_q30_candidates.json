@@ -1,0 +1,150 @@
+{
+  "field": "Q",
+  "date": "2026-12-12",
+  "version": "v0.62",
+  "kernel_checked": 24,
+  "commuting_family_rank": 25,
+  "common_factor": {
+    "denominator_cleared_terms": 21,
+    "all_common_factor_identities_zero": true,
+    "q30_e5_squared_pfaffian_1234": -3125000
+  },
+  "limit_chart": {
+    "basis_indices": [
+      24,
+      28,
+      67,
+      77,
+      106,
+      2,
+      6,
+      23,
+      27,
+      32,
+      66,
+      69,
+      88,
+      45,
+      49,
+      68,
+      73,
+      123,
+      143,
+      48,
+      53,
+      72,
+      142,
+      52
+    ],
+    "limit_dimension": 24,
+    "limit_jacobi_rank": 10,
+    "primitive_frame_derivative": {
+      "84": 56,
+      "85": -28,
+      "201": -75,
+      "83": -14
+    },
+    "corrected_tangent": {
+      "84": "-17948/4185",
+      "85": "99232/4185",
+      "201": "25",
+      "83": "-17948/4185",
+      "23": "568988/20925",
+      "27": "21952/4185",
+      "47": "-21952/4185",
+      "110": "-7840/837",
+      "131": "-7840/837",
+      "152": "-3920/837",
+      "154": "3920/837",
+      "155": "3920/837",
+      "6": "-45388/4185",
+      "32": "13202/4185",
+      "57": "13202/4185",
+      "48": "14/125",
+      "127": "-1/5"
+    },
+    "commutator_derivative": [
+      "0",
+      "245000"
+    ]
+  },
+  "commuting_cut": {
+    "derivatives": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -457734375
+      ],
+      [
+        0,
+        84986015625
+      ],
+      [
+        0,
+        -3417750000
+      ],
+      [
+        427218750,
+        -1099020234375
+      ],
+      [
+        0,
+        -12822513046875
+      ]
+    ],
+    "pivot_determinant": "195552707519531250",
+    "stages": [
+      {
+        "order": 2,
+        "product_rank": 0,
+        "ideal_rank": 2,
+        "rref_sha256": "f24263d5134aa9f8863b587c90de928651ed998d3b13dd03be7ba4763b4cd686"
+      },
+      {
+        "order": 3,
+        "product_rank": 6,
+        "ideal_rank": 10,
+        "rref_sha256": "87a873e5b86f491a8ca9312cdb63653850857662d597baa57abf0fa40250cfb6"
+      },
+      {
+        "order": 4,
+        "product_rank": 19,
+        "ideal_rank": 23,
+        "rref_sha256": "aa63ce8dc1eb0b74f22d331ebc185093a261f05b24de858fa6aef2f5b6a44f59"
+      },
+      {
+        "order": 5,
+        "product_rank": 39,
+        "ideal_rank": 43,
+        "rref_sha256": "79ff7b1b95cd7f6e28e7ca629b36845c069ce57c5e17c771326a36a6b36c9ebf"
+      },
+      {
+        "order": 6,
+        "product_rank": 66,
+        "ideal_rank": 71,
+        "rref_sha256": "b162824a41474153ebde8f4e0a51f3bf3b3b2582e230c3cf0b4c5fe101ea3899"
+      }
+    ],
+    "hilbert": [
+      1,
+      3,
+      4,
+      2,
+      2,
+      1,
+      0
+    ],
+    "length": 13
+  }
+}

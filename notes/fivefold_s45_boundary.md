@@ -1,6 +1,6 @@
 # 負軸の全接錐と b* の六形式枝の尽性
 
-2026-12-12 / v0.61
+2026-12-12 / v0.62
 
 証明の正本は [主原稿の節](../papers/sections/fivefold-s45-boundary.tex)。
 検証器は [verify_fivefold_s45_boundary.py](../scripts/verify_fivefold_s45_boundary.py)、
@@ -60,8 +60,9 @@ J の商が1次元CMなので、同じ重複度の全接錐への核は有限長
 埋込素なし・非Gorenstein。全被約完成環は十四平滑因子付き node。
 nilradical N は `N^4=0, N^3≠0` で、N,N²,N³はC[[d]]上自由階数9,6,3。
 この nil の結論には全CM性と既存Ga一般環の冪計算を用い、
-接錐のnilを全環へ外挿しない。successive quotient の自由性は未主張。
-全準素理想の生成元はまだ決めていない。
+接錐のnilを全環へ外挿しない。
+[負斜線と共通する全準素分解](fivefold_negative_primary.md)により、全準素理想の生成元、
+準素部分の交叉長4、CM型3、N/N² と N²/N³ の捩れを決定した。
 
 ## 特異枝も負軸へ帰着できる理由
 

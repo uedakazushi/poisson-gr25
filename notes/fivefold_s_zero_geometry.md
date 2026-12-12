@@ -1,6 +1,6 @@
 # 十八次元成分の有理中心とDarboux表示
 
-2026-12-12 / v0.61
+2026-12-12 / v0.62
 
 証明の正本は [公表用原稿](../papers/sections/fivefold-s-zero-geometry.tex)、
 入力は [六パラメータ族と成分性](fivefold_s_zero_component.md) である。
@@ -11,7 +11,7 @@
 **全Poisson関数体は二組の標準Darboux対と一つの中心変数の直積**になる。
 全有理中心は `C(h)`、二組の有理Darboux対が存在する。
 このパラメータ開の全構造はPoisson双有理同型である。
-[大域同型と全群](fivefold_s_zero_moduli.md) は別のパラメータ開で扱う。
+[大域同型と全群](fivefold_s_zero_full.md) は表示族の全パラメータで決定した。
 
 大セルの座標を `(x,y,z,r,s)` とし、`z(rz-sy)≠0` 上で
 
