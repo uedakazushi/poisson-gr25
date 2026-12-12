@@ -2,6 +2,10 @@
 
 確認日・版: 2026-12-12 / v0.64。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
+## 定数交叉から区別できる二つの十八次元成分
+
+[零pencilの成分](fivefold_s_zero_component.md) と [正模型の七次元枝の成分](fivefold_qstar_omega18.md) はともに一般階数4で、G/H の一般軌道次元14/15と連結安定化群の抽象型が一致する。DKM24 の自己同型群の記述で定義交代形式の根基と垂直方向を保つことを使う。前者の定数交叉は全 W0、後者は水平三方向を含む二つの Pfaffian が消える Ω8 である。したがって両者は異なり、同じ定数部分を持つ既知の16次元成分とも次元で区別できる。固定トーラスの分類や Grassmannian 上の特定の括弧の構成から、これらの線形切断上での尽性は導かれない。両成分の構成や局所次元の主張に対する先行研究の網羅的調査は未了である。
+
 ## 全点の同型判定と軌道閉包
 
 Vladimir L. Popov, *Two orbits: When is one in the closure of the other?*, Proceedings of the Steklov Institute of Mathematics **264** (2009), 146–158, [DOI](https://doi.org/10.1134/S0081543809010179)。2026-12-12 に [arXiv:0808.2735v7](https://arxiv.org/abs/0808.2735v7) の §1.1、Theorem 2.12、Remark 2.14、Theorem 3.6 と証明の該当箇所を確認した。書誌キーは Popov2009。

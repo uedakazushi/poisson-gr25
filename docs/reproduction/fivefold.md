@@ -11,11 +11,13 @@
 ```bash
 OPENBLAS_NUM_THREADS=2 python scripts/verify_fivefold_qstar_five_section.py
 python scripts/verify_fivefold_qstar_omega18.py
+OPENBLAS_NUM_THREADS=1 python scripts/verify_fivefold_qstar_dim18_fiber.py
 python scripts/verify_fivefold_ab_component.py
 ```
 
 - [五切断](../../notes/fivefold_qstar_five_section.md) は四座標を除外した後の全137式から重み8までの生成元と乗法、二曲線の多項式行列消去、例外点の局所切断を検証する。四座標の除外は次項の計算、純重み二の四点の尽性と長さ評価は六・七切断の証明も使う。
 - [第二の十八次元成分](../../notes/fivefold_qstar_omega18.md) は七変数の復元式と全 Jacobi、二つの Pfaffian、加法群の作用、実族と群作用の合成階数18、評価階数8を検査する。
+- [評価ファイバーの一意性](../../notes/fivefold_qstar_dim18_fiber.md) は六切断の曲線と三孤立点の追加局所計算、三模型の三次までの次元、五切断の第二曲線の109単元と第一曲線の例外点での三次までの計算を検査する。水平閉包の次元・重複度と通常ファイバーの被約性は原稿の証明による。
 - [短根の十五次元成分](../../notes/fivefold_ab_component.md) は全パラメータの恒等式と群作用、標本の正則性、通常定数交叉と既知成分との交叉で用いる消去を検証する。
 
 各証明書の再生成には `--write` を加える。

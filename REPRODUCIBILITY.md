@@ -21,7 +21,7 @@
 2026-12-12 に次の証明書を再生成し、既定の比較モードでも再計算した。個別のコマンドは上表の各手順に記す。
 
 - 全次元共通の `verify_intrinsic_weight_ranks.py` と四様体の `verify_fourfold_closed_torsion.py`。全非零ウェイトの分解と四様体の閉点捩れの計算は独立である。
-- 五様体の `verify_fivefold_ab_component.py`、`verify_fivefold_qstar_omega18.py`、`verify_fivefold_qstar_extremes.py`、`verify_fivefold_qstar_five_section.py`、`verify_fivefold_bstar_cone.py`。補助計算 `verify_fivefold_bstar_socle.py` も実行した。復元の整数和を有限体への還元前に浮動小数点に変換しないように変更し、六切断の `verify_fivefold_qstar_six_rays.py` で従来の証明書を照合した。
+- 五様体の `verify_fivefold_ab_component.py`、`verify_fivefold_qstar_omega18.py`、`verify_fivefold_qstar_dim18_fiber.py`、`verify_fivefold_qstar_extremes.py`、`verify_fivefold_qstar_five_section.py`、`verify_fivefold_bstar_cone.py`。補助計算 `verify_fivefold_bstar_socle.py` も実行した。復元の整数和を有限体への還元前に浮動小数点に変換しないように変更し、六切断の `verify_fivefold_qstar_six_rays.py` で従来の証明書を照合した。
 - 六様体の `verify_sixfold_q30_new_component.py` は全 Jacobi 式と微分の検査に加え、固定部分の局所計算を含む。全環の準素分解は含まない。
 
 ## 同型判定と関連する切断の確認
@@ -169,7 +169,7 @@ TEXMFVAR="$PWD/build/texmf-var" TEXMFCACHE="$PWD/build/tex-cache" latexmk
 | [L/Vのh=0全環と新L′](scripts/verify_fivefold_lv_jump_local.py) | `--write` と通常照合PASS、Singular一様階数exportも成功。全127式・19像消去・二次余核・真正三次式・実三枝・一様二次階数・primary分解、第三枝の全接15/G14/H15。別担当が通常照合と全ideal認識を独立点検。L′標本の全接15/G14/H15・Phi(0)=Q000も独立再計算PASS。新大域成分性と分離は既知軌道次元・稠密軌道の評価fiber唯一性を併用し、別担当が最終定理を監査PASS |
 | [元E/F交点の全有限模型と四法積分](scripts/verify_fivefold_ef_intersection_local.py) | `--write` と通常照合PASS、別担当の独立通常照合・本文監査PASS。全81変数303式、二次・真正三次初期式、四パラメータ有理族の全Jacobi恒等式・原点の法接rank4・軌道込みrank16、正則標本とtoral安定化を検証。独立な別実装も全恒等式・階数を確認。全局所次元16、唯一の正則最高次元枝、HS重複度1の証明を点検し、全低次元枝・primary構造と区別する |
 
-Jordan直線の全idealは二次式だけから推定せず、実二平面への消滅、直線上の接次元16の恒等式、étaleな全方向消去、Nakayamaを併用して証明した。E/Fの同型条件は二平面の全点を扱うが、表示族外の全特殊軌道を尽くすものではない。 L/Vの全P+環も有限jetの安定性からは結論せず、実三枝への包含、一様な二次階数、三次の最小生成元、Nakayamaを併用した。全成分下界47は新五S型の全成分性・相互分離と基礎40成分からの分離を含む。rank4のq*通過は46。全47成分の通常定数交叉を決定し、Q000包含43・全W0包含38はこの集合内で正確である。六S型のうちC15_brhoの交叉だけが整な六次超曲面で、新五S型の交叉は全W0となる。新16二成分のQ000/全A10非包含と定数交叉の全上界は全H飽和上の恒等式によるもので、評価微分の有限標本だけからの推論ではない。
+Jordan直線の全idealは二次式だけから推定せず、実二平面への消滅、直線上の接次元16の恒等式、étaleな全方向消去、Nakayamaを併用して証明した。E/Fの同型条件は二平面の全点を扱うが、表示族外の全特殊軌道を尽くすものではない。 L/Vの全P+環も有限jetの安定性からは結論せず、実三枝への包含、一様な二次階数、三次の最小生成元、Nakayamaを併用した。全成分下界49には五S型、短根の成分、定数交叉 Ω8 の十八次元成分を含む。rank4のq*通過は48。認証49成分の通常定数交叉を決定し、Q000包含44・全W0包含39はこの集合内で正確である。六S型のうちC15_brhoの交叉だけが整な六次超曲面で、新五S型の交叉は全W0となる。新16二成分のQ000/全A10非包含と定数交叉の全上界は全H飽和上の恒等式によるもので、評価微分の有限標本だけからの推論ではない。
 
 以下は保持する既存資産の確認状態であり、この回での一括再実行を意味しない。
 
@@ -193,4 +193,4 @@ q*の全相対準素分解・未知成分を含む捕捉、Ω8外と水平零ran
 
 本版の組版にはLuaHBTeX 1.18.0と日本語組版用のTeX Liveパッケージを用いた。不足分は作業領域にローカル展開し、リポジトリの組版設定は変更していない。全旧証明の一括監査・形式証明器による検証・外部査読は行っていない。
 
-主原稿から読み込む全224 TeXファイル（主原稿を含む）の1793ラベル、2264参照、引用した63文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は787個。今回変更した35 Markdown文書の相対リンク795件のファイルの存在も確認した。LuaLaTeX・latexmkで全828頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表16頁を画像で確認した。全頁の目視確認は行っていない。
+主原稿から読み込む全233 TeXファイル（主原稿を含む）の1836ラベル、2414参照、引用した63文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は814個。今回変更した86 Markdown文書の相対リンク1341件のファイルの存在も確認した。LuaLaTeX・latexmkで全858頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表12頁を画像で確認した。全頁の目視確認は行っていない。

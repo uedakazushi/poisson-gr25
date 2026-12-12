@@ -25,7 +25,7 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 
 ## 五部の役割
 
-非零ウェイトの一般階数と大域包含先は `sec:intrinsic-weight-ranks`、四様体の八次元交点の全準素分解は `sec:fourfold-closed-torsion` に置いた。五様体の `sec:fivefold-qstar-extremes` と `sec:fivefold-qstar-five-section` は q* の全局所次元18を示す。`sec:fivefold-qstar-omega18` と `sec:fivefold-ab-component` は18次元と15次元の全成分を与え、`sec:fivefold-bstar-cone` は b* の接錐・随伴素・準素分解を与える。
+非零ウェイトの一般階数と大域包含先は `sec:intrinsic-weight-ranks`、四様体の八次元交点の全準素分解は `sec:fourfold-closed-torsion` に置いた。五様体の `sec:fivefold-qstar-extremes` と `sec:fivefold-qstar-five-section` は q* の全局所次元18を示す。`sec:fivefold-qstar-omega18` と `sec:fivefold-ab-component` は18次元と15次元の全成分を与え、`sec:fivefold-bstar-cone` は b* の接錐・随伴素・準素分解を与える。 `sec:fivefold-qstar-dim18-fiber` では、評価ファイバーが十次元になる十八次元成分の一意性と開近傍での直積を証明する。
 
 第II部の共通節 `sec:intrinsic-orbit-test` は軌道閉包と全点の同型の有限判定を、`sec:intrinsic-weight-lines` は極大トーラスが直線を保つ全Poisson構造の解と同型を扱います。三次元の結果を同じEuler座標の規約で比較できます。
 

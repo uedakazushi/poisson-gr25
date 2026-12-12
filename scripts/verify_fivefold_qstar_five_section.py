@@ -322,13 +322,13 @@ def curve(i, s):
     )
 
 
-def smith(M):
+def smith(M, limit=108):
     # Reduce one column at a time. All operations unimodular.
     A = [{} for _ in range(126)]
     for i, j in zip(*M.any(axis=-1).nonzero()):
         A[j][i] = flint.nmod_poly(M[i, j].astype(int).tolist(), 31)
     ds = []
-    while len(ds) < 108:
+    while len(ds) < limit:
         _, _, i, j = min(
             (v.degree(), len(c), i, j) for i, c in enumerate(A) for j, v in c.items()
         )
