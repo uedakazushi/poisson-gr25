@@ -65,4 +65,4 @@ python scripts/verify_fivefold_bstar_residual_branch.py
 
 [検証器](../scripts/verify_fivefold_bstar_residual_branch.py) と [証明書](../certificates/fivefold_bstar_residual_branch.json) は、全126入力からの相対消去、重み2の線形帰結、重み3/4の一意な代入、全重み5二式と終結式を再計算する。計算は exact Q(a)。全形式枝排除の論理は原稿に記載し、形式証明器による検証とは区別する。
 
-S4/S5はb*を通らず、全形式枝と全接錐の被約支持は上記の全六枝定理で確定した。全九法環の非被約準素構造、nilradical、埋込素は未決である。相対障害そのものの計算的主張は `B[1/(a x0)]=0` であり、全六枝の尽性との依存を区別する。
+S4/S5はb*を通らず、全形式枝と全接錐の被約支持は上記の全六枝定理で確定した。[全接錐と準素分解](fivefold_bstar_cone.md)では、九法環の十個の随伴素と冪零指数7も確定した。相対障害そのものの計算的主張は `B[1/(a x0)]=0` であり、全六枝の尽性との依存を区別する。

@@ -1,6 +1,6 @@
 # 四様体の再現手順
 
-2026-12-12 / v0.62
+2026-12-12 / v0.64
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、今回全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
@@ -54,6 +54,7 @@ python3 scripts/verify_fourfold_lie_components.py
 python3 scripts/verify_fourfold_cubic_nine_intersection.py --singular Singular
 python3 scripts/verify_fourfold_intersection_thickness.py
 python3 scripts/verify_fourfold_ten_boundary.py
+python3 scripts/verify_fourfold_closed_torsion.py
 ```
 
 ## 検証器の範囲
@@ -94,11 +95,12 @@ python3 scripts/verify_fourfold_ten_boundary.py
 | `verify_fourfold_lie_components.py` | q2と(e−∂d)∧(h+z)の全56Jacobi接7、全G軌道6/7、ρ込み7を検証。全族安定化・ρ=−3/5への退化・分離の閉安定三空間・P4のJordan(4,1)/(5)と全3-minorsのgcdを認証 |
 | `verify_fourfold_cubic_nine_intersection.py` | p0で全56方向の接14・G7/H8、全六法と42像の直和、C10実二族とC3_9実族、全r Pfaffian恒等式を検証。七次までの全像消去と局所標準基底からHilbert(1,6,17,32,45,63,71,75)、初期根基(x3,x4,x5,x1*x2)を認証し全局所次元10。通常交叉は次の検証器と本文で扱う |
 | `verify_fourfold_intersection_thickness.py` | U9 の二交叉。C10 の旗のグラフ、E9 の退化曲線と対称二乗の1023次元部分加群、交点での微分階数47、r=−1/2 の全48方向の局所消去と二つの切断長12,23を有理数上で検証。一般相対環の除外35因子で非零小行列式を有限体で認証 |
-| `verify_fourfold_ten_boundary.py` | 四次十次元成分の全 q_s（s≠1）と q∞、[九次元境界](../../notes/fourfold_ten_boundary.md) の一般横断環を検証。Q(w) 上の五次消去と法101の七次消去から埋込長32・nil指数6を確認。p0 の全準素分解は未決 |
+| `verify_fourfold_ten_boundary.py` | 四次十次元成分の全 q_s（s≠1）と q∞、[九次元境界](../../notes/fourfold_ten_boundary.md) の一般横断環を検証。Q(w) 上の五次消去と法101の七次消去から埋込長32・nil指数6を確認。 |
+| `verify_fourfold_closed_torsion.py` | [p0 の四準素項](../../notes/fourfold_closed_torsion.md) に用いる全六法の有理数上での11次までの計算。各段の Koszul 関係と Jacobi 消去、ℓ の乗法核・ソクル次元9・六乗の247単項式を検証。本文の上下界と持上げにより閉点捩れ長22、全 nil 指数6を得る。 |
 
 ## 証明書と確認状態
 
-四次十次元成分の境界の検証器は `--write` による生成と通常照合を実行した。通常照合は上記のコマンドを使い、再生成のオプションは各CLIの `--help` で確認する。`verify_fourfold_quartic_ten_component.py` は `--write-certificate`、三次・Gaussian低次fiber・三次境界・零共変量の全局所環・アフィン分類・純二次分類・22変数模型は `--write` を使う。`verify_fourfold_quartic_nonzero.py` は全式を毎回再生成し、別途JSONを保存しない。`verify_fourfold_zero_branch_membership.py` はSingularを必要とせず、`--singular` 引数も受け取らない。
+四次十次元成分の九次元境界と八次元軌道の各検証器は `--write` による生成と通常照合を実行した。通常照合は上記のコマンドを使い、再生成のオプションは各CLIの `--help` で確認する。`verify_fourfold_quartic_ten_component.py` は `--write-certificate`、三次・Gaussian低次fiber・三次境界・零共変量の全局所環・アフィン分類・純二次分類・22変数模型は `--write` を使う。`verify_fourfold_quartic_nonzero.py` は全式を毎回再生成し、別途JSONを保存しない。`verify_fourfold_zero_branch_membership.py` はSingularを必要とせず、`--singular` 引数も受け取らない。
 
 範囲表の計算には生成時と通常照合の確認がある。全33成分の統合では、最高次数4・3・2・1以下による全点の被覆、例外値、rank≤2分類、一般次数・階数・軌道次元による相異性を独立に点検した。C11の一般最高次数は二で、次数別個数は8/5/16/4である。全schemeの厚み・全特殊軌道の分類はこの被約尽性と別である。
 
@@ -108,7 +110,7 @@ python3 scripts/verify_fourfold_ten_boundary.py
 
 C3_9の一般局所環は、実H8×商一変数を保持する相対Nakayamaと全逆元追跡を併用する。全pivotの非零開はr=1を含まず、この証明書だけから同点の唯一成分性を結論しない。有限自由10元基底・socle次元3を独立監査し、別の20単項式計算でも消去行列式−Dを確認した。指定法切片の長さ10だけを一般重複度の根拠にしない。交点の七次初期idealから局所上界10を得る論理も独立点検済みである。
 
-U9 の検証には Python、SymPy、python-flint を使う。`verify_fourfold_cubic_nine_local.py` の証明書の既約因子一覧を読み、`verify_fourfold_intersection_thickness.py --write` で `certificates/fourfold_intersection_thickness.json` を再生成する。新検証器は生成と通常照合、一般局所環の検証器は Singular オプションなしの通常照合を実行した。有限体での階数下界と一般相対環の自由性から標数零の全除外点を扱う論理、二交叉での通常交叉・準素分解の範囲は [本文](../../papers/sections/fourfold_intersection_thickness.tex) に示す。
+U9 の検証には Python、SymPy、python-flint を使う。`verify_fourfold_cubic_nine_local.py` の証明書の既約因子一覧を読み、`verify_fourfold_intersection_thickness.py --write` で `certificates/fourfold_intersection_thickness.json` を再生成する。二交叉の検証器は生成と通常照合、一般局所環の検証器は Singular オプションなしの通常照合を実行した。有限体での階数下界と一般相対環の自由性から標数零の全除外点を扱う論理、二交叉での通常交叉と r=−1/2 の準素分解は [本文](../../papers/sections/fourfold_intersection_thickness.tex) に示す。r=0 の [閉点捩れの検証器](../../scripts/verify_fourfold_closed_torsion.py) は同じ Python 環境で全式を再構成する。[証明書](../../certificates/fourfold_closed_torsion.json) には各段の列数・Koszul 関係を入れた後の次元・Jacobi 消去後の次元を記録する。高次での Hilbert 関数の決定と持上げの論証は [専用節](../../papers/sections/fourfold_closed_torsion.tex) にある。
 
 アフィン分類では、三単根S3、二重根の重複する跳躍点、三重根五成分、非退化定数項の直交補からの共通因子と型をまたぐ非包含を点検した。R1全族・cube四族は全パラメータ恒等式による帰属である。A7,vertは独立実装で全56方向・128式・全四法idealを再構成し、乗算行列から極大ideal冪の次元11,10,6,1,0とHilbert(1,4,5,1)を確認した。一次二成分では別の密行列微分でも階数47・G軌道7・法2・独立二次障害3が一致する。
 

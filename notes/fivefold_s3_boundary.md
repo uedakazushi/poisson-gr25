@@ -9,7 +9,7 @@
 第一Sp・トーラス・Gaと合わせ、十五次元形式枝は正確に四つで、全て被約枝として正則である。
 十四次元二枝を加えた全六枝の尽性と各大域成分の単枝性は
 [負軸の全接錐と符号付き曲線の議論](fivefold_s45_boundary.md) による。
-S4/S5はb*を含まない。全b*環の準素生成元・埋込素・nilの詳細は未決である。
+S4/S5はb*を含まない。[b*の全接錐と準素分解](fivefold_bstar_cone.md)により、P1軸を含む四埋込素と冪零指数7を得た。
 
 証明の正本は [主原稿の節](../papers/sections/fivefold-s3-boundary.tex) の
 `thm:fivefold-s3-boundary-regular-branch` と `cor:fivefold-s3-boundary-intersections`。
@@ -115,5 +115,5 @@ python3 scripts/verify_fivefold_s3_boundary.py
 必要五平面のうち `p+(x6)` がこのS3完成の接平面である。
 残る `p+(x8)` を接平面とする正則15形式枝は [全相対障害](fivefold_bstar_residual_branch.md) により存在しない。
 [正則枝の一意性](fivefold_bstar_branches.md) と [特異枝を含む全尽性](fivefold_s45_boundary.md) を合わせ、追加の特異枝とS3完成の別枝も排除した。
-全九法の非被約ideal・埋込構造はなお未決であり、上の二変数族だけで置き換えない。
+全九法環の最小27式と埋込構造の決定には、上の二変数族に加え、全接錐と各軸での全局所環を用いる。
 別の零境界 `Q4(t,0)` は [全群・同型・接共鳴](fivefold_s_zero_boundary.md) を決定したが、全完成局所idealは未決である。

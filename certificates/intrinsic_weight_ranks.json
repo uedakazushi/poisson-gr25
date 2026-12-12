@@ -1,0 +1,1713 @@
+{
+  "4": {
+    "section_weights": [
+      [
+        "-5/3",
+        "1/3"
+      ],
+      [
+        "-2/3",
+        "-2/3"
+      ],
+      [
+        "-4/3",
+        "5/3"
+      ],
+      [
+        "1/3",
+        "-5/3"
+      ],
+      [
+        "-1/3",
+        "2/3"
+      ],
+      [
+        "5/3",
+        "-4/3"
+      ],
+      [
+        "2/3",
+        "-1/3"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ],
+    "zero_weight_indices": [
+      14,
+      15,
+      23,
+      31,
+      38
+    ],
+    "rank_four_blocks": [
+      2,
+      5,
+      17,
+      19,
+      44
+    ],
+    "blocks": [
+      {
+        "basis": [
+          0
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          1
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          2,
+          6
+        ],
+        "pf4_coefficients": [
+          "-a*b"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [
+              "a*b"
+            ],
+            "rank_two_GB": [
+              "a*b"
+            ],
+            "generic_rank": 4,
+            "separate_argument": "C10,4"
+          }
+        ]
+      },
+      {
+        "basis": [
+          3,
+          13,
+          26
+        ],
+        "pf4_coefficients": [
+          "-a*b + b*c",
+          "a*c"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "a",
+              "b"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a",
+              "b"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          },
+          {
+            "prime": [
+              "a",
+              "c"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a",
+              "c"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          },
+          {
+            "prime": [
+              "b",
+              "c"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "b",
+              "c"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          5,
+          8,
+          16,
+          24,
+          36
+        ],
+        "pf4_coefficients": [
+          "-a*b + a*c + 2*a*d + 2*a*e + b*c - b*d + 2*b*e + c*d - d*e",
+          "2*a*b + 2*a*e + b*c + c*e",
+          "a*b - a*c - 3*a*e - b*c - b*d - b*e - c*d + d*e"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "a",
+              "b",
+              "d",
+              "e"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a",
+              "b",
+              "d",
+              "e"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          },
+          {
+            "prime": [
+              "a",
+              "c",
+              "d",
+              "e"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a",
+              "c",
+              "d",
+              "e"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          },
+          {
+            "prime": [
+              "a",
+              "b",
+              "c",
+              "e"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a",
+              "b",
+              "c",
+              "e"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          },
+          {
+            "prime": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          },
+          {
+            "prime": [
+              "2*d - e",
+              "2*c - e",
+              "2*b - e"
+            ],
+            "rank_two_extra": [
+              "e*(4*a + e)"
+            ],
+            "rank_two_GB": [
+              "a*e + e**2/4",
+              "b - e/2",
+              "c - e/2",
+              "d - e/2"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 1,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      1,
+                      0,
+                      -1
+                    ],
+                    [
+                      2,
+                      1,
+                      -2
+                    ],
+                    [
+                      3,
+                      4,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "2*d - e",
+              "3*b - c - e",
+              "2*a + c"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a + c/2",
+              "b - c/3 - e/3",
+              "d - e/2"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "C7,Lie"
+          }
+        ]
+      },
+      {
+        "basis": [
+          7
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          9,
+          22
+        ],
+        "pf4_coefficients": [
+          "-a*b"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "a"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          },
+          {
+            "prime": [
+              "b"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "b"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          10
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          17,
+          25,
+          41
+        ],
+        "pf4_coefficients": [
+          "-a*b + b*c",
+          "a*b - b*c"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "2*a + c"
+            ],
+            "rank_two_extra": [
+              "b*c"
+            ],
+            "rank_two_GB": [
+              "a + c/2",
+              "b*c"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      2,
+                      4,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "b"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "b"
+            ],
+            "generic_rank": 2,
+            "degeneration": {
+              "source": 1,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      2,
+                      4,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "basis": [
+          19,
+          35,
+          43,
+          48
+        ],
+        "pf4_coefficients": [
+          "-2*a*b + 4*a*d - 2*b*c + 4*c*d",
+          "-2*a*b - 2*a*c + b*d + c*d",
+          "-a*b + 2*a*d - b*c + 2*c*d",
+          "-a*b - 2*a*c - 2*a*d + b*c + b*d - c*d",
+          "3*a*b + 2*a*c - 2*a*d + b*c - b*d - 3*c*d",
+          "a*b + 4*a*c + 6*a*d - 3*b*c - 2*b*d + 4*c*d",
+          "a*b - 2*a*c - 6*a*d + 3*b*c + b*d - 5*c*d"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "c - d",
+              "2*a - d"
+            ],
+            "rank_two_extra": [
+              "d*(b - 2*d)"
+            ],
+            "rank_two_GB": [
+              "a - d/2",
+              "b*d - 2*d**2",
+              "c - d"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 2,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      0,
+                      4,
+                      1
+                    ],
+                    [
+                      1,
+                      3,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "b - 2*d",
+              "2*a - d"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a - d/2",
+              "b - 2*d"
+            ],
+            "generic_rank": 2,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      0,
+                      4,
+                      1
+                    ],
+                    [
+                      1,
+                      3,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "b",
+              "c",
+              "d"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "b",
+              "c",
+              "d"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          },
+          {
+            "prime": [
+              "a",
+              "b",
+              "c"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a",
+              "b",
+              "c"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          42
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          44,
+          54
+        ],
+        "pf4_coefficients": [
+          "-3*a*b",
+          "-a*b",
+          "3*a*b",
+          "6*a*b",
+          "a*b"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [
+              "a*b"
+            ],
+            "rank_two_GB": [
+              "a*b"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      0,
+                      3,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                },
+                {
+                  "X": [
+                    [
+                      2,
+                      4,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "basis": [
+          45
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      }
+    ]
+  },
+  "5": {
+    "section_weights": [
+      [
+        "-1",
+        "-1",
+        "-1"
+      ],
+      [
+        "1/2",
+        "-1",
+        "0"
+      ],
+      [
+        "-1/2",
+        "-1",
+        "1"
+      ],
+      [
+        "1/2",
+        "0",
+        "-1"
+      ],
+      [
+        "-1/2",
+        "1",
+        "-1"
+      ],
+      [
+        "-1/2",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1",
+        "1"
+      ]
+    ],
+    "zero_weight_indices": [
+      19,
+      45,
+      52,
+      62,
+      77,
+      82,
+      93,
+      95
+    ],
+    "rank_four_blocks": [
+      1,
+      3,
+      10,
+      14,
+      18
+    ],
+    "blocks": [
+      {
+        "basis": [
+          0
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          1,
+          22
+        ],
+        "pf4_coefficients": [
+          "a*b"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [
+              "a*b"
+            ],
+            "rank_two_GB": [
+              "a*b"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      2,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                },
+                {
+                  "X": [
+                    [
+                      3,
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "basis": [
+          2
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          3,
+          16,
+          24,
+          57
+        ],
+        "pf4_coefficients": [
+          "-a*b + a*d",
+          "a*c + a*d"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "b - 2*c + d"
+            ],
+            "rank_two_extra": [
+              "a*c",
+              "a*d"
+            ],
+            "rank_two_GB": [
+              "a*c",
+              "a*d",
+              "b - 2*c + d"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 1,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      3,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "a"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a"
+            ],
+            "generic_rank": 2,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      3,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "basis": [
+          7
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          8
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          10,
+          13,
+          15,
+          23,
+          41,
+          56
+        ],
+        "pf4_coefficients": [
+          "-a*b + a*c - b*d + b*f + c*d - c*f",
+          "-a*d + a*e + b*d - b*e - d*f + e*f",
+          "2*a*b + 2*a*f + b*c - b*e + c*f - e*f",
+          "2*a*d + 2*a*f + c*d + c*f - d*e - e*f",
+          "b*d + b*f - c*d - c*f",
+          "b*d - b*e + d*f - e*f",
+          "b*d - b*e - c*d + c*e"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "f",
+              "e",
+              "d",
+              "c",
+              "b"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "b",
+              "c",
+              "d",
+              "e",
+              "f"
+            ],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          },
+          {
+            "prime": [
+              "c*e + d**2",
+              "b + d",
+              "f",
+              "a - d"
+            ],
+            "rank_two_extra": [
+              "c*d + d**2",
+              "d**2 - d*e"
+            ],
+            "rank_two_GB": [
+              "a - d",
+              "b + d",
+              "c*d + d*e",
+              "c*e + d*e",
+              "d**2 - d*e",
+              "f"
+            ],
+            "generic_rank": 4,
+            "separate_argument": "C15,ab and C15,rho"
+          },
+          {
+            "prime": [
+              "c + e - 2*f",
+              "b + e - 2*f",
+              "a - e + f"
+            ],
+            "rank_two_extra": [
+              "d*e - e**2",
+              "d*f - e*f"
+            ],
+            "rank_two_GB": [
+              "a - e + f",
+              "b + e - 2*f",
+              "c + e - 2*f",
+              "d*e - e**2",
+              "d*f - e*f"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 3,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      3,
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "d - e",
+              "c + e - 2*f",
+              "a - e + f"
+            ],
+            "rank_two_extra": [
+              "b*e + e**2 - 2*e*f",
+              "b*f + e*f - 2*f**2"
+            ],
+            "rank_two_GB": [
+              "a - e + f",
+              "b*e + e**2 - 2*e*f",
+              "b*f + e*f - 2*f**2",
+              "c + e - 2*f",
+              "d - e"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 6,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      3,
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "d - e",
+              "b - c",
+              "2*a + c - e"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a + c/2 - e/2",
+              "b - c",
+              "d - e"
+            ],
+            "generic_rank": 2,
+            "degeneration": {
+              "source": 4,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      3,
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "basis": [
+          14,
+          27,
+          42,
+          47,
+          91
+        ],
+        "pf4_coefficients": [
+          "-2*a*c + 2*a*e + c*d - d*e",
+          "-a*c + a*d - a*e - b*c + b*d - b*e",
+          "-a*c + a*e - b*c + b*e",
+          "2*a*b + 2*a*e - b*d - d*e"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "c + d + e",
+              "2*a - d"
+            ],
+            "rank_two_extra": [
+              "2*b*d + d**2",
+              "2*b*e + d*e"
+            ],
+            "rank_two_GB": [
+              "a - d/2",
+              "b*d + d**2/2",
+              "b*e + d*e/2",
+              "c + d + e"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 4,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      2,
+                      1,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "c + d + e",
+              "2*b + d"
+            ],
+            "rank_two_extra": [
+              "2*a*d - d**2",
+              "2*a*e - d*e"
+            ],
+            "rank_two_GB": [
+              "a*d - d**2/2",
+              "a*e - d*e/2",
+              "b + d/2",
+              "c + d + e"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 1,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      2,
+                      1,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "2*b - c - e",
+              "2*a + c + e"
+            ],
+            "rank_two_extra": [
+              "c**2 + c*d + c*e",
+              "c*e + d*e + e**2"
+            ],
+            "rank_two_GB": [
+              "a + c/2 + e/2",
+              "b - c/2 - e/2",
+              "c**2 + c*d - d*e - e**2",
+              "c*e + d*e + e**2"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      2,
+                      1,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "2*b + d",
+              "2*a - d"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a - d/2",
+              "b + d/2"
+            ],
+            "generic_rank": 2,
+            "degeneration": {
+              "source": 2,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      2,
+                      1,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 3
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "basis": [
+          18,
+          58,
+          76
+        ],
+        "pf4_coefficients": [
+          "-a*b - b*c",
+          "-a*c",
+          "-a*c + b*c",
+          "a*b",
+          "a*b - a*c"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "c"
+            ],
+            "rank_two_extra": [
+              "a*b"
+            ],
+            "rank_two_GB": [
+              "a*b",
+              "c"
+            ],
+            "generic_rank": 4,
+            "separate_argument": "C18,z"
+          },
+          {
+            "prime": [
+              "a + b"
+            ],
+            "rank_two_extra": [
+              "b**2",
+              "b*c"
+            ],
+            "rank_two_GB": [
+              "a + b",
+              "b**2",
+              "b*c"
+            ],
+            "generic_rank": 4,
+            "separate_argument": "C18,z"
+          }
+        ]
+      },
+      {
+        "basis": [
+          26
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          29
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      },
+      {
+        "basis": [
+          78
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "separate_argument": "decomposable"
+          }
+        ]
+      }
+    ]
+  },
+  "6": {
+    "section_weights": [
+      [
+        "0",
+        "-1",
+        "-1",
+        "-1"
+      ],
+      [
+        "-1",
+        "0",
+        "-1",
+        "-1"
+      ],
+      [
+        "-1",
+        "-1",
+        "0",
+        "-1"
+      ],
+      [
+        "-1",
+        "-1",
+        "-1",
+        "0"
+      ],
+      [
+        "1",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "1"
+      ]
+    ],
+    "zero_weight_indices": [
+      51,
+      53,
+      80,
+      87,
+      99,
+      104,
+      147,
+      152,
+      164,
+      171,
+      198,
+      200
+    ],
+    "rank_four_blocks": [
+      7,
+      10
+    ],
+    "blocks": [
+      {
+        "basis": [
+          0
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      3,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 4
+                },
+                {
+                  "X": [
+                    [
+                      4,
+                      1,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                },
+                {
+                  "X": [
+                    [
+                      1,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 1
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "basis": [
+          6
+        ],
+        "pf4_coefficients": [],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [],
+            "rank_two_GB": [],
+            "generic_rank": 2,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      3,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 4
+                },
+                {
+                  "X": [
+                    [
+                      4,
+                      1,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                },
+                {
+                  "X": [
+                    [
+                      4,
+                      3,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 1
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "basis": [
+          7,
+          21
+        ],
+        "pf4_coefficients": [
+          "-a*b"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [],
+            "rank_two_extra": [
+              "a*b"
+            ],
+            "rank_two_GB": [
+              "a*b"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      3,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 4
+                },
+                {
+                  "X": [
+                    [
+                      4,
+                      1,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 2
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "basis": [
+          10,
+          13,
+          15,
+          27,
+          58,
+          126
+        ],
+        "pf4_coefficients": [
+          "-a*b + a*c + b*e - b*f - c*e + c*f",
+          "-a*d + a*f - c*d + c*f",
+          "-a*e - a*f - c*e - c*f",
+          "-b*e - b*f + c*e + c*f",
+          "a*b - a*d - a*f + b*c - c*d - c*f",
+          "b*d - b*f - c*d + c*f"
+        ],
+        "pf6_zero": true,
+        "components": [
+          {
+            "prime": [
+              "c + d - e + f",
+              "b + d - e + f"
+            ],
+            "rank_two_extra": [
+              "a*d - d**2 + d*e - d*f",
+              "a*e - d*e + e**2 - e*f",
+              "a*f - d*f + e*f - f**2"
+            ],
+            "rank_two_GB": [
+              "a*d - d**2 + d*e - d*f",
+              "a*e - d*e + e**2 - e*f",
+              "a*f - d*f + e*f - f**2",
+              "b + d - e + f",
+              "c + d - e + f"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 2,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      4,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 4
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "c + d - e + f",
+              "a - d + e - f"
+            ],
+            "rank_two_extra": [
+              "b*d + d**2 - d*e + d*f",
+              "b*e + d*e - e**2 + e*f",
+              "b*f + d*f - e*f + f**2"
+            ],
+            "rank_two_GB": [
+              "a - d + e - f",
+              "b*d + d**2 - d*e + d*f",
+              "b*e + d*e - e**2 + e*f",
+              "b*f + d*f - e*f + f**2",
+              "c + d - e + f"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 0,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      4,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 4
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "b + d - e + f",
+              "a - d + e - f"
+            ],
+            "rank_two_extra": [
+              "c*d + d**2 - d*e + d*f",
+              "c*e + d*e - e**2 + e*f",
+              "c*f + d*f - e*f + f**2"
+            ],
+            "rank_two_GB": [
+              "a - d + e - f",
+              "b + d - e + f",
+              "c*d + d**2 - d*e + d*f",
+              "c*e + d*e - e**2 + e*f",
+              "c*f + d*f - e*f + f**2"
+            ],
+            "generic_rank": 4,
+            "degeneration": {
+              "source": 1,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      4,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 4
+                }
+              ]
+            }
+          },
+          {
+            "prime": [
+              "b - c",
+              "a + c"
+            ],
+            "rank_two_extra": [],
+            "rank_two_GB": [
+              "a + c",
+              "b - c"
+            ],
+            "generic_rank": 2,
+            "degeneration": {
+              "source": 4,
+              "steps": [
+                {
+                  "X": [
+                    [
+                      4,
+                      0,
+                      1
+                    ]
+                  ],
+                  "second_derivative_rank": 0,
+                  "image_rank": 4
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

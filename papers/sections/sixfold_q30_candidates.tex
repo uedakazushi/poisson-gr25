@@ -1,5 +1,5 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-12 / v0.62
+% 2026-12-12 / v0.64
 \section{補助点\texorpdfstring{$q_{30}$}{q30}を通る既知成分とその正則因子}
 \label{sec:sixfold-q30-candidates}
 
@@ -8,7 +8,7 @@
 さらに安定化Lie代数を動かすことで、実際に通る成分の局所構造を決定する。
 
 \begin{theorem}\label{thm:sixfold-q30-candidates}
-定理\ref{thm:main-count}の33成分のうち、$q_{30}$ を通るものは
+定理\ref{thm:main-count}の最初の33成分のうち、$q_{30}$ を通るものは
 型 $(3,3)$ の $C=C_{26,\mathbb G_a^3}$ だけである。
 $C$ はこの点で正則である。命題\ref{prop:pj-seventh-probe-fourth}の最初の三法方向
 $M_0=B_{68},\ M_1=B_{123},\ M_2=25B_{77}+14B_{24}$ を用いると
@@ -120,7 +120,7 @@ $M_3,M_6$ の補正を求める。この二方向はJacobi微分の核にある�
 Hilbert関数は $(1,3,4,2,2,1,0,\ldots)$ となる。
 従って $\dim_{q_{30}}\mathcal K\le22+3=25$ となり、
 26次元のBring成分はこの点を通らない。
-以上と系\ref{cor:sixfold-q30-candidates}により既知成分の通過判定を得た。
+以上と系\ref{cor:sixfold-q30-candidates}によりこの33成分の通過判定を得た。
 
 一方、$q_{30},M_0,M_1,M_2$ の全ての組でSchouten括弧と
 上の交換子の偏極は零になる。
@@ -233,5 +233,5 @@ $D\subset\mathcal K\cap C\subset V_C(p_2)$ かつ $\dim D=25$ であるから、
 
 計算は \path{scripts/verify_sixfold_q30_candidates.py} が有理数上で行い、
 \path{certificates/sixfold_q30_candidates.json} と照合する。
-この因子が $\mathcal K$ の唯一の枝かどうか、また全Poisson局所環が
-$C$ 以外の成分を含むかどうかは別の問題である。
+この因子が $\mathcal K$ の唯一の枝かどうかは未決である。
+全Poisson局所環では次節で $C$ 以外の成分を構成する。

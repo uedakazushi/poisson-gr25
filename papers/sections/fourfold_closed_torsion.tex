@@ -1,0 +1,253 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-12 / v0.64
+\section{八次元軌道上の捩れと四様体の二成分交点の全準素分解}
+\label{sec:fourfold-closed-torsion}
+
+第\ref{sec:fourfold-ten-boundary}節と同じく
+$O=Hp_0$ とし、$p_0$ における全 Poisson 完成環から八つの軌道変数を
+除いた環を $(R,\mathfrak m)$ とする。$P_C,P_D$ は二極小素、
+$P_L$ は九次元境界に対応する素イデアルである。以下の長さは横断環で測る。
+
+\begin{theorem}\label{thm:fourfold-closed-torsion}
+$U=H^0_{\mathfrak m}(R)$ は長さ二十二の平方零イデアルである。
+$\mathfrak m$ 自身が埋込素で、零イデアルの冗長項のない準素分解は
+\[
+ (0)=\ker(R\longrightarrow R_{P_C})\cap\ker(R\longrightarrow R_{P_D})
+       \cap(P_L^6R_{P_L}\cap R)\cap\mathfrak m^9 .
+\]
+第三項は局所化による逆像を表す。最後の項を $\mathfrak m^j$ とするなら
+九が最小である。$R$ の冪零根基の指数は六である。全完成環の深さは八で、
+埋込素の台は九次元の $L$ と八次元の $O$ で尽くされる。
+\end{theorem}
+
+\subsection{全横断環の有限次数計算}
+
+前節の移動で $p_0$ と同じ軌道にある
+$q=\Theta_0+\Theta_{22}-\Theta_{25}/4-3\Theta_{42}$ を用いる。
+全百二十八式の二次写像を $Q$、$q$ での微分を $M$ とする。
+前節と同じ四十二列の座標包含を $E$、$J=ME$ とし、
+$J$ の上から順に独立な行を選んで左逆 $G$ を作る。次の六列を並べた行列を $X$ と置く。
+\begin{align*}
+ A_1&=\Theta_{25},&
+ A_2&=-\Theta_2-\Theta_{24}/2+\Theta_5/4-3\Theta_{17}-6\Theta_{41},\\
+ A_3&=\Theta_{17}/2+\Theta_{41}+\Theta_{45}/2,&
+ (A_4,A_5,A_6)&=(\Theta_{40},\Theta_{41},\Theta_{54}).
+\end{align*}
+$X,E$ と八軌道方向は直和で、$M$ の階数は四十二である。
+$\Phi=X-EGMX$ とすると $M\Phi=0$ で、初めの三列は変わらない。
+$x=(a,b,c,d,e,f)^{\mathsf t}$ として変位を $V=\Phi x+Ey$ と取ると、
+全式は
+\begin{equation}\label{eq:fourfold-closed-koszul}
+ y=-GQ(V),\qquad (I-JG)Q(V)=0
+\end{equation}
+となる。第一式を陰関数として解いた後の第二式のイデアルを $I_R$ と書く。
+実際の群作用と形式的逆関数定理によって
+$R=\C[[x]]/I_R$ が全横断環である。
+
+命題\ref{prop:fourfold-gaussian-cubic-P3-C10}の
+$L_0+L_{22}+(a-1/4)L_{25}-3L_{42}$ の二つの微分は $A_1,A_2$ である。
+従って $D$ の被約横断面の接平面は $(a,b)$ 平面で、
+その上の $L$ は実際の $a$ 軸である。
+一方 $\Psi(0,1,c,-3)$ は実際の $c$ 軸を与え、これが $C$ の横断面である。
+ここでは $D$ 自身を座標平面と仮定しない。
+
+$S_i=\mathfrak m^i/\mathfrak m^{i+1}$、$h_i=\dim S_i$ とし、
+$\ell=a+c$ と置く。次の表は全て有理数上で計算した値である。
+\[
+\begin{array}{c|rrrrrrrrrrrr}
+ i&0&1&2&3&4&5&6&7&8&9&10&11\\ \hline
+ h_i&1&6&17&32&45&63&71&75&78&78&82&86
+\end{array}
+\]
+$\ell^j$ の乗法の核の次元を、$S_i\to S_{i+j}$ では $g(i,j)$、
+$R/\mathfrak m^n\to R/\mathfrak m^{n+j}$ では $k(n,j)$ と書く。
+\begin{equation}\label{eq:fourfold-closed-kernels}
+\begin{array}{c|rrr}
+ (i,j)&(9,1)&(8,1)&(7,2)\\ \hline
+ g(i,j)&0&4&5
+\end{array}
+\qquad
+\begin{array}{c|rrrrrr}
+ (n,j)&(9,1)&(7,2)&(7,3)&(7,4)&(7,5)&(8,4)\\ \hline
+ k(n,j)&11&8&12&13&13&18
+\end{array}
+\end{equation}
+
+計算法を与える。$B=\C[[x]]$、$\mathfrak p=(x)$ として、
+$R/\mathfrak m^s$ の単項式基底と六変数の乗法表があるとする。
+一段上げるため、定数一列と次の空間を取る。
+\[
+ \frac{\mathfrak p}{\mathfrak p I_R+\mathfrak p^{s+1}}
+ \simeq
+ \frac{(R/\mathfrak m^s)^6}
+ {\langle e_i\otimes x_j z-e_j\otimes x_i z\rangle_{i<j,\ z\in R/\mathfrak m^s}} .
+\]
+実際、正則列 $x$ の Koszul 表示で $\mathfrak p$ を表示してから
+$B/(I_R+\mathfrak p^s)$ とテンソルすればよい。
+$e_i\otimes m$ は単項式 $x_i m$ として記録し、重複は初めにまとめられる。
+正次数の二元の積は、両元の前段での表示だけでこの空間に定まる。
+一方の単項式から一変数を外し、残りと他方の積を前段の表で求め、
+外した変数をテンソルの添字に戻す。
+
+こうして前段の $V$ から $Q(V)$ を計算し、
+式\eqref{eq:fourfold-closed-koszul}の第二式を加えれば
+$R/\mathfrak m^{s+1}$ を得る。実際に残っている関係は
+$I_R$ の生成元の定数係数線形結合だけである。
+第一式から新しい $V$ も得る。列は総次数昇順、同次数では
+$(f,e,d,c,b,a)$ の指数の辞書式降順とし、左の列を先に消す。
+$s=2$ の前段は定数と一次の七列から始める。
+例えば $s=9,10,11$ の Koszul 関係を入れた後の次元は定数込みで
+$483,565,651$、残余式を加えた後は $466,548,634$ である。
+乗法表で $\ell$ の冪を作用させ、指定の次数で切れば
+式\eqref{eq:fourfold-closed-kernels}が得られる。
+
+\subsection{Hilbert 多項式の上下界と孤立準素商の自由性}
+
+$T=\ker(R\to R_{P_D})$、$Z=R/T$、$T_i=T\cap\mathfrak m^i$ とする。
+$T$ は一次元加群で、その一次元の台は $C$ と $L$ の横断曲線である。
+定理\ref{thm:fourfold-u9-incidence}と命題\ref{prop:fourfold-ten-transverse}より
+それぞれの一般長は十と三十二である。
+実際に $P_L$ での $T$ は、そこでの唯一の極小素への局所化の核である。
+二曲線は正則なので重複度の加法公式から
+\[
+                   \dim T_i/T_{i+1}=42\qquad (i\gg0)
+\]
+となる。誘導濾過には Artin--Rees により高次で
+$T_{i+1}=\mathfrak mT_i$ が成立し、$T_i$ の両曲線上の一般長は変わらない。
+
+$A=\C[[a,b]]$、$\mathfrak q=(a,b)$ とし、$Z$ の冪零根基を $N$ とする。
+被約面の接平面から $Z_{\mathrm{red}}=A$ であり、$Z=A\oplus N$ は有限 $A$ 加群である。
+$Z$ は $R_{P_D}$ に埋め込まれるので $A$ 上捩れがない。
+命題\ref{prop:fourfold-ten-uniform}の一般法環から
+$N,N^2$ の階数は三と一であり、$N^3=0$ である。従って $s\ge2$ では
+\[
+ \mathfrak m^sZ=\mathfrak q^s\oplus
+                (\mathfrak q^{s-1}N+\mathfrak q^{s-2}N^2).
+\]
+
+二次元正則局所環上なので $F=N^{**}$ は自由階数三で、
+$F/N$ は有限長である。これは双対表示から二重双対の深さが二となることと、
+高さ一で捩れなし加群が自由なことによる。
+$N^2\subset\mathfrak q F$ なら $\mathfrak q^{s-2}N^2$ は
+$F/\mathfrak q^{s-1}F$ で零になる。そうでなければ
+$N^2$ の元で $F$ の基底に延びるものを選べる。階数一なので
+$N^2$ はその元の張る直和因子に等しく、上の像の次元は $s-1$ である。
+いずれも
+\begin{align*}
+ \dim Z/\mathfrak m^s Z
+ &\ge \binom{s+1}{2}+3\binom{s}{2}-(s-1)-\dim(F/N)\\
+ &=2s(s-1)+1-\dim(F/N).
+\end{align*}
+$Z$ の重複度は四であるから、その次数別 Hilbert 多項式は
+$4i+\delta$ と書ける。この不等式を累積長で比較すると $\delta\ge0$ である。
+
+一方、$S=\bigoplus S_i$ に対し $g(9,1)=0$ から
+$\dim(S/\ell S)_{10}=4$ である。Macaulay の成長定理により、
+標準次数環の次数 $i$ の次元が $i$ 以下なら次の次数で増加しない。
+従って $i\ge9$ で $h_{i+1}\le h_i+4$ となる。
+$h_9=78$ と上の一般長の和から
+\[
+             \delta=0,\qquad h_i=4i+42\quad(i\ge9)
+\]
+を得る。実際、一度でも上界を下回れば高次での下界と矛盾する。
+従って $\ell:S_i\to S_{i+1}$ も $i\ge9$ の全域で単射となる。
+
+さらに $\delta=0$ なので $N^2\subset\mathfrak q F$ は不可能である。
+その場合は上の下界が $s-1$ だけ増すからである。
+$F=N^2\oplus A^2$ と分け、$N=N^2\oplus M'$ とする。
+$M'\ne A^2$ なら、中山の補題から基底変換で
+$M'\subset\mathfrak q\oplus A$ とできる。このとき
+$\mathfrak q^{s-1}M'\subset\mathfrak q^s\oplus\mathfrak q^{s-1}$ として
+比較すると下界がさらに $s$ だけ増す。よって $N=F$ である。
+特に $Z$ は $A$ 上自由階数四であり、随伴次数加群は
+$\C[a,b]$ の次数 $0,1,1,2$ に置いた自由基底を持つ。
+$\ell$ の作用はこの順で三角形、対角は $a$ の乗法なので全次数で単射である。
+これより
+\begin{equation}\label{eq:fourfold-closed-tail}
+ \dim T_i/T_{i+1}=h_i-4i\quad(i\ge1),\qquad
+ \ell:T_i/T_{i+1}\xrightarrow{\sim}T_{i+1}/T_{i+2}\quad(i\ge9)
+\end{equation}
+となる。
+
+\subsection{閉点支持の決定と準素項}
+
+$\ell$ は $C,D,L$ のいずれの素にも属さない。
+第\ref{sec:fourfold-ten-boundary}節により
+$U=\bigcup_j(0:_R\ell^j)$ である。
+式\eqref{eq:fourfold-closed-tail}と完備性から
+$\ell:T_i\to T_{i+1}$ は $i\ge9$ で同型であり、
+$U\cap\mathfrak m^9=0$ を得る。
+
+$T_i/T_{i+1}$ の次元は $i=7,8,9$ で $47,46,42$ である。
+随伴次数上で $\ell^j$ の核は $Z$ 上の単射性からすべて
+$T_i/T_{i+1}$ に入る。従って $g(8,1)=4$ と $g(7,2)=5$ から
+\[
+ \ell:T_8/T_9\longrightarrow T_9/T_{10},\qquad
+ \ell^2:T_7/T_8\longrightarrow T_9/T_{10}
+\]
+はともに全射となる。高次同型と組み合わせ、順に次数を上げて補正すると
+$\ell:T_8\to T_9$ と $\ell^2:T_7\to T_9$ も全射である。
+後者の核は長さ九、前者の核は長さ四である。
+実際、例えば後者では $T_9\to T_{11}$ が同型なので
+$(47+46)-(42+42)=9$ となる。これらの核がそれぞれ
+$U\cap T_7,U\cap T_8$ に等しいことも $U\cap T_9=0$ から分かる。
+
+$(n,j)=(9,1)$、$n=8,j\ge1$ または $n=7,j\ge2$ に対しては
+$\ell^j:T_n\to T_{n+j}$ が全射なので
+\begin{equation}\label{eq:fourfold-closed-lift}
+ \dim(0:_R\ell^j)=k(n,j)+\dim(U\cap T_n).
+\end{equation}
+実際、$\ell^j z\in\mathfrak m^{n+j}$ なら、$Z$ の随伴次数での単射性から
+$z$ の $Z$ での像は $\mathfrak m^nZ$ に入る。従って
+$\mathfrak m^n$ を法として $z\in T$ とできる。
+すると $\ell^j z\in T_{n+j}$ なので $T_n$ の元を引いて積を零にできる。
+この持上げの不定性がちょうど $U\cap T_n$ である。
+
+式\eqref{eq:fourfold-closed-kernels}を用いると $j=1,\ldots,5$ で
+\[
+               \dim(0:_R\ell^j)=11,\ 17,\ 21,\ 22,\ 22
+\]
+を得る。隣接する二つの核が一致すれば以降も一致する。
+よって $U=(0:_R\ell^4)$ は長さ二十二である。
+$\ell$ の Jordan ブロックの長さ $1,2,3,4$ の個数は順に $5,2,3,1$ となる。
+
+この計算で $U$ の加群構造も有限次数により調べられる。
+式\eqref{eq:fourfold-closed-lift}の $(8,4)$ で得た核の十八元の基底を
+$R/\mathfrak m^8$ で低次から行消去すると、首項次数 $4,5,6,7$ の個数は
+$1,5,7,5$ である。これに $U\cap T_8$ の四を加えたものが
+$U$ の誘導濾過の次数別次元である。この十八元を代表元に取り、
+$R/\mathfrak m^9$ で六変数の全てを掛けて像の基底を取り直す。
+代表元の不定性は一度掛ければ消え、$U\cap\mathfrak m^9=0$ なので
+像の次元は実際の $\mathfrak m U$ の長さである。繰り返すと
+\[
+ \dim \mathfrak m^j U=22,\ 14,\ 7,\ 1,\ 0\qquad(j=0,\ldots,4).
+\]
+$U\subset\mathfrak m^4$ なので $U^2=0$ である。
+また $R/\mathfrak m^9$ から $(R/\mathfrak m^{10})^6$ への六変数の
+同時乗法の核は九次元となる。その各元は $\ell$ の核にも入るため
+$(9,1)$ の持上げにより $U$ に取れる。六つの積は
+$U\cap\mathfrak m^{10}=0$ に入るので、これが $R$ のソクルである。
+
+\begin{proof}[定理\ref{thm:fourfold-closed-torsion}の証明の結び]
+第\ref{sec:fourfold-ten-boundary}節の三準素項の交わりは $U$ である。
+$\mathfrak m^9$ との交わりは零、$\mathfrak m^8$ との交わりは
+長さ四である。最初の二項は各極小素で、第三項は $P_L$ で局所化すると
+必要であり、第四項は $U\ne0$ により必要である。
+
+$R$ の冪零根基を $\mathfrak n$ とする。二極小素での指数四と三、
+$P_L$ での指数六から $\mathfrak n^6\subset U$ である。
+一方、被約接平面と実際の $a,c$ 両軸から
+\[
+                \mathfrak n\subset(d,e,f,ab,ac,b^2,bc).
+\]
+実際、一次項は $d,e,f$ だけで、$a$ または $c$ だけの冪は現れない。
+右辺の六乗の生成単項式のうち八次以下は重複を除き二百四十七個あり、
+上の乗法表で全て $\mathfrak m^9$ を法として零になる。
+従って $\mathfrak n^6=0$ であり、五乗は $P_L$ で既に非零である。
+最後に、横断環には非零ソクルがあるので深さは零である。
+軌道八変数の冪級数拡大で準素分解を移すと、全完成環の主張を得る。
+\end{proof}
+
+計算の入力と再現手順は \path{scripts/verify_fourfold_closed_torsion.py}、
+消去の各段の次元と乗法の核は \path{certificates/fourfold_closed_torsion.json}
+に収録した。

@@ -93,11 +93,11 @@ Q_−の像の全法素idealは
 - ⟨2M2+M3,M6−2M7⟩。
 - ⟨M8,M6−2M7⟩。
 
-この構成から相異なる三つの正則15次元形式枝が得られる。[S3の実曲面](fivefold_s3_boundary.md) が第四の正則15次元枝を与え、[全六枝の尽性](fivefold_s45_boundary.md) の `thm:fivefold-bstar-six-branches-exhaustive` により、b*の全形式枝は正確に15次元四本と14次元二本である。各大域成分の全完備化も対応する一枝に一致する。全Poisson nilradicalと準素構造は未決である。
+この構成から相異なる三つの正則15次元形式枝が得られる。[S3の実曲面](fivefold_s3_boundary.md) が第四の正則15次元枝を与え、[全六枝の尽性](fivefold_s45_boundary.md) の `thm:fivefold-bstar-six-branches-exhaustive` により、b*の全形式枝は正確に15次元四本と14次元二本である。各大域成分の全完備化も対応する一枝に一致する。[全九法環の準素分解](fivefold_bstar_cone.md)では冪零指数7、全Poisson完成環の深さ13も得た。
 
 ## 次の課題
 
-全正・零・非正切片を、全九法環の非被約構造の認識へ接続する。負面と正トーラス面の交叉は正則14次元であり、全六枝の単枝性により大域成分の完成全体の交叉でもある。全十五対の交叉は `cor:fivefold-bstar-all-pair-intersections` を参照する。残る課題は全九法idealの準素分解・nilradical・埋込素であり、閉切片に見える厚みをそのまま全環へ外挿しない。
+全正・零・非正切片を、全九法環の非被約構造の認識へ接続する。負面と正トーラス面の交叉は正則14次元であり、全六枝の単枝性により大域成分の完成全体の交叉でもある。全十五対の交叉は `cor:fivefold-bstar-all-pair-intersections` を参照する。全九法環の準素分解には全接錐と各重みの次元比較を用いる。閉切片に見える厚みをそのまま全環へ外挿しない。
 
 ## 再現
 

@@ -1,0 +1,85 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-12 / v0.64
+\section{正模型の七次元枝と定数交叉が八次元の十八次元成分}
+\label{sec:fivefold-qstar-omega18}
+
+五切断の第一曲線 $\Gamma_1$ の座標の間には、消去した変数を戻すと
+$x_4=-x_{16}$、$x_{11}=x_{15}$、$x_{12}=2x_{16}$、$y_0=-x_3x_9$
+という関係がある。ここから得られる族を標数零で直接調べる。
+
+\begin{theorem}\label{thm:fivefold-qstar-omega18}
+正模型で $x_0,x_1,x_2,x_3,x_9,x_{15},x_{16}$ を自由にし、
+\begin{equation}\label{eq:fivefold-qstar-omega18-branch}
+ x_4=-x_{16},\qquad x_{11}=x_{15},\qquad x_{12}=2x_{16},\qquad y_0=-x_3x_9
+\end{equation}
+とし、他の座標を零とする。このグラフ $B_\Omega\simeq\A^7$ は
+正模型の既約成分であり、一般点で正則である。
+その復元像から得る
+\[
+       C^\Omega_{18}=\overline{H\cdot\Phi(B_\Omega)}_{\mathrm{red}}
+\]
+は五様体の全Poissonスキームの一般正則な十八次元既約成分である。
+一般Poisson階数は四、一般 $G,H$ 軌道次元は十四、十五であり、
+一般の両安定化群の単位成分は加法群である。通常のスキーム交叉は
+\[
+                   C^\Omega_{18}\cap W_0=\Omega_8 .
+\]
+従ってこの成分は $q_*$ を通り $Q_{000}$ を通らない。
+定理\ref{thm:fivefold-s-zero-eighteen}の $C^z_{18}$ とは異なる。
+\end{theorem}
+
+\begin{proof}
+式\eqref{eq:fivefold-qstar-omega18-branch}を全百三十七式へ代入すると
+七変数の多項式として全て零になる。正模型の次元は七なのでこの閉グラフは
+被約台の一成分である。復元すると、$a=x_0,b=x_1,c=x_2,d=x_3,e=x_9,
+u=x_{15},v=x_{16}$ として
+\begin{align*}
+ \Phi={}& q_*+aE_{29}+bE_{53}+cE_{54}+dE_{55}+eE_{88}\\
+ &+u(-E_{51}-2E_{83}+E_{94}+E_{101})
+ +v(-E_{34}-E_{64}+2E_{97}+E_{102})\\
+ &-de^2E_{15}-ceE_{17}-de(E_{19}+E_{52})
+ +ev(E_{25}+E_{28}-2E_{30}+E_{61})\\
+ &+(-2ad+4bv-4cu-de-8uv)E_{26}.
+\end{align*}
+この式に対しても全内在的Jacobi式の消滅を直接検査する。
+
+標本 $p$ を $(a,b,c,d,e,u,v)=(1,2,3,4,5,6,7)$ の復元像とする。
+全Euler列、群作用の列、表示の七微分を用いた有理数上の階数は
+\[
+\begin{array}{c|rrrrr}
+ &\text{Jacobi微分}&G&H&H+\text{七微分}&\text{その原点評価}\\\hline
+ \text{階数}&108&14&15&18&8
+\end{array}
+\]
+となる。最後の小行列式の一つは $14560$ である。
+よって $p$ での全接次元と族の微分の階数がともに十八であり、
+$p$ で全スキームは正則、既約な飽和閉包はこの点を通る唯一の全成分である。
+行列単位を $\mathsf e_{ij}$ として
+\[
+                D=-ev\mathsf e_{20}+u\mathsf e_{23}+v\mathsf e_{24}
+\]
+は $D^2=0$ で $\Phi$ のLie微分を恒等的に消す。
+従って一般に $I+\lambda D$ は加法部分群を与え、標本での
+両Lie核がこの一次元で尽きるので、一般の単位成分を得る。
+
+大セルでの二つのPfaffian $\operatorname{Pf}_{abcd},\operatorname{Pf}_{abce}$
+は、添字をチャート座標の意味で用いると、いずれも全パラメータで恒等的に零である。
+従って式\eqref{eq:fivefold-E-zero-vertical-closed-condition}の $H$ 不変性から
+通常定数交叉は $\Omega_8$ に含まれる。
+補題\ref{lem:fivefold-constant-intersection-grading}によれば
+この交叉は整であり、評価微分の階数から次元は八以上である。
+補題\ref{lem:fivefold-E-zero-Omega-prime}によって交叉は $\Omega_8$ に一致する。
+特に原点評価が $q_*$ なので $p$ は一般点で階数四のPoisson構造である。
+
+最後に $p$ での評価ファイバーの接次元は $18-8=10$ である。
+軌道の三方向を切ると正模型の接次元は七となる。
+実際、重み一の軌道射影において三つの正次数Lie作用の像は
+定数項 $q_*$ のみに依存し、式\eqref{eq:fivefold-qstar-splitting}の
+三次元像を与える。従って $B_\Omega$ 上のこの点で正模型は正則である。
+第一の純重み二pencilを含む七次元枝とは異なる。
+実際、このグラフで全一次座標が零なら二次座標も全て零である。
+\end{proof}
+
+\path{scripts/verify_fivefold_qstar_omega18.py} は正模型からの復元、
+全パラメータの恒等式と各階数を再計算する。
+七次元の正模型の成分から十八次元の大域成分への移行には上記の全方向検査を要する。

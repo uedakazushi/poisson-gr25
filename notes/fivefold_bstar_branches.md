@@ -15,7 +15,7 @@
 `thm:fivefold-bstar-exact-four-regular-branches` と
 `prop:fivefold-bstar-exact-two-fourteen-branches`。
 全六形式枝の尽性と各通過大域成分の全完成の単枝性は、負軸の結果を併用して確定した。
-全非被約環の準素構造は未決である。
+全非被約環の最小関係式と十項の準素分解は [全接錐の計算](fivefold_bstar_cone.md)を加えて決定した。
 
 ## 軸を含む形式枝の一意性
 

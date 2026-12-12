@@ -1,4 +1,4 @@
-% 2026-12-12 / v0.63
+% 2026-12-12 / v0.64
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,32 +48,33 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月12日\quad v0.63}
+\date{2026年12月12日\quad v0.64}
 \begin{document}
 \maketitle
 \begin{abstract}
 複素Grassmannian $Y_6=\Gr(2,5)$ とその滑らかな余次元一・二の線形切断
 $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方程式で調べる。
 四様体のPoissonスキームの被約台を正確三十三個の既約成分で尽くす。
-五様体には少なくとも四十七個、六様体には少なくとも三十三個の全既約成分を認証する。
+極大トーラスが直線を保つ全解については三つの次元で各ウェイト部分の一般階数と大域包含先を決定する。
+五様体には少なくとも四十九個、六様体には少なくとも三十四個の全既約成分を認証する。
 成分性は全接空間と実際のPoisson族の比較から、相異性は群作用の不変量と全normalizerから証明する。
-特に、零pencilからの六パラメータ族により一般正則十八次元成分を、
+特に、零pencilと定数評価ファイバーの七次元枝から一般正則十八次元成分を一つずつ、
 非定数境界のトーラス曲線により一般正則十四次元成分を得る。
-十八次元族の明示開には二組の有理Darboux対と一つのCasimirがあり、
+前者の十八次元族の明示開には二組の有理Darboux対と一つのCasimirがあり、
 全有理中心と二次Plücker pencilを求める。表示族全体で射影境界を含む葉を、
 指定開で自己同型群およびスカラーを含めた同型条件を決定する。
 
-五様体では認証済みの階数四の四十六成分が共通定数点 $q_*$ を通る。
+五様体では認証済みの階数四の四十八成分が共通定数点 $q_*$ を通る。
 この点の全完成環を九平滑因子と三十三法変数・百三十七式で表示し、
-非被約・非Cohen--Macaulay性と局所次元十八以上十九以下を得る。
-定数固定後の正模型は七次元で、評価ファイバーは十次元となる。
-全四十六成分の通常定数交叉を決定し、指定した交叉の正規化・導手、
+非被約・非Cohen--Macaulay性と局所次元十八を得る。
+定数固定後の正模型は七次元で、評価ファイバーは十次元となる。二つの十八次元成分の通常定数交叉はそれぞれ全定数空間と八次元完全交叉である。
+全四十八成分の通常定数交叉を決定し、指定した交叉の正規化・導手、
 定数点の軌道閉包による $q_*$ 捕捉の必要十分条件を与える。
-全完成環は少なくとも四十七の形式枝を持つが、未知成分の捕捉と全尽性は未決である。
+全完成環は少なくとも四十九の形式枝を持つが、未知成分の捕捉と全尽性は未決である。
 
 非定数共通境界 $b_*$ では、通過する大域成分と全被約形式枝を正確六つで尽くす。
 四つは正則十五次元、二つは正則十四次元であり、全十五組の通常交叉を求める。
-全接錐の被約台は四平面、全環のHilbert--Samuel重複度は十三となる。
+全接錐と準素分解を求める。埋込素は四つ、冪零指数は七、全環の深さと重複度はともに十三である。
 証明では同変な曲線の存在とexcellent完備化による枝の一意性を用いる。
 負軸の非零点では、五次までの初期関係による上界十一と二成分の一般長 $10+1$ が一致し、
 全接錐、Cohen--Macaulay性、埋込素の不存在、冪零根基の四乗零を決定できる。
@@ -85,7 +86,7 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方�
 四様体の三次九次元成分では商の指定開上の二つの交叉軌道を決定する。
 うち一つを含む九次元境界の一般横断環には長さ三十二の埋込部分がある。
 六様体の補助点 $q_{30}$ では局所次元二十六を得る。
-既知三十三成分のうちこの点を通るものは型 $(3,3)$ の一成分で、そこで正則である。
+認証した三十四成分のうちこの点を通るものは型 $(3,3)$ の正則な二成分で、二十五次元で交わる。
 
 加法群型の一般全環は正則十五次元基底上自由階数十、
 横断Hilbert関数 $(1,3,3,3)$、Cohen--Macaulay型三を持つ。
@@ -159,11 +160,11 @@ $Y_n=X\cap\PP^{n+3}$、$n=4,5$である。
 $Y_4$ & 被約台を正確33成分で尽くす &
 $16,11,10,9^{\times3},8^{\times14},7^{\times13}$。
 定理\ref{thm:fourfold-full-reduced-classification}。\\[3pt]
-$Y_5$ & 少なくとも47成分を認証 &
-$21,18,17^{\times3},16^{\times7},15^{\times32},14^{\times3}$。
-系\ref{cor:fivefold-fortyseven-components}。全尽性は未決。\\[3pt]
-$Y_6$ & 少なくとも33成分を認証 &
-$27^{\times2},26^{\times10},25^{\times8},24^{\times12},23$。
+$Y_5$ & 少なくとも49成分を認証 &
+$21,18^{\times2},17^{\times3},16^{\times7},15^{\times33},14^{\times3}$。
+系\ref{cor:fivefold-fortynine-components}。全尽性は未決。\\[3pt]
+$Y_6$ & 少なくとも34成分を認証 &
+$27^{\times2},26^{\times11},25^{\times8},24^{\times12},23$。
 定理\ref{thm:main-count}。混合部分の全尽性は未決。\\
 \bottomrule
 \end{tabular}
@@ -198,7 +199,8 @@ $27^{\times2},26^{\times10},25^{\times8},24^{\times12},23$。
 前者は $p_a,p_o$ を通るが $b_*$ を含まず、特殊化により通過成分が増える。
 定理\ref{thm:fivefold-qstar-seven-section}では、定数項を固定した正模型の次元を七と決定する。
 定理\ref{thm:fivefold-qstar-six-section}では、法三十一での六超平面切断と各点の全方向の検査により、
-$q_*$ での全局所次元を十八以上十九以下へ制限する。
+$q_*$ での全局所次元を十九以下へ制限する。さらに安定化トーラスと二点での積表の計算により
+四方向を除き、定理\ref{thm:fivefold-qstar-five-section}の五超平面切断で局所次元十八を得る。
 定理\ref{thm:fivefold-pa-p1-full-ring}は $p_a$ 側の対角 $P_1$ の全環を決め、
 正確二成分の交叉と埋込構造を認証する。一般可換環論の入力は
 重複度一のunmixed局所環の正則性判定\cite[Chapitre II, Th\'eor\`eme 7]{Samuel1951}であり、
@@ -215,7 +217,8 @@ $p_a,p_o$ の七枝と全二十一交叉を決定する。
 定理\ref{thm:fivefold-z-all-transport}と\ref{thm:fivefold-z-closure}、
 葉は定理\ref{thm:fivefold-z-affine-leaves}と\ref{thm:fivefold-z-boundary-leaves}で扱う。
 六様体では定理\ref{thm:sixfold-q30-dimension}により $q_{30}$ を通る全ての二十七次元枝を排除できる。
-定理\ref{thm:sixfold-q30-candidates}で既知三十三成分のうちこの点を通るものを一つに確定する。
+定理\ref{thm:sixfold-q30-candidates}で初めの三十三成分のうちこの点を通るものを一つに確定する。
+定理\ref{thm:sixfold-q30-new-component}でさらに別の二十六次元成分を構成する。
 
 \subsection{構成と読む順序}
 
@@ -1003,6 +1006,7 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/intrinsic-classification}
 \input{sections/intrinsic-orbit-test}
 \input{sections/intrinsic-weight-lines}
+\input{sections/intrinsic-weight-ranks}
 \input{sections/intrinsic-fourfold}
 \input{sections/fourfold-open-orbits}
 \input{sections/fourfold-quartic-components}
@@ -1038,10 +1042,11 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fourfold-full-classification}
 \input{sections/fourfold_intersection_thickness}
 \input{sections/fourfold_ten_boundary}
+\input{sections/fourfold_closed_torsion}
 \clearpage
 \part{五様体の成分と全局所模型}\label{part:fivefold}
 
-五様体の相異なる全成分の下界は四十七であり、全尽性は未決である。
+五様体の相異なる全成分の下界は四十九であり、全尽性は未決である。
 本部は全百二十六方向の方程式から出発し、定数点の有限模型、
 実際の成分の認証、共鳴点の被約枝、同型・中心・葉を区別して扱う。
 主な依存関係を次の表に示す。
@@ -1093,14 +1098,14 @@ $L/V$ の交叉は同じ $\Xi_8$ であり、全正規化・導手を決定す�
 \end{tabular}
 \end{center}
 
-認証した四十七成分のうち正確四十三成分は $Q_{000}$ を通る。
-三十八成分は定数十次元空間全体を含み、$L/V/L'$ の通常の定数交叉はそれぞれ $\Xi_8$ である。
+認証した四十九成分のうち正確四十四成分は $Q_{000}$ を通る。
+三十九成分は定数十次元空間全体を含み、$L/V/L'$ の通常の定数交叉はそれぞれ $\Xi_8$ である。
 $E,E'$ は全定数空間を含み、$F$ の通常の定数交叉は整九次元の十次超曲面である
 （定理\ref{thm:fivefold-EF-exact-constant-intersections}）。
 新十六次元二成分の定数交叉は $\Xi_6\subset\Omega_8$ であり、ともに $q_*$ を含む。
 $C^{b\rho}_{15}$ の定数交叉は六次超曲面であり、その全正規化・導手と
 大域成分の $q_*$ における複数形式枝を第\ref{sec:fivefold-brho-constants}節で決定する。
-さらに認証済みの階数四の四十六成分は全て $q_*$ を通るが、
+さらに認証済みの階数四の四十八成分は全て $q_*$ を通るが、
 未知成分も $q_*$ を通るという捕捉定理は未証明である。
 $L/V$ に所属する全正法の実曲線は $x_4=0$、$x_{19}\ne0$ のチャートに入り、
 各標本を通る全正ファイバーは正則四次元で、$x_{19}=1$ の切断は正則三次元となる。
@@ -1214,6 +1219,8 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-qstar-section}
 \input{sections/fivefold-qstar-six-section}
 \input{sections/fivefold-qstar-extremes}
+\input{sections/fivefold-qstar-five-section}
+\input{sections/fivefold-qstar-omega18}
 \input{sections/fivefold-qstar-open}
 \input{sections/fivefold-qstar-open-groups}
 \input{sections/fivefold-qstar-open-components}
@@ -1280,18 +1287,20 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-pa-p1-local}
 \input{sections/fivefold_pa_rays}
 \input{sections/fivefold-negative-primary}
+\input{sections/fivefold-bstar-cone}
+\input{sections/fivefold-ab-component}
 
-\begin{corollary}\label{cor:fivefold-fortyseven-components}
-五様体の全Poissonスキームには相異なる四十七個以上の既約成分がある。
-認証した四十七成分の次元分布は
+\begin{corollary}\label{cor:fivefold-fortynine-components}
+五様体の全Poissonスキームには相異なる四十九個以上の既約成分がある。
+認証した四十九成分の次元分布は
 \[
- 21,\quad18,\quad17^{\times3},\quad16^{\times7},\quad
- 15^{\times32},\quad14^{\times3}
+ 21,\quad18^{\times2},\quad17^{\times3},\quad16^{\times7},\quad
+ 15^{\times33},\quad14^{\times3}
 \]
-である。一般階数四の四十六成分は全て $q_*$ を含む。
-この四十七成分内で、$Q_{000}$ を含む成分は正確に四十三、
-全定数空間 $W_0$ を含む成分は正確に三十八である。
-$q_*$ での全完備局所環の被約台は少なくとも四十七個の形式既約成分を持つ。
+である。一般階数四の四十八成分は全て $q_*$ を含む。
+この四十九成分内で、$Q_{000}$ を含む成分は正確に四十四、
+全定数空間 $W_0$ を含む成分は正確に三十九である。
+$q_*$ での全完備局所環の被約台は少なくとも四十九個の形式既約成分を持つ。
 \end{corollary}
 
 \begin{proof}
@@ -1299,16 +1308,20 @@ $q_*$ での全完備局所環の被約台は少なくとも四十七個の形�
 定理\ref{thm:fivefold-p1-third-S-component}の $C^{S,3}_{15}$、
 第\ref{sec:fivefold-s-fixed-decomposition}節の $C^{S,4}_{15},C^{S,5}_{15}$、
 定理\ref{thm:fivefold-open-third-fourteen-component}の $C^{q,3}_{14}$、
-定理\ref{thm:fivefold-s-zero-eighteen}の $C^z_{18}$ を加える。
+定理\ref{thm:fivefold-s-zero-eighteen}の $C^z_{18}$、
+定理\ref{thm:fivefold-ab-component}の $C^{ab}_{15}$、
+定理\ref{thm:fivefold-qstar-omega18}の $C^\Omega_{18}$ を加える。
 前三者の分離は全normalizerと一般全局所環による。
 第三の十四次元成分は正則全局所環により既知の二重十四次元成分から分離され、
-十八次元成分は既知成分との次元の違いにより分離される。
-追加五者の通常定数交叉はいずれも全 $W_0$ であるから、
-一般Poisson階数は四で $q_*,Q_{000}$ を含み、記載した個数を得る。
+十八次元二成分は他と次元で分離され、互いに定数交叉で分離される。
+$C^{ab}_{15}$ は一般安定化群の共役類で他の十五次元成分から分離される。
+追加七者のうち最初の六者の通常定数交叉は全 $W_0$、
+最後の一つは $\Omega_8$ である。全て一般Poisson階数は四で $q_*$ を含む。
+$\Omega_8$ は $Q_{000}$ を含まないので記載した個数を得る。
 旧成分 $C^{b\rho}_{15}$ は $q_*$ で少なくとも二つの十五次元形式枝を持ち、
-他の四十五の通過成分はそれぞれ少なくとも一つの形式枝を持つ。
+他の四十七の通過成分はそれぞれ少なくとも一つの形式枝を持つ。
 完備化の極小素の収縮により異なる大域成分から来る枝は重ならず、
-下界 $2+45=47$ を得る。
+下界 $2+47=49$ を得る。
 \end{proof}
 \input{sections/fivefold-qstar-open-pencil}
 \input{sections/fivefold-e-resonance}
@@ -1708,6 +1721,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-q30-completion}
 \input{sections/sixfold_q30_dimension}
 \input{sections/sixfold_q30_candidates}
+\input{sections/sixfold_q30_new_component}
 \input{sections/mixed-isolated-borel}
 \input{sections/mixed-finite-stabilizer}
 \input{sections/mixed-high-weights}
@@ -1730,7 +1744,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 六様体については全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-純二表現内の被約部分を完全に分類し、全Poissonスキームの33個の相異なる成分を明示した。
+純二表現内の被約部分を完全に分類し、全Poissonスキームの34個の相異なる成分を明示した。
 純部分の20次元成分$\mathcal D_{20}$は
 $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
@@ -1744,7 +1758,8 @@ $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含�
 第\ref{sec:fourfold-intersection-thickness}節で $U_9$ の全通過成分と
 二つの正則八次元交叉を決定した。
 定理\ref{thm:fourfold-ten-embedded-boundary}で $r=0$ を含む九次元境界の埋込素を認めた。
-次は八次元軌道自体での埋込素の有無と厚み、正規形から除外した $sJ=0$ と最高次数低下の境界、
+定理\ref{thm:fourfold-closed-torsion}で八次元軌道自体にも横断長二十二の埋込部分を得た。
+次は正規形から除外した $sJ=0$ と最高次数低下の境界、
 三次八成分二つの共通七次元アフィン境界の交叉スキームを調べる。
 一次新二成分の全安定化と固定最高一次部上の同型は決定したが、
 modular根型が変わる境界の全軌道は残る。
@@ -1752,7 +1767,7 @@ modular根型が変わる境界の全軌道は残る。
 五様体では定数空間全体の軌道・特別層を保って全局所成分を調べる。
 明示定数点の全28変数模型では、通常二次五十七式と追加重み三四十九式、
 混合障害行列の全階数層、必要完全交叉の正規整性、全局所次元上界二十四を得た。
-認証した四十七成分のうち正確四十三成分がこの点を通ることも証明した。
+認証した四十九成分のうち正確四十四成分がこの点を通ることも証明した。
 一方、新成分 $C^{E,1}_{16}$ はこの点を含まないので、全分類には別の定数層も必要である。
 次は十九線形チャート上で、零基底の全正ファイバーの百二十七生成式を分解し、
 零重み三変数への依存を戻して未知成分の捕捉を調べる。
@@ -1806,9 +1821,9 @@ E型の $\theta_E=0,\pm1$ は全 $u$ の完成環と通過大域成分を決定�
 零固有値層から十六次元二成分を分離し、両被約成分の定数交叉を $\Xi_6\subset\Omega_8$ と決定した。
 両方 $Q_{000}$ を含まず、共通点 $q_*$ の全接次元四十二・全安定化群を得た。
 $q_*$ の全完成環は三十三法変数・百三十七式で表示でき、既知階数四成分は全てこの点を通る。
-全局所環と完成環は非被約・非Cohen--Macaulayで、全局所次元は十八以上十九以下である。
+全局所環と完成環は非被約・非Cohen--Macaulayで、全局所次元は十八である。
 純重み二の第三pencilから一般正則な十七次元成分を分離し、定数交叉は $\Omega_8$ と決定した。
-階数四の四十六成分の通常の定数交叉を決定し、F交叉の半単純横断模型の正規化・導手も明示した。
+階数四の四十八成分の通常の定数交叉を決定し、F交叉の半単純横断模型の正規化・導手も明示した。
 次は全相対準素分解と未知成分の捕捉、
 頂点の低次元枝・埋込素、表示族外の特殊軌道、全正fiberの残る成分を調べる。
 指定交点の全三枝、一般重複度十五の非可積分十七次元成分、
@@ -1832,13 +1847,13 @@ $M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 零基底の全依存を戻したprimary構造と、七枝の交叉の厚みも残る。
 五つの二トーラス成分の表示族の全有理中心・葉は決定し、表示族外の特殊軌道、
 非可積分成分の特殊局所層と $pqt(q-p)=0$ 境界も残る。
-零重み四方向を保持する $q_*$ の全三十三法模型を分解し、通過する既知四十六成分の局所枝を認識する。
+零重み四方向を保持する $q_*$ の全三十三法模型を分解し、通過する既知四十八成分の局所枝を認識する。
 四実pencilの帰属は全て決まり、第三から新十七次元成分を得た。
 定理\ref{thm:fivefold-qstar-seven-section}の七超平面切断により全正模型の次元七と
 評価ファイバーの次元十を得た。定理\ref{thm:fivefold-qstar-six-section}で二十次元成分を排除した。
-十九次元成分が通過するなら全定数空間を含む。
-十八次元成分からの下界と合わせ、残る範囲は十八以上十九以下である。
-次は系\ref{cor:fivefold-qstar-six-rank}の有限加群の階数が零かを判定する。
+定理\ref{thm:fivefold-qstar-five-section}で十九次元成分も排除し、
+局所次元十八と系\ref{cor:fivefold-qstar-six-rank}の有限加群の階数零を得た。
+定理\ref{thm:fivefold-qstar-omega18}の成分と $C^z_{18}$ 以外に十八次元成分があるかを判定する。
 さらに定理\ref{thm:fivefold-qstar-thirteen-section-bound}の適合錐と
 命題\ref{prop:fivefold-qstar-rational-open}の二十二変数開を使い、全重み四・五と零重み依存を保って分解する。
 定理\ref{thm:fivefold-qstar-full-constant-capture}の必要十分条件は一般の定数点からの普遍的捕捉を否定するので、
@@ -1855,8 +1870,9 @@ $M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 第\ref{sec:fivefold-qstar-boundary-negative-geometry}節の新負成分を入力にする。
 第\ref{sec:fivefold-bstar-branches}・\ref{sec:fivefold-s45-boundary}節で
 $b_*$ の全六枝、各大域成分の完成全体の正則性、全十五組の交叉を決定した。
-全接錐の被約台は四平面であり、第五の必要平面も排除された。
-残る課題は全九法の非被約準素生成元、埋込素とnilの交叉上の構造である。
+全接錐の被約台は四平面であり、第\ref{sec:fivefold-bstar-cone}節で全接錐と全環の最小二十七式を決定した。
+定理\ref{thm:fivefold-bstar-primary}は全準素分解を冪と局所化の縮約で与える。
+各準素イデアルの最小生成系と冪零根基の各冪の加群構造は未決である。
 第\ref{sec:fivefold-negative-primary}節の準素分解は負軸と負斜線の非零部分の結果である。
 第\ref{sec:fivefold-brho-constants}節で $C^{b\rho}_{15}$ の
 通常定数交叉・正規化・導手を決定し、

@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-12 / v0.63
+2026-12-12 / v0.64
 
 研究の再開は [研究方針](00_research_plan.md) → [課題別ノート](notes/research_notes.md) → 必要な計算の順に進む。本書は環境と実行規則の入口であり、全検証器の一括再実行を再開条件にしない。
 
@@ -9,7 +9,7 @@
 | 対象 | 手順と検証範囲 | 計算の入口 |
 | --- | --- | --- |
 | 全点の同型判定 | [intrinsic-orbits.md](docs/reproduction/intrinsic-orbits.md) | G/H 同型、軌道閉包、全非零ウェイト、入力の書式 |
-| **五様体：優先課題** | [fivefold.md](docs/reproduction/fivefold.md) | q*の六・七切断、p_aの七枝、負軸の準素分解、十八次元族の全同型と葉 |
+| **五様体：優先課題** | [fivefold.md](docs/reproduction/fivefold.md) | q*の五・六・七切断と第二の18次元成分、p_aの七枝、負軸の準素分解、十八次元族の全同型と葉 |
 | 四様体 | [fourfold.md](docs/reproduction/fourfold.md) | 全被約33成分の次数別被覆、一般局所環、交叉と埋込部分 |
 | 六様体 | [sixfold.md](docs/reproduction/sixfold.md) | 混合成分の捕捉、P_J中央、q30 の既知成分判定 |
 | 線形切断・延長 | [linear-sections.md](docs/reproduction/linear-sections.md) | 全制限核、延長fiber、V5の非被約性・同変障害 |
@@ -17,6 +17,14 @@
 各手順には通常照合のコマンド、検証器の正確な範囲、証明と計算の依存、未実行部分を置く。計算コードは [scripts](scripts/README.md)、必要な入力・証明書は `certificates/` にある。過去の会話やscratchの探索キャッシュを再現の前提にしない。
 
 ## 今回の追加確認
+
+2026-12-12 に次の証明書を再生成し、既定の比較モードでも再計算した。個別のコマンドは上表の各手順に記す。
+
+- 全次元共通の `verify_intrinsic_weight_ranks.py` と四様体の `verify_fourfold_closed_torsion.py`。全非零ウェイトの分解と四様体の閉点捩れの計算は独立である。
+- 五様体の `verify_fivefold_ab_component.py`、`verify_fivefold_qstar_omega18.py`、`verify_fivefold_qstar_extremes.py`、`verify_fivefold_qstar_five_section.py`、`verify_fivefold_bstar_cone.py`。補助計算 `verify_fivefold_bstar_socle.py` も実行した。復元の整数和を有限体への還元前に浮動小数点に変換しないように変更し、六切断の `verify_fivefold_qstar_six_rays.py` で従来の証明書を照合した。
+- 六様体の `verify_sixfold_q30_new_component.py` は全 Jacobi 式と微分の検査に加え、固定部分の局所計算を含む。全環の準素分解は含まない。
+
+## 同型判定と関連する切断の確認
 
 三次元共通の `verify_intrinsic_orbit_action.py`、`verify_intrinsic_orbit_test.py`、`verify_intrinsic_weight_lines.py` で `--write` による証明書再生成と通常照合を実行した。極大トーラスの全188非零ウェイトを29代表に分け、Jacobiイデアルと候補素イデアルの交わりの根基の一致を検査した。係数列を与えるコマンドも同型・非同型・Jacobi違反を含む八例で確認した。全次元での行列式1の方程式への代入と、六様体での零点を用いた小さい Gröbner 基底の試験に限る。一般の係数での大規模消去や理論上界までの行列生成は行っていない。
 
@@ -33,7 +41,7 @@
 
 ## 実行環境
 
-すべてリポジトリ直下から実行する。今回の確認環境は **Python 3.12.14、SymPy 1.14.0、python-flint 0.9.0、NumPy 2.3.5**。Singularを使う保持資産は以前にSingular 4.4.1で確認したが、今回の九検証器はSingularを使わない。Python依存は [requirements.txt](requirements.txt) に固定している。
+すべてリポジトリ直下から実行する。今回の確認環境は **Python 3.12.14、SymPy 1.14.0、python-flint 0.9.0、NumPy 2.3.5**。Singularを使う保持資産は以前にSingular 4.4.1で確認したが、今回追加した検証器はSingularを使わない。Python依存は [requirements.txt](requirements.txt) に固定している。
 
 ```sh
 python3 -m pip install -r requirements.txt
@@ -181,7 +189,7 @@ E/F二成分の全成分性と分離には、全正則点・実際の族・一�
 
 既存の交叉一般node・大域境界・頂点・七座標閉制限、L/V成分・全評価fiber、共通定数退化・全正規化・全syzygy等の確認範囲は、[五様体の手順](docs/reproduction/fivefold.md)と各証明書に保持する。全既存検証器を今回一括再実行したとは扱わない。E/F三標本の補助検証器も保持し、全族への延長には別の全パラメータ検証器を用いる。
 
-q*の全相対準素分解・正確な局所次元・未知成分を含む捕捉、Ω8外と水平零rank2の定数軌道、新16二成分の一般点・境界の全群・同型・中心・葉、T*型第1/6/7共通平面のuw=0と他の境界局所環・第6・7以外の除外パラメータと射影境界の全葉、L/Vのh=0特殊部分とk=0,A=±B層、頂点の低次元枝・埋込素、E′の全群・葉、F+の全群・全大域同型・射影境界の葉、E/F/E′の表示族外の特殊軌道、L′境界の全局所環、全x19開・全正fiberの尽性、全零重み相対primary構造は未決である。E型θ_E=0,±1は全uの全環・全通過成分まで解決済みである。全Poissonの一般nodeを、P+の正確node開全体へ延長したとは主張しない。包括的新規性確認・外部査読・VS Code UIでの操作も未実施である。
+q*の全相対準素分解・未知成分を含む捕捉、Ω8外と水平零rank2の定数軌道、新16二成分の一般点・境界の全群・同型・中心・葉、T*型第1/6/7共通平面のuw=0と他の境界局所環・第6・7以外の除外パラメータと射影境界の全葉、L/Vのh=0特殊部分とk=0,A=±B層、頂点の低次元枝・埋込素、E′の全群・葉、F+の全群・全大域同型・射影境界の葉、E/F/E′の表示族外の特殊軌道、L′境界の全局所環、全x19開・全正fiberの尽性、全零重み相対primary構造は未決である。E型θ_E=0,±1は全uの全環・全通過成分まで解決済みである。全Poissonの一般nodeを、P+の正確node開全体へ延長したとは主張しない。包括的新規性確認・外部査読・VS Code UIでの操作も未実施である。
 
 本版の組版にはLuaHBTeX 1.18.0と日本語組版用のTeX Liveパッケージを用いた。不足分は作業領域にローカル展開し、リポジトリの組版設定は変更していない。全旧証明の一括監査・形式証明器による検証・外部査読は行っていない。
 

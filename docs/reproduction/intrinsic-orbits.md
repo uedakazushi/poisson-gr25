@@ -1,6 +1,6 @@
 # 全点の同型判定とウェイト直線分類の再現
 
-2026-12-12 / v0.63
+2026-12-12 / v0.64
 
 [全点の判定法](../../notes/intrinsic_orbit_test.md) と [証明・次数上界](../../papers/sections/intrinsic-orbit-test.tex)、[ウェイト分類表](../../papers/sections/intrinsic-weight-lines.tex) に対応する。リポジトリ直下で [共通環境](../../REPRODUCIBILITY.md) を使う。
 
@@ -10,6 +10,7 @@
 python scripts/verify_intrinsic_orbit_action.py
 python scripts/verify_intrinsic_orbit_test.py
 python scripts/verify_intrinsic_weight_lines.py
+python scripts/verify_intrinsic_weight_ranks.py
 ```
 
 各コマンドに `--write` を付けると証明書を再生成する。
@@ -17,6 +18,8 @@ python scripts/verify_intrinsic_weight_lines.py
 - [全作用の検証器](../../scripts/verify_intrinsic_orbit_action.py) と [証明書](../../certificates/intrinsic_orbit_action.json) は引戻しの合成順、行列式補正、全 Lie 基底、中心と外部倍率を検査する。各次元で全 Euler 列をチャートの指定一点の微分行列とも照合する。全点での式は原稿の同変性と随伴公式で証明する。
 - [同型の検証器](../../scripts/verify_intrinsic_orbit_test.py) と [証明書](../../certificates/intrinsic_orbit_test.json) は極大トーラス固定部分での全符号付き作用、退化例、Smith 標準形、二次対称冪の微分、一次の軌道の線形包による分離を検査する。各次元で行列式1の同型方程式を実際の行列に代入する。一般の点の大規模な Gröbner 基底計算は行っていない。六様体の零点を使った肯定・否定の例だけでこの最終判定の呼出しを試す。
 - [非零ウェイトの検証器](../../scripts/verify_intrinsic_weight_lines.py) と [証明書](../../certificates/intrinsic_weight_lines.json) は全Euler基底上で置換を列挙し、29代表の全括弧と素イデアルの両包含を検査する。各ブロックで `primes` は被約成分、`intersection` は消去で得た交わりの生成元、`powers` は Jacobi イデアルに入る冪を同じ順に記録する。`stabilizer` と `transports` の符号付き番号 ±(i+1) は添字 i の基底元の正負を表す。対応する行列の順番は同型の証明書の `normalizer` と同じである。証明書生成に Singular は不要である。
+
+[階数と大域包含先](../../notes/intrinsic_weight_ranks.md) は非零ウェイトの全29代表、53被約成分を扱う。各包含先の大域成分の認証には、各次元の本文の定理も用いる。
 
 ## 有理係数の二点を複素数上で比較する
 

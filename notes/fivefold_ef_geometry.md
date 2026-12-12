@@ -1,10 +1,10 @@
 # 五様体の E/F 族と共鳴境界：大域成分・局所環・幾何
 
-2026-12-09 / v0.48。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$、対応する二平面族、およびFの負共鳴値から現れる別成分 $C^{E'}_{15}$ の現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[元の二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[E/F二平面の中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordan・負共鳴の全局所環](../papers/sections/fivefold-f-jordan-local.tex)、[新成分と定数退化](../papers/sections/fivefold-f-minus-component.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
+2026-12-12 / v0.64。研究全体の入口は [研究方針](../00_research_plan.md)。本ノートは正評価 fiber の三次元族 $D_E,D_F$、対応する二平面族、およびFの負共鳴値から現れる別成分 $C^{E'}_{15}$ の現在の幾何をまとめる。証明の正本は主原稿の [一般族の一次化](../papers/sections/fivefold-ef-linear-family.tex)、[元の二つの大域成分と接層](../papers/sections/fivefold-ef-global.tex)、[E/F二平面の中心と葉](../papers/sections/fivefold-ef-leaves.tex)、[全同型・全群・商体](../papers/sections/fivefold-ef-moduli.tex)、[Jordan・負共鳴の全局所環](../papers/sections/fivefold-f-jordan-local.tex)、[新成分と定数退化](../papers/sections/fivefold-f-minus-component.tex) である。標数零・複素数体上で考え、$G=\operatorname{Aut}(Y_5)$、$H=G\times\mathbb G_m$ とする。
 
 ## 1. 現在の結論と根拠
 
-全研究の認証済み下界は **36成分**、次元分布は $21,17\times3,16\times7,15\times25$。Q000包含認証32、全定数A10包含認証28を保持する。[E型θ=0](fivefold_e_zero_local.md) と [θ=±1](fivefold_e_resonance.md) の全uの完成環・大域帰属を決定した。[新16二成分](fivefold_e_zero_components.md) の第一成分はQ000と全A10を含まない。新T*型8成分は [専用ノート](fivefold_skew_torus.md)、L/V交叉のL′は [L/V交叉・境界ノート](fivefold_lv_boundary.md) を正本とする。
+[認証済み49成分](topics/fivefold.md) の次元分布は $21,18\times2,17\times3,16\times7,15\times33,14\times3$。その中でQ000を含むものは44個、全定数A10を含むものは39個である。[E型θ=0](fivefold_e_zero_local.md) と [θ=±1](fivefold_e_resonance.md) の全uの完成環・大域帰属を決定した。[新16二成分](fivefold_e_zero_components.md) の第一成分はQ000と全A10を含まない。新T*型8成分は [専用ノート](fivefold_skew_torus.md)、L/V交叉のL′は [L/V交叉・境界ノート](fivefold_lv_boundary.md) を正本とする。
 
 
 本ノートで扱う加法群二次元型は、元の二成分 $C^E_{15},C^F_{15}$ と、新しい $C^{E'}_{15}$ の**相異なる三成分**である。三者とも一般階数四、一般長さ一、一般 $G/H$ 軌道次元 $13/14$、一般安定化群の単位成分 $\mathbb G_a^2$ を持つ。E/Fはpencilの非等方・等方性で区別される。EとE′は同じ非等方型だが、全normalizerのEuler係数障害によって別成分と証明した。
@@ -216,7 +216,7 @@ Q_{000}=E_{125}+E_{105}+E_{106}
 
 ### F正共鳴からの一般に二重な新成分
 
-実曲線q_+(t), t≠1はq_+(0)=Π_F(1,−3/2)を通る。t=1/2を含む非空開上の全完成環はC[[15,y]]/(y²)であり、H飽和は一般Ga²安定化・一般重複度2の新C^{F,+}_15となる。一般被約なE/F/E′および他の既知成分との分離を証明し、この成分までで相異なる25成分を得る。定数評価の優越性から、この成分は全A10を含み、この成分までの全A10包含は18で、新T*型8成分とE/E′を加えた現行認証数は28。正共鳴t=0の全環はC[[14,U,V,W]]/(UV,W(U+V))であり、第三枝はT*型第6成分である。曲線、全核の恒等式、整除性による全環認識は [F+ノート](fivefold_f_plus_local.md) を参照する。
+実曲線q_+(t), t≠1はq_+(0)=Π_F(1,−3/2)を通る。t=1/2を含む非空開上の全完成環はC[[15,y]]/(y²)であり、H飽和は一般Ga²安定化・一般重複度2の新C^{F,+}_15となる。一般被約なE/F/E′および他の既知成分との分離を証明し、この成分までで相異なる25成分を得る。定数評価の優越性から、この成分は全A10を含み、この成分までの全A10包含は18で、T*型8成分とE/E′までを加えると28になる。その後の認証分を合わせた全A10包含は39である。正共鳴t=0の全環はC[[14,U,V,W]]/(UV,W(U+V))であり、第三枝はT*型第6成分である。曲線、全核の恒等式、整除性による全環認識は [F+ノート](fivefold_f_plus_local.md) を参照する。
 
 ## 6. 再現と残る範囲
 

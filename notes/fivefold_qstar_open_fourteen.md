@@ -1,6 +1,6 @@
 # q* と開標本を通る二つの十四次元二重成分
 
-2026-12-12 / v0.61
+2026-12-12 / v0.64
 
 証明の正本は主原稿 `sec:fivefold-qstar-open-fourteen`。
 全126方向の検証器は [verify_fivefold_qstar_open_fourteen.py](../scripts/verify_fivefold_qstar_open_fourteen.py)、
@@ -14,8 +14,8 @@
 - 一般Poisson階数は4。チャート点 `(a,b,c,d,e)=(0,0,0,0,1)` における五Pfaffianは、両代表とも `(0,0,−2,0,0)`。
 - 全 G 安定化Lie代数は平方零行列の二次元pencil。射影pencil内のrank1行列が第一には一つ、第二にはないため、全 H 同型も不可能。
 - 両成分は `p_a`、その Sp4 共役 `p_o`、さらに `q*` を含む。全Eulerの明示収縮で確認した。
-- 現行全体の大域成分下界は **45**、次元分布は **21×1、17×3、16×7、15×32、14×2**（[全S固定分解](fivefold_s_fixed_decomposition.md)）。
-- 既知rank4全46成分の q* 通過を認証。[通常定数交叉](fivefold_qstar_fourteen_constants.md)は両者とも全W0。認証済み47成分内のQ000包含43・全W0包含38は正確である。
+- 現行全体の大域成分下界は **45**、次元分布は **21×1、17×3、16×7、15×33、14×2**（[全S固定分解](fivefold_s_fixed_decomposition.md)）。
+- 既知rank4全48成分の q* 通過を認証。[通常定数交叉](fivefold_qstar_fourteen_constants.md)は両者とも全W0。認証済み49成分内のQ000包含44・全W0包含39は正確である。
 - 既知Sp1成分（次元15）も p_o を通るため、p_o と p_a の全局所環・完成環は非被約かつ非CM。
 
 ## 構成と証明の依存
@@ -59,4 +59,4 @@
 
 [二曲面上の全二重環と交叉](fivefold_qstar_open_local_structure.md) では、全u≠0の13次元軌道境界まで同じ全二重環を証明した。二曲面の通常交叉は(u²)である。さらに全正負切片と同変形式枝の尽性から、Γ13の開軌道で両被約成分は正則14次元、全交叉はC[[13,u]]/(u²)、被約和集合はA3型と決定した。
 
-[全六枝の尽性](fivefold_s45_boundary.md)により、b*の全通過成分はSp1・Torus・Ga・S3とこの14次元二成分に尽きる。各被約成分の完成全体は一つの正則枝で、全15組の交叉も決定済み。S4/S5と旧Cbrhoはb*を含まない。p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。b*の全非被約環の準素生成元・埋込素・nilの詳細は未決であり、[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[六次必要ideal](fivefold_qstar_boundary_local.md)を入力として残す。
+[全六枝の尽性](fivefold_s45_boundary.md)により、b*の全通過成分はSp1・Torus・Ga・S3とこの14次元二成分に尽きる。各被約成分の完成全体は一つの正則枝で、全15組の交叉も決定済み。S4/S5と旧Cbrhoはb*を含まない。p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。[全境界群とSp1特殊軌道の全環](fivefold_qstar_boundary_groups.md)、[六次必要ideal](fivefold_qstar_boundary_local.md)を使い、[b* の全接錐と十項の準素分解](fivefold_bstar_cone.md)を得た。

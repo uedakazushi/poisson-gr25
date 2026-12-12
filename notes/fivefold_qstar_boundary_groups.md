@@ -1,6 +1,6 @@
 # 共通境界の全群と二つの十五次元成分への接続
 
-2026-12-12 / v0.61
+2026-12-12 / v0.64
 
 対象は `b*=p_a+E115` と、そこでの九法基底の index 1 を用いた
 `q=b*+ν1`, `ν1=E26+E37−E38+E40+E71` である。
@@ -79,7 +79,7 @@ nilradical `(a,b)` は平方零で、軌道の完成環 `C[[u1,…,u14]]` 上自
 
 `q_T` の正重み収縮は `b*` なので、`b*` はこの二トーラス成分にも含まれる。
 既存の収縮と共役により `p_a,p_o` も含まれる。
-この包含に加えて、[Ga型成分](fivefold_qstar_boundary_negative_geometry.md)と[P1から接続するS3成分](fivefold_p1_complete_local.md)も三点を通る。[全六枝の尽性](fivefold_s45_boundary.md)により、`b*` の全通過大域成分は第一Sp成分、`C^{0,T}_{15,n}`、Ga型、S3型、十四次元二成分の正確六つである。各被約成分の完成全体は一つの正則枝となり、S4/S5と旧Cbrhoはb*を含まない。p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。五様体全体の大域成分下界は47である。
+この包含に加えて、[Ga型成分](fivefold_qstar_boundary_negative_geometry.md)と[P1から接続するS3成分](fivefold_p1_complete_local.md)も三点を通る。[全六枝の尽性](fivefold_s45_boundary.md)により、`b*` の全通過大域成分は第一Sp成分、`C^{0,T}_{15,n}`、Ga型、S3型、十四次元二成分の正確六つである。各被約成分の完成全体は一つの正則枝となり、S4/S5と旧Cbrhoはb*を含まない。p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。五様体全体の大域成分下界は49である。
 
 別の正切片代表 `P1=(1,−1,2,1,0,0)` は全接16・H軌道14で、
 二法の全二次障害は `(3a+7b)(a,b)`。
@@ -131,8 +131,8 @@ python3 scripts/verify_fivefold_qstar_boundary_surfaces.py
 全群の理論的尽性と全環認識の証明は原稿に記載する。
 形式証明器・外部査読・包括的な新規性調査は未実施。
 
-残る課題は `b*` の九法全局所idealと準素構造、Γ13の小さい境界と二つの14成分の交叉全体の尽性、
+残る課題は Γ13の小さい境界と二つの14成分の交叉全体の尽性、
 `q` の全有限安定化群、第一Sp成分の全境界nil構造である。
 `q` の法次元3の結論を `b*` の法次元9へ延長しない。
 
-S3の [正負実曲面と全正則完成](fivefold_s3_boundary.md) は同じ九法模型で第四の正則十五次元形式枝を与え、S3の完成全体に一致する。Sp1/Torusとの交叉は正則13、Gaとは正則14、14二成分とは13平滑因子付き双対数環である。全六枝の尽性と全15組の交叉は `thm:fivefold-bstar-six-branches-exhaustive` と `cor:fivefold-bstar-all-pair-intersections` による。全九法環の非被約準素構造は未決である。
+S3の [正負実曲面と全正則完成](fivefold_s3_boundary.md) は同じ九法模型で第四の正則十五次元形式枝を与え、S3の完成全体に一致する。Sp1/Torusとの交叉は正則13、Gaとは正則14、14二成分とは13平滑因子付き双対数環である。全六枝の尽性と全15組の交叉は `thm:fivefold-bstar-six-branches-exhaustive` と `cor:fivefold-bstar-all-pair-intersections` による。[全九法環の最小27式と準素分解](fivefold_bstar_cone.md)も確定した。四埋込素の台は L 軸、P1 軸、Ga と Torus の共通軸、九法原点である。
