@@ -1,0 +1,132 @@
+{
+  "orbit": {
+    "top": [
+      0,
+      1,
+      3,
+      5,
+      9,
+      12
+    ],
+    "pivots": [
+      0,
+      4,
+      8,
+      9,
+      12,
+      14
+    ],
+    "det": "-20",
+    "bottom": [
+      2,
+      6,
+      7,
+      10
+    ],
+    "columns": [
+      1,
+      2,
+      3,
+      10,
+      11
+    ],
+    "matrix": [
+      [
+        "0",
+        "-x17",
+        "-x1 + x15 - x21",
+        "x8 + x20",
+        "-x18"
+      ],
+      [
+        "0",
+        "x11 - x15",
+        "-x12 + 2*x16",
+        "x13",
+        "x8"
+      ],
+      [
+        "x21",
+        "-x4 - x16",
+        "0",
+        "x14",
+        "-x13"
+      ],
+      [
+        "x2 + x12 - x16",
+        "-x5",
+        "0",
+        "x7",
+        "x10 + x14"
+      ]
+    ]
+  },
+  "prime": 31,
+  "sha256_full": "b6994f55e49cab8b7cb2aca22f3a7be465bedbfe050add1cea5a14f98ff95d3b",
+  "cuts": [
+    {
+      "axis": 18,
+      "rank_one": true,
+      "tangent": 12,
+      "seed": 15,
+      "hilbert": [
+        1,
+        7,
+        13,
+        9,
+        4,
+        3
+      ],
+      "data_sha256": "18712eee8b01411c12a88bb5073820b4e7d6c205170b9bf6b635075102871ef9"
+    },
+    {
+      "axis": 17,
+      "rank_one": true,
+      "tangent": 13,
+      "seed": 15,
+      "hilbert": [
+        1,
+        8,
+        16,
+        5,
+        0
+      ],
+      "data_sha256": "7dca49c747b35a3de45fe9272dff3bd1b38ca6a940e1ad263745a968ef2da9a3"
+    },
+    {
+      "axis": 17,
+      "rank_one": false,
+      "tangent": 18,
+      "seed": 16,
+      "hilbert": [
+        1,
+        13,
+        60,
+        119,
+        94,
+        36,
+        1
+      ],
+      "data_sha256": "1e628c550ee4b19bf51b98e2c5d59cb10d2d27d456d797ed2503d53041d90e81"
+    },
+    {
+      "axis": 18,
+      "rank_one": false,
+      "tangent": 19,
+      "seed": 15,
+      "hilbert": [
+        1,
+        14,
+        75,
+        167,
+        254,
+        204,
+        57,
+        14,
+        6,
+        5
+      ],
+      "data_sha256": "1c5111d81a50c992fb38693d2f70a49e6fa407063538e8c984cc30996e542a49"
+    }
+  ]
+}

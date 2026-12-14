@@ -1,0 +1,65 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.70
+\section{特殊評価ファイバーの両端での重複度と軌道微分}
+\label{sec:fivefold-qstar-extreme-rank}
+
+$P_{115}$ と $P_{113}$ の正模型上の点にも同じ記号を用いる。
+$Y=P_*^+\cap V(x_7,x_{18})$ と置く。次の行列を使う。
+\begin{equation}\label{eq:fivefold-qstar-extreme-rank}
+ D(x)=
+ \begin{pmatrix}
+ 0&-x_{17}&-x_1+x_{15}-x_{21}&x_{20}+x_8&-x_{18}\\
+ 0&x_{11}-x_{15}&-x_{12}+2x_{16}&x_{13}&x_8\\
+ x_{21}&-x_{16}-x_4&0&x_{14}&-x_{13}\\
+ x_{12}-x_{16}+x_2&-x_5&0&x_7&x_{10}+x_{14}
+ \end{pmatrix}.
+\end{equation}
+$Z$ を正模型の部分スキームとするとき、$Z_{\le1}$ は $D$ の二次小行列式を
+$Z$ 上で全て零とした閉部分スキームを表す。
+
+\begin{proposition}\label{prop:fivefold-qstar-extreme-rank}
+正模型の点 $(x,y)$ の復元像において、$H$ の軌道微分を定数項へ射影した
+階数は $6+\operatorname{rank}D(x)$ である。
+各行の局所次元は表の上界以下であり、等号ならば重複度は右端以下となる。
+\[
+ \begin{array}{c|c|c|c}
+  \text{点}&\text{スキーム}&\text{次元上界}&\text{重複度上界}\\\hline
+  P_{115}&P_*^+&6&5\\
+         & (P_*^+)_{\le1}&6&3\\
+  P_{113}&Y&6&1\\
+         &Y_{\le1}&5&\text{---}
+ \end{array}
+\]
+最終行では重複度を主張しない。
+\end{proposition}
+
+\begin{proof}
+全復元式に十五の Lie 作用とスカラー作用を施し、チャート定数を抽出する。
+命題\ref{prop:fivefold-qstar-seventeen-extremes}の列番号で、
+行 $0,1,3,5,9,12$ と列 $0,4,8,9,12,14$ の小行列は定数で行列式は $-20$、
+残る行 $2,6,7,10$ では列 $1,2,3,10,11$ にちょうど $D$ が入り、
+その他の列は零である。これで階数公式を得る。
+
+第\ref{sec:fivefold-qstar-max-fiber}節の百十三方向の模型で
+法三十一の計算を行う。$Y$ では二本の一次式も課す。
+階数条件を課す場合は $D$ の第一行の $-x_{18}$ または $-x_{17}$ が単元なので、
+これを含む十二個の二次小行列式だけで足りる。
+補題\ref{lem:fivefold-qstar-extreme-cuts}の積表で五本の一次式による
+切断後の付随次数環を計算すると、同じ行順で次の値を得る。
+\[
+ \begin{array}{c|r|r|l}
+ &\text{切断前の接次元}&\text{乱数種}&\text{次数零からの次元列}\\\hline
+ 1&19&15&1,14,75,167,254,204,57,14,6,5\\
+ 2&12&15&1,7,13,9,4,3\\
+ 3&18&16&1,13,60,119,94,36,1\\
+ 4&13&15&1,8,16,5,0
+ \end{array}
+\]
+各最終値 $a$ はその次数以下である。従って命題\ref{prop:fivefold-qstar-seventeen}
+と同様、Macaulayの増大定理と各有限打切りの階数比較により
+標数零に持ち上げた切断の次数 $b$ までの累積長は $ab+O(1)$ 以下となる。
+五回累積和を取ると切断前の上界は $ab^6/6!+O(b^5)$ となり結論を得る。
+\end{proof}
+
+\path{scripts/verify_fivefold_qstar_extreme_rank.py} で有理数上の軌道微分と
+四つの切断を再現できる。

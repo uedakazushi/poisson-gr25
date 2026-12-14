@@ -1,0 +1,129 @@
+{
+  "prime": 101,
+  "orders": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "jet_sha256": "d5be74ed720249cd38cda490967636ae63e210954f017dda28993df571244a66",
+  "stages": [
+    {
+      "symbols": 31,
+      "relation_rank": 12,
+      "reduction_sha256": "ccea5be14c0d16eff9c7d688a26466a28b63e36ed0148a85d72e2028d1f2f072",
+      "degree": 2,
+      "uncut_length": 19,
+      "lengths": [
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "symbols": 96,
+      "relation_rank": 60,
+      "reduction_sha256": "dd689717d9e02284126636d812a040dd5c2bccbc49b8dd241e856426de71ddd0",
+      "degree": 3,
+      "uncut_length": 36,
+      "lengths": [
+        35,
+        36,
+        36,
+        36
+      ]
+    },
+    {
+      "symbols": 181,
+      "relation_rank": 125,
+      "reduction_sha256": "2d8f137258603eb0ab360c4776b73d54878cf69b6b6ce563b28af19af7337d55",
+      "degree": 4,
+      "uncut_length": 56,
+      "lengths": [
+        50,
+        55,
+        56,
+        56
+      ]
+    },
+    {
+      "symbols": 281,
+      "relation_rank": 209,
+      "reduction_sha256": "ffa66d32cee94278b4d1cfb698ae098a735a9c47987bfb20e453cc1efe3854e9",
+      "degree": 5,
+      "uncut_length": 72,
+      "lengths": [
+        59,
+        67,
+        71,
+        72
+      ]
+    },
+    {
+      "symbols": 361,
+      "relation_rank": 277,
+      "reduction_sha256": "c7898eb75814071e6940af2bed654cf3d60eb05acbca5460b5946034f07a6817",
+      "degree": 6,
+      "uncut_length": 84,
+      "lengths": [
+        62,
+        71,
+        79,
+        83
+      ]
+    },
+    {
+      "symbols": 421,
+      "relation_rank": 327,
+      "reduction_sha256": "509d6d2d1dd02b7a74c80c06afff69c8b3db96ce1b533c451ccdd9dc3e96611c",
+      "degree": 7,
+      "uncut_length": 94,
+      "lengths": [
+        62,
+        75,
+        84,
+        89
+      ]
+    },
+    {
+      "symbols": 471,
+      "relation_rank": 369,
+      "reduction_sha256": "96a5f6d6afc7b5963e92538e16204c9f39142dc235ccef3213bbde89a11d93cd",
+      "degree": 8,
+      "uncut_length": 102,
+      "lengths": [
+        62,
+        75,
+        85,
+        92
+      ]
+    },
+    {
+      "symbols": 511,
+      "relation_rank": 401,
+      "reduction_sha256": "5f79c0ce017f5d688ba3593411ee603952a49da6ebf04a8488963699283d4649",
+      "degree": 9,
+      "uncut_length": 110,
+      "lengths": [
+        62,
+        75,
+        85,
+        93
+      ]
+    },
+    {
+      "symbols": 551,
+      "relation_rank": 433,
+      "reduction_sha256": "59f413b88ba7c6a7ee5ffb068496ce14750ad02e32af327bec463dff11ae8afe",
+      "degree": 10,
+      "uncut_length": 118,
+      "lengths": [
+        62,
+        75,
+        85,
+        93
+      ]
+    }
+  ]
+}

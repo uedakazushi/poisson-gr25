@@ -1,6 +1,15 @@
 # 六様体の再現手順
 
-2026-12-14 / v0.69
+2026-12-14 / v0.70
+
+## v0.70 の追加検査
+
+[三切断の捩れ指数](../../notes/sixfold_q30_torsion.md) を決定する。最初の検査は法101で十次までの上界を求める。次の検査は標数零で s の五乗と極大イデアルの九乗による切断の長さ85を求める。有理数の消去には時間がかかる。
+
+リポジトリ直下で通常実行すると証明書と照合する。再生成には各コマンドに `--write-certificate` を付ける。
+
+    python scripts/verify_sixfold_q30_power_six.py
+    python scripts/verify_sixfold_q30_torsion.py
 
 ## q30 の26次元成分の尽性
 

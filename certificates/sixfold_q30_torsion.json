@@ -1,0 +1,127 @@
+{
+  "field": "Q",
+  "variables": [
+    "t",
+    "x5",
+    "x6",
+    "x7",
+    "s"
+  ],
+  "direction": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stages": [
+    {
+      "degree": 2,
+      "rank_before_residuals": 0,
+      "truncated_ideal_rank": 2,
+      "rref_sha256": "af0f3402bbaa801e1d5bc84dfa94128b01acea054b64d1e69950378af6478d40"
+    },
+    {
+      "degree": 3,
+      "rank_before_residuals": 10,
+      "truncated_ideal_rank": 20,
+      "rref_sha256": "b7546e00231f828c04d0264e89a709c067cbe034f386cfcaa8f34b0d20e6764a"
+    },
+    {
+      "degree": 4,
+      "rank_before_residuals": 59,
+      "truncated_ideal_rank": 70,
+      "rref_sha256": "4f2ae973bb8e2e0d726d7efbf304300faede99d4e79503d7d6c1bc83599dc9b4"
+    },
+    {
+      "degree": 5,
+      "rank_before_residuals": 170,
+      "truncated_ideal_rank": 181,
+      "rref_sha256": "f94d76211bfbb3bc04f0f21d31956c880d1557b91217bd56b941d47b0a294ab5"
+    },
+    {
+      "degree": 6,
+      "rank_before_residuals": 366,
+      "truncated_ideal_rank": 383,
+      "rref_sha256": "0a329deab4391f8d89e3bb155b13a5a617ee7a449d45a01f933dae89c686e31f"
+    },
+    {
+      "degree": 7,
+      "rank_before_residuals": 691,
+      "truncated_ideal_rank": 708,
+      "rref_sha256": "f5eb163d82f39db3d3eda2b17293ea685978216a32c0cc52a78f26a7f173e591"
+    },
+    {
+      "degree": 8,
+      "rank_before_residuals": 1185,
+      "truncated_ideal_rank": 1202,
+      "rref_sha256": "7ddc3b6b6dae16bfbce101acb45718876cdac84233d141cb40b66a2317d59661"
+    }
+  ],
+  "hilbert": [
+    1,
+    5,
+    13,
+    17,
+    20,
+    15,
+    8,
+    5,
+    1
+  ],
+  "length": 85,
+  "ranks_of_s_powers": [
+    61,
+    39,
+    23,
+    10,
+    0
+  ],
+  "generic_rank_from_multiplicity": 8,
+  "lengths": [
+    0,
+    24,
+    46,
+    62,
+    75,
+    85,
+    93
+  ],
+  "torsion_exponents": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5
+  ],
+  "fitting_orders_from_8_to_24": [
+    45,
+    40,
+    35,
+    31,
+    27,
+    23,
+    20,
+    17,
+    14,
+    12,
+    10,
+    8,
+    6,
+    4,
+    2,
+    1,
+    0
+  ]
+}

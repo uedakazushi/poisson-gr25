@@ -1,0 +1,230 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.70
+\section{一般安定化群に加法群を持つ三つの十六次元成分}
+\label{sec:fivefold-qstar-unipotent}
+
+命題\ref{prop:fivefold-qstar-rank-one}の三グラフから得られる全成分を
+\[
+             C^{U,i}_{16}=\overline{H\cdot\Phi(B_i)}_{\mathrm{red}}
+             \qquad (1\le i\le3)
+\]
+とする。まず定数項に関する七次元多様体を決定する。
+
+\begin{proposition}\label{prop:fivefold-qstar-omega-seven}
+式\eqref{eq:fivefold-E-zero-constant-varieties}の二つのPfaffianを $p_1,p_2$、
+$\mathcal M$ の後二列を第\ref{sec:fivefold-qstar-constant-capture}節の
+二元二次形式 $Q_1,Q_2$ とする。
+\[
+ \Omega_7=V(p_1,p_2,\det\mathcal M,\operatorname{Res}(Q_1,Q_2))
+\]
+は整七次元であり、通常のスキームとして
+\[
+ \Omega_8\cap V(\det\mathcal M)=\Omega_7\cup V(A,B,C).
+\]
+標準次数での $\Omega_7$ のHilbert級数は
+$(1+3z+4z^2+3z^3)/(1-z)^7$ であり、次数は十一である。
+$q_*$ におけるその完成環は $\C[[z_1,\ldots,z_6,s,t]]/(st)$ である。
+\end{proposition}
+
+\begin{proof}
+$K=(p_1,p_2,\det\mathcal M)$、$L_0=(A,B,C)$ とおく。
+$\Omega_8$ は整であり、$B=D=I=1$、他の座標を零とする点で
+$\det\mathcal M\ne0$ だから、$K$ は高さ三の完全交叉である。
+$\Delta=B^2-4AC\ne0$ なら式\eqref{eq:fivefold-E-zero-M-covariance}の
+$GL_2$ 作用で $(A,B,C)=(0,1,0)$ とできる。ここで $K$ は
+\[
+                         F=G=DI=0
+\]
+を与える。二つの因子は $GL_2$ の反対角行列によって交換される。
+実際、座標交換に $\det(g)$ による符号を補うスカラーを合成すればよい。
+従って一方の因子と連結群との積が全体を覆い、この開集合は既約である。
+水平三座標の軌道写像は平滑なので、開集合は被約であり、
+$q_*$ の形式近傍では平滑な軌道写像の局所切断により表示の節点を得る。
+
+$\Delta=0$、$(A,B,C)\ne0$ の場合は $(1,0,0)$ に正規化すると
+$H=I=G^2=0$ となる。この部分は水平二次元と残りの四次元からなり、
+七次元成分を与えない。$V(L_0)$ 上では $D=I=1$、他の座標を零とする点で
+$p_1,p_2,\det\mathcal M$ の水平三列の微分は可逆である。
+よって完全交叉は一般に被約で、埋込素がないから被約である。
+$\Delta\ne0$ の部分の閉包の素イデアルを $\mathfrak p$ とすれば
+$K=\mathfrak p\cap L_0$ を得る。
+
+$\mathcal M$ の第二、第三列を $v,w$ とおき、
+\[
+  \begin{pmatrix}p_1\\p_2\\ \det\mathcal M\end{pmatrix}
+   =N\begin{pmatrix}A\\B\\C\end{pmatrix},
+  \qquad N=\left(\begin{array}{ccc}H&-F&D\\ I&-G&E\\
+                   \multicolumn{3}{c}{(v\times w)^{\mathsf T}}\end{array}\right)
+\]
+と書く。二次式のSylvester行列の展開で
+$\det N=-\operatorname{Res}(Q_1,Q_2)$ となる。
+六つの係数は可逆一次変換で自由なので、これは既約である。
+実際、共通根を併記した接続多様体は $\PP^1$ 上のベクトル束であり、
+像は既約である。さらに $\xi\eta$ と
+$\xi^2+\xi\eta+t\eta^2$ の終結式は定数倍を除き $t$ となる。
+
+$\det N\in\mathfrak p$ は水平非零開で従う。
+逆に $\det N=0$ の任意の垂直・混合係数に対し、
+$\ker N$ の非零元の全非零倍を水平係数に取ると $V(\mathfrak p)$ 上にある。
+零倍も同様だから、$\mathfrak p$ の元を $L_0$ で還元すると
+$\det N$ で割り切れる。従って $\mathfrak p=K+(\det N)$ である。
+さらに $K:\det N=L_0$ より、完全交叉のHilbert級数から
+$z^4/(1-z)^7$ を引いて結論を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-qstar-unipotent}
+三つの $C^{U,i}_{16}$ は相異なり、いずれも一般Poisson階数は四で、
+通常の定数交叉は $\Omega_7$ に一致する。
+一般の $G$ および $H$ 安定化群の単位成分はそれぞれ表の通りである。
+\[
+\begin{array}{c|cc|c|c|c}
+i&\dim G\cdot\pi&\dim H\cdot\pi&
+ \text{両単位成分}&\text{全接次元}&\text{一般重複度}\\\hline
+1&13&14&\mathbb G_a^2&16&1\\
+2&13&14&\mathbb G_a^2&17&2\\
+3&14&15&\mathbb G_a&16&1
+\end{array}
+\]
+第二成分の一般閉点における全Poissonスキームの完成環は
+$\C[[z_1,\ldots,z_{16},\varepsilon]]/(\varepsilon^2)$ である。
+\end{theorem}
+
+\begin{proof}
+式\eqref{eq:fivefold-qstar-rank-one}において、次の小さな族を使う。
+\[
+\begin{array}{c|c|c}
+ i &(a,b,c,d,e,f)&\text{自由変数}\\\hline
+1&(-b/2,b,c,1,1,0)&b,c\\
+2&(a,1,1,d,0,0)&a,d\\
+3&(a,1,0,1,1,0)&a
+\end{array}
+\]
+自由変数を全て一とした標本で $G,H$ 軌道の微分の階数は表の通りであり、
+$H$ の列に自由変数の微分を加えた階数は三行とも十六である。
+従って各族の $H$ 飽和は対応する成分に稠密である。
+
+行列単位を $\mathsf e_{ij}$ として
+\[
+ X=\mathsf e_{03}-b\mathsf e_{01}+b\mathsf e_{43}-b^2\mathsf e_{41},
+ \qquad Y=\mathsf e_{23}
+\]
+とおく。三族で $X$ のLie微分が、最初の二族でさらに $Y$ のLie微分が
+多項式として恒等的に消える。これらの積はどの順でも零なので、
+$I+sX+tY$（第三族では $t=0$）が加法部分群をなす。
+標本での階数と合わせて両安定化群の一般の単位成分が決まる。
+
+\paragraph{第二族の厚み.}
+第一、第三成分の一般正則性は命題\ref{prop:fivefold-qstar-rank-one}による。
+第二族を $\pi(a,d)$ とする。Euler基底で係数が
+$1,a,d,a^2,ad$ の一次結合となる列 $v(a,d)$ があり、
+$[\pi,v]=0$ が恒等的に成立する。具体的な五つの整数係数列は
+\path{scripts/verify_fivefold_qstar_unipotent.py} の \texttt{EXTRA} に与える。
+$(1,1)$ で上の十六次元像に $v$ を加えた階数は十七、
+Jacobi微分に $[v,v]$ を加えた階数は百十である。
+従って開集合上で接次元は十七、二次障害は非零であり、飽和により一般点でも同様である。
+
+他の成分がなく被約台が滑らかな開集合で、独立な百九本のJacobi式で切った
+平滑十七次元多様体を取る。その中で台の局所方程式を $\varepsilon$ とする。
+全接次元が開集合上で十七なので、残る方程式は $\varepsilon^2$ で割り切れる。
+実際、$\varepsilon$ で一度割った係数は微分の消滅から台上で零となる。
+二次障害が非零だからそのうち一式は $\varepsilon^2$ の単元倍であり、
+主張の全完成環を得る。表の軌道次元と一般重複度から三成分は相異なる。
+
+\paragraph{定数交叉.}
+小さな三族のチャート全点で $p_1,p_2,\det\mathcal M$ は
+自由変数とチャート五変数の多項式として消える。
+原点での値は $q_*$ で $\Delta\ne0$ だから、
+前命題により各族の評価は $\Omega_7$ に入る。
+式\eqref{eq:fivefold-E-zero-M-covariance}と
+補題\ref{lem:fivefold-capture-covariants}からこの条件は原点安定化群に不変であり、
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}の証明と同様に
+全 $H$ 飽和へ移る。軌道微分の原点評価は命題\ref{prop:fivefold-qstar-extreme-rank}より
+階数七である。従って補題\ref{lem:fivefold-constant-intersection-grading}による
+整な定数交叉は $\Omega_7$ に一致する。
+$q_*$ が階数四なので一般Poisson階数も四となる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-qstar-unipotent-new}
+三成分はいずれも $q_*$ を通り、$Q_{000}$ を通らない。
+また $Z_0,Z_1$、$K$ 型の二つ、$C^{1,M}_{16}$、
+$C^{E,1}_{16},C^{E,2}_{16}$ のどれとも異なる。
+\end{corollary}
+
+\begin{proof}
+$Q_{000}$ は $\Omega_8$ の外にある。
+定理\ref{thm:fivefold-torus-exhaustion}より $Z_0,Z_1,C^{E,2}_{16}$ は
+一般 $G$ 安定化群に二次元トーラスを含む。
+定理\ref{thm:fivefold-kernel-components}と系\ref{cor:fivefold-six-components}の $K$ 型の二つは一般 $G$ 軌道次元十五であり、
+定理\ref{thm:fivefold-one-three-new-components}の $M$ は一般安定化群の
+単位成分が乗法群である。最後に定理\ref{thm:fivefold-E-zero-exact-constant-intersections}により
+$C^{E,1}_{16}$ の定数交叉は六次元である。
+定理\ref{thm:fivefold-qstar-fifth}の $C^n_{17}$ とは次元が異なる。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-qstar-unipotent-completion}
+各 $C=C^{U,i}_{16}$ に対し、$F(C)$ の全ての既約成分は九次元である。
+$q_*$ における $C$ の完成は正確に二つの極小素を持ち、
+定数交叉 $\Omega_7$ の二つの形式枝に一対一に対応する。
+\end{proposition}
+
+\begin{proof}
+定数交叉が七次元なので、ファイバー次元定理により
+$F(C)$ の各既約成分は九次元以上である。
+十次元以上は定理\ref{thm:fivefold-qstar-max-fiber}により起きない。
+
+\paragraph{開軌道と安定化群.}
+$H$ のチャート原点安定化群 $H_o$ を
+式\eqref{eq:fivefold-full-point-stabilizer}の行列とPoisson倍率 $\rho$ の
+積で被覆し、この連結群を $\widetilde H_o$ と書く。評価写像はこの群に同変である。
+\[
+     q(s)=q_*+s\,e_a\wedge e_d,\qquad P=q(1)
+\]
+とおく。$P$ の安定化群では、水平項の二根を保つため $A_0$ は対角か反対角である。
+反対角は式\eqref{eq:fivefold-E-zero-M-covariance}で $D,I$ を非零倍を除いて
+交換し、shearはこの水平項のもとで $D,I$ を変えないので不可能である。
+従って $A_0=\operatorname{diag}(p,q)$ であり、
+$E=H=0$ を保つには $v=0$ が必要である。残る条件は
+\[
+  \rho(pq)^2=\rho\lambda p^3=\rho\lambda^2pq=1,
+  \qquad B_0=B_0^{\mathsf t}\ \text{は任意}.
+\]
+よって $\lambda^2=pq,\ (p/\lambda)^3=1$ となり、
+安定化群は四次元、成分群は $\mu_3$ である。従って $P$ の軌道は
+七次元で $\Omega_7$ に開である。
+$A_0=\operatorname{diag}(t,t^{-1})$、$\rho=\lambda=1$、$v=B_0=0$
+に対応する元を $T(t)$ と書くと、
+$T(t)P=q(t^3)$ であり、$T(\mu_3)$ は安定化群の全成分を代表する。
+
+$P$ 上の評価ファイバーを $Z$ とする。開軌道上の $C$ を平滑な軌道写像で
+引き戻すと $\widetilde H_o\times Z$ となるので $Z$ は被約である。
+安定化群はその既約成分に推移的に作用する。実際、一つの軌道をなす成分の和と
+$\widetilde H_o$ との積は、開軌道上の $C$ に平坦降下する閉集合である。
+複数の軌道があれば既約開集合が有限個の真閉集合で覆われてしまう。
+従って $T(\mu_3)$ の作用も推移的である。
+
+\paragraph{二つの完備局所分枝上の降下.}
+命題\ref{prop:fivefold-qstar-omega-seven}の節点の表示では、
+各枝の六つの平滑変数を水平三座標と $E,H,J$ に対応させることができる。
+実際、$q_*$ の形式近傍で水平項を $(0,1,0)$ にする変換を
+平滑な軌道写像の局所切断で選ぶ。その後 $F=G=0$ であり、
+shearで $E,H$ を消し、単元となる新たな $J$ を垂直スカラーにより一にする。
+平方根は定数項一のものを取る。これらは水平項に続いて
+$E,H,J$ を正規化する可逆な座標変換であり、
+残る二変数の積が零となる。必要なら $q_*$ を保ち両枝を交換する反対角変換を合成する。
+従って各枝の分数体
+\[
+     K'=\operatorname{Frac}\C[[z_1,\ldots,z_6,s]]
+\]
+上で定数の一般点は $q(s)$ に移り、$s$ は枝上の正則パラメータである。
+
+$s$ の付値が一なので $K'(t)/K'$、$t^3=s$ は三次巡回拡大である。
+この体へ移れば $T(t)$ により評価ファイバーは $Z$ の基底変換と同型であり、
+降下作用は $t\mapsto\zeta t$ に対する $T(\zeta)$ の作用を伴う。
+従って幾何既約成分は推移的に置換され、$K'$ 上の評価ファイバーは整である。
+ここで $Z$ の各既約成分は代数閉体 $\C$ 上で定義されている。
+
+補題\ref{lem:fivefold-graded-completion-branches}の証明では、
+一般ファイバーの幾何整性は各完備分枝の分数体への基底変換が
+整であることにのみ使われる。今これを両分枝で確認したから、
+同じ次数ごとの単射により主張の全単射を得る。
+\end{proof}

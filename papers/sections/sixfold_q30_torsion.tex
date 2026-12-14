@@ -1,0 +1,242 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.70
+\section{三切断の捩れ指数と切断前の捩れ}
+\label{sec:sixfold-q30-torsion}
+
+定理\ref{thm:sixfold-q30-multiplicity}の記号を用いる。
+$P=(u_1,u_2,u_4)\subset B$、$\Lambda=B/P=\C[[s]]$、$M=R/PR$ とし、
+$\mathfrak n$ を $M$ の極大イデアルとする。
+まず $M$ の $\Lambda$ 上の捩れ $H$ を決める。次に $R$ の $B$ 上の捩れを調べる。
+
+\begin{theorem}\label{thm:sixfold-q30-torsion}
+$\Lambda$ 加群として $M\simeq\Lambda^8\oplus H$ であり、
+\[
+ H\simeq
+ (\Lambda/(s))^2\oplus(\Lambda/(s^2))^6\oplus(\Lambda/(s^3))^3
+ \oplus(\Lambda/(s^4))^3\oplus(\Lambda/(s^5))^2 .
+\]
+従って $H=H^0_{\mathfrak n}(M)=(0:_M s^5)$ は長さ四十五のイデアルで、
+$k\ge5$ では $\ell_k=8k+45$ である。
+\end{theorem}
+
+\begin{proof}
+$M/(s^5,\mathfrak n^9)$ を有理数上で計算してから複素数に係数拡大する。
+変数の順を $t,x_5,x_6,x_7,s$ とし、$t=x_0$、
+$x_i=(i+1)t$（$i=1,2,4$）、$x_3=4t+s$ とする。
+第\ref{sec:sixfold-q30-dimension}節と同じ二百二十二の像方向を消去し、
+チャート上の全てのJacobi係数を課す。
+
+五変数の形式冪級数環の極大イデアルを $\mathfrak m$、
+像方向の消去後の全残差と $s^5$ で生成されるイデアルを $J$ とする。
+次数 $d$ で、まず $\mathfrak m^{d+1}$ を法として
+$\mathfrak m J+(s^5)$ の行空間を求める。
+前段の $J$ の打切りの各行に五変数を一つずつ掛け、
+$d\ge5$ のときは $s^5$ 自体も加えればよい。
+この行空間を法として、前段の補正を含む双ベクトルの正次数部分の
+自己括弧の半分を計算する。実際、前段の代表元の違いは
+$J+\mathfrak m^d$ に入り、括弧内で正次数の元と掛けると消える。
+この結果に像方向の逆行列を適用して補正を求め、全残差を行空間に加える。
+これで $J$ の $d$ 次までの行空間となる。
+
+行簡約では低次から順に列を取り、同次数では変数添字の昇順の列を辞書順に並べる。
+高次の列を切り落とすと零行を除いて前段の簡約行列に戻ることを、
+残差を加える前後で検査する。これにより既計算の低次の係数が使える。
+低次の積であっても剰余の $d$ 次部分は毎回計算に含める。
+両行空間の次元と商のHilbert関数は次の通りである。
+\[
+ \begin{array}{c|rrrrrrrrr}
+ d&0&1&2&3&4&5&6&7&8\\\hline
+ \mathfrak m J+(s^5)&0&0&0&10&59&170&366&691&1185\\
+ J&0&0&2&20&70&181&383&708&1202\\
+ h_d&1&5&13&17&20&15&8&5&1
+ \end{array}
+\]
+従ってこの商の長さは八十五である。命題\ref{prop:sixfold-q30-power-six}の
+$\ell_5\le85$ により、これは $M/s^5M$ 自身である。
+標準単項式に $s^k$ を掛け、九次以上の項を捨てて最後の行空間で簡約する。
+その階数と余核次元は
+\[
+ \begin{array}{c|rrrrrr}
+ k&0&1&2&3&4&5\\\hline
+ \operatorname{rank}_{\C}(s^k)&85&61&39&23&10&0\\
+ \ell_k&0&24&46&62&75&85
+ \end{array}
+\]
+となる。$M$ の自由階数が八なので $\ell_6\ge85+8=93$、
+同じ命題の上界により等号である。
+よって $k=1,\ldots,6$ で指数が $k$ 以上の因子数
+$\ell_k-\ell_{k-1}-8$ は順に $16,14,8,5,2,0$ となり、差を取れば分解を得る。
+$\sqrt{sM}=\mathfrak n$ なので $H$ は原点に台を持つ最大の部分加群である。
+\end{proof}
+
+指数を小さい順に $a_1,\ldots,a_{16}$ とすると、Fittingイデアルの基底変換により
+\[
+ \operatorname{Fitt}_{8+i,B}(R)\,\Lambda
+ =\operatorname{Fitt}_{8+i,\Lambda}(M)
+ =(s^{a_1+\cdots+a_{16-i}})\qquad(0\le i\le16).
+\]
+特に非自由な点を定める第八Fittingイデアルとこの直線の交わりの長さは四十五である。
+実際、$B$ は整域で、階数八の加群が八元で生成される局所環上では
+自由加群からの全射の核が階数零となり消える。
+
+\subsection{切断前の捩れと四枝の被約商}
+
+$\mathfrak b$ を $B$ の極大イデアルとし、
+$U=\ker(R\to R\otimes_B\operatorname{Frac}B)$ と置く。
+$U$ の $M$ および $F=R/\mathfrak bR$ への像をそれぞれ $U_M,U_F$ と書く。
+四つの四次元最小素の交わりを $I$、そのうち第四成分の素を
+$\mathfrak p_\diamond$ とする。
+
+\begin{proposition}\label{prop:sixfold-q30-base-torsion}
+$\dim_\C U_F\ge8$、$22\le\dim_\C U_M\le45$ である。
+また三切断の被約化は $M_{\mathrm{red}}=R/(I+PR)$ である。
+これは四つの正則な枝を持ち、その正規化は $\Lambda^4$、導手は $s^2\Lambda^4$、
+正規化との差の長さは五である。
+$M$ の冪零根基を $N$ とすると $H\subset N$ で、$N/H$ は
+$\Lambda$ 上自由階数四、$(\mathfrak p_\diamond M)^2(N/H)=0$、$N^9=0$ である。
+\end{proposition}
+
+\begin{proof}
+$B$ の一般ファイバーの局所因子は四つである。
+うち三つは体で、残る第四成分の局所因子の極大イデアルは三乗零である。
+最後の主張には定理\ref{thm:sixfold-diamond-length}を使う。
+同定理の開集合での完成環の表示は、忠実平坦性により
+被約成分のイデアルの三乗の消滅を一般点に与える。
+この消滅は $q_{30}$ で完備化して当該最小素で局所化しても保たれる。
+実際、被約成分は $q_{30}$ でも正則であり、
+そのイデアルは完備化後も素で、軌道の平滑変数を除いて得る素が
+$\mathfrak p_\diamond$ である。従って
+\[
+ I^3\subset \mathfrak p_\diamond^2 I\subset U\subset I .
+\]
+また $R$ は $B$ の素 $P$ で自由であるから、$U$ はそこで消える。
+従って $U_M\subset H$ であり、完全列
+\[
+ 0\longrightarrow U/(U\cap PR)\longrightarrow H
+ \longrightarrow H^0_{\mathfrak n}\bigl((R/U)/P(R/U)\bigr)\longrightarrow0
+\]
+を得る。実際、$M/U_M$ で $s$ の冪により消える元の持ち上げも、
+さらに $s^5$ を掛ければ消える。
+
+$A=R/I$ とする。定理\ref{thm:sixfold-q30-four-lines}の環は
+$A$ に二十二軌道変数を加えたものである。従って $A$ はCohen--Macaulayで、
+$B$ 上自由階数四、接次元六である。各枝が $B$ なので、$\mathfrak b$ の
+四生成元は $A$ の余接空間でも独立である。
+よって $A/\mathfrak b A$ は長さ四、接次元二で、Hilbert関数は $(1,2,1)$ となる。
+
+$F$ の極大イデアルを $\mathfrak f$、$I$ の像を $I_F$ とする。
+$R/\mathfrak p_\diamond=B$ なので $\mathfrak p_\diamond F=\mathfrak f$、
+従って $\mathfrak f^2I_F\subset U_F$ である。
+$F/I_F=A/\mathfrak b A$ から $\mathfrak f^3\subset I_F$ なので
+$F/U_F$ で五次以上は消える。
+さらに三次以上では、$I_F$ の一次部分を含む積は消える。
+従って次数一の空間をその一次部分で割った二次元空間の対称冪から
+$\operatorname{gr}^d(F/U_F)$ への全射がある（$d\ge3$）。
+四次では、二変数の二次式から $\operatorname{gr}^2(F/I_F)$ への全射の核が
+二次元であることを使う。核の二式を $F$ に持ち上げた値は
+$I_F+\mathfrak f^3$ に入るから、それらの二次式倍は
+$U_F+\mathfrak f^5$ に入る。従って四次の次元は高々一である。
+実際、両式の先頭単項式を異なるように取ると、それらの二次単項式倍は
+五つの四次単項式のうち少なくとも四つを含む。
+
+三次の次元を抑える。定理\ref{thm:sixfold-q30-four-lines}の証明の末尾により、
+$A$ の余接空間で $x_5,x_6,x_7$ の像は一次元を張る。
+$D$ と二つの枝の接空間の和は八法方向のうち
+$x_5=x_6=x_7=0$ の五次元空間なので、$x_0,\ldots,x_4$ の像はこの一次元と
+合わせて基底となる。従って $F/I_F$ の余接空間で $t$ ともう一元 $z$ を
+基底として
+\[
+ (x_5,x_6,x_7)=(a,b,c)z,\qquad (a,b,c)\ne0
+\]
+と書ける。上の計算で次数三の行空間に $s=0$ を代入して再び簡約すると、
+$\operatorname{gr}^3 F$ の関係に次の五式がある。
+\[
+ \begin{gathered}
+ t^2x_5+\alpha t x_7^2+\beta x_5^3,\qquad
+ tx_5^2+\gamma x_5^3,\qquad
+ tx_6^2+\delta t x_7^2+\epsilon x_5^3,\qquad x_6^3,\quad x_7^3,\\
+ \alpha=-4789281523625/7269565817722\ne0 .
+ \end{gathered}
+\]
+ここで $\beta,\gamma,\delta,\epsilon$ は有理数である。
+$\operatorname{gr}^3(F/U_F)$ では上の代入ができる。
+$a\ne0$ なら初めの二式は $t^2z,tz^2$ の係数から独立である。
+$a=0$ なら $z^3$ が消え、$c\ne0$ のとき第一式から、
+$c=0$ のとき第三式から $tz^2$ も消える。
+従って三次の次元は高々二である。
+
+定理\ref{thm:sixfold-q30-dimension}の $F$ のHilbert関数
+$(1,4,8,5,3,2,1)$ と合わせると
+\[
+ \dim_\C F/U_F\le 1+4+8+2+1=16,\qquad \dim_\C U_F\ge8 .
+\]
+特に $sU_M\ne0$ である。実際、$(0:_H s)$ の $F=M/sM$ への像は
+指数一の二因子から来る二次元なので、$U_F$ を含むことはできない。
+
+次に $A/PA$ を決める。定理\ref{thm:sixfold-q30-candidates}により、
+共通因子 $D$ の二十二軌道方向を除いた接空間の座標は $x_0,x_1,x_2$ である。
+そこへの $u_1,u_2,u_4$ の制限は $x_1-2x_0,x_2-3x_0,-5x_0$ で独立である。
+従って定理\ref{thm:sixfold-q30-four-lines}の表示で
+軌道座標と $u_1,u_2,u_4$ を零とし、$D$ の二十五変数を消去できる。
+同節で求めた三生成元に代入すると
+\[
+ A/PA\simeq\C[[x,y,w]]/
+ \bigl(w(y-\rho x),\ w(w-x^2),\ xy(x-y)-\rho(1-\rho)xw\bigr)
+\]
+となる。ここで $\rho$ は $x,y,w$ の級数で $\rho(0)=196/83$ である。
+これは四つの素イデアル
+\[
+ (y,w),\quad (x,w),\quad (y-x,w),\quad (y-\rho x,w-x^2)
+\]
+の交わりによる商である。実際、最後の商は陰関数定理により $\C[[x]]$ であり、
+そこで $w=x^2$ は非零因子である。初めの三つの交わり
+$(w,xy(x-y))$ の元から第三生成元の倍を引いて $w$ の倍にすれば結論を得る。
+
+各枝の環は $\Lambda$ に等しいので、正規化は $\Lambda^4$ である。
+四枝上で $x,y$ の一次係数は、各枝のパラメータの単元倍を除き
+$(1,0),(0,1),(1,1),(1,196/83)$ である。
+$x^2,xy,y^2,w$ は全て二次以上で、四枝上での二次係数は独立である。
+従って中山の補題で $s^2\Lambda^4$ が像に含まれる。
+定数項が共通で、一次係数の空間が二次元なので余長は五であり、
+一枝だけに台を持つ元は二次以上なので導手も従う。
+
+以上で $A/PA$ は被約である。一方 $IM$ は三乗が $U_M$ に入り、
+$H$ は局所環 $M$ の真のイデアルで有限長なので冪零である。
+従って $H\subset N=IM$、$M_{\mathrm{red}}=A/PA$ である。
+$M/H$ から $A/PA$ への全射の核 $N/H$ は自由加群の部分加群で階数は $8-4=4$、
+また $\mathfrak p_\diamond^2 I\subset U$ より主張の零化を得る。
+加えて $N^3\subset H$、$\mathfrak n^9\subset s^5M$、
+$H\cap s^5 M=0$ より $N^9=0$ である。
+
+$U_M$ の長さを下から抑える。$S=M/s^5 M$ として
+$(\mathfrak p_\diamond M)^2N\subset U_M$ の $S$ での初期部分を調べる。
+三次部分は $F$ への射影で $\mathfrak f^2 I_F$ の三次部分へ全射する。
+上で $\operatorname{gr}^3(F/U_F)$ の次元を二以下に抑えた計算は
+$\mathfrak f^2 I_F$ だけを用いたから、ここで少なくとも $5-2=3$ 次元を得る。
+
+$E=(x_5,x_6,x_7)$ とし、$\operatorname{gr} S$ でも変数を同じ記号で表す。
+$A/PA$ の余接空間で $E$ の像は $w$ の張る直線である。
+実際、この三変数は四枝の個々の接空間上で消える。
+上の三生成元の二次部分から $xw=yw=w^2=0$ が接錐で成立するため、
+$E\mathfrak n$ の二次部分は $N$ の初期部分に入る。
+また $\mathfrak p_\diamond M$ の一次部分は $E$ と $s-691t$ で生成される。
+第\ref{sec:sixfold-q30-new-component}節と第\ref{sec:sixfold-q30-diamond}節より、
+第四成分の法線の $(x_3,x_4)$ 成分は
+$(-1,1)+(279,1)=(278,2)$ に比例し、三切断では
+$(x_3,x_4)=(4t+s,5t)$ だからである。
+よって $\operatorname{gr} S$ における $U_M$ の像の初期イデアルは
+次のイデアルを含む。
+\[
+ (s-691t,x_5,x_6,x_7)^2 E\,(t,x_5,x_6,x_7,s).
+\]
+このイデアルの四、五、六次部分の次元は順に $10,6,3$ である。
+各次数 $d$ で、最初の四つの生成元の二つの積に $E$ に属する
+$d-2$ 次単項式を掛け、上表の $J$ の $d$ 次までの行空間で簡約して
+階数を取った。以上より $\dim_\C U_M\ge3+10+6+3=22$ となる。
+\end{proof}
+
+特に $U\ne0$ であるから、$R$ は次元三以下の随伴素を持つ。
+実際、$U$ の随伴素は $R$ の随伴素であり、$B$ への縮約が非零である。
+これが低次元成分の最小素か埋込素か、また $U_M=H$ かどうかは未決である。
+有理数上の行簡約、冪の階数と閉ファイバーの三次式の検査には
+\path{scripts/verify_sixfold_q30_torsion.py} を用いる。

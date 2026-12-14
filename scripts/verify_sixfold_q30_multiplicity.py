@@ -80,7 +80,7 @@ def jacobian():
     return A, J.reshape(len(A), N * N) % P, len(rows)
 
 
-def jets(A, J):
+def jets(A, J, depth=8):
     inverse = arr(matrix(A[:222, :222]).inv())
     # Impose u1=u2=u4=0, keeping (x0,u3,x5,x6,x7).
     table = np.zeros((8, 5), dtype=np.float64)
@@ -88,10 +88,10 @@ def jets(A, J):
     table[3, 1] = 1
     table[5:, 2:] = np.eye(3)
     assert matrix(table).rank() == 5
-    words = [list(combinations_with_replacement(range(5), d)) for d in range(9)]
+    words = [list(combinations_with_replacement(range(5), d)) for d in range(depth + 1)]
     lifts = [None, np.vstack([np.zeros((222, 5)), table])]
     parts = [np.zeros((EXTRA, 6), np.float64)]
-    for d in range(2, 9):
+    for d in range(2, depth + 1):
         index = {w: i for i, w in enumerate(words[d])}
         splits = [[] for _ in index]
         for i in range(1, d):
