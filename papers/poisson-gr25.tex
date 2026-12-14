@@ -1,4 +1,4 @@
-% 2026-12-14 / v0.71
+% 2026-12-14 / v0.72
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月14日\quad v0.71}
+\date{2026年12月14日\quad v0.72}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -75,6 +75,8 @@ $q_*$ を通る十八次元成分と十八次元形式枝はともにこの二�
 正模型の七次元成分は二つ、六次元成分は十三個で尽きる。
 評価を $q_*$ に固定して九次元以上を保つ大域成分は九個、形式枝は十三個であり、
 各大域成分の評価ファイバーの全被約成分を決定する。
+垂直条件を満たし評価固定後に八次元以上を保つものは七成分、十枝で尽きる。
+評価像が $\Xi_6$ となる成分は次元によらず第一 E 型のみである。
 全定数空間を含む十七次元成分の尽性を、一般三切断から種数十五の曲線を除いた
 有限スキームの長さが十六かどうかに帰着する。
 階数四の五十六成分の通常定数交叉を決定し、指定した交叉の正規化・導手、
@@ -1269,6 +1271,13 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-qstar-omega-orbits}
 \input{sections/fivefold-qstar-e2-exhaustion}
 \input{sections/fivefold-qstar-large-branches}
+\input{sections/fivefold-qstar-pf-bound}
+\input{sections/fivefold-qstar-pf-large}
+\input{sections/fivefold-qstar-l-divisors}
+\input{sections/fivefold-qstar-pf-seven}
+\input{sections/fivefold-qstar-u-divisors}
+\input{sections/fivefold-qstar-pf-exhaustion}
+\input{sections/fivefold-qstar-xi-exhaustion}
 \input{sections/fivefold-seventeen-evaluation}
 \input{sections/fivefold-general-three-section}
 \input{sections/fivefold-qstar-open}
@@ -1954,6 +1963,9 @@ $C^\Omega_{18}$ のみである。定理\ref{thm:fivefold-qstar-dim18-trichotomy
 十七次元一成分と十六次元三成分を新たに得た。
 定理\ref{thm:fivefold-qstar-six-dimensional}と定理\ref{thm:fivefold-qstar-large-branches}により、
 評価固定後に九次元以上を保つ大域成分と形式枝を全次元で尽くした。
+定理\ref{thm:fivefold-qstar-pf-exhaustion}と定理\ref{thm:fivefold-qstar-xi-exhaustion}により、
+評価固定後にちょうど八次元となる枝は垂直条件を満たさず、
+評価像が $\Xi_6$ となる未知成分はない。
 残る評価固定後八次元以下の枝については、
 定理\ref{thm:fivefold-qstar-thirteen-section-bound}の適合錐と
 命題\ref{prop:fivefold-qstar-rational-open}の二十二変数開を使い、全重み四・五と零重み依存を保って分解する。

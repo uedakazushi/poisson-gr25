@@ -1,0 +1,70 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.72
+\section{第三pencilの特殊評価ファイバー上の因子の排除}
+\label{sec:fivefold-qstar-l-divisors}
+
+\begin{proposition}\label{prop:fivefold-qstar-l-divisors}
+五様体の全Poissonスキームで $q_*$ を通る十六次元以下の被約既約成分 $C$ に対し
+\[
+ \dim\bigl(B(C)\cap B(C^q_{17})\bigr)\le4,\qquad
+ \dim\bigl(F(C)\cap F(C^q_{17})\bigr)\le7 .
+\]
+\end{proposition}
+
+\begin{proof}
+一般に $C'$ を $C$ と異なる $q_*$ を通る被約既約成分とし、
+$T\subset B(C)\cap B(C')$ を既約閉部分多様体とする。
+$H$ は連結なので両成分を保ち、
+$H\times\mathbb G_a^3\times T$ から $\Phi$ と群作用による写像の像は
+$C\cap C'$ に含まれる。$T$ の一般点で両群の単位元における微分を取る。
+第\ref{sec:fivefold-qstar-max-fiber}節の直積表示により定数項を保つ
+$3+\dim T$ 方向があり、命題\ref{prop:fivefold-qstar-extreme-rank}により
+定数項への射影の階数は $6+\rank D$ である。
+始域の正則点での微分階数は像の次元以下だから
+\begin{equation}\label{eq:fivefold-qstar-l-divisors}
+ 9+\dim T+\rank D\ \le\ \dim(C\cap C')\ \le\ \dim C-1 .
+\end{equation}
+
+$C'=C^q_{17}$ として $\dim T\ge5$ と仮定すると、$T$ 全体で $\rank D\le1$ となる。
+定理\ref{thm:fivefold-qstar-p113-graph}より $T$ は $L_1,L_2,L_-,L_+$ の一つに入る。
+$L_+$ なら $g_W$ から誘導される正模型の自己同型の逆を施す。
+両成分は $g_W$ と正模型に戻す加法群の作用に不変なので、移した $T$ にも
+式\eqref{eq:fivefold-qstar-l-divisors}が使える。
+第\ref{sec:fivefold-qstar-p113-graph}節の記号で
+式\eqref{eq:fivefold-qstar-extreme-rank}の二次小行列式が生成するイデアルは
+\[
+ \begin{array}{c|ccc}
+       &L_1&L_2&L_-\\ \hline
+ I_2(D)&(bv)&(ht)&(rv,bv,tv)
+ \end{array}
+\]
+となる。最初の二つでは各座標超平面が五次元で $p_3$ を通るので、
+$T$ がその一つに一致すれば $\Phi(p_3)\in C$ である。
+これは命題\ref{prop:fivefold-qstar-pencil-full-regularity}の全環の正則性に反する。
+
+$L_-$ 上では
+\[
+       r(c-e)=4bt,\qquad rz=-4vt^2,\qquad bz=-vt(c-e)
+\]
+である。$r=0$ の境界で $\rank D\le1$ なら、$v\ne0$ のとき $b=t=0$、
+$v=0$ のとき $bt=bz=0$ である。従ってこの境界での該当部分は
+\[
+ \{r=b=t=0\}\ \cup\ \{r=v=b=0\}\ \cup\ \{r=v=t=z=0\}
+\]
+である。順に次元は五、五、四であり、前二者はともに既約で $p_3$ を通る。
+これで $T$ が境界に入る場合も排除された。
+
+$r\ne0$ では階数条件は $v=0$ に等しく、
+$r,d,e,b,t$ を座標とする既約五次元のグラフを得る。
+従って $T$ はこのグラフ全体を含み、特に
+\[
+                r=d=e=b=t=1,\quad v=0,\quad c=5,\quad z=0
+\]
+の点を含む。その復元像で全百二十六方向のJacobi微分を有理数上で計算すると
+階数は百九である。$C^q_{17}$ 上の点で全接次元が十七なので全環は正則であり、
+ここでも $C$ の通過は不可能である。第一の不等式が従い、
+共通の直積表示により第二の不等式を得る。
+\end{proof}
+
+小行列式の制限と最後の標本の全微分は
+\path{scripts/verify_fivefold_qstar_l_divisors.py} で検査する。

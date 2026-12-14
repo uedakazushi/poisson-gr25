@@ -1,0 +1,82 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.72
+\section{垂直条件を満たし特殊評価で八次元以上を保つ全成分}
+\label{sec:fivefold-qstar-pf-exhaustion}
+
+\begin{theorem}\label{thm:fivefold-qstar-pf-exhaustion}
+五様体の全Poissonスキームの被約既約成分 $C$ で
+\[
+ q_*\in C,\qquad \mathrm{ev}_o(C)\subset\Omega_8,\qquad \dim F(C)\ge8
+\]
+を満たすものは、次表の七個で尽きる。特に $\dim F(C)=8$ は起こらない。
+最終列は各成分の $q_*$ における形式枝の個数である。
+\[
+\begin{array}{c|c|c|c}
+ \mathrm{ev}_o(C)& C &\dim F(C)&\text{枝数}\\\hline
+ \Xi_6 & C^{E,1}_{16} &10&1\\
+ \Omega_7 & C^{U,i}_{16}\ (1\le i\le3) &9&2\\
+ \Omega_8 & C^\Omega_{18} &10&1\\
+ \Omega_8 & C^q_{17} &9&1\\
+ \Omega_8 & C^{E,2}_{16} &9&1
+\end{array}
+\]
+全完成環の形式枝のうち二つの垂直Pfaffianが恒等的に零で、
+評価を固定して八次元以上を保つものは、ちょうどこの十枝となる。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:fivefold-qstar-six-dimensional}より、九次元以上を保つ九成分のうち
+$C^z_{18},C^n_{17}$ の二つを除いたものが表の七成分である。
+実際、$W_0$ も $\Theta_8$ も $\Omega_8$ には含まれない。
+残る $\dim F(C)=8$ の場合を仮定する。
+評価像の次元は八以下だからファイバー次元定理により $\dim C\le16$ である。
+また $C\subset\mathcal P_{\mathrm v}$ であり、$B(C)$ の五次元既約成分 $T$ は
+$Z_{\mathrm v}$ に含まれる。$T$ は連結なEuler倍率の作用で不変である。
+
+定理\ref{thm:fivefold-qstar-pf-bound}の三切片を使う。
+$\iota$ は $B(C)$ を保つので、必要なら $T$ をその像に置き換える。
+$x_{18}\ne0$ に会うなら $S_{18}$ の行より $T$ は $B_i$ のいずれかに含まれ、
+定理\ref{thm:fivefold-qstar-u-divisors}に反する。
+従って $x_7=x_{18}=0$ である。
+$x_{17}\ne0$ に会うなら $x_{17}=1$ の切片は既約四次元である。
+$S_{17}$ の行の $L_-$ は命題\ref{prop:fivefold-qstar-l-divisors}に反する。
+$M_-$ なら次元から $T=M_-$ だが、定理\ref{thm:fivefold-qstar-e2-five}より
+復元像の $H$ 飽和は $C^{E,2}_{16}$ に稠密であり、$C$ はこれと一致してしまう。
+他の五候補は各々既約四次元だから、そのいずれか全体が切片となり、
+補題\ref{lem:fivefold-qstar-pf-boundary}に反する。
+
+残る $T\subset S_0$ の場合、$B_E,B_\Omega$ は
+定理\ref{thm:fivefold-qstar-pf-seven}、$L_1,L_2$ は
+命題\ref{prop:fivefold-qstar-l-divisors}で除かれる。
+$M_0$ も $M_-$ と同じ理由で除かれ、仮定は矛盾である。
+
+最後に形式枝の素イデアルの縮約で対応する大域成分を取る。
+Pfaffianの全係数の消滅は縮約でも保たれ、枝での評価固定後の次元は
+$\dim F(C)$ 以下である。従ってこの大域成分は表のいずれかである。
+逆に定理\ref{thm:fivefold-qstar-large-branches}の証明より、
+これらの成分の全ての枝が表のファイバー次元を保つ。
+よって枝数の合計は $1+3\cdot2+1+1+1=10$ となる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-qstar-pf-images}
+$q_*$ を通る全Poisson成分の評価像が $\Omega_8$ に含まれれば、
+評価像は $\Xi_6,\Omega_7,\Omega_8$ の一つである。
+特に、評価像が $\Omega_7$ に等しく次元十五以上の成分は三つの $C^{U,i}_{16}$ に、
+評価像が $\Omega_8$ に等しく次元十六以上の成分は
+$C^\Omega_{18},C^q_{17},C^{E,2}_{16}$ に尽きる。
+\end{corollary}
+
+\begin{proof}
+評価像は整な $L$ 不変閉集合で、$\Xi_6=\overline{L\cdot q_*}$ を含む。
+六次元と八次元の場合は直ちに従う。
+七次元の場合、一般点は水平半単純な階数四の点である。
+命題\ref{prop:fivefold-E-zero-second-constant-orbits}の残余作用により
+$\Xi_6$ の外では水平三方向、混合shear二方向と残余トーラス二方向で
+$L$ 軌道が七次元となる。従って一般軌道は稠密で、その閉包が $q_*$ を含む。
+定理\ref{thm:fivefold-qstar-full-constant-capture}により可能なのは
+片側の混合項だけが非零の軌道であり、
+命題\ref{prop:fivefold-qstar-omega-seven}より閉包は $\Omega_7$ である。
+最後の二つの主張では、これらの評価像は $q_*$ を含むので
+$C$ 自身も $q_*$ を含む。$\dim F(C)\ge\dim C-\dim\mathrm{ev}_o(C)$ と
+前定理を適用すればよい。
+\end{proof}

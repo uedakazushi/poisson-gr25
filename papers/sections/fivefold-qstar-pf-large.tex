@@ -1,0 +1,79 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.72
+\section{垂直条件を課した正模型の五次元以上の成分}
+\label{sec:fivefold-qstar-pf-large}
+
+$\mathcal P_{\mathrm v}\subset\Pois(Y_5)$ を、全内在的Jacobi式に加え
+式\eqref{eq:fivefold-E-zero-vertical-closed-condition}の二つのPfaffianの
+チャート多項式の全係数を零として定義する。
+$q_*$ を通るかどうかによらず、全Poissonスキームの被約既約成分 $C$ について
+\begin{equation}\label{eq:fivefold-qstar-pf-evaluation}
+ C\subset\mathcal P_{\mathrm v}
+ \quad\Longleftrightarrow\quad
+ \mathrm{ev}_o(C)=C\cap W_0\subset\Omega_8
+\end{equation}
+である。実際、非負次数による収縮が評価と定数交叉の一致を与える。
+順方向は原点での評価から従い、逆方向はチャート並進が $C$ を保つことから従う。
+従ってこの条件を満たす $C$ は $\mathcal P_{\mathrm v}$ でも既約成分となる。
+両スキームでの一般長の一致は仮定しない。
+
+$Z_{\mathrm v}=\Phi^{-1}(\mathcal P_{\mathrm v})\subset P_*^+$ とする。
+前節の $Z_3$ には $Z_{\mathrm v}$ が含まれる。
+\begin{theorem}\label{thm:fivefold-qstar-pf-large}
+$Z_{\mathrm v}$ と $Z_3$ の五次元以上の既約成分は共通であり、
+次の十五個で尽きる。各々は両スキームで一般に正則である。
+\[
+ \begin{array}{c|l}
+ \text{次元}&\text{成分}\\\hline
+ 7&B_E,\ B_\Omega\\
+ 6&L_1,\ L_2,\ L_-,\ L_+,\ B_i,\ \iota(B_i)\quad(1\le i\le3)\\
+ 5&M_0,\ M_-,\ M_+
+ \end{array}
+\]
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:fivefold-qstar-max-fiber}、定理\ref{thm:fivefold-qstar-thirteen}、
+定理\ref{thm:fivefold-qstar-e2-five}より全て $P_*^+$ の相異なる一般に正則な成分である。
+定理\ref{thm:fivefold-qstar-six-dimensional}と式\eqref{eq:fivefold-qstar-pf-evaluation}
+より全て $Z_{\mathrm v}$ に入るので、両スキームでも既約成分であり一般に正則となる。
+定理\ref{thm:fivefold-qstar-pf-bound}により、残るのは $S_{17}$ の五候補の包含である。
+
+第\ref{sec:fivefold-qstar-e2-exhaustion}節と同じく $x_{17}=1$ とし、
+$x_{18}=h'$ と置く。$h'\ne0$ での $B_i$ の共通式は
+\[
+ \begin{aligned}
+ x_0&=a,\quad x_3=x_9=d,\quad x_1=x_{11}=x_{15}=e,\quad
+ x_2=x_4=-r,\quad x_{12}=2r,\quad x_{16}=r,\\
+ (x_{19},x_{20})&=(s,t),\quad h'r=et,\quad
+ y_0=-d^2,\quad y_5=-(4a+d)s+(2a+d)t-4r
+ \end{aligned}
+\]
+で、未指定の座標は零である。追加する式は順に
+$(2a+d)h'+t^2=0,\ s=t,\ e=0$ となる。
+次の表で各候補の一般点を $\tau=0$ で得る。
+表にない自由座標は一定とし、分母の非零な開部分で考える。
+\[
+\begin{array}{c|c|l}
+ \tau=0&\tau\ne0&\text{指定}\\\hline
+ T_3&B_2& h'=\tau,\ s=t=\tau r/e\\
+ T_4&B_1& t=\tau,\ h'=-\tau^2/(2a+d),\ e=-r\tau/(2a+d)\\
+ T_5&B_1& h'=\tau,\ t=\tau r/e,\ d=-2a-\tau r^2/e^2\\
+ T_7&B_2& h'=\tau,\ e=\tau r/t,\ s=t\\
+ T_{13}&B_3& h'=\tau,\ e=r=0
+\end{array}
+\]
+従って各候補は全体が第二列の成分に含まれる。$\iota$ の像も同様で、
+$Z_3$ で五次元以上の既約閉集合は全て定理の表のいずれかに含まれる。
+\end{proof}
+
+\paragraph{全方向の微分の計算方法.}
+以下では $\mathcal P_{\mathrm v}$ の方程式の全百二十六方向の微分を $J_{\mathrm v}$ と書く。
+計算にはJacobi微分の千五百四十二行と二Pfaffianの微分の七百十八行を使う。
+各行は二次式の極化の対称行列を復元点と縮約して得る。
+法三十一で対称行列として独立な七百八十行を元の行から選ぶ。
+この選択は \path{scripts/fivefold_vertical_jacobian.py} による。
+標数零への持ち上げでは選んだ行の小行列式の非消滅を使い、
+標数零で全行を張るかどうかには依存しない。
+行はチャートの各単項式係数に対応しEuler斉次である。
+従って正模型上の小行列式は行の重みの和から列の重みの和を引いた重みを持つ。

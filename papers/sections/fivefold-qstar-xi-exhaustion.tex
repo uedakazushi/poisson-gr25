@@ -1,0 +1,110 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.72
+\section{評価像が第一 E 型の定数交叉となる全成分の一意性}
+\label{sec:fivefold-qstar-xi-exhaustion}
+
+正模型 $P_*^+$ 上で復元像をチャートの変数 $(a',b',c',d',e')$ で表し、
+その十係数を式\eqref{eq:fivefold-E-zero-constant-varieties}の $A,\ldots,J$ として
+行列 $\mathcal M$ を作る。九つの二次小行列式のチャート多項式の全係数を
+零とする閉部分スキームを $Z_{\Xi}\subset P_*^+$ と書く。
+これはチャート内の全ての点で評価が $\Xi_6$ に入る条件である。
+
+\begin{theorem}\label{thm:fivefold-qstar-xi-exhaustion}
+五様体の全Poissonスキームの被約既約成分 $C$ について、次元によらず
+\[
+       \mathrm{ev}_o(C)=\Xi_6
+          \quad\Longleftrightarrow\quad C=C^{E,1}_{16}
+\]
+が成立する。また正模型では通常のスキームとして
+\[
+ Z_{\Xi}
+   =B_E\ \cup\ V_{B_\Omega}(x_1-x_{15},x_2+x_{16})
+   \ \simeq\
+   \Spec\frac{\C[a,b,c,d,e,r,s,w]}{(2a+d)(c,s,w)} .
+\]
+二成分はそれぞれ $\A^7,\A^5$ であり、通常交叉は $\A^4$ である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{一次と二次の係数.}
+次の四つの符号付き小行列式を使う。
+\[
+ \begin{aligned}
+ F_1&=A(H+G)-BF,& F_2&=A(E+F)-BD,\\
+ F_3&=C(H+G)-BI,& F_4&=C(E+F)-BG .
+ \end{aligned}
+\]
+ここでは $C$ は括弧の係数を表す。
+各行を $F_1,\ldots,F_4$ の順に取り、チャート変数の一次係数を並べると
+\[
+ \begin{pmatrix}
+ x_{12}-2x_{16}&-x_{11}+x_{15}&0&-x_{13}&-x_8\\
+ x_1-x_{15}+x_{21}&x_{17}&0&-x_8-x_{20}&x_{18}\\
+ 0&x_5&-x_2-x_{12}+x_{16}&-x_7&-x_{10}-x_{14}\\
+ 0&x_4+x_{16}&-x_{21}&-x_{14}&x_{13}
+ \end{pmatrix}
+\]
+となる。零と置くと、重み一では次の座標だけが残る。
+\[
+ \begin{aligned}
+ (x_0,x_3,x_6,x_9,x_{15},x_{16},x_{19})&=(a,b,c,d,e,r,s),\\
+ x_1=x_{11}&=e,\qquad x_2=x_4=-r,\qquad x_{12}=2r .
+ \end{aligned}
+\]
+$\alpha=2a+d,\ w=y_2$ と置く。二次係数のうち次の八つを取る。
+\[
+ \begin{array}{c|c|l}
+ &\text{単項式}&\text{係数}\\\hline
+ F_1&a'b'&-y_1\\
+ F_1&(b')^2&y_6/2\\
+ F_1&b'd'&cs+y_3\\
+ F_1&b'e'&((2\alpha-b)s+y_5)/2\\
+ F_3&c'd'&-bc-y_4\\
+ F_2&a'd'&bd+y_0-2w-y_3\\
+ F_2&b'd'&y_5-bs\\
+ F_3&b'e'&2((\alpha+b)c+y_4)
+ \end{array}
+\]
+最初の六つから
+\[
+ (y_0,y_1,y_2,y_3,y_4,y_5,y_6)
+     =(2w-bd-cs,0,w,-cs,-bc,(b-2\alpha)s,0)
+\]
+を得る。従って最後の二つは $-2\alpha s,2\alpha c$ となる。
+さらに正模型の重み三の四十九式のうち検証器の順で第七式は、
+この代入で $\alpha(2cs-w)$ となる。ここまでの式による消去後のイデアルは
+\[
+            (\alpha c,\alpha s,\alpha w)=(\alpha)\cap(c,s,w)
+\]
+である。等号は $(c,s,w)$ が素で $\alpha$ を含まないことによる。
+
+\paragraph{二つのグラフでの逆包含.}
+$\alpha=0$ の代入は式\eqref{eq:fivefold-qstar-BE-graph}の $B_E$ を与える。
+$c=s=w=0$ の代入は式\eqref{eq:fivefold-qstar-omega18-branch}の
+$B_\Omega$ に $x_1=x_{15},\ x_2=-x_{16}$ を加えたグラフである。
+両グラフで正模型の全百三十七式と、復元像から作った九つの二次小行列式の
+全係数が多項式として消える。従って残りの方程式も上の交叉イデアルに入り、
+$Z_{\Xi}$ の表示が従う。二つのイデアルの和で割ると
+$a,b,e,r$ が自由に残る。以上の係数と代入は
+\path{scripts/verify_fivefold_qstar_xi_exhaustion.py} で有理数上で検査する。
+
+\paragraph{大域成分への帰結.}
+$\mathrm{ev}_o(C)=\Xi_6$ と仮定する。補題\ref{lem:fivefold-constant-intersection-grading}
+による収縮から $C\cap W_0=\Xi_6$ なので $q_*\in C$ である。
+チャート並進は $C$ を保つため、式\eqref{eq:fivefold-qstar-pf-evaluation}と
+同じく、各点での評価も $\Xi_6$ に入る。従って $B(C)$ の台は $Z_{\Xi}$ に入る。
+両グラフの復元像はそれぞれ $C^{E,1}_{16}$ と $C^\Omega_{18}$ に含まれるので、
+三つの加法群方向を戻して
+\[
+        F(C)\subset C^{E,1}_{16}\cup C^\Omega_{18}
+\]
+を台の包含として得る。
+
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}より
+$L\cdot q_*$ は $\Xi_6$ の稠密開軌道である。
+その $C$ での逆像は原点安定化群による $F(C)$ の飽和であり、$C$ で稠密である。
+従って $C$ 全体が上の二成分の和に含まれる。
+$C$ は全Poissonスキームの既約成分だから一方に等しく、
+定理\ref{thm:fivefold-qstar-omega18}より後者の評価像は $\Omega_8$ なので
+$C=C^{E,1}_{16}$ を得る。逆向きは同じ定数交叉の定理による。
+\end{proof}

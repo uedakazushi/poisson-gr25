@@ -1,8 +1,10 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-14 / v0.71。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-14 / v0.72。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 評価ファイバーの次元と既知の成分との比較
+
+[垂直条件下の七成分](fivefold_qstar_pf_exhaustion.md) の判定には、DKM24 の自己同型群の記述と整合する根基射影、および本研究の [定数交叉とその群作用](fivefold_e_zero_constants.md) を使う。[Ξ₆ の一意性](fivefold_qstar_xi_exhaustion.md) はこの射影のチャート上で九つの小行列式を追加して証明した。垂直条件を除くと [既知の十七次元成分](fivefold_seventeen_evaluation.md) に評価固定後八次元の例があり、条件の範囲を確認できる。これらの尽性の文献上の新規性は未確認である。
 
 [大きな評価ファイバーの分類](fivefold_qstar_six_dimensional.md) は、既知の九つの大域成分のうち、第一と第二の E 型を [零固有値層での交叉](fivefold_e_zero_components.md) から、第二 E 型の八次元の評価固定成分を [二次元トーラス固定部の分類](fivefold_torus_exhaustion.md) から同定した。第二 E 型の九次元部分は第一 E 型に入り、全評価ファイバーの独立の既約成分としては数えない。評価固定後の被約台と固定前の形式枝を区別した結果で、外部文献の新たな分類定理は仮定していない。今回の尽性の文献上の新規性は未確認である。
 

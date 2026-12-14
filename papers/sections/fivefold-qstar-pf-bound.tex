@@ -1,0 +1,125 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.72
+\section{二つの垂直Pfaffianの三次までの条件による正模型の制限}
+\label{sec:fivefold-qstar-pf-bound}
+
+正模型 $P_*^+$ の点を復元し、第\ref{sec:fivefold-qstar-e2-bound}節の
+二つのPfaffianの定数項から三次項までを全て零とした閉部分スキームを
+$Z_3$ とする。ここでは $x_7,x_{18}$ は自由にし、
+垂直五方向の作用微分の階数条件も課さない。
+三つの切片を用いる。
+\[
+ S_{18}=Z_3\cap V(x_{18}-1),\qquad
+ S_{17}=Z_3\cap V(x_7,x_{18},x_{17}-1),\qquad
+ S_0=Z_3\cap V(x_7,x_{18},x_5,x_{17}).
+\]
+
+変数 $(a,u,v,b,h,c,d,k,e,r,\ell,s,t,y,w)$ は
+第\ref{sec:fivefold-qstar-e2-bound}節の順で、さらに $p=x_7,\ q=x_{18}$ と置く。
+式\eqref{eq:fivefold-qstar-e2-bound-recovery}のうち $y_4,y_5$ を
+\begin{equation}\label{eq:fivefold-qstar-pf-recovery}
+ \begin{aligned}
+ y_4&=-bc-p(s+t),\\
+ y_5&=(b-4a-2d)s+(2a+d)t-(v+5r)\ell+(c-5k)q
+ \end{aligned}
+\end{equation}
+に置き換えれば、$Z_3$ 上の残りの座標の表示を得る。
+$S_{17}$ では定理\ref{thm:fivefold-qstar-e2-bound}の $T_i$ と、
+新たに
+\[
+ T_{13}\colon\quad h=c=k=e=r=u=v=w=0,\qquad b=d,\qquad y=-d^2
+\]
+を用いる。$T_{13}$ では $(a,d,s,t)$ が自由である。
+
+\begin{theorem}\label{thm:fivefold-qstar-pf-bound}
+各切片の指定次元以上の既約閉集合は、対応する行のいずれか一つに含まれる。
+第一、第二行の候補は当該切片への制限を表す。
+\[
+ \begin{array}{c|c|l}
+  \text{切片}&\text{指定次元}&\text{候補}\\\hline
+  S_{18}&4&B_1,\ B_2,\ B_3\\
+  S_{17}&4&L_-,\ M_-,\ T_3,\ T_4,\ T_5,\ T_7,\ T_{13}\\
+  S_0&5&B_E,\ B_\Omega,\ L_1,\ L_2,\ M_0
+ \end{array}
+\]
+各候補は実際に切片に含まれる。$S_{17}$ の行で $M_-$ の切片は $T_6$ である。
+$Z_3$ の五次元以上の既約閉集合には、必要なら $\iota$ を施した上で
+この表のいずれかの候補のEuler倍率を戻した閉包への包含が成り立つ。
+\end{theorem}
+
+\begin{proof}
+\paragraph{切片への帰着.}
+式\eqref{eq:fivefold-E-zero-vertical-closed-condition}で用いた開集合を $U$、
+垂直接束を $\mathcal V$ とする。二つのPfaffianの三次までの消滅は、
+$\pi\wedge\pi$ の
+\[
+  \bigwedge^4 T_U\Big/\Bigl(\bigwedge^2\mathcal V\wedge\bigwedge^2T_U\Bigr)
+\]
+への像がチャート原点で四次以上消滅することに等しい。
+原点を保つ群作用は垂直接束を保ち、原点の極大イデアルの四乗も保つ。
+従ってEuler倍率と、$g_W$ の作用後に $\mathbb G_a^3$ の方向を除く
+$\iota$ はともに $Z_3$ を保つ。
+第\ref{sec:fivefold-qstar-p113-graph}節と
+定理\ref{thm:fivefold-qstar-fifth}の証明により、
+$\iota$ は非零定数倍を除き $x_7,x_{18}$ および $x_5,x_{17}$ をそれぞれ交換する。
+
+五次元以上の既約閉集合を取り、必要なら $\iota$ を施す。
+$x_{18}\ne0$ に会う場合、その開部分の倍率を $x_{18}=1$ に規格化する。
+規格化写像のファイバーは高々一次元なので像の閉包は既約で四次元以上である。
+$x_7=x_{18}=0$ で $x_{17}\ne0$ に会う場合も同様である。
+残りは $S_0$ に含まれる。この帰着では最初の既約閉集合が
+Euler倍率で不変である必要はない。
+
+\paragraph{候補の表示.}
+第\ref{sec:fivefold-qstar-e2-bound}節と同じ順にPfaffianの一次、二次の係数を調べ、
+非零定数のピボットだけで七個の $x_i$ と五個の $y_j$ を消去すると
+式\eqref{eq:fivefold-qstar-pf-recovery}を得る。
+残った十七変数に各切片の指定を施す。
+$S_{18}$ では式\eqref{eq:fivefold-qstar-rank-one}により、三候補は共通に
+\[
+ p=h=c=k=w=0,\qquad b=d,\quad y=-d^2,\quad u=e,\quad v=-r,\quad r=et
+\]
+を満たし、順に $2a+d+t^2=0,\ s=t,\ e=0$ を一つずつ課す。
+$S_{17}$ では $T_i$ のほかに式\eqref{eq:fivefold-qstar-p113-graph}から
+\[
+ L_-\colon\quad h=c=k=0,\quad t=2s,\quad v=-5r,\quad u=-e,\quad
+ b=d+2et,\quad w=-rt^2,\quad y=6w-bd
+\]
+を使う。$S_0$ では $B_\Omega,M_0$ がそれぞれ
+定理\ref{thm:fivefold-qstar-e2-bound}の $R_3,R_6$ であり、
+残りの三つは次の表示になる。
+\[
+ \begin{array}{c|l}
+ B_E & t=k=0,\quad v=-r,\quad u=e,\quad d=-2a,\quad y=2w-bd-cs\\
+ L_1 & s=t=k=c=0,\quad v=-5r,\quad u=5e,\quad y=6w-bd\\
+ L_2 & t=2s,\quad k=-2c,\quad r=e=v=u=0,\quad y=6w-bd-9cs
+ \end{array}
+\]
+
+\paragraph{候補の外の次元.}
+各切片で全百三十七式と二つのPfaffianの三次までの残りの係数の
+生成するイデアルを $I$ とする。
+各候補の表示のイデアルを $K_i$、同じ切片内での交叉を $J=\bigcap_i K_i$ と置く。
+有理数上で、残る $x_i,y_j$ をこの順に各々添字の昇順に並べ、
+次数逆辞書式順序の簡約標準基底を使う。
+$I$ の全生成元の各 $K_i$ による剰余は零であり、候補が切片に含まれる。
+
+$H_0=I$ から $H_j=H_{j-1}:J$ を二回計算する。
+$g(K)$ をイデアル $K$ の簡約標準基底の元数、
+$d(K)$ を商環の次元として以下の値を得る。
+\[
+\begin{array}{c|r|rr|rr|rr}
+ &\text{変数数}&g(I)&g(J)&g(H_1)&d(H_1)&g(H_2)&d(H_2)\\\hline
+ S_{18}&16&228&12&197&3&196&3\\
+ S_{17}&14&234&71&146&4&135&3\\
+ S_0&13&285&34&155&5&58&4
+\end{array}
+\]
+各段で $H_j J\subset H_{j-1}$ を全基底元の積の剰余でも検査する。
+従って $H_2 J^2\subset I$ であり、$V(I)$ のうち $V(J)$ の外にある部分は
+$V(H_2)$ に含まれる。右端の次元はいずれも指定次元を下回る。
+よって指定次元以上の既約閉集合は $V(J)=\bigcup_i V(K_i)$ の一つの候補に入る。
+\end{proof}
+
+検査には \path{scripts/verify_fivefold_qstar_pf_bound.py} を用いる。
+この証明にイデアル商の安定化や低次元部分の既約分解は必要ない。

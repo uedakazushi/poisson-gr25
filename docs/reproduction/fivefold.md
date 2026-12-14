@@ -1,6 +1,19 @@
 # 五様体の再現手順
 
-2026-12-14 / v0.71
+2026-12-14 / v0.72
+
+## 垂直条件を満たす七成分と評価像 Ξ₆ の一意性
+
+[垂直条件を課した分類](../../notes/fivefold_qstar_pf_exhaustion.md) と [Ξ₆ の一意性](../../notes/fivefold_qstar_xi_exhaustion.md) の検査をリポジトリ直下で実行する。証明書の再生成には各コマンドに --write を付ける。pf_bound は PATH にある Singular を使う。
+
+    export OPENBLAS_NUM_THREADS=1
+    python scripts/verify_fivefold_qstar_pf_bound.py
+    python scripts/verify_fivefold_qstar_l_divisors.py
+    python scripts/verify_fivefold_qstar_pf_seven.py
+    python scripts/verify_fivefold_qstar_u_divisors.py
+    python scripts/verify_fivefold_qstar_xi_exhaustion.py
+
+pf_bound は有理数上で三切片の候補への包含とイデアル商の次元を、l_divisors は軌道微分と標本での全微分を検査する。pf_seven と u_divisors は [共通の極化](../../scripts/fivefold_vertical_jacobian.py) を使い、法31で行列式と多項式行列のピボットを求める。pf_seven の五つの商の重み50での係数行列は1738行676列で階数676となる。xi_exhaustion は有理数上で九つの小行列式の係数と二グラフの全式を検査する。次元の比較、完備局所環と形式枝の議論は原稿による。
 
 ## q* 上で九次元以上を保つ成分と第二 E 型の特殊評価
 

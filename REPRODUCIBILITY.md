@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-14 / v0.71
+2026-12-14 / v0.72
+
+[五様体の垂直条件と Ξ₆](docs/reproduction/fivefold.md) に対応する五件の証明書を生成し、各検証器の通常実行で再計算して一致を確認した。三切片の候補外の次元上界は順に3、3、4である。七成分と十形式枝の尽性は [本文の証明](papers/sections/fivefold-qstar-pf-exhaustion.tex) による。
 
 [五様体の大きな評価ファイバーと第二 E 型の分類](docs/reproduction/fivefold.md) について九件の証明書を生成し、通常実行で再計算して照合した。[七個ずつの候補による切片の被覆](notes/fivefold_qstar_e2_bound.md) は Singular で有理数上の両包含を検査した。[形式枝の個数](papers/sections/fivefold-qstar-large-branches.tex) は原稿の証明による。
 
