@@ -24,6 +24,8 @@
 
 この三成分は全て q* を通るので、全 Poisson スキームの q* での形式枝に六本を与える。[十七次元の成分 Cⁿ₁₇](../papers/sections/fivefold-qstar-fifth.tex) と合わせた [五様体の認証済み57成分](topics/fivefold.md) は、次元別に 21、18×2、17×4、16×10、15×36、14×4 となる。このうち一般階数四は56成分、q* を通るものは55成分、Q000 を通るものは47成分、全 W₀ を含むものは42成分である。
 
+[開軌道での分類](fivefold_omega7_exhaustion.md) により、この三つが評価像 Ω₇ を持つ全成分を尽くす。開軌道の各ファイバーは幾何整である。[特殊評価での二枝の貼合せ](fivefold_omega7_gluing.md) により、q* での各完成環と通常の特殊ファイバーも決まった。
+
 ## 再現
 
 [検証器](../scripts/verify_fivefold_qstar_unipotent.py) は各族の全内在的 Jacobi 恒等式、Lie 作用、標本の階数、余分な接方向と二次障害、定数交叉を与える三つの多項式恒等式を有理数上で検査し、[証明書](../certificates/fivefold_qstar_unipotent.json) と照合する。

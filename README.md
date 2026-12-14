@@ -4,14 +4,14 @@
 
 **次数5 del Pezzo 四・五・六様体の正則Poisson構造の分類**
 
-2026-12-14 / v0.72
+2026-12-14 / v0.73
 
 研究を再開するときは、まず [現行研究方針](00_research_plan.md) と [作業・保存指示](AGENTS.md) を読み、着手する課題だけを下表から開く。
 正本はこのリポジトリの **main**。本文と証明を持つ主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex) である。
 
 ## 現在の到達点と再開先
 
-五様体で **[垂直条件を満たし、評価を q* に固定して八次元以上を保つもの](notes/fivefold_qstar_pf_exhaustion.md) は大域七成分、形式十枝で尽きる**。この条件下では評価固定後ちょうど八次元の成分はない。[評価像が Ξ₆ となる成分](notes/fivefold_qstar_xi_exhaustion.md) は次元によらず第一 E 型のみである。五様体全体の成分数57、q* での形式枝数60は引き続き下界である。
+五様体で評価像が [Ξ₆](notes/fivefold_qstar_xi_exhaustion.md) または [Ω₇](notes/fivefold_omega7_exhaustion.md) に等しい成分は、**次元によらずそれぞれ一つ、三つで尽きる**。後者の三成分では [q* における完成環](notes/fivefold_omega7_gluing.md) を決定した。特殊ファイバーは被約であり、評価写像は q* で平坦でない。五様体全体の成分数57、q* での形式枝数60は引き続き下界である。
 
 四様体で [第二の交叉の二軌道の完成環](notes/fourfold_nine_e_local_iso.md) は同型である。三次九次元成分の最高次数三の部分では、w ≠ 0 の全域で ξ = s²/w が全完成環の抽象同型を判定する。w = 0 の六軌道で未判定なのは軌道表の第5行と第7行の組だけである。
 

@@ -1,0 +1,74 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.73
+\section{七次元の評価像を持つ三成分の特殊ファイバーでの交叉}
+\label{sec:fivefold-qstar-u-overlap}
+
+第\ref{sec:fivefold-omega7-family}節の $z=0$ での座標
+\[
+ (a,d,e,r,\ell,q,s,t)=(x_0,x_9,x_{15},x_{16},x_{17},x_{18},x_{19},x_{20})
+\]
+を用いる。$\iota$ には $g_W$ の引戻しを用い、$\eta=\sqrt{-1}$ とする。
+
+\begin{proposition}\label{prop:fivefold-qstar-u-overlap}
+正模型での通常のスキーム交叉 $B_i\cap\iota(B_j)$ は
+$\Spec\C[a,e,r]/I_{ij}$ である。行を $i$、列を $j$ とすると
+\[
+ (I_{ij})_{i,j=1}^3=
+ \begin{pmatrix}
+ (ae,ar)&(ae)&(e,r)\\
+ (ar)&(0)&(e,r)\\
+ (e,r)&(e,r)&(e,r)
+ \end{pmatrix}.
+\]
+$B_i$ と、$\iota$ を施す前の $B_j$ への射影は上記の八座標で順に
+\begin{equation}\label{eq:fivefold-qstar-u-overlap}
+ (a,0,e,r,0,0,0,0),\qquad
+ (-\eta a,0,-\eta r,-\eta e,0,0,0,0)
+\end{equation}
+を与える。全て被約であり、対角の三つは順に原点で交わる平面と直線の和、
+三次元アフィン空間、直線である。
+\end{proposition}
+
+\begin{proof}
+閉埋込み $B_i\to P_*^+$ と $B_j\xrightarrow{\iota}P_*^+$ のファイバー積を計算する。
+後者のパラメータにはプライムを付ける。
+命題\ref{prop:fivefold-E-zero-qstar-stabilizer}の $g_W$ は重みを保ち、
+第\ref{sec:fivefold-qstar-dim18-fiber}節の加法群作用は
+重み一で三つの軌道方向を除く。従って $\iota$ による重み一の座標は、
+全Euler空間での引戻しをこの三方向に沿って射影して得られる。
+
+実際、変換後の重み一の座標を $\widetilde x$ と書くと、
+指定しないものは零として
+\[
+\begin{aligned}
+ (\widetilde x_0,\widetilde x_9)&=\eta(a'+d',-d'),\\
+ (\widetilde x_1,\widetilde x_2,\widetilde x_4,
+   \widetilde x_{11},\widetilde x_{12},\widetilde x_{15},\widetilde x_{16})
+  &=\eta(r',-e',-e',r',2e',r',e'),\\
+ (\widetilde x_5,\widetilde x_6,\widetilde x_7,\widetilde x_{10})
+  &=\eta(\ell',s',q',-t').
+\end{aligned}
+\]
+ここで射影前の軌道成分は
+$-\eta d'(E_{29}-E_{55}-E_{88}+E_{119})$ である。
+これらの式は二十二本の法基底と三本の軌道基底で係数比較して得る。
+$x=\widetilde x$ とすると $x_3=d$ かつ $\widetilde x_3=0$ より $d=0$ で、
+$x_9=\widetilde x_9$ より $d'=0$ となる。
+全部で階数十三の一次式が得られ、その解は式\eqref{eq:fivefold-qstar-u-overlap}である。
+
+この三変数上では両方の $y$ と射影前の軌道成分が零である。
+さらに $N_1$ を重み一の法基底の列を並べた行列とすると、
+$q_*+N_1x$ の各係数方向と $q_*$ の間のSchouten括弧は自己括弧も含めて全て零である。
+従って復元式の重み二以上の補正も零となる。
+これは定理\ref{thm:fivefold-qstar-omega18}の復元式で
+$x_3=x_9=0,\ x_1=x_{15}=e,\ x_2=-x_{16}=-r$ としても分かる。
+従ってこの一次式で割った後は両復元像が多項式として一致し、
+高い重みから追加の交叉条件は出ない。
+
+最後に $B_i$ の定義式が残すイデアルは順に $(ae),(0),(e,r)$ で、
+$B_j$ 側では $(ar),(0),(e,r)$ である。両者の和が表示の表を与える。
+全て平方自由単項式で生成され、特に $(ae,ar)=(a)\cap(e,r)$ である。
+\end{proof}
+
+\path{scripts/verify_fivefold_qstar_u_overlap.py} は軌道成分と法座標への分解、
+一次式の核、三変数上の全括弧および九組のイデアルを検査する。

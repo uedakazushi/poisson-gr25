@@ -1,6 +1,17 @@
 # 五様体の再現手順
 
-2026-12-14 / v0.72
+2026-12-14 / v0.73
+
+## 評価像 Ω₇ の全成分と q* の二枝の貼合せ
+
+[開軌道上の分類](../../notes/fivefold_omega7_exhaustion.md) と [完成環](../../notes/fivefold_omega7_gluing.md) に対応する。リポジトリ直下で次を実行する。証明書を再生成するには各コマンドに --write を付ける。
+
+    export OPENBLAS_NUM_THREADS=1
+    python scripts/verify_fivefold_omega7_exhaustion.py
+    python scripts/verify_fivefold_omega7_family.py
+    python scripts/verify_fivefold_qstar_u_overlap.py
+
+omega7_exhaustion は PATH 上の Singular を使い、有理数上で十一変数188式の七候補による被覆を検査する。候補の復元像に対する平行移動と横断直線、二つの標本の階数も検査する。omega7_family は評価定数を動かした三族で Jacobi 恒等式と原点での十八方向の独立性を検査する。qstar_u_overlap は有理数体に虚数単位を加え、鏡像との九つの通常交叉を検査する。完成環の貼合せ、深さ、導手、評価の非平坦性は [原稿](../../papers/sections/fivefold-omega7-gluing.tex) の証明による。
 
 ## 垂直条件を満たす七成分と評価像 Ξ₆ の一意性
 

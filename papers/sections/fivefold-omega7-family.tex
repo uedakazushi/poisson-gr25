@@ -1,0 +1,103 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.73
+\section{七次元の評価像の二つの枝に沿う多項式族}
+\label{sec:fivefold-omega7-family}
+
+$C_i=C^{U,i}_{16}$ とし、$q(z)=q_*+zE_{122}$ と置く。
+$\Omega_7$ の $q_*$ における二つの形式枝の一方を、
+平滑六方向を除いて $q(z)$ が与える。もう一方は $g_W$ による像である。
+
+八座標 $(a,d,e,r,\ell,q,s,t)$ を取り $p=2a+d$ と置く。
+各 $i$ に対し、$z$ を含む九変数で $rq=et$ に次の条件を加えた
+スキームを $\mathcal B_i$ とする。
+\begin{equation}\label{eq:fivefold-omega7-family}
+\begin{array}{c|l}
+ i&\text{追加条件}\\\hline
+ 1&pq+(4zr+t)t=pe+(4zr+t)r=0\\
+ 2&s=t\\
+ 3&e=r=0
+\end{array}
+\end{equation}
+$z=0$ のファイバーを $D_i$ と書く。
+
+\begin{theorem}\label{thm:fivefold-omega7-family}
+$\mathcal B_i$ は $z$ 上で $\A^1\times D_i$ に同型であり、
+$D_i$ は第\ref{sec:fivefold-qstar-rank-one}節の $B_i$ に同型である。
+各 $D_i$ は正規な六次元Cohen--Macaulay多様体である。
+開軌道上での $C_i$ の各閉点の評価ファイバーは $\A^3\times D_i$ に同型である。
+さらに $q_*$ における $C_i$ の完成の各被約既約枝は、
+$D_i$ の頂点での完成に平滑十変数を加えたものである。
+このうち七変数が評価像の対応する形式枝の座標になる。
+\end{theorem}
+
+\begin{proof}
+\paragraph{三つの錐.}
+第一行では $q'=q+4ze,\ t'=t+4zr$ と置く。
+$rq'-et'=rq-et$ であり、
+\[
+ pq'+(t')^2=pq+(4zr+t)t+4z\bigl(pe+(4zr+t)r\bigr).
+\]
+従って $z$ によらない表示となる。第二、第三行は初めから $z$ によらない。
+特に $z=1$ で $b=d,\ u=h=e$ を戻すと、前節の $K_5,K_7,K_6$ を順に得る。
+従って全て整であり開軌道に関する主張も従う。
+
+$D_1$ では $d,\ell,s$ が自由で、残りは
+\[
+    \rank\begin{pmatrix} e&q&-t\\r&t&p\end{pmatrix}\le1
+\]
+である。余次元二の極大小行列式イデアルであり、
+Hilbert--Burchの定理により商はCohen--Macaulayである。
+$e,q,r,p$ のいずれかが非零の開部分では、その成分を用いて他の二成分を解ける。
+例えば $e\ne0$ では $t=rq/e,\ p=-rt/e$ とする。
+残る台は五座標の原点だけであるから、余次元一で正則で正規となる。
+$D_2$ は三次元二次錐 $rq=et$ と $\A^3$ の積、$D_3$ は $\A^6$ である。
+頂点での重複度は順に $3,2,1$ となる。第一の場合は五変数部分の
+Hilbert級数が $(1-3T^2+2T^3)/(1-T)^5$ であることを使った。
+
+\paragraph{復元の相対化.}
+第\ref{sec:fivefold-qstar-positive}節の $\Phi$ に次の座標を代入したものを $R$ とする。
+指定しない座標は零である。
+\[
+\begin{aligned}
+ (x_0,x_9,x_{15},x_{16},x_{17},x_{18},x_{19},x_{20})
+   &=(a,d,e,r,\ell,q,s,t),\\
+ x_3&=d,\quad x_1=x_{11}=e,\quad x_2=x_4=-r,\quad x_{12}=2r,\\
+ y_0&=-d^2,\qquad y_5=-(4a+d)s+(2a+d)t-4r\ell .
+\end{aligned}
+\]
+$D_i$ の $q\ne0$ の部分は、$q=1$ に規格化すると
+式\eqref{eq:fivefold-qstar-rank-one}に一致する。
+この開部分は稠密であり、残りの座標の代入は閉グラフであるから
+$D_i\simeq B_i$ が従う。
+$z\ne0$ でも $R$ は補座標上の多項式として評価し、次の補正を加える。
+\begin{equation}\label{eq:fivefold-omega7-shift}
+ \Gamma=R+z\bigl(E_{122}-dE_{50}-d^2E_{46}-4rE_{48}
+                    +8r(s-t)(dE_{37}+E_{111})\bigr).
+\end{equation}
+各 $\mathcal B_i$ で $\mathrm{ev}_o(\Gamma)=q(z)$ かつ
+$[\Gamma,\Gamma]=0$ が全係数で成立する。
+実際、$q=1$ として $r=et$ とし、順に
+$2a=-d-4zet^2-t^2,\ s=t,\ e=0$ を代入すれば多項式として消える。
+$z$ の重みを零、八座標の重みを一とする斉次性と稠密性により十分である。
+八座標は $\Gamma$ のEuler番号 $29,88,101,102,113,115,116,118$ で読める。
+$\mathcal B_i$ の像の $H$ 飽和閉包は既約であり、
+$z=0$ の像の飽和閉包が $C_i$ なので、極大性から全体も $C_i$ に含まれる。
+
+\paragraph{完備化での閉埋込み.}
+$\Omega_7$ 上の軌道の六方向を与える $H_o$ の単位元での滑らかな部分芽を選ぶ。
+これに重み一の加法群三方向を加え、$\Gamma$ にまず加法群、次に六方向を作用させる。
+原点での軌道九方向と $\Gamma$ の九微分は合わせて独立である。
+これは法基底と $E_{122}$ の独立性から分かり、
+\path{scripts/verify_fivefold_omega7_family.py} でも上の多項式恒等式とともに検査する。
+従って九変数の周囲空間を使った写像は完成後に閉埋込みであり、
+$\mathcal B_i$ に制限すると十六次元の整な閉部分芽を得る。
+評価は六方向と $z$ のみで決まり、接階数は七である。
+従ってその七変数は $\Omega_7$ の対応する正則形式枝の座標となる。
+
+同じ六方向と加法群を使い、$\Gamma$ を $g_W$ による引戻しに替えると
+もう一方の評価枝を得る。実際、$g_W$ は原点と $q_*$ を保ち、
+二つの混合方向を交換する。加法群は対称行列のブロックからなり
+$g_W$ により正規化される。よって二つの十六次元閉部分芽は
+評価像の違いにより相異なる。命題\ref{prop:fivefold-qstar-unipotent-completion}より
+これらが $C_i$ の二つの形式枝で尽きる。
+\end{proof}

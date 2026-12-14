@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-14 / v0.72
+2026-12-14 / v0.73
+
+[評価像 Ω₇ の場合](docs/reproduction/fivefold.md) の三件の証明書を生成し、通常実行で再計算して照合した。七候補による被覆、三族の多項式恒等式、鏡像との九組の交叉を検査した。[完成環と非平坦性](papers/sections/fivefold-omega7-gluing.tex) は原稿の証明による。
 
 [五様体の垂直条件と Ξ₆](docs/reproduction/fivefold.md) に対応する五件の証明書を生成し、各検証器の通常実行で再計算して一致を確認した。三切片の候補外の次元上界は順に3、3、4である。七成分と十形式枝の尽性は [本文の証明](papers/sections/fivefold-qstar-pf-exhaustion.tex) による。
 
