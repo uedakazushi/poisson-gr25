@@ -1,8 +1,8 @@
 # 研究ノートの入口
 
-2026-12-14 / v0.68
+2026-12-14 / v0.69
 
-[六様体の第四の通過成分](sixfold_q30_diamond.md) を加え、全成分の下界は37となる。先の36成分のうち q30 を通る [三成分](sixfold_q30_triangle.md) と新成分は、どの二つも同じ正則25次元の因子で交わる。全Poisson環は q30 で非被約である。
+六様体で **[q30 を通る26次元成分と同次元の形式枝](sixfold_q30_multiplicity.md) は正確に四つ**である。[第四成分](sixfold_q30_diamond.md) の [一般横断長は5](sixfold_diamond_length.md) で、他の三成分の寄与と合わせると全重複度は8になる。[四者の被約和](sixfold_q30_four_lines.md) の接次元は28、全環では30である。25次元以下の通過成分と全準素構造は未決であり、大域成分数37は下界である。
 
 五様体では q* での [全環の重複度は44](fivefold_z_special_fiber.md)。[正模型の七次元成分](fivefold_qstar_max_fiber.md) は二つで尽きる。[既知の17次元成分の評価](fivefold_seventeen_evaluation.md) を使い、全定数空間を含む17次元成分の尽性を [一般三切断の残余長が16かどうか](fivefold_general_three_section.md) に帰着した。長さの確定は残る。
 

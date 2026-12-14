@@ -1,0 +1,124 @@
+{
+  "prime": 101,
+  "source_directions": 230,
+  "chart_rows": 5656,
+  "selected_rows": 286,
+  "image_rank": 222,
+  "linear_sha256": "b714c0a60d920fcad074ee1013d895fa9f97dbb35b1af74493b0bb47579b4648",
+  "quadratic_sha256": "3ec3f83855d162c5e37245095edb2181981c3f23e15182ed665e34c13e35a93f",
+  "normal_matrix": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "projected_jet_sha256": "828705e8d6fbee74a78ea4cbdfa65ae7f797a47354dcfe15337b596aa6af1c12",
+  "image_ranks_to_degree_eight": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    8,
+    8
+  ],
+  "degree_eight_mod_s": {
+    "sha256": "ff1cae9f086e5b30c165f2857331593d3a5ae821fdec9a11701f9dce7db0bb02",
+    "rank": 165,
+    "rows": 487
+  },
+  "ranks_and_rref_sha256": [
+    [
+      2,
+      "d65eeed9ba975ac1b734eb62e7fb7ff19d5da21c1e2cd912013a7875e4327115"
+    ],
+    [
+      20,
+      "4fcba27473dcd36d0eec0033947254bb525962d2df352713186ce802838269f0"
+    ],
+    [
+      70,
+      "4431c6bb1244dfe05f5569771c9e4eddc078fdecb45897414dc7e957e6857f81"
+    ],
+    [
+      180,
+      "509c1cc162c72d75b87c63316ec5d497bc89cfee53f2ab9e87bfe1814d5e2389"
+    ],
+    [
+      378,
+      "b05ef4efbf6ff7767c97e6d688443e076cf86862bafbb8d5b42df95cc2367f6f"
+    ],
+    [
+      698,
+      "245d147a542f4db8691b274551a8f4010c6e2e8fd47dc9b95f433fa0cc25b898"
+    ],
+    [
+      1185,
+      "458ace096877837ef0a1eaa04f83c5b7ac341b47c2314446377ee97360b8ff40"
+    ]
+  ],
+  "hilbert_for_selected_relations": [
+    1,
+    5,
+    13,
+    17,
+    20,
+    16,
+    12,
+    10,
+    8
+  ]
+}

@@ -1,6 +1,6 @@
 # 次数5 del Pezzo 多様体のPoisson構造：現行研究方針
 
-2026-12-14 / v0.68
+2026-12-14 / v0.69
 
 最初に本書と [AGENTS.md](AGENTS.md) を読む。正本は **poisson-gr25/main**、証明の正本は [papers/poisson-gr25.tex](papers/poisson-gr25.tex)。再開に旧会話・旧bundle・探索キャッシュを必要としない。
 
@@ -12,7 +12,7 @@ Euler同型による全56・126・252方向に内在的Jacobi条件を課す。�
 
 ## 2. 現在の到達点と未解決の核心
 
-[六様体の第四の通過成分](notes/sixfold_q30_diamond.md) を加え、全成分の下界は37となる。先の36成分のうち q30 を通る [三成分](notes/sixfold_q30_triangle.md) と新成分は、どの二つも同じ正則25次元の因子で交わる。全Poisson環は q30 で非被約である。
+六様体で **[q30 を通る26次元成分と同次元の形式枝](notes/sixfold_q30_multiplicity.md) は正確に四つ**である。[第四成分](notes/sixfold_q30_diamond.md) の [一般横断長は5](notes/sixfold_diamond_length.md) で、他の三成分の寄与と合わせると全重複度は8になる。[四者の被約和](notes/sixfold_q30_four_lines.md) の接次元は28、全環では30である。25次元以下の通過成分と全準素構造は未決であり、大域成分数37は下界である。
 
 五様体では q* での [全環の重複度は44](notes/fivefold_z_special_fiber.md)。[正模型の七次元成分](notes/fivefold_qstar_max_fiber.md) は二つで尽きる。[既知の17次元成分の評価](notes/fivefold_seventeen_evaluation.md) を使い、全定数空間を含む17次元成分の尽性を [一般三切断の残余長が16かどうか](notes/fivefold_general_three_section.md) に帰着した。長さの確定は残る。
 
@@ -26,7 +26,7 @@ Euler同型による全56・126・252方向に内在的Jacobi条件を課す。�
 | --- | --- | --- | --- |
 | 四様体 | 全被約33成分。一般階数2/4は4/29 | 全スキームの厚み・特殊軌道・交叉 | [四様体](notes/topics/fourfold.md) |
 | 五様体 | 少なくとも53成分。既知rank4の52成分中51成分のq*通過と通常定数交叉。既知53内のQ000通過47・全W0包含42は正確 | 全33法137式の準素分解、未知成分の捕捉と全尽性 | [五様体](notes/topics/fivefold.md) |
-| 六様体 | 少なくとも37成分。純部分の被約尽性、混合成分の実族・指定点の全環 | 混合尽性、特殊層、q30の未知成分と全準素構造 | [六様体](notes/topics/sixfold.md) |
+| 六様体 | 少なくとも37成分。純部分の被約尽性、混合成分の実族・指定点の全環 | 混合尽性、特殊層、q30の25次元以下の枝と全準素構造 | [六様体](notes/topics/sixfold.md) |
 | 制限・延長 | Euler線形分裂、曲面Poisson section、V5全幾何点延長・指定fiber | 四・五様体の全延長可能性、V5非同変section | [制限・延長](notes/topics/extensions.md) |
 
 [五様体の二次元トーラスによる分類](notes/fivefold_torus_exhaustion.md) で、安定化群のトーラス階数が二以上となる点の閉包を全27成分で尽くした。[判別式が消える14次元成分](notes/fivefold_a3b_component.md) は一般階数四で q* も Q000 も含まない。[q* を通る十八次元成分と形式枝の尽性](notes/fivefold_qstar_top_exhaustion.md) を証明した。いずれも Cᶻ₁₈ と C^Ω₁₈ の二つで尽き、全環の重複度は44である。一般定数点での全射影四切断は [33単純点](notes/fivefold_z_general_fiber.md) からなる。
@@ -79,7 +79,7 @@ E全例外層、元E/F交点、F共鳴、T*交叉の全環と大域帰属、各�
 4. **残る正fiberと境界の被覆。** Q000の全25法127式のx19≠0未分解部分、x19=0、他十八チャートとKを接続する。小pivotの非可逆領域を残し、零重み三方向も戻す。L/Vのh=0特殊層、頂点の低次元枝・埋込素、T*交叉のuw=0、表示族外の同型・全群・葉を扱う。詳細入力は [五様体ノート](notes/topics/fivefold.md)、再現手順は [五様体手順](docs/reproduction/fivefold.md)。
 5. **公表に必要な文献比較。** 本文の具体的な分類・局所環と、excellence・重複度・変形理論の一般道具を分ける。新しい局所結果の包括的な先行性は未確認であり、一次資料比較を継続する。
 
-次順位は四様体の w=0 かつ sJ=0 の境界と最高次数低下、六様体の q30 における未知成分の通過判定と全準素構造、混合全成分の尽性である。制限・延長は分類に必要な比較・構成に用い、一般延長問題を前提に戻さない。
+次順位は四様体の w=0 かつ sJ=0 の境界と最高次数低下、六様体の q30 での四変数上の有限加群の捩れと全準素構造、混合全成分の尽性である。制限・延長は分類に必要な比較・構成に用い、一般延長問題を前提に戻さない。
 
 ## 4. 現行資料と確認状態
 

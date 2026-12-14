@@ -1,8 +1,8 @@
 # 公表用原稿の構成
 
-2026-12-14 / v0.68
+2026-12-14 / v0.69
 
-四様体では [三次九次元成分の交叉と完成環](sections/fourfold_cubic_nine_local_moduli.tex) を扱う。五様体の [最大評価ファイバー](sections/fivefold-qstar-max-fiber.tex) と [特殊評価の重複度](sections/fivefold-z-special-fiber.tex) は q* における主張である。[十七次元成分の評価](sections/fivefold-seventeen-evaluation.tex) と [一般三切断](sections/fivefold-general-three-section.tex) で、全定数空間を含む十七次元成分の尽性を残余長の計算へ帰着した。六様体では [三成分の交叉](sections/sixfold_q30_triangle.tex) から [第四の通過成分](sections/sixfold_q30_diamond.tex) を分離し、既知の成分数が37となる。
+四様体では [三次九次元成分の交叉と完成環](sections/fourfold_cubic_nine_local_moduli.tex) を扱う。五様体の [最大評価ファイバー](sections/fivefold-qstar-max-fiber.tex) と [特殊評価の重複度](sections/fivefold-z-special-fiber.tex) は q* における主張である。[十七次元成分の評価](sections/fivefold-seventeen-evaluation.tex) と [一般三切断](sections/fivefold-general-three-section.tex) で、全定数空間を含む十七次元成分の尽性を残余長の計算へ帰着した。六様体では [三成分の交叉](sections/sixfold_q30_triangle.tex) から [第四の通過成分](sections/sixfold_q30_diamond.tex) を分離し、既知の成分数が37となる。[第四成分の一般長](sections/sixfold_diamond_length.tex) と [三切断](sections/sixfold_q30_multiplicity.tex) で q30 を通る26次元成分がこの四つで尽きることを示し、[被約和](sections/sixfold_q30_four_lines.tex) の導手と接錐を決定する。
 
 四様体の [最高次数三の軌道](sections/fourfold_cubic_nine_boundary_orbits.tex) は三次九次元成分の最高次数が下がらない部分を扱う。五様体の [三つの十五次元成分](sections/fivefold-rank-two-tori.tex) を加えた集計は `cor:fivefold-fiftythree-components` にある。
 

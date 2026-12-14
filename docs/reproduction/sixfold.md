@@ -1,6 +1,17 @@
 # 六様体の再現手順
 
-2026-12-14 / v0.68
+2026-12-14 / v0.69
+
+## q30 の26次元成分の尽性
+
+リポジトリ直下で次の二つを実行する。NumPy、SymPy、python-flint を使う。通常実行で証明書と照合し、末尾に `--write-certificate` を付けて生成する。
+
+```bash
+python scripts/verify_sixfold_diamond_length.py
+OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_multiplicity.py
+```
+
+[第四成分](../../notes/sixfold_diamond_length.md) では有理関数体上で二次障害像の階数上界1を求め、法65521で微分・判別式・三次生成の非消失を調べる。[三切断](../../notes/sixfold_q30_multiplicity.md) では八法変数と222像方向のうち三法方向を切り、法101の八次までの累積関係階数と s の冪による像を検査する。四者の被約和については [原稿](../../papers/sections/sixfold_q30_four_lines.tex) で法線の計算と追跡できる二次係数を用いる。全通過成分のうち25次元以下は検査の範囲外である。
 
 ## v0.68 の追加検査
 

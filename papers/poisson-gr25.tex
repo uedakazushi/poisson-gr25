@@ -1,4 +1,4 @@
-% 2026-12-14 / v0.68
+% 2026-12-14 / v0.69
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月14日\quad v0.68}
+\date{2026年12月14日\quad v0.69}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -94,7 +94,8 @@ $q_*$ を通る十八次元成分と十八次元形式枝はともにこの二�
 その補集合で全完成環の同型を一つの不変量で判定する。
 一方の交叉を含む九次元境界の一般横断環には長さ三十二の埋込部分がある。
 六様体の補助点 $q_{30}$ では局所次元二十六を得る。
-既知三十七成分のうちこの点を通る四成分を特定する。
+この点を通る二十六次元成分と二十六次元形式枝はともに四つで尽きる。
+各成分の一般長は一、一、一、五であり、この点での全重複度は八である。
 各成分は同点で正則で、どの二つの通常の交叉も同じ正則二十五次元の因子となる。
 
 加法群型の一般全環は正則十五次元基底上自由階数十、
@@ -231,6 +232,8 @@ $p_a,p_o$ の七枝と全二十一交叉を決定する。
 六様体では定理\ref{thm:sixfold-q30-dimension}により $q_{30}$ を通る全ての二十七次元枝を排除できる。
 定理\ref{thm:sixfold-q30-candidates}で初めの三十三成分のうちこの点を通るものを一つに確定する。
 定理\ref{thm:sixfold-q30-new-component}でさらに別の二十六次元成分を構成する。
+定理\ref{thm:sixfold-q30-multiplicity}では、三切断の八次までの計算と
+第四成分の一般長を使って二十六次元の通過成分を尽くす。
 
 \subsection{構成と読む順序}
 
@@ -1762,6 +1765,9 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold_ga3_three_points}
 \input{sections/sixfold_q30_triangle}
 \input{sections/sixfold_q30_diamond}
+\input{sections/sixfold_diamond_length}
+\input{sections/sixfold_q30_multiplicity}
+\input{sections/sixfold_q30_four_lines}
 \input{sections/mixed-isolated-borel}
 \input{sections/mixed-finite-stabilizer}
 \input{sections/mixed-high-weights}
@@ -1965,7 +1971,9 @@ $crs=0$ 境界、二つの $K$ 由来十六次元成分の全有限群、
 定理\ref{thm:sixfold-q30-new-component}と定理\ref{thm:sixfold-ga3-three-points}により
 三つの通過成分を得た。さらに第\ref{sec:sixfold-q30-triangle}節と
 第\ref{sec:sixfold-q30-diamond}節により、既知成分中の通過成分は正確に四つである。
-他の成分の有無と全局所構造の決定が残る。
+定理\ref{thm:sixfold-q30-multiplicity}により全二十六次元枝はこの四つで尽きる。
+定理\ref{thm:sixfold-q30-four-lines}の被約和を使い、二十五次元以下の成分、
+埋込素、全準素構造を調べる。
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
 \item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、

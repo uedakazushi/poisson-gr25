@@ -1,6 +1,6 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-14 / v0.68。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-14 / v0.69。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 定数交叉から区別できる二つの十八次元成分
 
@@ -514,7 +514,7 @@ M. Kaneko and M. Kuwata, *Bianchi’s elliptic quintic curves and several modula
 
 [射影軌跡が三点の二成分](sixfold_ga3_three_points.md) では一般安定化代数の階数一の部分が三つの相異なる射影点からなる。これらと上の二成分との区別には、実際の全方向の接次元と安定化代数の共役不変量を使う。既知の構成との全対応や先行性は未確認である。
 
-[第四の通過成分](sixfold_q30_diamond.md) は、安定化部分群の型も階数一軌跡の型も C_(26,Ga³) と同じである。[既知三者](sixfold_q30_triangle.md) と D に沿う法線を比較して分離する。q30 では古典 Yang–Baxter 錐の射影像に入らないことが [全局所次元の証明](sixfold_q30_dimension.md) で分かっている。一般全接次元28と非被約性は全 Jacobi 計算による。この族について文献上の先行性を網羅的に確認したわけではない。
+[第四の通過成分](sixfold_q30_diamond.md) は、安定化部分群の型も階数一軌跡の型も C_(26,Ga³) と同じである。[既知三者](sixfold_q30_triangle.md) と D に沿う法線を比較して分離する。q30 では古典 Yang–Baxter 錐の射影像に入らないことが [全局所次元の証明](sixfold_q30_dimension.md) で分かっている。一般全接次元28と非被約性は全 Jacobi 計算による。[一般長5](sixfold_diamond_length.md) は二次障害の余核と三次関係から従う。[q30 での尽性](sixfold_q30_multiplicity.md) は重複度の結合公式を用いた本研究の局所計算であり、26次元成分に限る。この族について文献上の先行性を網羅的に確認したわけではない。
 
 文献比較としての結論は次の通り。
 
