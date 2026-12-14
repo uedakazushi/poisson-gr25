@@ -1,8 +1,10 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-14 / v0.73。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-14 / v0.74。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 評価ファイバーの次元と既知の成分との比較
+
+[Ω₈ の一般評価](fivefold_omega8_exhaustion.md) では第二 E 型と第三 pencil の二成分について、支配族から得ていた幾何一般ファイバーの単有理性を、[線形座標の降下](fivefold_omega8_graphs.md) で有理性に強めた。[二つの開軌道](fivefold_omega8_open.md) は全126方向の接次元と安定化 Lie 代数の行列階数で認識できる。一般の安定化群が一次元の単冪群を単位成分に持つので、[二次元トーラスによる分類](fivefold_torus_exhaustion.md) と両立する。一方、[別の十五次元族](fivefold_omega8_p1.md) の一般安定化群は二次元トーラスを含み、既知の固定部分の二成分に帰属する。全体の成分数は依然として下界である。外部文献での新規性は未確認である。
 
 [Ω₇ 上の尽性](fivefold_omega7_exhaustion.md) では七次元の定数軌道の逆像から三成分を再構成した。既知の [三成分の一般軌道次元と全接次元](fivefold_qstar_unipotent.md) により、開軌道上の三つの六次元の切片を同定できる。[完成環の表示](fivefold_omega7_gluing.md) は各成分を被約にして求めたもので、全 Poisson スキームの第二成分の一般長二と両立する。第一の枝の重複度計算には高さ二の極大小行列式に対する Hilbert–Burch の定理を用いた。外部の成分分類は仮定しておらず、この尽性の文献上の新規性は未確認である。
 

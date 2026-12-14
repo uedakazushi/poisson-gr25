@@ -1,6 +1,23 @@
 # 五様体の再現手順
 
-2026-12-14 / v0.73
+2026-12-14 / v0.74
+
+## 評価像 Ω₈ の十五次元以上の全五成分
+
+[一般評価での切片](../../notes/fivefold_omega8_model.md) と [成分の尽性・形式枝](../../notes/fivefold_omega8_exhaustion.md) に対応する。認証済みの59成分の次元分布は 21,18×2,17×4,16×10,15×38,14×4 であり、q* 通過57、Q000 通過47、全 W0 包含42 である。q* の被約形式枝の下界は63である。
+
+リポジトリ直下で次を実行する。Python、python-flint、SymPy と PATH 上の Singular を使う。各コマンドは同名の証明書を照合する。再生成には --write を付ける。
+
+    export OPENBLAS_NUM_THREADS=1
+    python scripts/verify_fivefold_omega8_model.py
+    python scripts/verify_fivefold_omega8_polar.py
+    python scripts/verify_fivefold_omega8_p1.py
+    python scripts/verify_fivefold_omega8_open.py
+    python scripts/verify_fivefold_omega8_graphs.py
+    python scripts/verify_fivefold_omega8_rankone.py
+    python scripts/verify_fivefold_omega8_central.py
+
+共通の model は一般係数で復元を行い、三次までの必要条件と残余作用を検査する。polar と p1 は q=1 の次元上界と共通因子、open は二つの開軌道、graphs は五・六次元のグラフと大域成分の同定に用いる。rankone は h=1 の全十族と残る四族の軌道次元下界、central は q=z=h=s=0 での四次の障害と五つのグラフを扱う。復元後の全 Jacobi と二 Pfaffian の検査、一般係数での計算と個別標本での階数検査は各ノートの範囲に従う。一般ファイバーの降下と枝数の判定は原稿で証明した。
 
 ## 評価像 Ω₇ の全成分と q* の二枝の貼合せ
 
@@ -118,7 +135,7 @@ python scripts/verify_fivefold_torus_exhaustion.py
 
 [トーラスの検証器](../../scripts/verify_fivefold_torus_exhaustion.py) は PATH 上の Singular を用いる。必要なら `--singular /path/to/Singular` を指定する。指標方向、固定方程式、多項式像の閉包のグラフ消去、根基を示す冪所属と逆包含、異なる素イデアル相互の非包含、E 型第二の安定化群の Lie 代数を有理数上で調べ、[証明書](../../certificates/fivefold_torus_exhaustion.json) と照合する。101 と211 の被約分解には [S 型](../../notes/fivefold_s_fixed_decomposition.md) と [非対称型](../../notes/fivefold_skew_torus.md) の結果を使う。[原稿](../../papers/sections/fivefold-torus-exhaustion.tex) は G 安定化群のトーラス階数が2以上の点全体の閉包を27大域成分の和と同定する。両検証器とも証明書を生成するときのみ `--write` を付ける。
 
-上の二つの検証器では証明書生成と通常照合の両方を確認した。認証済みの57成分の次元分布は 21,18×2,17×4,16×10,15×36,14×4 であり、q* 通過55、Q000 通過47、全 W0 包含42 である。q* の被約形式枝の下界は60である。
+上の二つの検証器では証明書生成と通常照合の両方を確認した。この段階までの57成分の次元分布は 21,18×2,17×4,16×10,15×36,14×4 であり、q* 通過55、Q000 通過47、全 W0 包含42 である。ここまでで q* の被約形式枝の下界は60となる。冒頭の二成分を加えた下界は63である。
 
 ## 二次元トーラスで固定される三族
 
@@ -128,9 +145,9 @@ python scripts/verify_fivefold_rank_two_tori.py
 
 [検証器](../../scripts/verify_fivefold_rank_two_tori.py) は [証明書](../../certificates/fivefold_rank_two_tori.json) と有理数上で照合する。三族の全偏極括弧、標本の全Jacobi微分階数111、G・H・表示込みの各階数13・14・15、定数評価階数10、指標と短根の二元四次式を調べる。生成時のみ `--write` を付ける。大域成分の区別には [原稿](../../papers/sections/fivefold-rank-two-tori.tex) の正規化群の議論も必要である。
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はq*の全33相対137式と全29正模型、一般階数四の56成分中55成分の通過と1成分の非通過、L′の通常交叉Ξ8、Ω8のrank4全軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はq*の全33相対137式と全29正模型、一般階数四の58成分中57成分の通過と1成分の非通過、L′の通常交叉Ξ8、Ω8のrank4全軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
 
-[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、認証済み57成分と全局所環を踏まえ、Q000外の定数層を含む成分捕捉と残る全正fiberを調べることである。Q000の局所次元18〜24はその点での結果であり、新16二成分はこの点を含まずq*を含む。全尽性は未決。
+[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、認証済み59成分と全局所環を踏まえ、Q000外の定数層を含む成分捕捉と残る全正fiberを調べることである。Q000の局所次元18〜24はその点での結果であり、新16二成分はこの点を含まずq*を含む。全尽性は未決。
 
 ## q* の次元18と追加の二成分
 
@@ -306,7 +323,7 @@ python scripts/verify_fivefold_p1_complete_local.py
 
 正本は [閉条件](../../notes/fivefold_p1_component_exclusions.md)、[S1/S2](../../notes/fivefold_s_torus_components.md)、[P1全環・S3](../../notes/fivefold_p1_complete_local.md)。作用のsimilitude係数を含む正確な式はΓ_i=t^(1−w_i)(h^−*B(t))_i。独立なチャートLie微分・極消滅・全係数極限も照合した。
 
-全局所次元15から全二法環を(uv,v²)と認識する証明、準素分解(v)∩(u,v)²、nil・深さ・Fittingの帰結は本文に置く。認証済み57成分のうちQ000通過47・全W0包含42は正確。一般階数四の56成分中55成分がq*を通り、全q*形式枝は少なくとも60。P1の唯一の通過成分はS3であり、b*の通過成分は正確6、p_a・p_oでは正確7。b*の全準素分解は末尾に示す。p_a と p_o の全準素構造は未決である。
+全局所次元15から全二法環を(uv,v²)と認識する証明、準素分解(v)∩(u,v)²、nil・深さ・Fittingの帰結は本文に置く。認証済み59成分のうちQ000通過47・全W0包含42は正確。一般階数四の58成分中57成分がq*を通り、全q*形式枝は少なくとも63。P1の唯一の通過成分はS3であり、b*の通過成分は正確6、p_a・p_oでは正確7。b*の全準素分解は末尾に示す。p_a と p_o の全準素構造は未決である。
 
 ## Ga型の全一般環・六次定数交叉・P1の入力
 
@@ -324,7 +341,7 @@ python scripts/verify_fivefold_qstar_p1_local.py
 | `brho_constants` | 全8変数評価恒等式、全L生成部分群の相対不変性、rank9 minor、六次式・正規化の三関係・導手商・Hilbert級数・q*の二点を確認。既約性・全正規化・導手・成分全体の形式枝下界には本文の平滑Pfaffian写像、grade2、Euler次数零延長、excellent性を併用 |
 | `qstar_p1_local` | P1全接16・H14、評価Pfaffian(-10,4,-2,10,2)とΨ=−320、全14軌道変数を許したPoisson直線の係数から1を作る33項有理線形結合、Ga²固定全27方向の接核7・法像0を確認。C15_brho非帰属は全評価閉条件による。この検証器単独は非線形曲線や全環を扱わず、上のp1_complete_localと本文で決定する |
 
-正本は [Ga型全一般環](../../notes/fivefold_qstar_negative_local.md)、[S型定数交叉と形式枝](../../notes/fivefold_brho_constants.md)、[P1排除](../../notes/fivefold_qstar_p1_local.md)。この三検証器に対応する基礎40成分ではQ000通過36・全W0包含31となる。現行57成分の個数は冒頭に記し、全Poissonの形式枝数と大域成分数を区別する。
+正本は [Ga型全一般環](../../notes/fivefold_qstar_negative_local.md)、[S型定数交叉と形式枝](../../notes/fivefold_brho_constants.md)、[P1排除](../../notes/fivefold_qstar_p1_local.md)。この三検証器に対応する基礎40成分ではQ000通過36・全W0包含31となる。現行59成分の個数は冒頭に記し、全Poissonの形式枝数と大域成分数を区別する。
 
 ## 境界の全閉切片・二つの新15成分・八次障害
 
@@ -346,7 +363,7 @@ python scripts/verify_fivefold_qstar_boundary_octics.py
 | `boundary_p1` | S=ker(bρ)の全三族Jacobi、全正則標本の接15・G13/H14、族込みrank15、トーラス表現による既知型からの分離、定数評価と全Euler収縮によるq*包含を確認。この検証器単独では通常交叉の正確なidealを扱わない。後述brho_constantsで決定し、qstar_p1_localでP1を排除する。全有限群は未決 |
 | `boundary_octics` | 全九法8jetの重み1ブロックを全単項式倍で閉じ、13524×720のexact Macaulay行列の階数656と初期単項式x0^4 x7 x8³を認証。K6にこの一式を加えたidealの根基は五つの二平面の交叉。全8次初期idealや全接錐の同定ではない |
 
-正本は [全閉切片](../../notes/fivefold_qstar_boundary_zero.md)、[二実曲面](../../notes/fivefold_qstar_boundary_groups.md)、[新Ga成分](../../notes/fivefold_qstar_boundary_negative_geometry.md)、[新S成分](../../notes/fivefold_qstar_boundary_p1.md)、[八次障害](../../notes/fivefold_qstar_boundary_local.md)。この群の検証資産は基礎40成分・rank4共通39を支える。追加認証を含む現行全下界は57、q*通過55、Q000通過47・全W0包含42である。既知集合内の正確数と全成分尽性を区別する。
+正本は [全閉切片](../../notes/fivefold_qstar_boundary_zero.md)、[二実曲面](../../notes/fivefold_qstar_boundary_groups.md)、[新Ga成分](../../notes/fivefold_qstar_boundary_negative_geometry.md)、[新S成分](../../notes/fivefold_qstar_boundary_p1.md)、[八次障害](../../notes/fivefold_qstar_boundary_local.md)。この群の検証資産は基礎40成分・rank4共通39を支える。追加認証を含む現行全下界は59、q*通過57、Q000通過47・全W0包含42である。既知集合内の正確数と全成分尽性を区別する。
 
 ## 新14二成分の定数交叉・全群・共通境界
 
@@ -395,7 +412,7 @@ python scripts/verify_fivefold_qstar_open_pencil.py
 | `qstar_open_groups` | 全126作用、法重みと冪単作用、全normalizer係数、Casimir作用。全群の尽性は極大トーラス共役と本文の中心化群計算を用いる |
 | `qstar_open_pencil` | 全EulerからCasimirと五Pfaffian、Grチャート式、有限正規化の消去と行列式ideal、特異台の包含、導手恒等式を計算。正規性・導手逆包含・Stein分解・K_Z.C=1と非Q-Gorenstein性は本文の証明を併用 |
 
-正本は [局所次元](../../notes/fivefold_qstar_open_local.md)・[新14成分](../../notes/fivefold_qstar_open_fourteen.md)・[全群](../../notes/fivefold_qstar_open_groups.md)・[葉閉包](../../notes/fivefold_qstar_open_pencil.md)。新14二成分の通常定数交叉は全W0と認証済みである。現行57成分の全定数交叉と包含数は冒頭を参照する。p_oの正確次元15とq*の18を区別する。
+正本は [局所次元](../../notes/fivefold_qstar_open_local.md)・[新14成分](../../notes/fivefold_qstar_open_fourteen.md)・[全群](../../notes/fivefold_qstar_open_groups.md)・[葉閉包](../../notes/fivefold_qstar_open_pencil.md)。新14二成分の通常定数交叉は全W0と認証済みである。現行59成分の全定数交叉と包含数は冒頭を参照する。p_oの正確次元15とq*の18を区別する。
 
 ## 基礎開標本・新17幾何・捕捉閉集合
 

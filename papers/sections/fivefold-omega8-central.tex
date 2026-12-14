@@ -1,0 +1,101 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.74
+\subsection{四座標 \texorpdfstring{$q,z,h,s$}{q,z,h,s} が消える部分}
+\label{subsec:fivefold-omega8-central}
+
+$P_\kappa$ 上の正模型で $q=z=h=s=0$ を課す。
+$n=t=0$ の部分を $D_0$、$n=1$ の部分を $D_1$ とし、
+$Y=y+u^2-uv$ と置く。以下では幾何学的一般点上の被約な解集合を扱う。
+各族の閉包には Euler 倍率による移動を含める。
+
+\begin{proposition}\label{prop:fivefold-omega8-central}
+$D_0$ は、次の四つの既約成分の和である。
+\begin{equation}\label{eq:fivefold-omega8-central-seven}
+\begin{array}{c|l|r}
+ &\text{追加条件}&\dim\\ \hline
+ D_{0,1}& B=u=y=0,\quad c=4e,\quad d=-2f&5\\
+ D_{0,2}& c=d=e=f=u=v=y=0&3\\
+ D_{0,3}& A=B=Y=0&7\\
+ D_{0,4}& A=v=Y=0,\quad c=-2e,\quad d=4f&5
+\end{array}
+\end{equation}
+$D_1$ は次の三次元のグラフである。
+\[
+ t=e=f=u=B=y=0,\qquad Ad=1-\kappa,\qquad
+ 2a=(\kappa-3)v-A(c+1).
+\]
+$D_{0,1},D_{0,4},D_{0,2},D_1$ は、それぞれ
+$R_2,\iota(R_2),P_{\mathrm{pol}},R_1$ の閉包に含まれる。
+従って $q=z=h=s=0$ でこれらの族とその鏡像の閉包の外に残り得る解は、
+七変数 $a,c,d,u,v,e,f$ で記述される $D_{0,3}$ に限られる。
+\end{proposition}
+
+\begin{proof}
+$n,t$ の少なくとも一方が非零なら、必要に応じて $\iota$ を施して
+Euler 倍率を選べば $D_1$ に帰着する。
+重み三までの残余式が生成するイデアルを $\mathbb Q(\kappa)$ 上で調べる。
+$D_0,D_1$ の順に非零な式は百三十二本と百四十本である。
+変数順は $a,c,d,u,v,A,B,e,f,y$ とし、$D_1$ では最後に $t$ を加える。
+次数逆辞書式順序での被約Gr\"obner基底は二十一本と九本である。
+$D_1$ では命題に挙げた八式、$D_0$ では次の十式の剰余がすべて零となる。
+\[
+\begin{aligned}
+ Au&=Bv=B^2(c+2e)=A^2(d+2f)=0,\\
+ 2A(d+2f)&=B(d-4f),\qquad 2B(c+2e)=A(c-4e),\\
+ AY&=BY=eY=fY=0.
+\end{aligned}
+\]
+従って $D_0$ で $A,B$ の一方だけが非零なら第一行または第四行の族に入り、
+両方が非零なら第二行の族に入る。
+$A=B=0$ なら $e,f$ の少なくとも一方が非零のとき $Y=0$ を得る。
+
+残る $A=B=e=f=0$ では、復元した双ベクトル $\pi$ の
+自己括弧 $[\pi,\pi]$ のチャート成分 $(a,d,e)$ を $J$ とする。
+チャート変数を順に $\xi_1,\ldots,\xi_5$ と書き、係数を抽出すると
+\[
+      [\xi_1\xi_2^2]J+u[\xi_1\xi_2]J=4(\kappa-1)Y^2 .
+\]
+従ってここでも $Y=0$ となる。逆に、表示した五つのグラフのすべてで
+復元後の自己括弧と水平三方向を含む二つのPfaffianは恒等的に零である。
+$D_1$ では $A\ne0$ なので、倍率 $A$ を掛けて $d$ の分母を払える。
+以上の剰余と恒等式を
+\path{scripts/verify_fivefold_omega8_central.py} で検査する。
+表の四行は互いに包含関係のないアフィン空間なので、既約成分の主張を得る。
+
+次に閉包への包含を示す。命題\ref{prop:fivefold-omega8-rankone}の
+$h=1,\ s=\tau$ の表示で $V=\tau v,\ E=e,\ F=f/\tau$ とし、
+代入後に Euler 倍率 $w\tau$ を掛けて $\tau\to0$ とする。
+$D_{0,1}$ の $A\ne0$ の点に対し $w=-A/2$ と置き、
+$R_2$ のパラメータを
+\[
+         V=v/w,\qquad E=e/(w\tau),\qquad F=f/(w\tau^2)
+\]
+と取る。$a$ の値も $a/(w\tau)$ と取れば、
+極限の $(A,B,u,c,d,y)$ は $(-2w,0,0,4e,-2f,0)$ となる。
+これで $D_{0,1}$ の稠密開集合を得る。
+$\iota$ は $D_0$ を保ち、$A,B$ を交換する。
+$D_0$ で $A=0,\ B\ne0$ が一般に成り立つ五次元成分は
+$D_{0,4}$ だけなので、これが $D_{0,1}$ の鏡像となる。
+
+$D_1$ の点に対しても $w=-A/2$ とし、$R_1$ で
+\[
+ V=v/w,\qquad E=(c-3\tau v)/2,\qquad
+ F=-\frac{\kappa-1}{2w\tau}-E
+\]
+と取る。倍率を掛ける前は $n=1/(w\tau)$ である。
+倍率を掛けると $n=1,\ t=\tau$ となり、
+極限では $A=-2w,\ d=(\kappa-1)/(2w)$ および
+$a=w(c+1)+(\kappa-3)v/2$ を得る。
+他の座標も $D_1$ の表示に一致する。
+
+最後に式\eqref{eq:fivefold-omega8-polar}で
+$B=\beta/\tau,\ t=\tau\gamma,\ e=\eta$ と置き、Euler 倍率 $\tau$ を掛ける。
+$\tau\to0$ で $a,A,B$ 以外は零になり、
+$L=\eta(\beta\gamma+1)$ と置くと極限は
+\[
+ B=\beta,\qquad A=\frac{2L}{\kappa-1}(\gamma^{-1}-\beta),
+ \qquad 2a=-\kappa A-(2L+1)\beta .
+\]
+一般の $(a,A,B)$ から $\beta,L,\gamma,\eta$ を順に復元できるので、
+この極限は $D_{0,2}$ に稠密である。
+\end{proof}

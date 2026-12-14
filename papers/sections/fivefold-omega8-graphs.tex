@@ -1,0 +1,139 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.74
+\subsection{二つのグラフと一般評価ファイバーの有理性}
+\label{subsec:fivefold-omega8-graphs}
+
+命題\ref{prop:fivefold-omega8-model}の正模型で $hs\ne0$ とする。
+Euler倍率を戻した二族 $R_1,R_2$ を記述するため
+\[
+ r=s/h,\qquad N=n/h,\qquad w=u+v,\qquad
+ a'=a+\tfrac{\kappa-2}{2}(u-v)
+\]
+と置く。両族に共通する式は
+\begin{equation}\label{eq:fivefold-omega8-graphs}
+\begin{aligned}
+ q&=z=0,\qquad n=Nh,\qquad t=Ns,\qquad A=-2h/r,\qquad B=Ar^3,\\
+ u&=r^3v+N(r^2e-rf),\qquad c=2Ne+3rv,\qquad d=2Nf+3u/r,\\
+ y&=-u^2+uv+2vhr^2(N+1)+s(N+1)\bigl(2Ne+(N+1)h\bigr).
+\end{aligned}
+\end{equation}
+これにそれぞれ次の条件を加える。
+\[
+\begin{array}{c|l}
+ R_1& (\kappa-1)N=-2(e/h+f/s),\qquad
+       a'=(2e+h)/r+r(2f+s)-w/2\\
+ R_2& N=2 .
+\end{array}
+\]
+
+\begin{proposition}\label{prop:fivefold-omega8-graphs}
+$R_1,R_2$ は全Poisson方程式と二つの垂直Pfaffianを満たし、
+一般の $\kappa$ で次元はそれぞれ五、六である。
+$\kappa$ を動かして復元した像の $H$ 飽和閉包は順に
+$C^{E,2}_{16},C^q_{17}$ となる。
+両成分の一般評価ファイバーは $K=\C(\Omega_8)$ 上有理で、
+次元はそれぞれ八、九である。従って両成分とも有理である。
+\end{proposition}
+
+\begin{proof}
+\paragraph{多項式表示と全方程式.}
+$\kappa\ne1$ とする。両族とも $h,s,e,f,v$ が自由で、
+$R_2$ ではさらに $a$ が自由なので、次元は表示から分かる。
+計算には次の多項式表示を用いる。表の $V$ は新たなパラメータである。$s=hr$ とし、$u/r$ には
+$r^2v+N(re-f)$ を使う。
+\[
+\begin{array}{c|c|l}
+ &\text{パラメータ}&\text{代入}\\\hline
+ R_1&(\kappa,r,V,p,m,\ell)&
+ \begin{aligned}
+ h&=\ell r,\quad v=\ell V,\quad N=-2(p+m),\\
+ e&=(\kappa-1)ph,\quad f=(\kappa-1)ms
+ \end{aligned}\\[2pt]
+ R_2&(\kappa,r,V,p,m,A,a)& h=-Ar/2,\quad v=V,\quad e=p,\quad f=m .
+\end{array}
+\]
+$R_1$ では $(2e+h)/r=\ell(2(\kappa-1)p+1)$ である。
+この代入で復元の百二十六の分子はすべて共通分母で割り切れる。
+商の多項式の項数の合計は順に $1741,490$ である。
+得られた双ベクトルの定数項は $P_\kappa$ であり、全自己括弧と二Pfaffianは
+チャート座標と全パラメータの多項式として零になる。
+従って分母が消える値でも、この多項式表示自体は解を与える。
+
+\paragraph{大域成分の同定.}
+上記の順で標本を $R_1$ では $(2,2,3,1,2,1)$、
+$R_2$ では $(2,2,3,1,2,1,1)$ とする。
+標本 $\pi$ における $H$ の軌道微分に、$\kappa$ を含む全パラメータの
+微分を加えた行列を $D$ と書く。
+全Jacobi微分 $J_\pi$ の列は $[\pi,E_j]$ とする。有理数上で
+\[
+ \begin{array}{c|cc|ccc}
+ &\dim G\pi&\dim H\pi&\rank D&\rank(\mathrm{ev}_o D)&\rank J_\pi\\\hline
+ R_1&13&14&16&8&110\\
+ R_2&14&15&17&8&109
+ \end{array}
+\]
+を得る。全方程式とこれらの階数を
+\path{scripts/verify_fivefold_omega8_graphs.py} で検査する。
+
+各標本で $\rank D=126-\rank J_\pi$ だから、既約な飽和閉包の次元の下界が
+全接次元に達する。従って標本は全スキームの正則点であり、
+飽和閉包はその点を通る唯一の既約成分である。
+チャート内の任意の点への並進と原点安定化群の $\Omega_8$ 不変性により、
+二Pfaffianの恒等的消滅から飽和閉包の評価像は $\Omega_8$ に含まれる。
+実際、原点をチャート内に移す群元については並進と原点安定化群に分解でき、
+残りには閉性を用いる。
+評価階数八と補題\ref{lem:fivefold-constant-intersection-grading}より
+評価像は $\Omega_8$ に一致する。
+従って系\ref{cor:fivefold-qstar-pf-images}から主張の二成分を得る。
+
+\paragraph{一般ファイバーの座標.}
+定理\ref{thm:fivefold-qstar-e2-general}と定理\ref{thm:fivefold-qstar-q17-general}より、
+両成分の評価の一般ファイバーは幾何整である。
+$\Omega_8$ の一般点を有限Galois拡大 $K'/K$ 上で線形チャート変換により
+$P_\kappa$ に移す。これは命題\ref{prop:fivefold-E-zero-second-constant-orbits}で可能で、
+$\kappa\in K$ は超越的である。
+三つの加法群方向を除いた各ファイバーは整で、次元は順に五、六である。
+実際、加法群は各成分を保ち、命題\ref{prop:fivefold-omega8-model}の
+重み一における補正は一意であり、各成分上でも直積分解を与える。
+各 $R_i$ は対応する正模型の $hs\ne0$ 上の閉グラフで次元が一致するから、
+その開集合の全体となる。従って、この開集合での二つの被約成分の正模型の
+通常交叉は正則四次元である。実際、$N=2$ を $R_1$ に課すと
+$e/h+f/s=1-\kappa$ の一式となる。
+
+$1+r^3\ne0$ とすれば
+\[
+                v=\frac{w-N(r^2e-rf)}{1+r^3}
+\]
+なので、正模型の双有理座標は
+\[
+ (h,s,e,f,w)\quad\text{および}\quad (h,s,e,f,w,a')
+\]
+に取れる。これらはすべて重み一の線形座標である。
+
+\paragraph{体 $K$ への降下.}
+$P_\kappa$ へ移す線形変換を $g$ とし、
+$\Gamma=\operatorname{Gal}(K'/K)$ とする。
+移した後の降下作用は $\sigma\in\Gamma$ の係数作用に
+$g\,\sigma(g)^{-1}$ を合成したものである。
+後者は $P_\kappa$ を保つ線形チャート変換である。
+命題\ref{prop:fivefold-omega8-model}により、切片上ではEuler倍率と
+三乗根の作用と $\iota$ で生成される群に属する。正模型に戻す補正後、三乗根は上の各座標に指標で作用し、
+$\iota$ は $h,s$ と $e,f$ をそれぞれ交換し、$w,a'$ を保つ。
+従って上の座標空間の降下作用は半線形である。
+
+除いた三変数も同時に降下させる。
+重み一の双ベクトル空間を $W_1$、加法群の $P_\kappa$ での軌道微分の像を
+$T\subset W_1$ とする。線形チャート変換は二次ベクトル場の三次元空間を保ち、この加法群を正規化するので、
+$T$ は降下作用で不変である。$W_1/T$ 上の補正後の座標は、上で扱ったものである。
+$W_1$ から $T$ への線形射影を $\Gamma$ で平均し、降下作用と可換な射影を得る。
+この射影による重み一の部分の像を三変数として加えると、
+全ファイバーの双有理座標になる。実際、加法群による重み一の変化は
+$T$ の平行移動であり、射影は $T$ 上で恒等なので、正模型上の点と
+この像から加法群パラメータを一意に復元できる。
+
+こうして全ファイバーが半線形作用を持つベクトル空間と
+$\Gamma$ 同変に双有理になる。ベクトル空間のGalois降下により、
+元の一般ファイバーは $K$ 上有理である。
+最後に式\eqref{eq:fivefold-E-zero-constant-varieties}の定数座標で $A\ne0$ とすれば
+$H,I$ を解けるので $\Omega_8$ は有理であり、両成分の有理性も従う。
+\end{proof}

@@ -1,0 +1,102 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.74
+\subsection{評価像が八次元の二つの十五次元開軌道}
+\label{subsec:fivefold-omega8-open}
+
+正模型の $q=z=0$ 上で
+\[
+                    h=1,\qquad n=-4,\qquad t=-4s
+\]
+とする。次の二族では $\kappa$ も動かす。まず $M_1$ の自由変数を
+$(\kappa,b,g,r)$ とし、
+\begin{align*}
+ D&=b^2g^2-24bg-32(b+g)-48,\qquad
+ \ell=(\kappa-1)/D,\qquad rD\ne0,\\
+ U&=32\ell(g+2)^2,\qquad V=32\ell(b+2)^2,\\
+ R&=-4\ell(bg^2+6bg+8b+4g+8),\qquad
+ J=R+(Ub-Vg)/8
+\end{align*}
+と置く。このとき $M_1$ は
+\begin{align*}
+ s&=r,\qquad A=b/r,\qquad B=gr^2,\qquad u=Ur^2,\qquad v=V/r,\\
+ e&=J,\qquad f=Rr,\qquad c=-8J-3Vg/2,\qquad d=r(-8R-3Ub/2),\\
+ y&=-U^2r^4+r(UV+3Vg+24J+9)
+\end{align*}
+および
+\[
+ a=\frac{-(b+gr^3)\{1-16\ell(b+2)(g+2)\}
+              +(\kappa-2)(V-Ur^3)}{2r}
+\]
+で与える。次に $M_0$ は $(\kappa,u,A,B)$ を自由変数とし、
+\begin{align*}
+ s&=v=0,\qquad f=-uA/8,\qquad e=\kappa-1+Af/4,\\
+ c&=-2e,\qquad d=4f,\qquad y=-u^2,\qquad
+ a=\frac{(3-\kappa)u-\kappa A-B}{2}+\frac{uA^3}{64}
+\end{align*}
+とする。共通の復元写像が定義される開集合で各族を復元し、
+その $H$ 飽和閉包を $C(M_i)$ と書く。
+
+\begin{theorem}\label{thm:fivefold-omega8-open}
+$C(M_1),C(M_0)$ は全Poissonスキームの相異なる十五次元既約成分で、
+ともに評価像は $\Omega_8$ である。各成分には全Poissonスキームの正則点からなる
+開 $H$ 軌道があり、順に
+\[
+ p_1=M_1(2,1,2,1),\qquad p_0=M_0(2,1,2,1)
+\]
+の復元がその代表である。両成分は系\ref{cor:fivefold-fiftyseven-components}の
+五十七成分のどれとも異なる。
+\end{theorem}
+
+\begin{proof}
+$M_1$ では重み一の十五座標に $rD$ を、$y$ に $(rD)^2$ を掛ける。
+これは $H$ 内のEuler作用であり、$\kappa$ は動かない。
+$M_0$ では倍率を一とする。復元の百二十六個の分子にこれらの式を代入すると、
+すべて共通分母で割り切れる。得られた多項式の項数の合計は
+$M_1$ で $3795$、$M_0$ で $97$ である。定数項は両族とも $P_\kappa$ で、
+全Schouten括弧と二つの垂直Pfaffianは、自由変数およびチャート座標の
+多項式として恒等的に零となる。従って各族は全Poisson方程式を満たす。
+
+標本では倍率を戻して $h=1$ とする。軌道微分の行列を $O_G$、
+それに標本自身の一列を加えたものを $O_H$ とし、
+$J_p$ は全百二十六列 $[p,E_i]$ の行列とする。有理数上で次を得る。
+\[
+\begin{array}{c|cccc|ccc}
+ &\operatorname{rk} O_G&\operatorname{rk} O_H&
+  \operatorname{rk}(\mathrm{ev}_o O_H)&\operatorname{rk} J_p&
+  \operatorname{rk}N&\operatorname{rk}N^2&\operatorname{rk}N^3\\\hline
+ p_1&14&15&8&111&3&1&0\\
+ p_0&14&15&8&111&2&1&0
+\end{array}
+\]
+ここで $N$ は $\ker O_G$ の生成元を表すトレース零の五次正方行列である。
+計算には各列の外積基底と単項式による係数を使う。
+証明書には各標本の全Euler係数、左四列の非零小行列式と行列 $N$ を記録した。
+
+各点で全接次元 $126-111=15$ は $H$ 軌道次元に等しい。
+よって全スキームはその点で正則であり、軌道閉包はその点を通る唯一の既約成分である。
+一方、各族のパラメータ空間と $H$ は既約なので、飽和閉包も既約である。
+従ってこの閉包は標本の軌道閉包と一致し、軌道はその中で開である。
+両標本が同じ成分を与えるなら開軌道は一致し、
+$G$ 安定化群のLie直線が共役となる。
+トレース零の持ち上げは一意であるから、共役と非零定数倍で
+$N$ の階数は変わらない。表の階数の差から二成分は相異なる。
+
+垂直Pfaffianの恒等的消滅は、チャート並進と原点安定化群の一次作用により
+$H$ 飽和へ移る。実際、チャート内の点を原点へ並進してから
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}の証明と同じく
+原点安定化群の $\Omega_8$ 不変性を使い、残りは稠密性から従う。
+従って式\eqref{eq:fivefold-qstar-pf-evaluation}により評価像は
+$\Omega_8$ に含まれる。表の評価階数は八なので、
+補題\ref{lem:fivefold-constant-intersection-grading}と
+補題\ref{lem:fivefold-E-zero-Omega-prime}より
+通常の定数交叉は $\Omega_8$ に一致する。
+
+最後に、系\ref{cor:fivefold-fiftyseven-components}のうち $Q_{000}$ を含まない
+十成分は、その証明と系\ref{cor:fivefold-fiftythree-components}の集計から
+\[
+ D_5,\quad C^{E,1}_{16},\ C^{E,2}_{16},\quad C^q_{17},\ C^\Omega_{18},
+ \quad C^{a^3b}_{14},\ C^n_{17},\quad C^{U,i}_{16}\ (1\le i\le3)
+\]
+で尽きる。従って従来の十五次元三十六成分はすべて $Q_{000}$ を含む。
+$Q_{000}\notin\Omega_8$ より、今回の二成分はそれらとも相異なる。
+\end{proof}

@@ -1,10 +1,14 @@
 # 研究ノートの入口
 
-2026-12-14 / v0.73
+2026-12-14 / v0.74
 
-五様体で評価像が [Ξ₆](fivefold_qstar_xi_exhaustion.md) または [Ω₇](fivefold_omega7_exhaustion.md) に等しい成分は、**次元によらずそれぞれ一つ、三つで尽きる**。後者の三成分では [q* における完成環](fivefold_omega7_gluing.md) を決定した。特殊ファイバーは被約であり、評価写像は q* で平坦でない。五様体全体の成分数57、q* での形式枝数60は引き続き下界である。
+**五様体で [評価像が Ω₈ の十五次元以上の成分](fivefold_omega8_exhaustion.md) は五つ、q* での対応する形式枝は六つで尽きる。** [新しい二成分](fivefold_omega8_open.md) C(M₁), C(M₀) は十五次元で、幾何一般評価ファイバーの既約成分数は順に1、2。q* での評価ファイバーの次元はともに7である。
 
-垂直条件を課さない場合にも、[評価固定後に九次元以上を保つ九成分と十三枝](fivefold_qstar_six_dimensional.md) は決定済みである。[第二 E 型](fivefold_qstar_e2_exhaustion.md) には九次元一つと八次元三つのファイバー成分がある。[垂直条件](fivefold_qstar_pf_exhaustion.md) を満たして q* を通る未知成分があれば、評価像は Ω₈ 全体で次元は十五以下である。
+評価像が [Ξ₆](fivefold_qstar_xi_exhaustion.md) または [Ω₇](fivefold_omega7_exhaustion.md) に等しい成分は、**次元によらずそれぞれ一つ、三つで尽きる**。後者の三成分では [q* における完成環](fivefold_omega7_gluing.md) を決定した。特殊ファイバーは被約であり、評価写像は q* で平坦でない。
+
+従って **q* を通り [垂直条件](fivefold_qstar_pf_exhaustion.md) を満たす十五次元以上の成分は九つ、対応する形式枝は十三** で尽きる。q* を通る垂直成分で未発見のものがあれば、評価像は Ω₈ 全体で、次元は十四以下である。
+
+垂直条件を課さない場合にも、[評価固定後に九次元以上を保つ九成分と十三枝](fivefold_qstar_six_dimensional.md) は決定済みである。[第二 E 型](fivefold_qstar_e2_exhaustion.md) には九次元一つと八次元三つのファイバー成分がある。
 
 四様体で [第二の交叉の二軌道の完成環](fourfold_nine_e_local_iso.md) は同型である。三次九次元成分の最高次数三の部分では、w ≠ 0 の全域で ξ = s²/w が全完成環の抽象同型を判定する。w = 0 の六軌道で未判定なのは軌道表の第5行と第7行の組だけである。
 
@@ -30,13 +34,15 @@
 
 | 対象 | 最初に読む現行整理 | その先の資料 |
 | --- | --- | --- |
-| 五様体の全成分尽性 | [五様体](topics/fivefold.md) | [E/F大域成分・中心・葉](fivefold_ef_geometry.md)、Q000 の全正 fiber、十九チャート、[L/V成分・評価fiber](fivefold_lv_positive_local.md)、[交叉・頂点・七座標閉制限](fivefold_lv_boundary.md) |
+| 五様体の全成分尽性 | [五様体](topics/fivefold.md) | [Ω₈ の一般評価での復元](fivefold_omega8_model.md)、[十五次元以上の尽性](fivefold_omega8_exhaustion.md)、 [E/F大域成分・中心・葉](fivefold_ef_geometry.md)、Q000 の全正 fiber、十九チャート、[L/V成分・評価fiber](fivefold_lv_positive_local.md)、[交叉・頂点・七座標閉制限](fivefold_lv_boundary.md) |
 | 四様体の交叉・特殊軌道 | [四様体](topics/fourfold.md) | 全33被約成分の一覧・証明依存、C3_9 と C10 の交点、境界 |
 | 六様体の混合尽性 | [六様体](topics/sixfold.md) | 既知37成分の一覧、q30、実際の全成分捕捉、相対有限模型 |
 | 制限・Poisson 延長 | [制限と延長](topics/extensions.md) | 全核を保持した fiber、V5 の幾何点と族の違い |
 | 共通の分類方法・誤った還元を避ける | [内在的分類の方法](intrinsic_classification.md) | 全 Jacobi、Borel 捕捉、成分性の判定、P4 射影に極が生じる実例 |
 
 ## 五様体の現在の重点
+
+[Ω₈ 上の一般評価](fivefold_omega8_model.md) で、次は三次元以下の正模型の残余を調べる。κ を残して復元し、H 飽和閉包ごとに既知成分への包含と極大性を判定する。[両端に会う四次元族](fivefold_omega8_polar.md) は [Z₀ と Z₁ の共通因子](fivefold_omega8_p1.md) に入る。切片で別の族が得られても、大域成分の追加には別途証明が要る。
 
 **新しい18次元成分と、一般に全Poisson環が正則な14次元成分を認証した。** [零pencilからの成分](fivefold_s_zero_component.md) `C^z_18` は六パラメータ族とH作用で一般全接18を張る。[開標本からの第三14成分](fivefold_qstar_open_rays.md) `C^{q,3}_{14}` は稠密G/H軌道を持ち、全群はGa／Ga⋊Gmである。両者の通常定数交叉は全W0。第三14成分はp_a/p_oを通るがb*を含まないので、退化の特殊点で通過成分が増える具体例となる。
 
@@ -54,9 +60,9 @@
 
 Ga型の厚化は[二つの完全有理不変量](fivefold_ga_artin_invariants.md)で、判別式とtraceが非零の開上の抽象代数同型を判定できる。さらに二不変量の写像次数132・199の互いに素性から `C(I,J)=C(a)` を証明した。a=2を含む明示的な非空開では `A_a≅A_b ⇔ a=b` となり、一般パラメータを復元できる。全Poisson完成環や大域構造の同型分類へは拡張しない。
 
-全成分の認証下界は57、既知rank4の56成分中55成分がq*を通る。[旧S型の成分](fivefold_brho_constants.md) 自身は q* で正確に二つの特異な十五次元形式枝に分かれる。全環の被約形式枝の下界は60である。既知57成分内ではQ000包含47・全W0包含42が正確である。詳細な一覧は [五様体](topics/fivefold.md)、全33法137式と未解決の準素分解は [q*の全模型](fivefold_qstar_local.md) を正本とする。
+全成分の認証下界は59、既知rank4の58成分中57成分がq*を通る。[旧S型の成分](fivefold_brho_constants.md) 自身は q* で正確に二つの特異な十五次元形式枝に分かれる。全環の被約形式枝の下界は63である。既知59成分内ではQ000包含47・全W0包含42が正確である。詳細な一覧は [五様体](topics/fivefold.md)、全33法137式と未解決の準素分解は [q*の全模型](fivefold_qstar_local.md) を正本とする。
 
-全S固定部の被約17成分とH飽和閉包の正確8成分（六S型15成分と既知Z0/Z1）は [全固定分解](fivefold_s_fixed_decomposition.md) で決定した。新S4は一般全二重環C[[15,ε]]/(ε²)、S5は一般正則15である。六S型の [一般同型・全安定化群・商体](fivefold_s_torus_moduli.md) を使って境界を調べる。旧C^{bρ}_{15}の通常交叉は [六次超曲面・正規化・導手](fivefold_brho_constants.md)、新S1〜S5は全W0。全q*の形式成分下界は60である。
+全S固定部の被約17成分とH飽和閉包の正確8成分（六S型15成分と既知Z0/Z1）は [全固定分解](fivefold_s_fixed_decomposition.md) で決定した。新S4は一般全二重環C[[15,ε]]/(ε²)、S5は一般正則15である。六S型の [一般同型・全安定化群・商体](fivefold_s_torus_moduli.md) を使って境界を調べる。旧C^{bρ}_{15}の通常交叉は [六次超曲面・正規化・導手](fivefold_brho_constants.md)、新S1〜S5は全W0。全q*の形式成分下界は63である。
 
 六S型を結ぶ五つの14次元交叉軌道の**全126方向の完成環**を決定した。[旧型/S2・S1/S2](fivefold_s_pair_local.md) は `C[[14,x,y]]/(xy)`、[S3/S4・S4/S5](fivefold_s_intersections.md) は `C[[14,r,z]]/(rz²)`、[S2/S4](fivefold_s24_local.md) は `C[[14,r,z,j]]/(jr,jz,z²)` である。最後だけCM型2・非Gorensteinとなり、二重成分の接続方法の違いが現れる。各指定非零層の全通過成分・全準素分解・通常交叉を確定した。S4の `t=1,a≠0` でも全二重環が成立する。零パラメータの全非被約局所環と表示族外の境界は残る。
 

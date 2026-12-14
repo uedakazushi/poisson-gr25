@@ -1,0 +1,116 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.74
+\section{八次元の垂直評価像と十五次元以上の全成分}
+\label{sec:fivefold-omega8-model}
+
+評価像が $\Omega_8$ の場合には、七次元の一般軌道が一変数 $\kappa$ で動く。
+この変数を残したまま一般評価ファイバーを分解する。
+新たに二つの十五次元開軌道が現れ、それらの閉包は $q_*$ で
+それぞれ一枝と二枝を持つ。結論は定理\ref{thm:fivefold-omega8-exhaustion}にまとめる。
+
+\subsection{一般評価値での切片}
+命題\ref{prop:fivefold-E-zero-second-constant-orbits}により、
+$K=\C(\Omega_8)$ の代数閉包上で、原点安定化群 $H_o$ によって
+幾何一般点を
+\[
+ P_\kappa=E_{125}+E_{122}+E_{109}-\kappa E_{103}
+      =e_a\wedge e_c+e_a\wedge e_d+e_c\wedge e_e+\kappa e_d\wedge e_e
+\]
+に移せる。$\kappa$ は超越的である。以下、$P_\kappa$ における正模型とは、
+全Poisson方程式と式\eqref{eq:fivefold-qstar-pf-evaluation}の二つの垂直Pfaffianの
+恒等的消滅を課し、評価を $P_\kappa$ に固定し、さらに Euler 係数
+$107,119,121$ を零にした切片をいう。この節では特に断らない限り被約台を考える。
+
+\begin{proposition}\label{prop:fivefold-omega8-model}
+この評価ファイバーは $\mathbb G_a^3$ と正模型の積である。
+正模型は重み一の十五座標と重み二の一座標
+\[
+             (a,c,d,u,v,A,B,n,t,h,s,e,f,q,z\,;\ y)
+\]
+によって閉埋込みを持つ。ここでの文字は切片のパラメータであり、
+チャート変数や定数双ベクトルの十係数から区別する。
+必要な関係式の中には
+\[
+                  qv=uz=qc=dz=0,\qquad ns=ht
+\]
+がある。$H_o$ のうち評価値を保つ群は、三つの加法群とEuler倍率のほか、
+切片上で次のように作用する二元で生成される。
+\begin{enumerate}
+\item 対合 $\iota$ は $(c,d),(u,v),(A,B),(n,t),(h,s),(e,f),(q,z)$ を交換し、
+      $a'=a+(\kappa-2)(u-v)/2$ を固定する。
+\item $\rho$ を原始三乗根とする。位数三の元は次の各列に
+      上段の指標で作用する。
+\[
+\begin{array}{c|c|c}
+ 1&\rho&\rho^2\\\hline
+ d,t,s,f,z& c,n,h,e,q & a,u,v,A,B
+\end{array}
+\]
+\end{enumerate}
+ここでは重み一への作用だけを表示した。
+\end{proposition}
+
+\begin{proof}
+第\ref{sec:fivefold-omega7-exhaustion}節と同じ三つの二次ベクトル場
+$5,6,7$ は互いに可換である。重み一の上記三係数への平行移動を
+Lie微分で計算すると、各列は順に
+$(0,0,1)^{\mathsf T},(0,1,0)^{\mathsf T},(-1,0,0)^{\mathsf T}$ となる。
+高次項は重み一に寄与しないので、群元を一意かつ正則に選んで三係数を消せる。
+これで積分解を得る。Euler倍率は重み $j$ の全係数を同時に $w^j$ 倍する。
+
+正模型上で次表の Euler 係数を指定する。表の最後の番号 $52$ のみ重み二である。
+\[
+\begin{array}{r|l@{\qquad}r|l@{\qquad}r|l@{\qquad}r|l}
+29&a-u+v &88&u-v &118&t &102&f\\
+53&c+2h+e+n &67&A+u-v &94&e+h &115&q\\
+54&-d-2s-f-t &113&B &116&s &97&2f-s-t-z\\
+55&u &89&-n &101&e &52&y
+\end{array}
+\]
+この線形変換は可逆である。全Jacobi条件と二Pfaffianを合わせた二次写像を
+$\mathcal F$ とし、その偏極を
+$L(P,Q)=\mathcal F(P+Q)-\mathcal F(P)-\mathcal F(Q)$ とする。
+$\pi=P_\kappa+\sum_{j=1}^4\pi_j$ と分けると、重み $j$ の式は
+\[
+       L(P_\kappa,\pi_j)+\frac12\sum_{i=1}^{j-1} L(\pi_i,\pi_{j-i})=0
+\]
+である。チャート単項式の次数は Jacobi では $j-1$、Pfaffianでは $j$ である。
+未知の Euler 係数について次の本数の正方一次系を選べる。
+\[
+\begin{array}{c|rrrr}
+ j&1&2&3&4\\\hline
+ \dim W_j&35&45&31&5\\
+ \text{未知係数数}&17&44&31&5\\
+ \text{復元後に残す非零式数}&0&10&158&\text{使用せず}
+\end{array}
+\]
+行の選択には $\kappa=2$ を使う。Jacobi の行、次に最初の二段では
+Pfaffian の行を、成分と単項式指数の辞書式順で走査して独立なものを取る。
+逆行列は $\Q(\kappa)$ 上で求め、分母を払った積を検査する。
+従って一般点で一意な多項式復元写像 $\Phi_\kappa$ を得た。
+その像に全条件を戻せば正模型の閉埋込みが得られる。
+表の最終行には重み三までの両条件の残余から、分母の因子と定数倍の重複を
+除いた本数を記した。重み二の十式の線形結合で命題の五式を得る。
+これらの低次の条件は上界に用い、解の存在には復元後の全式を用いる。
+
+最後に第\ref{sec:fivefold-qstar-q17-general}節の $g,\lambda,\mu$ の表示を使う。
+水平二次形式の二零直線を保つ $g$ は対角または反対角である。
+行を交換する元にはチャート変換
+$(a,b,c,d,e)\mapsto(c,b,a,-e,-d)$ と倍率 $-1$ を取れる。
+その作用の後に三つの加法群で切片へ戻したものが $\iota$ である。
+対角 $g=\operatorname{diag}(r_1,r_2)$ の場合、混合shearは零であり、
+\[
+       \mu r_1^2r_2^2=\mu\lambda r_1^3=\mu\lambda r_2^3=1 .
+\]
+従って一様拡大を除くと $(r_1,r_2,\lambda,\mu)=(\rho,1,\rho^2,\rho)$
+で生成される。これはチャート上で対角成分
+$(\rho^2,\rho,1,1,\rho^2)$ の変換を施し、さらに双ベクトルを $\rho$ 倍する。
+両元を重み一の復元式に作用させれば表示の作用を得る。
+特に対合の補正は Lie 微分の第六番（零始まり）を $u-v$ 倍して加えるだけである。
+以上の一次系、必要な五式と両作用の計算は
+\path{scripts/verify_fivefold_omega8_model.py} で検査する。
+\end{proof}
+
+以下の族を正模型の部分集合として扱うときは、正規化した座標を
+Euler倍率で戻した像の閉包を取る。$\kappa$ を動かして全体の $H$ 飽和を
+取るときには復元写像を介する。$\iota$ は正模型上の上記対合を表す。

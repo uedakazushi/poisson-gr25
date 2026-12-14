@@ -1,0 +1,183 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.74
+\subsection{\texorpdfstring{$q=z=0,\ h\ne0$}{q=z=0, h nonzero} の部分}
+\label{subsec:fivefold-omega8-rankone}
+
+一般の $\kappa$ で $q=z=0$ とし、$h\ne0$ の部分をEuler倍率で
+$h=1$ に規格化する。命題\ref{prop:fivefold-omega8-model}により $t=ns$ である。
+$h=0,\ s\ne0$ の部分には $\iota$ を施せばよい。以下 $L=\kappa-1$ と置く。
+
+\begin{proposition}\label{prop:fivefold-omega8-rankone}
+この切片で、全Jacobi条件と垂直条件を満たす点の集合は
+$R_1,R_2$ の $h=1$ での表示、$M_1,M_0$ の表示、および次の六族の和集合である。
+前四族の次元は順に $4,5,3,3$ である。
+
+$s=0$ では、次の共通条件の下で表の各行を $T^{(0)}_n$ と書く。
+\[
+ u=d=y=0,\qquad c=(n+2)e,\qquad 2a=(\kappa-2)v-(e+1)A-B .
+\]
+\[
+\begin{array}{c|cccc|c}
+ n&e& f&v&B&\text{自由変数}\\\hline
+ -4 &L&0&v&0&A,v\\
+ -2 &L/2&0&0&B&A,B\\
+ 0  &0&2L/A&0&0&A\ne0\\
+ 4  &0&0&0&0&A\\
+ -1 &0&0&0&0&A
+\end{array}
+\]
+$s\ne0$ で追加する一族 $T^{(1)}_{-2}$ は
+\[
+ n=-2,\quad u=v=e=f=c=d=0,\quad
+ A=6/s,\quad B=6s^2,\quad a=-3(s^3+1)/s,\quad y=s
+\]
+である。従って、Euler倍率を戻したときに四次元以上の既約成分を与え得るのは
+前四族だけである。
+\end{proposition}
+
+\begin{proof}
+\paragraph{必要条件.}
+$\Q(\kappa)$ 上で命題\ref{prop:fivefold-omega8-model}の重み二の十式と、
+その重み一の変数倍を法として得る重み三の四十三式を取る。
+ここでは各単項式を列とする係数行列に掃き出しを行う。
+変数倍の行空間の先頭列を、変数倍と元の重み三の式を合わせた行空間の
+先頭列から除き、残る先頭列の行を用いる。
+この手順で得る式と十式に切片の指定を施す。
+
+まず $s\ne0$ では
+\[
+ u=s^2U,\quad v=V/s,\quad A=\alpha/s,\quad B=\beta s^2,\quad
+ d=s d',\quad f=s F,\quad e=E
+\]
+と置く。各式の $s$ の最小指数を零にそろえると、係数行列の階数は三十九で、
+次の式を行として追加しても階数が変わらない。
+\begin{align*}
+ c&=2nE-3V\beta/2,\qquad d'=2nF-3U\alpha/2,\\
+ U\alpha-V\beta+2n(E-F)&=0,\qquad V(n+4)(\beta+2)=0 .
+\end{align*}
+$c,d'$ を代入すると階数は三十七となる。同様にして
+\[
+ y=-U^2s^4+UVs-V\beta(n+1)s+(n+1)(2nE+n+1)s
+\]
+を得る。正確にはこの式の右辺に $sV(n+4)(\beta+2)$ を加えた式の
+所属を調べる。さらに $y$ を代入すると階数は三十七であり、
+\[
+ (n+2)(n+4)(\alpha+2)=(n+2)(n+4)(\beta+2)=0
+\]
+の二式を加えても変わらない。
+
+\paragraph{各場合の標準基底.}
+以下の四つの判定では、各場合の代入後の式のイデアルを $I$ とする。
+表の順に変数を並べ、次数付き逆辞書式順序で計算する。
+$|G|$ は被約標準基底の大きさである。
+\[
+\begin{array}{c|l|rr}
+ &\text{変数}& |G|&\dim V(I)\\\hline
+ s=0 & a,c,d,u,v,A,B,n,e,f,y &53&3\\
+ s\ne0,\ \alpha=\beta=-2 & a,V,n,E,F,s &2&5\\
+ s\ne0,\ n=-2 & a,U,V,\alpha,\beta,F,s &7&3\\
+ s\ne0,\ n=-4 & a,U,V,\alpha,\beta,F,s &26&3
+\end{array}
+\]
+第一行では $M_0$ のグラフのイデアルを $K$ とする。$I:K$ は
+五つの $T^{(0)}_n$ のイデアルの交叉と一致する。
+標準基底の大きさは三十一で、零点集合の次元は二である。
+従って $V(I)\subset V(K)\cup V(I:K)$ から主張を得る。
+
+第二行では $U=V+n(E-F)$ を代入する。
+式\eqref{eq:fivefold-omega8-graphs}の共通条件は全て満たされる。
+$a'=a+(\kappa-2)(u-v)/2$ と書くと、次の二式の剰余はともに零である。
+\[
+ (n-2)\bigl(Ln+2(E+F)\bigr),\qquad
+ (n-2)\bigl(2sa'-2(2E+1)-2s^3(2F+1)+s(u+v)\bigr).
+\]
+これで $R_1,R_2$ のいずれかに入る。
+
+第三、第四行では $E=F-(U\alpha-V\beta)/(2n)$ を代入する。
+第三行で $K=(\alpha+2,\beta+2)$ とすると
+\[
+ I:K=(U,V,F,\alpha-6,\beta-6,3s^3+as+3).
+\]
+従って第二行に入らないものは $T^{(1)}_{-2}$ に属する。
+第四行では代入後にもう一度係数行列を掃き出し、各行から共通因子
+$s$ を全て除いてから標準基底を求める。
+\[
+ D=\alpha^2\beta^2-24\alpha\beta-32(\alpha+\beta)-48
+\]
+と置くと次の四式の両辺の差は剰余零である。
+\begin{align*}
+ DU&=32L(\beta+2)^2,\qquad DV=32L(\alpha+2)^2,\\
+ DF&=-4L(\beta+2)(\alpha\beta+4\alpha+4),\\
+ D\bigl(2as+\alpha+\beta s^3-(\kappa-2)(V-Us^3)\bigr)
+   &=16L(\alpha+2)(\beta+2)(\alpha+\beta s^3).
+\end{align*}
+$D=0$ なら第二行に戻り、$D\ne0$ なら
+第\ref{subsec:fivefold-omega8-open}節の $M_1$ で
+$(b,g,r)=(\alpha,\beta,s)$ とした表示に一致する。
+
+\paragraph{十分性.}
+前四族については命題\ref{prop:fivefold-omega8-graphs}および
+定理\ref{thm:fivefold-omega8-open}の検算による。残る六族でも復元後の
+自己括弧と二つの垂直Pfaffianは多項式として消える。
+$T^{(0)}_0$ と $T^{(1)}_{-2}$ では分母を払うために
+それぞれ $A,s$ のEuler倍率を用いる。
+\path{scripts/verify_fivefold_omega8_rankone.py} は以上の消去と検算を行い、
+二つのイデアル商については $K(I:K)\subset I$ と表示したイデアルとの
+両方向の包含を剰余で確認する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-omega8-rankone-limits}
+$T^{(0)}_{-4}$ は $M_1$ の閉包に、$T^{(0)}_{-2}$ は
+$P_{\mathrm{pol}}$ に含まれる。他の四つの追加族は、
+$R_1,R_2,M_0,M_1$ のEuler倍率を戻した閉包、
+式\eqref{eq:fivefold-omega8-central-seven}の七次元族、
+$P_{\mathrm{pol}}$ のいずれにも含まれない。
+\end{corollary}
+
+\begin{proof}
+$T^{(0)}_{-4}$ の $v\ne0$ の点を取り、$M_1$ で
+$\alpha=As,\ \beta=-4L/(vs)$ として $s\to0$ とする。
+$D$ の先頭項は $128L/(vs)$ であり、$V/s\to v$、
+$Us^2\to0$、$E\to L$、$sF\to0$ となる。
+残る式も表の値に収束する。
+
+$T^{(0)}_{-2}$ では $B\ne0$ とし、
+式\eqref{eq:fivefold-omega8-polar}の三変数を
+\[
+  B_{\mathrm{old}}=B/\lambda,\qquad
+  e_{\mathrm{old}}=L/(2\lambda),\qquad
+  1/t_{\mathrm{old}}=-B/\lambda+A/2
+\]
+と取ってEuler倍率 $\lambda$ を施す。$\lambda\to0$ とすると
+$\lambda n_{\mathrm{old}}\to-2$、$\lambda A_{\mathrm{old}}\to A$ であり、
+$Ln_{\mathrm{old}}+4e_{\mathrm{old}}+1\to 1-LA/(2B)$
+より $2\lambda a_{\mathrm{old}}\to-(1+L/2)A-B$ となる。
+これで表の点を得る。いずれも稠密開上での包含から全体の包含が従う。
+
+残る四族では $h=1$、$n\ne-4$、$As\ne-2$ なので、
+順に七次元族、二つの $M_i$、二つの $R_i$ の閉包から外れる。
+$P_{\mathrm{pol}}$ 上の恒等式 $n=-2h$ と $qz=nt$ のうち
+少なくとも一方も成り立たない。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-omega8-rankone-small}
+幾何一般ファイバー上の四族
+$T^{(0)}_0,T^{(0)}_4,T^{(0)}_{-1},T^{(1)}_{-2}$
+のどの点でも、復元したPoisson構造の $H$ 軌道次元は十四以上である。
+\end{corollary}
+
+\begin{proof}
+命題\ref{prop:fivefold-omega8-rankone}の証明と同じEuler倍率で分母を払い、
+復元した双ベクトルの十五のLie微分とスカラー方向の列を並べる。
+各行はチャートでの双ベクトルの成分と単項式の組で指定する。
+$\kappa=2$ かつ各族の自由変数が一のときに独立な最初の十四列と
+対応するピボット行を選び、その小行列式を自由変数と $\kappa$ の多項式環で
+Bareiss法により計算する。$\Q(\kappa)^\times$ の元を除いた結果は順に
+\[
+                           A^7,\qquad 1,\qquad 1,\qquad s^{44}
+\]
+である。第一族では $A\ne0$、第四族では $s\ne0$ であり、
+Euler倍率と復元時の共通分母は軌道次元を変えない。
+各小行列の行、列と除いた係数は
+\path{certificates/fivefold_omega8_rankone.json} に記録した。
+\end{proof}

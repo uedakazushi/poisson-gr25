@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-14 / v0.73
+2026-12-14 / v0.74
+
+[Ω₈ の十五次元以上の分類](docs/reproduction/fivefold.md) に対応する七件の証明書を生成し、通常実行で再計算して照合した。一般係数の復元、三部分の被覆、全内在的 Jacobi、二つの開軌道の全接階数、共通因子と既知の二成分の帰属を検査した。五成分の尽性と有理性、完成における枝数は [原稿](papers/sections/fivefold-omega8-exhaustion.tex) の証明による。
 
 [評価像 Ω₇ の場合](docs/reproduction/fivefold.md) の三件の証明書を生成し、通常実行で再計算して照合した。七候補による被覆、三族の多項式恒等式、鏡像との九組の交叉を検査した。[完成環と非平坦性](papers/sections/fivefold-omega7-gluing.tex) は原稿の証明による。
 

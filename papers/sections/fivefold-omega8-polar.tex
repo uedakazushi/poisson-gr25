@@ -1,0 +1,84 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.74
+\subsection{二つの端の座標がともには消えない部分}
+\label{subsec:fivefold-omega8-polar}
+
+$P_\kappa$ で評価を固定し、三軌道方向を除いた正模型で
+全Jacobi条件と垂直条件の二つのPfaffianの恒等的消滅を課す。
+以下では $\kappa$ を不定元とし、次元と既約成分は幾何一般ファイバーで考える。
+
+\begin{proposition}\label{prop:fivefold-omega8-polar}
+$q\ne0$ または $z\ne0$ に会う四次元以上の既約成分は一つであり、四次元である。
+その被約台 $P_{\mathrm{pol}}$ は次のグラフにEuler倍率を戻した像の閉包である。
+$q=1$ とし、$e,B,t$ を自由変数、$t\ne0$ とする。
+\begin{equation}\label{eq:fivefold-omega8-polar}
+\begin{aligned}
+ c=d=u=v&=0,\qquad f=et,\qquad
+ n=t^3+\frac{2e(2t^3+Bt-1)}{\kappa-1},\\
+ h&=-n/2,\qquad s=-t/2,\qquad z=nt,\qquad y=5nt/4,\\
+ A&=-n(t^2+B+1/t),\\
+ 2a&=-\kappa A-\big((\kappa-1)n+4e+1\big)B
+              -\big((\kappa-1)(n+3)+12e\big)t^2 .
+\end{aligned}
+\end{equation}
+特に $\iota(P_{\mathrm{pol}})=P_{\mathrm{pol}}$ である。
+\end{proposition}
+
+\begin{proof}
+$\iota$ とEuler倍率によって $q=1$ の部分で三次元以上の成分を調べればよい。
+まず重み三までの必要条件を使う。
+$\Q(\kappa)$ 上で変数順を
+\[
+                 a,c,d,u,v,A,B,n,t,h,s,e,f,q,z,y
+\]
+とし、$y$ だけを重み二、他を重み一とする重み付き次数逆辞書式順序で
+重み三までの標準基底を求める。六十三本を得て、
+$qc,qv,q^2d,q(et-qf)$ の剰余は全て零となる。
+従って $c=v=d=0,\ f=et$ を代入できる。基底中の二式から
+\begin{align*}
+ y&=-u^2+nt+2ns+hs+z,\\
+ 2a&=(\kappa-1)\big((n+4h)B-2t^2+6st+8s^2+2tz+6sz\big)\\
+   &\qquad -4eB-8et^2+8set+(7-\kappa)u-\kappa A-B
+\end{align*}
+を得る。これを戻すと $u(2n+3)=u(n-4)=0$ が得られ、$u=0$ である。
+
+ここで $e=(\kappa-1)\varepsilon$ とし、非零式から $\kappa-1$ の因子を
+全て除いた後、$\kappa$ に依存しない二十六本を残す。
+これらには定数倍を除き
+\[
+                    ns-ht,\qquad \varepsilon(nt-z)
+\]
+が含まれる。従って $z=0$ と $\varepsilon=0$ を別に扱えば、
+残りでは $z=nt\ne0$ であり、$H=h/n=s/t$ と置ける。
+
+各行で表示の代入を施し、零式を捨てる。下二行では $n,t$ の因子を、
+第三行ではさらに $2H+1$ の因子を、各式から全て除く。
+変数を表の順に並べて $\Q$ 上の次数逆辞書式順序で次の計算を得る。
+\[
+ \begin{array}{c|c|r|r|r}
+  \text{条件}&\text{変数}&\text{入力本数}&\text{標準基底の本数}&\text{次元}\\ \hline
+  z=0&A,B,n,t,h,s,\varepsilon&23&54&2\\
+  \varepsilon=0&A,B,n,t,h,s,z&20&52&2\\
+  z\varepsilon\ne0,\ 2H+1\ne0&A,B,n,t,H,\varepsilon&18&100&2\\
+  z\varepsilon\ne0,\ 2H+1=0&A,B,n,t,\varepsilon&16&5&3
+ \end{array}
+\]
+次元欄は各行で得た多項式の零点集合の次元であり、該当部分への上界を与える。
+最終行では
+\[
+        n-t^3-2\varepsilon(2t^3+Bt-1),\qquad At+n(t^3+Bt+1)
+\]
+の剰余がともに零である。$t$ は単元なのでこれらと先の消去式により
+式\eqref{eq:fivefold-omega8-polar}を得る。
+
+逆に同式で $e=(\kappa-1)\varepsilon$ とし、Euler倍率 $t$ を掛けて
+分母を消す。復元した全百二十六係数について内在的な自己括弧と二つのPfaffianが
+$\kappa,\varepsilon,B,t$ の多項式として零になることを検査する。
+従って正規化したグラフは全体が解であり、既約三次元である。
+上の三つの次元上界と合わせると $q\ne0$ での一意性が従う。
+このグラフでは $z$ も恒等的には零でないので、$\iota$ による像も
+$q\ne0$ と交わり、同じ閉包を持つ。これで両開集合での主張を得る。
+\end{proof}
+
+\path{scripts/verify_fivefold_omega8_polar.py} は上の標準基底と剰余を再計算し、
+各初期単項式イデアルの台から次元を照合して、グラフ上の恒等式を検査する。
