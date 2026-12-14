@@ -1,6 +1,6 @@
-# 五様体の共通定数点 q* での正確な局所次元
+# 五様体の定数点 q* での正確な局所次元
 
-2026-12-12 / v0.64
+2026-12-14 / v0.66
 
 **全 Poisson 局所環も全完成環も次元18である。** 九つの平滑因子を除いた相対完成環は次元9。[定数評価を固定](fivefold_qstar_section.md)すると軌道の三方向を含めて次元10、正模型だけなら次元7である。[六超平面切断](fivefold_qstar_six_section.md)の有限加群 M′ の階数は零となる。下界は [十八次元成分](fivefold_s_zero_component.md) が与える。
 
@@ -12,6 +12,6 @@
 
 ## 限界と次の課題
 
-この計算は全方程式に対する次元上界を与える。二曲線や特殊ファイバーの点を新しい大域成分に数えない。q* において[Ω8 を含む十八次元成分](fivefold_qstar_omega18.md)と零pencilの成分以外の同次元成分の有無、低次元枝の尽性、埋込素と冪零構造を調べる。一般階数4の未知成分が q* を通るかは [定数捕捉条件](fivefold_constant_capture_reduction.md) を併用しても未決である。別の定数点 Q000 の範囲は18〜24である。
+この計算は全方程式に対する次元上界を与える。二曲線や特殊ファイバーの点を新しい大域成分に数えない。q* において[Ω8 を含む十八次元成分](fivefold_qstar_omega18.md)と零pencilの成分以外の同次元成分の有無、低次元枝の尽性、埋込素と冪零構造を調べる。[判別式が恒等的に消える成分](fivefold_a3b_component.md) の定数交叉には [定数捕捉条件](fivefold_constant_capture_reduction.md) を満たす点がなく、この成分は一般階数4でも q* を通らない。別の定数点 Q000 の範囲は18〜24である。
 
 [再現手順](../docs/reproduction/fivefold.md) と二つの証明書 [極端な指標](../certificates/fivefold_qstar_extremes.json)・[五切断](../certificates/fivefold_qstar_five_section.json) を参照。

@@ -1,6 +1,6 @@
 # Ω8の階数4全軌道とΞ6の境界
 
-2026-12-10 / v0.49
+2026-12-14 / v0.66
 
 定数係数A,…,JとΞ6⊂Ω8は [定数交叉](fivefold_e_zero_constants.md) の記法を使う。
 証明の正本は [境界軌道の原稿](../papers/sections/fivefold-e-zero-boundary.tex)
@@ -93,4 +93,4 @@ rank4 Ω8の軌道分類を、全Poissonスキームの成分分類やq*捕捉�
 
 証明は [全定数捕捉](../papers/sections/fivefold-qstar-capture.tex) の `thm:fivefold-qstar-full-constant-capture` と `cor:fivefold-captured-constant-orbits`。全Gの別チャートを通る退化は原点評価の連続性で扱い、必要性はétale水平正規化と形式曲線の付値から得る。検証器は [verify_fivefold_qstar_capture.py](../scripts/verify_fivefold_qstar_capture.py)。
 
-この結果により、一般点評価を任意のrank4定数へ縮約するだけでは未知成分捕捉を証明できない。成分内の構造・評価点を動かして捕捉集合に入ることが次の課題となる。Fの定数交叉V(Φ)はA*全体を含む（[E/F交叉](fivefold_ef_constants.md)）。
+この結果により、一般点評価を任意のrank4定数へ縮約するだけでは未知成分捕捉を証明できない。実際、[一般階数四の十四次元成分](fivefold_a3b_component.md) は定数交叉がV(Δ)であり、成分内で構造・評価点を動かしても捕捉集合に入らない。Fの定数交叉V(Φ)はA*全体を含む（[E/F交叉](fivefold_ef_constants.md)）。

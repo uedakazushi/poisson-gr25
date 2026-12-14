@@ -1,0 +1,951 @@
+{
+  "prime": 31,
+  "lines": [
+    {
+      "tangent": 22,
+      "kernel_degree": 3,
+      "left_degree": 7,
+      "pivot_products": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          30,
+          12,
+          12,
+          6,
+          0,
+          22,
+          27,
+          26,
+          3,
+          2,
+          5,
+          25,
+          22,
+          27,
+          12,
+          28,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          26,
+          11,
+          10,
+          11,
+          15,
+          16,
+          7,
+          17,
+          13,
+          0,
+          19,
+          13,
+          23,
+          0,
+          24,
+          28,
+          21
+        ]
+      ],
+      "cubic_tests": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          26,
+          15,
+          16,
+          9,
+          6,
+          11,
+          1,
+          30,
+          14,
+          28,
+          18,
+          26,
+          20,
+          3,
+          8,
+          14,
+          27,
+          8,
+          25,
+          4,
+          15,
+          7,
+          0,
+          0,
+          23,
+          27,
+          14,
+          10,
+          15,
+          12,
+          3,
+          14,
+          26,
+          16,
+          5,
+          18,
+          29,
+          25,
+          11,
+          3,
+          11,
+          28,
+          28
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          2,
+          10,
+          1,
+          8,
+          29,
+          13,
+          18,
+          9,
+          18,
+          17,
+          3,
+          4,
+          15,
+          16,
+          18,
+          23,
+          24,
+          22,
+          20,
+          11,
+          27,
+          26,
+          22,
+          12,
+          20,
+          3,
+          8,
+          1,
+          24,
+          0,
+          28,
+          10,
+          24,
+          17,
+          30,
+          0,
+          15,
+          11,
+          16,
+          26,
+          27,
+          16,
+          14
+        ]
+      ],
+      "exceptional": [
+        0,
+        1,
+        2,
+        4,
+        9,
+        11,
+        12,
+        15,
+        24,
+        27,
+        29,
+        30
+      ],
+      "points": {
+        "0": {
+          "tangent": 30,
+          "hilbert": [
+            1,
+            13,
+            60,
+            84,
+            5,
+            0
+          ],
+          "cut_sha256": "7862e4b9cfb64b4fc4fcff43b29ea3a96ee0a46550764207afa6b99e2e07415f"
+        },
+        "1": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            2,
+            0
+          ],
+          "cut_sha256": "ed45d611d1879ae65c35580e0ea2d40df4992110e48a5e9d17720022a2c88a73"
+        },
+        "2": {
+          "tangent": 23,
+          "hilbert": [
+            1,
+            6,
+            4,
+            1,
+            0
+          ],
+          "cut_sha256": "03ca2f7bb656e93287825af123eeb13785c16d9abda66e5fe7904ce2958b0a1e"
+        },
+        "3": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "54cd750268bad9c4b70eb4ce736adfee67772b359649f2304e5f7fdbd56e706f"
+        },
+        "4": {
+          "tangent": 23,
+          "hilbert": [
+            1,
+            6,
+            1,
+            0
+          ],
+          "cut_sha256": "4bc0cb1604058e7e41e8cd65c6ae909b1e735d9ee6b7cce5364ea6067d7d1f0a"
+        },
+        "5": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "7e49282d433f2fca301036f08887f0275b83e6224f025c0a3ba4725fdd16195d"
+        },
+        "6": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "534c045f466b93634120b0e374e024aaaff0888602624005fea30f661f96bcd3"
+        },
+        "7": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "b0305389e48b8e42a6a828284b7588715e6f98c0f0e1ca5cd10e2111b025749b"
+        },
+        "8": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            2,
+            0
+          ],
+          "cut_sha256": "499000651b546afc76d10f3beb7fdbabc4180aa5241b1a5e4ad850ccafd780f8"
+        },
+        "9": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            1,
+            0
+          ],
+          "cut_sha256": "977ee17a0e90586d2854ce7d686e52683601927e97b6ab723ba3c27d441bf641"
+        },
+        "10": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "0c91553f6357b16136e066f109246506ea288354157a3b11b59bea732e5c6277"
+        },
+        "11": {
+          "tangent": 23,
+          "hilbert": [
+            1,
+            6,
+            1,
+            0
+          ],
+          "cut_sha256": "8124da6baf7f8e2db3a86fb7e0d63408ca7903bf31762f6b7c863813581eaf6f"
+        },
+        "12": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            2,
+            0
+          ],
+          "cut_sha256": "544e1b55b5e180fdf7c968ce54378485c126b9cc00a4eba333ed9278bb6080c0"
+        },
+        "13": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "0790e24a239b468959cb8405ac83b6b0c8235cd64e31b3f1adc0be167dde6c53"
+        },
+        "14": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "e24946a168e51eb538bf3bf2e9af454297a73885d1999e00dcbeeb930a0c8bfd"
+        },
+        "15": {
+          "tangent": 25,
+          "hilbert": [
+            1,
+            8,
+            13,
+            8,
+            2,
+            0
+          ],
+          "cut_sha256": "08755c0227098491a2e194e8debc954ddd6c99cf767692b808f4cb16222ebc28"
+        },
+        "16": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "76821ad133cf8848ebbf190db3561635119b08c210374fb04af44ba52bb4c35c"
+        },
+        "17": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "a3c67572e8454c4e683bf79c7f0223489d61c2dd83a923cce324a021635180ed"
+        },
+        "18": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "e4fb45eba706fe259a2888e13514efc1a2e41b47cc9791dd258b7e73cd18ce55"
+        },
+        "19": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "ed310488633c5e9dda0f35a9ab70045e38c5c3eb8f6e09b136522bb3d1fcbd22"
+        },
+        "20": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "cfe0b4a7eb27a8e340c52bf2dfc71d3a5abd482901cff1dd078ee9f4f44727ad"
+        },
+        "21": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            1,
+            1,
+            0
+          ],
+          "cut_sha256": "d94ffb36f0a63c5d2aa1ba157ad271baab137807a793e7f37afd5e6957630c7e"
+        },
+        "22": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "79e124b4c79ca28e2b5aad842d6e571b6696dd14bdb3a93e3ea840bf54192f5a"
+        },
+        "23": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "a65ca47dbbcca23894efa060b0f94751a965d3819ddc52edc0dbe140cc336645"
+        },
+        "24": {
+          "tangent": 23,
+          "hilbert": [
+            1,
+            6,
+            2,
+            1,
+            0
+          ],
+          "cut_sha256": "1248bacfed675f6af0511f92bee6cabf96fc08641614ce9abee5fcc31f2fe8e4"
+        },
+        "25": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "2d10e7bae3dac6061a3e6935fe2ff8869ecf9afb7b5f99cda8d0cc2dafe6a8ee"
+        },
+        "26": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "ba928159531fe7d02bc2239854e745b6541f7c42f403cb377ff843beb5b94385"
+        },
+        "27": {
+          "tangent": 23,
+          "hilbert": [
+            1,
+            6,
+            3,
+            0
+          ],
+          "cut_sha256": "2f46094053726d0e29d5799e0bf12e3130cdb9890236fd2c9bf06506f403f344"
+        },
+        "28": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "33d8e7e9e41ab3f5d5183fe6ceec9fffa6414b1281732d0e05a57ced719bf61c"
+        },
+        "29": {
+          "tangent": 25,
+          "hilbert": [
+            1,
+            8,
+            16,
+            1,
+            0
+          ],
+          "cut_sha256": "6c4982c068b023f48b687d734b3496995099a9a9f342356123257aa10a8889d5"
+        },
+        "30": {
+          "tangent": 27,
+          "hilbert": [
+            1,
+            10,
+            29,
+            9,
+            3,
+            1
+          ],
+          "cut_sha256": "d7704664ea8f8bc47ba07a977c649a29324a0da1b73f49b220532c543cb17747"
+        },
+        "infty": {
+          "tangent": 25,
+          "hilbert": [
+            1,
+            8,
+            11,
+            1,
+            0
+          ],
+          "cut_sha256": "b78b4846ad1d138a908d73812aa8d203b29860ffe9a13eab7f7d91b84e69dd3b"
+        }
+      }
+    },
+    {
+      "tangent": 20,
+      "kernel_degree": 10,
+      "left_degree": 11,
+      "pivot_products": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          26,
+          4,
+          12,
+          23,
+          25,
+          13,
+          4,
+          4,
+          15,
+          9,
+          21,
+          27,
+          25,
+          9,
+          12,
+          9,
+          6,
+          29,
+          12,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          28,
+          25,
+          17,
+          8,
+          3,
+          9,
+          10,
+          29,
+          3,
+          1,
+          7,
+          6,
+          13,
+          19,
+          2,
+          23
+        ]
+      ],
+      "cubic_tests": [
+        [
+          0,
+          0,
+          7,
+          2,
+          19,
+          5,
+          30,
+          4,
+          5,
+          25,
+          23,
+          24,
+          10,
+          24,
+          18,
+          8,
+          15,
+          30
+        ],
+        [
+          0,
+          0,
+          29,
+          24,
+          6,
+          10,
+          21,
+          2,
+          5,
+          28,
+          2,
+          23,
+          9,
+          16,
+          21,
+          28,
+          1,
+          17
+        ]
+      ],
+      "exceptional": [
+        0,
+        2,
+        5,
+        7,
+        11,
+        18,
+        20,
+        21,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "points": {
+        "0": {
+          "tangent": 23,
+          "hilbert": [
+            1,
+            6,
+            4,
+            1,
+            0
+          ],
+          "cut_sha256": "03ca2f7bb656e93287825af123eeb13785c16d9abda66e5fe7904ce2958b0a1e"
+        },
+        "1": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "8d622c6aa73ac8d13f078abef0c85641033e945757c86cfcc209e87d9859f76f"
+        },
+        "2": {
+          "tangent": 21,
+          "hilbert": [
+            1,
+            4,
+            1,
+            0
+          ],
+          "cut_sha256": "c09792aaa8e3048548783d46d18019e216da1af819ae15d599513031b85ee87b"
+        },
+        "3": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "7cfea5e209bdbcb20dc27910e746b0a4b044d65157700a1dee1ec5da4b12c1b7"
+        },
+        "4": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "3b27fb177d04738a7f7820dccb3405e3f1d1a2c6c84b710ad38b88cea30729fb"
+        },
+        "5": {
+          "tangent": 21,
+          "hilbert": [
+            1,
+            4,
+            0
+          ],
+          "cut_sha256": "3df065ac6be732a9361d2203f8b5c898651a80b326312b3ef96b6ea38b104c53"
+        },
+        "6": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "4142475b26aaa0c0f0d908a61e384b639eebb712334a184423b66e78902a13d7"
+        },
+        "7": {
+          "tangent": 21,
+          "hilbert": [
+            1,
+            4,
+            1,
+            0
+          ],
+          "cut_sha256": "940b738db03cf5c65b8cf5959d799f5a50a3be144e6de7302359c3554ae86ebb"
+        },
+        "8": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "a06a4b2d8c6ffba0507a0292ba04ffef9cc7ee71e0ae86bb1b543cea1e076a48"
+        },
+        "9": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "6289350026da4b65923e9027eb847d3f9e4704a96b14a90ebb468530a94d340a"
+        },
+        "10": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "49556c602d1a03757f0bc224ea1f96e5989f1c04605c01a74b4709c11f932b04"
+        },
+        "11": {
+          "tangent": 21,
+          "hilbert": [
+            1,
+            4,
+            0
+          ],
+          "cut_sha256": "b2c67b6d8b821fe64d165815c1b8c96c5d3e6bfb7a8257e8753ae455627aaab9"
+        },
+        "12": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "269aad6db739a0c538bdf1686decd031d31130a33b944602142f4b9a79fbebc2"
+        },
+        "13": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "b1245d8d067c1c866fdf7d718a1cea5e865836316c4b3e47e38ff3aa931cf42c"
+        },
+        "14": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "f7c694eb0e34a8b430950b18ca715cd652b84019476a60a75873630ef32519a7"
+        },
+        "15": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "0ea9161bc57a2c8e48c7b8be61547c547d93aab3b65f6744ed711bb713704977"
+        },
+        "16": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "a38915276192b591152520b37e502cd1790dc9057457296fa752a207b38e801d"
+        },
+        "17": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "1df5e14a656f742ffc90d65d506a0a24cb5118f95bca16c06844e511ed0491de"
+        },
+        "18": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "f42749d740608fdf76650d4a5b46a3ae5f63997a44c9c32b07f226c687e7a088"
+        },
+        "19": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "759a1248751ea8431cee342d8c2013f33d92468144ae20c4f2e34b64ec7fb525"
+        },
+        "20": {
+          "tangent": 21,
+          "hilbert": [
+            1,
+            4,
+            1,
+            0
+          ],
+          "cut_sha256": "a19eae9f301a90e9dbd62873ff81e8f1b4e28384885ee5b33a647e33bc5c642d"
+        },
+        "21": {
+          "tangent": 21,
+          "hilbert": [
+            1,
+            4,
+            1,
+            0
+          ],
+          "cut_sha256": "16d42c2b79352c6863147eb911d47c00ef1eb75f0a1b5928fee522aea7f36b8d"
+        },
+        "22": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "160218937c966b276bfd2c2283199debdc396391fa895404f5f5b08e5ab5c1c6"
+        },
+        "23": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "aba79b1fd500a9ed84df7d890579e93c1de87c523c64213ffdd70ee8d08a3a9b"
+        },
+        "24": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "ccbd3f9bb769bf6024e74d2788d8f72b1d9e13e2f7359423c17b393c993fbe87"
+        },
+        "25": {
+          "tangent": 21,
+          "hilbert": [
+            1,
+            4,
+            0
+          ],
+          "cut_sha256": "e91019344476ffeae624303b9c5a0b44ec9b6c1a6e91478a1f3bf02e384923d0"
+        },
+        "26": {
+          "tangent": 21,
+          "hilbert": [
+            1,
+            4,
+            0
+          ],
+          "cut_sha256": "b3e403bfa420e23a688614b61c292050b0462b6617452d9ea7b3c870c7e0e07e"
+        },
+        "27": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            1,
+            0
+          ],
+          "cut_sha256": "0a0ce74511706b6ce5c76bb4353e1a21cf6f8e331cf340f6c048b394823fc32a"
+        },
+        "28": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            0
+          ],
+          "cut_sha256": "99b187c478809fe69bedb15bb94efb15bb2ec067ea1832c186280a601f76cf68"
+        },
+        "29": {
+          "tangent": 24,
+          "hilbert": [
+            1,
+            7,
+            8,
+            0
+          ],
+          "cut_sha256": "78e2c2c10afc6dc08232d1457ea532e9559290c786b669c9068fa84b784bdb46"
+        },
+        "30": {
+          "tangent": 20,
+          "hilbert": [
+            1,
+            3,
+            0
+          ],
+          "cut_sha256": "697340ef8ea84d747368b8f51a0cabf05456499d1e41dc03bd63c565387e6c43"
+        },
+        "infty": {
+          "tangent": 22,
+          "hilbert": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "cut_sha256": "c4771d7c98cd91445384d68fbf600b35999c3e340436005590e818004772aaff"
+        }
+      }
+    }
+  ],
+  "full_sha256": "b6994f55e49cab8b7cb2aca22f3a7be465bedbfe050add1cea5a14f98ff95d3b"
+}

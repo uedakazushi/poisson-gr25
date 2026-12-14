@@ -1,0 +1,458 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.66
+\section{零pencil成分の一般評価の次数三十三と特別評価での平方零部分}
+\label{sec:fivefold-z-general-fiber}
+
+命題\ref{prop:fivefold-general-constant-fiber}の切片
+$B_Q(C^z_{18})$ を通常のスキームとして求める。
+定数の正規形 $Q=Q_{\alpha,\beta,\gamma}$ で
+\[
+                 d_0=\alpha\beta-\alpha-\beta-\gamma
+\]
+と置く。以下の「近傍」はパラメータ原点を含むZariski開集合である。
+原点は $Q_{000}$ に対応し、$q_*$ の評価とは異なる。
+
+\subsection{評価切片の表示}
+
+$E=\OO_{\PP^2}(2)^{\oplus 2}\oplus\OO_{\PP^2}(3)$、
+$R=\bigoplus_{n\ge0} H^0(\PP^2,\operatorname{Sym}^n E)$ と置く。
+$V_i(b,t)$ を $b^j t^k$、$j+k\le i$ の列とし、$(j,k)$ の辞書順に並べる。
+$\Spec R$ は次の像の閉包である。
+\begin{equation}\label{eq:fivefold-z-scroll}
+  \sigma(b,t;l_1,l_2,l_3)=
+        (l_1 V_2(b,t),l_2 V_2(b,t),l_3 V_3(b,t))\ \in\A^{22}.
+\end{equation}
+実際、$b,t$ を三変数の斉次座標のアフィン表示とみれば、
+$\operatorname{Sym}^n E$ の各直和因子の単項式は一次の生成元の積になる。
+三変数を重み一、$l_1,l_2,l_3$ を重み $-2,-2,-3$ とした多項式環の
+重み零部分が $R$ なので、$R$ は正規である。
+射影化は商直線を取る規約での $\PP(E)$ であり、埋込みは $\OO_{\PP(E)}(1)$ による。
+実際、非零のブロックからVeronese写像の逆で底点を復元し、その点で
+三係数の比を復元できる。各斉次座標が非零の開でこの逆は正則である。
+従って錐は頂点外で正則である。
+
+次の点と接ベクトルを固定する。
+\[
+ p=\sigma(0,0;1,0,0),\qquad
+ v=\left.\frac{d}{ds}\right|_{s=0}\sigma(s,0;1,0,s).
+\]
+斉次元 $f\in R_n$ に対し $\partial f=(df)_p(v)$ とし、
+$R^\natural=\bigoplus_n\ker(\partial|_{R_n})$ と置く。
+これは積の微分公式より部分環である。
+$R^\natural\to\C[\tau]$ は直線 $\tau p$ への制限とする。
+
+\begin{theorem}\label{thm:fivefold-z-general-fiber}
+ある近傍の座標環を $A$ とすると、$B_Q(C^z_{18})$ の相対座標環は
+一次の線形座標変換を許して
+\begin{equation}\label{eq:fivefold-z-relative-subalgebra}
+ \mathcal B=(A\otimes R^\natural)+d_0(A\otimes R)
+             \ \subset\ A\otimes R
+\end{equation}
+と同型である。これは $A$ 上平坦で、正規化は $A\otimes R$ である。
+一次係数への射影は閉埋込みである。特に次が成り立つ。
+\begin{enumerate}
+\item $d_0\ne0$ では正規な五次元錐 $\Spec R$ を得る。
+\item $d_0=0$ では被約環は $R^\natural$、その正規化は $R$ である。
+通常の切片の環は $R^\natural$ と加群 $\tau\C[\tau]$ との自明な平方零拡大である。
+加群への作用は上の直線への制限を通る。従って $Q_{000}$ でも
+切片の冪零部分はこの直線上に正確に支持される。
+\item どの切片も次数付き環のHilbert級数は
+$\displaystyle (1+17z+15z^2)/(1-z)^5$ である。
+一般の $(Q,U)$ に対し、定理\ref{thm:fivefold-general-constant-section}の
+四切断で $C^z_{18}$ から来る点は相異なる三十三個で、
+全切断スキーム $Z_{Q,U}$ でも各点の長さは一である。
+\end{enumerate}
+\end{theorem}
+
+この定理は $C^z_{18}$ を被約構造で取った上での評価について述べている。
+他の大域成分からの寄与を含めた $P_Q$ の被約性は仮定しない。
+
+\subsection{一次係数への射影行列}
+
+チャートの五座標を $x,y,z,r,w$ とし、
+$S=\left(\begin{smallmatrix}x&y\\y&z\end{smallmatrix}\right)$、
+$R_0=(r,w)$ と書く。$F(A_0,m,n,\rho)$ は
+\[
+ S\longmapsto A_0 S A_0^{\mathsf T},\qquad
+ R_0\longmapsto \rho(R_0+(m,n)S)A_0^{\mathsf T}
+\]
+の五次行列を表す。これは式\eqref{eq:fivefold-full-point-stabilizer}の線形部分である。
+歪行列は添字対 $xy,xz,xr,xw,yz$, $yr,yw,zr,zw,rw$ の順で書く。
+一次係数は各対ごとに $x,y,z,r,w$ 順に並べた長さ五十の列で表し、
+行番号を零から付ける。$U_2$ の軌道方向は、対称行列 $B_0$ に対し
+\[
+  Y_{B_0}=(-SB_0S,-R_0 B_0 S),\qquad
+  \Gamma_{B_0}(Q)=(dY_{B_0})Q+Q(dY_{B_0})^{\mathsf T}
+\]
+で与えられる。$Y_{B_0}$ の微分は五座標に関して取る。
+第 $0,1,5$ 行への制限の行列式は符号を除き二であり、
+この三行を零にする射影を $\pi$ とする。
+
+次の有理式を用いる。
+\[
+\begin{gathered}
+ j=\frac{t+b+1}{2b},\quad T=j^2-\frac{1+\gamma}{b},\qquad
+ L=F\left(\begin{pmatrix}1&b\\0&1\end{pmatrix},j-1,1-bj,1\right),\\
+ P=1+b\beta,\quad G=P-j,\quad V=1+2b+b^2\beta-bj,\quad
+ U=\alpha+3b+3b^2+b^3\beta-2b^2j .
+\end{gathered}
+\]
+$D,\xi$ を二つの変数とし、一次係数の歪行列 $J(D,\xi)$ を
+\begin{equation}\label{eq:fivefold-z-jet-list}
+\begin{aligned}
+ J_{xy}&=br,&
+ J_{xz}&=bw+\xi r+(DV-G)x+(V-DU)y,\\
+ J_{xr}&=3Ur,&
+ J_{xw}&=Uw+2Vr-bTx,\\
+ J_{yz}&=(DP-\beta)x+(P-DV)y+\xi w,&
+ J_{yr}&=Uw+2Vr+bTx,\\
+ J_{yw}&=Pr+2Vw,&
+ J_{zr}&=(2G-DV)r+(1-\xi)Tx+bTy+(DU+V)w,\\
+ J_{rw}&=-3bTr,&
+ J_{zw}&=(\beta-DP)r+(1-\xi)Ty+(DV+G+P)w
+\end{aligned}
+\end{equation}
+で定める。一次係数の引戻しは $L^*J=L^{-1}J(L\,\cdot\,)L^{-\mathsf T}$ とする。
+\[
+ \pi L^*J(D,\xi)=Z_0+DZ_1+\xi Z_2,\qquad
+ (W_1,W_2,W_3)=(Z_0+Z_2,\ bZ_0+Z_1,\ bZ_0).
+\]
+右の三列は $b,t$ の多項式で、全次数は順に $2,2,3$ 以下である。
+各列の単項式係数を $V_2,V_2,V_3$ の順に並べ、
+五十行二十二列の行列 $C$ を得る。上記の消去を含む展開で
+\begin{equation}\label{eq:fivefold-z-jet-determinant}
+ \det C_{\mathcal I}=16(\beta-2)(\gamma+1)^2(\alpha\beta-1)d_0
+\end{equation}
+となる。行は順に
+\[
+  \mathcal I=(2,3,6,7,8,10,11,13,15,16,18,19,20,21,25,28,30,31,33,35,46,48)
+\]
+である。これらの恒等式は末尾の検証器で記号計算する。
+
+\begin{lemma}\label{lem:fivefold-z-jet-image}
+$C^z_{18}$ の表示族の一般の移動で評価を $Q$ にしたとき、
+軌道三方向を除いた一次係数は $C\cdot\sigma$ の形である。
+\end{lemma}
+
+\begin{proof}
+式\eqref{eq:fivefold-s-zero-straightened-chart}の $Q$ 座標を符号反転し、
+$(X,Y,-Q,R,W)$ の順にする。これは $e_1,e_4$ の符号付き交換で得る大セルである。
+評価点で $X,Y,R$ が非零の場合、定理\ref{thm:fivefold-z-transport}の対角作用と
+全体倍率により $X=Y=R=1$ の点で考えてよい。
+平行移動でこの点を原点とし、中心化した座標を $x,y,z,r,w$ とする。
+定理\ref{thm:fivefold-s-zero-rational-center}の証明の十括弧を使う。
+移動前の正規化した族の定数と一次係数は、定数を
+\[
+     Q'=(B'-A',I',u',B',J',A',P',G',F',0)
+\]
+と書き、$D'=(I'-B'+2G')/(A'+B'-u')$、$K'=B'-u'D'$ とすれば
+\begin{equation}\label{eq:fivefold-z-local-list}
+\begin{aligned}
+ \mathcal L(Q')=\big(& (B'-A')(x+r),\ (B'-A')w+(I'-K')x+K'(r+y),\\
+ &3u'r,\ 2B'r+u'w,\ (D'P'-F')x+(P'-G')y+K'w,\\
+ &2A'r+u'w,\ P'r+(A'+B')w,\ G'r+(A'+D'u')w,\\
+ &(F'-D'P')r+(P'+D'(A'+B'))w,\ 0\big)
+\end{aligned}
+\end{equation}
+となる。実際、全体倍率を $s$、倍率を掛けた元の $t,u$ を $t',u'$、
+評価点の $W$ を $W_*$ とすると、
+$A'=t'+u'W_*$、$B'=s+u'W_*$、
+$D'=W_*-k$ となる。分母 $A'+B'-u'$ は一般に非零である。
+
+原点安定化群の線形部分を $F_0=F(A_0,m,n,\rho)$ とし、
+$Q'=F_0 Q F_0^{\mathsf T}$ となる向きに取る。一次係数は
+$\pi F_0^*\mathcal L(Q')$ である。
+$A_0$ の第一行を $(a,a')$ とすると、
+$Q'_{rw}=0,\ Q'_{xy}=Q'_{xw}-Q'_{yr}$ から
+\[
+       \gamma-m+n+mn=0,\qquad
+       aa'=\rho\big((n-1)a+(1+m)a'\big)
+\]
+を得る。$\gamma+1\ne0$ なら $m+1,n-1,a,a'$ は全て非零である。
+そこで $a'=ab$、$h=a/\rho$、$j=m+1-h/2$ と取ると、
+$n=1-bj+bh/2$、$h^2/4=T$ となる。第二行を $(ac,a(cb+e))$ と書けば
+\[
+  F_0=a^2 M N L,\qquad
+  M=F\left(\begin{pmatrix}1&0\\c&e\end{pmatrix},0,0,1\right),\quad
+  N=F(I_2,h/2,0,1/h).
+\]
+$Q'$ の全体倍率 $a^4$ と一次係数の引戻しによる倍率 $a^{-2}$ を合わせて
+最後に $a^2$ を掛ければよい。
+
+計算の中間式を示す。
+$Q_L=LQL^{\mathsf T}=(b,1,U,V,0,V,P,G,\beta,-bT)$ であり、
+$\widehat Q=NQ_L N^{\mathsf T}$ は $Q'$ と同じ記法で
+\[
+\begin{gathered}
+  \hat u=U/h,\quad \hat A=V/h-b/2,\quad \hat B=V/h+b/2,\quad \hat G=G/h-1/2,\\
+  \hat P=P/h,\quad \hat F=\beta/h,\quad \hat I=1,\quad \hat J=0
+\end{gathered}
+\]
+となる。
+\[
+ D=\frac{D'-c}{e},\qquad H_1=\frac{c(\hat A-D\hat u)}{e},\qquad
+ \xi=2H_1+\frac{2(G-DV)}h
+\]
+と置くと、式\eqref{eq:fivefold-z-local-list}から
+\begin{equation}\label{eq:fivefold-z-jet-identity}
+ hN^*M^*\mathcal L(M\widehat Q M^{\mathsf T})
+    +\tfrac h2\Gamma_{\operatorname{diag}(1,0)}(Q_L)
+       =J(D,\xi)
+\end{equation}
+を得る。検算には $M$ の引戻しで
+\[
+ \hat I=D\left(\frac{2c-1}{e}\hat u+\hat A+\hat B\right)
+    -\frac{2c-1}{2e}(\hat A+\hat B)+\frac{\hat B-\hat A}{2e}-2\hat G
+\]
+を使う。これは $D'=c+eD$ を解いた式である。
+線形部分は $U_2$ を正規化するから補正項は $L$ で引き戻すと $\pi$ により消える。
+従って求める一次係数は $(a^2/h)(Z_0+DZ_1+\xi Z_2)$ である。
+$b\ne0$ では三列 $Z_i$ と $W_i$ は可逆な列変換で移り合うため主張を得る。
+\end{proof}
+
+\subsection{射影の中心と微分条件}
+
+\begin{lemma}\label{lem:fivefold-z-center}
+$d_0=0$ 上で $C$ の核は一次元であり、次の曲線の $s=0$ での接ベクトル $v_*$ で張られる。
+\[
+\begin{gathered}
+ B_*=\frac{\alpha-1}{\beta-1},\qquad
+ T_*=-\frac{2\alpha\beta-\alpha-\beta}{\beta-1},\qquad
+ e_*=\frac{(1-\alpha\beta)(\alpha-1)}{2(\beta-1)^2},\\
+ \sigma(B_*+s e_*,T_*-s\beta e_*;\ 1,1+s\beta B_*,s).
+\end{gathered}
+\]
+その点を $p_*$ とする。$A$ 上の線形座標変換で錐を保ちながら
+$(p_*,v_*)$ を $(p,v)$ に移せる。
+$Q_{000}$ において $C p_*$ は命題\ref{prop:fivefold-bilinear-rank}の $K$ の外にある。
+\end{lemma}
+
+\begin{proof}
+$d_0=0$ を代入して $C v_*=0$ を確認する。
+式\eqref{eq:fivefold-z-jet-determinant}は原点で単純零なので階数は二十一である。
+以下、必要に応じて近傍を縮小する。$b,t$ 平面のアフィン変換で
+$(B_*,T_*)$ を原点へ、$(e_*,-\beta e_*)$ を $(1,0)$ へ移せる。
+さらに $l_2$ を $l_2-l_1-\beta B_*l_3$ に取り替えればよい。
+この操作は式\eqref{eq:fivefold-z-scroll}の単項式の線形変換である。
+実際、三次ブロックは二次以下のアフィン単項式も含む。
+逆も同様であり、必要な分母は原点で単元である。
+
+最後の検査では $Q_{000}$ で $C p_*$ を従来の二十二法方向と
+$U_2$ 三方向に分解する。法座標 $x_5$ は $-1$ であり、$K$ では恒等的に零である。
+\end{proof}
+
+以下、座標を上の $(p,v)$ に直して用いる。
+$R_1$ において $q=l_3$、$u_0=l_1$ をアフィン表示で取ると
+\[
+ q(p)=0,\quad\partial q=1,\quad u_0(p)=1,\quad\partial u_0=0.
+\]
+$d_0=0$ での核と二十二次小行列式から、$C$ の行が生成する加群は
+\begin{equation}\label{eq:fivefold-z-linear-module}
+             A\otimes R^\natural_1 + A d_0 q
+\end{equation}
+である。実際、各行はこの自由加群に属し、$\mathcal I$ の行の
+この自由加群での行列式は元の行列式から $d_0$ を除いたものの単元倍である。
+
+\begin{lemma}\label{lem:fivefold-z-derivative}
+$R^\natural$ は一次で生成される。各 $n\ge1$ について
+\[
+           R_n=R^\natural_n\oplus\C q u_0^{n-1}.
+\]
+式\eqref{eq:fivefold-z-linear-module}で生成される $A$ 代数は
+式\eqref{eq:fivefold-z-relative-subalgebra}の右辺に等しい。
+この環に対して $A\otimes R$ は有限である。
+\end{lemma}
+
+\begin{proof}
+二次で $\dim R_2=115$ であり、
+$R^\natural_1$ 内の全積の張る空間の次元は $114$ である。
+この階数は検証器で $Q_{000}$ の $v_*$ を消す二十一次元空間の基底を取り、
+重複を許す二百三十一個の積を単項式で展開して整数上で確認する。
+座標を直しても変わらない。従って $\partial(q u_0)=1$ より
+$R^\natural_2$ はこの積で張られる。特に $q^2$ と
+$q f$（$f\in R^\natural_1,\ f(p)=0$）はこの中にある。
+任意の一次生成元の積で $q$ が二つ以上あれば $q^2$ を置き換え、
+一つ残れば $f=f(p)u_0+(f-f(p)u_0)$ を使う。
+これで $q u_0^{n-1}$ 以外は $R^\natural_1$ の積で張られる。
+その例外の微分は一である。残りの主張はこの直和と $q^2\in R^\natural$ による。
+\end{proof}
+
+\subsection{相対環と特殊化の証明}
+
+\begin{proof}[定理\ref{thm:fivefold-z-general-fiber}の証明]
+まず相対切片が被約で純八次元であることを示す。
+七変数の線形枠と三変数の定数標準形から $W_0$ への写像
+\[
+                 (F_0,Q)\longmapsto F_0 Q F_0^{\mathsf T}
+\]
+は恒等枠で微分の行列式が符号を除き四であり、任意の枠でエタールである。
+従ってこの写像による $C^z_{18}\to W_0$ の引戻しは被約で純十八次元である。
+一方、枠による逆変換の後で命題\ref{prop:fivefold-general-constant-fiber}を使うと、
+この引戻しは枠空間、$U_2$、相対切片の直積であり、主張を得る。
+
+補題\ref{lem:fivefold-z-jet-image}で用いた表示条件は
+六パラメータ族と群元を動かすパラメータ空間の非空開で成立する。
+実際、評価点は群元により大セルの一般点を取れ、対角正規化後の族の
+パラメータも一般に取れる。これらの条件は、原点を固定する群の作用を
+移したテンソルにさらに施しても、その表示のまま維持できる。
+従ってこの表示を許す点の集合は $C^z_{18}$ で稠密な構成可能集合であり、
+上のエタール引戻しの各成分でも稠密である。
+一次への射影像の閉包は、補題\ref{lem:fivefold-z-jet-image}より
+$\Spec(A\otimes R)$ から行列 $C$ により与えられる像に含まれる。
+この像は補題\ref{lem:fivefold-z-derivative}より閉で、式\eqref{eq:fivefold-z-relative-subalgebra}の
+右辺を座標環とする既約八次元スキームである。
+相対切片からの射影も命題\ref{prop:fivefold-general-constant-fiber}の
+重み二同士の積の消去により有限である。
+よって相対切片の各成分がこの像全体を支配する。
+
+重み三の式の $y$ 係数行列 $M(x)$ を考える。
+ここでは従来の法座標の基底を $Q_{000}$ の近傍に延長してよい。
+一次軌道の異なる補空間へは $U_2$ による多項式同型で移れ、
+一次座標同士は線形変換で移り合う。
+補題\ref{lem:fivefold-z-center}により $Q_{000}$ での $C p_*$ で $M(x)$ は階数三を持つ。
+この三次小行列式が単元となる開では、$y$ を $x$ の正則関数として一意に復元できる。
+従ってこの非空開で相対切片からの射影は閉埋込みであり、
+相対切片が被約であることから像と同型になる。
+各成分が像を支配したので、相対切片は整で、射影は有限双有理である。
+
+ここで $\mathcal T=A\otimes R$ とし、$C$ の行で生成される環を $\mathcal B'$ と書く。
+$\mathcal T$ は正規で、$d_0$ を可逆にしたとき $\mathcal B'$ と一致する。
+従って相対切片の環は $\mathcal B'$ と $\mathcal T$ の間の部分環である。
+$d_0=0$ の底の一般点においても $C p_*$ で上の三次小行列式は非零である。
+ここでは一次座標の $v_*$ 方向微分が零なので、
+正則な復元式により $y$ の微分も零になる。
+各 $y$ は $\mathcal T$ の斉次元であり、微分の消滅は
+整域 $A/(d_0)$ の上に延長する。従って補題\ref{lem:fivefold-z-derivative}より
+$y\in\mathcal B'$ である。これで相対環の等式と正規化が従う。
+
+各正次数の加群は
+\[
+      \mathcal B_n=(A\otimes R^\natural_n)\oplus A d_0 q u_0^{n-1}
+\]
+と自由なので、平坦性を得る。$d_0=0$ の点でテンソル積を取ると、
+第二項は一次元のまま残り、二つの第二項の積は $q^2\in R^\natural$ により零になる。
+第一項による作用は $\partial(q u_0^{n-1} f)=f(p)$ より直線への制限である。
+第一項は部分環なので自明な平方零拡大を得る。
+この被約環と $R$ は同じ商体を持つ。実際、
+$p$ で消える零でない $f\in R^\natural_1$ について $q f\in R^\natural$ である。
+従って正規化は $R$ である。
+
+最後に
+\[
+ \dim R_n=\sum_{k=0}^n(n-k+1)\binom{2n+k+2}{2}
+         =\frac{(n+1)(n+2)(33n^2+43n+12)}{24}
+\]
+からHilbert級数と次数三十三が従う。
+$d_0\ne0$ のとき一次への射影で $\PP(E)$ を埋め込む完全線形系を得るから、
+一般の四切断は横断的で三十三点からなる。
+全Poissonスキームが $C^z_{18}$ 上で正則でない閉集合は
+定理\ref{thm:fivefold-s-zero-eighteen}より次元十七以下である。
+この集合は枠と $U_2$ と重み作用で不変なので、上のエタール引戻しと
+ファイバー次元定理より、一般の $Q$ で切片内の対応部分は次元四以下である。
+従って一般の射影四切断はこの部分を避ける。
+残る各点で全Poissonスキームは $C^z_{18}$ と局所的に一致するので、
+全切断の局所長も一である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-z-Q000-ring}
+式\eqref{eq:fivefold-z-relative-subalgebra}の相対正規化の導手は
+$d_0=0$ 上の直線 $\tau p$ の定義イデアルである。
+$C^z_{18}$ 自身の $Q_{000}$ での完成局所環は整域であり、
+接次元三十五、重複度三十三、深さ十四である。スキームとしての接錐は
+\[
+            \A^{13}\times B_{Q_{000}}(C^z_{18})
+\]
+である。この接錐には平方零部分がある。
+\end{corollary}
+
+\begin{proof}
+各次数での直和により、正規化を元の環で割った加群は
+$\tau(A/(d_0))[\tau]$ であり、作用は直線への制限を通る。
+従ってこの加群の零化イデアルが記載した導手となる。
+
+定理の証明で用いたエタール引戻しと $U_2$ による分離から、
+完成局所環は $\mathcal B$ の原点での完成に十個の形式変数を加えたものである。
+$\mathcal B$ は一次で生成されるので、その原点の極大イデアルの $j$ 乗の
+次数 $n$ 部分は、$\mathfrak a=(\alpha,\beta,\gamma)$ として
+$\mathfrak a^{\max(j-n,0)}\mathcal B_n$ である。
+各 $\mathcal B_n$ が $A$ 上自由なため、付随次数環は
+$(\mathcal B/\mathfrak a\mathcal B)\otimes_\C \C[T_1,T_2,T_3]$ である。
+これで接錐の表示を得る。Hilbert級数は
+$(1+17z+15z^2)/(1-z)^{18}$ となり、一次の次元と重複度が従う。
+正規化 $\mathcal T$ の原点の付随次数環は同様に $R[T_1,T_2,T_3]$ で整域である。
+また原点の上には原点しかない。実際 $q^2\in R^\natural$ なので
+$q$ も零に限られる。従って有限な単射 $\mathcal B\subset\mathcal T$ を
+原点で完成しても単射であり、右辺の完成が整域であるため左辺も整域となる。
+
+最後に $\mathcal B/\mathfrak a\mathcal B$ では $u_0$ が非零因子となる。
+被約環上では整域性、平方零加群上では $\tau$ 倍の単射性による。
+$u_0$ で割ると平方零加群の一次の元が非零のまま残り、
+極大イデアルで零化されるため、特殊切片の深さは一である。
+平坦性により底の三変数が正則列となることと、十個の平滑方向から
+深さ $1+3+10=14$ を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-z-degree-test}
+一般の $(Q,U)$ に対し $Z_{Q,U}$ の長さが三十三であること、
+その幾何点数が三十三であること、および $W_0$ を含む十八次元成分が
+$C^z_{18}$ だけであることは同値である。
+この場合、$q_*$ を通る十八次元成分も $C^z_{18},C^\Omega_{18}$ の二つに尽きる。
+\end{corollary}
+\begin{proof}
+定理\ref{thm:fivefold-general-constant-section}により他の十八次元成分が
+$W_0$ を含めば、一般の四切断には上の三十三点と異なる点が現れる。
+逆に唯一なら、全ての点が上の三十三点である。
+最後の主張は定理\ref{thm:fivefold-qstar-dim18-trichotomy}による。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-z-one-weight}
+命題\ref{prop:fivefold-general-constant-fiber}の全正模型で $x\in U$ を課した
+重み付き斉次環を $T_{Q,U}$ とする。すなわち、四つの一次式の消去後に
+重み一の十八変数と重み二の三変数を用い、全正模型の式を課す。
+一般の $(Q,U)$ に対し、次の条件も系\ref{cor:fivefold-z-degree-test}の条件と同値である。
+\[
+        \text{ある整数 } n\ge2 \text{ で }\ \dim (T_{Q,U})_n\le 33 .
+\]
+特に、一般の式を分母が可逆な範囲で特殊化した一組について、
+標数零または法素数でこの上界を一つの重みに証明すれば十分である。
+特殊化での全幾何点の復元やそれぞれの持ち上げを必要としない。
+\end{proposition}
+
+\begin{proof}
+$X=\PP(E)$ での一般の四切断を $Z^z$ と書く。
+制限 $H^0(X,\OO_X(2))\to H^0(Z^z,\OO_{Z^z}(2))$ は全射である。
+実際、四本の一次式のKoszul分解を二次だけ捻ると、左から現れるのは
+$\OO_X(-2),\OO_X(-1),\OO_X,\OO_X(1),\OO_X(2)$ の直和である。
+初めの二束は底への全高次順像と零次順像が零であり、
+他の三束は高次順像が零で零次順像が非負の直線束の直和となるから、
+いずれも高次コホモロジーは消える。$R$ は一次で生成されるので
+周囲の二次多項式からも全射である。全点で非零の一次式の冪を掛けると
+任意の $n\ge2$ で全射を得る。
+
+また $X$ の斉次イデアルは二次二項式で生成される。
+三つのブロックに対応する変数を、それぞれ $l_i$ と三斉次座標の
+二次または三次の単項式の積に送る。単項式の像が等しければ、
+因子をブロックごとに同じ順に並べた上で、それぞれの因子の中の
+斉次座標の文字を二因子間で一つずつ交換して移り合える。
+この各交換が二次二項式である。単項式の同じ像ごとに係数を集計すれば、
+核の全ての元がこれらで生成される。
+さらに $d_0\ne0$ では $y$ は $x$ の二次式として書ける。
+
+従って $(T_{Q,U})_n$ の次元が三十三以下なら
+$Z^z$ への制限は同型である。上の二次二項式と $y$ のグラフの式に
+任意の一次座標 $x_i$ の $n-2$ 乗を掛けると、全て $(T_{Q,U})_n$ で零になる。
+$Z_{Q,U}$ は $x_i\ne0$ の開集合で覆われるので、そこで既知のグラフの式が
+スキームとして成り立つ。よって $Z_{Q,U}=Z^z$ である。
+逆にこの等式が成り立てば十分高い重みで次元は三十三になる。
+実際、$T_{Q,U}$ は一次変数の多項式環上の有限次数付き加群であり、
+その付随層は一次への射影による直像で長さ三十三を持つ。
+特殊化については固定重みの関係行列の階数が一般点で減少しないことを用いる。
+\end{proof}
+
+\paragraph{計算の範囲.}
+\path{scripts/verify_fivefold_z_general_fiber.py} は直線化した十括弧から
+式\eqref{eq:fivefold-z-local-list}を再計算し、枠の微分と分解、
+式\eqref{eq:fivefold-z-jet-identity}、射影行列とその小行列式、
+中心の式、$K$ からの除外および積の階数を有理数上で検査する。
+\path{certificates/fivefold_z_general_fiber.json} に照合値を置く。
+全切断 $Z_{Q,U}$ の長さの上界はこの計算に含まれない。

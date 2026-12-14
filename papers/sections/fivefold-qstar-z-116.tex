@@ -1,0 +1,59 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.66
+\subsection{特殊評価ファイバー上の二つの平面}
+\label{subsec:fivefold-qstar-z-116}
+
+\begin{lemma}\label{lem:fivefold-qstar-z-116}
+全ての $a,b\in\C$ に対して
+\[
+ q_*+aE_{115}+b(E_{116}+E_{118}),\qquad
+ q_*+aE_{70}+b(E_{69}-E_{89})
+\]
+はいずれも $C^z_{18}$ に属する。
+\end{lemma}
+
+\begin{proof}
+定理\ref{thm:fivefold-qstar-z-chart}の射影 $\pi$、点 $f$、
+写像 $R$ と微分行列 $A$、右逆 $U$ を用いる。射影先の $116$ 番方向を
+$\epsilon_{116}$ と書く。まず $P_{115}$ でのエタール局所逆写像に
+$\pi P_{115}+l\epsilon_{116}$ を入れたグラフを求める。
+
+作用 $\lambda(s)$ の重み $r_j=4d_j+\chi_j$ は最大十八、$r_{116}=2$ である。
+従って $P_{115}$ でのグラフの $j$ 番成分で正次数の項 $l^k$ が残るのは
+$r_j=2k$ の場合に限り、その係数は $f$ で計算できる。
+実際、$f$ での局所逆写像に $\pi f+l\epsilon_{116}$ を入れた係数は
+$\lambda(s)f$ に移すと $s^{r_j-2k}$ 倍になり、各係数は $s=0$ でも正則である。
+
+$f$ で必要な係数を次の有限再帰で求めた。$1\le k\le9$ について
+\[
+ b_k=[l^k]R\left(\sum_{i<k}l^i u_i\right),\qquad
+ u_k=U(\delta_{k1}\epsilon_{116}-\pi b_k),\qquad c_k=b_k+A u_k
+\]
+とする。$R$ の一次部分は $A$ なので、これで射影先は各次数まで
+$\pi f+l\epsilon_{116}$ となり、$c_k$ は求めるグラフの $k$ 次係数である。
+有理数上での計算結果は
+\[
+     \sum_{j\,:\,r_j=2k} (c_k)_j E_j
+       =\begin{cases}
+          E_{116}+E_{118}& k=1,\\
+          0 & 2\le k\le9 .
+        \end{cases}
+\]
+計算では六パラメータのうち変位が生じるのは置換後の $c,u$ のみであり、
+この二変数については置換後の族がアフィン一次である。
+従って $b_k$ は、これに Lie 作用の指数を $k$ 次まで掛けて得られる。
+
+以上より $P_{115}$ におけるグラフは
+$P_{115}+l(E_{116}+E_{118})$ に一致する。
+この直線に沿って成分の方程式が形式的に消えるから、多項式としても消える。
+三つの非定数項の Euler 係数次数は一なので、同次数による作用と閉性から
+第一の平面全体が得られる。
+命題\ref{prop:fivefold-E-zero-qstar-stabilizer}の $g_W$ の引戻しは $q_*$ を保ち、
+$E_{70}, E_{69}-E_{89}$ をそれぞれ
+$\sqrt{-1}E_{115},\sqrt{-1}(E_{116}+E_{118})$ に移すので、
+第二の平面についても従う。
+\end{proof}
+
+\path{scripts/verify_fivefold_qstar_z_116.py} は射影と右逆を再構成し、
+九段の再帰と $g_W$ の作用を検査する。各 $u_k,c_k$ の全非零係数は
+\path{certificates/fivefold_qstar_z_116.json} に置く。

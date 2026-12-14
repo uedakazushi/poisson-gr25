@@ -1,6 +1,6 @@
 # 根基文字共有トーラス成分の定数交叉
 
-2026-12-12 / v0.65。証明の正本は `papers/sections/fivefold-brho-constants.tex`。
+2026-12-14 / v0.66。証明の正本は `papers/sections/fivefold-brho-constants.tex`。
 対象は既知の真正な十五次元成分 `C^{bρ}_{15}` と通常の定数空間 `W0` の交叉。
 
 ## 到達点
@@ -18,7 +18,7 @@
 
 `Q000` では `Ψ=0, ∂Ψ/∂J=−1` なので交叉の平滑点。
 `A=I=J=1`、他係数零では `Ψ=1` なので全 `W0` は含まない。
-本節の系は基礎四十成分内の通常定数交叉を集計する。[追加二S型](fivefold_s_torus_components.md)・[S3型](fivefold_p1_complete_local.md)・[S4/S5型](fivefold_s_fixed_decomposition.md)・[十八次元成分](fivefold_s_zero_component.md)・[第三の十四次元成分](fivefold_qstar_open_rays.md)・[短根の十五次元成分](fivefold_ab_component.md)・[トーラス固定の三成分](fivefold_rank_two_tori.md) はいずれも全W0を含む。これらと [定数交叉がΩ8の十八次元成分](fivefold_qstar_omega18.md) を加えた[認証済み52成分](topics/fivefold.md)のうち、Q000を含むものは47個、全W0を含むものは42個である。一般階数四の51成分が共通点 q* を通る。
+本節の系は基礎四十成分内の通常定数交叉を集計する。[追加二S型](fivefold_s_torus_components.md)・[S3型](fivefold_p1_complete_local.md)・[S4/S5型](fivefold_s_fixed_decomposition.md)・[十八次元成分](fivefold_s_zero_component.md)・[第三の十四次元成分](fivefold_qstar_open_rays.md)・[短根の十五次元成分](fivefold_ab_component.md)・[トーラス固定の三成分](fivefold_rank_two_tori.md) はいずれも全W0を含む。これらと [定数交叉がΩ8の十八次元成分](fivefold_qstar_omega18.md)・[定数交叉がV(Δ)の十四次元成分](fivefold_a3b_component.md) を加えた[認証済み53成分](topics/fivefold.md)のうち、Q000を含むものは47個、全W0を含むものは42個である。一般階数四の52成分中51成分が q* を通る。
 
 ## 全族上界と次元下界
 
@@ -92,7 +92,7 @@ https://stacks.math.columbia.edu/tag/0C2E
 ほか五十成分が各一枝以上を与える。
 忠実平坦な完成によって異なる大域極小素からの枝は混ざらないので、
 **全Poisson完成環の被約台は少なくとも五十二個の形式既約成分を持つ**。
-rank2のGaussian成分は `q*` を通らず、この数には含まない。
+rank2のGaussian成分と定数交叉がV(Δ)の十四次元成分は `q*` を通らず、この数には含まない。
 この下界は全33法137式の準素分解に課す必要条件である。
 
 次の問題は成分全体の正規化とその導手、一般有限安定化商・全同型条件。

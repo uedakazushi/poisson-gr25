@@ -1,12 +1,12 @@
 % !TeX root = ../poisson-gr25.tex
-% 2026-12-12 / v0.64
+% 2026-12-14 / v0.66
 \section{六様体の成分表と混合尽性の範囲}\label{sec:sixfold-overview}
 
 第\ref{part:common}部の基本成分を含め、全方向の成分性を認証した結果を述べる。
-以下の三十四という数は下界であり、固定部分や真に含まれる部分族の個数を加えたものではない。
+以下の三十六という数は下界であり、固定部分や真に含まれる部分族の個数を加えたものではない。
 
-\begin{theorem}[三十四の相異なる既約成分]\label{thm:main-count}
-$\Pois(\Gr(2,5))$には次の34個の相異なる既約成分がある。
+\begin{theorem}[三十六の相異なる既約成分]\label{thm:main-count}
+$\Pois(\Gr(2,5))$には次の36個の相異なる既約成分がある。
 \begin{enumerate}
 \item 表\ref{tab:bd}の17個の$r$型成分：27次元1個、25次元4個、24次元12個。
 \item $\Crat$、$\mathcal C_{\mathrm{ref}}=R(\Crat)$、$\mathcal C_+$、$\mathcal C_-$の四成分。
@@ -56,6 +56,8 @@ $\C[[u_1,\ldots,u_{26},d]]/(d^2)$、唯一成分・一般重複度2と決定す�
 一般点で全Poissonスキームは正則、一般階数6、一般 $G,H$ 軌道次元は21,22である。
 一般安定化群の単位成分は $\mathbb G_a^3$ で、型 $(3,3)$ だが、
 階数1の行列の射影軌跡に孤立点がないことで $C_{26,\mathbb G_a^3}$ と区別する。
+\item 安定化代数の階数一の射影軌跡が三点となる26次元二成分。
+一般階数は6で、一般 $G,H$ 軌道次元は21,22である。
 \end{enumerate}
 $\Crat$と$R(\Crat)$は$\operatorname{Cone}\Gr(5,10)$に線形同型である。
 $\mathcal C_\pm$は二つの126次元既約表現内に含まれ、
@@ -76,7 +78,7 @@ Cremmer--Gervais型の順向き・逆向きの点はそれぞれ$\mathcal C_-$�
 第\ref{sec:nonreduced-component}節、
 第\ref{sec:mixed-rank-six-27}節、第\ref{sec:mixed-rank-six-25}節、
 第\ref{sec:pj-half-four-smooth}節、第\ref{sec:pj-half-two-component}節、
-第\ref{sec:pj-half-one-component}節、第\ref{sec:sixfold-q30-new-component}節に置く。
+第\ref{sec:pj-half-one-component}節、第\ref{sec:sixfold-q30-new-component}節、第\ref{sec:sixfold-ga3-three-points}節に置く。
 
 \paragraph{純部分と固定部分。}
 定理\ref{thm:pure-exhaustiveness}により
@@ -112,7 +114,8 @@ Cremmer--Gervais型の順向き・逆向きの点はそれぞれ$\mathcal C_-$�
 五次初期条件から得る上界27を、四線形式の切断で26へ下げる。
 第\ref{sec:sixfold-q30-dimension}節で全局所次元26と非Cohen--Macaulay性を確定し、
 第\ref{sec:sixfold-q30-candidates}節と第\ref{sec:sixfold-q30-new-component}節で、
-上記34成分中の通過成分が $C_{26,\mathbb G_a^3}$ と $C_{26,*}$ に限られることを示す。
+初めの34成分中の通過成分が $C_{26,\mathbb G_a^3}$ と $C_{26,*}$ に限られることを示す。
 両成分はこの点で正則で、通常の交叉は正則25次元である。
+定理\ref{thm:sixfold-ga3-three-points}でさらに少なくとも一つの通過成分を得る。
 これらの指定点での全局所解析と、混合成分全体の尽性は別の段階である。
 \par

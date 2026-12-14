@@ -14,6 +14,14 @@
 | 一般局所環・交叉 | `verify_fourfold_cubic_nine_local.py`、`verify_fourfold_cubic_nine_intersection.py`、`verify_fourfold_intersection_thickness.py` |
 | rank≤2の尽性 | `verify_fourfold_rank_two_degree.py` から定数因子・純二次・低次補正の検証器へ進む |
 
+## 三重根の二つの七次元軌道
+
+```sh
+python scripts/verify_fourfold_affine_cube_crossings.py
+```
+
+[検証器](../../scripts/verify_fourfold_affine_cube_crossings.py) と [証明書](../../certificates/fourfold_affine_cube_crossings.json) で両切片と局所交叉の計算を確認する。[主張と証明の範囲](../../notes/fourfold_affine_cube_crossings.md) は q₋ と q₊ の軌道である。生成と通常照合を行った。
+
 ## 通常照合のコマンド
 
 着手課題に必要な検証器を選ぶ。これは一括実行を必須とする順序ではない。

@@ -1,6 +1,6 @@
 # 五様体の基礎十九成分の共通定数退化
 
-2026-12-12 / v0.65
+2026-12-14 / v0.66
 
 ## 確定した結論と適用範囲
 
@@ -37,7 +37,7 @@ Q_{\alpha,\beta,\gamma}
 18\le\dim_{Q_{0,0,0}}\mathcal P_5\le24
 \]
 
-を得る。[短根の新成分](fivefold_ab_component.md) を含む [認証済みの52成分](topics/fivefold.md) のうち、Q000を通るものは47個、全W0を含むものは42個である。一般階数四の51成分は全てq*を含む。一般階数二のGaussian成分はq*を含まない。未知成分の全捕捉は未決である。
+を得る。[短根の新成分](fivefold_ab_component.md) を含む [認証済みの53成分](topics/fivefold.md) のうち、Q000を通るものは47個、全W0を含むものは42個である。一般階数四の52成分のうち51成分がq*を含む。[残る一成分](fivefold_a3b_component.md) は定数交叉がV(Δ)であり、Δ(q*)=1なのでq*を含まない。一般階数二のGaussian成分はq*を含まない。未知成分の全捕捉は未決である。
 
 [E型の16次元二成分](fivefold_e_zero_constants.md) はQ000を含まず、通常の定数交叉は順にΞ6、Ω8である。[q*の17次元成分](fivefold_qstar_local.md) と [第二の18次元成分](fivefold_qstar_omega18.md) も通常の定数交叉はΩ8であり、Q000を含まない。L/V/L′の通常の定数交叉はΞ8である。[E/E′の優越評価とFの十次交叉](fivefold_ef_constants.md)・[旧S型の六次交叉](fivefold_brho_constants.md) も決定済みである。E′のQ000包含には全126係数の有理退化、L′には正fiberの原点への閉包も独立の証人となる。
 
