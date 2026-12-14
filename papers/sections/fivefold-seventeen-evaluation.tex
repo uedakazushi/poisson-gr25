@@ -1,0 +1,205 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.68
+\section{二つの十七次元成分の評価と交わり}
+\label{sec:fivefold-seventeen-evaluation}
+
+定理\ref{thm:fivefold-kernel-components}、\ref{thm:fivefold-seventh-component}のうち、
+式\eqref{eq:fivefold-kernel-canonical-tensor}、
+\eqref{eq:fivefold-affine-exponential-family}に対応する被約成分を
+$C_K=\mathcal C^K_{17}$、$C_G=C^{\mathbb G_a}_{17}$ と略す。
+括弧の順を
+\[
+ ab,ac,bc,ad,ae,bd,be,cd,ce,de
+\]
+とし、原点での値を順に $A,B,C,D,E,F,G,H,I,J$ と書く。
+$\Delta=B^2-4AC\ne0$ なら $\operatorname{GL}_2$ の作用で
+$(A,B,C)=(0,1,0)$ とできる。この正規化の後で、次の三係数を零に取る。
+ここで $[z]$ は一次単項式 $z$ の係数である。
+\begin{equation}\label{eq:fivefold-seventeen-gauge}
+ [b]\{b,c\},\qquad
+ \bigl([b]\{a,c\}-2[a]\{a,b\}\bigr)/2,\qquad [b]\{a,b\}.
+\end{equation}
+
+\begin{theorem}\label{thm:fivefold-seventeen-evaluation}
+$\Delta\ne0$ の全域で、水平評価の三次元と評価を保つ三次元の
+平滑因子を除くと、両成分は以下のグラフで尽くされる。
+いずれも評価 $D,\ldots,J$ を保ち、$L=[b]\{d,e\}$ とする。
+
+$C_K$ では $r,m,v,L$ は自由である。
+$h=H+2G,\ j=E+2F$ とおくと、全括弧は
+\begin{align*}
+ \{a,b\}&=ra,\quad \{a,c\}=1+2rb,\quad\{b,c\}=rc,\\
+ \{a,d\}&=D-ma+2rDb,\\
+ \{a,e\}&=E+(rh-v)a+(m+2rj)b-rDc+rd,\\
+ \{b,d\}&=F+(rha-mb+3rDc-rd)/2,\\
+ \{b,e\}&=G+(3rIa+vb+rjc+re)/2,\\
+ \{c,d\}&=H-rIa+(2rh-v)b+(m+rj)c-re,\\
+ \{c,e\}&=I+2rIb+vc,\\
+ \{d,e\}&=J+Pa+Lb+Qc-(rh+v/2)d+(rj-m/2)e+T(ac-b^2),
+\end{align*}
+ただし
+\begin{align*}
+ P&=-rh^2+hv/2-3mI/2+rIj,\\
+ Q&=rhD-mj/2+3Dv/2-rj^2,\\
+ T&=-mv+r(-hm-2rhj+2rDI+vj-L).
+\end{align*}
+$C_G$ では $x,y,M,N,L$ の間に関係式 $FM+GN=0$ が一本だけあり、
+\begin{align*}
+ \{a,b\}&=\{b,c\}=0,\quad \{a,c\}=1,\\
+ \{a,d\}&=D+xa,\qquad \{a,e\}=E+ya,\\
+ \{b,d\}&=F,\qquad\qquad\ \{b,e\}=G,\\
+ \{c,d\}&=H-xc,\qquad \{c,e\}=I-yc,\\
+ \{d,e\}&=J+Pa+Lb+Qc+Md+Ne+T(ac-b^2),\\
+ P&=HM+IN-yH+xI,\quad Q=-DM-EN-yD+xE,\\
+ T&=-xM-yN.
+\end{align*}
+各固定評価上で、両グラフの一次部への射影は線形空間への同型である。
+通常のスキーム論的交わり $C_K\cap C_G$ は平滑十四次元で、
+正規化後は $r=m=v=x=y=M=N=0$、すなわち定数項以外には
+$\{d,e\}$ の $Lb$ だけを許す。
+\end{theorem}
+
+\begin{proof}
+$S=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$ とおく。
+水平評価は二元二次形式の判別式非零軌道なので、原点を保つ
+$S\mapsto RSR^{\mathsf T}$ での正規化はエタール局所的に選べる。
+さらに $U=\left(\begin{smallmatrix}f&g\\g&k\end{smallmatrix}\right)$ に対する
+$S\mapsto S(1+US)^{-1}$ の引戻しは原点での一次微分が恒等であり、
+水平括弧の一次部に
+\[
+ (ga+kb,\ 2fa+4gb+2kc,\ fb+gc)
+\]
+を加える。従って式\eqref{eq:fivefold-seventeen-gauge}は $(f,g,k)$ だけ移動し、
+評価を保つ $\mathbb G_a^3$ 因子が大域的に分離する。
+いずれも大域自己同型の作用であり、両成分を保つ。
+ゆえに残る切片は被約純十一次元である。
+
+稠密族の計算では上記 $\mathbb G_a^3$ を除いた後、
+\ref{sec:fivefold-affine-moduli}節のアフィン変換
+\[
+ S'=RSR^{\mathsf T}+R_0,\qquad
+ (d',e')=\rho(d,e)R^{\mathsf T}+\eta S'+\zeta
+\]
+とスカラー倍だけを考えればよい。実際、基底の分数線形変換で
+原点の像が有限なものは原点の像への平行移動と原点安定化群に分解でき、
+後者は線形変換と上記の対称行列による変換の積である。
+根基方向の自由度は表示の $\rho,\eta,\zeta$ で尽くされる。
+従って稠密開集合で引戻しの最後に上記の三次元作用を置ける。
+両族のアフィン変換後の水平括弧は定数と
+$(ra,2rb,rc)$ の和であり、水平評価を正規化すれば既に切片に入る。
+
+$C_K$ では式\eqref{eq:fivefold-kernel-canonical-tensor}の補正後の
+ファイバー座標を同じ線形変換 $\rho R^{\mathsf T}$ で移す。
+得られる座標 $\tilde d,\tilde e$ は $d,e$ に $a,b,c$ のアフィン式を加えたものである。
+同式の水平・混合線形括弧はこの同時変換で共通の行列式倍となり、
+水平評価の正規化により中心は $a=b+1/(2r)=c=0$ となる。
+従って $r\ne0$ で混合六括弧および最後の括弧は順に
+\[
+ (0,r\tilde d,-r\tilde d/2,r\tilde e/2,-r\tilde e,0),\qquad
+ T(ac-b^2-b/r)+k_0
+\]
+となる。混合評価を指定すると二つの補正式は
+\[
+ \tilde d=d+ha+mb/r-Dc-2F/r,\qquad
+ \tilde e=e+Ia+vb/r-jc+2G/r
+\]
+となる。最後の定数項と $b$ 係数を指定して元に戻すと、
+$k_0=J-DI+EH-4FG+(Gm-Fv)/r$ と定理の式を得る。
+これらの補正式自体を大域自己同型として用いてはいない。
+
+$C_G$ では水平括弧が定数なので正規化後の $R$ は対角または反対角となる。
+式\eqref{eq:fivefold-affine-exponential-family}に上のアフィン変換を施すと、
+混合括弧は表示の形を保ち、最後の括弧の二次部は $ac-b^2$ の倍数となる。
+$P,Q,T$ を未定係数とした Jacobi 恒等式のうち
+$(a,d,e),(b,d,e),(c,d,e)$ の三本からそれぞれ
+\begin{gather*}
+ Dy-Ex+DM+EN+Q+a(T+xM+yN)=0,\qquad FM+GN=0,\\
+ -Hy+Ix+HM+IN-P-c(T+xM+yN)=0
+\end{gather*}
+を得る。残りは恒等的に零である。
+
+各表示のパラメータは定数項と一次部から正則に回収できる。
+両表示は全係数空間内の閉グラフであり、後者の関係式も既約なので
+いずれも既約十一次元である。稠密族への包含計算と切片の次元・被約性から
+境界を含めスキームとして一致する。
+両表示を等置すると、水平一次部で $r=0$、
+$\{a,e\},\{c,d\}$ の $b$ 係数で $m=v=0$、残りから
+$x=y=M=N=0$ が従い、これで十分でもある。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-seventeen-qstar}
+$q_*$ での評価ファイバーは $C_K,C_G$ の順に $\A^7,\A^8$ であり、
+三次元の軌道因子を除いた正模型内では $\A^4,\A^5$ となる。
+$q_*$ で $C_K$ は平滑、$C_G$ の完成局所環は
+\[
+              \C[[s_1,\ldots,s_{14},F,G,M,N]]/(FM+GN)
+\]
+である。従って各成分の完成は整で、重複度は順に一、二である。
+正模型内の両ファイバーでは
+$x_7=x_{18}=x_5=x_{17}=0$ であり、
+$q_*+E_i$、$i=70,115,67,113$ はいずれの成分にも属さない。
+
+さらに $\Delta\ne0$ 上の通常交叉は、定理の各グラフ上で
+\[
+ \begin{array}{c|c|c}
+   &\text{方程式}&\text{次元}\\\hline
+ C_K\cap C^\Omega_{18} & F=G=r=m=v=0 &12\\
+ C_G\cap C^\Omega_{18} & F=G=0 &16
+ \end{array}
+\]
+となり、ともに平滑である。従って $C_G$ の $q_*$ 評価ファイバーは
+全体が $C^\Omega_{18}$ に入る。$C_K$ の同じファイバーと
+$C_G,C^\Omega_{18},C^q_{17}$ の各々との通常交叉は、三次元因子を除けば
+いずれも $q_*+(L/2)E_{29}$ の直線である。
+\end{corollary}
+
+\begin{proof}
+$D=\cdots=I=0,\ J=1$ と置くと、定理の関係式は恒等的に零となる。
+命題\ref{prop:fivefold-fixed-evaluation-product}の三次元因子は
+式\eqref{eq:fivefold-seventeen-gauge}で除いた群作用であり、
+定理\ref{thm:fivefold-qstar-positive}の切片とは各軌道上の一意な平行移動で移り合う。
+完成の表示は定理から直ちに従い、二次形式 $FM+GN$ は階数四なので既約である。
+これは各被約成分の計算であり、全Poissonスキームの重複度は主張しない。
+
+四点はすべて式\eqref{eq:fivefold-seventeen-gauge}の切片に属する。
+$i=70,115,67,113$ の順に
+$[a]\{b,c\}$、$[c]\{a,b\}$、$[b]\{c,e\}$、$[b]\{a,d\}$
+のそれぞれが非零だが、両グラフ上ではこれらはすべて零である。
+命題\ref{prop:fivefold-qstar-extremes}の証明と同じトーラス極限を
+各閉成分に用い、絶対指標四、三の順に四座標を除く。
+
+定理\ref{thm:fivefold-qstar-omega18}、\ref{thm:fivefold-qstar-new-seventeen}
+の証明より $C^\Omega_{18}, C^q_{17}$ 上では
+$P_d=\operatorname{Pf}_{abcd},P_e=\operatorname{Pf}_{abce}$ が恒等的に零である。
+両グラフ上で定数項は $-F,-G$ であり、$C_K$ ではさらに
+$[d]P_d=r/2$、$F=G=r=0$ を課した後は $(P_d,P_e)=(mb/2,-vb/2)$ である。
+従って表の方程式は交叉イデアルに含まれる。
+
+逆に $C_G$ の $q_*$ 評価ファイバーの表示は、
+定理\ref{thm:fivefold-qstar-omega18}の証明の七変数表示に
+\[
+        (a,b,c,d,e,u,v)=(L/2,N/4-x,M/4-y,0,0,N/4,-M/4)
+\]
+を代入したものに等しい。特に $E_{26}$ 係数は $Mx+Ny$ となる。
+一般の $F=G=0$ もここへ移せる。実際、$xy\ne0$ なら
+新原点の $a,c$ を $-D/x,I/y$ として $\{a,d\},\{c,e\}$ の定数項を消せる。
+次いで $(d,e)$ に $(ua+vb,ub+vc)$ を加えれば
+$\{c,d\},\{a,e\}$ の定数項はそれぞれ $-u,v$ だけ変わり、ともに消せる。
+この間 $F=G=0$ は保たれる。最後の定数項は $J$ が自由なので一般に非零であり、
+ファイバー座標の倍率により一にできる。
+よって閉性から $C_G$ 上の $F=G=0$ 全体が $C^\Omega_{18}$ に入り、
+$C_K$ 上の表示部分も $C_K\cap C_G$ を通して同じ包含を得る。
+表の両方程式の定める部分は平滑なので、以上で通常交叉としての等号が従う。
+
+最後に式\eqref{eq:fivefold-qstar-new17-plane}で $v=0,\ u=L/(2t)$ とし、
+Euler重み $j$ に $t^j$ を作用させて $t\to0$ とすれば、
+$p_3-q_*$ は純重み二なので $q_*+(L/2)E_{29}\in C^q_{17}$ を得る。
+先のPfaffian条件とこの直線の被約性から残る通常交叉の主張を得る。
+\end{proof}
+
+\paragraph{再現.}
+\path{scripts/verify_fivefold_seventeen_evaluation.py} は
+水平一次部の作用、補正座標での十括弧、Jacobi 恒等式、全百二十六Euler基底への
+展開と再代入、両グラフの一次部の比較、四点の除外、Pfaffian と七変数表示の
+代入を有理数上で検査する。結果は
+\path{certificates/fivefold_seventeen_evaluation.json} に収める。

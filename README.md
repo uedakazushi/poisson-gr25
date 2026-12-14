@@ -4,12 +4,18 @@
 
 **次数5 del Pezzo 四・五・六様体の正則Poisson構造の分類**
 
-2026-12-14 / v0.67
+2026-12-14 / v0.68
 
 研究を再開するときは、まず [現行研究方針](00_research_plan.md) と [作業・保存指示](AGENTS.md) を読み、着手する課題だけを下表から開く。
 正本はこのリポジトリの **main**。本文と証明を持つ主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex) である。
 
 ## 現在の到達点と再開先
+
+[六様体の第四の通過成分](notes/sixfold_q30_diamond.md) を加え、全成分の下界は37となる。先の36成分のうち q30 を通る [三成分](notes/sixfold_q30_triangle.md) と新成分は、どの二つも同じ正則25次元の因子で交わる。全Poisson環は q30 で非被約である。
+
+五様体では q* での [全環の重複度は44](notes/fivefold_z_special_fiber.md)。[正模型の七次元成分](notes/fivefold_qstar_max_fiber.md) は二つで尽きる。[既知の17次元成分の評価](notes/fivefold_seventeen_evaluation.md) を使い、全定数空間を含む17次元成分の尽性を [一般三切断の残余長が16かどうか](notes/fivefold_general_three_section.md) に帰着した。長さの確定は残る。
+
+四様体では三次九次元成分の最高次数三の部分で [交叉と全完成環の同型](notes/fourfold_cubic_nine_local_moduli.md) を調べた。他成分との交叉は w(2w+s²)=0 で、補集合では s²/w が全完成環の同型を判定する。
 
 [全点の同型判定](notes/intrinsic_orbit_test.md)を与えた。自己同型だけの G と非零倍率も許す H を区別し、軌道閉包への所属も有限次数の線形代数に帰着した。ある極大トーラスが直線を保つ構造では、零ウェイトに加えて非零ウェイトの13・12・4軌道を分類した。[有理係数の二点の比較](docs/reproduction/intrinsic-orbits.md)も実行できる。一般の点の一様上界は極めて大きい。五・六様体の全大域成分の尽性は引き続き未決である。
 
@@ -23,7 +29,7 @@
 
 **q* の全局所次元は18である。** [正模型](notes/fivefold_qstar_section.md)は次元7、全評価ファイバーは次元10。[五超平面切断](notes/fivefold_qstar_five_section.md)では、安定化トーラスと二点での全局所環の切断を使って四方向を除いた。法31で残る二曲線と純重み二の四点を調べ、19次元成分を排除した。九平滑因子を除いた相対環の次元は9。[六切断](notes/fivefold_qstar_six_section.md)の有限加群 M′ の階数は零である。Q000 での独立な範囲は18〜24である。
 
-四様体の [八次元交点軌道](notes/fourfold_closed_torsion.md) で全準素分解を得た。九次元境界に沿う埋込部分の一般横断長32に加え、交点軌道自体にも横断長22の平方零の埋込部分がある。六様体では [新しい26次元成分](notes/sixfold_q30_new_component.md) を構成した。初めの34成分のうち q30 を通る二成分は正則で、25次元で交わる。ほかに階数一の射影軌跡が三点の二成分を得た。第二は因子 D を含み、q30 の通過成分は少なくとも三つである。
+四様体の [八次元交点軌道](notes/fourfold_closed_torsion.md) で全準素分解を得た。九次元境界に沿う埋込部分の一般横断長32に加え、交点軌道自体にも横断長22の平方零の埋込部分がある。六様体では [新しい26次元成分](notes/sixfold_q30_new_component.md) を構成した。初めの34成分のうち q30 を通る二成分は正則で、25次元で交わる。ほかに階数一の射影軌跡が三点の二成分を得た。第二は因子 D を含み、q30 を通る。第一は通らない。
 
 [p_a,p_oの全七枝](notes/fivefold_pa_rays.md)を決定した。通過大域成分も被約形式枝も正確に七つ。Torusだけが三次元二次錐と十二平滑因子の積、残る六枝は正則。全環の重複度は14で、全21組の通常交叉のうち五組が非被約である。全非被約環の準素分解は残る。
 
@@ -33,10 +39,10 @@ Ga型の厚化は[二つの完全有理不変量](notes/fivefold_ga_artin_invari
 | --- | --- | --- |
 | 四様体 | 全Poisson空間の**被約成分は正確33個**。一般階数2が4個、階数4が29個 | 全スキームの厚み、交叉、特殊軌道。[四様体](notes/topics/fourfold.md) |
 | 五様体 | 少なくとも53全成分（21,18×2,17×3,16×7,15×36,14×4）。既知rank4の52成分中51成分がq*を通る。新17成分と四pencilの全帰属を認証。q*の全33法137式・局所次元18、非空22変数開。rank4の全52成分の定数交叉を決定 | **全33相対模型の準素分解と未知成分の捕捉**。[五様体](notes/topics/fivefold.md)・[q*の全模型](notes/fivefold_qstar_local.md) |
-| 六様体 Gr(2,5) | 相異なる全成分を**少なくとも36個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
+| 六様体 Gr(2,5) | 相異なる全成分を**少なくとも37個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
 | 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長など | 四・五様体の全Poisson延長可能性等。[制限・延長](notes/topics/extensions.md) |
 
-[五様体の二次元トーラスによる分類](notes/fivefold_torus_exhaustion.md) で、安定化群のトーラス階数が二以上となる点の閉包を全27成分で尽くした。[判別式が消える14次元成分](notes/fivefold_a3b_component.md) は一般階数四で q* も Q000 も含まない。[q* を通る十八次元成分と形式枝の尽性](notes/fivefold_qstar_top_exhaustion.md) を証明した。いずれも Cᶻ₁₈ と C^Ω₁₈ の二つで尽き、全環の重複度は34以上である。一般定数点での全射影四切断は [33単純点](notes/fivefold_z_general_fiber.md) からなる。
+[五様体の二次元トーラスによる分類](notes/fivefold_torus_exhaustion.md) で、安定化群のトーラス階数が二以上となる点の閉包を全27成分で尽くした。[判別式が消える14次元成分](notes/fivefold_a3b_component.md) は一般階数四で q* も Q000 も含まない。[q* を通る十八次元成分と形式枝の尽性](notes/fivefold_qstar_top_exhaustion.md) を証明した。いずれも Cᶻ₁₈ と C^Ω₁₈ の二つで尽き、全環の重複度は44である。一般定数点での全射影四切断は [33単純点](notes/fivefold_z_general_fiber.md) からなる。
 
 四様体で [三重根の二軌道](notes/fourfold_affine_cube_crossings.md) の各三成分と全準素分解を決定した。六様体の [安定化代数の階数一の射影軌跡が三点となる二成分](notes/sixfold_ga3_three_points.md) はいずれも26次元である。
 

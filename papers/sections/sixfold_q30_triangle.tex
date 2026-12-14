@@ -1,0 +1,317 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.68
+\section{三点型の動く旗と\texorpdfstring{$q_{30}$}{q30}における三成分の交叉}
+\label{sec:sixfold-q30-triangle}
+
+\begin{theorem}\label{thm:sixfold-q30-triangle}
+定理\ref{thm:sixfold-ga3-three-points}までの三十六成分のうち
+$q_{30}$ を通るのは正確に
+\[
+ C=C_{26,\mathbb G_a^3},\qquad C_*=C_{26,*},\qquad
+ C_\triangle=C_{26,\triangle,2}
+\]
+である。三者ともこの点で正則である。各二者の通常の交叉はこの点の近傍で
+スキームとして $D$ に一致し、$\mathcal K\cap C_\triangle=D$ でもある。
+三者の被約和集合のこの点での完成局所環は
+\[
+ \C[[s_1,\ldots,s_{25},a,b]]/(ab(a-b))
+\]
+である。従って、さらに別の大域成分がこの点を通るか、
+全Poisson局所環がこの点で非被約である。両方の可能性もある。
+\end{theorem}
+
+\subsection{並進と一次の括弧から復元する旗}
+
+三点型のいずれの閉包でも、$G$ 軌道次元が21以上の開集合では
+安定化Lie代数は正則に動く三次元空間である。一般点でその総像は三次元で
+共通核と等しい。総像の次元が三以上の開集合に制限すると、総像は正則に動く
+三次元空間 $U$ となり、Lie代数は $\operatorname{Hom}(V/U,U)$ に入る。
+これは一般点での階数上界と、任意の二元の積が零であることが閉条件だからである。
+$q_{30}$ の安定化代数 $\mathfrak a_*$ は上の開条件を満たす。
+
+$Q=V/U$ とし、$U$ と $Q$ に基底を選び、分裂を一つ取る。
+$U$ と交わらない二平面の大セルは $\operatorname{Hom}(Q,U)$ で、
+その一次形式の空間は $E\otimes Q$、$E=U^*$ である。
+大セルの座標を第\ref{sec:sixfold-ga3-three-points}節と同様に $(x_i,y_i)$
+とし、$E$ の基底を $\epsilon_i$ と書く。選択を替えると、行と列の基底変換と
+並進が作用する。両族の括弧はこの大セルで高々一次であり、
+この閉条件は動く $U$ に適合する局所基底を取れば閉包にも延びる。
+一次部分
+\[
+ B:\ \wedge^2(E\otimes Q)\longrightarrow E\otimes Q
+\]
+は並進の選択によらない。
+
+第一族では $F=\langle\epsilon_1,\epsilon_2\rangle$ として
+\begin{equation}\label{eq:sixfold-q30-triangle-flag}
+ B(f\otimes v,g\otimes v)=0\quad(f,g\in F,\ v\in Q),\qquad
+ B(\wedge^2(F\otimes Q))\subset F\otimes Q .
+\end{equation}
+実際、行1と行2の間の一次の括弧は全て零で、各行の中の括弧の一次部分は
+その行の一次形式である。このような二次元の $F$ が存在する条件は
+相対Grassmann多様体からの固有射を用いて閉である。
+ところが $q_{30}$ では、$f_0=14/25$ と書くと
+\[
+ B(y_0,y_1)=-125x_1,\quad B(y_0,y_2)=-125x_2,\quad
+ B(y_1,y_2)=0,\quad B(x_1,y_1)=-625(x_0-f_0y_2).
+\]
+初めの三式から第二列での消滅だけでも $F=\langle\epsilon_1,\epsilon_2\rangle$
+が強制され、最後の式は包含に反する。従って $q_{30}\notin C_{26,\triangle,1}$ である。
+定理\ref{thm:sixfold-q30-new-component}、\ref{thm:sixfold-ga3-three-points}と
+合わせて通過判定を得る。
+
+第二族では\eqref{eq:sixfold-q30-triangle-flag}の第一条件が成立する。
+第二列の一次の括弧 $\wedge^2 E\to E\otimes Q$ は $q_{30}$ で階数二であり、
+$C_\triangle$ 上で階数二以下であるから、近傍では核直線から $F$ を復元できる。
+第一条件により、$B$ を $F\otimes Q$ に制限して $F\otimes Q$ を法として取ると
+\[
+ \operatorname{Sym}^2 F\otimes\wedge^2 Q\longrightarrow(E/F)\otimes Q
+\]
+を得る。第二族では $F$ の変数のうち行1の自乗だけが寄与する。
+従って一方の $F$ 変数に関する核は直線 $\langle\epsilon_2\rangle$ で、
+$q_{30}$ でも同じである。こうして近傍で正則な旗
+$F_1\subset F\subset E$ を得る。
+
+\subsection{第二成分における正則座標}
+
+$U$ と旗に適合する基底を局所的に選ぶ。安定化代数は並進のグラフ
+$\delta x=T\delta y$ と書ける。実際 $q_{30}$ で $T=f_0E_{02}$ である。
+以下 $z=x-Ty$ と置く。括弧の係数は $z$ だけに依存する。
+第二族の一般点から現在の座標への基底変換では、旗の復元により
+行の側は上三角である。対角行列と双ベクトルの定数倍は表示族に吸収できる。
+例えば各行を $p_i$ 倍すれば、前節の $(a,w,h,r,k)$ はそれぞれ
+$p_0,p_1,p_2,p_0^2/p_2,p_1^2/p_2$ 倍、$(A,B,D_0)$ は
+$p_0p_1,p_1^2,p_2^2$ 倍になる。
+
+まず列の変換を施し、行の単三角変換はまだ行わない。
+一般に列の変換を
+\[
+ y'=c x+y,\qquad x'=\Delta x+\lambda y',\qquad \Delta\ne0
+\]
+と書ける。共通倍率は行の側に含めた。$d_1=1+c,\ d_2=1-c$、
+$t=\Delta/d_1,\ r'=-\Delta/d_2$ とすると
+$T=\operatorname{diag}(\lambda,\lambda+t,\lambda+r')$ である。
+以後、列変換後の変数のプライムを省く。
+$R$ を $(\{z_i,y_j\})$ の定数行列とし、$\{y_i,y_j\}$ の定数項は自由に取る。
+
+\paragraph{行変換後の表示。}
+まず行0に行1の $u$ 倍と行2の $v'$ 倍を加える。残る行1への行2の
+$\eta$ 倍の加算は最後に行う。以下はこの最後の加算の直前の式である。
+補助量を
+\begin{align*}
+ m&=2a-hr/(2a),& q&=4a-m,& A_i&=a d_i^2,\qquad H_2=h d_2,\\
+ \sigma&=-hk/a,& w_1&=w d_1,& \omega&=(2d_1a-m)/(r'-t),\\
+ C_2&=v'+A_2/H_2,& E_2&=v'+q/H_2,& K&=A_1/m
+\end{align*}
+と置く。$r$ は前節の族のパラメータである。
+$A',B',D'$ を行変換前の $R_{10},R_{11},R_{22}$ と書き、
+$J=-r'A_2/H_2$ とする。このとき
+\[
+ T=\begin{pmatrix}
+ \lambda&ut&J+r'C_2\\
+ 0&\lambda+t&0\\
+ 0&0&\lambda+r'
+ \end{pmatrix},\qquad
+ R=\begin{pmatrix}
+ R_{00}&KA'+u B'& C_2D'\\
+ A'+u B'& B'&0\\
+ E_2D'&0&D'
+ \end{pmatrix},
+\]
+\[
+ R_{00}=\frac{-w_1 A'+m B'}{\sigma}
+        +C_2E_2D'+u(K+1)A'+u^2 B'.
+\]
+$\{z_i,z_j\}=0$ であり、$\{y_0,y_1\},\{y_0,y_2\},\{y_1,y_2\}$ の一次部分は
+順に $\omega z_1,\omega z_2,0$ である。また
+$P=\sigma z_0+(w_1-u\sigma)z_1-\sigma C_2z_2$ と書けば
+\begin{equation}\label{eq:sixfold-q30-triangle-mixed}
+ (\{z_i,y_j\})-R=
+ \begin{pmatrix}
+ m z_0+u A_1z_1+C_2(H_2E_2-m)z_2+u^2P&A_1z_1+uP&C_2H_2z_2\\
+ m z_1+uP&P&0\\
+ E_2H_2z_2&0&H_2z_2
+ \end{pmatrix}.
+\end{equation}
+これらは列変換で旧 $z_i$ が $\Delta/d_i$ 倍されること
+（$d_0=1$）から直ちに計算できる。具体的には $u=v'=0$ で
+$(A',B',D')=(\Delta A/d_1,\Delta B,\Delta D_0)$ を入れて前節の第二族に
+列変換を行ったものと一致する。次に行0の加算を行えば上式となる。
+並進による定数項の変化も同じ表示に吸収できる。実際、行変換前に
+$z$ を $z+\beta$ に替えると $(A',B',D')$ の増分は
+\[
+ (m\beta_1,\ \sigma\beta_0+w_1\beta_1-\sigma(A_2/H_2)\beta_2,\ H_2\beta_2)
+\]
+であり、上の定数行列に代入すると全ての増分が一致する。
+
+\paragraph{固有値の合流での極の消去。}
+$U$ の六座標と旗の三座標のほか、次の十七個を取る。
+\[
+ \eta,\lambda,t,J,u,\sigma,w_1,\omega,C_2,E_2,K,A',B',D',
+ \quad\{y_i,y_j\}(0)\quad(i<j).
+\]
+これらは $q_{30}$ の近傍で正則に読み取れる。
+まず最後の行加算後には $\eta=R_{12}/R_{22}$ であるから、
+これを読み取って加算を戻す。以下、全て加算前の量を使う。
+$\lambda,t,r'$ は対角成分から、
+$C_2,E_2$ は $R_{02},R_{20}$ を $D'=R_{22}$ で割って、
+$J$ は $T_{02}-r'C_2$ から得る。
+一次部分の $(11),(01)$ の $z_0$ 係数は $\sigma,u\sigma$ であり、
+これで $u,w_1$ も復元できる。$B'=R_{11}$ とし、
+$A'=R_{10}-uB',\ K=(R_{01}-uB')/A'$ を使う。
+$q_{30}$ は前節末の極限であり、標準基底で
+\[
+ \eta=\lambda=t=0,\quad J=f_0,\quad u=7/5,\quad
+ (\sigma,w_1,\omega)=(-625,-875,-125),
+\]
+\[
+ (C_2,E_2,K)=(0,-2/175,-196/83),\qquad (A',B',D')=(83,140,175).
+\]
+従って必要な分母は全て単元である。
+
+逆に、$\delta=E_2-C_2$ と置いて残りの量を次で復元する。
+\begin{align*}
+ \xi&=\frac{K}{K-1}\left(2-\frac{\delta t}{J}\right),&
+ F_0&=1-\frac{\delta t}{J},& r'&=t\xi,\\
+ A_1&=\frac{t(\xi-1)\omega\xi}{F_0},&
+ m&=A_1/K,& H_2&=-\frac{t^2(\xi-1)\omega}{F_0 J}.
+\end{align*}
+実際、一般点で $d_1=2r'/(r'-t)$、$d_2=-2t/(r'-t)$ であり、
+\[
+ q-A_2=a d_1d_2+(r'-t)\omega=\delta H_2,\qquad
+ JH_2=-r'A_2
+\]
+から $4atr' F_0=(r'-t)^3\omega$ となる。これを $K=A_1/m$ に入れると
+$K(r'-2t+\delta t^2/J)=r'$ となり、上の復元式を得る。
+これらも $q_{30}$ で分母が全て非零である。
+
+従ってこの二十六座標から、上の式で大セル上の全係数が正則に復元できる。
+一般点での恒等式は被約既約成分上の近傍全体に延びる。
+大域空間の大セルへの制限は単射線形であり、像上での逆は線形である。
+よって座標写像の微分は単射である。成分の次元も二十六であるから
+$C_\triangle$ は $q_{30}$ で正則で、これらは正則パラメータを与える。
+
+\subsection{共通因子に沿う三法線}
+
+第\ref{sec:sixfold-q30-new-component}節の $Q(X,Y,Z),N(X,Y,Z)$ を用いる。
+ここで $Q$ はパラメータの関数とし、商空間を表す記号と区別する。
+$Q$ の $H$ 飽和は $D$ に稠密である。$Q$ では上の $q_{30}$ の値のうち
+\[
+ \omega=-25Z,\qquad A'=X-uY,\qquad B'=Y,\qquad K=-uY/(X-uY)
+\]
+だけを変更し、三つの $\{y_i,y_j\}(0)$ は $(120050,75,-250)$ に保つ。
+これは前節末の三変数表示の読み替えである。
+$q_{30}$ での基底を標準基底とし、$U$ と旗に応じて局所基底を選べば
+この三変数表示上では基底は一定である。
+
+$C_\triangle$ 上で $t$ だけを動かす一次変形を取り、
+$g=2K/(K-1)=2uY/X$ と置く。すなわち $t^2=0$ として
+\[
+ r'=gt,\qquad A_1=t(g-1)\omega g,\qquad m=A_1/K,\qquad H_2=0
+\]
+を\eqref{eq:sixfold-q30-triangle-mixed}と定数行列に代入する。
+この変形にさらに座標変換
+\[
+ x'=D_t(x-ty),\qquad y'=D_ty,\qquad
+ D_t=I+\frac{t}{f_0}(-E_{20}+uE_{21})
+\]
+を行い、その接方向を $W_\triangle$ とする。これは軌道方向を加えただけである。
+並進のグラフは
+\[
+ D_t(T-tI)D_t^{-1}=f_0 E_{02}+t(g-2)E_{22}
+\]
+だから、補題\ref{lem:sixfold-q30-flags}の $\mathfrak a(z)$ において
+$z=25(g-2)t$ に対応する。
+
+$L_z$ の第\ref{sec:sixfold-q30-candidates}節の正則基底で
+$Q$ の係数を固定したまま $z$ で微分した量を $L'_0(Q)$ と書く。
+次の関係を使う。
+\begin{equation}\label{eq:sixfold-q30-triangle-plane}
+ W_\triangle-25(g-2)L'_0(Q)
+ \equiv -\frac{5YZ}{2X}N \pmod{L_0}.
+\end{equation}
+この有理式の検査を明記する。
+大セル $\binom{A}{I_2}$ で行列 $B$ の作用ベクトルは
+$B\binom{A}{I_2}$ の上三行から下二行の左に $A$ を掛けたものを引いて得る。
+これで $L_0$ の二十四基底、対応する微分、$N$ を表す。
+$W_\triangle$ は、$(z,y)$ から $(x',y')$ への線形写像の行列
+\[
+ \begin{pmatrix}D_t&D_t(T-tI)\\0&D_t\end{pmatrix}
+\]
+で括弧を移し、係数の変数には逆行列を代入して $t$ の係数を取る。
+いずれも高々一次である。変数の順序を
+$x_0,y_0,x_1,y_1,x_2,y_2$ とし、上三角の十五対を辞書式順に、
+各対で六変数の係数、定数項の順に並べる。
+$L_0$ の基底列からなる $105\times24$ 行列で、上から独立な行を選んで
+その成分を消去する。零始まりの番号で、$N$ の余りの非零成分と
+\eqref{eq:sixfold-q30-triangle-plane}左辺の余りは
+\[
+\begin{array}{c|rrrr}
+ &53&56&61&93\\\hline
+ N&-28&50&-28&50\\
+ W_\triangle-25(g-2)L'_0(Q)&70YZ/X&-125YZ/X&70YZ/X&-125YZ/X
+\end{array}
+\]
+となり、他は全て零である。
+
+従って $W_\triangle+(5YZ/(2X))N$ は $C$ の接方向である。
+実際、両項ともJacobi微分の核にあり、上の合同式は
+$\mathfrak a(z)$ とともに $L_z$ に入る一次条件そのものである。
+第\ref{sec:sixfold-q30-candidates}節の局所模型 $\mathcal I$ が
+$C$ のグラフに局所的に一致することを使った。
+さらに $Q=q_{30}$ で
+\[
+ L'_0(q_{30})=\tfrac5{28}(56B_{84}-28B_{85}-75B_{201}-14B_{83}).
+\]
+よって $T_{q_{30}}D$ を法とすると、同節の補正接方向を $W_C$ として
+\[
+ W_\triangle\equiv 25(g-2)\tfrac5{28} W_C-\frac{5YZ}{2X}N
+ \quad\text{at }(X,Y,Z)=(279,140,5).
+\]
+ここで同じ基底微分に対する二つの補正の差は、$L_0$ 内でJacobi微分の
+核に属するため $T_{q_{30}}D$ に入る。実際、$L_0$ 内の核は
+$C$ 上で安定化代数を固定した接方向で、上記の $\mathcal I$ での
+$z$ の微分を消す。$D$ の一般点の安定化代数は $\mathfrak a_*$ の共役である。
+$z\ne0$ では階数一の射影軌跡が直線のほかに孤立点を持つので、
+$D$ 上では $z$ は零である。
+$W_C$ でその微分は非零なので、この核は $T_{q_{30}}D$ に入る。
+
+二係数はともに非零であるから、定理\ref{thm:sixfold-q30-new-component}により
+三成分の接空間は $T_{q_{30}}D$ を法として相異なる同一平面内の三直線となる。
+また $W_C,N$ 上の $dp_2$ はそれぞれ $245000,-122500$ であるから
+\[
+ (dp_2)_{q_{30}}(W_\triangle)=10937500/93\ne0 .
+\]
+従って任意の二者の通常の交叉も $\mathcal K\cap C_\triangle$ も、
+$D$ を含み接次元が25なので $D$ と局所的に一致する。
+さらに\eqref{eq:sixfold-q30-triangle-plane}は動く $Q$ で成立し、
+$N$ は $C_*$ に接する。$W_\triangle$ は $q_{30}$ で $D$ に接しないから
+$Q$ の一般点でも同様である。$H$ 不変性と階数上界の閉性により、
+三法線は $D$ の $q_{30}$ 近傍全体で同一平面を張る。
+
+\subsection{被約三成分の和集合}
+
+周囲の滑らかな双ベクトル空間の中で、正則な二成分 $C,C_*$
+の共通部分は正則で通常の交叉も $D$ である。
+従って完成座標を $(s_1,\ldots,s_{25},a,b,\mathbf w)$ と取り、
+それぞれを $b=\mathbf w=0$ と $a=\mathbf w=0$ で表せる。
+実際、系\ref{cor:sixfold-q30-node}の二成分の和集合の座標を持ち上げ、
+核の中から一次部分を補う変数を取ればよい。
+$C_\triangle$ では $(s_1,\ldots,s_{25},a)$ が正則パラメータである。
+$D$ を含むことと三直線の相異性から、その上では
+$b=a h(s,a)$ で $h$ は単元となる。また
+$\mathbf w=a^2\mathbf k(s,a)$ である。実際 $\mathbf w$ は $D$ に沿い零で、
+各成分の接空間の和が $D$ の近傍で最初の二成分の接空間の和に等しいため、
+その一次微分も $C_\triangle$ 上で $D$ に沿って零になる。
+この議論は代数的な接束の包含を $D$ に沿って完備化して適用できる。
+
+$\mathbf w$ を $\mathbf w-ab\mathbf k(s,a)/h(s,a)$ に替えれば
+三成分とも新しい $\mathbf w=0$ に入り、最初の二成分の表示は保たれる。
+さらに $b$ を $b/h(s,a)$ に替えれば三直線の式は $b=0,a=0,a=b$ である。
+完備化は三つのidealの交わりを保つので定理の環を得る。
+この環の接次元は27で、全Poisson局所環の接次元30に達しない。
+従って定理\ref{thm:sixfold-q30-triangle}の最後の主張も従う。
+
+検算は \path{scripts/verify_sixfold_q30_triangle.py} で行い、
+\path{certificates/sixfold_q30_triangle.json} と照合する。
+上の三成分の和集合から、未知成分の有無や全局所環の準素構造は決まらない。

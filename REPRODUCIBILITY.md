@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-14 / v0.67
+2026-12-14 / v0.68
+
+[四様体の完成環](docs/reproduction/fourfold.md) 1件、[五様体の評価](docs/reproduction/fivefold.md) 3件、[六様体の q30 通過成分](docs/reproduction/sixfold.md) 2件の証明書を新たに生成し、全6件を通常実行で再計算して照合した。五様体の一般三切断から得る残余長の判定は [本文の証明](papers/sections/fivefold-general-three-section.tex) による。残余全長が16かどうかは未検証である。
 
 [五様体のトーラス固定三族](docs/reproduction/fivefold.md) は証明書の生成と再照合を実行した。[四様体の三次九次元成分の軌道閉包](papers/sections/fourfold_cubic_nine_boundary_orbits.tex) は既存の残余作用から証明した。残余作用の係数恒等式と稠密開の検証器 `verify_fourfold_cubic_nine_orbits.py` も再実行した。[一般定数ファイバー](notes/fivefold_z_general_fiber.md) は全一次係数の表示と次数を記号計算で検証した。
 
@@ -201,4 +203,4 @@ q*の全相対準素分解・未知成分を含む捕捉、Ω8外と水平零ran
 
 本版の組版にはLuaHBTeX 1.18.0と日本語組版用のTeX Liveパッケージを用いた。不足分は作業領域にローカル展開し、リポジトリの組版設定は変更していない。全旧証明の一括監査・形式証明器による検証・外部査読は行っていない。
 
-主原稿から読み込む全251 TeXファイル（主原稿を含む）の1911ラベル、2643参照、引用した63文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は859個。今回変更した27 Markdown文書の相対リンク893件のファイルの存在も確認した。LuaLaTeX・latexmkで全904頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表16頁を画像で確認した。全頁の目視確認は行っていない。
+主原稿から読み込む全258 TeXファイル（主原稿を含む）の1945ラベル、2761参照、引用した63文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は872個。今回変更した30 Markdown文書の相対リンク1004件のファイルの存在も確認した。LuaLaTeX・latexmkで全929頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表29頁を画像で確認した。全頁の目視確認は行っていない。

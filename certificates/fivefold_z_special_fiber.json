@@ -1,0 +1,25 @@
+{
+  "version": "v0.68",
+  "etale_determinant": -4,
+  "jet_matrix_sha256": "c00ff883e6ba304f61967dd1997c90d1509754fc29c51d239b1fe2e57c5a4753",
+  "ranks_general_and_special": [
+    22,
+    18
+  ],
+  "center_vanishing": true,
+  "exceptional_coefficients_sha256": "073497114e3bdc720fa0ce988d89a5b9986519a98df1390a59df40747f35f3e7",
+  "exceptional_span_rank": 15,
+  "quotient_coordinates": [
+    "hb U",
+    "b^2 U",
+    "h^2 V",
+    "hb V"
+  ],
+  "endpoint_tangents": true,
+  "flat_limit_hilbert_identity": true,
+  "tangent_cycle_degrees": [
+    24,
+    19
+  ],
+  "source_sha256": "62fa9aab50bbcb4eca87ea91c98883634ad30916b833f084ebbffc7bfa0979c9"
+}

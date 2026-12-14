@@ -1,0 +1,379 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.68
+\section{零pencil成分の特殊評価と\texorpdfstring{$q_*$}{q-star}の重複度四十四}
+\label{sec:fivefold-z-special-fiber}
+
+$C^z_{18}$ の評価を $q_*$ の近傍で調べる。
+一般評価で次数三十三の射影束を与えた一次係数の線形系には、
+ここでは基点が生じる。この基点を相対的に解消することにより、
+特殊評価の被約台、一般の直線に沿う平坦極限、原点での接錐のサイクルを区別して求める。
+
+\begin{theorem}\label{thm:fivefold-z-special-fiber}
+$B(C^z_{18})_{\mathrm{red}}$ はちょうど二成分 $B_z,B'_z$ を持つ。
+各成分の重み一への射影は、次の積を $\OO(2,1)$ で埋め込んだ
+アフィン錐への同型である。共通部分も被約構造で記す。
+\[
+\begin{array}{c|ccc}
+ &\text{射影化}&\text{錐の次元}&\text{次数}\\\hline
+ B_z&\PP^1\times\PP^4&6&10\\
+ B'_z&\PP^2\times\PP^2&5&24\\
+ (B_z\cap B'_z)_{\mathrm{red}}&\PP^1\times\PP^2&4&6
+\end{array}
+\]
+従って $C^z_{18}$ の評価ファイバーには次元九と八の成分が一つずつある。
+\end{theorem}
+
+\subsection{定数四方向と一次係数の相対表示}
+
+第\ref{sec:fivefold-z-general-fiber}節と同じ十対の順、枠 $F$、
+三方向の消去 $\pi$ を用い、定数を
+\[
+ Q(q)=(0,1,\alpha,0,0,\delta,\epsilon,0,\beta,1),
+ \qquad q=(\alpha,\delta,\epsilon,\beta)
+\]
+とする。$Q(0)=q_*$ である。以下、底 $S$ を四次元アフィン空間の
+原点を含む開集合とし、必要なだけ縮小する。
+$Q(q)$ での $C^z_{18}$ の評価ファイバーから $U_2$ の軌道三方向を除いた
+相対切片を $V\to S$ と書く。すなわち一次係数の第 $0,1,5$ 行を零とする。
+$\Gamma$ のこの三行の行列式は符号を除き二である。
+従来の法座標とこの切片は $U_2$ の作用による次数付き同型で移り合い、
+重み一同士の変換は線形である。
+
+\begin{lemma}\label{lem:fivefold-z-special-projection}
+$V$ は整な九次元スキームで、$C^z_{18}$ の $q_*$ での完成は
+$V$ の原点での完成に九変数を添加したものである。
+一次係数への射影を、底を残して取ると、像 $X$ への有限双有理射となる。
+\end{lemma}
+
+\begin{proof}
+枠 $F_0=F(\left(\begin{smallmatrix}1&b\\c&p\end{smallmatrix}\right),m,n,\rho)$
+に対し $(F_0,q)\mapsto F_0 Q(q) F_0^{\mathsf T}$ の
+$(b,c,p,m,n,\rho,q)$ に関する微分の行列式は恒等枠と $q=0$ で $-4$ となる。
+エタールな範囲は全ての $q\in S$ に対して恒等枠を含むように取れる。
+枠による引戻しと $U_2$ の分離により、この写像での $C^z_{18}$ の引戻しは
+枠六方向、$U_2$、$V$ の積の開集合である。従って $V$ は被約純九次元で、
+完成についても主張を得る。引戻しの各成分はエタール性より $C^z_{18}$ を支配し、
+従って $W_0$ も支配する。枠と $S$ からの射はエタールな範囲では準有限なので、
+各成分は枠と $S$ の底を支配する。
+命題\ref{prop:fivefold-top-constant-completions}の証明より
+$C^z_{18}$ の一般評価ファイバーは幾何整であるから、引戻しは整であり、
+$V$ も整となる。
+
+$q=0$ で一次係数が零の点のうち、原点以外は
+命題\ref{prop:fivefold-qstar-four-pencils}の四pencilに限られる。
+その全局所次元は命題\ref{prop:fivefold-qstar-pencil-full-regularity}により
+十八未満なので $V$ 上にはない。よって $V$ の環を全一次係数で割った
+次数付き環は、底の原点での特殊化で有限次元になる。
+その十分高い次数から代数生成元の最大次数分だけ連続する斉次部分を
+中山の補題で零にすれば、それ以上も零となる。従って次数に関する帰納法により
+一次係数で生成した部分環上有限である。
+一般の底点では定理\ref{thm:fivefold-z-general-fiber}より一次係数への射影は
+閉埋込みである。これは枠と切片の変更で保たれるため双有理性が従う。
+\end{proof}
+
+$Y=S\times\PP_{\PP^2}(\OO(2)^{\oplus2}\oplus\OO(3))$ を商直線の規約で取り、
+相対的な埋込みの線束を $\mathcal H=\OO_{\PP(E)}(1)$ と書く。
+$\PP^2$ の座標を $[h:b:t]$、商の三係数を $l_1,l_2,l_3$ とする。
+$h=1$ で次の式を使う。
+\[
+\begin{gathered}
+ j=\frac{t+\delta+b\epsilon}{2b},\qquad
+ T=j^2-\frac{1+\delta\epsilon}{b},\qquad
+ L=F\left(\begin{pmatrix}1&b\\0&1\end{pmatrix},j-\epsilon,\delta-bj,1\right),\\
+ P=\epsilon+b\beta,\qquad G=P-j,\qquad V_1=\delta+2b\epsilon+b^2\beta-bj,\\
+ U_1=\alpha+3b\delta+3b^2\epsilon+b^3\beta-2b^2j .
+\end{gathered}
+\]
+式\eqref{eq:fivefold-z-jet-list}の $U,V$ に $U_1,V_1$ を代入し、
+同節の $\pi L^*J=Z_0+DZ_1+\xi Z_2$ から
+$(Z_0+Z_2,bZ_0+Z_1,bZ_0)$ を作る。
+これらは $b,t$ の全次数が順に $2,2,3$ 以下である。
+$h$ でこの次数に斉次化した三列を $W_i$ と書き、
+$\mathcal H$ の五十切断を
+\begin{equation}\label{eq:fivefold-z-special-sections}
+                       f=l_1 W_1+l_2 W_2+l_3 W_3
+\end{equation}
+とする。
+
+\begin{lemma}\label{lem:fivefold-z-special-center}
+$X$ は $f$ の射影像の閉包の相対アフィン錐である。
+$Y$ 上で $f$ の基点イデアルは次の滑らかな余次元五の $Z$ のイデアルである。
+\begin{equation}\label{eq:fivefold-z-special-center}
+ l_1=l_2+h l_3=t-h\delta-b\epsilon=h\alpha+b\delta=h\epsilon+b\beta=0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+補題\ref{lem:fivefold-z-jet-image}の証明で、今度は一般の枠の
+第一行を $(a,a')$ とすると
+\[
+  1-\delta m+\epsilon n+mn=0,\qquad
+  aa'=\rho((n-\delta)a+(m+\epsilon)a')
+\]
+となる。$1+\delta\epsilon\ne0$ とし、$a'=ab$, $H=a/\rho$,
+$j=m+\epsilon-H/2$ と置くと、$n=\delta-bj+bH/2$、$H^2/4=T$ を得る。
+同補題の枠分解で $h$ の役を $H$ に替え、上の $L$ を用いると
+\[
+          LQ(q)L^{\mathsf T}=(b,1,U_1,V_1,0,V_1,P,G,\beta,-bT).
+\]
+従って式\eqref{eq:fivefold-z-jet-identity}をそのまま使える。
+同補題と定理\ref{thm:fivefold-z-general-fiber}の証明での
+稠密な表示をエタールに引き戻せば、一般点で求める一次係数は
+式\eqref{eq:fivefold-z-special-sections}の三列の線形結合である。
+像の閉包は既約で次元が高々九、$X$ の次元が九なので一致する。
+実際、三列の二十二個の単項式係数は $q=(1,2,3,4)$ で一次独立となる。
+
+$q=0$ では $W_3-hW_2$ が $t$ で割れ、
+\begin{equation}\label{eq:fivefold-z-special-core}
+    f=l_1 A+(l_2+h l_3)B+t l_3 C,\qquad
+    (A,B,C)=\left.(W_1,W_2,(W_3-hW_2)/t)\right|_{q=0}
+\end{equation}
+となる。三つの二次列の計十八個の単項式係数は一次独立である。
+従って $q=0$ の基点集合は式\eqref{eq:fivefold-z-special-center}の
+$Z_0\simeq\PP^1$ である。$Z$ では $l_3\ne0$ かつ $(h,b)\ne(0,0)$ となり、
+$[h:b]$ に対し定数の四係数に独立な二条件を課すので、$Z$ は滑らかである。
+$h=l_3=1$ の稠密開で
+\[
+ l_1=0,\quad l_2=-1,\quad \alpha=-b\delta,\quad
+ \epsilon=-b\beta,\quad t=\delta-b^2\beta
+\]
+を代入すると $f=0$ となり、$Z$ 全体で消える。
+
+$l_3=1$ として、式\eqref{eq:fivefold-z-special-center}の五つの左辺の順に
+法方向を取り、$Z_0$ に沿う $f$ の法微分を $R$ とする。
+五列は $h,b$ の二次式で、係数十五本は一次独立である。
+具体的には $l_1=0,l_2=-h,t=0,q=0$ での偏微分により
+\[
+    R=(f_{l_1},f_{l_2},f_t,f_\alpha/h,(f_\epsilon+b f_t)/h)
+\]
+と計算する。後二列は $(f_\delta+h f_t)/b,f_\beta/b$ とも書ける。
+これで $Z_0$ の全点で法微分が階数五と分かる。
+中山の補題により $Z_0$ の近傍でイデアルが一致し、$Y\to S$ の固有性により
+$S$ の縮小後に全体で一致する。
+\end{proof}
+
+\subsection{基点の吹上げと二つの像}
+
+$\widetilde Y=\operatorname{Bl}_Z Y$、例外因子を $D_Z$ とし、
+$\mathcal M=\mathcal H(-D_Z)$ と書く。補題\ref{lem:fivefold-z-special-center}より
+$f$ は $\mathcal M$ を生成する。直線束の全空間
+\[
+             T=\operatorname{Tot}_{\widetilde Y}(\mathcal M^{-1})
+\]
+から $X$ への固有双有理射を得る。実際、$T$ は
+$\widetilde Y\times\A^{50}$ 内の閉直線束であり、一般の $q$ で上の二十二係数が
+一次独立なので、一般ファイバーの頂点外で同型である。
+$T$ は正規であり、$V\to X$ が有限双有理なので、この射は $V$ を経由する。
+これは関数体の中で整な関数が $T$ 上正則となることによる。
+従って $T\to V$ も固有双有理で、特に全射である。
+直線束の係数を局所的に $\tau$ と書くと、重み $d$ の座標の引戻しは
+$\tau^d$ と $\widetilde Y$ 上の局所関数の積である。
+実際、稠密開で重み作用と可換なので全体で可換となる。
+
+\begin{proof}[定理\ref{thm:fivefold-z-special-fiber}の証明]
+$\widetilde Y$ の $q=0$ 上の台は $Y_0$ の狭義変換と
+$D_Z$ の $Z_0$ 上の部分 $D_0$ の和である。ここで $Y_0$ は $Y$ の原点上のファイバーである。
+実際、$h=l_3=1$ の開で吹上げの座標を
+\begin{equation}\label{eq:fivefold-z-special-blowup}
+ (l_1,l_2+1,t-\delta-b\epsilon,\alpha+b\delta,\epsilon+b\beta)
+                      =e(L_1,L_2,L_3,U,V_2)
+\end{equation}
+と書く。右の括弧は射影座標で、各チャートではその一成分を一と取る。
+原点のイデアルの引戻しは
+\[
+            (\delta,\beta,eU,eV_2)
+           =(\delta,\beta,e)\cap(\delta,\beta,U,V_2).
+\]
+初めの部分が $D_0$、次が狭義変換であり、後者は
+$\operatorname{Bl}_{Z_0}Y_0$ である。$b=1$ では $\delta,\beta$ の代わりに
+$\alpha,\epsilon$ を用いる。
+$D_0$ の五つの法座標はいずれも $[h:b]$ に関し同じ次数一で変換するので
+\[
+   D_0=\PP^1_{[h:b]}\times\PP^4_{[L_1:L_2:L_3:U:V_2]} .
+\]
+その像は補題\ref{lem:fivefold-z-special-center}の行列 $R$ による。
+係数十五本の独立性から $\OO(2,1)$ による埋込みとなる。
+
+狭義変換の像は式\eqref{eq:fivefold-z-special-core}で
+$(l_1,l_2+h l_3,t l_3)$ を自由に動かした像の閉包である。実際、$t\ne0$ で
+この変換は可逆である。よって $\PP^2\times\PP^2$ の $\OO(2,1)$ による埋込みで、
+射は双有理である。この線形包のベクトル次元は十八なので、
+先のベクトル次元十五の線形包には含まれない。
+直線束の全空間からの二つの像はそれぞれ対応するアフィン錐に
+$V\to X$ により有限双有理に写る。両錐とも正規なのでこれらは同型である。
+実際、対応する環は二群の変数に重み $1,-2$ を与えた多項式環の
+重み零部分環である。定理\ref{thm:fivefold-qstar-z-scroll}の六次元成分は
+このうち $D_0$ から来るものに限られる。
+
+共通部分を求める。第二の錐の線形包を $K$ とすると、
+$R(L_1,L_2,L_3,U,V_2)^{\mathsf T}$ の $K$ を法とする座標の張る空間は
+\begin{equation}\label{eq:fivefold-z-special-quotient}
+                  hbU,\qquad b^2U,\qquad h^2 V_2,\qquad hb V_2
+\end{equation}
+で張られる。従って共通点では $U=V_2=0$ となるが、
+$[h:b]=[1:0]$ では $U$、$[0:1]$ では $V_2$ の検討が要る。
+前者で $R$ の第四列は $(A,B,C)$ の $t=0$ での値の張る空間を法として
+$A_t/2$、後者で第五列は同様に $-B_t/2$ である。
+前者では第一ブロックの $t^2$ 座標が零なので、二次Veroneseの関係から
+$ht$ 座標 $U/2$ も零である。後者では第二ブロックの $bt$ 座標
+$-V_2/2$ が同様に零となる。
+逆に、$D_0$ 上の $U=V_2=0$ の像は狭義変換の像での $t=0$ に等しい。
+これは二部分の交わりから来るので、$V$ 上でも同じ点になる。
+次数は各積上で $\OO(2,1)$ の最高自己交点を取ればよい。
+最後に軌道三方向を戻すと評価ファイバーについての主張を得る。
+\end{proof}
+
+\subsection{一般の直線に沿う平坦極限}
+
+以下、四方向 $a=(a_1,a_2,a_3,a_4)$ に対し
+\[
+              u_a=h a_1+b a_2,\qquad v_a=h a_3+b a_4
+\]
+と置く。$D_0$ の二つの法座標 $U,V_2$ と合わせて用いる。
+
+\begin{theorem}\label{thm:fivefold-z-special-limit}
+一般の $a$ を固定し、$q=sa$ 上で $s\ne0$ の切片 $V_{sa}$ の
+スキーム論的閉包を取る。その $s=0$ でのファイバーは被約で、一次係数で
+閉埋込みとなる。これは $B'_z$ と、$B_z$ の射影化上の因子
+\begin{equation}\label{eq:fivefold-z-special-incidence}
+                        Uv_a-V_2u_a=0
+\end{equation}
+の錐との和である。この二成分は次数二十四と九であり、交わりは
+$\PP^1\times\PP^2$ の $\OO(2,1)$ による錐である。
+\end{theorem}
+
+\begin{proof}
+$a_2a_3(a_1a_4-a_2a_3)\ne0$ とし、一般の $q$ についての
+一次係数の埋込みと定理\ref{thm:fivefold-z-general-fiber}の表示が
+この直線の一般点で成り立つように取る。
+$s=0$ の局所環上で閉包を取ると、各重みの座標環は有限捩れなし、
+従って自由である。よって極限の重み $d$ の次元は
+\[
+                  (d+1)(d+2)(33d^2+43d+12)/24
+\]
+である。
+
+極限の台は、$Y_0$ の基点外からの特殊化により $B'_z$ を含む。
+また式\eqref{eq:fivefold-z-special-incidence}の因子を $D_a$ と書くと、
+これは $[h:b]$ 上で線形な超平面束なので既約である。
+$D_a$ 上で $(U,V_2)$ が非零なら $(u_a,v_a)$ の非零倍であるから、
+式\eqref{eq:fivefold-z-special-blowup}で $q=sa$ とし、$e$ を
+$s$ の適当な定数倍に取ってこの点を特殊化で得る。
+従って $D_a$ 上の錐も含まれる。
+
+式\eqref{eq:fivefold-z-special-quotient}に $(U,V_2)=(u_a,v_a)$ を代入した四本は
+二変数の三次式の基底となる。実際、$bu_a,hv_a$ は互いに素なので、
+これらの間に一次式係数の関係はない。従って $D_a$ の線形包のベクトル空間を
+$K$ で割った像は四次元である。一方、$D_a$ は $\PP^1\times\PP^4$ の
+$(1,1)$ 因子なので、$\OO(2,1)$ による線形包のベクトル次元は
+$15-2=13$ である。従って $K$ との交わりは、
+共通の $\PP^1\times\PP^2$ の線形包の九次元空間そのものになる。
+$B'_z$ をこの九次元空間に制限するとスキームとして共通の錐になる。
+実際、$t$ の入った単項式を全て零とする操作は、
+単項式環で $t=0$ とする準同型を与え、その核はそれらの単項式で生成される。
+よって二錐のイデアルの和もこの共通の錐を定める。
+
+二錐の被約和の一次係数による斉次座標環の次数 $d$ の次元は従って
+\[
+ \binom{2d+2}{2}\binom{d+2}{2}
+ +(2d+1)\binom{d+4}{4}-2d\binom{d+3}{4}
+ -(2d+1)\binom{d+2}{2} .
+\]
+中二項は $D_a$ 上の錐の寄与で、積上の切断のうち
+式\eqref{eq:fivefold-z-special-incidence}の倍数を差し引いた。
+この寄与の最高次項は $9d^4/4!$ である。
+表示全体は上の一般値と全ての $d$ で一致する。
+従って極限の座標環からこの被約和への制限は、一次係数の多項式だけで
+全射であり、各次数で同型となる。これで冪零部分も余分な台もないことが従う。
+\end{proof}
+
+\subsection{接錐の二成分と重複度}
+
+\begin{theorem}\label{thm:fivefold-z-special-multiplicity}
+$C^z_{18}$ の $q_*$ での接錐は、九平滑方向を除くと、
+次の二つの九次元既約成分を持ち、いずれも一般長一である。
+ここで $a$ は定数四方向の接座標であり、$B'_z,B_z$ は一次係数への像で表す。
+\begin{enumerate}
+\item $\A^4_a\times B'_z$。次数は二十四である。
+\item $\A^4_a\times B_z$ で、錐の頂点の外で式\eqref{eq:fivefold-z-special-incidence}を
+課した部分の閉包。次数は十九である。
+\end{enumerate}
+いずれも重み二以上の接座標は零である。特に
+\[
+                 e(C^z_{18},q_*)=43,\qquad
+                 e(\Pois(Y_5),q_*)=44 .
+\]
+\end{theorem}
+
+\begin{proof}
+$V$ の原点の極大イデアルを $\mathfrak m$ とする。
+$T$ 上で一次係数の生成するイデアルは $(\tau)$ で、
+重み二以上の引戻しは $(\tau^2)$ に属する。従って
+\[
+      \mathfrak m\OO_T=(\alpha,\delta,\epsilon,\beta,\tau)
+            =(\delta,\beta,\tau,eU,eV_2)
+\]
+となる。最後は式\eqref{eq:fivefold-z-special-blowup}の開での表示で、
+$b=1$ の開では先と同様に二つの定数座標を交換する。
+このイデアルの吹上げ $\widehat T$ から
+$\widehat V=\operatorname{Bl}_{\mathfrak m}V$ へ固有双有理射がある。
+$\widehat V$ の例外因子は射影接錐であり、$\widehat T$ の例外因子は
+そのCartier引戻しである。従って例外因子上の交叉類に対する射影公式により
+後者の因子サイクルを押し出せば、射影接錐のサイクルを得る。
+実際、射影接錐の次元は八なので、その八次元Chow群での等式は
+サイクルの等式である。
+
+$\widehat T$ の中心は零切断上の二部分、すなわち $Y_0$ の狭義変換と $D_0$ である。
+各々の交わりの外で中心は被約で滑らかであり、余次元は順に五と四である。
+交わりは次元三であり、その上の吹上げのファイバーは
+イデアルの五生成性より高々四次元である。
+従って八次元の例外因子の成分はこの交わりの上だけには現れない。
+例外因子は二成分であり、各々の一般長は一である。
+
+狭義変換の一般点では四つの定数方向と $\tau$ の比が自由に動く。
+一次係数方向の射影点は式\eqref{eq:fivefold-z-special-core}の像であり、
+この写像は双有理である。従って例外因子の第一成分の像は定理第一項の射影化であり、
+一般点で元の射影束の点と五方向の比を復元できるので写像次数は一である。
+$D_0$ の一般点では $(U,V_2)\ne(0,0)$ であり、
+例外方向は $(\delta,\beta,\tau,e)$ の比で表される。
+定数の接方向 $a$ に対して $(u_a,v_a)$ は $(U,V_2)$ に
+$e$ 方向の係数を掛けたものとなる。従って条件はちょうど
+式\eqref{eq:fivefold-z-special-incidence}である。
+一次係数の射影点は $D_0$ の埋込みなので、ここでも一般点で
+$D_0$ の点と四方向の比を復元でき、写像次数は一である。
+二つの像は一次係数への射影で区別される。
+また重み二以上の座標は引戻しが $(\mathfrak m\OO_T)^2$ に入るので
+射影接錐の被約台で消える。これで二成分と一般長の主張を得る。
+
+第二成分の次数を計算する。$a$ の次数 $r$ と一次係数の次数 $d$ の
+二重次数を用いる。$\A^4\times\PP^1\times\PP^4$ 上の入射式は
+三重次数 $(1,1,1)$ の既約式である。実際、$a$ に関して一次で、
+その係数 $hV_2,bV_2,hU,bU$ の最大公約元は一である。
+埋込みに使う単項式環の次数 $(r,d)$ には三重次数 $(r,2d,d)$ の
+全単項式が現れるから、入射式の倍数を引くと次元は
+\[
+  \binom{r+3}{3}(2d+1)\binom{d+4}{4}
+       -\binom{r+2}{3}2d\binom{d+3}{4}
+\]
+となる。$r+d$ を通常の次数として総和すると
+\[
+       \frac{1+9z-z(2z+8z^2)}{(1-z)^{10}}
+        =\frac{1+10z+8z^2}{(1-z)^9}.
+\]
+従って次数は十九である。第一成分の次数は $B'_z$ の二十四に等しい。
+原点の重複度は射影接錐の次数なので $24+19=43$ を得る。
+補題\ref{lem:fivefold-z-special-projection}の九平滑方向を戻しても変わらず、
+定理\ref{thm:fivefold-qstar-top-branches}で $C^\Omega_{18}$ の寄与一を加えて
+全重複度四十四を得る。
+\end{proof}
+
+ここでの一般長は接錐の極小素での長さである。通常の特殊評価ファイバーと
+接錐の全体の被約性、埋込素の有無はこの計算からは結論しない。
+
+\paragraph{記号計算.}
+\path{scripts/verify_fivefold_z_special_fiber.py} は
+第\ref{sec:fivefold-z-general-fiber}節の十括弧から得た一次係数を用い、
+枠恒等式、切断の次数と階数、基点での消滅、法微分、
+式\eqref{eq:fivefold-z-special-quotient}と両端での接方向、および
+Hilbert関数と級数の計算を有理数上で確認する。
+照合値は \path{certificates/fivefold_z_special_fiber.json} に置く。

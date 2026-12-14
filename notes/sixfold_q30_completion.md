@@ -1,11 +1,11 @@
 # q30 の全五次初期 ideal
 
-2026-12-14 / v0.66
+2026-12-14 / v0.68
 
 ## 確定した結果
 
 `q30` の全 8 法変数・全 222 Jacobi 像方向を保持して、五次までの全 ideal を決定した。
-全五次初期 ideal からは局所次元26〜27を得る。[四線形式の切断](sixfold_q30_dimension.md)で正確に26と決定した。[通過成分は少なくとも三つ](sixfold_ga3_three_points.md) である。
+全五次初期 ideal からは局所次元26〜27を得る。[四線形式の切断](sixfold_q30_dimension.md)で正確に26と決定した。[通過成分は少なくとも四つ](sixfold_q30_diamond.md) である。
 証明の正本は `papers/sections/sixfold-q30-completion.tex`、
 命題 `prop:sixfold-q30-five-jet`。
 

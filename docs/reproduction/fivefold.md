@@ -1,6 +1,18 @@
 # 五様体の再現手順
 
-2026-12-14 / v0.67
+2026-12-14 / v0.68
+
+## v0.68 の追加検査
+
+正模型の次元検査は法31、軌道の小行列式と特殊評価の中心・次数は有理数または整数で検査する。[一般三切断](../../notes/fivefold_general_three_section.md) の残余全長を計算する手順は未確立であり、長さ16の判定条件の証明は本文を参照する。
+
+[検証器 fivefold_qstar_max_fiber](../../scripts/verify_fivefold_qstar_max_fiber.py)、[検証器 fivefold_z_special_fiber](../../scripts/verify_fivefold_z_special_fiber.py)、[検証器 fivefold_seventeen_evaluation](../../scripts/verify_fivefold_seventeen_evaluation.py) は通常実行で証明書と照合し、末尾に `--write` を付けると再生成する。
+
+```bash
+OPENBLAS_NUM_THREADS=1 python scripts/verify_fivefold_qstar_max_fiber.py
+OPENBLAS_NUM_THREADS=1 python scripts/verify_fivefold_z_special_fiber.py
+OPENBLAS_NUM_THREADS=1 python scripts/verify_fivefold_seventeen_evaluation.py
+```
 
 ## q* の十八次元成分の尽性
 

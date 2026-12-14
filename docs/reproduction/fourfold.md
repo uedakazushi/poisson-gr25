@@ -1,6 +1,16 @@
 # 四様体の再現手順
 
-2026-12-12 / v0.64
+2026-12-14 / v0.68
+
+## v0.68 の追加検査
+
+最高次数三での二交叉の分離、同型不変量、第二交叉の七次元軌道における全環を検査する。
+
+[検証器 fourfold_cubic_nine_local_moduli](../../scripts/verify_fourfold_cubic_nine_local_moduli.py) は通常実行で証明書と照合し、末尾に `--write` を付けると再生成する。
+
+```bash
+OPENBLAS_NUM_THREADS=1 python scripts/verify_fourfold_cubic_nine_local_moduli.py
+```
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、今回全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 

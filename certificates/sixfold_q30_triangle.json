@@ -1,0 +1,42 @@
+{
+  "chart_identities": true,
+  "comparison": {
+    "field": "Q(X,Y,Z)",
+    "frame_pivots": [
+      0,
+      2,
+      4,
+      6,
+      13,
+      14,
+      16,
+      18,
+      20,
+      27,
+      34,
+      37,
+      39,
+      41,
+      44,
+      48,
+      55,
+      62,
+      63,
+      65,
+      67,
+      69,
+      90,
+      97
+    ],
+    "N_nonzero_remainder": {
+      "53": "-28",
+      "56": "50",
+      "61": "-28",
+      "93": "50"
+    },
+    "moving_frame_speed": "-10*(5*X - 7*Y)/X",
+    "N_coefficient": "-5*Y*Z/(2*X)",
+    "frame_derivative_multiplier_q30": "5/28",
+    "commutator_p2_derivative_q30": "10937500/93"
+  }
+}

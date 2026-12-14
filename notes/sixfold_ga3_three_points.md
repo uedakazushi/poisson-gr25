@@ -1,6 +1,6 @@
 # 三点を持つ二成分と q30 を通る第三の成分
 
-2026-12-14 / v0.66
+2026-12-14 / v0.68
 
 [主原稿の定理と証明](../papers/sections/sixfold_ga3_three_points.tex) で、六様体に二つの相異なる26次元成分 C₂₆,△,₁ と C₂₆,△,₂ を構成した。[成分数の下界は36](topics/sixfold.md) であり、混合94変数模型の極小素は少なくとも34個となる。
 
@@ -24,6 +24,6 @@
 
 となる。X₀=2ρ(5/7)²B₀、Y₀=(ρ+2)(5/7)³B₀ であり三変数の像は稠密である。ρ=558/113、B₀=5537/100、Z=5 で q30 を得る。
 
-従って q30 は少なくとも三つの大域成分に属する。第一族の閉包への q30 の帰属、第二族の閉包のこの点での正則性、未知成分の有無と [全完成局所環](sixfold_q30_dimension.md) の厚みは未決である。
+[第一族の閉包への非帰属と第二族の正則性](sixfold_q30_triangle.md) を証明した。さらに [第四成分](sixfold_q30_diamond.md) により q30 での非被約性が従う。他の成分の有無と [全完成局所環](sixfold_q30_dimension.md) の準素構造は未決である。
 
 [検証器](../scripts/verify_sixfold_ga3_three_points.py) と [証明書](../certificates/sixfold_ga3_three_points.json) は [再現手順](../docs/reproduction/sixfold.md) を参照する。

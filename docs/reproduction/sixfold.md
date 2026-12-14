@@ -1,10 +1,21 @@
 # 六様体の再現手順
 
-2026-12-14 / v0.66
+2026-12-14 / v0.68
+
+## v0.68 の追加検査
+
+三成分の分離と平面性、第四成分の族・法線と一般接次元28を検査する。第四成分の次元上界には別途 q30 の局所次元の証明を使う。
+
+[検証器 sixfold_q30_triangle](../../scripts/verify_sixfold_q30_triangle.py)、[検証器 sixfold_q30_diamond](../../scripts/verify_sixfold_q30_diamond.py) は通常実行で証明書と照合し、末尾に `--write-certificate` を付けると再生成する。
+
+```bash
+OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_triangle.py
+OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
+```
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された36成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された37成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

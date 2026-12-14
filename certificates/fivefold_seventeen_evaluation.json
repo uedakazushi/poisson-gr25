@@ -1,0 +1,192 @@
+{
+  "additive_Euler": {
+    "101": "N/4",
+    "102": "-M/4",
+    "103": "-J",
+    "105": "F",
+    "106": "G",
+    "108": "H",
+    "109": "I",
+    "122": "D",
+    "123": "E",
+    "125": "1",
+    "26": "M*x + N*y",
+    "29": "L/2",
+    "32": "-H*M + H*y - I*N - I*x",
+    "34": "M/4",
+    "48": "D*M + D*y + E*N - E*x",
+    "51": "-N/4",
+    "53": "N/4 - x",
+    "54": "M/4 - y",
+    "64": "M/4",
+    "83": "-N/2",
+    "94": "N/4",
+    "97": "-M/2"
+  },
+  "additive_Jacobi_before_elimination": {
+    "5": "D*M + D*y + E*N - E*x + M*a*x + N*a*y + Q + T*a",
+    "8": "F*M + G*N",
+    "9": "H*M - H*y + I*N + I*x - M*c*x - N*c*y - P - T*c"
+  },
+  "additive_graph": [
+    "0",
+    "1",
+    "0",
+    "D + a*x",
+    "E + a*y",
+    "F",
+    "G",
+    "H - c*x",
+    "I - c*y",
+    "-D*M*c - D*c*y - E*N*c + E*c*x + H*M*a - H*a*y + I*N*a + I*a*x + J + L*b - M*a*c*x + M*b**2*x + M*d - N*a*c*y + N*b**2*y + N*e"
+  ],
+  "chart_pairs": [
+    "ab",
+    "ac",
+    "bc",
+    "ad",
+    "ae",
+    "bd",
+    "be",
+    "cd",
+    "ce",
+    "de"
+  ],
+  "extreme_axes": {
+    "113": [
+      "0",
+      "1",
+      "0",
+      "-b",
+      "-c",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "115": [
+      "-c",
+      "1",
+      "0",
+      "-e",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "67": [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-a",
+      "-b",
+      "1"
+    ],
+    "70": [
+      "0",
+      "1",
+      "-a",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "d",
+      "1"
+    ]
+  },
+  "horizontal_orbit_derivative": [
+    "a*g + b*h",
+    "2*a*f + 4*b*g + 2*c*h",
+    "b*f + c*g"
+  ],
+  "intersection": {
+    "determinant": "1",
+    "linear_tests": [
+      "r",
+      "2*E*r + 4*F*r + m",
+      "4*G*r + 2*H*r - v",
+      "-m - x",
+      "v + y",
+      "-2*G*r - H*r - M - v/2",
+      "E*r + 2*F*r - N - m/2"
+    ]
+  },
+  "kernel_Euler": {
+    "103": "-J",
+    "105": "F",
+    "106": "G",
+    "108": "H",
+    "109": "I",
+    "113": "D*r",
+    "119": "r/2",
+    "122": "D",
+    "123": "E",
+    "125": "1",
+    "26": "-2*D*I*r**2 + 4*E*G*r**2 + 2*E*H*r**2 - E*r*v + 8*F*G*r**2 + 4*F*H*r**2 - 2*F*r*v + 2*G*m*r + H*m*r + L*r + m*v",
+    "29": "L/2",
+    "32": "-E*I*r - 2*F*I*r + 4*G**2*r + 4*G*H*r - G*v + H**2*r - H*v/2 + 3*I*m/2",
+    "34": "G*r + H*r/2 - v/2",
+    "35": "3*I*r/2",
+    "48": "-2*D*G*r - D*H*r - 3*D*v/2 + E**2*r + 4*E*F*r + E*m/2 + 4*F**2*r + F*m",
+    "50": "3*D*r/2",
+    "51": "E*r/2 + F*r + m/2",
+    "53": "E*r + 2*F*r + m",
+    "54": "-2*G*r - H*r + v",
+    "55": "-r/2",
+    "64": "-v/2",
+    "67": "I*r",
+    "83": "-E*r - 2*F*r",
+    "86": "r/2",
+    "88": "-r/2",
+    "94": "-m/2",
+    "97": "2*G*r + H*r",
+    "99": "-r/2"
+  },
+  "kernel_canonical": {
+    "canonical_constant": "-D*I + E*H - 4*F*G - F*v/r + G*m/r + J",
+    "d_shift": "-D*c - 2*F/r + a*(2*G + H) + b*m/r + d",
+    "e_shift": "2*G/r + I*a + b*v/r - c*(E + 2*F) + e"
+  },
+  "kernel_graph": [
+    "a*r",
+    "2*b*r + 1",
+    "c*r",
+    "2*D*b*r + D - a*m",
+    "-D*c*r + 2*E*b*r + E + 4*F*b*r + 2*G*a*r + H*a*r - a*v + b*m + d*r",
+    "3*D*c*r/2 + F + G*a*r + H*a*r/2 - b*m/2 - d*r/2",
+    "E*c*r/2 + F*c*r + G + 3*I*a*r/2 + b*v/2 + e*r/2",
+    "E*c*r + 2*F*c*r + 4*G*b*r + 2*H*b*r + H - I*a*r - b*v + c*m - e*r",
+    "2*I*b*r + I + c*v",
+    "2*D*G*c*r + D*H*c*r + 2*D*I*a*c*r**2 - 2*D*I*b**2*r**2 + 3*D*c*v/2 - E**2*c*r - 4*E*F*c*r - 4*E*G*a*c*r**2 + 4*E*G*b**2*r**2 - 2*E*H*a*c*r**2 + 2*E*H*b**2*r**2 + E*I*a*r + E*a*c*r*v - E*b**2*r*v - E*c*m/2 + E*e*r - 4*F**2*c*r - 8*F*G*a*c*r**2 + 8*F*G*b**2*r**2 - 4*F*H*a*c*r**2 + 4*F*H*b**2*r**2 + 2*F*I*a*r + 2*F*a*c*r*v - 2*F*b**2*r*v - F*c*m + 2*F*e*r - 4*G**2*a*r - 4*G*H*a*r - 2*G*a*c*m*r + G*a*v + 2*G*b**2*m*r - 2*G*d*r - H**2*a*r - H*a*c*m*r + H*a*v/2 + H*b**2*m*r - H*d*r - 3*I*a*m/2 + J - L*a*c*r + L*b**2*r + L*b - a*c*m*v + b**2*m*v - d*v/2 - e*m/2"
+  ],
+  "omega": {
+    "additive_qstar_in_Omega": {
+      "101": "N/4",
+      "102": "-M/4",
+      "103": "-1",
+      "125": "1",
+      "26": "M*x + N*y",
+      "29": "L/2",
+      "34": "M/4",
+      "51": "-N/4",
+      "53": "N/4 - x",
+      "54": "M/4 - y",
+      "64": "M/4",
+      "83": "-N/2",
+      "94": "N/4",
+      "97": "-M/2"
+    },
+    "kernel_vertical_Pfaffians": [
+      "-D*b*c*r**2 - D*c*r/2 + E*a*c*r**2 + 2*F*a*c*r**2 - 2*F*b*r - F + 2*G*a*b*r**2 - G*a*r + H*a*b*r**2 + H*a*r/2 - I*a**2*r**2 - a*b*r*v - a*e*r**2 + b**2*m*r + b*d*r**2 + b*m/2 + d*r/2",
+      "-D*c**2*r**2 + E*b*c*r**2 + E*c*r/2 + 2*F*b*c*r**2 - F*c*r + 2*G*a*c*r**2 - 2*G*b*r - G + H*a*c*r**2 - I*a*b*r**2 - I*a*r/2 - b**2*r*v + b*c*m*r - b*e*r**2 - b*v/2 + c*d*r**2 - e*r/2"
+    ]
+  }
+}
