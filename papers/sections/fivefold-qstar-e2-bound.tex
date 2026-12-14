@@ -1,0 +1,126 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.71
+\section{第二 E 型の評価ファイバーに対する二つの切片での上界}
+\label{sec:fivefold-qstar-e2-bound}
+
+正模型の復元像を標準チャートの座標 $(a',b',c',d',e')$ で表示する。
+次の必要条件を切り出して調べる。まず $x_7=x_{18}=0$ とし、
+復元像の括弧行列について
+\[
+    \operatorname{Pf}_{a'b'c'd'}=\operatorname{Pf}_{a'b'c'e'}=0
+\]
+をチャート変数の三次まで課す。さらに第\ref{sec:fivefold-qstar-e-divisor}節の
+$\mathfrak v$ の作用微分を、チャート係数の定数項と一次項に射影して
+階数四以下とする。正模型の全式とこれらの条件を満たす閉集合を $Z$ と書く。
+本節では $Z$ の二つの切片を決定する。
+
+第\ref{sec:fivefold-qstar-e2-five}節の座標を使い、
+\[
+\begin{aligned}
+ (x_0,x_1,x_2,x_3,x_5,x_6,x_9,x_{10})&=(a,u,v,b,h,c,d,k),\\
+ (x_{15},x_{16},x_{17},x_{19},x_{20},y_0,y_2)&=(e,r,\ell,s,t,y,w)
+\end{aligned}
+\]
+と置く。残りの座標は $Z$ 上で
+\begin{equation}\label{eq:fivefold-qstar-e2-bound-recovery}
+\begin{aligned}
+ x_4&=-r,\qquad x_{11}=e,\qquad x_{12}=2r,\\
+ y_3&=-cs-\tfrac32ct-\tfrac12ks,\qquad y_4=-bc,\\
+ y_5&=(b-4a-2d)s+(2a+d)t-(v+5r)\ell
+\end{aligned}
+\end{equation}
+となり、ここまでに指定しなかった座標は全て零である。
+以下、条件の組 $A$ を
+\[
+              A:\qquad c=k=w=0,\qquad b=d,\qquad y=-d^2
+\]
+とする。
+
+\begin{theorem}\label{thm:fivefold-qstar-e2-bound}
+$Z$ の $\ell=1$ での切片は次表の七つの閉集合 $T_i$ の和である。
+$T_6$ では式\eqref{eq:fivefold-qstar-e2-five-side}を用いる。
+\[
+ \begin{array}{c|l|c}
+  &\text{条件}&\text{次元}\\\hline
+ T_1& u=v=b=c=d=k=e=r=s=t=y=w=0&2\\
+ T_2& A,\quad h=s=t=0,\quad u=-e,\ v=-5r&4\\
+ T_3& A,\quad h=s=t=0,\quad u=e,\ v=-r&4\\
+ T_4& A,\quad h=t=e=u=0,\quad v=-r&4\\
+ T_5& A,\quad h=t=0,\quad u=e,\ v=-r,\ 2a+d=0&4\\
+ T_6& M_-\cap V(\ell-1)&4\\
+ T_7& A,\quad h=e=u=0,\quad s=t,\ v=-r&4
+ \end{array}
+\]
+$Z$ の $\ell=h=0$ での切片は次の七つの閉集合 $R_i$ の和である。
+\[
+ \begin{array}{c|l|c}
+ &\text{条件}&\text{次元}\\\hline
+ R_1& w=y=t=s=r=b=v=k=0,\quad u=e&4\\
+ R_2& w=y=t=s=r=b=v=0,\quad u=e,\ c+k=0&4\\
+ R_3& B_\Omega&7\\
+ R_4& A,\quad t=e=u=0,\quad v=-r&4\\
+ R_5& A,\quad e=u=0,\quad s=t,\ v=-r&4\\
+ R_6& M_0&5\\
+ R_7& V_{B_E}(f)&6
+ \end{array}
+\]
+ここで $f$ は式\eqref{eq:fivefold-qstar-e-divisor}の多項式であり、
+その式の最後の変数 $t$ は本節では $w$ である。
+従って第二の切片で $B_\Omega\cup B_E$ に含まれない五次元以上の
+既約閉集合は $M_0$ に限る。
+\end{theorem}
+
+\begin{proof}
+\paragraph{方程式の生成.}
+二つのPfaffianの一次係数を消去すると
+$x_8=x_{13}=x_{14}=x_{21}=0$ と
+式\eqref{eq:fivefold-qstar-e2-bound-recovery}の第一行を得る。
+二次係数から $y_1=y_6=0$ と同式の残りの二行を得る。
+いずれも消去のピボットは非零定数なので開条件はない。
+残った二次係数、三次係数と正模型の全百三十七式にこの置換を行う。
+
+微分の五列を $(L_8,L_9,L_{14},L_{10},L_{11})$ の順とすると、
+$a'e',c'd',d'e'$ の各定数項を取った三行の左三列の行列式は十である。
+この三列を消去した残り二列の全二次小行列式を加える。
+微分の一次項までを得るには復元像の二次項までで足りる。
+これで切片ごとの制約イデアル $I$ が得られる。
+
+\paragraph{候補のイデアル.}
+各表の第 $i$ 行に対応するイデアルを $K_i$ とする。
+第一の表の $T_6$ は $h=c=k=0$ と
+式\eqref{eq:fivefold-qstar-e2-five-side}のグラフである。
+実際、式\eqref{eq:fivefold-qstar-e2-bound-recovery}で $y_5=bs$ となる。
+第二の表の三行については、既知の表示を本節の変数で書くと次の通りである。
+\[
+ \begin{array}{c|l}
+ R_3 & w=t=s=k=c=0,\quad y=-bd\\
+ R_6 & t=s=k=c=0,\quad 2a+d=ur+ve=0,\quad w=-4er,\quad y=-bd-4ur+w\\
+ R_7 & t=k=0,\quad v=-r,\quad u=e,\quad 2a+d=0,\quad y=-bd-cs+2w,\quad f=0
+ \end{array}
+\]
+いずれも式\eqref{eq:fivefold-qstar-e2-bound-recovery}と整合する。
+定理\ref{thm:fivefold-qstar-e2-five}、定理\ref{thm:fivefold-qstar-e-divisor}と
+残りのグラフ表示により、全て既約で次元は表の通りである。
+$M_0$ 上で $w$ と $u-e$ はいずれも恒等的には零でないため、
+$M_0$ は $B_\Omega$ と $B_E$ のどちらにも含まれない。
+
+\paragraph{両包含の標準基底による検査.}
+係数体を $\mathbb Q$ とし、変数を $x_i,y_j$ の順に各々添字の昇順に並べ、固定した変数と消去済みの変数を除き、
+次数逆辞書式順序を用いる。$I$ の標準基底を各 $K_i$ の標準基底で
+簡約すると全て零となる。逆に、$J=\bigcap_{i=1}^7K_i$ を逐次交叉で求め、
+その簡約標準基底の各元 $g$ について $g^j$ の $I$ での剰余が初めて
+零となる正整数 $j$ を求める。次の表の右三列はその個数である。
+\[
+\begin{array}{c|r|r|r|rrr}
+ \text{切片}&\text{変数数}&\#\mathrm{GB}(I)&\#\mathrm{GB}(J)&j=1&j=2&j=3\\\hline
+ \ell=1&14&125&74&51&15&8\\
+ \ell=h=0&13&189&41&12&29&0
+\end{array}
+\]
+従って $I\subset J\subset\sqrt I$ が成立し、複素数上でも
+$V(I)=\bigcup_i V(K_i)$ となる。
+検査には \path{scripts/verify_fivefold_qstar_e2_bound.py} を用いる。
+\end{proof}
+
+この標準基底計算が与えるのは $Z$ の二切片の台である。
+各候補が $B(C^{E,2}_{16})$ に含まれるかどうかは別に調べる必要がある。

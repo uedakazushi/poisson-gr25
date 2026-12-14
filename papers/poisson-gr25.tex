@@ -1,4 +1,4 @@
-% 2026-12-14 / v0.70
+% 2026-12-14 / v0.71
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月14日\quad v0.70}
+\date{2026年12月14日\quad v0.71}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -72,8 +72,9 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方�
 定数固定後の正模型は七次元で、評価ファイバーは十次元となる。二つの十八次元成分の通常定数交叉はそれぞれ全定数空間と八次元完全交叉である。
 $q_*$ を通る十八次元成分と十八次元形式枝はともにこの二つで尽きる。
 二成分の重複度は四十三と一であり、全環の重複度は四十四である。
-正模型の七次元成分も二つで尽き、十六次元成分と十八次元成分から一つずつ得られる。
-九次元評価ファイバーを持つ十七次元成分は二つで尽きる。
+正模型の七次元成分は二つ、六次元成分は十三個で尽きる。
+評価を $q_*$ に固定して九次元以上を保つ大域成分は九個、形式枝は十三個であり、
+各大域成分の評価ファイバーの全被約成分を決定する。
 全定数空間を含む十七次元成分の尽性を、一般三切断から種数十五の曲線を除いた
 有限スキームの長さが十六かどうかに帰着する。
 階数四の五十六成分の通常定数交叉を決定し、指定した交叉の正規化・導手、
@@ -1258,6 +1259,16 @@ $\C[[a,b,r,w,s,\tau]]/(ab,rw,a^2r,ar^2)$ であり、
 \input{sections/fivefold-qstar-fifth-branches}
 \input{sections/fivefold-qstar-unipotent}
 \input{sections/fivefold-z-special-fiber}
+\input{sections/fivefold-qstar-thirteen}
+\input{sections/fivefold-qstar-six-dimensional}
+\input{sections/fivefold-qstar-q17-general}
+\input{sections/fivefold-qstar-e-divisor}
+\input{sections/fivefold-qstar-e2-general}
+\input{sections/fivefold-qstar-e2-five}
+\input{sections/fivefold-qstar-e2-bound}
+\input{sections/fivefold-qstar-omega-orbits}
+\input{sections/fivefold-qstar-e2-exhaustion}
+\input{sections/fivefold-qstar-large-branches}
 \input{sections/fivefold-seventeen-evaluation}
 \input{sections/fivefold-general-three-section}
 \input{sections/fivefold-qstar-open}
@@ -1941,7 +1952,9 @@ $C^\Omega_{18}$ のみである。定理\ref{thm:fivefold-qstar-dim18-trichotomy
 十七次元成分に適用し、特殊評価では七次元と八次元のファイバーが残る。
 定理\ref{thm:fivefold-qstar-fifth}で九次元の場合を二成分に確定し、
 十七次元一成分と十六次元三成分を新たに得た。
-十七次元以下の枝については、
+定理\ref{thm:fivefold-qstar-six-dimensional}と定理\ref{thm:fivefold-qstar-large-branches}により、
+評価固定後に九次元以上を保つ大域成分と形式枝を全次元で尽くした。
+残る評価固定後八次元以下の枝については、
 定理\ref{thm:fivefold-qstar-thirteen-section-bound}の適合錐と
 命題\ref{prop:fivefold-qstar-rational-open}の二十二変数開を使い、全重み四・五と零重み依存を保って分解する。
 定理\ref{thm:fivefold-qstar-full-constant-capture}の必要十分条件は一般の定数点からの普遍的捕捉を否定するので、

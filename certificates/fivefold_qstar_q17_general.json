@@ -1,0 +1,53 @@
+{
+  "source": "53cb6e1428c5827e2f4273798e7f9faef1d0c2c2b47d43808ed448b0be597c74",
+  "free_parameters": [
+    "a",
+    "b",
+    "v",
+    "t",
+    "r",
+    "s",
+    "lam",
+    "B00",
+    "B01",
+    "B11"
+  ],
+  "ordered_roots": [
+    "(-b + t)/a",
+    "(-b + 1/(8*t))/a"
+  ],
+  "relation_after_c_equals_apq": "(8*a*p + 8*b)*(a*q + b) - 1",
+  "relation_quotients": {
+    "factorization": "X*Y*(b*v - 1)",
+    "A": "p*r**3*s*(p - q)*(b*v - 1)",
+    "B": "r**2*s**2*(p - q)*(p + q)*(b*v - 1)",
+    "C": "q*r*s**3*(p - q)*(b*v - 1)",
+    "D": "-e*lam*p*r**3*v",
+    "F": "-e*lam*p*r**2*s*v",
+    "G": "-e*lam*q*r*s**2*v",
+    "I": "-e*lam*q*s**3*v",
+    "mixed_determinant": "4*a*lam**2*p*q*r**3*s**3*v*(p - q)*(p + q)"
+  },
+  "B": "-8*a*b*r**2*s**2*(p - q)**3*(b*v - 1)",
+  "D": "4*lam*r**3*(-a*p**2 + c)*(d*p + e)",
+  "I": "4*lam*s**3*(-a*q**2 + c)*(d*q + e)",
+  "mixed_determinant": "-16*a*c*lam**2*r**3*s**3*(p - q)**3",
+  "vertical_u_coefficient": "2*b*lam**2*r*s*(p - q)",
+  "shear": [
+    "HH/B0",
+    "-EE/B0"
+  ],
+  "u": "(B0*kappa - J0 - EE*HH/B0)/delta",
+  "normalized_upper_triangle": [
+    "0",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "kappa"
+  ]
+}

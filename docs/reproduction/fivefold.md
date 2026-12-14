@@ -1,8 +1,25 @@
 # 五様体の再現手順
 
-2026-12-14 / v0.70
+2026-12-14 / v0.71
 
-## v0.70 の追加検査
+## q* 上で九次元以上を保つ成分と第二 E 型の特殊評価
+
+[分類表と証明への案内](../../notes/fivefold_qstar_six_dimensional.md) と [第二 E 型の被覆](../../notes/fivefold_qstar_e2_exhaustion.md) に対応する。リポジトリ直下で次を実行する。証明書を再生成する場合は各コマンドに --write を付ける。e2_bound は PATH にある Singular を使用し、有理数上の標準基底で各切片について両包含を検査する。
+
+    export OPENBLAS_NUM_THREADS=1
+    python scripts/verify_fivefold_qstar_thirteen.py
+    python scripts/verify_fivefold_qstar_six_dimensional.py
+    python scripts/verify_fivefold_qstar_q17_general.py
+    python scripts/verify_fivefold_qstar_e_divisor.py
+    python scripts/verify_fivefold_qstar_e2_general.py
+    python scripts/verify_fivefold_qstar_e2_five.py
+    python scripts/verify_fivefold_qstar_e2_bound.py
+    python scripts/verify_fivefold_qstar_omega_orbits.py
+    python scripts/verify_fivefold_qstar_e2_exhaustion.py
+
+thirteen と six_dimensional は法31で正模型と全環の微分、切断を検査する。q17_general と e2_general は一般評価の逆表示の恒等式、e_divisor は垂直五列と通常交叉、e2_five と omega_orbits は軌道次元などを検査する。e2_exhaustion は境界への多項式曲線と全微分、法31の十六切断を検査する。混標数の重複度比較と [形式枝の尽性](../../papers/sections/fivefold-qstar-large-branches.tex) は本文の証明による。
+
+## 特殊評価の十七次元一成分と十六次元三成分
 
 [二点の五切断と第五のグラフ](../../notes/fivefold_qstar_fifth.md)、[階数一の三グラフ](../../notes/fivefold_qstar_rank_one.md)、[第三pencilの評価](../../notes/fivefold_qstar_p113_graph.md)、[新十六次元三成分の分離](../../notes/fivefold_qstar_unipotent.md) を検証する。最初の検証器では法31の各有限打切りで累積長の上界を取る。残る四つでは全係数を有理数上で検査する。
 

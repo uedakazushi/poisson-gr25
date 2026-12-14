@@ -1,0 +1,128 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.71
+\section{正模型の六次元成分の尽性と十五次元成分の評価ファイバー}
+\label{sec:fivefold-qstar-thirteen}
+
+第\ref{sec:fivefold-qstar-p113-graph}節で $g_W$ が正模型に誘導した自己同型を
+$\iota$ と書く。純重み二の四点を再び $p_1,\ldots,p_4$ とする。
+
+\begin{theorem}\label{thm:fivefold-qstar-thirteen}
+$P_*^+$ の六次元既約成分は正確に次の十三個であり、全て一般に被約である。
+\[
+ B_z,\qquad B_i,\ \iota(B_i)\quad(i=1,2,3,n),\qquad
+ L_1,\ L_2,\ L_-,\ L_+ .
+\]
+また七次元成分 $B_E$ は
+$(x_0,x_3,x_6,x_{15},x_{16},x_{19},y_2)=(a,b,c,e,r,s,t)$ を自由変数とし、
+次の式で与えられる $\A^7$ である。指定しない座標は零とする。
+\begin{equation}\label{eq:fivefold-qstar-BE-graph}
+\begin{aligned}
+ x_1=x_{11}&=e,\qquad x_2=x_4=-r,\qquad x_9=-2a,\qquad x_{12}=2r,\\
+ y_0&=2t+2ab-cs,\qquad y_3=-cs,\qquad y_4=-bc,\qquad y_5=bs .
+\end{aligned}
+\end{equation}
+$C^{E,1}_{16}$ は $q_*$ で滑らかである。
+\end{theorem}
+
+\begin{proof}
+\paragraph{七次元のグラフ.}
+式\eqref{eq:fivefold-qstar-BE-graph}を正模型の百三十七式に代入すると
+全て消え、復元した双ベクトルの自己括弧も有理数係数の多項式として消える。
+この七次元の閉グラフは $t=1$ で他の自由変数を零にすると $p_1$ を通る。
+従って定理\ref{thm:fivefold-qstar-max-fiber}より $B_E$ に一致し、
+$F(C^{E,1}_{16})\simeq\mathbb G_a^3\times\A^7$ を通常のファイバーとして得る。
+同定理の証明で用いた $\Xi_6$ の軌道開への平滑全射
+$H_o\to L\cdot q_*$ で引き戻すと、評価写像はこのファイバーとの直積射影となる。
+従って評価写像は軌道開の上で滑らかであり、軌道開も滑らかなので
+$C^{E,1}_{16}$ 自身の $q_*$ における滑らかさが従う。
+
+\paragraph{二つの端と第三pencil.}
+定理\ref{thm:fivefold-qstar-fifth}と $\iota$ により、
+$x_{18},x_7$ のいずれかが恒等的に零でない六次元成分を全て得る。
+$B_1,B_2,B_3,B_n$ では $x_7=0$ である。
+定理\ref{thm:fivefold-qstar-z-scroll}より $B_z$ はどちらの座標も
+恒等的には零でなく、$\iota(B_z)=B_z$ である。これで一般に被約な九成分を得た。
+
+定理\ref{thm:fivefold-qstar-p113-graph}の四つの $L$ は
+$x_7=x_{18}=0$ に含まれ、全て $p_3$ を通る。
+命題\ref{prop:fivefold-qstar-fixed-pencils}によれば、同点での正模型の
+完成環 $R_3/(ad,ce)$ は被約かつ純六次元である。従って四つとも
+正模型の一般に被約な六次元既約成分である。
+また $x_7=x_{18}=0$ に含まれる六次元成分で $x_{17}$ または $x_5$ が
+恒等的には零でないものは、同定理と $\iota$ により $L_-,L_+$ だけである。
+
+\paragraph{五切断上の水平閉包.}
+別の六次元既約成分 $B'$ があれば $x_7=x_{18}=x_5=x_{17}=0$ に含まれる。
+第\ref{sec:fivefold-qstar-five-section}節の五本の一次切断を $B'$ に課す。
+重み付き錐だから非零点が残る。命題\ref{prop:fivefold-qstar-seventeen-extremes}
+の証明と同じく数体上で取り、$31$ の上の付値環で非零の還元を持つ整な代表を選ぶ。
+必要に応じて有限拡大し、還元点を重み作用で規格化する。
+補題\ref{lem:fivefold-qstar-five-support}により、その候補は
+$p_1,\ldots,p_4$ と $\Gamma_1,\Gamma_2$ に限る。
+復元像での $\mathcal X_{113}$ の混標数局所環を考える。
+$\Phi(B')$ の水平閉包の局所次元は七である。
+
+第\ref{sec:fivefold-qstar-max-fiber}節の証明により、
+$p_1$ と $\Gamma_1$ 上ではこの混標数局所環は正則八次元であり、
+それぞれ $B_E,B_\Omega$ の復元像の水平閉包と局所的に一致する。
+従って素イデアルを縮約して一般ファイバーに戻せば
+$B'$ が七次元成分に含まれることになり、いずれも起きない。
+
+$\Gamma_2$ では $x_{19}=0$ は $p_1$ であり、$x_{19}=1$ なら
+式\eqref{eq:fivefold-qstar-BE-graph}の
+\[
+                (a,b,c,e,r,s,t)=(11,19,14,5,-3,1,t)
+\]
+と法三十一で一致する。自由変数を持ち上げれば $B_E$ の復元像の水平閉包が
+同じ還元点を通る。復元式の重みは高々四なので $t=0,1,2,3,4$ での
+五値補間により、復元像が $t$ の一次式であると分かる。
+これにおける百十三方向のJacobi微分に
+補題\ref{lem:fivefold-qstar-five-curves}と同じ $\mathbb F_{31}[t]$ 上の消去を
+施すと、百六個の単元ピボットを得る。従って任意の幾何点で
+特殊ファイバーの接次元は七以下、混標数局所環の埋込次元は八以下である。
+水平閉包の次元八により再び正則八次元であり、$B'\subset B_E$ となって矛盾する。
+
+$p_2,p_4$ では $\mathcal X_{113}$ の幾何特殊ファイバーに
+各復元点を通る新たな五本の一次切断を課す。
+補題\ref{lem:fivefold-qstar-extreme-cuts}の積表で乱数種を十五とすると
+切断後の付随次数環の次元列は次の通りである。
+\[
+ \begin{array}{c|r|c}
+  \text{点}&\text{切断前の接次元}&\text{次数零からの次元列}\\\hline
+  p_2&7&(1,2,0)\\
+  p_4&6&(1,1,0)
+ \end{array}
+\]
+従って素元と五本の切断を戻しても局所次元は六以下であり、
+七次元の水平閉包は通らない。
+
+最後に $p_3$ では第\ref{sec:fivefold-qstar-max-fiber}節の表より
+特殊ファイバーの六切断長は四である。定理\ref{thm:fivefold-qstar-p113-graph}の
+証明の末尾と同様に、混標数局所環は七次元で重複度は四以下である。
+四つの $L$ の復元像の水平閉包が既に七次元の相異なる四つの素商を与える。
+重複度の結合公式により第五の素商は存在せず、これで尽性を得た。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-qstar-fifteen-fiber}
+$q_*$ を通る次元十五以下の全Poissonスキームの既約成分 $C$ では
+$\dim F(C)\le8$ である。
+\end{corollary}
+
+\begin{proof}
+$\dim F(C)\ge9$ と仮定する。定理\ref{thm:fivefold-qstar-max-fiber}と
+直積表示から $\dim F(C)=9$ であり、$B(C)$ に六次元既約成分 $B'$ がある。
+$B'$ を含む正模型の既約成分を一つ取る。七次元なら同定理により、
+六次元なら定理\ref{thm:fivefold-qstar-thirteen}の一覧により、
+この成分全体がある十六次元以上の大域成分 $C_0$ の $B(C_0)$ に入る。
+実際、$B_z$ には $C^z_{18}$、$B_i$ とその像には $C^{U,i}_{16}$（$1\le i\le3$）、
+$B_n$ とその像には $C^n_{17}$、四つの $L$ には $C^q_{17}$ が取れる。
+
+従って直積表示で $\mathbb G_a^3\times B'$ に対応する部分の $H$ 飽和は
+$C\cap C_0$ に入る。$B'$ の滑らかな一般点で作用写像の微分は
+評価固定の九方向を含み、命題\ref{prop:fivefold-qstar-extreme-rank}により
+評価への射影にも六方向以上を持つ。よって飽和の次元は十五以上となる。
+これは相異なる既約成分の交叉が $C$ の真閉部分集合であることに反する。
+\end{proof}
+
+グラフの検査、$\Gamma_2$ の微分と二点での五切断は
+\path{scripts/verify_fivefold_qstar_thirteen.py} で再現できる。

@@ -1,0 +1,91 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.71
+\section{第二の十六次元E型成分の一般評価}
+\label{sec:fivefold-qstar-e2-general}
+
+\begin{theorem}\label{thm:fivefold-qstar-e2-general}
+$X=C^{E,2}_{16}$ とし、$K=\C(\Omega_8)$ とする。
+原点評価 $X\to\Omega_8$ の一般ファイバーは $K$ 上単有理で、
+幾何整な八次元多様体である。
+全ての定数閉点 $q\in\Omega_8$ で $\widehat{\OO}_{X,q}$ は整域である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{支配族と評価条件.}
+式\eqref{eq:fivefold-E-zero-second-small-family}の $R(h,k,m,n)$ に
+第\ref{sec:fivefold-brho-two-branches}節と同じ群パラメータを加える。
+具体的には、$x$ への並進 $\tau_x$ と原点安定化群の元 $\sigma$ を使って
+\[
+          \mu^{-1}(\tau_x\sigma)^*R(h_0,k_0,m_0,n_0)
+\]
+を考える。$\sigma$ の微分 $M$ を
+\[
+ \begin{aligned}
+ M&=T_{\alpha,\beta}L_{g,\lambda},\\
+ L_{g,\lambda}(S,w)&=(gSg^{\mathsf T},\lambda w g^{\mathsf T}),\qquad
+ T_{\alpha,\beta}(S,w)=(S,w+(\alpha,\beta)S)
+ \end{aligned}
+\]
+と書く。ここで $S$ は対称二行二列行列、$w$ は二成分の行ベクトルである。
+式\eqref{eq:fivefold-full-point-stabilizer}で左上を $g\in GL_2$、
+中段左を $(\alpha,\beta)g$ とし、$\lambda,\mu$ は非零、
+対称行列 $B_0$ の三変数は自由に取る。
+この二十次元のパラメータ空間 $\mathcal D$ から $X$ への写像は
+命題\ref{prop:fivefold-E-zero-second-small-model}により支配的である。
+
+$x=b_0(a,1,c,d,e)$、$b_0\ne0$ と置く。
+全チャート括弧が二次斉次で、四つのパラメータに関して線形なので
+$(h,k,m,n)=b_0^2(h_0,k_0,m_0,n_0)$ とすれば、原点評価が $Q$ となる条件は
+\begin{equation}\label{eq:fivefold-qstar-e2-target}
+                R(h,k,m,n)(a,1,c,d,e)=\mu M Q M^{\mathsf T}
+\end{equation}
+である。右辺の十係数を式\eqref{eq:fivefold-E-zero-constant-varieties}の
+順に $A,\ldots,J$ とし、$T_{\alpha,\beta}$ を施す前の値に上線を付ける。
+
+\paragraph{混合shearと逆表示.}
+左辺の括弧に $t=h+k,\ w_0=k-3h$ を使うと
+\[
+ \begin{aligned}
+ A&=n-at,& C&=ct-m,& B&=aC+cA,\\
+ G&=ew_0,& E&=eA+aG,& F&=dw_0-eA,\\
+ D&=adw_0,& J&=e^2A+e(ae-d)t .
+ \end{aligned}
+\]
+従って $D-a(E+F)+a^2G=0$ である。
+この式は $a$ に関して二次だが、$a$ を自由変数に取ると右辺の
+shearパラメータ $\beta$ を決める一次式になる。実際、
+\[
+ 0=\bar D-a(\bar E+\bar F)+a^2\bar G+
+                  \beta(\bar A-a\bar B+a^2\bar C).
+\]
+$\beta$ の係数は $A-aB+a^2 C=A(1-ac)$ であり一般に非零である。
+これで式\eqref{eq:fivefold-qstar-e2-target}の右辺が決まり、次の順に復元できる。
+\[
+ \begin{aligned}
+ c&=(B-aC)/A,& e&=(E-aG)/A,& d&=e(F+eA)/G,\\
+ w_0&=G/e,& t&=(J-e^2 A)/(e(ae-d)),\\
+ h&=(t-w_0)/4,& k&=(3t+w_0)/4,&
+ (m,n)&=(ct-C,A+at).
+ \end{aligned}
+\]
+残る $H,I$ は $\Omega_8$ の二式で決まる。
+分母については $(a,c,d,e)=(2,3,1,2)$、$h=k=m=n=1$ のとき
+$(A,A(1-ac),G,e(ae-d))=(-3,15,-4,6)$ だから同時に非零となる。
+
+\paragraph{関数体と形式枝.}
+以上の逆表示から $\C(\mathcal D)$ は $K$ 上で
+$a,b_0,\lambda,\alpha,\mu$、$g$ の四係数と $B_0$ の三係数により生成される。
+次元差が $20-8=12$ なので、これらは代数的に独立である。
+従って $\C(X)$ は $K$ 上の純超越拡大の中間体であり、
+一般ファイバーは $K$ 上単有理である。
+$K$ の代数閉包をテンソルした後もこの埋込みは保たれ、
+純超越拡大の側は整域である。よって一般ファイバーは幾何整であり、
+次元は $16-8=8$ である。
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}と
+補題\ref{lem:fivefold-constant-intersection-grading}により
+$\C[X]_0=\C[\Omega_8]$ であり、命題\ref{prop:fivefold-E-zero-constant-geometry}による
+正規性と補題\ref{lem:fivefold-graded-completion-branches}から完成の主張が従う。
+\end{proof}
+
+\path{scripts/verify_fivefold_qstar_e2_general.py} は全Euler表示から
+チャート括弧を復元し、shearの一次式と逆表示の両合成を有理数上で検査する。

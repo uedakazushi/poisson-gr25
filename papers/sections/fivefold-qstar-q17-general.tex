@@ -1,0 +1,118 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.71
+\section{第三pencil由来の十七次元成分の一般評価}
+\label{sec:fivefold-qstar-q17-general}
+
+\begin{theorem}\label{thm:fivefold-qstar-q17-general}
+原点評価 $C^q_{17}\to\Omega_8$ の幾何一般ファイバーは整な九次元単有理多様体である。
+任意の定数閉点 $q\in\Omega_8$ で $\widehat{\OO}_{C^q_{17},q}$ は整域である。
+特に $q_*$ では、定理\ref{thm:fivefold-qstar-p113-graph}の特殊評価ファイバーに
+四つの被約既約成分がある一方、$C^q_{17}$ 自身の形式枝は一つである。
+\end{theorem}
+
+\begin{proof}
+\paragraph{評価を行う支配族.}
+$X=C^q_{17}$ と置く。定理\ref{thm:fivefold-qstar-new-seventeen}により、
+式\eqref{eq:fivefold-qstar-new17-plane}の族 $\Pi(u,v)$ と $H$ の作用を合わせて
+$X$ を支配する。チャート点 $x=(a,b,c,d,e)$ への並進を $\tau_x$、
+原点安定化群の元を $h$ とし、非零スカラー $\mu$ を加えて
+\[
+                       \mu(\tau_x h^{-1})^*\Pi(u,v)
+\]
+を取る。$\tau_x h^{-1}$ は自己同型群の稠密開を動く。
+$h$ には式\eqref{eq:fivefold-full-point-stabilizer}の共通中心で割る前の表示を使い、
+同式の左上ブロックを $g\in GL_2$、中段左ブロックを $(\alpha,\beta)g$ とする。
+これで十八次元の整なパラメータ空間 $\mathcal D$ を得る。
+
+$S=\left(\begin{smallmatrix}a&b\\ b&c\end{smallmatrix}\right)$、
+$w=(d,e)$ と書く。原点評価は $\Pi(u,v)$ の $x$ での値に対して、
+順に次の二変換の押し出しと $\mu$ 倍を施したものである。
+\[
+ \begin{aligned}
+       (S,w)&\longmapsto (gSg^{\mathsf T},\lambda w g^{\mathsf T}),\qquad \lambda\ne0,\\
+       (S,w)&\longmapsto (S,w+(\alpha,\beta)S).
+ \end{aligned}
+\]
+$h$ の対称行列 $B_0$ の三変数は一次作用に現れない。
+第一の変換の直後の十係数を
+式\eqref{eq:fivefold-E-zero-constant-varieties}の順序に上線を付けて表す。
+
+$\C(\Omega_8)$ の代数閉包上で、幾何一般点を
+命題\ref{prop:fivefold-E-zero-second-constant-orbits}により
+$P_\kappa$ に移す。この変換は $h$ への左乗法で持ち上げられる。
+従って $\mathcal D$ からの評価の幾何一般ファイバーを求めるには、
+目標の十係数を
+\[
+                    (0,1,0,1,0,0,0,0,1,\kappa)
+\]
+としてよい。以下では $abc(bv-1)\ne0$ とする。
+この開は $\mathcal D$ の一般ファイバーで稠密であり、体拡大後も稠密である。
+実際、$\mathcal D$ は整で、一般ファイバーへの制限は底の非零元の局所化であり、
+この開は上記の左乗法でも不変である。
+
+\paragraph{水平の三式と二つの零直線.}
+式\eqref{eq:fivefold-new17-chart-brackets}より変換前の水平二元形式は
+\[
+ U(\xi,\eta)=(bv-1)\bigl(8ab\xi^2+(8ac+8b^2-1)\xi\eta+8bc\eta^2\bigr).
+\]
+第一変換で $\det(g)\,U(g^{\mathsf T}(\xi,\eta)^{\mathsf T})$ に移る。
+$\bar A=\bar C=0$ より $g$ の二行は $U$ の相異なる零直線上にある。
+$U(1,0)\ne0$ なので、これらを $r(p,1),s(q,1)$ と一意に書ける。
+ここで $rs(p-q)\ne0$ である。
+$U=8ab(bv-1)(\xi-p\eta)(\xi-q\eta)$ の係数比較により
+\[
+             c=apq,\qquad 8(ap+b)(aq+b)=1 .
+\]
+そこで $t=ap+b$ と置くと
+\[
+          p=\frac{t-b}{a},\qquad q=\frac{1/(8t)-b}{a}
+\]
+となる。二直線の順序を含めて一つの有理表示が得られた。
+さらに
+\[
+      \bar B=-8ab(bv-1)r^2s^2(p-q)^3,\qquad \mu=1/\bar B .
+\]
+
+\paragraph{混合六式と垂直一式.}
+$\Omega_8$ の二式より $\bar F=\bar G=0$ である。
+チャート括弧に第一変換を施し、上の二関係を使うと
+\[
+ \begin{aligned}
+       \bar D&=4\lambda r^3(c-ap^2)(pd+e),\\
+       \bar I&=4\lambda s^3(c-aq^2)(qd+e).
+ \end{aligned}
+\]
+これらは第二変換で変わらない。$(d,e)$ に関する係数行列式は
+$-16ac\lambda^2 r^3s^3(p-q)^3$ であり、
+$\bar D=\bar I=\bar B$ から $d,e$ が一意に決まる。
+第二変換で $E,H$ を消すには
+\[
+         \alpha=\bar H/\bar B,\qquad \beta=-\bar E/\bar B
+\]
+と取ればよい。このとき $\mu$ 倍の直前の垂直係数は
+$\bar J+\bar E\bar H/\bar B$ となる。
+$u$ は $\bar J$ だけに現れ、その係数は
+$\delta=2b\lambda^2rs(p-q)$ である。従って $\bar J_0=\bar J|_{u=0}$ と置けば
+\[
+         u=\bigl(\kappa\bar B-\bar J_0-\bar E\bar H/\bar B\bigr)/\delta
+\]
+で最後の条件も満たす。
+
+逆に $a,b,v,t,r,s,\lambda$ と $B_0$ の三変数を自由に取り、
+上記の非消滅条件を課せば、全ての変数がこの順に復元される。
+従って $\mathcal D$ の評価の幾何一般ファイバーには
+十次元アフィン空間の開集合と同型な稠密開がある。
+標数零なので整な一般ファイバーは幾何被約であり、これで幾何整性を得る。
+$\mathcal D\to X$ は幾何一般ファイバーの上でも支配的である。
+従って $X$ の幾何一般ファイバーも整で単有理であり、次元は $17-8=9$ である。
+
+最後に、定理\ref{thm:fivefold-qstar-new17-constant-intersection}と
+補題\ref{lem:fivefold-constant-intersection-grading}により
+$\C[X]_0=\C[\Omega_8]$ である。
+命題\ref{prop:fivefold-E-zero-constant-geometry}による $\Omega_8$ の正規性と
+補題\ref{lem:fivefold-graded-completion-branches}から、
+任意の定数閉点での完成の主張が従う。
+\end{proof}
+
+\path{scripts/verify_fivefold_qstar_q17_general.py} は全Euler表示から
+チャート括弧を復元し、二元形式の変換、混合行列式と十係数の復元式を検査する。

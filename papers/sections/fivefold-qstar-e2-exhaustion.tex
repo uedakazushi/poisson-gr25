@@ -1,0 +1,110 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.71
+\section{第二 E 型成分の評価ファイバーの全被約成分}
+\label{sec:fivefold-qstar-e2-exhaustion}
+
+\begin{theorem}\label{thm:fivefold-qstar-e2-exhaustion}
+$C_2=C^{E,2}_{16}$ とする。通常の評価ファイバーの被約台は
+\[
+ F(C_2)_{\mathrm{red}}\simeq \mathbb G_a^3\times
+             \bigl(V_{B_E}(f)\cup M_0\cup M_-\cup M_+\bigr)
+\]
+であり、右辺の四つが全既約成分を与える。
+次元は順に九、八、八、八であり、通常のファイバーは各成分で一般に被約である。一般評価ファイバーは幾何整であるが、
+特殊評価では次元の異なる成分が現れる。
+\end{theorem}
+
+\begin{proof}
+\paragraph{水平括弧による制約.}
+定理\ref{thm:fivefold-qstar-e2-general}が一般評価の主張を与える。
+$C_2$ は十六次元で評価像 $\Omega_8$ は八次元なので、ファイバーの各成分は八次元以上、
+従って $B(C_2)$ の各成分は五次元以上である。
+定理\ref{thm:fivefold-qstar-six-dimensional}、
+定理\ref{thm:fivefold-qstar-e-divisor}、
+定理\ref{thm:fivefold-qstar-e2-five}により、
+$B(C_2)$ の五次元既約成分 $B'$ を尽くせば十分である。
+まず式\eqref{eq:fivefold-E-zero-second-small-family}の $R$ の水平部分を調べる。
+この段落では $(a,b,c,d,e)$ をチャート座標とし、$w=h+k$ とする。
+\[
+ \{b,c\}\,da-\{a,c\}\,db+\{a,b\}\,dc
+       =b\bigl((cw-bm)\,da+(am-cn)\,db+(bn-aw)\,dc\bigr).
+\]
+括弧内の係数行列は三次交代行列であり、非零なら階数二なので
+一次形式 $F,G\in\langle a,b,c\rangle$ によって $G\,dF-F\,dG$ と書ける。
+定理\ref{thm:fivefold-qstar-p113-graph}の証明冒頭の閉性と係数比較を適用すると、
+$C_2$ 上で評価が $q_*$ のとき $x_7=x_{18}=0$ が従う。
+また垂直二Pfaffianは式\eqref{eq:fivefold-E-zero-vertical-closed-condition}により消え、
+垂直五列の微分の階数は定理\ref{thm:fivefold-qstar-e-divisor}により四以下である。
+
+\paragraph{中央と両側.}
+従って定理\ref{thm:fivefold-qstar-e2-bound}が適用できる。
+$x_5=x_{17}=0$ が $B'$ 上で成り立てば、五次元以上の候補は
+$B_\Omega,M_0,V_{B_E}(f)$ である。
+命題\ref{prop:fivefold-qstar-omega-orbits}により $B'\subset B_\Omega$ は不可能である。
+また $B'$ は既約成分なので、六次元の $V_{B_E}(f)$ には含まれない。
+従って $B'=M_0$ を得る。
+
+残りは必要なら $\iota$ を施し、$x_{17}\ne0$ に会うとしてよい。
+重み作用により $x_{17}=1$ の切片は既約四次元で、
+同定理の $T_2,\ldots,T_7$ のいずれかに一致する。
+$T_2$ 上で $(a,b,e,r)=(1,2,3,4)$ とすれば
+$(u,v,d)=(-3,-20,2)$ であり、復元像で $G$ 軌道の次元は十四である。
+定理\ref{thm:fivefold-E-zero-two-components}により $C_2$ 上では十三以下なので、
+この候補は除かれる。
+
+\paragraph{一重成分と二重成分の境界.}
+$T_3,T_4,T_5,T_7$ をそれぞれ一点で除く。
+$x_{17}=1$ を保ち、$x_{18}=h'$ を動かす。式\eqref{eq:fivefold-qstar-rank-one}の
+倍率を戻すと、$h'\ne0$ で $B_1,B_2$ の共通式は
+\[
+ \begin{aligned}
+ x_0&=a,\quad x_3=x_9=d,\quad x_1=x_{11}=x_{15}=e,\quad
+       x_2=x_4=-r,\quad x_{12}=2r,\quad x_{16}=r,\\
+ (x_{19},x_{20})&=(s,t),\quad h'r=et,\quad
+ y_0=-d^2,\quad y_5=-(4a+d)s+(2a+d)t-4r
+ \end{aligned}
+\]
+で、他は零である。追加式は順に $(2a+d)h'+t^2=0,\ s=t$ である。
+$r=4$ とし、次の四曲線を取る。
+\[
+ \begin{array}{c|c|rrrrrr}
+ \tau=0&\tau\ne0 &a&d&e&s&t&h'\\\hline
+ T_3&B_2&1&2&3&4\tau/3&4\tau/3&\tau\\
+ T_4&B_1&1&2&-\tau&5&\tau&-\tau^2/4\\
+ T_5&B_1&-1&2-16\tau/9&3&5&4\tau/3&\tau\\
+ T_7&B_2&1&2&4\tau/5&5&5&\tau
+ \end{array}
+\]
+第一列は $\tau=0$ における所属を表す。
+各曲線の復元像は第二列に従って全体が $C^{U,i}_{16}$ に含まれる。
+
+$\tau=0$ で法三十一の全Jacobi微分の階数は
+$T_4,T_5$ で百十、$T_3,T_7$ で百九である。
+前二点は標数零で全環が正則十六次元なので $C_2$ には入らない。
+後二点では法三十一でさらに十六本の一次切断を課すと、
+両方で付随次数環の次元列 $(1,1,0)$ を得る。
+切断の係数を整数に持ち上げ、各有限打切りの関係行列の階数を比較すると、
+標数零でも切断長は二以下である。従って全局所環は次元十六、重複度二以下である。
+定理\ref{thm:fivefold-qstar-unipotent}より $C^{U,2}_{16}$ の一般長は二なので、
+重複度の結合公式でこの成分だけで上界に達する。
+ここにも別の十六次元成分 $C_2$ は通れない。
+
+これらの曲線、軌道階数と切断の検査は
+\path{scripts/verify_fivefold_qstar_e2_exhaustion.py} による。
+以上から切片に残るのは $T_6$ だけであり、$B'=M_-$ となる。
+$\iota$ による像を戻せば $M_+$ も得る。これで尽性が従う。
+
+\paragraph{一般被約性.}
+$M_0,M_-,M_+$ では定理\ref{thm:fivefold-qstar-e2-five}を使う。
+残る $V_{B_E}(f)$ で、式\eqref{eq:fivefold-qstar-BE-graph}の自由座標を
+\[
+        (a,b,c,e,r,s,t)=(11,19,18/19,5,-3,1,18/19+30)
+\]
+と取る。$bc-2r^2=t-cs+2er=0$ で、法三十一では $\Gamma_2$ の $t=13$ である。
+定理\ref{thm:fivefold-qstar-thirteen}の証明より、
+百十三方向の微分の階数は法三十一で百六以上であるから、
+標数零で正模型の接次元は七以下である。
+七次元の $B_E$ が通るので正模型はこの点で正則であり、局所的に $B_E$ に等しい。
+従って $B(C_2)$ は同じ近傍で通常交叉 $B_E\cap B(C_2)$ と一致する。
+定理\ref{thm:fivefold-qstar-e-divisor}からその整性を得る。
+\end{proof}

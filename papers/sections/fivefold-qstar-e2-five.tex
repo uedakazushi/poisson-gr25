@@ -1,0 +1,94 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.71
+\section{第二 E 型成分の評価ファイバーは純次元でない}
+\label{sec:fivefold-qstar-e2-five}
+
+定理\ref{thm:fivefold-qstar-e-divisor}の $C_2=C^{E,2}_{16}$ を考える。
+$B(C_2)$ の六次元成分は唯一だが、これより次元の低い成分も存在する。
+以下で $M_0,M_-,M_+$ はいずれも正模型内の被約閉包として定める。
+
+各表示で、明記しない座標は零とし、共通に
+\[
+ \begin{aligned}
+ (x_0,x_1,x_2,x_3,x_9)&=(a,u,v,b,d),\\
+ x_{11}=x_{15}&=e,\qquad x_{16}=-x_4=x_{12}/2=r
+ \end{aligned}
+\]
+とする。まず $M_0$ は五変数 $a,b,e,r,\lambda$ で
+\begin{equation}\label{eq:fivefold-qstar-e2-five-central}
+ \begin{aligned}
+ d&=-2a,\qquad (u,v)=(\lambda e,-\lambda r),\\
+ y_2&=-4er,\qquad y_0=2ab-4(\lambda+1)er
+ \end{aligned}
+\end{equation}
+とした像の閉包である。次に $M_-$ は $x_{17}=1$ のもとで四変数 $a,d,s,t$ を使い
+\begin{equation}\label{eq:fivefold-qstar-e2-five-side}
+ \begin{aligned}
+ (x_{19},x_{20})&=(s,t),\qquad e=st,\quad r=-(2a+d)s/2,\\
+ u&=e-t^2,\quad v=(2a+d)t-r,\quad b=d+2et,\\
+ y_2&=-2er,\quad y_0=-bd+4ur+4y_2,\quad y_5=bs
+ \end{aligned}
+\end{equation}
+とし、Euler倍率を戻した像の閉包である。
+定理\ref{thm:fivefold-qstar-six-dimensional}の写像 $\iota$ を用いて
+$M_+=\iota(M_-)$ とする。
+
+\begin{theorem}\label{thm:fivefold-qstar-e2-five}
+$M_0,M_-,M_+$ は相異なる五次元既約成分であり、$P_*^+$ と $B(C_2)$ の
+双方で一般に正則である。どの復元像の $H$ 飽和閉包も $C_2$ に一致する。
+従って $F(C_2)$ は九次元既約成分一つと八次元既約成分少なくとも三つを持つ。
+また $M_0$ は三次元二次錐と $\A^2$ の積であり、
+$M_0\cap V_{B_E}(f)$ は通常交叉として $\A^4$ である。
+\end{theorem}
+
+\begin{proof}
+$M_0$ の表示は $e\ne0$ なら $\lambda=u/e$ で復元できる。
+閉包全体では
+\[
+       ur+ve=0,\qquad y_0=2ab-4ur-4er
+\]
+と書き換えればよい。実際、最初の行列式は既約であり、
+この二式と $d=-2a,\ y_2=-4er$ を課すと五次元整スキームとなる。
+これに $B_E$ の式を加えると $u=e,\ v=-r$ となり、
+$a,b,e,r$ が自由である。式\eqref{eq:fivefold-qstar-e-divisor}の
+$c=s=0,\ t=-4er$ で $f=0$ が恒等的に成立するので通常交叉の主張を得る。
+$M_-$ の $x_{17}\ne0$ の部分は $\mathbb G_m\times\A^4$ である。
+$\iota$ は $x_{17},x_5$ を非零定数倍を除き交換するため、
+これら二座標が恒等的に零かどうかで三者を区別できる。
+
+二族それぞれで正模型の全百三十七式が恒等的に消え、復元後の
+双ベクトルの自己括弧も多項式として零になる。標本は順に
+\[
+     (a,b,e,r,\lambda)=(1,2,3,4,2),\qquad (a,d,s,t)=(1,2,5,3)
+\]
+とする。後者では $x_{17}=1$ とした。二標本で同じ階数を得る。
+$J_+,J$ は正模型と全Poisson環の微分、$A$ は $H$ の微分に
+族の五変数の微分を加えた行列で、第二族では倍率の変位を含める。
+\[
+ \begin{array}{c|ccccc}
+ &\operatorname{rank}J_+&\operatorname{rank}J&
+ \dim G\cdot\pi&\dim H\cdot\pi&\operatorname{rank}A\\\hline
+ \text{両標本}&24&110&13&14&16
+ \end{array}
+\]
+従って正模型は両標本で正則五次元であり、各閉包はその既約成分である。
+全Poisson環でも $H$ 飽和の次元下界十六と全接次元十六が一致する。
+各標本を通る全成分は一つであり、飽和閉包そのものである。
+
+両標本で $G$ 作用のLie核の二基底をトレース零の行列 $T,U$ で表すと
+\[
+ TU=UT,\qquad T^3=T,\qquad (U-I_5)(U+4I_5)=0
+\]
+を満たすものが取れる。基底と全階数の検査は
+\path{scripts/verify_fivefold_qstar_e2_five.py} による。
+従って二行列は同時対角化可能で、固有値は整数である。
+二つの独立な一径数部分群はともに標本を固定し、
+その生成する二次元トーラスに定理\ref{thm:fivefold-torus-exhaustion}を適用できる。
+上の唯一の全成分は十六次元なので $Z_0,Z_1,C_2$ のいずれかである。
+前二者は一般に三次元トーラスで固定され、全域で $G$ 軌道次元は十二以下だから、
+両標本とも $C_2$ に入る。$\iota$ で移した成分の主張も従う。
+両標本で $B(C_2)$ は正則な正模型の局所環の同次元の商なので、
+その局所環に一致する。最後に $F(C_2)\simeq\mathbb G_a^3\times B(C_2)$ を使う。
+\end{proof}
+
+定理\ref{thm:fivefold-qstar-e2-exhaustion}で、この三つが五次元成分を尽くすことを示す。

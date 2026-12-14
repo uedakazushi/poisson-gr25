@@ -1,0 +1,59 @@
+{
+  "source": "ab33c557d40161622a637f4a0f8b67e5ada764b883413cd43b7c3c5a90480982",
+  "free_parameters": [
+    "a",
+    "original_b",
+    "g00",
+    "g01",
+    "g10",
+    "g11",
+    "lambda",
+    "alpha",
+    "mu",
+    "B00",
+    "B01",
+    "B11"
+  ],
+  "shear": {
+    "before": "D + G*a**2 - a*(E + F)",
+    "coefficient": "A - B*a + C*a**2",
+    "solution": "(-D - G*a**2 + a*(E + F))/(A - B*a + C*a**2)"
+  },
+  "sample_b_one": {
+    "a": 2,
+    "c": 3,
+    "d": 1,
+    "e": 2,
+    "h": 1,
+    "k": 1,
+    "m": 1,
+    "n": 1
+  },
+  "nonvanishing_values": [
+    -3,
+    15,
+    -4,
+    6
+  ],
+  "inverse": {
+    "c": "-(-B + C*a)/A",
+    "d": "(-E + G*a)*(-E - F + G*a)/(A*G)",
+    "e": "-(-E + G*a)/A",
+    "h": "A*G*(A*J + E*F - E*G*a - F*G*a + G**2*a**2)/(4*(-E + G*a)**2*(-E - F + 2*G*a))",
+    "k": "-A*G*(-3*A*J + 4*E**2 + E*F - 9*E*G*a - F*G*a + 5*G**2*a**2)/(4*(-E + G*a)**2*(-E - F + 2*G*a))",
+    "m": "-(-A*B*G*J + A*C*G*J*a + B*E**2*G - 2*B*E*G**2*a + B*G**3*a**2 - C*E**3 - C*E**2*F + 3*C*E**2*G*a + 2*C*E*F*G*a - 3*C*E*G**2*a**2 - C*F*G**2*a**2 + C*G**3*a**3)/((-E + G*a)**2*(-E - F + 2*G*a))",
+    "n": "A*(A*G*J*a - E**3 - E**2*F + 3*E**2*G*a + 2*E*F*G*a - 3*E*G**2*a**2 - F*G**2*a**2 + G**3*a**3)/((-E + G*a)**2*(-E - F + 2*G*a))"
+  },
+  "recovered_entries": [
+    "A",
+    "B",
+    "-G*a**2 + a*(E + F)",
+    "E",
+    "C",
+    "F",
+    "G",
+    "(B*F - C*(-G*a**2 + a*(E + F)))/A",
+    "(B*G - C*E)/A",
+    "J"
+  ]
+}

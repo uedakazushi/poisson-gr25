@@ -1,0 +1,119 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.71
+\section{九次元以上の評価ファイバーを持つ全成分}
+\label{sec:fivefold-qstar-six-dimensional}
+
+$q_*$ の評価ファイバーで三平滑因子を除くと、九次元の部分は六次元になる。
+この部分は正模型の六次元成分そのものとなる場合のほかに、
+七次元成分の因子となる場合もある。後者が実際に現れる。
+
+\begin{theorem}\label{thm:fivefold-qstar-six-dimensional}
+$q_*$ を通る被約大域既約成分 $C$ で $\dim F(C)\ge9$ となるものは
+次表の九個で尽きる。$\iota$ は $g_W$ の作用後に三軌道方向を取り除く写像である。
+最右列は $B(C)$ の最高次元既約成分の被約台を表す。
+\[
+ \begin{array}{c|c|c|l}
+ C&C\cap W_0&\dim F(C)&\text{正模型での最高次元成分}\\\hline
+ C^\Omega_{18}&\Omega_8&10&B_\Omega\\
+ C^{E,1}_{16}&\Xi_6&10&B_E\\\hline
+ C^z_{18}&W_0&9&B_z\\
+ C^q_{17}&\Omega_8&9&L_1,L_2,L_-,L_+\\
+ C^n_{17}&\Theta_8&9&B_n,\iota(B_n)\\
+ C^{U,i}_{16}\ (1\le i\le3)&\Omega_7&9&B_i,\iota(B_i)\\
+ C^{E,2}_{16}&\Omega_8&9& B_E\text{ 内の因子}
+ \end{array}
+\]
+最終行の全六次元成分が $B_E$ に入ることをここで示し、
+因子の一意性と方程式を定理\ref{thm:fivefold-qstar-e-divisor}で与える。
+$B(C)$ にこれ以外の既約成分があるのは次の二行で、いずれも追加成分は五次元である。
+$C^z_{18}$ では定理\ref{thm:fivefold-z-special-fiber}の $B'_z$ 一つ、
+$C^{E,2}_{16}$ では定理\ref{thm:fivefold-qstar-e2-exhaustion}の $M_0,M_-,M_+$ 三つとなる。
+他の行の $B(C)$ は純次元である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{七次元成分の中の因子の存在.}
+$C_j=C^{E,j}_{16}$ と置く。
+$q_0=\Pi_E(0,-24)$ における $C_1\cap C_2$ の完成環は、
+定理\ref{thm:fivefold-e-zero-completion-u0}と
+定理\ref{thm:fivefold-E-zero-two-components}によって
+十三軌道変数と $S\cap Y$ の二変数の形式冪級数環である。
+従ってこの点を通る交叉の既約成分 $D_0$ は一つで、十五次元である。
+$H$ が連結なので $D_0$ は $H$ 不変である。
+
+$q_0$ を $(a,b,c,d,e)=(1,2,3,4,5)$ で評価すると、
+\[
+        (A,B,C,J)=(144,312,192,-8),\qquad D=E=F=G=H=I=0
+\]
+となり、$\Delta=-13248,\ \operatorname{Pf}_{acde}=-2496$ である。
+並進の後、水平二元形式を $GL_2$ で標準化し、垂直倍率で $J$ を一にすれば
+評価は $q_*$ になる。$D_0\subset C_1$ だからその評価像は
+$\Xi_6$ に入り、$L\cdot q_*$ を含む。よって開軌道上で
+$\dim F(D_0)=15-6=9$ である。定理\ref{thm:fivefold-qstar-max-fiber}から
+$\dim F(C_2)=9$ となり、$B(C_2)$ には $B(C_1)=B_E$ の中に
+六次元成分が少なくとも一つある。ここでは $D_0$ にも同じ三軌道方向の分離を用いた。
+
+\paragraph{軌道微分と十三成分.}
+十次元の二行は定理\ref{thm:fivefold-qstar-max-fiber}で尽きる。
+$\dim F(C)=9$ とし、$B(C)$ の任意の六次元既約成分を $B'$ とする。
+系\ref{cor:fivefold-qstar-fifteen-fiber}と同じ軌道微分の議論から
+\[
+               16\le\dim C,\qquad
+               15+\operatorname{rank}D(x)\le\dim C
+\]
+となる。$D(x)$ は $B'$ の一般点での式\eqref{eq:fivefold-qstar-extreme-rank}の行列である。
+$B'$ は定理\ref{thm:fivefold-qstar-thirteen}の十三成分の一つか、
+$B_\Omega,B_E$ のどちらかに含まれる。
+
+十八次元なら定理\ref{thm:fivefold-qstar-dim18-trichotomy}で $C=C^z_{18}$ となる。
+同成分のファイバーは定理\ref{thm:fivefold-z-special-fiber}で尽くしている。
+十七次元の二行は
+定理\ref{thm:fivefold-qstar-fifth}と定理\ref{thm:fivefold-qstar-p113-graph}で確定している。
+
+以下 $\dim C=16$ とする。$B'$ が十三成分の一つなら、
+$L_1,L_2,L_\pm,B_n,\iota(B_n)$ は排除される。
+前四者は $p_3$ を通り、その復元像で全環は正則十七次元である。
+後二者にも全正則十七次元の点がある。
+$B_z$ は一般に $\operatorname{rank}D(x)\ge2$ なので上の次元不等式に反する。
+従って $B_i$ とその像だけが残る。これらの復元像の $H$ 飽和閉包は
+全既約成分 $C^{U,i}_{16}$ なので $C=C^{U,i}_{16}$ となる。
+また $B'\subset B_\Omega$ なら、命題\ref{prop:fivefold-qstar-seventeen-extremes}の
+証明にある階数公式から $B'$ は七変数上の二超平面のどちらかに一致する。
+両方に属する標本で全環は正則十八次元なので、この場合も起きない。
+
+\paragraph{第二の十六次元成分の一意性.}
+$B'\subset B_E$ を仮定する。$B_E$ の自由座標で
+\[
+          (a,b,c,e,r,s,t)=(11s,19s,14s,5s,-3s,s,t)
+\]
+という五本の一次条件を課す。$B'$ は重み付き錐なので非零点が残る。
+比較する二つの成分 $C,C_2$ の双方についてこの操作をし、
+定理\ref{thm:fivefold-qstar-dim18-fiber}の証明と同じく共通の数体で
+$31$ の上の一つの付値環を選ぶ。重み作用で還元が非零となる整な代表を取る。
+$s$ が単元なら $s=1$ とし、そうでなければ有限拡大も許して $t=1$ とする。
+
+還元で $s=0$ なら $p_1$、$s=1$ なら
+命題\ref{prop:fivefold-qstar-seventeen-extremes}の $\Gamma_2$ である。
+$\mathcal X_{126}$ の特殊ファイバーで、$p_1$ の全接次元は十六であり、
+$s=1$ では百九個の単元ピボットに続くピボットが単元倍を除いて $(t+18)^2$ となる。
+全ての還元点に $B_E$ から持ち上げがあるため、$C_1$ の水平閉包が
+十七次元の局所素商を与える。従って $s=1,t=13$ 以外では
+混標数の埋込次元も十七以下となって正則であり、$C_1$ 以外は通れない。
+
+この結果 $C,C_2$ はいずれも $s=1,t=13$ の同じ復元点に還元する。
+この点で素元と十六本の一次式で切った局所環の付随次数環は
+次元列 $(1,1,0)$ を持つ。従って混標数局所環は次元十七以下であり、
+$C_1$ の水平閉包があるから等号となる。
+パラメータによる商の長さ二が重複度の上界なので、
+結合公式から十七次元の素商は高々二つである。
+$C_1,C_2$ が既に異なる二つを与える。実際、局所化前に素イデアルを縮約して
+素元を可逆に戻せば、それぞれ元の成分が復元される。
+$\dim F(C_1)=10$ より $C=C_2$ を得る。
+
+これで全ての $B'$ を尽くした。$C^{U,i}_{16}$ では $g_W$ の作用により
+二つとも現れ、命題\ref{prop:fivefold-qstar-unipotent-completion}より純次元である。
+残る次元下界は各行で $\dim C-\dim(C\cap W_0)$ を使えばよい。
+\end{proof}
+
+\path{scripts/verify_fivefold_qstar_six_dimensional.py} は $q_0$ の評価と
+$B_E$ 内の上記二変数上での全微分、例外点の十六切断を再計算する。

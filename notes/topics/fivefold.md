@@ -1,8 +1,10 @@
 # 五様体：全成分尽性の現行課題
 
-2026-12-14 / v0.70
+2026-12-14 / v0.71
 
-五様体で [十七次元一成分](../fivefold_qstar_fifth.md) と [十六次元三成分](../fivefold_qstar_unipotent.md) を加え、**既約成分の下界は57、q* での形式枝数の下界は60**となった。新四成分はそれぞれ q* で二枝を持つ。q* での評価ファイバーが九次元の十七次元成分は Cᵠ₁₇ と Cⁿ₁₇ で尽き、対応する正模型の被約成分は順に [四つ](../fivefold_qstar_p113_graph.md) と二つである。
+五様体で **[評価を q* に固定して九次元以上を保つ大域成分は九個、形式枝は十三個](../fivefold_qstar_six_dimensional.md)** で尽きる。九成分それぞれの評価ファイバーの全被約成分を決定した。[第二 E 型十六次元成分](../fivefold_qstar_e2_exhaustion.md) では九次元一つと八次元三つが現れる。五様体全体の既約成分数57、q* での形式枝数60は引き続き下界である。
+
+[正模型の六次元成分](../fivefold_qstar_thirteen.md) も十三個だが、形式枝とは一対一に対応しない。例えば [第三 pencil の十七次元成分](../fivefold_qstar_q17_general.md) は q* で一枝であり、評価を固定すると四成分に分かれる。評価固定後八次元以下の枝が残る。
 
 五様体では q* での [全環の重複度は44](../fivefold_z_special_fiber.md)。[正模型の七次元成分](../fivefold_qstar_max_fiber.md) は二つで尽きる。[既知の17次元成分の評価](../fivefold_seventeen_evaluation.md) を使い、全定数空間を含む17次元成分の尽性を [一般三切断の残余長が16かどうか](../fivefold_general_three_section.md) に帰着した。長さの確定は残る。
 
