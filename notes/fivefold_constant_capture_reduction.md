@@ -1,10 +1,10 @@
 # 定数捕捉閉集合 A* の正規化と導手
 
-2026-12-14 / v0.66
+2026-12-14 / v0.67
 
 全定数点の q* 捕捉条件 A*∩D(ΔK) は [全定数捕捉](../papers/sections/fivefold-qstar-capture.tex) に従う。
 [一般階数四の十四次元成分](fivefold_a3b_component.md) の通常定数交叉 V(Δ) はこの捕捉条件を満たす点を持たない。q* の局所環だけで全ての一般階数四の成分を検出することはできない。
-本ノートはその閉集合 A* の正確な代数構造を記す。全 Poisson スキームの局所枝・primary 分解ではない。
+本ノートは閉集合 A* の正確な代数構造を記す。A* の二枝と、[捕捉可能な定数点での全 Poisson 完成環の十八次元形式枝](fivefold_constant_boundary.md) は別の対象である。後者は Ω₈ 上では二つ、Ω₈ の外では一つとなる。
 証明の正本は [捕捉閉集合の原稿](../papers/sections/fivefold-constant-capture-reduction.tex)
 （`thm:fivefold-capture-normalization-conductor`、`prop:fivefold-capture-qstar-local-ring`）。
 

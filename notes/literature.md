@@ -1,10 +1,10 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-14 / v0.66。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-14 / v0.67。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 定数交叉から区別できる二つの十八次元成分
 
-[零pencilの成分](fivefold_s_zero_component.md) と [正模型の七次元枝の成分](fivefold_qstar_omega18.md) はともに一般階数4で、G/H の一般軌道次元14/15と連結安定化群の抽象型が一致する。DKM24 の自己同型群の記述で定義交代形式の根基と垂直方向を保つことを使う。前者の定数交叉は全 W0、後者は水平三方向を含む二つの Pfaffian が消える Ω8 である。したがって両者は異なり、同じ定数部分を持つ既知の16次元成分とも次元で区別できる。固定トーラスの分類や Grassmannian 上の特定の括弧の構成から、これらの線形切断上での尽性は導かれない。[評価ファイバーの三分類](fivefold_qstar_z_nine.md) では標準次数付き代数の Macaulay 増大定理を有限切断に用いた。一般の重複度論と、二点での具体的な極限接平面や正重み切片の計算を区別する。両成分の構成や局所次元の主張に対する先行研究の網羅的調査は未了である。
+[零pencilの成分](fivefold_s_zero_component.md) と [正模型の七次元枝の成分](fivefold_qstar_omega18.md) はともに一般階数4で、G/H の一般軌道次元14/15と連結安定化群の抽象型が一致する。DKM24 の自己同型群の記述で定義交代形式の根基と垂直方向を保つことを使う。前者の定数交叉は全 W0、後者は水平三方向を含む二つの Pfaffian が消える Ω8 である。したがって両者は異なり、同じ定数部分を持つ既知の16次元成分とも次元で区別できる。固定トーラスの分類や Grassmannian 上の特定の括弧の構成から、これらの線形切断上での尽性は導かれない。[評価ファイバーの三分類](fivefold_qstar_z_nine.md) では標準次数付き代数の Macaulay 増大定理を有限切断に用いた。[q* での最高次元成分の尽性](fivefold_qstar_top_exhaustion.md) では、この三分類のうち評価ファイバー八次元の場合を排除した。[二つの十八次元形式枝と重複度](../papers/sections/fivefold-qstar-top-branches.tex) では、各成分の一般評価ファイバーの幾何整性と非負次数を用いて定数点での完成の整性を示し、重複度の結合公式を適用した。一般の重複度論と、二点での具体的な極限接平面や正重み切片の計算を区別する。両成分の構成や局所次元の主張に対する先行研究の網羅的調査は未了である。
 
 ## 全点の同型判定と軌道閉包
 

@@ -1,0 +1,219 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.67
+\section{六次定数交叉を持つ十五次元成分の形式枝}
+\label{sec:fivefold-brho-two-branches}
+
+$X=C^{b\rho}_{15}$ とし、式\eqref{eq:fivefold-brho-sextic}の六次超曲面を
+$Y=V(\Psi)$ とする。定理\ref{thm:fivefold-brho-constant-sextic}により
+$Y=X\cap W_0$ である。原点評価 $X\to Y$ の一般ファイバーを調べ、
+命題\ref{prop:fivefold-brho-full-formal-branches}の下界を等号にする。
+
+\begin{theorem}\label{thm:fivefold-brho-two-branches}
+$X\to Y$ の一般ファイバーは幾何整である。
+任意の定数閉点 $q\in Y$ に対して、$X$ 自身の $q$ での十五次元形式枝の数は
+\[
+ \#\operatorname{Min}\widehat{\OO}_{X,q}
+ =
+ \begin{cases}
+ 2 & q\in\Omega_8,\quad (p_1^2-4p_0p_2)(q)\ne0,\\
+ 1 & \text{その他}.
+ \end{cases}
+\]
+特に $q_*$ では正確に二枝である。
+\end{theorem}
+
+\begin{proof}
+一般評価の幾何整性を示し、次いで次数零部分の形式枝を調べる。
+
+\paragraph{表示族と群作用を合わせた評価.}
+式\eqref{eq:fivefold-brho-family}の $\Pi=\Pi(\alpha,\beta,\gamma)$ を使う。
+$x=(a,b,c,d,e)$ への並進を $t_x$、原点安定化群の元を $h$ とする。
+その一次微分 $M$ は、$S=\left(\begin{smallmatrix}a&b\\ b&c\end{smallmatrix}\right)$、
+$r=(d,e)$ として
+\[
+ \begin{aligned}
+ M&=T_{u,v}L_{g,t},\\
+ L_{g,t}(S,r)&=(gSg^{\mathsf T},t r g^{\mathsf T}),\qquad
+ T_{u,v}(S,r)=(S,r+(u,v)S)
+ \end{aligned}
+\]
+と書ける。ここで $g\in GL_2,\ t\ne0$ である。
+式\eqref{eq:fivefold-full-point-stabilizer}で
+$A_0=g,\ \lambda=t$、中段左ブロックを $(u,v)g$ とすればこの微分を得る。
+対称行列 $B_0$ の三変数を自由に残し、共通中心で割る前の表示を使う。
+
+以上の変数に倍率 $\mu\ne0$ を加えた十九次元のパラメータ空間を $D_0$ とする。
+群元 $t_x h$ が $G$ の稠密開を動くので、定理\ref{thm:fivefold-brho-component}から
+\[
+       D_0\longrightarrow X,\qquad
+       (\alpha,\beta,\gamma,x,h,\mu)\longmapsto
+                       \mu^{-1}(t_xh)^*\Pi
+\]
+は支配的である。原点評価が $q$ という条件は
+\begin{equation}\label{eq:fivefold-brho-target}
+                   \Pi(x)=\mu M q M^{\mathsf T}
+\end{equation}
+である。以下、この合成 $D_0\to Y$ の関数体が $\C(Y)$ 上純超越であることを示す。
+
+\paragraph{二つの係数の正規化.}
+交代行列の十係数を
+\[
+       (A,B,C,D,E,F,G,H,I,J)=(ab,ac,bc,ad,ae,bd,be,cd,ce,de)
+\]
+の順とする。右辺の二文字は座標対を表す。
+左辺 $\Pi(x)$ は式\eqref{eq:fivefold-brho-evaluation-kernel}より $p_0=0$ であり、
+さらに $G=0$ である。$L_{g,t}qL_{g,t}^{\mathsf T}$ の量に上線を付けると、
+$T_{u,v}$ を施した後のこの二つの量は
+\[
+                  \bar p_0-u\bar p_3,\qquad \bar G+v\bar C
+\]
+となる。前者は核ベクトルの反変性、後者は $e\mapsto e+ub+vc$ による。
+よって一般に $u=\bar p_0/\bar p_3,\ v=-\bar G/\bar C$ が一意に決まる。
+
+以後、式\eqref{eq:fivefold-brho-target}の右辺の係数を無印で書く。
+相対不変性より $\Psi=0$ であり、$\eta=-p_3/p_4,\ \delta=-p_2/p_4$ とすれば
+$p/p_4=(0,\eta\delta,-\delta,-\eta,1)$ である。
+この核と $G=0$ の下では $A,D,E,F,J$ を指定すれば十分である。実際、
+核ベクトルを掛けると
+\[
+ B=\eta A+(E-\eta D)/\delta,\quad C=-\eta F/\delta,\quad
+ H=\eta F-J/\delta,\quad I=-\eta J/\delta
+\]
+を得る。
+
+\paragraph{残る五係数と逆表示.}
+$U=4\alpha,\ V=e-3\alpha-\beta,\ W=e+\gamma-\alpha$ と置く。
+式\eqref{eq:fivefold-brho-family}の各項を評価すると、左辺は
+$\eta=c/b,\ \delta=d/b$ で、必要な係数は
+\begin{equation}\label{eq:fivefold-brho-five-entries}
+ \begin{aligned}
+ A&=-abU+b^2d, & D&=ad(V-W), & E&=bdV,\\
+ F&=-bdW, & J&=dV(U+W), & G&=0
+ \end{aligned}
+\end{equation}
+となる。これを解くため
+\[
+ L=(E+F)/D,\qquad N=E(AL+F/\delta),\qquad R=E\delta L-J
+\]
+とする。$E+F=bd(V-W)$ から $L=b/a$ を得る。
+$A,E,F$ の三式と合わせて
+\begin{equation}\label{eq:fivefold-brho-rational-inverse}
+ \begin{aligned}
+   a&=b/L,& c&=\eta b,& d&=\delta b,\\
+   U&=(\delta b-A/b^2)L,& V&=E/(\delta b^2),&
+   W&=-F/(\delta b^2)
+ \end{aligned}
+\end{equation}
+となる。これらの式で $A,D,E,F$ はそのまま復元される。残る式は
+\[
+       dV(U+W)=\frac E b
+               \left(\delta b L-\frac{AL+F/\delta}{b^2}\right)
+             =E\delta L-N/b^3
+\]
+より $b^3=N/R$ と同値である。
+
+ここで $b$ を自由変数に取る。右辺の行列を $\mu$ 倍すると
+$\eta,\delta,L$ は変化せず、$N,R$ はそれぞれ $\mu^2,\mu$ 倍となる。
+従って $N_1,R_1$ を $\mu=1$ での値とすれば、
+$\mu=b^3 R_1/N_1$ と解ける。三乗根を選ぶ必要はない。
+式\eqref{eq:fivefold-brho-rational-inverse}の後、
+$\alpha=U/4,\ \beta=e-3\alpha-V,\ \gamma=W+\alpha-e$ と戻す。
+全ての分母が同時に非零となる例は
+\[
+ (\alpha,\beta,\gamma)=(1,0,0),\quad x=(2,3,5,7,11),
+ \quad g=I_2,\quad t=\mu=1,\quad u=v=0
+\]
+であり、このとき $p_3=-3360,\ p_4=2016,\ C=150$、
+$(L,N,R)=(3/2,-5292,-196)$ である。
+
+以上から $\C(D_0)$ は $\C(Y)$ 上で $g,t,B_0,b,e$ の計十変数で生成される。
+両空間の次元差は十なので、これらは代数的に独立である。
+従って $\C(X)$ は $\C(Y)$ 上の純超越拡大の中間体である。
+$\C(Y)$ の代数閉包をテンソルしてもこの埋込みは保たれ、純超越拡大側は整域である。
+これで $X\to Y$ の一般ファイバーの幾何整性が従う。
+
+\paragraph{枝数.}
+補題\ref{lem:fivefold-constant-intersection-grading}により $\C[X]_0=\C[Y]$ なので、
+補題\ref{lem:fivefold-graded-completion-branches}により $X$ と $Y$ の
+$q$ での形式枝は全単射で対応する。
+$Y$ の正規化は定理\ref{thm:fivefold-brho-normalization}により
+$\Omega_8$ の外では同型であり、$\Omega_8$ 上のファイバーは
+$\zeta^2-p_1\zeta+p_0p_2=0$ で与えられる。
+有限型複素整域の正規化の上方点と形式枝の対応
+\cite[Lemma~15.110.8]{Stacks0C27}を使えば主張の個数を得る。
+$q_*$ では命題\ref{prop:fivefold-brho-qstar-constant-node}により判別式は一である。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-brho-branches-singular}
+全ての定数閉点 $q\in Y$ で $X$ の各形式枝の接次元は十六以上である。
+特に $q_*$ での二つの十五次元形式枝は両方とも特異である。
+\end{proposition}
+
+\begin{proof}
+$\mathcal A=\C[X]$ のEuler次数一の部分 $\mathcal A_1$ が
+$\mathcal B=\C[Y]$ 上階数七以上であることを示す。
+チャート上での各括弧の一次係数は $\mathcal A_1$ に属する。
+実際、チャートの一様拡大による引戻しにその倍率の二乗を掛けると、
+定数項は保たれ、一次係数は一乗で変換される。
+
+上の逆表示で $B_0=0,\ t=1,\ b=3,\ e=11$ とする。
+$g$ は次の七行列をこの順で使う。
+\[
+  \begin{pmatrix}1&0\\ j&1\end{pmatrix}
+       \quad(j=0,1,-1,2,-2,3),\qquad
+  \begin{pmatrix}1&1\\0&1\end{pmatrix}.
+\]
+それぞれ一般の $q\in Y$ 上に有理切断を与える。
+変位 $z=(z_a,z_b,z_c,z_d,z_e)^{\mathsf T}$ における切断の括弧は
+\[
+ Q'(z)=\mu^{-1}M^{-1}\Pi(x+Mz)M^{-\mathsf T}.
+\]
+その $A,B,D$ 係数を $A',B',D'$ と書き、原点での七つの微分
+\[
+   A'_a,\ A'_b,\ A'_c,\ A'_d,\ B'_a,\ B'_b,\ D'_a
+\]
+を各行に取る。ここで添字は $z$ の対応する変数による偏微分である。
+上で例示した評価点、すなわち
+\[
+   q=(39,157,150,-28,168,-210,0,-686,-560,784)
+\]
+での代入値を有理数で計算して法百一に還元すると
+\[
+ \begin{pmatrix}
+ 89&34&0&9&91&83&87\\
+ 78&18&0&10&77&12&58\\
+ 43&97&0&98&84&79&88\\
+ 87&87&0&99&99&17&99\\
+ 28&69&0&89&18&91&11\\
+ 26&65&0&60&81&38&55\\
+ 19&74&14&87&93&38&95
+ \end{pmatrix}
+\]
+であり、行列式は $15$ となる。この計算では
+式\eqref{eq:fivefold-brho-five-entries}と核による残り四係数の式で
+$x$ を $x+Mz$ に置き換え、$\alpha,\beta,\gamma$ を固定して
+$z$ の二次以上を捨てればよい。これにより七つの元は
+$\operatorname{Frac}(\mathcal B)$ 上で独立である。
+
+補題\ref{lem:fivefold-graded-completion-branches}の証明に従って
+$\widehat{\mathcal B_q}$ の極小素 $\mathfrak p$ を選び、
+$B'=\widehat{\mathcal B_q}/\mathfrak p$ と置く。
+対応する形式枝の環は次数別の積を
+$\prod_i(\mathcal A_i\otimes_{\mathcal B}\operatorname{Frac}(B'))$
+に写した像である。その次数零部分は九次元の局所整域 $B'$、
+次数一部分は $B'$ 上有限で階数七以上の加群 $M_1$ となる。
+$\mathfrak b$ を $B'$ の極大イデアルとすると、枝の余接空間は
+次数零と一への射影で
+\[
+           (\mathfrak b/\mathfrak b^2)\oplus(M_1/\mathfrak b M_1)
+\]
+に全射する。実際、極大イデアルの二乗は両成分で零に写る。
+右辺の次元は $9+7=16$ 以上であり、主張が従う。
+\end{proof}
+
+これらの枝は一つの大域成分の完成から来る。
+全Poisson完成環の形式枝数の下界五十二は変わらない。
+
+\path{scripts/verify_fivefold_brho_two_branches.py} は
+表示族のEuler係数から逆表示の恒等式、七切断の原点評価と一次微分、
+法百一の行列式を検査する。

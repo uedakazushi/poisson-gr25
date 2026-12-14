@@ -1,0 +1,164 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.67
+\section{\texorpdfstring{$q_*$}{q-star} を通る全十八次元成分}
+\label{sec:fivefold-qstar-top-exhaustion}
+
+\begin{theorem}\label{thm:fivefold-qstar-top-exhaustion}
+五様体の全Poissonスキームで $q_*$ を通る十八次元既約成分は
+$C^\Omega_{18}$ と $C^z_{18}$ の二つに尽きる。
+特に $W_0$ 全体を含む次元十八以上の成分は $C^z_{18}$ だけである。
+\end{theorem}
+
+定理\ref{thm:fivefold-qstar-dim18-trichotomy}の第三行を排除する。
+鍵は、仮定した成分の評価ファイバーから、別の十八次元成分しか通れない点を作ることである。
+まず必要な正模型の次元評価を独立に示す。
+
+\subsection{指標が両端となる二つの射影}
+
+定理\ref{thm:fivefold-qstar-slope-two}の十座標を零にした正模型を $M$ と書く。
+その十二個の一次座標を
+\[
+ (a,b,c,d,e,u,v)=(x_0,x_1,x_2,x_3,x_9,x_{15},x_{16}),\qquad
+ (l,h,k,r,s)=(x_4,x_{11},x_{12},x_{21},x_{13})
+\]
+と書く。本節では次数を $D$ と書く。$D-\chi,D+\chi$ は各座標で非負で、
+零になる座標は順に
+\[
+       (c,l,k,v,p),\quad (b,h,u,r,q),\qquad p=y_4,\quad q=y_5
+\]
+である。極限でこの五座標だけを残す二つの射影が得られる。
+
+\begin{lemma}\label{lem:fivefold-qstar-top-charts}
+$M$ の次元五以上の任意の閉既約部分集合は
+\[
+ k=2v,\quad l=-v,\quad h=u,\quad r=s=0,\qquad
+ y_1=y_3=y_4=y_5=y_6=0
+\]
+を満たす。残る九座標について $N=y_0+de,\ w=y_2$ と置くと
+\begin{equation}\label{eq:fivefold-qstar-top-two-relations}
+       (2a+e)(N-6w)=0,\qquad u(N-w)-bw=0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+全百三十七式から $M$ 上では百十七式が残る。
+射影ごとに五座標以外を零とした方程式の被約零点集合は
+下表の各列の七つのグラフの和集合である。$P=2k^2-5kv+2v^2$ と置く。
+\[
+\begin{array}{c|l|l}
+ & (c,l,k,v,p) & (b,h,u,r,q)\\ \hline
+1& c=v-k,\ l=-v,\ p=P & b=-2h-u,\ r=q=0\\
+2& c=3v-4k,\ l=3k-3v,\ p=P & h=u,\ r=q=0\\
+3& 7l=-3v,\ 7k=6v,\ 49p=-40v^2
+ & 6b=r,\ h=r,\ 3u=2r,\ 18q=r^2\\
+4& c=11(k-v),\ l=3v-4k,\ p=P
+ & b=11(r-u),\ h=5u-4r,\ q=r(r-u)\\
+5& c=v-2l,\ k=2v,\ p=0 & b=u-r,\ h=u,\ q=3r(u-r)\\
+6& 4c=-v,\ 2l=-3v,\ 2k=v,\ p=0
+ & 8h=3r,\ 8u=7r,\ 8q=r^2\\
+7& l=-v,\ k=2v,\ p=0
+ & b=5u-4r,\ h=3r-3u,\ q=r(7u-6r)
+\end{array}
+\]
+各列でグラフの七つの素イデアルの共通部分を $K$、制限した式のイデアルを $I$ とする。
+表の列順の変数、重み $(1,1,1,1,2)$ の次数付き逆辞書式順序で
+$K$ のGröbner基底は左列で十本、右列で九本となる。
+$I$ の各生成元のこの基底による剰余は零で、
+逆にこの基底の各元の三乗の $I$ による剰余も零である。これで $K=\sqrt I$ を得る。
+
+各点の両射影にこの表を適用し、左右一行ずつの四十九通りの組に分ける。
+各組のグラフを元の百十七式に代入し、
+\[
+                       k-2v,\quad l+v,\quad h-u,\quad r
+\]
+を順に調べる。最初の非零の式を一次の作用で一にする。先行する式を
+零にした後で恒等的に零となる式を飛ばすと、全部で百十二の切片がある。
+各切片で全式の初項イデアルから求めた次元の集計は次の通りである。
+同一点の重複は許す。
+\[
+ \begin{array}{c|rrrr}
+      \text{切片の次元}&0&1&2&3\\\hline
+      \text{切片数}&21&55&31&5
+ \end{array}
+\]
+次数作用の一方向を戻しても次元は四以下なので、
+次元五以上の閉既約部分集合では上の四式全てが消える。
+このとき表の両列から $p=q=0$ も従う。
+従って以後は左列の第七行、右列の第二行だけを用いればよい。
+
+今度は $s,y_1,y_6,y_3$ の順に最初の非零座標を一にすると、切片は順に
+次元二、空、空、次元一となる。重み二でも平方根を取れば正規化でき、
+切片と乗法群の積からの全射で次元の増加は高々一である。
+ここまでの次元計算は、有理数上で
+\[
+ b,c,l,h,k,u,v,r,s,a,d,e,p,q,y_1,y_6,y_0,y_2,y_3
+\]
+の順で、グラフの従属変数を除き、一次式は残る最初の変数について解き、
+残余変数の元の重みを使って行った。
+最後に九座標へ制限した式の中に式\eqref{eq:fivefold-qstar-top-two-relations}の
+第一式の左辺の四分の一と第二式の左辺がそれぞれ現れる。
+\end{proof}
+
+\subsection{七次元グラフ上の三点}
+
+\begin{lemma}\label{lem:fivefold-qstar-top-three-points}
+式\eqref{eq:fivefold-qstar-omega18-branch}の $B_\Omega$ で
+\[
+ (a,b,c,d,e,u,v)=(0,5,0,0,0,1,0),\quad(0,0,-5,0,0,0,1),\quad(1,0,0,2,3,0,0)
+\]
+の各点を復元すると、その点を通る十八次元成分は $C^\Omega_{18}$ のみとなる。
+\end{lemma}
+
+\begin{proof}
+三点の復元像は全て $C^\Omega_{18}$ に入る。命題\ref{prop:fivefold-qstar-seventeen}と同様に
+全百二十六方向で法三十一の接空間を求め、そこから十七本の一次式で切る。
+補題\ref{lem:fivefold-qstar-extreme-cuts}の積表による付随次数環の次元を
+値が一になるまで記す。$k_0$ は切断前の接次元である。
+\[
+\begin{array}{c|r|rrrrrrrr}
+ &k_0&0&1&2&3&4&5&6&7\\\hline
+1&25&1&8&24&21&22&1&&\\
+2&25&1&8&24&20&23&4&2&1\\
+3&21&1&4&6&1&&&&
+\end{array}
+\]
+Macaulayの増大定理よりその後の各次数は高々一である。
+三点は有理点であり、整数に持ち上げた切断の各有限打切りの累積長は
+標数零で法三十一の値以下となる。命題\ref{prop:fivefold-qstar-seventeen}の
+累積和の評価により全局所次元は高々十八で、十八なら重複度は高々一である。
+従って各点で次元十八、重複度一となり、結合公式より主張を得る。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fivefold-qstar-top-exhaustion}の証明]
+二つ以外の成分 $C$ があれば、定理\ref{thm:fivefold-qstar-dim18-trichotomy}より
+$B(C)$ の被約台は純五次元である。その既約成分 $L$ を一つ取る。
+定理\ref{thm:fivefold-qstar-slope-two}より $L\subset M$ であるから、
+補題\ref{lem:fivefold-qstar-top-charts}の九座標だけを考えればよい。
+さらに系\ref{cor:fivefold-qstar-remaining-projection}の有限射影は一次座標だけで与えられるので
+\[
+                  L\longrightarrow\A^7_{a,b,c,d,e,u,v}
+\]
+も有限である。実際、座標環は五つの一次式が生成する部分環上で有限なので、
+その部分環を含む一次座標の像の上でも有限である。
+
+二つの乗法群は連結で $B(C)$ を保ち、従って $L$ を保つ。
+$D+\chi$ と $D-\chi$ の極限を取ると、それぞれ $(u,b)$ と $(v,c)$ の組だけが残る。
+各組への射影像は、他の自由座標を零とした平面と $L$ の交叉そのものなので
+閉既約な錐である。補題\ref{lem:fivefold-qstar-top-three-points}の第一、第二の点より、
+各像はそれぞれ $(1,5)$ と $(1,-5)$ を含まない。従って原点か一本の直線である。
+有限射影の像は五次元の閉集合だから、両像はともに直線で、
+七座標への像は $\A^3_{a,d,e}$ とこの二直線の直積全体である。
+
+特に $2a+e$ と $b-5u$ はともに $L$ 上で恒等的には消えない。
+式\eqref{eq:fivefold-qstar-top-two-relations}を順に使うと
+$N=6w$、$(5u-b)w=0$、従って $N=w=0$ となる。
+これで $L$ は $B_\Omega$ の中に入り、上の直積への全射性から
+$(a,d,e)=(1,2,3)$ で二直線の座標がともに零となる点も含む。
+これは補題\ref{lem:fivefold-qstar-top-three-points}の第三の点に反する。
+最後の主張は $q_*\in W_0$、定理\ref{thm:fivefold-qstar-five-section}と
+二成分の通常定数交叉から従う。
+\end{proof}
+
+\path{scripts/verify_fivefold_qstar_top_exhaustion.py} は
+二つの根基、全切片の次元、九座標上の二式と三点での切断を再計算する。
+本節の議論は $M$ の全成分の分解や、$q_*$ での十七次元以下の成分の尽性を必要としない。

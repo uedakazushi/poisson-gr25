@@ -4,7 +4,7 @@
 
 **次数5 del Pezzo 四・五・六様体の正則Poisson構造の分類**
 
-2026-12-14 / v0.66
+2026-12-14 / v0.67
 
 研究を再開するときは、まず [現行研究方針](00_research_plan.md) と [作業・保存指示](AGENTS.md) を読み、着手する課題だけを下表から開く。
 正本はこのリポジトリの **main**。本文と証明を持つ主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex) である。
@@ -19,7 +19,7 @@
 
 十八次元成分の六パラメータ族とその[アフィン閉包の全同型・全安定化群](notes/fivefold_s_zero_full.md)を決定した。G は自己同型、H は非零倍率も許す。同閉包の H 飽和は定数点を含まず、成分全体の境界には未分類の軌道がある。[指定開の全同型・安定化群と有理商](notes/fivefold_s_zero_moduli.md)も得ている。一般安定化群はG,HともにGa、商体はそれぞれ超越次数4,3の純超越体である。[表示族全域の葉と有理中心](notes/fivefold_s_zero_geometry.md)も求めた。t−cu≠0なら階数4の点は p12≠0 と一致し、各四次元葉は A⁴ に同型である。
 
-[正模型の七次元枝](notes/fivefold_qstar_omega18.md)から第二の十八次元成分を構成した。定数との通常交叉は Ω8 であり、零pencilの成分の全 W0 と区別できる。[一意性と開近傍の直積](notes/fivefold_qstar_dim18_fiber.md)により、q* を通る18次元成分で通常定数交叉が8次元のものはこの一つで尽きる。[評価ファイバーが9次元のもの](notes/fivefold_qstar_z_nine.md) は零pencil成分 Cᶻ₁₈ のみである。未知の18次元成分が q* を通るならば全 W0 を含み、[一般定数点での四切断](notes/fivefold_general_constant_section.md) に現れる。[共通境界 b*](notes/fivefold_bstar_cone.md) で全接錐と全準素分解を決定した。冪零指数は7、全完成環の深さは13である。
+[正模型の七次元枝](notes/fivefold_qstar_omega18.md)から第二の十八次元成分を構成した。定数との通常交叉は Ω8 であり、零pencilの成分の全 W0 と区別できる。[一意性と開近傍の直積](notes/fivefold_qstar_dim18_fiber.md)により、q* を通る18次元成分で通常定数交叉が8次元のものはこの一つで尽きる。[評価ファイバーが9次元のもの](notes/fivefold_qstar_z_nine.md) は零pencil成分 Cᶻ₁₈ のみである。この二成分が q* を通る十八次元成分の全てである。全 W₀ を含むものは Cᶻ₁₈ のみで、[一般定数点での四切断](notes/fivefold_general_constant_section.md) の全長は33となる。[共通境界 b*](notes/fivefold_bstar_cone.md) で全接錐と全準素分解を決定した。冪零指数は7、全完成環の深さは13である。
 
 **q* の全局所次元は18である。** [正模型](notes/fivefold_qstar_section.md)は次元7、全評価ファイバーは次元10。[五超平面切断](notes/fivefold_qstar_five_section.md)では、安定化トーラスと二点での全局所環の切断を使って四方向を除いた。法31で残る二曲線と純重み二の四点を調べ、19次元成分を排除した。九平滑因子を除いた相対環の次元は9。[六切断](notes/fivefold_qstar_six_section.md)の有限加群 M′ の階数は零である。Q000 での独立な範囲は18〜24である。
 
@@ -36,7 +36,7 @@ Ga型の厚化は[二つの完全有理不変量](notes/fivefold_ga_artin_invari
 | 六様体 Gr(2,5) | 相異なる全成分を**少なくとも36個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
 | 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長など | 四・五様体の全Poisson延長可能性等。[制限・延長](notes/topics/extensions.md) |
 
-[五様体の二次元トーラスによる分類](notes/fivefold_torus_exhaustion.md) で、安定化群のトーラス階数が二以上となる点の閉包を全27成分で尽くした。[判別式が消える14次元成分](notes/fivefold_a3b_component.md) は一般階数四で q* も Q000 も含まない。q* を通る未知の18次元成分には [十座標の消滅](notes/fivefold_qstar_slope_two.md) と [一般四切断の33点による判定](notes/fivefold_z_general_fiber.md) を用いる。
+[五様体の二次元トーラスによる分類](notes/fivefold_torus_exhaustion.md) で、安定化群のトーラス階数が二以上となる点の閉包を全27成分で尽くした。[判別式が消える14次元成分](notes/fivefold_a3b_component.md) は一般階数四で q* も Q000 も含まない。[q* を通る十八次元成分と形式枝の尽性](notes/fivefold_qstar_top_exhaustion.md) を証明した。いずれも Cᶻ₁₈ と C^Ω₁₈ の二つで尽き、全環の重複度は34以上である。一般定数点での全射影四切断は [33単純点](notes/fivefold_z_general_fiber.md) からなる。
 
 四様体で [三重根の二軌道](notes/fourfold_affine_cube_crossings.md) の各三成分と全準素分解を決定した。六様体の [安定化代数の階数一の射影軌跡が三点となる二成分](notes/sixfold_ga3_three_points.md) はいずれも26次元である。
 
@@ -50,7 +50,7 @@ Ga型の厚化は[二つの完全有理不変量](notes/fivefold_ga_artin_invari
 
 **P1の全局所問題は解決した。** 実際の有理Poisson曲線により `P1∈C^{S,3}_{15}` を示し、全完成環を `C[[s1,…,s14,u,v]]/(uv,v²)` と決定した。被約部分は正則十五次元で、通過する大域成分はこの一つだけである。平方零nilradicalは十四次元H軌道上に支持される。旧 `C^{bρ}_{15}` への非帰属は維持されるが、S型全体からの排除ではない。[閉条件による分離](notes/fivefold_p1_component_exclusions.md) と、非線形な実曲線による解決を区別する。
 
-旧 `C^{bρ}_{15}` の [通常定数交叉・全正規化・導手](notes/fivefold_brho_constants.md) は、整な六次超曲面 `Ψ=p0 p4²−p1 p3 p4+p2 p3²=0`、導手 `(p3,p4)` である。この成分はq*で少なくとも二つの十五次元形式枝を持つ。新五S成分もq*を通るので、全Poisson完成環の形式成分数は少なくとも52となる。大域成分の個数と形式枝の個数を同一視しない。
+旧 `C^{bρ}_{15}` の [通常定数交叉・全正規化・導手](notes/fivefold_brho_constants.md) は、整な六次超曲面 `Ψ=p0 p4²−p1 p3 p4+p2 p3²=0`、導手 `(p3,p4)` である。この成分はq*で正確に二つの十五次元形式枝を持つ。新五S成分もq*を通るので、全Poisson完成環の形式成分数は少なくとも52となる。大域成分の個数と形式枝の個数を同一視しない。
 
 **b*の全被約枝と通過成分は正確に六つで尽くされる。** 十五次元のSp1・Torus・Ga・S3の四枝と十四次元の二枝であり、各被約大域成分の完成全体が対応する一つの正則枝になる。全環の次元15・接次元22・Hilbert–Samuel重複度13、非被約・非CM性を得た。全接錐の被約台は四つの既知接平面であり、第五の必要平面は現れない。全15組の通常交叉も決定した。S4/S5はb*を含まない。p_a/p_oには、一般に全Poisson環が正則な新しい14次元成分も通り、別の尽性証明で正確七つとなる。 [全枝の尽性](notes/fivefold_s45_boundary.md) と [軸の一意性](notes/fivefold_bstar_branches.md) に証明を置く。
 
@@ -90,6 +90,6 @@ latexmk
 必要な環境と並行実行時のキャッシュ分離は [再現手順](REPRODUCIBILITY.md) を参照する。
 `.latexmkrc` と `.vscode/` はLaTeX Workshopにも対応する。
 
-次は q* を通る18次元の成分が既知の二つで尽きるかを判定し、正模型の各枝が定数項を動かしてどこまで延びるかを調べる。特に全W0を含む成分の一般評価ファイバーを分解し、q*を通らない未知成分の捕捉も進める。
+次は q* を通る17次元以下の成分を調べる。正模型の各枝が定数項を動かしてどこまで延びるかが問題になる。特に全W0を含む成分の一般評価ファイバーを分解し、q*を通らない未知成分の捕捉も進める。
 
 実際の証明書生成・通常照合、独立点検、組版、保存の確認範囲は [REPRODUCIBILITY.md](REPRODUCIBILITY.md) に記す。全既存証明の一括再監査・形式証明器・包括的な新規性確認・外部査読は完了していない。

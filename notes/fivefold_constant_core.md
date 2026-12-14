@@ -1,6 +1,6 @@
 # 五様体の基礎十九成分の共通定数退化
 
-2026-12-14 / v0.66
+2026-12-14 / v0.67
 
 ## 確定した結論と適用範囲
 
@@ -41,7 +41,9 @@ Q_{\alpha,\beta,\gamma}
 
 [E型の16次元二成分](fivefold_e_zero_constants.md) はQ000を含まず、通常の定数交叉は順にΞ6、Ω8である。[q*の17次元成分](fivefold_qstar_local.md) と [第二の18次元成分](fivefold_qstar_omega18.md) も通常の定数交叉はΩ8であり、Q000を含まない。L/V/L′の通常の定数交叉はΞ8である。[E/E′の優越評価とFの十次交叉](fivefold_ef_constants.md)・[旧S型の六次交叉](fivefold_brho_constants.md) も決定済みである。E′のQ000包含には全126係数の有理退化、L′には正fiberの原点への閉包も独立の証人となる。
 
-証明は主原稿の `thm:fivefold-constant-common-core`、`lem:fivefold-constant-evaluation-dominance`、`prop:fivefold-constant-zero-base-obstruction`。再現資産は [検証器](../scripts/verify_fivefold_constant_core.py) と [証明書](../certificates/fivefold_constant_core.json)。原稿に証明があり、全係数恒等式・非零小行列式を厳密有理数演算または \(\mathbb Q(\sqrt2)\) 上で確認した。形式証明器による検証と包括的新規性確認は行っていない。
+全 W₀ を含む十八次元成分は [Cᶻ₁₈ だけである](fivefold_qstar_top_exhaustion.md)。実際、W₀ を含めば q* を通り、もう一つの十八次元成分の通常定数交叉は Ω₈ である。[一般の定数点](fivefold_z_general_fiber.md) では全局所次元は18、全環の重複度は33で、十八次元形式枝は Cᶻ₁₈ の完成一つとなる。Q000 では Cᶻ₁₈ の重複度は33だが、他の十八次元以上の通過成分があるかは未決である。
+
+基礎十九成分の証明は主原稿の `thm:fivefold-constant-common-core`、`lem:fivefold-constant-evaluation-dominance`、`prop:fivefold-constant-zero-base-obstruction`。再現資産は [検証器](../scripts/verify_fivefold_constant_core.py) と [証明書](../certificates/fivefold_constant_core.json)。原稿に証明があり、全係数恒等式・非零小行列式を厳密有理数演算または \(\mathbb Q(\sqrt2)\) 上で確認した。形式証明器による検証と包括的新規性確認は行っていない。
 
 ## 評価から全定数空間を捕捉する判定
 

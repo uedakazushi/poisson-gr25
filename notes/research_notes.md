@@ -1,10 +1,10 @@
 # 研究ノートの入口
 
-2026-12-14 / v0.66
+2026-12-14 / v0.67
 
 全体の目標と優先順位は [研究方針](../00_research_plan.md)、作業・保存規則は [AGENTS.md](../AGENTS.md) を正本とする。本書は、着手する問題に必要な数学的資料を選ぶための索引である。各分野の概況をすべて読んでから作業する必要はない。
 
-[五様体の二次元トーラスによる分類](fivefold_torus_exhaustion.md) で、安定化群のトーラス階数が二以上となる点の閉包を全27成分で尽くした。[判別式が消える14次元成分](fivefold_a3b_component.md) は一般階数四で q* も Q000 も含まない。q* を通る未知の18次元成分には [十座標の消滅](fivefold_qstar_slope_two.md) と [一般四切断の33点による判定](fivefold_z_general_fiber.md) を用いる。
+[五様体の二次元トーラスによる分類](fivefold_torus_exhaustion.md) で、安定化群のトーラス階数が二以上となる点の閉包を全27成分で尽くした。[判別式が消える14次元成分](fivefold_a3b_component.md) は一般階数四で q* も Q000 も含まない。[q* を通る十八次元成分](fivefold_qstar_top_exhaustion.md) は C^Ω₁₈ と Cᶻ₁₈ の二つで尽きる。両成分の完成は整域で、十八次元形式枝も二つである。q* の全環の重複度は 1 + e(Cᶻ₁₈, q*) ≥ 34 である。
 
 四様体で [三重根の二軌道](fourfold_affine_cube_crossings.md) の各三成分と全準素分解を決定した。六様体の [安定化代数の階数一の射影軌跡が三点となる二成分](sixfold_ga3_three_points.md) はいずれも26次元である。
 
@@ -30,7 +30,9 @@
 
 十八次元成分の六パラメータ族とその[アフィン閉包の全同型・全安定化群](fivefold_s_zero_full.md)を決定した。G は自己同型、H は非零倍率も許す。同閉包の H 飽和は定数点を含まず、成分全体の境界には未分類の軌道がある。[指定開の全同型・安定化群と有理商](fivefold_s_zero_moduli.md)も得ている。一般安定化群はG,HともにGa、商体はそれぞれ超越次数4,3の純超越体である。[表示族全域の葉と有理中心](fivefold_s_zero_geometry.md)も求めた。t−cu≠0なら階数4の点は p12≠0 と一致し、各四次元葉は A⁴ に同型である。
 
-[正模型の七次元枝](fivefold_qstar_omega18.md)から第二の十八次元成分を構成した。定数との通常交叉は Ω8 であり、零pencilの成分の全 W0 と区別できる。[一意性と開近傍の直積](fivefold_qstar_dim18_fiber.md)により、q* を通る18次元成分で通常定数交叉が8次元のものはこの一つで尽きる。[評価ファイバーが9次元のもの](fivefold_qstar_z_nine.md) は零pencil成分 Cᶻ₁₈ のみである。未知の18次元成分が q* を通るならば全 W0 を含み、[一般定数点での四切断](fivefold_general_constant_section.md) に現れる。[共通境界 b*](fivefold_bstar_cone.md) で全接錐と全準素分解を決定した。冪零指数は7、全完成環の深さは13である。
+[正模型の七次元枝](fivefold_qstar_omega18.md)から第二の十八次元成分を構成した。定数との通常交叉は Ω8 であり、零pencilの成分の全 W0 と区別できる。[一意性と開近傍の直積](fivefold_qstar_dim18_fiber.md)により、q* を通る18次元成分で通常定数交叉が8次元のものはこの一つで尽きる。[評価ファイバーが9次元のもの](fivefold_qstar_z_nine.md) は零pencil成分 Cᶻ₁₈ のみである。八次元の場合は [十座標の消滅](fivefold_qstar_slope_two.md) と [正負の指標への射影](fivefold_qstar_top_exhaustion.md) を使って排除した。従って全 W₀ を含む十八次元成分は Cᶻ₁₈ だけであり、[一般定数点での射影四切断](fivefold_general_constant_section.md) は [この成分の33単純点](fivefold_z_general_fiber.md) で尽きる。切断後の全斉次環も十分大きい重みで次元33となる。
+
+[共通境界 b*](fivefold_bstar_cone.md) で全接錐と全準素分解を決定した。冪零指数は7、全完成環の深さは13である。
 
 **q* の全局所次元は18である。** [正模型](fivefold_qstar_section.md)は次元7、全評価ファイバーは次元10。[五超平面切断](fivefold_qstar_five_section.md)では、安定化トーラスと二点での全局所環の切断を使って四方向を除いた。法31で残る二曲線と純重み二の四点を調べ、19次元成分を排除した。九平滑因子を除いた相対環の次元は9。[六切断](fivefold_qstar_six_section.md)の有限加群 M′ の階数は零である。Q000 での独立な範囲は18〜24である。
 
@@ -40,7 +42,7 @@
 
 Ga型の厚化は[二つの完全有理不変量](fivefold_ga_artin_invariants.md)で、判別式とtraceが非零の開上の抽象代数同型を判定できる。さらに二不変量の写像次数132・199の互いに素性から `C(I,J)=C(a)` を証明した。a=2を含む明示的な非空開では `A_a≅A_b ⇔ a=b` となり、一般パラメータを復元できる。全Poisson完成環や大域構造の同型分類へは拡張しない。
 
-全成分の認証下界は53、既知rank4の52成分中51成分がq*を通る。既知53成分内ではQ000包含47・全W0包含42が正確である。詳細な一覧は [五様体](topics/fivefold.md)、全33法137式と未解決の準素分解は [q*の全模型](fivefold_qstar_local.md) を正本とする。
+全成分の認証下界は53、既知rank4の52成分中51成分がq*を通る。[旧S型の成分](fivefold_brho_constants.md) 自身は q* で正確に二つの特異な十五次元形式枝に分かれる。全環の被約形式枝の下界は52である。既知53成分内ではQ000包含47・全W0包含42が正確である。詳細な一覧は [五様体](topics/fivefold.md)、全33法137式と未解決の準素分解は [q*の全模型](fivefold_qstar_local.md) を正本とする。
 
 全S固定部の被約17成分とH飽和閉包の正確8成分（六S型15成分と既知Z0/Z1）は [全固定分解](fivefold_s_fixed_decomposition.md) で決定した。新S4は一般全二重環C[[15,ε]]/(ε²)、S5は一般正則15である。六S型の [一般同型・全安定化群・商体](fivefold_s_torus_moduli.md) を使って境界を調べる。旧C^{bρ}_{15}の通常交叉は [六次超曲面・正規化・導手](fivefold_brho_constants.md)、新S1〜S5は全W0。全q*の形式成分下界は53である。
 
@@ -54,14 +56,14 @@ P1の全完成環は `C[[s1,…,s14,u,v]]/(uv,v²)`、唯一の通過大域成�
 
 Ga型の一般全環は正則十五次元基底上自由階数10、CM型3、nil四乗零である。a=2を含む非空開でKodaira–Spencer類が非零であり、重み付き8変換の階数7にパラメータ微分を加えると8になる。全30非斉次変換を許す独立確認でも階数12から13へ上がる。基底とnilの座標を混ぜる抽象的同型も含め、固定Artin環との積は存在しない。判別式とtraceが非零の開では二つの有理不変量が抽象代数同型を完全に判定する。二不変量の写像次数132・199から一般パラメータは復元でき、明示的な非空開では同型はパラメータ一致と同値となる。除外特殊層と全Poisson完成環の同型分類は未決である。 [Artin変形](fivefold_ga_artin_variation.md) に証明を置く。
 
-S4の零パラメータpencil q_t=Q4(t,0), t∈P1では、全G/H同型がt↔1/tで尽くされ、両有理商体はC(t+1/t)となる。全安定化群と全126接階数を決定し、一般接22から跳ぶ点は正確12点、商上7値である。H飽和閉包は13次元でb*を含まない。零pencilのq3を含む非空開では、全局所次元18・接次元22・重複度1を確定し、C18の完成全体は正則18次元となる。一方、全Poisson環はS4の15次元二重成分も含むので非被約・非CMである。低次元枝の尽性と全準素構造は未決であり、接共鳴のFitting重数を全Poisson環の準素重数とは解釈しない。 [全群・共鳴](fivefold_s_zero_boundary.md) に証明を置く。全分類へ向け、q*の全相対模型・未知成分捕捉を優先し、b*のnilと零pencilの全環を補助問題とする。
+S4の零パラメータpencil q_t=Q4(t,0), t∈P1では、全G/H同型がt↔1/tで尽くされ、両有理商体はC(t+1/t)となる。全安定化群と全126接階数を決定し、一般接22から跳ぶ点は正確12点、商上7値である。H飽和閉包は13次元でb*を含まない。零pencilのq3を含む非空開では、全局所次元18・接次元22・重複度1を確定し、C18の完成全体は正則18次元となる。一方、全Poisson環はS4の15次元二重成分も含むので非被約・非CMである。低次元枝の尽性と全準素構造は未決であり、接共鳴のFitting重数を全Poisson環の準素重数とは解釈しない。 [全群・共鳴](fivefold_s_zero_boundary.md) に証明を置く。全分類へ向け、q* を通る十七次元以下の成分と形式枝の尽性、全環の正確な重複度、q* を通らない成分の捕捉を優先する。
 
 ## 保持する主要入力
 
 | 対象 | 現行資料と使う内容 |
 | --- | --- |
 | 定数捕捉・境界軌道 | [必要十分捕捉条件](fivefold_constant_boundary.md)、[Ξ6・Ω8](fivefold_e_zero_constants.md)、[捕捉閉集合の正規化・導手](fivefold_constant_capture_reduction.md)、[E/F/E′定数交叉](fivefold_ef_constants.md) |
-| q*の局所枝と新17成分 | [全模型](fivefold_qstar_local.md)、[新17表示族の同型・群・有理体・葉](fivefold_qstar_new17.md) |
+| q*の局所枝と新17成分 | [最高次元の二枝](fivefold_qstar_top_exhaustion.md)、[全模型](fivefold_qstar_local.md)、[新17表示族の同型・群・有理体・葉](fivefold_qstar_new17.md) |
 | 新14二成分と非定数境界 | [全二重環と成分](fivefold_qstar_open_fourteen.md)、[全群](fivefold_qstar_fourteen_groups.md)、[定数交叉](fivefold_qstar_fourteen_constants.md)、[長さ2交叉・A3和集合](fivefold_qstar_open_local_structure.md)、[開標本](fivefold_qstar_open.md) |
 | E全例外層 | [θ=0全環](fivefold_e_zero_local.md)、[新16二成分](fivefold_e_zero_components.md)、[θ=±1全node・三枝鎖](fivefold_e_resonance.md) |
 | 元E/F交点とF共鳴 | [全環・三枝・埋込構造](fivefold_ef_full_local.md)、[負零点](fivefold_f_zero_resonance.md)、[正零点の五枝Gorenstein環](fivefold_f_positive_zero.md)、[正共鳴](fivefold_f_positive_resonance.md)、[F+幾何](fivefold_f_plus_geometry.md) |

@@ -1,0 +1,225 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-14 / v0.67
+\section{\texorpdfstring{$q_*$}{q-star} の十八次元形式枝と一般の全四切断}
+\label{sec:fivefold-qstar-top-branches}
+
+大域成分の尽性から形式枝の尽性を得るには、各成分が完成で分裂しないことを
+確かめる必要がある。ここでは評価の一般ファイバーを使う。
+特殊ファイバーの整性や評価写像の平坦性は必要としない。
+
+\subsection{非負次数と定数点での完成}
+
+\begin{lemma}\label{lem:fivefold-graded-completion-branches}
+$A=\bigoplus_{i\ge0}A_i$ を有限生成 $\C$ 代数で整域とし、
+$B=A_0$、$K=\operatorname{Frac}(B)$ と置く。
+$A\otimes_B K$ が $K$ 上幾何整であるとする。
+$B$ の素イデアル $\mathfrak m$ に対して
+$\mathfrak n=\mathfrak m A+A_+$ と置くと、縮約は全単射
+\[
+ \operatorname{Min}\widehat{A_{\mathfrak n}}
+       \ \longrightarrow\ \operatorname{Min}\widehat{B_{\mathfrak m}}
+\]
+を与える。特に $B_{\mathfrak m}$ が正規なら $\widehat{A_{\mathfrak n}}$ は整域である。
+\end{lemma}
+
+\begin{proof}
+$B=A/A_+$ は有限型 $\C$ 代数であり、各 $A_i$ は有限 $B$ 加群である。
+$\widehat B=\widehat{B_{\mathfrak m}}$ と略記する。
+正次数の斉次代数生成元の次数を $r\ge1$ 以下に取り、
+$I_j=\bigoplus_{i\ge j} A_i$ と置く。
+$(A_+)^j\subset I_j\subset(A_+)^{\lceil j/r\rceil}$ なので
+\[
+ \mathfrak n^{2j}\subset \mathfrak m^j A+I_j
+                   \subset\mathfrak n^{\lceil j/r\rceil}.
+\]
+$B\setminus\mathfrak m$ を可逆にすると $\mathfrak n$ は極大になる。
+そこで中項による完備化を次数ごとに計算すると
+\[
+ \widehat{A_{\mathfrak n}}\simeq
+             \prod_{i\ge0}(A_i\otimes_B\widehat B)
+\]
+を得る。右辺の積は次数ごとの畳み込みである。
+
+有限型 $\C$ 代数のexcellenceにより $\widehat B$ は被約である。
+$\mathfrak p\in\operatorname{Min}\widehat B$ に対し
+$K_{\mathfrak p}=\operatorname{Frac}(\widehat B/\mathfrak p)$ と置く。
+$B\to\widehat B$ の平坦性とgoing-downより $\mathfrak p\cap B=0$ であり、
+$K_{\mathfrak p}$ は $K$ の拡大体である。
+各 $A_i$ は $B$ 上捩れがなく、$K$ 上で基底を選んで有限個の分母を払えば
+有限自由 $B$ 加群に埋め込める。この単射は $\widehat B$ 上でも保たれるから、
+$\widehat B\hookrightarrow\prod_{\mathfrak p}K_{\mathfrak p}$ を用いて
+\[
+ \widehat{A_{\mathfrak n}}\ \hookrightarrow\
+    \prod_{\mathfrak p\in\operatorname{Min}\widehat B}
+       \left(\prod_{i\ge0} (A_i\otimes_B K_{\mathfrak p})\right)
+\]
+を得る。固定した $\mathfrak p$ に対して括弧内は整域である。
+実際、二つの非零元の最低次項の積は幾何整性から
+$A\otimes_B K_{\mathfrak p}$ で非零である。
+各括弧への写像の核は素イデアルで、次数零への縮約は $\mathfrak p$ である。
+これらは互いに包含されず、有限個の共通部分が零なので極小素の全てを尽くす。
+最後に正規局所環の場合はexcellenceによりその完成も正規局所環となる。
+\end{proof}
+
+例えば $\C[t,x,y]/(x^2-ty^2)$ で $t$ を次数零、$x,y$ を次数一とすると、
+次数零部分は正規で全環は整域だが、一般ファイバーは幾何整でない。
+$t=1,\ x=y=0$ での完成では $t$ が平方根を持ち、二枝に分かれる。
+
+\begin{proposition}\label{prop:fivefold-top-constant-completions}
+全ての定数点 $q\in W_0$ で $\widehat{\OO}_{C^z_{18},q}$ は整域である。
+同様に全ての $q\in\Omega_8$ で $\widehat{\OO}_{C^\Omega_{18},q}$ は整域である。
+また $W_0$ の全ての閉点で
+\[
+                 \dim T_q C^z_{18}\ge35,\qquad e(C^z_{18},q)\ge33
+\]
+となり、一般の定数点ではともに等号である。$e$ は極大イデアルに関する
+Hilbert--Samuel重複度を表す。
+\end{proposition}
+
+\begin{proof}
+補題\ref{lem:fivefold-constant-intersection-grading}により、
+各成分の評価 $\mathrm{ev}_o$ は座標環の次数零部分の包含に対応し、
+定数点は正次数部分を零とする切断上にある。
+定理\ref{thm:fivefold-s-zero-eighteen}、\ref{thm:fivefold-qstar-omega18}より
+二つの底は順に $W_0$ と $\Omega_8$ であり、ともに正規である
+（命題\ref{prop:fivefold-E-zero-constant-geometry}）。
+
+$C^z_{18}$ について定理\ref{thm:fivefold-z-general-fiber}の証明の枠と
+三パラメータからの支配的エタール写像で底を引き戻す。
+$d_0\ne0$ の開では同定理と命題\ref{prop:fivefold-general-constant-fiber}により、
+引戻しは底と $\A^3\times\Spec R$ の直積である。
+ここで $R$ は式\eqref{eq:fivefold-z-scroll}の錐の座標環である。
+従って底の関数体の拡大後に一般ファイバーは幾何整となり、拡大前にも幾何整である。
+$C^\Omega_{18}$ については定理\ref{thm:fivefold-qstar-dim18-fiber}より
+一般ファイバーが $\A^{10}$ である。
+従って両者に補題\ref{lem:fivefold-graded-completion-branches}を適用できる。
+
+一般の定数点は $C^z_{18}$ の上記の直積表示で $\A^3$ の原点と錐の頂点に対応する。
+底の十方向も合わせると $C^z_{18}$ のこの点での付随次数環は
+$R$ に十三個の次数一変数を加えたものである。
+実際、エタール写像は閉点の完成を保ち、$R$ は一次で生成される。
+従ってHilbert級数は $(1+17z+15z^2)/(1-z)^{18}$ であり、
+接次元三十五、重複度三十三を得る。
+
+$X=C^z_{18}$ とし、各 $j\ge0$ に対して
+\[
+      h_j(q)=\dim_\C\bigl(\OO_{X,q}/\mathfrak m_q^{j+1}\bigr)
+\]
+を考える。これは $X\times X$ の対角イデアルの $j+1$ 乗で定義される
+閉部分の構造層を第一射影で直像した有限加群のファイバー次元である。
+従って上半連続であり、$W_0$ 上のどの閉点でも
+\[
+      h_j(q)\ \ge\
+       \binom{j+18}{18}+17\binom{j+17}{18}+15\binom{j+16}{18}
+\]
+が成り立つ。右辺は上の一般値である。
+$j=1$ で接次元の下界が従い、全閉点で $\dim\OO_{X,q}=18$ なので
+$j^{18}/18!$ で割って極限を取ると重複度の下界を得る。
+\end{proof}
+
+\subsection{最高次元の二枝}
+
+\begin{theorem}\label{thm:fivefold-qstar-top-branches}
+$\Pois(Y_5)$ の $q_*$ での完成局所環の十八次元形式枝は正確に二つであり、
+$C^z_{18},C^\Omega_{18}$ のそれぞれの完成全体である。
+両枝の一般長は一、後者は正則であり、
+\[
+        e(\Pois(Y_5),q_*)=e(C^z_{18},q_*)+1\ \ge\ 34 .
+\]
+より一般に、$\mathcal A_*\cap D(\Delta\mathcal K)$ を含む $W_0$ のある開集合の
+各閉点 $q$ で全局所次元は十八であり、十八次元形式枝の数と重複度は
+\[
+ \begin{aligned}
+     \#\{\text{十八次元形式枝}\}&=1+\mathbf 1_{\Omega_8}(q),\\
+     e(\Pois(Y_5),q)&=e(C^z_{18},q)+\mathbf 1_{\Omega_8}(q).
+ \end{aligned}
+\]
+特に一般の定数点で全環の重複度は三十三である。
+\end{theorem}
+
+\begin{proof}
+$\Pois(Y_5)$ の次元十八以上の既約成分のうち
+$C^z_{18},C^\Omega_{18}$ 以外のものの和集合と、$C^\Omega_{18}$ の特異集合を
+合わせた閉集合を $F$ とする。
+定理\ref{thm:fivefold-qstar-five-section}、\ref{thm:fivefold-qstar-top-exhaustion}、
+\ref{thm:fivefold-qstar-dim18-fiber}より $q_*\notin F$ である。
+連結群 $H$ は各成分を保つので $F$ は $H$ 不変である。
+従って定理\ref{thm:fivefold-qstar-full-constant-capture}より
+$W_0\setminus F$ は記載の集合を含む。
+この開で全ての点を $C^z_{18}$ が通り、$C^\Omega_{18}$ は
+$\Omega_8$ に属する点だけを通る。
+
+このような閉点で全局所環を $S$ とする。
+$\widehat S$ の極小素は平坦性により $S$ の極小素 $P$ の上にある。
+$\dim(\widehat S/P\widehat S)=\dim(S/P)$ なので十八次元の枝を与え得るのは
+上の二成分だけである。各々について、命題\ref{prop:fivefold-top-constant-completions}
+より $P\widehat S$ 自体が素である。忠実平坦性からその縮約は $P$ であり、
+従ってこれは $P$ の上の唯一の極小素である。
+さらに定理\ref{thm:fivefold-s-zero-eighteen}、\ref{thm:fivefold-qstar-omega18}の
+一般正則性により $PS_P=0$ であるから、
+$\widehat S$ を $P\widehat S$ で局所化しても極大イデアルは零となる。
+これで一般長一を得る。重複度の結合公式\cite{Stacks0AZX}を用いると、
+$C^\Omega_{18}$ が通る場合の寄与は正則性により一である。
+残りは命題\ref{prop:fivefold-top-constant-completions}による。
+\end{proof}
+
+この枝数には十七次元以下の形式枝を数えていない。
+また $C^z_{18}$ 自体の完成が整域であることは、
+その評価ファイバーや接錐の被約性を含意しない
+（系\ref{cor:fivefold-z-Q000-ring}）。
+
+\subsection{一般の全四切断の長さ}
+
+\begin{corollary}\label{cor:fivefold-qstar-full-section-degree}
+一般の $Q$ で全正模型 $P_Q$ の五次元既約成分は
+$B_Q(C^z_{18})\simeq\Spec R$ のみである。
+一般の $(Q,U)$ で全四切断 $Z_{Q,U}$ はこの錐の射影四切断と
+スキームとして一致し、相異なる三十三点からなる。
+さらに命題\ref{prop:fivefold-z-one-weight}の環について、ある非空開集合上で
+一様に、十分大きい全ての重み $n$ に対して
+\[
+                         \dim_\C (T_{Q,U})_n=33
+\]
+となる。
+\end{corollary}
+
+\begin{proof}
+$W_0$ を含む十八次元成分は $q_*$ を通るから、
+定理\ref{thm:fivefold-qstar-top-exhaustion}により $C^z_{18}$ のみである。
+命題\ref{prop:fivefold-general-constant-fiber}と
+定理\ref{thm:fivefold-z-general-fiber}より五次元成分の主張が従う。
+系\ref{cor:fivefold-z-degree-test}より全四切断の長さは三十三であり、
+既知の相異なる三十三点が全長を占める。
+
+重みの下限を一様に取れることを示す。
+パラメータ $(Q,U)$ のアフィン開集合を取り、一次座標の基底を選び、
+必要な分母を可逆にする。その座標環を $D_0$ とし、
+$S_0=D_0[X_1,\ldots,X_{18}]$ と置く。
+全四切断の相対斉次環 $T$ は式\eqref{eq:fivefold-general-constant-products}より
+有限次数付き $S_0$ 加群である。錐の四切断への制限を
+\[
+       T\twoheadrightarrow T^z=
+       (D_0\otimes_\C R)/(\ell_1,\ldots,\ell_4)
+\]
+と書く。ここで $\ell_i$ は $x\in U$ を与える四つの一次式を
+錐の座標に移したものである。これは $d_0\ne0$ で一次係数への射影が
+閉埋込みになることによる。
+
+核 $N$ は有限次数付き $S_0$ 加群である。
+パラメータの一般点では射影切断の一致により、各 $X_a$ を逆にすると
+$N$ は零になる。実際、次数零部分での一致から、可逆な次数一の元
+$X_a$ を使って全次数での一致を得る。
+従って一般点で $(X_1,\ldots,X_{18})^s N=0$ となる $s$ がある。
+左辺を生成する有限個の元はそれぞれ $D_0$ の非零元で零化されるので、
+それらを可逆にした非空開集合上で同じ消滅が成立する。
+ゆえに $N$ の斉次加群生成元の次数の上界を $b$ とすれば
+$n\ge b+s$ で $N_n=0$ となり、
+$T_n\simeq T^z_n$ はこの開の各点への特殊化後も保たれる。
+
+一方、この開を横断的な切断が得られるように縮めれば $n\ge2$ のとき
+$(T^z_{Q,U})_n\simeq H^0(Z_{Q,U},\OO_{Z_{Q,U}}(n))$ である。
+実際、命題\ref{prop:fivefold-z-one-weight}の証明と同じく
+$\PP(E)$ 上の四式のKoszul分解を $n$ だけ捻れば各項の高次コホモロジーは消え、
+大域切断を取った複体の最後の余核がこの斉次部分となる。
+従ってその次元は三十三であり、主張を得る。
+\end{proof}

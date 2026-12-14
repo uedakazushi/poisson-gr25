@@ -1,6 +1,6 @@
 # 正模型の七次元枝から得る第二の十八次元成分
 
-2026-12-12 / v0.64
+2026-12-14 / v0.67
 
 [定理と証明](../papers/sections/fivefold-qstar-omega18.tex) により、新しい全既約成分を **C^Ω₁₈** と書く。[五切断の第一曲線](fivefold_qstar_five_section.md) から次の族を有理数上で構成した。
 
@@ -12,6 +12,8 @@
 
 全表示族で水平三方向を含む二つの Pfaffian が消える。この H 不変閉条件と評価階数8から通常定数交叉は整な八次元完全交叉 Ω8 に一致する。q* は含み Q000 は含まない。[零pencilの十八次元成分](fivefold_s_zero_component.md) の通常定数交叉は全 W0 なので異なる。
 
-[最大評価ファイバーの一意性](fivefold_qstar_dim18_fiber.md) により、q* の評価ファイバー全体はスキームとして A¹⁰ となり、この成分は q* で正則かつ有理的である。
+[最大評価ファイバーの一意性](fivefold_qstar_dim18_fiber.md) により、この成分の q* における評価ファイバー全体はスキームとして A¹⁰ となり、この成分は q* で正則かつ有理的である。
+
+[最高次元成分の尽性](fivefold_qstar_top_exhaustion.md) により、q* を通る十八次元成分は C^Ω₁₈ と Cᶻ₁₈ の二つで尽きる。[定数点での完成](../papers/sections/fivefold-qstar-top-branches.tex) は C^Ω₁₈ では Ω₈ の全閉点で、Cᶻ₁₈ では W₀ の全閉点で整域となる。従って q* の十八次元形式枝も二つである。C^Ω₁₈ は正則で、一般点での全環も正則なので、q* の全環の重複度への寄与は一となる。
 
 [検証器](../scripts/verify_fivefold_qstar_omega18.py) と [証明書](../certificates/fivefold_qstar_omega18.json) に具体的な復元式、群作用、微分、非零小行列式を記した。群の有限部分と表示族の同型条件の簡約は未決である。

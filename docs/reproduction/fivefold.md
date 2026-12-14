@@ -1,6 +1,28 @@
 # 五様体の再現手順
 
-2026-12-14 / v0.66
+2026-12-14 / v0.67
+
+## q* の十八次元成分の尽性
+
+```sh
+OPENBLAS_NUM_THREADS=1 python scripts/verify_fivefold_qstar_top_exhaustion.py
+```
+
+[検証器](../../scripts/verify_fivefold_qstar_top_exhaustion.py) は Singular を PATH から呼び出す。引数 `--write` で [証明書](../../certificates/fivefold_qstar_top_exhaustion.json) を生成し、引数なしで全再計算と照合を行う。両方を実行した。
+
+- 十座標を除いた117式を再構成し、有理数上で両極限の各七グラフの共通イデアルと根基の一致を調べる。共通部分の Gröbner 基底の各元の三乗を元の式で簡約する。
+- 証明書の三桁のキーは [原稿](../../papers/sections/fivefold-qstar-top-exhaustion.tex) の左の行、右の行、最初の非零式の番号を表す。112切片の次元の最大は3。四式が全て零なら、さらに四つの切片を調べる。次元 −1 は空を表す。終了記号と出力全行を照合する。
+- 全126方向の Jacobi 微分を復元し、法31で三点の十七切断を検査する。`cut.length` は付随次数の値が1に達した次数までの累積長である。以後の上界と標数零での重複度は原稿の証明による。
+
+[形式枝と一般四切断](../../papers/sections/fivefold-qstar-top-branches.tex) は評価の一般ファイバーの幾何整性と次数付き完成の議論から従う。四切断の十分高い重みでの次元33を計算機で直接求めてはいない。
+
+## 六次定数交叉の成分の全定数点での形式枝
+
+```sh
+python scripts/verify_fivefold_brho_two_branches.py
+```
+
+[検証器](../../scripts/verify_fivefold_brho_two_branches.py) は Euler 係数から十括弧を構成し、逆表示の恒等式と七つの有理切断の原点評価を調べる。一次係数を七つ選んだ行列の行列式は法101で15である。引数 `--write` による [証明書](../../certificates/fivefold_brho_two_branches.json) の生成と引数なしの照合を実行した。[原稿](../../papers/sections/fivefold-brho-two-branches.tex) では評価の一般ファイバーの幾何整性と定数交叉の正規化から全定数点での枝数を決め、この小行列式から各枝の接次元を16以上とする。
 
 ## q* の二直線と零pencil成分の二つの評価
 

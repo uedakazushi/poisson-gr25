@@ -1,6 +1,6 @@
 # 再現手順と検証範囲
 
-2026-12-14 / v0.66
+2026-12-14 / v0.67
 
 [五様体のトーラス固定三族](docs/reproduction/fivefold.md) は証明書の生成と再照合を実行した。[四様体の三次九次元成分の軌道閉包](papers/sections/fourfold_cubic_nine_boundary_orbits.tex) は既存の残余作用から証明した。残余作用の係数恒等式と稠密開の検証器 `verify_fourfold_cubic_nine_orbits.py` も再実行した。[一般定数ファイバー](notes/fivefold_z_general_fiber.md) は全一次係数の表示と次数を記号計算で検証した。
 
@@ -8,12 +8,16 @@
 
 [四様体の三重根二軌道](docs/reproduction/fourfold.md)、[五様体の二次元トーラス固定部・判別式・指標二直線・零pencil成分の評価](docs/reproduction/fivefold.md)、[六様体の三点型二成分](docs/reproduction/sixfold.md) の八つの証明書は生成と再計算を行った。所属・尽性の議論は原稿と合わせて確認する。形式証明器による検証、外部査読、包括的な新規性の確認は行っていない。
 
+[q* の十八次元成分の尽性](notes/fivefold_qstar_top_exhaustion.md) では [専用検証器](scripts/verify_fivefold_qstar_top_exhaustion.py) を用いて証明書を生成し、再計算と照合を行った。有理数上で両射影の根基と116切片の次元、法31で三点の十七切断を検証した。最高次元形式枝、重複度下界34、一般四切断の33単純点は [原稿の証明](papers/sections/fivefold-qstar-top-branches.tex) による。
+
+[六次定数交叉の十五次元成分](papers/sections/fivefold-brho-two-branches.tex) の [逆表示と七切断](scripts/verify_fivefold_brho_two_branches.py) の証明書も生成・再計算し、有理数上の恒等式と法101の行列式を照合した。
+
 ## 課題から選ぶ
 
 | 対象 | 手順と検証範囲 | 計算の入口 |
 | --- | --- | --- |
 | 全点の同型判定 | [intrinsic-orbits.md](docs/reproduction/intrinsic-orbits.md) | G/H 同型、軌道閉包、全非零ウェイト、入力の書式 |
-| **五様体：優先課題** | [fivefold.md](docs/reproduction/fivefold.md) | q*の五・六・七切断と第二の18次元成分、p_aの七枝、負軸の準素分解、十八次元族の全同型と葉 |
+| **五様体：優先課題** | [fivefold.md](docs/reproduction/fivefold.md) | q*の全18次元成分と最高次元形式枝、p_aの七枝、負軸の準素分解、十八次元族の全同型と葉 |
 | 四様体 | [fourfold.md](docs/reproduction/fourfold.md) | 全被約33成分の次数別被覆、一般局所環、交叉と埋込部分 |
 | 六様体 | [sixfold.md](docs/reproduction/sixfold.md) | 混合成分の捕捉、P_J中央、q30 の既知成分判定 |
 | 線形切断・延長 | [linear-sections.md](docs/reproduction/linear-sections.md) | 全制限核、延長fiber、V5の非被約性・同変障害 |
@@ -197,4 +201,4 @@ q*の全相対準素分解・未知成分を含む捕捉、Ω8外と水平零ran
 
 本版の組版にはLuaHBTeX 1.18.0と日本語組版用のTeX Liveパッケージを用いた。不足分は作業領域にローカル展開し、リポジトリの組版設定は変更していない。全旧証明の一括監査・形式証明器による検証・外部査読は行っていない。
 
-主原稿から読み込む全248 TeXファイル（主原稿を含む）の1895ラベル、2573参照、引用した63文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は850個。今回変更した72 Markdown文書の相対リンク1323件のファイルの存在も確認した。LuaLaTeX・latexmkで全896頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表20頁を画像で確認した。全頁の目視確認は行っていない。
+主原稿から読み込む全251 TeXファイル（主原稿を含む）の1911ラベル、2643参照、引用した63文献キーを調べ、重複ラベル・参照先・文献・inputの欠落はなかった。証明環境は859個。今回変更した27 Markdown文書の相対リンク893件のファイルの存在も確認した。LuaLaTeX・latexmkで全904頁を組版し、SyncTeXの生成とgzipの整合性を確認した。最終ログの警告・未定義参照・欠落字形・overfull/underfullは0件。要旨と追加節を含む代表16頁を画像で確認した。全頁の目視確認は行っていない。

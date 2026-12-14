@@ -1,6 +1,6 @@
 # 公表用原稿の構成
 
-2026-12-14 / v0.66
+2026-12-14 / v0.67
 
 四様体の [最高次数三の軌道](sections/fourfold_cubic_nine_boundary_orbits.tex) は三次九次元成分の最高次数が下がらない部分を扱う。五様体の [三つの十五次元成分](sections/fivefold-rank-two-tori.tex) を加えた集計は `cor:fivefold-fiftythree-components` にある。
 
@@ -25,7 +25,9 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 
 `sec:fourfold-ten-boundary` は九次元境界に沿う埋込部分の長さ32を求める。`sec:fivefold-negative-primary` は二軌道の全完成環と準素分解を、`sec:fivefold-s-zero-full` は六パラメータ表示のアフィン閉包での同型・全群を決定する。`sec:sixfold-q30-candidates` は 最初の33成分で q30 を通るものを一つに絞る。`sec:sixfold-q30-new-component` で追加の一成分を構成する。
 
-五様体の `sec:fivefold-a3b-component` は q* 非通過の例、`sec:fivefold-torus-exhaustion` は二次元トーラス固定構造の尽性である。`sec:fivefold-qstar-slope-two` は正模型十座標を除き、`sec:fivefold-z-general-fiber` は既知の次数33を使う。四様体の `sec:fourfold-affine-cube-crossings` と六様体の `sec:sixfold-ga3-three-points` では、指定境界の三成分を扱う。
+五様体の `sec:fivefold-a3b-component` は q* 非通過の例、`sec:fivefold-torus-exhaustion` は二次元トーラス固定構造の尽性である。`sec:fivefold-qstar-slope-two` で正模型の十座標を除き、`sec:fivefold-qstar-top-exhaustion` で q* を通る18次元成分を二つに確定した。`sec:fivefold-z-general-fiber` と `sec:fivefold-qstar-top-branches` は一般評価の次数33と最高次元形式枝を扱う。四様体の `sec:fourfold-affine-cube-crossings` と六様体の `sec:sixfold-ga3-three-points` では、指定境界の三成分を扱う。
+
+`sec:fivefold-brho-two-branches` では六次定数交叉を持つ十五次元成分の全定数点で形式枝数を決め、各枝が特異であることを示す。
 
 ## 五部の役割
 
