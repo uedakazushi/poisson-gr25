@@ -1,6 +1,22 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.88
+2026-12-15 / v0.89
+
+## 階数を問わない標準極限と Heisenberg 成分
+
+~~~sh
+python scripts/verify_sixfold_cyclic_all.py
+python scripts/verify_sixfold_cyclic_ranks.py
+python scripts/verify_sixfold_cyclic_comparison.py
+python scripts/verify_sixfold_heisenberg_regular.py
+python scripts/verify_sixfold_heisenberg_singular.py
+~~~
+
+第三のコマンドは既存データと直接比較して結果を標準出力に示す。他の四つは --write で同名の JSON（verify_ を除く）を certificates/ に再生成できる。SymPy と python-flint を用いる。
+
+- [50組の全列挙と143族の全係数](../../certificates/sixfold_cyclic_all.json) は以下の nonroot と forests の証明書を入力とする。指標が従属する場合も振幅単項式を区別し、有理数上で全 Jacobi 式を解く。[一般階数の係数イデアル](../../certificates/sixfold_cyclic_ranks.json) はその出力を使用する。全パラメータでの四次・六次小 Pfaffian と Gaussian 表示も検証する。
+- [重複照合](../../scripts/verify_sixfold_cyclic_comparison.py) は t2_pair、t2_triple、torus_one_root の既存証明書を用い、十八対の同定と十三成分の分離に使う双線形形式・重み・安定化群の計算を検算する。全87成分の尽性と全局所環は [原稿](../../papers/sections/sixfold-cyclic-all.tex) による。
+- [接空間と尖点](../../certificates/sixfold_heisenberg_regular.json) では二通りの行列式の最大公約数を厳密計算し、閉路の係数と二次障害を検証する。[四曲線の特異台](../../certificates/sixfold_heisenberg_singular.json) では二種類の平面、判別式、偏微分と四次小 Pfaffian を検査する。留数、正規性、Albanese 多様体および型別の類の論証は [原稿](../../papers/README.md) を参照する。
 
 ## 巡回境界への特殊化と Heisenberg 固定点
 
@@ -140,7 +156,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された106成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された119成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

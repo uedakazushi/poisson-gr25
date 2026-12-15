@@ -1,6 +1,23 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.88。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.89。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 巡回単純根の対応と対角特殊化
+
+[Abedin–Maximov, arXiv:2012.05679v1](https://arxiv.org/pdf/2012.05679v1) の (2.18)、(3.3)、§4 の条件 1–3、(4.1) を照合した。ループの捩れを恒等とし跡形式で書くと、Cartan 項は $t_{\mathfrak h}=-s/2$、本稿の二変数解は同論文の解の負となる。Theorem 3.4 の正則ゲージ変換による補正は可換な余接空間で消える。Theorem 4.1 はループ代数の twist の同値を扱う。Grassmannian への特殊化、作用後の全同型と尽性、定数型持上げの判定は [本稿で別に証明する](../papers/sections/sixfold-cyclic-interior.tex)。同論文の (4.1) 直後の自由度は引用せず、収縮条件を解いて数えた。
+
+## 反標準因子の留数と特異点
+
+* Brent Pym, [Elliptic singularities on log symplectic manifolds and Feigin–Odesskii Poisson brackets](https://arxiv.org/pdf/1507.05668v1), §2.1 p.5 の留数完全列、§2.2 p.6 の非退化性 (1)、Thm 3.1 p.11 (Jacobian スキーム、次元と Chern 類)、Prop 3.4 p.13 (正規特異点の局所対数コホモロジー非消滅)、Def 4.2 / Remark 4.3 と Thm 4.5 pp.17–18 (楕円点の条件と四次元横断模型)、Lemma 4.9 p.20, Prop 4.10 p.21 (純楕円型のみに対する滑らかな台と重複度 8,9,10)。四次元の Fano 分類を六次元に適用しない。
+* Renan Lima and Jorge Vitório Pereira, [A characterization of diagonal Poisson structures](https://arxiv.org/pdf/1312.3596v2), §3.2 Prop 3.2 p.6 は snc、§3.3 Thm 3.3 p.7 は一重既約成分の滑らかな部分での余次元 1 葉層と閉有理 1 形式、極因子を与える。後者も正規化全域での導手上の留数条件は主張していない。PDF テキストは ../refs83/1312.3596.txt。
+* Masayuki Kawakita, [Inversion of adjunction on log canonicity](https://arxiv.org/pdf/math/0511254v2), p.1 番号なし Theorem と直前の different の構成、正規化上の随伴と lc 同値。
+* Patrick Graf and Sándor J. Kovács, [An optimal extension theorem for 1-forms and the Lipman–Zariski conjecture](https://arxiv.org/pdf/1301.7315v3), Thm 1.4 pp.2–3。1 形式の場合、lc でも境界なしなら解消に極を導入せず延長可能。境界があればその逆像全体を許してよい。
+* Daniel Greb, Stefan Kebekus, Sándor J. Kovács, Thomas Peternell, [Differential forms on log canonical spaces](https://arxiv.org/pdf/1003.2913v4), Thm 1.5：lc 対の高次対数形式の延長。X 上の 2 形式にはこちら。
+* Pierre Deligne, [Théorie de Hodge II](https://www.numdam.org/item/PMIHES_1971__40__5_0.pdf), Publ. Math. IHÉS 40 (1971), 5–57, (3.1.5.2) 反復留数、(3.2.4) と (3.2.6) スペクトル列、Cor. 3.2.13(i),(ii) 退化、Cor. 3.2.14 閉性、Cor. 3.2.17–18 最低重み。
+* János Kollár and Chenyang Xu, [The dual complex of Calabi–Yau pairs](https://arxiv.org/pdf/1503.08320v2), Def 1 p.1 と Thm 2 pp.1–2。双対複体に計上するのは係数ちょうど 1 の成分のみ。
+* Andrew Harder, [Mixed Hodge structures in log symplectic geometry](https://arxiv.org/pdf/2005.11367v1), §3 Prop 3.9（序文では Theorem 3.9）, Thm 3.12 は snc 対数シンプレクティックの場合、§4 Thm 4.3 pp.17–18 は純楕円型四次元で特異曲線連結の場合。一般 lc の解消上で対数非退化になるとは限らないため §4 の議論は独立に行った。
+
+一般の正規因子については特異横断型と Schubert 類に必要条件を得た。Bring 曲線での実現は [特異台と導手](sixfold_prime_residues.md) による。
 
 ## 巡回境界における平滑化と閉路
 
@@ -573,9 +590,9 @@ M. Kaneko and M. Kuwata, *Bianchi’s elliptic quintic curves and several modula
 
 [Ascher ほか, Moduli of boundary polarized Calabi–Yau pairs, Proposition 4.9 の証明、25–26頁](https://arxiv.org/pdf/2307.06522v1) は、対数的標準な場所に由来するフィルトレーションの Rees 環を使い、積との双有理比較で試験配置の対数的標準性を示す。[反標準切断のアフィン軌道閉包](sixfold_axis_regular.md) では、任意の曲線に沿う極限に対して多重標準形式の極と単項式付値を直接比較する。原論文の命題と対象を区別し、この帰結の優先性は未確定とする。
 
-本研究では17個の修正係数非零のr行列型成分、十四の26次元成分、三つの25次元・一般階数4の成分、23次元成分に加え、一般階数6の27次元成分C_27,6と25次元成分C_25,6、さらに三次元トーラスからの五つの25次元成分、二次元トーラスからの追加54個、一次元トーラスの二成分退化因子からの追加10個を構成し、[**106個の相異なる既約成分**](topics/sixfold.md)を明示した。次元別には27次元が2、26次元が14、25次元が16、24次元が68、23次元が6。追加した有理族C_25,4^nlは一般安定化群の単位成分Ga²を持ち、C_25,finは一般有限安定化群を持ってその射影化がPGL5の稠密開軌道を持つ。C_23,nrに沿う全Poissonスキームは一般重複度8を持ち、その横断Artin環のHilbert関数は(1,5,2)である。成分性と相違の証明は主原稿、有限計算の正本は各検証コードと証明書にある。
+本研究では17個の修正係数非零のr行列型成分、十四の26次元成分、三つの25次元・一般階数4の成分、23次元成分に加え、一般階数6の27次元成分C_27,6と25次元成分C_25,6、さらに三次元トーラスからの五つの25次元成分、二次元トーラスからの追加54個、一次元トーラスの二成分退化因子からの追加10個、標準極限での極大な正集合からの一般階数四の追加13個を構成し、[**119個の相異なる既約成分**](topics/sixfold.md)を明示した。次元別には27次元が3、26次元が15、25次元が20、24次元が75、23次元が6。追加した有理族C_25,4^nlは一般安定化群の単位成分Ga²を持ち、C_25,finは一般有限安定化群を持ってその射影化がPGL5の稠密開軌道を持つ。C_23,nrに沿う全Poissonスキームは一般重複度8を持ち、その横断Artin環のHilbert関数は(1,5,2)である。成分性と相違の証明は主原稿、有限計算の正本は各検証コードと証明書にある。
 
-純成分C_±はHeisenberg不変五次曲線のG飽和、順逆CG変形成分、次数5直線束FO族とその転置族として同定済み。さらに純二表現内の被約スキームの既約成分を、C_+とC_-∪D20として尽くした。D20は四つの混合成分に真に含まれるので全体の成分に数えない。全成分の尽性に残るのは混合94変数idealの最小素分解であり、既知の混合104成分以外の存在は未決である。**既約成分数の下界は106**である。
+純成分C_±はHeisenberg不変五次曲線のG飽和、順逆CG変形成分、次数5直線束FO族とその転置族として同定済み。さらに純二表現内の被約スキームの既約成分を、C_+とC_-∪D20として尽くした。D20は四つの混合成分に真に含まれるので全体の成分に数えない。全成分の尽性に残るのは混合94変数idealの最小素分解であり、既知の混合117成分以外の存在は未決である。**既約成分数の下界は119**である。
 
 2026-12-06に、今回の純尽性・混合成分と直接関係する次の一次本文を再確認した。
 
@@ -594,7 +611,7 @@ M. Kaneko and M. Kuwata, *Bianchi’s elliptic quintic curves and several modula
 文献比較としての結論は次の通り。
 
 - BD triples、Cartan parameters、modified CYBE、標準Poisson構造、Cartan twist、楕円FO構成は既知である。これらから得る族の存在と、本稿での全252方向の成分性・相違・境界・同定を区別する。
-- 本稿の追加的な主張は106成分の成分性と区別、全T固定・全Heisenberg固定スキーム、純二表現の被約成分の尽性、CG/FOとの同定、一般安定化群と特定の同型条件、および残る全尽性の94変数問題への還元である。純19変数二次障害idealそのものの分解と、D20点の18変数二次障害の根基七分解は異なる計算である。
+- 本稿の追加的な主張は119成分の成分性と区別、全T固定・全Heisenberg固定スキーム、純二表現の被約成分の尽性、CG/FOとの同定、一般安定化群と特定の同型条件、および残る全尽性の94変数問題への還元である。純19変数二次障害idealそのものの分解と、D20点の18変数二次障害の根基七分解は異なる計算である。
 - 混合94変数の最高二次数の13変数閉部分については、四線形枝への被約分解と制限スキームの位数3冪零元を得た。この結果だけから全Poissonスキームの非被約性は結論しない。全方向の局所計算とNakayamaにより別に証明したのが、C_23,nrに沿う横断長さ8である。
 - 確認済みのBD、GSSV、Yakimov、Lu–Matviichuk、Liu–Voloshyn、Hua–Polishchuk、foliation文献には、今回の純尽性、追加した25次元成分、第二の27次元成分、一般横断長さ8を持つ23次元成分と同等の定理を見いだしていない。一般非被約成分についてもGr(2,5)・Poissonパラメータスキームを対象とする検索を行った。**検索で見つからないことは新規性の証明ではなく、包括的な先行性の最終確認は未了**である。
 - 一般重複度と横断長さの比較には、[Stacks Project, Lemma 43.15.3, Tag 0AZX](https://stacks.math.columbia.edu/tag/0AZX) のHilbert–Samuel重複度の加法公式を使う。2026-12-06に一次本文を確認した。q_nrおよびq6で被約台が滑らかで唯一の成分なので、一般点の局所環の長さはそれぞれ完成局所環の重複度8、4に一致する。q6の形式環C[[u1,…,u25,d]]/(d⁴)は本稿の全パラメータ三次jetと四次障害から導いたものであり、この一般可換環論の補題だけによる結論ではない。

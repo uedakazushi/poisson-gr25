@@ -1,0 +1,120 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.89
+\subsection{トーラスによる構成との重複と全体の下界}
+\label{subsec:sixfold-cyclic-comparison}
+\begin{corollary}\label{cor:sixfold-onehundrednineteen}
+$\Pois(\Gr(2,5))$ は少なくとも百十九個の既約成分を持つ。
+\end{corollary}
+\begin{proof}
+定理\ref{thm:sixfold-cyclic-through}の八十七成分の中で、
+$Q(1,s)$ が恒等的には零でない族、および階数六の閉路から来るものは
+系\ref{cor:sixfold-cyclic-components}の五十五成分のうち五十四個である。
+以下では残る三十三個を他の構成と比較する。
+ここでの番号は \path{certificates/sixfold_cyclic_all.json} の
+\texttt{rays} の先頭を零とする。
+$Q(1,s)$ が恒等的に零となる場合、一方向は既知の $D_3$ であり、
+全閉路も既知の $\Crat$ である。二方向の十八個は全て既知である。
+次の表で $P$ は定理\ref{thm:sixfold-t2-pair}の行番号と符号・語、
+$T$ は定理\ref{thm:sixfold-t2-triple}の第一群で
+\path{certificates/sixfold_t2_triple.json} の平面番号と
+\texttt{ordinary} の \texttt{index}、
+$R$ は定理\ref{thm:sixfold-torus-one-root}の $(n,j)$ を示す。
+\[
+\begin{array}{c|c@{\qquad}c|c@{\qquad}c|c}
+J&\text{既出}&J&\text{既出}&J&\text{既出}\\\hline
+0,5&T(14,31)&10,35&T(14,21)&20,47&T(14,1)\\
+0,12&R(2,1)&10,49&T(14,9)&25,29&R(8,4)\\
+0,15&R(2,0)&15,38&T(14,11)&25,40&R(8,3)\\
+0,38&P(11,{-}{+}1032)&15,46&T(14,19)&25,45&R(8,2)\\
+0,46&P(11,{-}{+}2013)&20,26&P(13,{+}{+}0123)&45,46&T(12,2)\\
+10,18&T(14,30)&20,42&T(14,0)&45,47&T(12,11)
+\end{array}
+\]
+実際、既出表示の両端の指標 $x$ に対し $h=\iota_xs$ を計算し、
+語の末尾に $4$ を付けてその順に $(x,h)$ の両座標を並べる。
+共通の巡回移動と反転で辞書式最小の添字対を取ると表になる。
+反転では $h$ の符号も変える。二指標が独立なので Cartan 直線は両端で決まり、
+両振幅を対角作用で指定すれば中間項も一意である。
+
+定理\ref{thm:sixfold-cyclic-ranks}の階数二の三表示は $D_3$ 閉路の真部分集合である。
+従って残りの十三個は全て一般階数四であり、比較に必要な数値は次の通りである。
+\[
+\begin{array}{c|c|c|c}
+ |J|&\dim\operatorname{Stab}_G&\text{次元}&\text{個数}\\\hline
+ 3&1&24&7\\
+ 4&1&25&2\\
+ 4&0&25&2\\
+ 5&0&26&1\\
+ 6&0&27&1
+\end{array}
+\]
+従前の二十四次元で一般階数四のものは一般安定化群が二次元である。
+二十五次元で一般階数四のものは $C_{25,\mathrm{fin}}$ を除き二次元以上、
+二十七次元のものは全て一般階数六である。
+二十六次元で一般階数四の $C_4$ は零への退化で区別できる。
+実際、式\eqref{eq:rank-four-polynomial-family}の $q$ と全ての $A_i$ の
+各項は $\operatorname{diag}(t^3,1,1,1,t)$ について正の重みを持つ。
+したがって $C_4$ は不安定零錐に含まれるが、今回の表示は
+アフィン軌道閉包に非零の閉軌道を含む。
+
+最後に第\ref{sec:sixfold-lift-obstruction}節の記号で
+\[
+ U(\rho_2 A,\rho_2 B)
+  =\tr(R_A R_B)-\tfrac25\tr\bigl(b(A)b(B)\bigr)
+\]
+を使う。$R_{\delta x}=-\operatorname{ad}x$、$b\delta=-5$、
+$\tr(R_A\operatorname{ad}x)=2\tr((bA)x)$、
+$\tr(\operatorname{ad}x\operatorname{ad}y)=10\tr(xy)$ から、
+これは $\ker b$ への射影後の二作用素の積のトレースであり、
+$G$ 不変な双線形形式である。
+式\eqref{eq:mixed-finite-scaling}から $U(Q_i,Q_j)$ は $i+j=5$ でなければ零であり、
+行列単位を代入すると
+\[
+ (U(Q_0,Q_5),U(Q_1,Q_4),U(Q_2,Q_3))
+  =(-27337500,0,27337500)
+\]
+なので $U(\pi,\pi)$ は $C_{25,\mathrm{fin}}$ 上で恒等的に零となる。
+これに対し二十五次元で一般安定化群が有限な二つの支持
+$(0,1,15,17)$ と $(25,29,35,38)$ では、
+倍率一の標準極限での $U(\pi,\pi)$ はそれぞれ $5/2,-32$ である。
+よってこの二つも既出成分とは異なる。
+上の照合と双線形形式の計算は \nolinkurl{verify_sixfold_cyclic_comparison.py}
+で検算できる。従って他の構成で得た百六個に十三個が加わる。
+\end{proof}
+
+\subsection{不変式による適用範囲の判定}
+
+\begin{proposition}\label{prop:sixfold-cyclic-quotient}
+アフィン商を $q:\Pois(X)\to\Pois(X)/\!/G$ とする。
+$L=\C P_0+\wedge^2\mathfrak t$、$L_0=\wedge^2\mathfrak t$ と置くと
+$q|_L$ は有限であり、
+\[
+ \mathcal U=q^{-1}(q(L)\setminus q(L_0)).
+\]
+$q^{-1}(q(L))$ は、アフィン軌道閉包が Yang--Baxter 持上げ
+（三角型を含む）を持つ点に会う構造の全体である。
+定理\ref{thm:sixfold-cyclic-through}のうち正集合に対応する八十二成分の各々で、
+$\mathcal U$ の外にある全ての点の閉軌道は Cartan 項だけで表せる。
+\end{proposition}
+\begin{proof}
+任意の $T$ 固定点 $x$ の軌道は閉である。
+実際、極大コンパクト群 $K$ と上三角冪単群 $U$ により
+$G=KUT$ だから $Gx=K(Ux)$ である。
+$Ux$ はアフィン空間で閉である。そうでなければその閉包内の境界の
+イデアルから非零の $U$ 不変関数を取れる。これは有限次元部分加群での
+冪単群の固定ベクトルの存在による。ところが稠密軌道上で定数なので矛盾する。
+よって $K$ のコンパクト性により $Gx$ も通常位相で閉であり、
+構成可能性から Zariski 閉である。
+
+従って斉次射 $q|_L$ の零ファイバーの台は原点のみであり、
+次数に関する帰納法から有限性を得る。
+$L$ 内の二点が共役なら、安定化群内の極大トーラスの共役性により
+$T$ の正規化群で移る。特に $L_0$ と $L\setminus L_0$ の像は交わらない。
+また定理\ref{thm:torus-intro}により $q(L)$ は全 $T$ 固定点の像である。
+各商ファイバーでの閉軌道の一意性と、三角型に対する
+定理\ref{thm:sixfold-cybe-limit}、非零修正型に対する
+定理\ref{thm:sixfold-bd-face}によって二つの逆像の主張が従う。
+逆に $L_0$ は三角型の持上げを持つことも使った。
+最後に各正集合の族は $q^{-1}(q(L))$ に含まれ、これは閉集合なので
+族の飽和閉包も含む。
+\end{proof}

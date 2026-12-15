@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.88
+2026-12-15 / v0.89
+
+[六様体の全共鳴・外冪・Heisenberg 成分](docs/reproduction/sixfold.md) の四証明書と [五様体の第81・84・88平面](docs/reproduction/fivefold.md) の二証明書を再生成して通常実行で照合した。別に六様体の既出構成との比較を実行した。全解の尽性、局所環、一般 Grassmannian での分類、正規化の留数と特異台には [原稿の論証](papers/README.md) を併用する。
 
 [六様体の森の全解と Heisenberg 固定点](docs/reproduction/sixfold.md) と [五様体のせん断型の照合](docs/reproduction/fivefold.md) で合計四件を生成し、通常実行で照合した。六様体の共鳴表の入力も再計算して比較した。一般次元の有限射、全解の網羅性と同型、閉路の積分と全完成環の証明は [原稿](papers/README.md) による。
 

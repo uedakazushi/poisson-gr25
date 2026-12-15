@@ -1,0 +1,409 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.89
+\section{両方のブロックが三次元以上の場合の巡回順序による分類}
+\label{sec:sixfold-cyclic-interior}
+
+$Z=\Gr(k,N)$、$\min(k,N-k)\ge3$、$G=\PGL_N$ とする。
+同型は $G$ 作用で取り、非零倍率の同一視は別に述べる。
+本節では $k(N-k)$ が奇数でも、あるいは一般階数が最大でなくても、
+アフィン軌道閉包が
+\begin{equation}\label{eq:interior-base}
+       p=\sigma(P_0+\rho_2(s)),\qquad
+       0\ne\sigma\in\C,\qquad s\in\wedge^2\mathfrak t
+\end{equation}
+に交わるという仮定で全構造を分類できる。
+$P_0$ は標準項、$\mathfrak t$ は対角トーラス $T$ の Lie 代数である。
+さらに $k(N-k)$ が偶数で、式\eqref{eq:interior-base}の $p$ の一般階数が
+最大であるとする。この場合に得られるものは、最高外冪のアフィン軌道閉包が
+巡回境界を定める切断を含む構造の全てである。
+これは定理\ref{thm:sixfold-cyclic-specialization}と
+定理\ref{thm:sixfold-divisor-cyclic}による。
+
+\subsection{円周上の単純根と表示}
+
+添字は $E=\Z/N$ とし、$1,\ldots,N$ の順序を使う。
+$\alpha_i=\varepsilon_i-\varepsilon_{i+1}$、$h_i=E_{ii}-E_{i+1,i+1}$ とし、
+最後の辺にも $\alpha_N=\varepsilon_N-\varepsilon_1$ を取る。
+部分写像 $\tau:I\to E$ には次の条件を課す。
+\begin{enumerate}
+\item 単射であり、$I$ の二添字が円周上で隣接することと
+その像が隣接することが同値である。
+\item 有向閉路を持たず、どの添字も反復していずれ $I$ を出る。
+\end{enumerate}
+$\chi_i=\alpha_{\tau(i)}-\alpha_i$ と置き、
+\begin{equation}\label{eq:interior-cartan}
+       \iota_{\chi_i}s=h_i+h_{\tau(i)}\quad(i\in I)
+\end{equation}
+を課す。式\eqref{eq:bd-cartan}との相違は、使わない辺が存在するとは
+仮定しない点である。$d=|I|$ とする。
+
+$i$ から始まる長さ $1\le l<N$ の巡回区間を $B=[i,i+l)$ と書き、
+$e_B=E_{i,i+l},\ f_B=E_{i+l,i}$ と置く。
+$B\subset I$ ならその像も区間であり、$\tau e_B$ を像区間の根ベクトルとする。
+ただし区間の向きが反転したときは $(-1)^{l-1}$ を掛ける。
+これは区間を単純根に分けた反復括弧による符号である。
+次を本節の表示とする。
+\begin{equation}\label{eq:interior-family}
+ \Pi(\sigma,\tau,s)=\sigma\left(P_0+\rho_2\left(
+    s-2\sum_B\ \sum_{\substack{m\ge1\\\tau^m e_B\ \text{定義可}}}
+                           f_B\wedge\tau^m e_B\right)\right).
+\end{equation}
+任意の非零値に動かせる振幅を明記するときには、各 $i\in I$ に変数 $z_i$ を置き、
+各和の項に
+\begin{equation}\label{eq:interior-monomial}
+                 \prod_{r=0}^{m-1}\ \prod_{a\in\tau^r B} z_a
+\end{equation}
+を掛ける。$z_i=0$ は第 $i$ 矢印の削除を表す。
+
+\begin{theorem}\label{thm:sixfold-cyclic-interior}
+式\eqref{eq:interior-family}は Poisson であり、
+軌道閉包が式\eqref{eq:interior-base}の形の点に交わる解を尽くす。
+以下の二操作で $G$ 同型の重複を全て得る。
+\begin{enumerate}
+\item 巡回置換 $r$ で $(\sigma,\tau,s)$ を
+$(\sigma,r\tau r^{-1},rs)$ に移す。
+\item 逆順の置換 $w$ と辺に誘導される置換 $j$ により
+$(-\sigma,j\tau^{-1}j^{-1},-ws)$ に移す。
+\end{enumerate}
+倍率を許す場合は $\sigma$ を忘れる。
+各軌道の閉包は $\sigma,s$ を固定して矢印を任意に削除した表示の軌道の和である。
+
+$T_\tau=\bigcap_{i\in I}\ker(\chi_i:T\to\C^\times)$ とする。
+双ベクトルの全安定化群は $T_\tau$ と、$\tau,s$ を保つ巡回置換の群との半直積である。
+$\tau$ の鎖の頂点数を、孤立頂点も入れて $n_1,\dots,n_{N-d}$ とすれば
+\[
+ T_\tau\simeq(\C^\times)^{N-1-d}\times\mu_{\gcd(n_1,\ldots,n_{N-d})}.
+\]
+この構造が Lie 代数上で Yang--Baxter 持上げを持つ必要十分条件は
+$I\cup\tau I\ne E$ であり、そのとき持上げは全て非零修正係数で、
+$N-|I\cup\tau I|$ 個の被約点である。
+\end{theorem}
+
+\subsection{三角関数型の解からの構成}
+
+\paragraph{ループ代数の標準形との対応}
+巡回単純根の対応と以下のスペクトル変数つきの解には、
+Belavin--Drinfeld \cite[\S6.4]{BD82} および
+Abedin--Maximov \cite[(2.18), (3.3), (4.1)]{AM21} の先例がある。
+正確には後者でループの捩れを恒等、$\Gamma_1=I$、$\Gamma_2=\tau I$、
+$\gamma=\tau$ とする。形式をトレースに揃えれば $t_{\mathfrak h}=-s/2$ であり、
+本節の $r(x,y)$ は同論文の $r_Q^{\mathrm{id}}(x,y)$ の負である。
+実際、同論文の標準項は
+$C_{\mathfrak h}/2+\sum_{i<j} E_{ji}\otimes E_{ij}+yC/(x-y)$
+である。差のみに依存する形の三角関数型解との関係は
+\cite[Theorem 3.4]{AM21} の正則ゲージ変換による。
+ここでは構成を直接確かめた上で、同一点の余接空間の可換性により
+Grassmann 多様体上の双ベクトルに移す。
+ループ代数の twist の同値を扱う \cite[Theorem 4.1]{AM21} と、
+この移行後の $G$ 軌道の同値は別に判定する。
+
+\begin{lemma}\label{lem:interior-partial}
+固定した $s$ に対し、式\eqref{eq:interior-cartan}を満たす
+全ての矢印 $i\mapsto j$ を集めたものを $F_s$ とする。
+これは隣接関係を保つ部分単射である。
+閉路があれば、それは全 $N$ 頂点を通る一つの閉路である。
+一方、上の二条件を満たす任意の $\tau$ について $\chi_i$ は一次独立であり、
+式\eqref{eq:interior-cartan}の解は
+$\wedge^2\operatorname{Lie}T_\tau$ を方向とする非空アフィン空間である。
+\end{lemma}
+
+\begin{proof}
+二つの矢印 $(i,j),(a,b)$ に対する縮約の交代性は
+$\tr(h_i h_a)=\tr(h_j h_b)$ に等しい。これは等号関係と隣接関係を保存する。
+閉路に沿って式を足すと対応する $h_i$ の和が零となり、
+全頂点を使う必要がある。
+逆に閉路がなければ、形式的な $N$ 基底の矢印ごとの差は鎖の森により一次独立である。
+$\alpha_i$ の関係は全和だけなので、係数和零の空間での独立性はそのまま保たれる。
+よって上の交代性だけで指定した縮約を交代形式に延長できる。
+差の自由度は共通核の二重外積である。
+\end{proof}
+
+\begin{proposition}\label{prop:interior-existence}
+式\eqref{eq:interior-family}は任意の振幅を含めて Poisson である。
+\end{proposition}
+
+\begin{proof}
+各振幅が非零なら直前の補題から対角変換で全て一にできる。
+従って全て一の場合を示せばよい。
+$\mathcal L=\mathfrak{sl}_N[x,x^{-1}]$ に
+$\tr(U(x)V(x))$ の定数項による不変形式を入れる。
+$\mathfrak n_+$ を定数項が狭義上三角で負べきを持たない部分、
+$\mathfrak n_-$ をその逆の部分とし、
+$\mathcal L=\mathfrak n_-\oplus\mathfrak t\oplus\mathfrak n_+$ と分ける。
+正の単純根ベクトルは $E_{i,i+1}$、最後の一つは $x E_{N1}$ とする。
+区間ベクトルは $N$ をまたぐときだけ $x$ が掛かり、
+対応する負のベクトルにはその逆べきが掛かる。
+
+$\mathfrak n_+$ のうち $I$ 内の区間ベクトルだけに $\tau$ を施し、
+他を零とする写像 $L$ は冪零な Lie 代数準同型である。
+実際、$x^m E_{ab}$ の次数を $mN+b-a$、$x^m$ 倍の対角元の次数を $mN$ とすれば、
+正の部分は正の次数だけであり、次数 $N$ 以上の部分はイデアルである。
+それを除いた部分の行列単位の括弧は、区間を連結したものに符号を掛けたものか零である。
+従って $I$ に入らない区間を消しても商となり、残った各鎖は
+有限型の狭義上三角部分である。ここでの鎖は円周上で隣接する添字で作る。
+$\tau$ は各鎖を向きを保って、または反転して移すので上の符号で準同型になる。
+各単純根がやがて消えるから冪零である。
+負の部分での随伴 $L^*$ も逆の対応による同様の準同型である。
+
+$s$ に対応する作用素を $R_s$ とし、テンソルの第二引数を縮約する規約を使う。
+次の歪対称作用素を取る。
+\[
+ R_+=\frac{1+L}{1-L},\qquad
+ R|_{\mathfrak n_+}=R_+,\qquad R|_{\mathfrak n_-}=-R_+^*,\qquad
+ R|_{\mathfrak t}=R_s .
+\]
+$\mathcal L\oplus\mathcal L$ の二つの不変形式の差に関して
+\[
+          \mathcal B=\{((R+1)u,(R-1)u):u\in\mathcal L\}
+\]
+は自身の直交補空間に等しい。実際、直交条件は二成分 $a,b$ に対し
+$a+b=R(a-b)$ である。
+正負の部分の像はそれぞれ $(v,Lv)$、$(L^*w,w)$ の全体であるから
+両方とも Lie 部分代数である。
+$\mathfrak t$ の像は両者を保つ。単純根での必要な式は
+\[
+         \alpha_i((R_s+1)h)=\alpha_{\tau(i)}((R_s-1)h)
+\]
+で、これは式\eqref{eq:interior-cartan}に等しい。
+残る正負間の括弧は、不変性と既に確認した括弧の閉性により
+$\mathcal B$ と直交するので $\mathcal B$ に入る。
+二成分の和と差を取れば、$B=(1+R)/2$ に対し
+\[
+      [BU,BV]=B([BU,V]+[U,BV]-[U,V]),\qquad B+B^*=1
+\]
+を得る。
+
+トレース形式の双対基底 $u_a,u^a$ を使って
+\[
+ r(x,y)=\sum_a\sum_{m\in\Z}
+             B(u_a x^m)\otimes u^a y^{-m}
+\]
+と書く。ここで $a$ は有限基底の添字だけを走り、$m$ は全整数を走る。
+$|x|<|y|$ でこれは
+\[
+ r(x,y)=\frac{x}{y-x}C+\frac{C+r_{\mathrm{st}}+s}{2}
+       -\sum_{B',m}\widehat f_{B'}\wedge L^m\widehat e_{B'}
+\]
+となる。$C$ はトレース形式の逆テンソル、$r_{\mathrm{st}}$ は標準歪対称テンソルである。
+最後の和は式\eqref{eq:interior-family}と同じ有限添字で、
+帽子はループ代数の区間ベクトルを表す。外積を二項に展開してから
+第一因子を $x$、第二因子を $y$ で評価する。
+実際、$B$ は正の部分で $1+\sum_{m\ge1}L^m$、負の部分で
+$-\sum_{m\ge1}(L^*)^m$ であり、正べき全体の恒等作用素が最初の分数を与える。
+従って
+\[
+ [r_{12}(x,y),r_{13}(x,z)]+[r_{12}(x,y),r_{23}(y,z)]
+                         +[r_{13}(x,z),r_{23}(y,z)]=0 .
+\]
+実際、第二因子と第三因子を $U,V\in\mathcal L$ に対し定数項で縮約すると、
+左辺は $[BU,BV]+B([BV,U])+B([B^*U,V])$ である。
+$|x|<|y|<|z|$ での展開の各係数は有限和で、
+この縮約によって全係数の消滅を確認できる。
+
+最後に Grassmannian の同一点の三つの余接ベクトルを取り、
+トレース形式で $\mathfrak g$ の可換部分代数に入れる。
+上式の各括弧で、片方のテンソルが $C$ の倍数なら、
+不変形式で括弧を移すことで二つの余接ベクトルの括弧が現れ、値は零になる。
+従って $C$ の項を全て除いてから $x=y=z=1$ とできる。
+残るテンソルは式\eqref{eq:interior-family}の括弧内に対応する歪対称元の半分であり、
+示した消滅はその作用による双ベクトルの Jacobi 式にほかならない。
+\end{proof}
+
+この特殊化は対角の近傍で正則な内部自己同型によるゲージ変換とも両立する。
+実際、$(\varphi(x)\otimes\varphi(y))r(x,y)$ の単純極から、
+同じ $C$ の倍数を引いた後の対角値に加わる補正は
+$((\operatorname{ad} H)\otimes 1)C$ の定数倍となる。
+ここで $\operatorname{ad} H=\varphi'(1)\varphi(1)^{-1}$ である。
+これは $C$ の不変性を使って $y=1$ で $x$ について一次まで展開すればよい。
+補正を同一点の余接ベクトル $u,v$ で評価すると
+$\tr(H[u,v])=0$ となるので、作用後に残るのは $\varphi(1)$ による共役だけである。
+
+\subsection{五つの添字への二通りの射影}
+
+$W=H^0(Z,\wedge^2T_Z)$ とし、以下では行列単位とその誘導場を同じ記号で表す。
+$W$ のウェイトに押し出しの規約を用いる。
+
+\begin{lemma}\label{lem:interior-kernel}
+$p$ を式\eqref{eq:interior-base}の点とする。
+$[p,-]$ の非零ウェイトでの核は次の直線だけである。
+\begin{enumerate}
+\item 根 $\varepsilon_a-\varepsilon_b$ では $[E_{ab},p]$ の直線。
+\item 各 $(i,j)\in F_s$ に対し、$\alpha_j-\alpha_i$ では
+$Q_{ij}=E_{i+1,i}\wedge E_{j,j+1}$ の直線。
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+根については定理\ref{thm:sixfold-cyclic-specialization}の根の射影を使う。
+この議論で必要なのは標準項の係数が非零なことだけである。
+実際、式\eqref{eq:interior-base}の連結安定化群は $T$ である。
+有限射性により標準持上げを固定し、その括弧像が正則対角だからである。
+
+根でない非零指標 $\chi$ に対し $0\ne q\in W_\chi$、$[p,q]=0$ とする。
+$\chi$ の台の三添字または四添字を含む任意の五添字集合 $J$ を取る。
+外の座標のトーラスの固定成分に、$\Gr(2,J)$ と $\Gr(3,J)$ の両方を取れる。
+実際、$J$ の外からそれぞれ $k-2,k-3$ 座標を固定すればよい。
+前記の接方向への射影で両方とも $p$ は誘導順序の標準項と
+対角部分の和になり、$q$ は行列単位での表示を保つ。
+非根の各空間を作る行列単位は互いに可換で、$[q,q]=0$ である。
+
+$\Gr(2,J)$ 上では定理\ref{thm:sixfold-torus-nonroot}の証明を用いる。
+同定理での安定化 Lie 代数の仮定はここでも自動的である。
+実際、対角元では $\ker\chi$ が固定し、その中心化 Lie 代数は対角である。
+非零 $\ker\chi$ ウェイトの安定化元があれば $\chi$ を正に取ったときの
+最低の部分が標準項と対角部分の和を固定し、先の正則性に反する。
+また $\Gr(3,J)$ を双対化すれば、$-{}^t$ によるもう一つの検査ができる。
+標準項は符号を変えるが、全体の倍率を合わせれば同じ分類が使える。
+
+具体的には、四添字の
+\[
+          uE_{ac}\wedge E_{bd}+vE_{ad}\wedge E_{bc}
+\]
+は転置と添字の変更により、比が $[u:-v]$ になる。
+第二の外積の順が逆になるためである。許される比は
+$[1:0],[0:1],[1:-1],[1:-2],[2:-1]$ だから、両方で許されるのは単項のみである。
+従って同定理の $D_1,D_3$ の場合に限る。
+三添字では一方が同定理の $B$ 型なので、そちらで $B_0$ に限る。
+これらの表示は全て、誘導された円順序で一つの負の単純根と
+一つの正の単純根との外積である。
+
+元の円順序でも各組の二添字は隣り合う。
+隣り合わなければその二添字を結ぶ両弧の内部に一添字ずつ残すことができる。
+実際、台の他の添字が少なくとも一方の弧にあるので、
+必要ならもう一方に一添字を追加して五添字にすればよい。
+よって $q$ は $Q_{ij}$ の倍数となる。
+各 $J$ での Cartan 条件は式\eqref{eq:interior-cartan}の $J$ への射影である。
+双対化した場合には正負の辺を交換し $s$ の符号も変えるので同じ条件になる。
+これには定理\ref{thm:sixfold-torus-nonroot}の表の単矢印と
+式\eqref{eq:bd-cartan}の対応を使った。
+$J$ の外の任意の一添字も台と一緒に五添字に含められるので、
+この等式は対角行列をスカラーで割った空間で大域的に成立する。
+逆に一矢印は常に切れ目を取れるから、通常の表示でも
+命題\ref{prop:interior-existence}でも可換性が従う。
+最後に $\alpha_i$ の関係が全和だけであることから、
+異なる矢印は異なる指標を持つ。
+\end{proof}
+
+\subsection{表示の尽性、同型と持上げ}
+
+\begin{proof}[定理\ref{thm:sixfold-cyclic-interior}の証明]
+まず基点の閉軌道での切片を固定し、非零ウェイトの項を順に決定する。
+
+\paragraph{閉軌道と切片。}
+$Gp$ は閉である。実際、定理\ref{thm:sixfold-bd-face}の空の写像の場合である。
+その安定化群 $H$ の単位成分は $T$ である。
+二つの式\eqref{eq:interior-base}の表示を移す元は、
+標準持上げを切れ目を動かした持上げに移す。
+修正係数から $\sigma$ は符号だけしか変わらず、
+括弧像の相異なる固有値により、元は対角行列と巡回置換または逆順との積に限られる。
+巡回は $P_0$ を保ち、逆順は符号を変える。
+従って $H$ は $T$ と $s$ を保つ巡回置換からなる。
+
+定理\ref{thm:sixfold-cyclic-specialization}の証明で用いた Luna の切片を取る。
+その議論は閉軌道 $Gp$ と $H^\circ=T$ から成立し、ここでは一般階数を問わない。
+補空間 $V$ はユニタリ群不変な Hermite 形式による $\mathfrak g p$ の直交補空間とすれば、
+対角コンパクトトーラスの稠密性から $T$ 不変で、各置換による表示の変更とも両立する。
+アフィン軌道閉包が $p$ を含む点は全て、この切片で
+\[
+              y=p+\sum_{\gamma} y_\gamma,\qquad
+          y_\gamma\in V_\gamma,\qquad \lambda(\gamma)>0
+\]
+の形にでき、同型は $H$ だけで判定できる。$\lambda$ は指標上の整数線形汎関数である。
+
+\paragraph{正の方向の一意性。}
+$F_s$ のうち $\lambda(\alpha_j-\alpha_i)>0$ の矢印を集めて $\tau_+$ とする。
+有向閉路では指標の和が零になるので、$\tau_+$ は閉路を持たない。
+補題\ref{lem:interior-partial}からその矢印指標は一次独立である。
+Jacobi 式の $\gamma$ 成分は
+\[
+        2[p,y_\gamma]=-\sum_{\alpha+\beta=\gamma}[y_\alpha,y_\beta].
+\]
+右辺はより小さな正の重みの項だけからなる。
+補題\ref{lem:interior-kernel}と帰納法から、非零の $y_\gamma$ の指標は
+$\tau_+$ の矢印指標の生成する加法半群に入る。
+各矢印指標はこの半群の二つの非零元の和にならないので、そこでの項は
+$-2\sigma z_i Q_{i,\tau_+(i)}$ の形である。
+それ以外の全ての項は、$[p,-]$ が $V$ の対応する部分で単射であるため
+これらの係数から一意に決まる。
+
+この任意の係数を式\eqref{eq:interior-family}と
+式\eqref{eq:interior-monomial}は実現する。
+実際、非零の項は上の半群に入り、矢印指標の項は指定した値である。
+しかも、この半群には根が一つもない。実際、添字 $a$ の基底に
+$\zeta^a$ を掛ける対角行列を取り、$\zeta$ は原始 $N$ 乗根とする。
+矢印の全指標はこの行列上自明で、どの根も自明でない。
+従って表示は初めから切片にある。
+これで切片での実在と一意性が従う。
+
+\paragraph{比較。}
+非零 $z_i$ は指標の独立性により同時に一にでき、
+零 $z_i$ ならその矢印を使う交差項だけが消える。
+二つの表示が同型なら、軌道閉包中の閉軌道の一意性から
+その基点同士も同型である。
+基点を揃えた切片では、矢印指標が非零支持の錐の極端半直線を一意に与える。
+従って $H$ の作用で両者の矢印集合は一致する必要がある。
+逆順は辺の置換を $j$ と書けば
+$Q_{ab}$ を $-Q_{j(b),j(a)}$ に移し、
+標準項の符号も変わる。逆にこれらの操作で表示は実際に移る。
+交差項では区間写像の向きに由来する符号は逆写像で変わらず、
+逆順操作による正負の交換は外積に負号を与える。
+これで同型判定を得る。
+
+$H$ での安定化群は、矢印指標と各矢印の振幅の比較から定理の群となる。
+$T$ の単純根座標は最後の一つも含めれば積一の $N$ 組であり、
+$T_\tau$ では各鎖内で等しい。従って $N-d$ 個の座標 $a_b$ の条件は
+$\prod_b a_b^{n_b}=1$ となり、主張の有限部分を得る。
+
+同じ切片でトーラス軌道の閉包を取ると、独立な矢印座標の任意の集合を
+零にするだけである。実際、上の構成は矢印座標上の多項式のグラフである。
+$H/T$ の各移動も加え、Luna の同型の両側で軌道閉包を取れば、
+$G$ 軌道の閉包についての主張を得る。
+
+\paragraph{定数型の持上げ。}
+$I\cup\tau I\ne E$ なら切れ目を使わない辺に移し、
+定理\ref{thm:sixfold-bd-face}を適用できる。
+一方、三角型の持上げを持つ点の集合は同定理の有限射の閉部分からの像であり、
+基点 $p$ がこの像にないので元の構造も入らない。
+非零修正係数の持上げがあれば、
+定理\ref{thm:sixfold-bd-exhaustion}の冒頭と同じく
+定数型の分類 \cite[Definition 2.1, Theorem 2.2]{LV26} によって、
+切れ目を持つ通常の表示に共役である。
+この分類の適用と規約の変換は任意の $N$ で同じである。
+既に示した同型判定により切れ目の存在は表示に依存しないので結論を得る。
+\end{proof}
+
+\subsection{次数分割と例}
+
+\begin{corollary}\label{cor:interior-forest}
+$k(N-k)$ が偶数なら、式\eqref{eq:interior-family}で一般階数最大かつ
+退化因子との対が対数的標準となる $s$ が存在することと、
+$\Gamma_k(\tau)$ が森であることが同値である。
+ここで $\Gamma_k$ は最後の辺も許した式\eqref{eq:sixfold-bd-graph}である。
+存在する場合、一般階数最大の全 $s$ で退化因子は同じであり、
+素因子はこのグラフの連結成分に対応し、その次数は各成分の頂点数である。
+\end{corollary}
+\begin{proof}
+全矢印を消す極限と定理\ref{thm:sixfold-lc-affine}から、必要十分条件は
+$P_0+\rho_2(s)$ の一般階数が最大であることである。
+式\eqref{eq:sixfold-bd-incidence}は最後の辺でも成立する。
+実際、$\alpha_N(F_l)$ では同節の隣接差の右辺に定数二が加わるが、
+$u_l$ の総和が零なので影響しない。指標の一次独立性は
+補題\ref{lem:interior-partial}で示した。
+よって定理\ref{thm:sixfold-bd-forest}の交代形式の補完と
+素因子の個数および各因子の極限の証明をそのまま使える。
+同次解は $\wedge^2\operatorname{Lie}T_\tau$ に入るので、
+一つの一般階数最大かつ対数的標準な表示が存在すれば、
+一般階数最大を保つ限り因子は変わらない。
+\end{proof}
+
+\begin{example}\label{ex:interior-no-cut}
+$\Gr(3,7)$ で $1\mapsto2,\ldots,6\mapsto7$ とする。
+$\Gamma_3$ は七頂点を二つ戻る巡回から一本だけ除いた道である。
+Cartan 条件の解は一意であり、この構造は一般階数十二で、
+退化因子は既約で対数的標準、安定化群は位数七の巡回群である。
+どの辺も使うので定数型の持上げはない。
+したがって最後の辺を許す条件は空虚ではない。
+\end{example}
+
+$\min(k,N-k)\ge3$ という条件も一次核の議論に必要である。
+例えば $\Gr(2,5)$ では定理\ref{thm:sixfold-torus-nonroot}の $D_0$ の
+二項の両方が非零であり、第二の射影で除外した比が実際に生じる。
