@@ -1,8 +1,8 @@
 # Poisson 線形切断と五様体からの延長障害
 
-2026-12-15 / v0.82
+2026-12-15 / v0.85
 
-**五様体上の正則 Poisson 構造には、六様体へ延長できないものがある。** 滑らかな超平面切断への制限像は稠密でも Zariski 閉でもない。[全延長の従来の方程式](linear_sections.md) に対し、対数 Hamilton 導分が与える線形条件を使う。[定理と証明](../papers/sections/sixfold-cut-criterion.tex) には全十五補正変数で直接判定できる反例もある。四様体からの全延長可能性は未決である。
+**五様体上の正則 Poisson 構造には、六様体へ延長できないものがある。** 滑らかな超平面切断への制限像は稠密でも Zariski 閉でもない。[全延長の従来の方程式](linear_sections.md) に対し、対数 Hamilton 導分が与える線形条件を使う。[定理と証明](../papers/sections/sixfold-cut-criterion.tex) には全十五補正変数で直接判定できる反例もある。[四様体からの延長](fourfold_cut_extension.md) についても一般点の可否を全33成分で決定した。
 
 ## 一つの六様体の構造に対する全切断の判定
 

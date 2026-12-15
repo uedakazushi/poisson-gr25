@@ -1,6 +1,8 @@
 # 公表用原稿の構成
 
-2026-12-15 / v0.84
+2026-12-15 / v0.85
+
+[二次元トーラスの根が一組の場合](sections/sixfold-torus-one-root.tex)、[正負が共存する二成分](sections/sixfold-torus-one-mixed.tex)、[多重ブロック](sections/sixfold-torus-multiroot.tex) から [三成分の退化因子の分類](sections/sixfold-torus-221.tex) へ進む。続いて [二成分の場合](sections/sixfold-divisor-two.tex) に一般の Grassmannian でも使える指標の条件を示す。[四様体の延長](sections/fourfold-cut-extension.tex) は内在的分類からの応用として、[五様体の第53平面](sections/fivefold-plane-fiftythree.tex) は定数点の捕捉の限界を示す例として読める。
 
 [二次元トーラスの分類](sections/sixfold-torus-two.tex) は [固定部分の移行定理](sections/sixfold-torus-transfer.tex) から [二方向](sections/sixfold-t2-pair.tex) と [三方向](sections/sixfold-t2-triple.tex) の全解、重複判定、退化因子の分類へ進む。正負が共存する例外ではトーラス座標と接する多重ベクトル代数も求めた。
 
@@ -8,7 +10,7 @@
 
 六様体では [退化因子と巡回境界](sections/sixfold-divisor-recovery.tex) の一般定理、[持上げの障害と上限](sections/sixfold-lift-obstruction.tex)、[混合括弧と射影ファイバー](sections/sixfold-mixed-projection.tex)、[線形切断の旗と五様体の非延長性](sections/sixfold-cut-criterion.tex) が構造別の入口である。先行研究の既知の入力と本稿で証明する範囲は [比較ノート](../notes/literature.md) に区別する。
 
-第 sec:fivefold-planes-with-roots 節の [十七次元成分](sections/fivefold-plane-seventeen.tex) は共通定数点を避ける。二十成分の追加と重複排除は系 cor:fivefold-onehundredfiftyfive-components にまとめる。独立原稿の候補を四様体の全被約分類、五様体の構成と尽性、六様体の構造定理、非被約モジュライの四本とし、各々で定理・構成・網羅性・比較・再現性の順を検討する。
+第 sec:fivefold-planes-with-roots 節の [十七次元成分](sections/fivefold-plane-seventeen.tex) は共通定数点を避ける。二十成分の追加と重複排除は系 cor:fivefold-onehundredsixtyone-components にまとめる。独立原稿の候補を四様体の全被約分類、五様体の構成と尽性、六様体の構造定理、非被約モジュライの四本とし、各々で定理・構成・網羅性・比較・再現性の順を検討する。
 
 **研究の主軸は六様体 Gr(2,5) の構造定理と完全分類である。** 持上げ、混合条件、退化因子による共通構成と尽性を優先する。五様体の完了を待たない。 [研究方針](../00_research_plan.md) の目安は六様体50%、五様体30%、制限・延長10%、四様体の公表準備10%。未知成分を許す範囲と一般化可能な原理を明記する。
 
@@ -52,7 +54,7 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 
 `sec:fivefold-bstar-branches` は滑らかな代数的軸を含む形式枝の一意性から正則十五次元四枝と十四次元二枝を尽くす。`sec:fivefold-s45-boundary` は負軸の必要接錐の重複度11と実在するGa/S3の一般長10+1を一致させ、負軸の全接錐・CM・埋込素なし・nil四乗零を証明する。符号付き曲線の存在により特異な追加枝も排除し、b*の全六枝・全通過成分・全15交叉・四平面支持・重複度13を決定する。各成分の完成全体が単枝正則であり、S4/S5はb*を含まない。全九法の非被約準素構造は残る。p_a/p_oの通過成分数は正確7である。
 
-`sec:fivefold-p1-component-exclusions` は正規根基shear・定数評価・一般被約性による全成分排除を証明する。`sec:fivefold-s-torus-components` はS固定全パラメータ族のJacobi因子分解と全normalizerの不変量から相異なるS1/S2の15次元成分を分離する。`sec:fivefold-p1-complete-local` は第三成分S3とCayley族による実有理退化を構成し、P1の全局所次元15、全環C[[14,u,v]]/(uv,v²)、唯一の通過大域成分S3、全準素分解・平方零nil・深さ14・Fitting特異部分を決定する。S3はb*・p_a・p_oも含む。b*では通過成分は正確6、p_a/p_oでは正確7である。新三成分の通常定数交叉はいずれも全W0である。`sec:fivefold-s-fixed-decomposition` は全S固定部の被約17成分と飽和8成分を尽くし、新S4の一般全二重環とS5の一般正則性を証明する。`sec:fivefold-s-torus-moduli` は六S型の一般全同型・全群・商体、`sec:fivefold-s3-boundary` は第四指定15形式枝と五つの全交叉を決定する。`sec:fivefold-s-pair-local` は旧型/S2・S1/S2の全nodeと全群、`sec:fivefold-s-intersections` はS3/S4・S4/S5の全(rz²)環とS4のt=1二重環、`sec:fivefold-s24-local` はS2/S4の全(jr,jz,z²)環を決定する。全て指定非零層の全126完成で、最後はCM型2・非Gorenstein、各通過成分は正確二つ。`cor:fivefold-onehundredthirtyfive-components` が現行の全成分下界155、一般階数四の151成分中 q* 通過147、認証155成分内の Q000 通過123・全 W₀ 包含110、q* での形式枝下界173をまとめる。
+`sec:fivefold-p1-component-exclusions` は正規根基shear・定数評価・一般被約性による全成分排除を証明する。`sec:fivefold-s-torus-components` はS固定全パラメータ族のJacobi因子分解と全normalizerの不変量から相異なるS1/S2の15次元成分を分離する。`sec:fivefold-p1-complete-local` は第三成分S3とCayley族による実有理退化を構成し、P1の全局所次元15、全環C[[14,u,v]]/(uv,v²)、唯一の通過大域成分S3、全準素分解・平方零nil・深さ14・Fitting特異部分を決定する。S3はb*・p_a・p_oも含む。b*では通過成分は正確6、p_a/p_oでは正確7である。新三成分の通常定数交叉はいずれも全W0である。`sec:fivefold-s-fixed-decomposition` は全S固定部の被約17成分と飽和8成分を尽くし、新S4の一般全二重環とS5の一般正則性を証明する。`sec:fivefold-s-torus-moduli` は六S型の一般全同型・全群・商体、`sec:fivefold-s3-boundary` は第四指定15形式枝と五つの全交叉を決定する。`sec:fivefold-s-pair-local` は旧型/S2・S1/S2の全nodeと全群、`sec:fivefold-s-intersections` はS3/S4・S4/S5の全(rz²)環とS4のt=1二重環、`sec:fivefold-s24-local` はS2/S4の全(jr,jz,z²)環を決定する。全て指定非零層の全126完成で、最後はCM型2・非Gorenstein、各通過成分は正確二つ。`cor:fivefold-onehundredsixtyone-components` が現行の全成分下界161、一般階数四の157成分中 q* 通過147、認証161成分内の Q000 通過123・全 W₀ 包含110、q* での形式枝下界173をまとめる。
 
 `sec:fivefold-ga-artin-variation` はGa型の長さ10のArtin族について非零Kodaira–Spencer類を計算し、基底とnilを混ぜる抽象的同型も含め固定Artin環との積を排除する。`sec:fivefold-s-zero-boundary` は零pencilの全同型t↔1/t・全群・正確12接共鳴点と13次元飽和閉包のb*非帰属を決定する。残る核心はq*全相対環の準素分解・未知成分捕捉、b*の全非被約構造と零pencilの全局所環である。
 
@@ -79,7 +81,7 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 | II 線形切断と四様体の全被約分類 | Euler 制限・線形延長と各切断の内在的模型を準備し、最高次数別・階数別の分類を全被約三十三成分へまとめる。結論からは `thm:fourfold-full-reduced-classification` を読む。 | [四様体](../notes/topics/fourfold.md) |
 | III 五様体の成分と全局所模型 | 全成分の下界百三十五（`cor:fivefold-onehundredthirtyfive-components`）、[Ω₈ 上の全次元での尽性](sections/fivefold-omega8-vertical.tex)、定数点・共鳴点の模型、同型・群・中心・葉。L/V成分・評価fiberから交叉・全接層別（`sec:fivefold-lv-strata`）、境界軌道、頂点、七座標全閉制限へ進む。E/Fの一次化・新大域成分・全二平面の接層別と葉は `sec:fivefold-ef-linear-family`、`sec:fivefold-ef-global`、`sec:fivefold-ef-leaves`。全二平面の同型・全群・商体は `sec:fivefold-ef-moduli`、F Jordanと負共鳴の全環は `sec:fivefold-f-jordan-local`。L/Vのh=0全環と新L′成分は `sec:fivefold-lv-jump-local`、新E′成分は `sec:fivefold-f-minus-component`、零定数負共鳴の全三枝環は `sec:fivefold-f-zero-resonance`、正零点の全五枝Gorenstein環は `sec:fivefold-f-positive-zero`、元E/F交点の全81変数模型・実四パラメータ族・局所次元16は `sec:fivefold-ef-intersection-local`。一般に二重なF+成分は `sec:fivefold-f-plus-local`、その共通アフィン幾何は `sec:fivefold-f-plus-geometry`。F正共鳴の全三枝環は `sec:fivefold-f-positive-resonance`、新トーラス型8成分は `sec:fivefold-skew-torus`、八表示族の全同型・全群・商は `sec:fivefold-skew-moduli`、第1/6/7三重交点の全環・準素分解は `sec:fivefold-skew-triple-local`、四二枝交叉の全環と埋込成分は `sec:fivefold-skew-pair-local`、一般中心・葉と第6・7全パラメータ幾何は `sec:fivefold-skew-geometry`、E/F交点の最高次元枝Z1への帰属は `sec:fivefold-ef-component`、E/F二枝の実積分・帰属・共通14次元交叉と閉制限の全準素分解は `sec:fivefold-ef-lower-branches`、元交点の全環・三枝尽性・埋込構造は `sec:fivefold-ef-full-local`。L′稠密軌道の全群・商と有理積表示は `sec:fivefold-lprime-stabilizers`、`sec:fivefold-lprime-leaves`。全尽性には全127式の `sec:fivefold-positive-model` を使う。 | [五様体](../notes/topics/fivefold.md)・[E/F](../notes/fivefold_ef_geometry.md) |
 | IV 制限・延長のファイバーと低次元切断 | 五様体の非延長性、一般 Gaussian の旗、四・五様体の延長ファイバー、V5 の全幾何点の延長、非被約基底と同変 section、相対 incidence。線形全射性と Poisson 延長可能性を区別する。 | [制限・延長](../notes/topics/extensions.md) |
-| V 六様体の追加成分と混合問題 | 八十四成分の一覧、純部分・固定部分、追加成分、混合問題の有限還元と全局所環。全尽性の入口は `sec:mixed-fixed-atlas`。 | [六様体](../notes/topics/sixfold.md) |
+| V 六様体の追加成分と混合問題 | 九十三成分の一覧、純部分・固定部分、追加成分、混合問題の有限還元と全局所環。全尽性の入口は `sec:mixed-fixed-atlas`。 | [六様体](../notes/topics/sixfold.md) |
 
 Introduction は対象・主要到達点・先行研究比較・読む順序を説明します。各部冒頭の案内から詳細な定理へ進み、末尾の「全分類に残る問題」と証明書の付録で適用範囲と未解決箇所を確認できます。四様体の被約尽性、五・六様体の成分数下界、指定点の全局所環は異なる主張です。
 

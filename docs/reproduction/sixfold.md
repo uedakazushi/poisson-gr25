@@ -1,6 +1,25 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.84
+2026-12-15 / v0.85
+
+## 退化因子が二成分の場合
+
+    python scripts/verify_sixfold_divisor_two.py
+
+[指標の整除条件](../../notes/sixfold_divisor_two.md) を満たす五軸を抽出し、第19行の全符号と三乗の消滅を照合する。SymPy と python-flint を使う。--write で再生成する。
+
+## 根を含む二次元トーラス
+
+[証明と結果](../../notes/sixfold_torus_multiroot.md) と合わせ、SymPy、python-flint、Singular を使う。生成には各コマンドに --write を付ける。
+
+~~~sh
+python scripts/verify_sixfold_torus_one_root.py
+python scripts/verify_sixfold_torus_one_mixed.py
+python scripts/verify_sixfold_torus_multiroot.py
+python scripts/verify_sixfold_torus_221.py
+~~~
+
+根が一組の六表示、正負両方を使う二つの一般横断長、多重ブロックの消去と一表示、[二重ブロックの除外](../../notes/sixfold_torus_221.md) を順に照合する。下の三方向の検証器には第14行の全パラメータの正則性を判定する行列の階数計算も含む。
 
 ## 二次元トーラスの候補と根を含まない八平面
 
@@ -79,7 +98,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された84成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された93成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

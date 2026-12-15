@@ -1,0 +1,445 @@
+{
+  "charts": [
+    {
+      "casimir_rank": 58,
+      "chart": 1,
+      "dimensions": [
+        5,
+        5,
+        3
+      ],
+      "free_beta": [
+        "a2",
+        "a6",
+        "a7",
+        "a8",
+        "a10",
+        "a19"
+      ],
+      "jacobi_rank": 70,
+      "label": "24",
+      "required": 4,
+      "section_matrices": [
+        [
+          "A",
+          "B",
+          "C",
+          "0"
+        ],
+        [
+          "U",
+          "T",
+          "-T",
+          "1"
+        ]
+      ]
+    },
+    {
+      "casimir_rank": 58,
+      "chart": 5,
+      "dimensions": [
+        4,
+        4,
+        3
+      ],
+      "free_beta": [
+        "a2",
+        "a4",
+        "a6",
+        "a7",
+        "a8",
+        "a9",
+        "a10",
+        "a22",
+        "a23",
+        "a24"
+      ],
+      "jacobi_rank": 70,
+      "label": "24",
+      "required": 5,
+      "section_matrices": [
+        [
+          "U",
+          "T",
+          "-T",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "casimir_rank": 54,
+      "chart": 1,
+      "dimensions": [
+        5,
+        5,
+        -1
+      ],
+      "free_beta": [
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a17",
+        "a18"
+      ],
+      "jacobi_rank": 65,
+      "label": "02",
+      "required": 3,
+      "section_matrices": [
+        [
+          "A",
+          "B",
+          "C",
+          "0"
+        ],
+        [
+          "U",
+          "T",
+          "-T",
+          "1"
+        ]
+      ]
+    },
+    {
+      "casimir_rank": 54,
+      "chart": 2,
+      "dimensions": [
+        5,
+        5,
+        3
+      ],
+      "free_beta": [
+        "a2",
+        "a3",
+        "a7",
+        "a8",
+        "a9",
+        "a10",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a19",
+        "a20",
+        "a21",
+        "a22"
+      ],
+      "jacobi_rank": 65,
+      "label": "02",
+      "required": 4,
+      "section_matrices": [
+        [
+          "A",
+          "0",
+          "C",
+          "E"
+        ],
+        [
+          "U",
+          "1",
+          "T",
+          "0"
+        ]
+      ]
+    },
+    {
+      "casimir_rank": 54,
+      "chart": 3,
+      "dimensions": [
+        4,
+        3,
+        2
+      ],
+      "free_beta": [
+        "a2",
+        "a15",
+        "a16",
+        "a17",
+        "a18",
+        "a22"
+      ],
+      "jacobi_rank": 65,
+      "label": "02",
+      "required": 3,
+      "section_matrices": [
+        [
+          "A",
+          "B",
+          "0",
+          "E"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    {
+      "casimir_rank": 54,
+      "chart": 4,
+      "dimensions": [
+        4,
+        3,
+        2
+      ],
+      "free_beta": [
+        "a1",
+        "a8",
+        "a9",
+        "a10",
+        "a12",
+        "a14",
+        "a15"
+      ],
+      "jacobi_rank": 65,
+      "label": "02",
+      "required": 4,
+      "section_matrices": [
+        [
+          "0",
+          "B",
+          "C",
+          "E"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "casimir_rank": 54,
+      "chart": 5,
+      "dimensions": [
+        4,
+        3,
+        2
+      ],
+      "free_beta": [
+        "a2",
+        "a4",
+        "a5",
+        "a17",
+        "a20",
+        "a21",
+        "a22"
+      ],
+      "jacobi_rank": 65,
+      "label": "02",
+      "required": 4,
+      "section_matrices": [
+        [
+          "U",
+          "T",
+          "-T",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "casimir_rank": 54,
+      "chart": 6,
+      "dimensions": [
+        4,
+        4,
+        4
+      ],
+      "free_beta": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a6",
+        "a8",
+        "a9",
+        "a10",
+        "a12",
+        "a15",
+        "a16",
+        "a19",
+        "a20",
+        "a21",
+        "a22"
+      ],
+      "jacobi_rank": 65,
+      "label": "02",
+      "required": 5,
+      "section_matrices": [
+        [
+          "U",
+          "1",
+          "T",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "casimir_rank": 54,
+      "chart": 7,
+      "dimensions": [
+        6,
+        6,
+        2
+      ],
+      "free_beta": [
+        "a9",
+        "a11",
+        "a13",
+        "a15",
+        "a16",
+        "a17"
+      ],
+      "jacobi_rank": 67,
+      "label": "0213",
+      "required": 3,
+      "section_matrices": [
+        [
+          "T + U",
+          "B",
+          "C",
+          "E"
+        ],
+        [
+          "1",
+          "T",
+          "U",
+          "W"
+        ]
+      ]
+    }
+  ],
+  "exceptional": {
+    "alternating_dimensions": [
+      2,
+      1
+    ],
+    "common_kernel": 1,
+    "exceptional_jacobi": [
+      "2*a0*(a1 + 2*a2)",
+      "(a1 + 2*a2)*(3*a1 + a2)/3"
+    ],
+    "independent_dimension": 1,
+    "minors": [
+      {
+        "cols": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21
+        ],
+        "determinant": "21*T**2*(T + 1)**8*(T + 2)/1000",
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          22,
+          24
+        ]
+      },
+      {
+        "cols": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21
+        ],
+        "determinant": "-21*T**3*(T + 1)**8/1000",
+        "rows": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          22,
+          24,
+          42
+        ]
+      }
+    ]
+  }
+}

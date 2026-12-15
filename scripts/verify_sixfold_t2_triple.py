@@ -513,7 +513,32 @@ def check_special_symmetry():
         i += n
 
 
+def check_special_regular():
+    """For every d, the full Jacobi matrix has rank 228 in the special family."""
+    p, q = ([{} for _ in range(15)] for _ in range(2))
+    for t, w in zip(spec(1, 1), prepare(14)[3], strict=True):
+        for j, a in enumerate((p, q)):
+            c = int(S.sympify(t).coeff(d, j))
+            if c:
+                for i, v in enumerate(w):
+                    a[i] = P.add(a[i], v, c)
+    m = len(P.B)
+    T = matrix([br(t, w) for t in (q, p) for w in P.B])
+    C, pivots = T.rref()
+    k = len(pivots)
+    n = sum(i < m for i in pivots)
+    assert (m, n, k - n) == (276, 212, 208)
+    N = S.Matrix.hstack(*C[n:k, m:].nullspace())
+    a = C[:n, m:]*N
+    b = C[:n, :m]*N
+    D, pivots = b.row_join(a).rref()
+    assert len(pivots) == 20
+    m = N.cols
+    assert m == 68 and D[:20, :m].col_join(D[:20, m:]).rank() == 40
+
+
 def main():
+    check_special_regular()
     check_residue_ranks()
     check_special_symmetry()
     check_log_chart()

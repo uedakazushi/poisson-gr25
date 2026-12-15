@@ -1,0 +1,174 @@
+{
+  "cases": [
+    {
+      "incompatible_pairs": [
+        true,
+        false,
+        true
+      ],
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "incompatible_pairs": [
+        true,
+        true,
+        false
+      ],
+      "signs": [
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "incompatible_pairs": [
+        false,
+        false,
+        false
+      ],
+      "pfaffian": 0,
+      "rank": 12,
+      "signs": [
+        1,
+        -1,
+        1
+      ]
+    },
+    {
+      "incompatible_pairs": [
+        false,
+        true,
+        true
+      ],
+      "signs": [
+        1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "incompatible_pairs": [
+        false,
+        true,
+        true
+      ],
+      "signs": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "incompatible_pairs": [
+        false,
+        false,
+        false
+      ],
+      "pfaffian": 0,
+      "rank": 12,
+      "signs": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "incompatible_pairs": [
+        true,
+        true,
+        false
+      ],
+      "signs": [
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "incompatible_pairs": [
+        true,
+        false,
+        true
+      ],
+      "signs": [
+        -1,
+        -1,
+        -1
+      ]
+    }
+  ],
+  "integral_axes": {
+    "5": [
+      -1,
+      -1,
+      0,
+      1,
+      1
+    ],
+    "9": [
+      -1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "13": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "19": [
+      -3,
+      -2,
+      -1,
+      1,
+      5
+    ],
+    "20": [
+      -3,
+      -1,
+      0,
+      1,
+      3
+    ]
+  },
+  "ranks": [
+    9,
+    12
+  ],
+  "remaining": [
+    5,
+    9,
+    13,
+    20
+  ],
+  "weights": [
+    [
+      1,
+      -2,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      -2,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      -2,
+      1
+    ]
+  ]
+}

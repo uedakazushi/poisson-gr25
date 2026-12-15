@@ -1,0 +1,347 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.85
+\section{四様体から五様体・六様体への延長の比較}
+\label{sec:fourfold-cut-extension}
+
+$X=Y_6$、$Y=Y_4$ とし、第\ref{sec:intrinsic-fourfold}節の
+Hankel座標とEuler基底を使う。
+$Y$ を含む五様体切断の全体を
+\[
+ M_{[s:t]}=Z(s\ell_0+t\ell_1),\qquad
+ \ell_0=p_{03}+p_{14},\quad\ell_1=p_{13}+p_{24}
+\]
+と書く。すべて滑らかである。
+$\beta\in\Pois(Y)$ の延長は、$Y$ に接し、制限が $\beta$ となる
+大域Poisson双ベクトルを意味する。
+$X$ へ直接延長する際に、中間の $M_{[s:t]}$ への接性は課さない。
+
+\begin{theorem}\label{thm:fourfold-cut-extension}
+定理\ref{thm:fourfold-full-reduced-classification}の三十三既約成分に対し、
+一般点の延長可能性は次の通りである。
+\[
+\begin{array}{c|cc|r}
+ & X\text{ へ可}&X\text{ へ不可}&\text{計}\\\hline
+ \text{ある五様体へ可}&19&3&22\\
+ \text{どの五様体へも不可}&2&9&11\\\hline
+ \text{計}&21&12&33
+\end{array}
+\]
+一つの五様体をあらかじめ固定すると、そこへ一般点が延長できるのは
+七成分だけである。その七成分では、全点でEuler延長が $X$ 上Poissonとなり、
+全五様体に同時に接する。
+
+従って固定した五様体からの制限像、五様体を動かした制限像の和、
+六様体からの直接の制限像はいずれも稠密でない。
+後二者の間にはどちら向きの包含もなく、この非包含は
+$Y$ の自己同型と非零スカラー倍で割った後も成立する。
+\end{theorem}
+
+\subsection{五次元の補正と二列のJacobi障害}
+
+$G=\operatorname{Aut}(Y)$、$H=G\times\mathbb G_m$ と置く。
+$G$ は第\ref{sec:intrinsic-fourfold}節の行列で生成され、
+作用は $X$ に延び、切断の束 $\PP^1$ に推移的に作用する。
+実際、$\exp(ue)$ の引戻しは
+$\ell_0\mapsto\ell_0+u\ell_1$、$\ell_1\mapsto\ell_1$ であり、
+$a\mapsto a+3ub+3u^2c+u^3d$ である。
+以下 $e,f,h,z$ は $Y$ 上の誘導ベクトル場も表す。
+
+$\beta$ のEuler延長を $S=s_L\beta$ と書く。
+これは式\eqref{eq:intrinsic-fourfold-sections}の各三組に
+$\ell_0,\ell_1$ を前置して $\Phi$ を適用し、制限が $\beta$ となるよう
+全体の符号を取ったものである。
+すべての $M=M_{[s:t]}$ に接し、$S|_M$ は $Y\subset M$ のEuler延長になる。
+$M$ の双ベクトルで $Y$ 上零になる空間を $K_M$ と書く。
+また
+\[
+ a_{s,t}=s^3a+3s^2tb+3st^2c+t^3d,\qquad
+ \mathfrak g_\beta=\{v\in\operatorname{Lie}G:\mathcal L_v\beta=0\}
+\]
+とする。
+
+\begin{proposition}\label{prop:fourfold-cut-obstruction}
+$K_M$ は五次元であり、$Y\subset M$ の定義切断を一つ選んで
+対数Hamilton導分を取ると線形同型
+\[
+     K_M \longrightarrow
+     \{v\in\operatorname{Lie}G:v(a_{s,t})=0\}
+\]
+が得られる。全Poisson延長ファイバーは、この同型による
+$\mathfrak g_\beta$ の逆像に補正を制限して
+$[S|_M+k,S|_M+k]=0$ を課したスキームである。
+
+さらに $F=\wedge^3T_X$ とすると一意な表示
+\[
+ [S,S]=\ell_0J_0+\ell_1J_1,\qquad J_i\in H^0(X,F(-1))
+\]
+があり、$S|_M$ 自身がPoissonとなる五様体のスキームは
+$tJ_0-sJ_1=0$ である。
+特に $\mathfrak g_\beta=0$ なら、全五様体についての延長は
+この二列の線形写像の核の射影化で尽くされ、空、一点、全 $\PP^1$
+のいずれかとなる。
+\end{proposition}
+
+\begin{proof}
+まず $[s:t]=[1:0]$ とし、$p_{34}\ne0$ で
+$X$ の上三行を $((x_0,x_1),(x_2,x_3),(x_4,x_5))$ と書く。
+$M$ では $x_2=x_1$ であり、座標は
+$(a,b,c,x,d)=(x_0,x_1,x_3,x_4,x_5)$ となる。
+$y=x-c$ が $Y$ の式である。
+$M$ のEuler基底百二十六本を $Y$ 上で全成分評価すると階数百二十一である。
+ここで法方向を捨てる前に零条件を課している。
+従って核は五次元で、$s_L$ の制限により全線形延長は $S|_M+K_M$ となる。
+
+$K_M$ の元を $y\tau$ と書く。
+補題\ref{lem:sixfold-volume-lift}の証明を
+$\omega_M=\OO_M(-4)$ の五様体に適用する。
+Euler同型は命題\ref{prop:linear-section-euler-splitting}により成立し、
+錐上の体積形式は繊維座標 $r=p_{34}$ で
+$r^3dr\wedge da\wedge db\wedge dc\wedge dx\wedge dd$ と取れる。
+$S|_M$ の持上げでは $ry$ が中心にある。
+補正の対数Hamilton導分 $\{ry,-\}/(ry)$ は $Y$ 上に
+\[
+  \left.\left(\tau(dy,-)-\tfrac14\operatorname{div}(y\tau)\right)\right|_Y
+        =\tfrac34\tau(dy,-)|_Y
+\]
+を誘導する。実際、重み四での発散零条件が第二項を与える。
+$Y$ に接する双ベクトルでは錐上でも $ry$ のイデアルが保たれることは
+定理\ref{thm:sixfold-cut-criterion}の余次元一の場合と同じ計算で従う。
+全体がPoissonなら対数Hamilton導分がPoisson導分となるため、
+誘導場は $\mathfrak g_\beta$ に入る。
+$ry$ の乗法が任意の基底拡大後も単射なので、これはスキーム上の線形条件である。
+
+前記の核基底で $\tau(dy,-)|_Y$ を計算すると、順に
+\[
+             2h-\tfrac65z,\quad 4f,\quad
+             4\partial_d,\quad4\partial_c,\quad-4\partial_b
+\]
+となる。これらは $a$ を消す全無限小自己同型の基底である。
+一般の $[s:t]$ では前述の引戻しとWeyl反射を用いればよい。
+
+最後に $[S,S]$ は $Y$ 上零であり、命題\ref{prop:linear-section-jacobi-target}
+の完全列で $\dim L=2$ とすれば二列表示を得る。
+$s\ne0$ のとき、$M$ 上では $\ell_1(J_1-(t/s)J_0)$ となる。
+$\ell_1$ の乗法は単射で、$H^0(X,F(-1))$ から $M$ への制限も
+$H^0(X,F(-2))=0$ により単射である。どちらも各点で単射な束写像なので、
+動く $M$ に対しても同じイデアルを得る。$t\ne0$ でも同様である。
+補正の線形写像も各点で単射なので、$\mathfrak g_\beta=0$ の主張も従う。
+\end{proof}
+
+
+\subsection{二十三成分の稠密軌道上の全延長ファイバー}
+
+表\ref{tab:fourfold-cut-orbit-fibers}は各成分の既出の代表について、
+固定した各五様体への全延長と、六様体への全直接延長を与える。
+五様体の添字は
+$0=[1:0]$、$-1=[1:-1]$、$\infty=[0:1]$ とし、
+$\lambda\mapsto B$ はその五様体でのファイバーが $B$ という意味である。
+明記のない五様体でのファイバーは空とする。
+$\mathbf n$ は $n$ 個の被約点、$2\A^1$ は二直線の非交和を表す。
+各ファイバーは被約である。代表を自己同型で移すときは
+五様体の添字にも同じ作用を施す。
+
+\begin{table}[htbp]
+\centering
+\caption{四様体の稠密軌道の代表での延長ファイバー}
+\label{tab:fourfold-cut-orbit-fibers}
+\small
+\begin{tabular}{lll}
+成分 & 五様体の添字と全延長 & 六様体への全延長\\\hline
+$C^{\mathrm{oo}}_2,C^{\mathrm{oo}}_4,D_A,D_B$
+  &$\varnothing$&$\varnothing$\\
+$D_C$&$\varnothing$&$\mathbf 2$\\
+$\mathcal E_{9,4}$&全て $\mapsto\mathbf 1$&$\mathbf 2$\\
+$\mathcal Q_7$&$0\mapsto\mathbf 2$&$\mathbf 1$\\
+$\mathcal C^{(3)}_{8,a}$&$0\mapsto\mathbf 1$&$\varnothing$\\
+$\mathcal C^{(3)}_{8,b}$&$0\mapsto\mathbf 2$&$\varnothing$\\
+$\mathcal C^{(3)}_{7,\mathrm{ng}}$&$0\mapsto\mathbf 2$&$\mathbf 1\sqcup\A^1$\\
+$\mathcal C^{(3)}_{7,G}$&$0\mapsto\mathbf 2$、他は $\mathbf 1$&$\mathbf 2$\\
+$\mathcal C^{(2)}_{8,0},\mathcal C^{(2)}_{8,2},\mathcal Z_8$
+  &$\varnothing$&$\varnothing$\\
+$\mathcal C^{(2)}_{8,1}$&$\varnothing$&$\mathbf 1$\\
+$\mathcal N_{7,A}$&$\varnothing$&$\varnothing$\\
+$\mathcal N_{7,B}$&$0\mapsto\mathbf 1$&$\mathbf 3$\\
+$\mathcal N_{7,C}$&$0\mapsto2\A^1$&$\mathbf 2$\\
+$\mathcal N_{7,D}$&$0\mapsto\mathbf 2$&$\mathbf 1$\\
+$\mathcal A_{7,\mathrm{dbl}}$&$-1\mapsto\mathbf 2$&$\mathbf 1$\\
+$\mathcal A_{7,\mathrm{cub}}$&$\varnothing$&$\varnothing$\\
+$\mathcal A_{7,\mathrm{mod2}}$&$-1\mapsto\mathbf 2,\ \infty\mapsto\mathbf 1$&$\varnothing$\\
+$\mathcal A_{7,\mathrm{vert}}$&$0,\infty\mapsto\mathbf 2$&$\mathbf 3$
+\end{tabular}
+\end{table}
+
+\begin{proof}[表の証明]
+代表とその稠密性は、表の順に
+定理\ref{thm:fourfold-two-open-orbit-components}、
+\ref{thm:fourfold-three-quartic-components}、
+\ref{thm:fourfold-cubic-nine-component}、
+\ref{thm:fourfold-quartic-seven-component}、
+\ref{thm:fourfold-three-cubic-components}、
+\ref{thm:fourfold-gaussian-cubic-seven}、
+\ref{thm:fourfold-three-quadratic-components}、
+\ref{thm:fourfold-zero-eight-component}、
+\ref{thm:fourfold-four-nilpotent-components}、
+\ref{thm:fourfold-affine-components}、
+\ref{thm:fourfold-affine-two-new-components}による。
+いずれも $H$ の稠密開軌道の代表である。
+
+\paragraph{Euler延長の検査.}
+二列 $J_0,J_1$ の $Y$ への制限は、$[S,S]$ の係数を
+$x_2,x_4$ で偏微分して $x_2=x_1,\ x_4=x_3$ と置けば得られる。
+その二列の階数は $\mathcal E_{9,4},\mathcal C^{(3)}_{7,G}$ で零、
+$\mathcal C^{(3)}_{8,a},\mathcal A_{7,\mathrm{mod2}}$ で一、
+残りで二である。階数零の二例では実際に $[S,S]=0$ を確認した。
+階数一の二例は後述の全五様体検査で決める。
+
+\paragraph{五様体の候補.}
+アフィン四例を後に回す。
+$\mathfrak g_\beta$ が零または $\C h$ なら、
+$v(a_{s,t})=0$ を満たす非零の $v\in\mathfrak g_\beta$ はない。
+$\mathcal N_{7,A}$ での $f+\tfrac7{10}\partial_a$ にも同じことがいえる。
+このうち階数一の $\mathcal C^{(3)}_{8,a}$ は、
+$S|_{M_0}$ がPoissonであるから延長可能な添字は $0$ に限られる。
+ほかの場合、安定化Lie代数の基底は
+\[
+\begin{array}{c|l}
+\mathcal Q_7& f-\partial_d\\
+\mathcal C^{(3)}_{8,b}&3z-5h\\
+\mathcal C^{(3)}_{7,\mathrm{ng}},\ \mathcal C^{(3)}_{7,G}
+       & f+2\partial_c,\quad f+\partial_b\quad\text{（順に）}\\
+\mathcal N_{7,B},\ \mathcal N_{7,D}&f\\
+\mathcal N_{7,C}&f,\ \partial_d
+\end{array}
+\]
+であり、$v(a_{s,t})=0$ の非零解は $t=0$ に限る。
+従って残る検査は $M_0$ での五変数の全Jacobi式である。
+表の二直線の場合、線形消去後の方程式は二変数 $u,v$ で
+$(2u+1)(8u+7)=0$ となる。
+
+\paragraph{アフィン四例での全添字の同時検査.}
+$\mathfrak g_\beta$ は平行移動のみであり、
+$v=(A,B,C,D)$ をその一般元とする。
+有限の添字 $\lambda$ では $\exp(\lambda e)$ で $M_{[1:\lambda]}$ を
+$M_0$ に移す。代表は $\exp(-\lambda\mathcal L_e)\beta$ に、
+$v$ は
+\[
+ (A+3\lambda B+3\lambda^2 C+\lambda^3D,\
+ B+2\lambda C+\lambda^2D,\ C+\lambda D,\ D)
+\]
+に移る。第一座標を零とし、残り三座標から
+$\tau(dy,-)|_Y$ がこの平行移動となる核補正を復元する。
+この規格化では $3/4$ を安定化Lie代数の変数に吸収した。
+全Jacobi式を加えた辞書式標準基底は、辞書順に取った
+安定化基底の係数を $u,v$ として次の通りである。
+\[
+\begin{array}{c|l}
+\mathrm{dbl}&u^2-1/36,\ \lambda+1\\
+\mathrm{cub}&1\\
+\mathrm{mod2}&u+7v/8,\ v^2-8v,\ \lambda+1\\
+\mathrm{vert}&u^2-u/3-14/225,\ \lambda
+\end{array}
+\]
+基底は $\mathrm{dbl},\mathrm{cub}$ で $\partial_a+\partial_d$、
+$\mathrm{mod2}$ で $\partial_b,\partial_d-\partial_a/8-\partial_c/2$、
+$\mathrm{vert}$ で $\partial_b$ とした。
+無限遠はWeyl反射後に同じ方法で検査すると順に空、空、
+一点、相異なる二点となる。
+
+\paragraph{六様体への全直接延長.}
+定理\ref{thm:linear-section-bivector-extension}の三十五次元の核を
+$K_1,\ldots,K_{35}$ と書く。
+$X$ の全二百五十二Euler基底を $Y$ に沿って全成分評価し、
+階数二百十七の行列の核を取って復元した。
+$K_0=S,\ z_0=1$ として、全式は
+\[
+       \sum_{0\le i\le j\le35}
+         (2-\delta_{ij})z_i z_j[K_i,K_j]=0
+\]
+の全係数である。二次、一次、定数の順に列を並べて行消去し、
+全一次関係を解き、残りに代入して反復する。
+これはアフィン座標環自体の同型を与える。
+最後に自由変数が残るときは辞書式標準基底を計算する。
+例えば $D_C$ では三十五変数で三百三十独立式から二十六変数を除き、
+九変数で四十二独立式から八変数を除いた後に $25u^2+81=0$ を得る。
+$\mathcal C^{(3)}_{8,a},\mathcal C^{(3)}_{8,b}$ では
+最初の行消去だけで定数 $1$ が得られる。
+$\mathcal C^{(3)}_{7,\mathrm{ng}}$ では残った線形式を除いて
+\[
+                  (10u-7)(v-4)=(v-4)(v+2)=0
+\]
+となり、直線と一点の非交和を得る。
+$\mathcal A_{7,\mathrm{vert}}$ では同様に
+\[
+ \begin{gathered}
+ 625u^2-25u-300v-12=0,\qquad
+ (25u+4)(75v-11)=0,\qquad (75v-11)(75v-2)=0
+ \end{gathered}
+\]
+であり、$v=11/75$ に相異なる二点、$v=2/75$ に一点がある。
+全標準基底と元の延長座標への逆代入を付属証明書に保持した。
+\end{proof}
+
+
+\subsection{残る十成分と全成分での集計}
+
+\begin{proof}[定理\ref{thm:fourfold-cut-extension}の証明]
+まず
+\[
+ \mathcal G_4,\quad\mathcal C_{11},\quad\mathcal C_{10,4},
+ \quad\mathcal C^{(3)}_9,\quad\mathcal C_{7,\mathrm{aff}}
+\]
+では全点で $[S,S]=0$ である。
+Gaussian成分では分解可能な外積がそのまま持ち上がる。
+次の二成分では定理\ref{thm:fourfold-rank-two-eleven}、
+\ref{thm:fourfold-quartic-ten-component}の線形空間を使う。
+添字 $46,\ldots,55$ および $0,1,2,6,7,11$ の各集合の内部で
+Euler延長の全相互括弧は零である。
+$\mathcal C^{(3)}_9$ では定理\ref{thm:fourfold-cubic-nine-orbits}の
+$p_r$ の定数項と一次項の延長の全相互括弧が零で、
+$\mathcal C_{7,\mathrm{aff}}$ では命題\ref{prop:fourfold-seven-generic-isomorphism}
+の $(e-\partial_d)\wedge(h+z)$ のEuler延長の自己括弧が零である。
+この消滅条件は閉で $H$ 不変なので成分全体に及ぶ。
+表の $\mathcal E_{9,4}$ と $\mathcal C^{(3)}_{7,G}$ も加えて七成分を得る。
+
+次に定理\ref{thm:intrinsic-fourfold-torus}の五平面 $L_i$ を使う。
+$K=-3h\wedge z/10$ を $X$ 上の同じLie外積で持ち上げる。
+$L_i$ のもう一つの生成元は順に
+\[
+    \Theta_{23},\quad\Theta_{14},\quad\Theta_{31},
+                  \quad\Theta_{15},\quad\Theta_{38}
+\]
+と取れる。実際 $\Theta_{14}=K+2R_1$ である。
+これらはGaussianで、そのEuler延長は $h,z$ 不変である。
+従って持上げた二生成元の全線形結合がPoissonとなり、
+$M_0,M_\infty$ の両方に接する。
+一般安定化Lie代数は $\langle h,z\rangle$ であり、
+この中で $a_{s,t}$ を消す非零元は $st=0$ の場合だけ存在する。
+定理\ref{thm:intrinsic-fourfold-eight-components}の各標本で
+Euler延長のJacobi式の法微分は階数二なので、一般点でも階数二である。
+これで $Z_0,\ldots,Z_3$ の各々の一般点では
+直接延長があり、延長可能な五様体はちょうど二つと分かる。
+
+最後に $\mathcal C_{7,\mathrm{Lie}}$ では
+$q_\rho=e\wedge(h+\rho z)$ が同じLie外積で $X$ に延び、
+$M_\infty$ に接する。
+命題\ref{prop:fourfold-two-seven-components}と
+\ref{prop:fourfold-seven-generic-isomorphism}より、
+一般の安定化Lie代数は $\langle e,z\rangle$ であり、
+$a_{s,t}$ を消す非零元を持つのは $s=0$ のときだけである。
+Euler延長のJacobi式の法微分は $\rho=2$ で階数二であり、
+一般の $\rho$ でも同様なので他の五様体はない。
+
+以上を表\ref{tab:fourfold-cut-orbit-fibers}と合わせると、
+どちらにも延長できないのが九成分、五様体だけに延長できるのが
+$\mathcal C^{(3)}_{8,a},\mathcal C^{(3)}_{8,b},\mathcal A_{7,\mathrm{mod2}}$、
+六様体だけに延長できるのが $D_C,\mathcal C^{(2)}_{8,1}$ である。
+また最初の七成分を除く一般点では、可能な五様体は高々二つである。
+固定した一つの五様体への延長可能部分がこのような成分で稠密なら、
+構成可能性により稠密開部分を含む。$G$ の推移性と成分の $G$ 不変性により、
+相異なる三つの五様体でそのような開部分を取って交わらせると矛盾する。
+従って固定した五様体の場合の主張も従う。
+\end{proof}
+
+\path{scripts/verify_fourfold_cut_extension.py} は
+五・六様体での核、法微分、全Jacobi方程式と消去結果を再構成する。
+\path{certificates/fourfold_cut_extension.json} に表示基底と結果を記録した。
+この比較は一般点での可否と指定した稠密軌道の全ファイバーを与えるもので、
+全成分の境界での制限像や、二段階の延長の全組合せは別の問題である。

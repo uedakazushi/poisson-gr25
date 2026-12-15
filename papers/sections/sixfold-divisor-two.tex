@@ -1,0 +1,78 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.85
+\section{対数的標準な退化因子による未知成分の制約}
+\label{sec:sixfold-divisor-two}
+
+\begin{corollary}\label{cor:sixfold-divisor-many}
+$X=\Gr(2,5)$ で、対数的標準かつ既約成分数が三以上の
+Poisson 退化因子は四十一軌道で尽きる。
+従って定理\ref{thm:main-count}以外の既約成分の一般点について、
+一般階数が六で退化因子が対数的標準なら、その因子は素または二成分である。
+\end{corollary}
+
+\begin{proof}
+反標準次数が五なので、定理\ref{thm:sixfold-divisor-cyclic}、
+系\ref{cor:sixfold-torus-seven}、定理\ref{thm:sixfold-divisor-three}
+により $1+7+33$ 軌道である。それぞれの解は既出の有限個の成分に含まれ、
+別の成分で稠密にはなれない。特殊点での交叉はこの議論では排除しない。
+\end{proof}
+
+\begin{proposition}\label{prop:sixfold-divisor-character}
+偶数次元の $\Gr(k,n)$ 上の一般階数最大の Poisson 構造について、
+退化因子が二つの既約成分からなり、対が対数的標準とする。
+二成分を切る Pl\"ucker 斉次式を $f,g$、次数を $d,n-d$ とし、
+連結安定化群の一次元トーラスを対角化して整数重みを
+$h_1,\ldots,h_n$ とする。Pl\"ucker 座標には添字の重みの和を使う。
+すると
+\[
+ \frac{\operatorname{wt}(f)}d
+   =\frac{\operatorname{wt}(g)}{n-d}
+   =\frac{k}{n}\sum_i h_i,
+ \qquad
+ \frac{n}{\gcd(n,kd)}\ \bigm|\ \sum_i h_i .
+\]
+特に右の整除条件は全重みの共通の平行移動によらない。
+\end{proposition}
+
+\begin{proof}
+定理\ref{thm:sixfold-divisor-lc}により、トーラスは実際の双ベクトルを固定し、
+二つの切断は固有ベクトルである。生成ベクトル場 $H$ で逆形式を縮約すると
+非零の大域対数一形式を得る。その空間は一次元で、
+$\mathrm d\log(f^{n-d}/g^d)$ が生成する。
+従ってこれをさらに $H$ に評価すると零であり、最初の等式が従う。
+一方、最高外冪に対応する $fg$ は、反標準線形化の下で不変である。
+普遍部分束を $U$ とすると
+$\det T=(\det U^*)^n\otimes(\det\C^n)^k$ だから、
+座標の重みでは $\operatorname{wt}(fg)=k\sum_i h_i$ となる。
+これが第二の等式を与え、$\operatorname{wt}(f)$ の整性から結論を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-divisor-two-axes}
+$\Gr(2,5)$ では、上の仮定の下で連結安定化群の可能な重みは
+置換、全体の平行移動、向きの反転を除き、原始的な生成元について
+\[
+ (-1,-1,0,1,1),\quad (-1,0,0,0,1),\quad
+ (-2,-1,0,1,2),\quad (-3,-1,0,1,3)
+\]
+に限られる。この表示では二つの切断はともに重み零である。
+\end{corollary}
+
+\begin{proof}
+第\ref{sec:sixfold-torus-two}節の二十三候補のうち、重みの和が五で割れるものは
+上の四つと $(-3,-2,-1,1,5)$ だけである。最後の場合、最大対角トーラスに
+関する零ウェイト部分 $M$ のほか、現れるのは次の三本とその負である。
+\[
+ (1,-2,1,0,0),\qquad(1,0,-2,1,0),\qquad(1,0,0,-2,1)
+\]
+各ウェイト空間は一次元である。三本は独立で、どの方向も現れなければならない。
+一つでも欠ければ二次元トーラスが固定するからである。
+
+第\ref{sec:sixfold-t2-pair}節と同じ基底で計算する。
+$[M,M]$ の係数空間の階数は九、正負の反対ウェイト間の三列を加えると十二である。
+従って各方向で片側だけが現れる。三本の独立性から、
+三つの表示項は対ごとに可換であり、それぞれ $M$ とも可換である。
+前者を満たす符号は $(+,-,+),(-,+,-)$ のみで、
+どちらも後者の $M$ に関する線形方程式の階数は十二だから $M=0$ となる。
+対角変換で三係数を全て一にできるが、両方とも三乗が零となり矛盾する。
+以上の有理数計算は \path{scripts/verify_sixfold_divisor_two.py} による。
+\end{proof}

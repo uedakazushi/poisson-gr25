@@ -1,0 +1,471 @@
+{
+  "221_23_01": {
+    "test": {
+      "jacobi_dimension": 6,
+      "jacobi_rank": 20,
+      "lie_columns": 6,
+      "linear_dimension": 16
+    }
+  },
+  "221_23_02": {
+    "test": {
+      "jacobi_dimension": 4,
+      "jacobi_rank": 9,
+      "lie_columns": 4,
+      "lie_rows": 6,
+      "linear_dimension": 9,
+      "pfaffian_coefficients": 10
+    }
+  },
+  "221_23_0213": {
+    "test": {
+      "jacobi_dimension": 3,
+      "jacobi_rank": 13,
+      "lie_columns": 3,
+      "lie_rows": 6,
+      "linear_dimension": 7,
+      "pfaffian_coefficients": 9
+    }
+  },
+  "221_24_01": {
+    "test": {
+      "jacobi_dimension": 5,
+      "jacobi_rank": 25,
+      "lie_columns": 5,
+      "lie_rows": 13,
+      "linear_dimension": 14,
+      "pfaffian_coefficients": 20
+    }
+  },
+  "221_24_02": {
+    "test": {
+      "jacobi_dimension": 4,
+      "jacobi_rank": 23,
+      "lie_columns": 4,
+      "lie_rows": 10,
+      "linear_dimension": 13,
+      "pfaffian_coefficients": 19
+    }
+  },
+  "221_24_0213": {
+    "test": {
+      "jacobi_dimension": 4,
+      "jacobi_rank": 27,
+      "lie_columns": 2,
+      "lie_rows": 9,
+      "linear_dimension": 11,
+      "pfaffian_coefficients": 16
+    }
+  },
+  "221_24_03": {
+    "test": {
+      "jacobi_dimension": 4,
+      "jacobi_rank": 26,
+      "lie_columns": 3,
+      "lie_rows": 8,
+      "linear_dimension": 11,
+      "pfaffian_coefficients": 14
+    }
+  },
+  "221_24_04": {
+    "test": {
+      "jacobi_dimension": 4,
+      "jacobi_rank": 15,
+      "lie_columns": 4,
+      "lie_rows": 8,
+      "linear_dimension": 11,
+      "pfaffian_coefficients": 13
+    }
+  },
+  "311_12_01": {
+    "degree_zero": [
+      "2*(a0*a3 - a1*a2)",
+      "(50*a0*a4 + 200*a1*a4 + 200*a1*a5 - 25*a2**2 - 100*a2*a3 - 100*a3**2 + 4*a6**2)/25",
+      "2*(a0*a5 - a1*a4)",
+      "2*(a2*a5 - a3*a4)"
+    ],
+    "nil": {
+      "jacobi_dimension": 5,
+      "jacobi_rank": 10,
+      "lie_columns": 5,
+      "lie_rows": 11,
+      "linear_dimension": 11,
+      "pfaffian_coefficients": 5
+    },
+    "ss": {
+      "jacobi_dimension": 5,
+      "jacobi_rank": 13,
+      "lie_columns": 4,
+      "lie_rows": 9,
+      "linear_dimension": 12,
+      "pfaffian_coefficients": 11
+    }
+  },
+  "311_12_02": {
+    "degree_zero": [
+      "2*(a0*a3 - a1*a2)",
+      "(200*a0*a4 + 200*a1*a4 + 50*a1*a5 - 100*a2**2 - 100*a2*a3 - 25*a3**2 + 4*a6**2)/100",
+      "2*(a0*a5 - a1*a4)",
+      "2*(a2*a5 - a3*a4)"
+    ],
+    "nil": {
+      "jacobi_dimension": 5,
+      "jacobi_rank": 17,
+      "lie_columns": 5,
+      "lie_rows": 13,
+      "linear_dimension": 13,
+      "pfaffian_coefficients": 13
+    },
+    "ss": {
+      "jacobi_dimension": 5,
+      "jacobi_rank": 25,
+      "lie_columns": 4,
+      "lie_rows": 11,
+      "linear_dimension": 14,
+      "pfaffian_coefficients": 17
+    }
+  },
+  "311_12_03": {
+    "test": {
+      "jacobi_dimension": 5,
+      "jacobi_rank": 32,
+      "lie_columns": 4,
+      "lie_rows": 13,
+      "linear_dimension": 15,
+      "pfaffian_coefficients": 21
+    }
+  },
+  "311_23_12": {
+    "test": {
+      "jacobi_dimension": 5,
+      "jacobi_rank": 19,
+      "lie_columns": 5,
+      "lie_rows": 11,
+      "linear_dimension": 14,
+      "pfaffian_coefficients": 17
+    }
+  },
+  "311_23_14": {
+    "test": {
+      "jacobi_dimension": 4,
+      "jacobi_rank": 23,
+      "lie_columns": 4,
+      "lie_rows": 10,
+      "linear_dimension": 12,
+      "pfaffian_coefficients": 17
+    }
+  },
+  "quadratics": {
+    "conic": [
+      3,
+      3,
+      1,
+      0
+    ],
+    "diagonal": [
+      {
+        "cols": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "minor": "-5625*T**8*(T - 1)**8/16",
+        "n": 37,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          32,
+          34,
+          38,
+          42,
+          45
+        ]
+      },
+      {
+        "cols": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "minor": "-125*T**6*(T - 1)**8",
+        "n": 30,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          29,
+          36
+        ]
+      },
+      {
+        "cols": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "minor": "-4375*T**6*(T - 1)**6/36",
+        "n": 30,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          30,
+          34,
+          39
+        ]
+      },
+      {
+        "cols": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "minor": "-3125*T**6*(T - 1)**6/24",
+        "n": 30,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          25,
+          27,
+          29,
+          35,
+          36,
+          37
+        ]
+      }
+    ],
+    "double_eigenvalue": [
+      3,
+      1,
+      2,
+      3,
+      1,
+      1
+    ],
+    "exceptional": [
+      "2*a1*(17*a3 + 3*a4)/17",
+      "2*a2*(17*a3 + 3*a4)/17",
+      "(16*a3 + 9*a4)*(17*a3 + 3*a4)/272"
+    ],
+    "family": 24,
+    "jacobi": 228,
+    "nilpotent": [
+      2,
+      4
+    ],
+    "orbit": 22,
+    "prime": 65521
+  }
+}
