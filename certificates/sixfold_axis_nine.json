@@ -1,0 +1,108 @@
+{
+  "examples": [
+    {
+      "ranks_mod_65521": [
+        23,
+        24,
+        228
+      ]
+    },
+    {
+      "ranks_mod_65521": [
+        23,
+        24,
+        228
+      ]
+    }
+  ],
+  "leading": [
+    {
+      "edge": "01",
+      "independent_triples": 275,
+      "order": "01234",
+      "single_directions": [
+        "+234",
+        "+201",
+        "+34d1-1",
+        "-34d1-1",
+        "+324",
+        "-324",
+        "+301",
+        "+24d01",
+        "-24d01",
+        "-24d2-1",
+        "+423",
+        "+401",
+        "+23d1-1",
+        "-23d1-1"
+      ],
+      "solutions": [
+        [
+          "+201",
+          "+301",
+          "+401"
+        ],
+        [
+          "+34d1-1",
+          "+24d01",
+          "+23d1-1"
+        ]
+      ],
+      "zero_pfaffian": 7
+    },
+    {
+      "edge": "23",
+      "independent_triples": 42,
+      "order": "01234",
+      "single_directions": [
+        "-34d1-1",
+        "-324",
+        "-24d01",
+        "-24d2-1",
+        "+423",
+        "+401",
+        "+23d1-1",
+        "-23d1-1"
+      ],
+      "solutions": [],
+      "zero_pfaffian": 6
+    },
+    {
+      "edge": "23",
+      "independent_triples": 0,
+      "order": "23041",
+      "single_directions": [
+        "+423",
+        "+401",
+        "-401",
+        "+23d01",
+        "-23d01",
+        "+23d2-1"
+      ],
+      "solutions": [],
+      "zero_pfaffian": 0
+    }
+  ],
+  "roots": [
+    14,
+    14
+  ],
+  "split": {
+    "blocks": [
+      [
+        9,
+        38,
+        0
+      ],
+      [
+        1,
+        29,
+        9
+      ]
+    ],
+    "weight_zero_jacobi_ranks": [
+      7,
+      8
+    ]
+  }
+}

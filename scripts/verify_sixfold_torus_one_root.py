@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-root two-tori of Gr(2,5). Verify reductions and six full components."""
+"""One-root two-tori of Gr(2,5). Verify reductions and nine full components."""
 from argparse import ArgumentParser
 from functools import lru_cache
 from itertools import combinations, combinations_with_replacement as cwr, product, permutations
@@ -100,6 +100,10 @@ def configs(n,sign):
     out = []
     for j,g in enumerate(GROUPS[n]):
         slopes = [[1]] if len(g)==1 else [[1,0],[0,1],[1,-1],[1,-2],[2,-1]]
+        # In the transposed list the second wedge in a two-column block
+        # has the reverse order from D(u,v) for the negative character.
+        if sign<0 and len(g)==2:
+            slopes = [[1,0],[0,1],[1,1],[1,2],[2,1]]
         for slope in slopes:
             q = combine([layer[k] for k in g],slope)
             M = matrix([br(q,h) for h in N.tor+N.root])
@@ -126,34 +130,46 @@ def pairs(n,sign):
                 R,piv = M.rref()
                 if 6 in piv:
                     continue
-                assert k==2 and piv==tuple(range(5)) and o not in found
+                assert k==2 and piv==tuple(range(5))
                 coords = [S.expand(R[i,6]-R[i,5]*t) for i in range(5)]+[t]
                 data = [(i,s) for i,s,row,q in pick]
                 q = combine(N.root+N.tor,N.sign(o)+coords)
                 for _,_,_,z in pick:
                     q = P.badd(q,z)
                 assert not any(S.expand(y) for y in br(q,q).values())
-                found[o] = coords,data,q
+                key = (o,tuple((j,tuple(x)) for j,x in data))
+                assert key not in found
+                found[key] = coords,data,q
     return singles,found
 
 
-def weyl(n,o,found):
-    coords,slopes,q = found[o]
+def display(key,found):
+    o=key[0]
+    matches=[k for k in found if k[0]==o]
+    return N.label(o)+("_"+str(matches.index(key)) if len(matches)>1 else "")
+
+
+def weyl(n,key,found):
+    o=key[0]
+    coords,slopes,q = found[key]
     ans = []
     for i,j in product((0,1),(0,) if n==2 else (0,1)):
         perm = (i,1-i,2,3+j,4-j)
         word = tuple(perm[z] for z in o+(4,))
         word = word[word.index(4)+1:]+word[:word.index(4)]
         order = min(word,word[::-1])
-        assert order in found
         tr = []
         for k,slope in slopes:
             h = k if i==0 else len(GROUPS[n])-1-k
             v = slope[::-1] if j else slope
             tr.append((h,v))
-        for (k,v),(h,w) in zip(sorted(tr),found[order][1]):
-            assert h==k and S.Matrix([v,w]).rank()==1
-        ans.append([i,j,N.label(order),1 if word==order else -1])
+        def matches(target):
+            return target[0]==order and all(
+                h==k and S.Matrix([v,w]).rank()==1
+                for (k,v),(h,w) in zip(sorted(tr),target[1],strict=True)
+            )
+        target,=[k for k in found if matches(k)]
+        ans.append([i,j,display(target,found),1 if word==order else -1])
     return ans
 
 
@@ -166,7 +182,7 @@ def scaled(q,value,deriv=False):
     return [{m:int(v*den) for m,v in z.items() if v} for z in p]
 
 
-def witness(n,j,q):
+def witness(n,j,q,sign):
     p = scaled(q,7)
     g = [P.sparse_column(P.lie_derivative(v,p)) for v in P.vectors]
     v = P.sparse_column(scaled(q,7,True))
@@ -175,7 +191,7 @@ def witness(n,j,q):
     assert (orbit["rank_mod_prime"],jac["rank_mod_prime"])==(24,228)
     poly = P.bivector_pfaffian(q)
     pf = S.factor(sum(c*S.prod(x**i for x,i in zip(N.X,m)) for m,c in poly.items()))
-    if n==2:
+    if n==2 or (n==8 and sign<0):
         assert not pf
         A = [[sum(z.values()) for z in [P.entry(p,i,k) for k in range(6)]] for i in range(6)]
         assert S.Matrix(A).rank()==4
@@ -270,14 +286,14 @@ def compute():
             data,seen = [],set()
             for o,(v,s,q) in found.items():
                 w = weyl(n,o,found)
-                label = N.label(o)
+                label = display(o,found)
                 d = dict(order=label,coordinates=list(map(str,v)),groups=s,weyl=w)
                 if label not in seen:
                     j = sum("witness" in row for row in data)
-                    d.update(witness=witness(n,j,q))
+                    d.update(witness=witness(n,j,q,sign))
                     seen.update(row[2] for row in w)
                 data.append(d)
-            assert sum("witness" in row for row in data)==(2 if data else 0)
+            assert sum("witness" in row for row in data)==(3 if n==8 and sign<0 else 2 if data else 0)
             item[str(sign)] = dict(single=singles,pairs=data,
                 nilpotent=[nilpotent(n,sign,j,NIL[n,sign,j]) for j in range(4)])
     return out
@@ -291,4 +307,4 @@ if __name__=="__main__":
     if args.write:
         DEST.write_text(data)
     assert DEST.read_text()==data
-    print("Verified sixfold one-root normal forms and six components.")
+    print("Verified sixfold one-root normal forms and nine components.")

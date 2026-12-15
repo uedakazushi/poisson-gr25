@@ -1,4 +1,4 @@
-% 2026-12-15 / v0.85
+% 2026-12-15 / v0.86
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月15日\quad v0.85}
+\date{2026年12月15日\quad v0.86}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -66,13 +66,18 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方�
 全五十四成分を得る。中心化群がより大きい場合も調べる。
 一般階数六で退化因子との対が対数的標準なら、因子は五成分で一軌道、
 四成分で七軌道、三成分で三十三軌道となる。各因子の全ファイバーも決定する。
+対数的標準性が反標準切断のアフィン軌道閉包で保たれることを示す。
+二成分で連結安定化群の五重みが相異なる場合は因子が十九軌道となり、
+各因子から Poisson 構造を非零倍率まで復元できる。
+可約な対数的標準退化因子を持つ未知成分の一般点は、
+次数分割 $(2,3)$ で連結安定化群に三重の重みがある場合に限られる。
 滑らかな五様体への Poisson 制限の像は稠密でも閉でもない。
 四様体の全被約成分で一般点の延長可否を決定し、
 五様体を動かす場合と六様体への直接延長では、両制限像が互いに他方を含まないことを示す。
 
 四様体のPoissonスキームの被約台を正確三十三個の既約成分で尽くす。
 極大トーラスが直線を保つ全解については三つの次元で各ウェイト部分の一般階数と大域包含先を決定する。
-五様体には少なくとも百六十一個、六様体には少なくとも九十三個の全既約成分を認証する。
+五様体には少なくとも百六十一個、六様体には少なくとも百六個の全既約成分を認証する。
 成分性は全接空間と実際のPoisson族の比較から、相異性は群作用の不変量と全normalizerから証明する。
 特に、零pencilと定数評価ファイバーの七次元枝から一般正則十八次元成分を一つずつ、
 非定数境界のトーラス曲線により一般正則十四次元成分を得る。
@@ -237,8 +242,8 @@ $16,11,10,9^{\times3},8^{\times14},7^{\times13}$。
 $Y_5$ & 少なくとも161成分を認証 &
 $21,18^{\times2},17^{\times8},16^{\times14},15^{\times62},14^{\times74}$。
 系\ref{cor:fivefold-onehundredsixtyone-components}。全尽性は未決。\\[3pt]
-$Y_6$ & 少なくとも93成分を認証 &
-$27^{\times2},26^{\times14},25^{\times15},24^{\times56},23^{\times6}$。
+$Y_6$ & 少なくとも106成分を認証 &
+$27^{\times2},26^{\times14},25^{\times16},24^{\times68},23^{\times6}$。
 定理\ref{thm:main-count}。混合部分の全尽性は未決。\\
 \bottomrule
 \end{tabular}
@@ -2265,6 +2270,13 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-torus-multiroot}
 \input{sections/sixfold-torus-221}
 \input{sections/sixfold-divisor-two}
+\input{sections/sixfold-lc-affine}
+\input{sections/sixfold-axis-linear}
+\input{sections/sixfold-axis-quadratic}
+\input{sections/sixfold-axis-comparison}
+\input{sections/sixfold-axis-five}
+\input{sections/sixfold-axis-nine}
+\input{sections/sixfold-axis-nine-mixed}
 \input{sections/heisenberg-families}
 \input{sections/heisenberg-classification}
 \input{sections/sixfold-mixed-projection}
@@ -2331,7 +2343,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 六様体については全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-純二表現内の被約部分を完全に分類し、全Poissonスキームの93個の相異なる成分を明示した。
+純二表現内の被約部分を完全に分類し、全Poissonスキームの106個の相異なる成分を明示した。
 純部分の20次元成分$\mathcal D_{20}$は
 $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
@@ -2537,7 +2549,7 @@ $crs=0$ 境界、二つの $K$ 由来十六次元成分の全有限群、
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
 \item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、
-$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合91成分または新しい族へ対応させる。
+$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合104成分または新しい族へ対応させる。
 孤立族の代表$q+B_2$は84変数・通常次数上限10の問題へ還元される。
 法錐の固定点法の反復、または必要なblow-upと例外変数での飽和を補助的に用いる。
 13変数閉部分の四枝の帰属は全て決定したが、これだけで全94変数の尽性は結論しない。

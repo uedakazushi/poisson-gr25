@@ -1,6 +1,20 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.85
+2026-12-15 / v0.86
+
+## 一次元トーラスと二つの素因子
+
+[二成分の場合の表](../../notes/sixfold_axis_regular.md) を再現する。SymPy、python-flint、Singular を使い、各コマンドに --write を加えると証明書を生成する。
+
+~~~sh
+python scripts/verify_sixfold_axis_linear.py
+python scripts/verify_sixfold_axis_quadratic.py
+python scripts/verify_sixfold_axis_five.py
+python scripts/verify_sixfold_axis_nine.py
+python scripts/verify_sixfold_axis_nine_mixed.py
+~~~
+
+最初の二件は第13・20軸の全表示と同型判定を検査する。二件目で二つの次数分割から得た25次元成分の一致も確認する。続いて第5軸の除外、第9軸の二表示と階数四の一次因子の除外を検証する。次節の一件目でも転置後の第二項の外積の順序を修正した。
 
 ## 退化因子が二成分の場合
 
@@ -19,7 +33,7 @@ python scripts/verify_sixfold_torus_multiroot.py
 python scripts/verify_sixfold_torus_221.py
 ~~~
 
-根が一組の六表示、正負両方を使う二つの一般横断長、多重ブロックの消去と一表示、[二重ブロックの除外](../../notes/sixfold_torus_221.md) を順に照合する。下の三方向の検証器には第14行の全パラメータの正則性を判定する行列の階数計算も含む。
+根が一組の九表示、正負両方を使う二つの一般横断長、多重ブロックの消去と一表示、[二重ブロックの除外](../../notes/sixfold_torus_221.md) を順に照合する。下の三方向の検証器には第14行の全パラメータの正則性を判定する行列の階数計算も含む。
 
 ## 二次元トーラスの候補と根を含まない八平面
 
@@ -98,7 +112,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された93成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された106成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

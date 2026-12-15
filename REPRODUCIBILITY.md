@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.85
+2026-12-15 / v0.86
+
+[六様体の二成分の退化因子](docs/reproduction/sixfold.md) の五件と、外積の順序を訂正した二次元トーラスの一件を生成・照合した。
 
 [二成分の退化因子](notes/sixfold_divisor_two.md)、[根を含む二次元トーラス](docs/reproduction/sixfold.md)、[第53平面](docs/reproduction/fivefold.md)、[四様体からの延長](docs/reproduction/linear-sections.md) の証明書を生成・照合した。第14行の全パラメータでの正則性も独立な行列の階数計算で再確認した。
 

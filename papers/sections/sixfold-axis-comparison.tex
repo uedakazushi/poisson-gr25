@@ -1,0 +1,24 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.86
+\begin{corollary}\label{cor:sixfold-axis-distinct}
+一般階数六、対数的標準な二成分の退化因子、連結安定化群の五重みが
+相異なるという条件下では、射影同型類は十九個である。
+各因子の射影ファイバーは一点であり、各点は全 Poisson スキームの滑らかな点である。
+通過成分は二十四次元七個、二十五次元一個、二十六次元四個で尽きる。
+特に一つの既約な退化因子の軌道から、異なる次数分割の二成分の因子に退化できる。
+\end{corollary}
+\begin{proof}
+二つの次数分割は交わらない。定理\ref{thm:sixfold-axis-linear}と
+定理\ref{thm:sixfold-axis-quadratic}から、二十四次元では
+相異なる開軌道の閉包が七個あり、二十六次元では
+$\mathcal C_+,\mathcal C_-,\mathcal C_{\mathrm{ref}},\mathcal C_{\mathrm B}$ に
+それぞれ二、二、二、四個の射影軌道が現れる。
+二十五次元では、後者の証明の $p,q$ と前者の $\pi_1,u$ について
+\[
+       \bigl(\operatorname{diag}(-2,-2,2,-2,1)P_{(04)}\bigr)_*(p+q)
+                  = \pi_1+4u .
+\]
+実際、行列単位の添字を置換し対角成分の比を掛けて大セルで比較すればよい。
+上式は \path{scripts/verify_sixfold_axis_quadratic.py} で検算する。
+よって両直線の一般点は一つの軌道に属し、両端での極限が主張を与える。
+\end{proof}

@@ -1,0 +1,119 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.86
+\section{反標準切断のアフィン軌道閉包と対数的標準性}
+\label{sec:sixfold-lc-affine}
+
+\begin{theorem}\label{thm:sixfold-lc-affine}
+滑らかな複素射影多様体 $Z$ に代数群 $G$ が作用するとする。
+$m>0$ とし、$H^0(Z,-mK_Z)$ には自然な作用を入れる。
+非零切断 $\sigma$ に対して
+$\bigl(Z,\frac1m\operatorname{div}(\sigma)\bigr)$ が対数的標準なら、
+アフィン空間内の $\overline{G\sigma}$ の全点は非零で同じ条件を満たす。
+特にこの軌道閉包が対数的標準な非零切断を含むことは、
+$\sigma$ 自身がこの条件を満たすことと同値である。
+\end{theorem}
+
+\begin{proof}
+極限を与える滑らかな曲線 $C$ と点 $o\in C$ を取り、
+局所座標を $t$ とする。必要なら曲線を有限被覆の正規化で置き換えて、
+一般の切断を $g(t)^*\sigma$、$g(t)\in G(\C(C))$ と書ける。
+実際、軌道に一般点を持つ曲線の一般点上で、軌道写像の
+非空なファイバーの閉点を取ればよい。
+
+$Z\times C$ 上、$o$ の近傍で有理多重標準形式
+\[
+          \Omega=\sigma^{-1}\otimes(\mathrm dt/t)^{\otimes m}
+\]
+を取る。積の対の対数的標準性から、任意の素因子的付値に沿う
+$\Omega$ の位数は $-m$ 以上である。
+これは $Z$ の対数的解消と曲線との積を使っても分かる。
+$(x,t)\mapsto(g(t)x,t)$ は $C$ 上双有理であり、
+その引戻しも同じ位数条件を満たす。
+ここで $Z$ が固有なので、$o$ の上の付値の中心は変換後にも存在する。
+引戻しでは底に沿う微分項が外積で消え、$\sigma$ を $g(t)^*\sigma$
+に置き換えるだけでよい。
+
+$g(t)^*\sigma=t^a(\sigma_0+t\sigma_1+\cdots)$、$\sigma_0\ne0$ と書く。
+極限の存在から $a\ge0$、一方 $Z\times\{o\}$ での引戻しの位数は
+$-m-a$ なので $a=0$ である。
+$Z$ 上の任意の素因子的付値を滑らかな模型の素因子 $E$ で表し、
+その局所方程式と $t$ に重み $(1,N)$ を与える単項式付値を取る。
+これは素因子的であり、$N$ を十分大きくすれば
+切断の局所係数の位数は $\operatorname{ord}_E(\sigma_0)$ に等しい。
+実際、$Z$ の局所枠を引き戻して測れば、正の $t$ 次数を持つ項の係数は
+正則なので $N>\operatorname{ord}_E(\sigma_0)$ で足りる。
+対数的不一致係数は $A_Z(E)+N$ であるから、引戻しの位数条件は
+\[
+ m\bigl(A_Z(E)+N-1\bigr)-mN-\operatorname{ord}_E(\sigma_0)\ \ge -m .
+\]
+これは $\sigma_0$ に必要な全ての不等式である。
+逆向きは対数的標準閾値の下半連続性
+\cite[Main Theorem 0.2(3)]{DKsemicont} による。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-lc-orbits}
+$Z$ は偶数次元の有理斉次多様体で $\operatorname{Pic}Z=\Z$ とし、
+$G$ を自己同型群の単位成分とする。
+一般階数最大の Poisson 構造 $\pi$ の退化因子との対が対数的標準なら、
+$\overline{G\pi}$ の全点が同じ条件を満たす。
+元の軌道の外では退化因子の既約成分数は真に増える。
+特に $\Gr(2,5)$ で既約成分数が二、アフィン軌道が閉でない場合、
+軌道閉包には系\ref{cor:sixfold-divisor-many}の四十一軌道のいずれかを
+退化因子に持つ点がある。
+\end{corollary}
+
+\begin{proof}
+最高外冪は $G$ 同変な多項式写像であるから第一の主張が従う。
+定理\ref{thm:sixfold-divisor-lc}より軌道次元は
+$\dim G+1-\#\operatorname{Irr}(D)$ であり、境界で真に小さくなる。
+\end{proof}
+
+この議論は倍率を動かさずに取る極限に適用する。
+特に、対角一径数部分群の非負ウェイトだけを持つ双ベクトルでは、
+この条件を零ウェイト部分で判定できる。
+
+\subsection{二成分の一方を固定する線形方程式}
+\label{sec:sixfold-divisor-modular}
+
+\begin{theorem}\label{thm:sixfold-divisor-modular}
+$Z$ は上の系と同様とし、Picard 群の正の生成元を $L$、
+$-K_Z=L^r$ とする。一般階数最大の Poisson 構造で
+退化因子が二成分からなり、対は対数的標準とする。
+二成分の切断を $f,g$、次数を $d,r-d$ とし、
+連結安定化群の生成ベクトル場を $H$ とする。
+$L$ の局所枠で $f,g$ を表示し、枠の $-r$ 乗を体積 $\mu$ とすると
+\begin{equation}\label{eq:sixfold-divisor-modular}
+   d\cdot f\operatorname{div}_{\mu}\pi-r\pi^\sharp(\mathrm d f)
+   =c f H,\qquad c\ne0
+\end{equation}
+となる。ここでは
+$(\pi^\sharp\alpha)_i=\sum_j\pi_{ij}\alpha_j$、
+$(\operatorname{div}_\mu\pi)_i=\sum_j\partial_j\pi_{ij}$ を
+体積座標での規約とする。
+従って $H,[f]$ を固定すれば、非零倍率を除いた後で
+一つのアフィン線形空間上の Jacobi 方程式に帰着する。
+
+また、$G$ 不変な因子の集合上で、この条件下の構造の
+$G\times\C^\times$ 軌道数が有限なら、各因子を固定した射影ファイバーは一点である。
+\end{theorem}
+
+\begin{proof}
+$\pi$ は逆形式の最高外冪である定数倍を除く $\mu/(fg)$ に関して発散零である。
+従って左辺を $f$ で割ったものは
+\[
+ \pi^\sharp\!\left(d\cdot\mathrm d\log g-(r-d)\mathrm d\log f\right)
+\]
+となる。括弧内は大域対数一形式であり、非零留数を持つ。
+定理\ref{thm:sixfold-divisor-lc}の証明によりその空間は一次元で、
+逆形式と $H$ の縮約が生成する。これで式\eqref{eq:sixfold-divisor-modular}が従う。
+倍率を選んで $c=-1$ とし、$H$ 不変部分で線形方程式を解けばよい。
+逆にこの式から $f=0$ への接性が従い、一般階数最大なら
+$f$ は最高外冪の因子である。残る因子の既約性や対数的標準性は別に確認する。
+
+最後に、射影ファイバーは定理\ref{thm:sixfold-divisor-inverse}により
+滑らかで既約である。因子の安定化群の単位成分は
+定理\ref{thm:sixfold-divisor-lc}から各双ベクトルを固定する。
+従ってこの群全体の各軌道は有限である。
+各 $G$ 軌道と固定因子の射影ファイバーとの交わりがそのような一軌道か空だから、
+有限性の仮定の下でファイバーは一点である。
+\end{proof}
