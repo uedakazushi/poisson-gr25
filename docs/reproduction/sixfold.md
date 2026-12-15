@@ -1,6 +1,19 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.94
+2026-12-15 / v0.95
+
+## 第2軸の閉軌道、零錐の横断曲線と正則な射影トーラス
+
+~~~sh
+python scripts/verify_sixfold_axis_two_closed.py
+python scripts/verify_sixfold_hexagon_transverse.py
+python scripts/verify_sixfold_projective_four.py
+python scripts/verify_sixfold_projective_cells.py
+python scripts/verify_sixfold_projective_four_local.py
+python scripts/verify_sixfold_projective_1773.py
+~~~
+
+各検証器に --write を付けて対応する同名の JSON を再生成し、通常実行で照合する。既存の入力証明書は保持する。[第2軸](../../notes/sixfold_axis_two_closed.md) と [第6・10軸](../../notes/sixfold_hexagon_transverse.md) はそれぞれ特殊化と候補の非極大性を調べる。[正則な射影トーラス](../../notes/sixfold_projective_cells.md) では、全同型類の表示と全スキームでの局所次元の認証を区別する。通過成分の相異性には本文の群作用の議論を併用する。
 
 ## 巡回極限の積分、閉軌道の制約と射影トーラス
 
@@ -222,7 +235,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された175成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された187成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

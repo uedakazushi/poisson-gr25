@@ -1,0 +1,120 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.95
+\subsection{全ての Grassmannian における極大トーラス固定スキーム}
+\label{subsec:low-torus}
+
+$N\ge5$、$2\le k\le N-2$、$Z=\Gr(k,N)$、$G=\PGL_N$ とし、
+$T$ を対角トーラスとする。$\dim Z$ の偶奇は問わない。
+$L_0=\rho_2(\wedge^2\mathfrak t)$、$L=\C P_0+L_0$ と書く。
+
+\begin{theorem}\label{thm:low-torus}
+$\Pois(Z)^T$ は $wL$、$w\in S_N$ のうち相異なる $(N-1)!/2$ 個の
+線形空間の被約和であり、二つの相異なる空間の交わりは $L_0$ である。
+このスキームは Cohen--Macaulay で、Hilbert 級数は
+\[
+            \frac{\prod_{j=2}^{N-2}(1+jt)}
+                 {(1-t)^{1+\binom{N-1}{2}}}
+\]
+である。各線形空間は向きを忘れた円順序に対応する。
+\end{theorem}
+\begin{proof}
+定理\ref{thm:sixfold-cyclic-specialization}の根方向の計算に先立つ
+Borel--Weil の議論と定理\ref{thm:sixfold-bd-face}の作用核の計算により、
+零ウェイト双ベクトルは一意に
+\[
+        \rho_2(s)+\rho_2\left(\sum_{1\le i<j<N}
+                                  c_{ij} E_{ij}\wedge E_{ji}\right)
+\]
+と書ける。すなわち式\eqref{eq:gradient}と同じ勾配を引き
+$c_{iN}=0$ とした。Cartan 項は全てと可換である。
+
+次数二の変数 $u$ を補うと、残りの係数環は次の表示を持つと主張する。
+\begin{equation}\label{eq:low-torus-relations}
+ c_{ij}^2=u,\qquad
+ c_{il}c_{jl}=c_{ij}(c_{jl}-c_{il})+u
+             \qquad(i<j<l<N).
+\end{equation}
+第一式は全ての $i<j<N$ に課す。
+まずこれらは Jacobi イデアルを法として成立する。
+実際、双対化で $N-k\ge3$ としてよい。双対化では根対の符号だけが変わる。
+$N$ 番目を含む五添字に制限し、外の $k-2$ 行に対応する座標部分空間を
+直和に加えて $\Gr(2,5)$ を埋め込む。
+外の行を拡大するトーラスの固定成分なので、不変多重ベクトルの
+接成分への射影は Schouten 括弧と両立する。
+局所座標では、法方向の微分を一つだけ含む項は固定成分上で消え、
+二つ以上含む項は括弧で全ての法方向を消せないからである。
+五添字の外を使う根対はこの射影で消える。
+従って定理\ref{thm:torus-ideal}の式\eqref{eq:nine}から、
+任意の二つの $c_{ij}$ の平方が一致し、第二式も成り立つ。
+ここで $u=c_{12}^2$ と取った。
+
+逆に式\eqref{eq:low-torus-relations}の環を考える。
+$\C[u]$ 上、各 $j=2,\ldots,N-1$ について
+$1,c_{1j},\ldots,c_{j-1,j}$ のいずれかを一つ選んだ積で生成される。
+実際、同じ右添字を二度使うたびに表示式で書き直すと
+全ての項で右添字の総和が真に下がる。
+これら $(N-1)!$ 個の生成元は自由基底である。
+$\C(u)$ に $v^2=u$ の根を加えると、$1,\ldots,N-1$ の全順序ごとに
+$i$ が $j$ に先行すれば $c_{ij}=v$、そうでなければ $-v$ と置いた
+$(N-1)!$ 個の相異なる解があるからである。
+これらは $N$ を末尾につけた順序の標準項の $v$ 倍であり、
+勾配を引いても $c_{ij}$ は変わらない。よって全て Jacobi 式を満たす。
+一般ファイバーは従って被約であり、自由性より全体も被約で
+Jacobi 式は全体で成立する。これでイデアルの等号を得た。
+
+順序とその逆が同じ直線を与え、他の二直線は原点でのみ交わる。
+Cartan 項を戻すと成分と交わりの主張となる。
+自由基底から Cohen--Macaulay 性が従い、
+次数の母関数は Cartan 項を除けば
+$\prod_{j=1}^{N-2}(1+jt)/(1-t^2)$ なので表示式を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:low-vg}
+定理\ref{thm:low-torus}の係数環から Cartan 変数を除いた因子を $A$ とする。
+$u=v^2$ で基底変換した $A$ は、組紐配置の部屋上の関数環の
+Varchenko--Gelfand フィルトレーションの Rees 環である。
+$A$ 自身は部屋の順序の反転と $v\mapsto-v$ の同時作用に関する不変式環である。
+また次数を半分に取ったコホモロジー環について
+\[
+          A/(u)\simeq H^{2*}(\operatorname{Conf}_{N-1}(\mathbb R^3),\C)
+\]
+となる。ここで配置空間の点には順序が付いている。
+\end{corollary}
+\begin{proof}
+$N-1$ 文字の全順序の集合を $\mathcal O$ とする。
+$i$ が $j$ に先行する部屋の指示関数を $e_{ij}$ と書き、
+それらの高々 $a$ 次の多項式全体を $F_a\subset\C^{\mathcal O}$ と置く。
+$v$ の次数を一として
+\[
+   A\otimes_{\C[u]}\C[v]\longrightarrow\C^{\mathcal O}[v],
+   \qquad c_{ij}\longmapsto v(2e_{ij}-1)
+\]
+は、前定理での自由性と一般ファイバーの計算から単射である。
+像は $v,ve_{ij}$ で生成されるからちょうど $\bigoplus_a F_av^a$ となる。
+同時反転は $c_{ij}$ を固定し、左辺は $A\oplus vA$ なので不変式環も従う。
+$v=0$ のファイバーは随伴次数環である。組紐配置の場合の
+Moseley の同定 \cite[Theorem 1.4(a)]{Moseley17} を複素係数に移して結論を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:low-quotient-domain}
+$q_G$ をアフィン商とする。
+$\overline{G\pi}$ が定数型 Yang--Baxter 持上げを持つ点に会うこと、
+閉軌道の安定化群に $G$ の極大トーラスが入ること、
+$q_G(\pi)\in q_G(L)$ は同値である。さらに $q_G|_L$ は有限で、
+この範囲で閉軌道が純 Cartan 型であるのは $q_G(\pi)\in q_G(L_0)$ のときである。
+特に $k=2$ の場合
+\[
+                \mathcal U_N=q_G^{-1}(q_G(L)\setminus q_G(L_0))
+\]
+となる。
+\end{corollary}
+\begin{proof}
+命題\ref{prop:sixfold-cyclic-quotient}の証明で極大トーラス固定部分の記述を
+定理\ref{thm:low-torus}に替えればよい。
+すなわち $T$ 固定点の軌道は閉であり、斉次射 $q_G|_L$ の零ファイバーは
+原点だけなので有限である。$T$ 固定点同士の同型は置換で判定でき、
+$L_0$ と $L\setminus L_0$ は混ざらない。
+一方、持上げを持つ点は定理\ref{thm:sixfold-cybe-limit}、
+\ref{thm:sixfold-bd-face}により $L$ の点に特殊化し、
+$L$ 自身は標準項と Cartan 項の和なので持上げを持つ。
+\end{proof}

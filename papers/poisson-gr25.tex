@@ -1,4 +1,4 @@
-% 2026-12-15 / v0.94
+% 2026-12-15 / v0.95
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月15日\quad v0.94}
+\date{2026年12月15日\quad v0.95}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -91,10 +91,15 @@ $\Gr(k,N)$ で $k,N-k\ge3$ なら、同じ極限条件での全構造は
 $\Gr(2,N)$ で最大階数の巡回極限を持つ場合、許容される全ての森を積分し、
 周期を固定した変形により閉路を含む基点でも全完成局所環を決定する。
 さらに一般階数を問わず、巡回極限で正の重みを持つ共鳴方向は同時に積分できる。
+この極限に会う全成分、局所環、一般階数と持上げを決定する。
+$N\ge5$、$2\le k\le N-2$ では $\Gr(k,N)$ 上の楕円型の一群を
+安定束の基本変換として記述し、その同型類で葉を決定する。
+次数 $N$、階数 $r$ の安定束による構造の一般階数は
+$k(N-k)+1-\gcd(N,r+k)$ である。
 
 四様体のPoissonスキームの被約台を正確三十三個の既約成分で尽くす。
 極大トーラスが直線を保つ全解については三つの次元で各ウェイト部分の一般階数と大域包含先を決定する。
-五様体には少なくとも二百二個、六様体には少なくとも百七十五個の全既約成分を認証する。
+五様体には少なくとも二百五個、六様体には少なくとも百八十七個の全既約成分を認証する。
 成分性は全接空間と実際のPoisson族の比較から、相異性は群作用の不変量と全normalizerから証明する。
 特に、零pencilと定数評価ファイバーの七次元枝から一般正則十八次元成分を一つずつ、
 非定数境界のトーラス曲線により一般正則十四次元成分を得る。
@@ -102,7 +107,7 @@ $\Gr(2,N)$ で最大階数の巡回極限を持つ場合、許容される全て
 全有理中心と二次Plücker pencilを求める。表示族全体で射影境界を含む葉を、
 指定開で自己同型群およびスカラーを含めた同型条件を決定する。
 
-五様体では一般階数四の百九十八成分のうち百八十五成分が共通定数点 $q_*$ を通る。
+五様体では一般階数四の二百一成分のうち百八十八成分が共通定数点 $q_*$ を通る。
 非通過を確認した十三成分のうち一つの十四次元成分の通常定数交叉は水平二次形式の判別式の零点である。
 安定化群が二次元トーラスを含む点の閉包は二十七成分の和に尽きる。
 定数点 $q_*$ の全完成環を九平滑因子と三十三法変数・百三十七式で表示し、
@@ -136,9 +141,9 @@ Weyl 共役を除き八十二通りのウェイト直線で記述できる。
 そのほか、第八十三平面からの変形で共通定数点を通らない十七次元成分を得る。
 全定数空間を含む十七次元成分の尽性を、一般三切断から種数十五の曲線を除いた
 有限スキームの長さが十六かどうかに帰着する。
-階数四の全百九十八成分の通常定数交叉を決定し、指定した交叉の正規化・導手、
+階数四の全二百一成分の通常定数交叉を決定し、指定した交叉の正規化・導手、
 定数点の軌道閉包による $q_*$ 捕捉の必要十分条件を与える。
-全完成環は少なくとも二百三十の形式枝を持つが、全成分の尽性は未決である。
+全完成環は少なくとも二百三十三の形式枝を持つが、全成分の尽性は未決である。
 
 非定数共通境界 $b_*$ では、通過する大域成分と全被約形式枝を正確六つで尽くす。
 四つは正則十五次元、二つは正則十四次元であり、全十五組の通常交叉を求める。
@@ -239,14 +244,16 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 重複ウェイトのある十二種の一次元トーラスのいずれかであることを示す。
 鍵は定理\ref{thm:sixfold-regular-axes}で、零錐にある正則な軸の固定点から
 対称性を壊す実際の Poisson 変形を構成する。
-さらに定理\ref{thm:sixfold-one-root-transverse}は十二種から四種を除き、
-定理\ref{thm:sixfold-hexagon-axes}は第六、第十軸の追加候補を三十個に絞る。
+さらに定理\ref{thm:sixfold-one-root-transverse}と定理\ref{thm:sixfold-hexagon-transverse}で
+一組の根を消す六種を全て除く。定理\ref{thm:sixfold-axis-two-closed}による
+二ブロックの閉軌道の判定を併用し、
 系\ref{cor:sixfold-small-stabilizers}は未知成分上の全半安定点に対して、
-正次元の連結安定化群が現れるのは閉軌道上で二種の軸に限ることを示す。
+正次元の連結安定化群が現れるのは閉軌道上で第一軸に限ることを示す。
 これに対し定理\ref{thm:sixfold-plane-rigid}では滑らかな超平面からの延長を通して
 零錐の中に一般点の安定化群が正次元でトーラス階数零の八成分を構成する。
 定理\ref{thm:sixfold-projective-short}は、アフィン安定化群にトーラスがなく、
 射影安定化群に正則なトーラスがある場合の全ての次数を決定する。
+定理\ref{thm:sixfold-projective-cells}ではこの範囲の全同型類を重複なく表示する。
 また定理\ref{thm:sixfold-cyclic-two}では $\Gr(2,N)$ 上の最大階数の巡回極限に対し、
 四種類の共鳴指標と有向森によって同型類を記述する。
 定理\ref{thm:sixfold-cyclic-integration}では全ての許容森の積分を示し、
@@ -255,6 +262,12 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 定理\ref{thm:low-interval}では基点の階数を問わず全ての $N\ge5$ に対し
 振幅の総次数八まで障害の消滅を示す。さらに定理\ref{thm:low-restriction}で
 中立な行への制限を用い、全次数での消滅を証明する。
+定理\ref{thm:low-through}は全階数の標準極限で通過成分を尽くし、
+定理\ref{thm:low-rank-germ}では階数上界まで課しても被約であることを示す。
+定理\ref{thm:low-torus}と系\ref{cor:low-vg}は極大トーラス固定部分を
+組紐配置の部屋の関数環によって記述する。
+定理\ref{thm:low-fo}、\ref{thm:low-hecke}で楕円型を基本変換で記述し、
+定理\ref{thm:low-determinants}で有理中心の生成元とその被約な基点スキームを決める。
 一組の根を持つ二次元トーラスの二十二成分のうち、
 定理\ref{thm:sixfold-one-lifts}により一般点で持上げがあるものは六成分である。
 六様体の一般階数六で退化因子が対数的標準な場合、
@@ -295,11 +308,11 @@ $Y_n=X\cap\PP^{n+3}$、$n=4,5$である。
 $Y_4$ & 被約台を正確33成分で尽くす &
 $16,11,10,9^{\times3},8^{\times14},7^{\times13}$。
 定理\ref{thm:fourfold-full-reduced-classification}。\\[3pt]
-$Y_5$ & 少なくとも202成分を認証 &
-$21,18^{\times2},17^{\times8},16^{\times15},15^{\times64},14^{\times112}$。
-系\ref{cor:fivefold-twohundredtwo-components}。全尽性は未決。\\[3pt]
-$Y_6$ & 少なくとも175成分を認証 &
-$27^{\times3},26^{\times15},25^{\times29},24^{\times88},23^{\times40}$。
+$Y_5$ & 少なくとも205成分を認証 &
+$21,18^{\times2},17^{\times8},16^{\times17},15^{\times65},14^{\times112}$。
+系\ref{cor:fivefold-twohundredfive-components}。全尽性は未決。\\[3pt]
+$Y_6$ & 少なくとも187成分を認証 &
+$27^{\times3},26^{\times15},25^{\times29},24^{\times92},23^{\times48}$。
 定理\ref{thm:main-count}。混合部分の全尽性は未決。\\
 \bottomrule
 \end{tabular}
@@ -1193,8 +1206,8 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \clearpage
 \part{五様体の成分と全局所模型}\label{part:fivefold}
 
-五様体の全 Poisson スキームには少なくとも二百二個の相異なる既約成分がある。
-系\ref{cor:fivefold-twohundredtwo-components}で集計する。全尽性は未決である。
+五様体の全 Poisson スキームには少なくとも二百五個の相異なる既約成分がある。
+系\ref{cor:fivefold-twohundredfive-components}で集計する。全尽性は未決である。
 本部は全百二十六方向の方程式から出発し、定数点の有限模型、
 実際の成分の認証、共鳴点の被約枝、同型・中心・葉を区別して扱う。
 主な依存関係を次の表に示す。
@@ -1246,14 +1259,14 @@ $L/V$ の交叉は同じ $\Xi_8$ であり、全正規化・導手を決定す�
 \end{tabular}
 \end{center}
 
-認証した二百二成分のうち正確に百五十三成分が $Q_{000}$ を通る。
-百三十八成分は定数十次元空間全体を含み、$L/V/L'$ の通常の定数交叉はそれぞれ $\Xi_8$ である。
+認証した二百五成分のうち正確に百五十六成分が $Q_{000}$ を通る。
+百四十一成分は定数十次元空間全体を含み、$L/V/L'$ の通常の定数交叉はそれぞれ $\Xi_8$ である。
 $E,E'$ は全定数空間を含み、$F$ の通常の定数交叉は整九次元の十次超曲面である
 （定理\ref{thm:fivefold-EF-exact-constant-intersections}）。
 新十六次元二成分の定数交叉は $\Xi_6\subset\Omega_8$ であり、ともに $q_*$ を含む。
 $C^{b\rho}_{15}$ の定数交叉は六次超曲面であり、その全正規化・導手と
 大域成分の $q_*$ における二つの形式枝を第\ref{sec:fivefold-brho-constants}・\ref{sec:fivefold-brho-two-branches}節で決定する。
-一般階数四の百九十八成分のうち百八十五成分が $q_*$ を通り、この点で少なくとも二百三十の形式枝を持つ。
+一般階数四の二百一成分のうち百八十八成分が $q_*$ を通り、この点で少なくとも二百三十三の形式枝を持つ。
 非通過を確認した十三成分は、
 定理\ref{thm:fivefold-a3b-component}の判別式が消える十四次元成分、
 定理\ref{thm:fivefold-plane-constants}の $L_7$ 上の二成分、
@@ -2160,6 +2173,33 @@ $q_*$ における被約形式枝の数は少なくとも二百三十である�
 定理\ref{thm:fivefold-plane-algebroid}の四つの帰属は既出のため重ねて数えない。
 \end{proof}
 
+\input{sections/fivefold-plane-quadratic}
+\input{sections/fivefold-plane-affine}
+\input{sections/fivefold-plane-fermat}
+
+\begin{corollary}\label{cor:fivefold-twohundredfive-components}
+五様体の全 Poisson スキームには少なくとも二百五個の相異なる既約成分がある。
+認証した成分の次元分布は
+\[
+ 21,\quad 18^{\times2},\quad 17^{\times8},\quad 16^{\times17},
+ \quad15^{\times65},\quad14^{\times112}.
+\]
+一般階数四の二百一個のうち正確に百八十八個が $q_*$ を通る。
+認証した二百五個のうち全 $W_0$ を含むものは正確に百四十一個、
+$Q_{000}$ を通るものは正確に百五十六個である。
+$q_*$ における被約形式枝の数は少なくとも二百三十三である。
+\end{corollary}
+
+\begin{proof}
+系\ref{cor:fivefold-twohundredtwo-components}に
+定理\ref{thm:fivefold-plane-affine}の $C^{\mathsf L,89}_{16}$ と
+定理\ref{thm:fivefold-plane-fermat}の $C^{\mathsf F,89}_{16},C^{\mathsf S,89}_{15}$ を加える。
+十六次元の二つの一般長は順に二と一である。
+三成分は全 $W_0$ を含み、一般階数四である。従って両点を通り、
+$q_*$ で合わせて三枝以上を加える。
+定理\ref{thm:fivefold-plane-quadratic}の場合は全て既出である。
+\end{proof}
+
 \input{sections/fivefold-qstar-open-pencil}
 \input{sections/fivefold-e-resonance}
 \input{sections/fivefold-f-jordan-local}
@@ -2202,6 +2242,10 @@ $V_5$ の全幾何点の延長と原点の非被約構造は
 \input{sections/sixfold-plane-seven}
 \input{sections/sixfold-plane-regular}
 \input{sections/sixfold-projective-short}
+\input{sections/sixfold-projective-four}
+\input{sections/sixfold-projective-cells}
+\input{sections/sixfold-projective-four-local}
+\input{sections/sixfold-projective-1773}
 \input{sections/fourfold-cut-extension}
 \input{sections/linear-section-codim2-zero}
 \input{sections/linear-section-nonzero-fiber}
@@ -2572,8 +2616,10 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-one-root-axes}
 \input{sections/sixfold-one-root-transverse}
 \input{sections/sixfold-hexagon-axes}
+\input{sections/sixfold-hexagon-transverse}
 \input{sections/sixfold-axes-middle}
 \input{sections/sixfold-axis-two}
+\input{sections/sixfold-axis-two-closed}
 \input{sections/sixfold-sl2}
 \input{sections/sixfold-sl2-quotient}
 \input{sections/sixfold-cyclic-interior}
@@ -2585,6 +2631,12 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-low-interval}
 \input{sections/sixfold-low-small}
 \input{sections/sixfold-low-restriction}
+\input{sections/sixfold-low-complete}
+\input{sections/sixfold-low-ranks}
+\input{sections/sixfold-low-torus}
+\input{sections/sixfold-low-hecke}
+\input{sections/sixfold-low-determinants}
+\input{sections/sixfold-low-strata}
 \input{sections/sixfold-cyclic-elliptic}
 \input{sections/sixfold-elliptic-invariants}
 \input{sections/sixfold-elliptic-separation}
@@ -2659,7 +2711,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 六様体については全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-純二表現内の被約部分を完全に分類し、全Poissonスキームの175個の相異なる成分を明示した。
+純二表現内の被約部分を完全に分類し、全Poissonスキームの187個の相異なる成分を明示した。
 純部分の20次元成分$\mathcal D_{20}$は
 $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
@@ -2682,7 +2734,7 @@ modular根型が変わる境界の全軌道は残る。
 五様体では定数空間全体の軌道・特別層を保って全局所成分を調べる。
 明示定数点の全28変数模型では、通常二次五十七式と追加重み三四十九式、
 混合障害行列の全階数層、必要完全交叉の正規整性、全局所次元上界二十四を得た。
-認証した二百二成分のうち正確に百五十三成分がこの点を通ることも証明した。
+認証した二百五成分のうち正確に百五十六成分がこの点を通ることも証明した。
 一方、新成分 $C^{E,1}_{16}$ はこの点を含まないので、全分類には別の定数層も必要である。
 次は十九線形チャート上で、零基底の全正ファイバーの百二十七生成式を分解し、
 零重み三変数への依存を戻して未知成分の捕捉を調べる。
@@ -2735,10 +2787,10 @@ $\C[[14,r,y,z]]/(ry,y^2-z^2)$ であり、三枝の一般重複度は $2,1,1$ �
 E型の $\theta_E=0,\pm1$ は全 $u$ の完成環と通過大域成分を決定した。
 零固有値層から十六次元二成分を分離し、両被約成分の定数交叉を $\Xi_6\subset\Omega_8$ と決定した。
 両方 $Q_{000}$ を含まず、共通点 $q_*$ の全接次元四十二・全安定化群を得た。
-$q_*$ の全完成環は三十三法変数・百三十七式で表示でき、既知の一般階数四の百九十八成分中百八十五成分がこの点を通る。
+$q_*$ の全完成環は三十三法変数・百三十七式で表示でき、既知の一般階数四の二百一成分中百八十八成分がこの点を通る。
 全局所環と完成環は非被約・非Cohen--Macaulayで、全局所次元は十八である。
 純重み二の第三pencilから一般正則な十七次元成分を分離し、定数交叉は $\Omega_8$ と決定した。
-階数四の全百九十八成分の通常の定数交叉を決定し、F交叉の半単純横断模型の正規化・導手も明示した。
+階数四の全二百一成分の通常の定数交叉を決定し、F交叉の半単純横断模型の正規化・導手も明示した。
 次は全相対準素分解と未知成分の捕捉、
 頂点の低次元枝・埋込素、表示族外の特殊軌道、全正fiberの残る成分を調べる。
 指定交点の全三枝、一般重複度十五の非可積分十七次元成分、
@@ -2762,7 +2814,7 @@ $M$ の $\delta=0$、$L/V$ の軌道境界と射影境界の葉も残る。
 零基底の全依存を戻したprimary構造と、七枝の交叉の厚みも残る。
 五つの二トーラス成分の表示族の全有理中心・葉は決定し、表示族外の特殊軌道、
 非可積分成分の特殊局所層と $pqt(q-p)=0$ 境界も残る。
-零重み四方向を保持する $q_*$ の全三十三法模型を分解し、通過する既知百八十五成分の局所枝を認識する。
+零重み四方向を保持する $q_*$ の全三十三法模型を分解し、通過する既知百八十八成分の局所枝を認識する。
 四実pencilの帰属は全て決まり、第三から新十七次元成分を得た。
 定理\ref{thm:fivefold-qstar-seven-section}の七超平面切断により全正模型の次元七と
 評価ファイバーの次元十を得た。定理\ref{thm:fivefold-qstar-six-section}で二十次元成分を排除した。
@@ -2865,7 +2917,7 @@ $crs=0$ 境界、二つの $K$ 由来十六次元成分の全有限群、
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
 \item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、
-$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合173成分または新しい族へ対応させる。
+$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合185成分または新しい族へ対応させる。
 孤立族の代表$q+B_2$は84変数・通常次数上限10の問題へ還元される。
 法錐の固定点法の反復、または必要なblow-upと例外変数での飽和を補助的に用いる。
 13変数閉部分の四枝の帰属は全て決定したが、これだけで全94変数の尽性は結論しない。

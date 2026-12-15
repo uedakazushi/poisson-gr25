@@ -9,7 +9,7 @@
 一般安定化単位成分は `Ga3`。行列Lie代数は
 `a*=<E15,E25,E24>`（1始まり）、総像2・共通核3である。
 第二境界点からの成分 `C_(26,Ga3,2)^(2,3)` とは異なる。
-[q30 の第二の成分](sixfold_q30_new_component.md)と[三点の二成分](sixfold_ga3_three_points.md)を含む[全体の下界は175](topics/sixfold.md)であり、尽性は未証明である。
+[q30 の第二の成分](sixfold_q30_new_component.md)と[三点の二成分](sixfold_ga3_three_points.md)を含む[全体の下界は187](topics/sixfold.md)であり、尽性は未証明である。
 
 証明の正本は `papers/sections/mixed-pj-half-one-component.tex`。
 

@@ -1,0 +1,237 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.95
+\subsection{楕円 M 型の Hecke 変換と Feigin--Odesskii 構造}
+\label{subsec:low-hecke}
+
+$N\ge5$、$2\le k\le N-2$ とする。
+式\eqref{eq:f-elliptic-M}の作用素 $R$ が
+$\Gr(k,N)$ に誘導する双ベクトルを $\Pi_q$ と書く。
+$q\in(\Z/N)^\times$ とし、$q-k$ には互いに素の条件を課さない。
+$Y$、$C$、$K$、$D,S,U_{a,b}$ は同式の規約で、$o=0\in Y$、
+$\C_o$ をその長さ一の層とする。
+以下の同定では楕円曲線を固定し、基底の変換と非零スカラー倍を許す。
+
+\begin{theorem}\label{thm:low-fo}
+正整数 $r$ が $r\equiv -q\bmod N$ を満たすとする。
+$Y$ 上の任意の階数 $r$、次数 $N$ の安定束 $\eta$ から得られる
+$\Gr(k,\Ext^1(\eta,\OO_Y))$ 上の Feigin--Odesskii 構造は $\Pi_q$ である。
+従って $k=2$ で $Y$ も動かした族の閉包は定理\ref{thm:low-through}の
+$\mathcal C(q)$ であり、奇数 $N$ の $\mathcal B_N$ はどの安定束の族とも異なる。
+\end{theorem}
+
+\begin{proof}
+$d=r-N$ とし、切断の変換則
+\[
+ s(z+1)=D^{-1}s(z),\qquad
+ s(z+\tau)=\exp(-2\pi\mathrm i dz/N)S^{-q}s(z)
+\]
+で階数 $N$ の束 $E$ を定める。実際、
+$D^{-1}S^{-q}=\exp(-2\pi\mathrm i d/N)S^{-q}D^{-1}$ であり、
+行列式の乗数から次数は $d$ である。
+$\End E$ の $U_{a,b}$ 方向の乗数は
+$\exp(2\pi\mathrm i a/N),\exp(2\pi\mathrm i qb/N)$ だから、
+各 $N$ 等分点の線束が一度ずつ現れる。
+従って $E$ は単純で、次数と階数が互いに素だから安定である。
+ここで楕円曲線上では Harder--Narasimhan 列の異なる傾きの部分は
+Serre 双対性で分裂する。
+$V=E_o=\C^N$ とし、$\tr X=0$、$X=\sum x_{a,b}U_{a,b}$ とする。
+$E$ の無跡有理型自己準同型で $o$ にだけ高々一位の極を許し
+留数 $X$ を持つものは、式\eqref{eq:f-elliptic-k}から一意に
+\begin{equation}\label{eq:low-L}
+ L_X(z)=\sum_{(a,b)\ne(0,0)}x_{a,b}
+ K\left(\frac{a\tau-qb}{N},z\right)U_{a,b}
+       =\frac{X}{z}-\pi\mathrm i R(X)+O(z)
+\end{equation}
+である。この乗数の計算で $q$ の符号も決まる。
+
+$U\in\Gr(k,V)$ に対し $U$ に留数を持つ切断を許す上方基本変換
+\begin{equation}\label{eq:low-mod}
+             e:\quad 0\longrightarrow E\longrightarrow F_U
+                     \longrightarrow U\otimes\C_o\longrightarrow0
+\end{equation}
+を取る。$dz$ による $\Ext^1(\C_o,E)=V$ の同定で
+$e$ は包含 $U\hookrightarrow V$ である。
+逆球面捻りを用い、導来自己同値
+\[
+       \Phi(-)=T_{\OO_Y}^{-1}(-)\otimes\OO_Y(-o)
+\]
+を考える \cite[Definition 2.7, Proposition 2.10]{ST01}。
+$\Phi(\C_o)=\OO_Y$ は唯一の非分裂拡大
+$0\to\OO_Y\to\OO_Y(o)\to\C_o\to0$ から従う。
+また $\Phi(E)$ は階数 $r$、次数 $-N$ の安定束である。
+実際、$d>0$ なら逆捻りは $E$ の $\OO_Y^{\oplus d}$ による拡大であり、
+$-N<d<0$ なら評価の双対
+$E\to H^0(E^\vee)^*\otimes\OO_Y$ の核である。
+後者の全射性は、安定束 $E^\vee$ の傾きが $0$ と $1$ の間なので
+非零切断が零点を持たないことによる。$d=0$ は起こらない。
+単純性は同値が保つので再び安定である。
+
+従って式\eqref{eq:low-mod}に $\Phi$ を施して双対を取ると、
+$\eta=\Phi(E)^\vee$ として
+\[
+ 0\longrightarrow U^\vee\otimes\OO_Y
+ \longrightarrow\Phi(F_U)^\vee\longrightarrow\eta\longrightarrow0
+\]
+となる。この操作は線形同型 $V\simeq\Ext^1(\eta,\OO_Y)$ を誘導し、
+拡大類はこの同型に沿った $U$ の単射に対応する。
+この階数と次数の安定束は全て平行移動で尽くされる。
+行列式が平行移動で全て動き、行列式を固定すると一意だからである
+\cite[Theorem 7 とその Corollary (i)]{Atiyah57}。
+
+$\eta$ は単純であり $dz$ を固定したので、
+\cite[\S 2.2, Lemma 2.2.1]{HP25} が適用できる。
+同補題の FO 対は余接ベクトル二つと拡大類との三重 Massey 積をとり、
+さらに拡大類と Serre 対にしたものに符号を掛けたものである。
+これを変換前に計算する。
+実際、持上げと延長の合成による Massey 積の表示を
+拡大の三角形とともに移せば、双対により合成の順が逆になるだけである。
+Serre 対は $\Ext^1(\C_o,\C_o)$ と $\Ext^1(\OO_Y,\OO_Y)$ の間の
+固定した一次元線形同型により共通の非零定数倍だけ変わる。
+$U$ の因子は通常の行列跡をとる。従って余接空間の同定の倍率も一定である。
+
+具体的に $X,Y'\in\Hom(V/U,U)$ を $V$ の自己準同型とみなし、
+$f_X:E\to U\otimes\C_o$ を評価に $X$ を合成した写像とする。
+$f_X e$ と $e f_X$ はそれぞれ $X|_U=0$ と $\tr X=0$ により消える。
+後者は $\Ext^1(E,E)$ 上の跡が同型であることを使った。
+従って Massey 積の不定性は $e$ と対をとると消える。
+$f_X$ の $E\to F_U$ への持上げには $L_X$ を取れる。
+$f_{Y'}$ の $F_U\to U\otimes\C_o$ への延長は局所切断の定数項に
+$Y'$ を作用させればよい。極の係数は $U$ に入るので層の写像である。
+両者の合成では $Y'X=0$ により微分項が消える。
+$e$ と対をとった値は、第二因子で縮約する規約で
+\[
+    -\pi\mathrm i\,\tr(Y'R(X))
+     =\pi\mathrm i\,\tr(XR(Y'))=\pi\mathrm i\,\Pi_q(X,Y')
+\]
+となる。以上で同定が従う。最後の主張は定理\ref{thm:low-through}による。
+\end{proof}
+
+\begin{theorem}\label{thm:low-hecke}
+式\eqref{eq:low-mod}の $F_U$ に対して
+\[
+ \ker\Pi_q^\sharp(U)\simeq H^0(Y,\End F_U)/\C,\qquad
+ \rank\Pi_q(U)=k(N-k)+1-h^0(Y,\End F_U).
+\]
+シンプレクティック葉は $F_U$ の同型類を固定した集合である。
+$g=\gcd(N,q-k)$ とすれば、一般階数は $k(N-k)+1-g$ である。
+さらに有理関数体の Poisson 中心は $\PP^{g-1}$ の関数体に同型である。
+\end{theorem}
+
+\begin{proof}
+$V=U\oplus W$ とすると、$o$ での $F_U$ の格子は $z^{-1}U\oplus W$ である。
+これを保つ自己準同型は $E$ の枠では
+\[
+                  \begin{pmatrix}a(z)&b(z)/z\\ zc(z)&d(z)\end{pmatrix}
+\]
+で全てのブロック係数は正則である。
+従って大域自己準同型は定数倍の恒等写像を除くと
+式\eqref{eq:low-L}の $L_X$ で $X\in\Hom(V/U,U)$、
+かつ $R(X)U\subset U$ のものである。後者はちょうど余接ベクトル $X$ が
+$\Pi_q^\sharp$ の核に属する条件である。
+
+接ベクトル $Z:U\to W$ による $F_U$ の一次変形の類を
+$\delta Z\in H^1(Y,\End F_U)$ とする。
+局所基底 $z^{-1}(u+tZu),w$ を微分すると、Čech 代表は符号を除き
+$E$ の枠で下左ブロック $Z$ のみを持つ。従って $L_X$ との Serre 対は
+留数によって $\pm\tr(ZX)$ であり、
+$\ker\delta=\im\Pi_q^\sharp$ となる。
+
+ある $U$ で $F=F_U$ を固定する。
+$F_o$ の $(N-k)$ 次元部分空間 $B$ で
+$E_B=\ker(F\to (F_o/B)\otimes\C_o)$ が安定になるもの全体は
+非空な既約開集合である。$\det E_B=\det E$ により $E_B\simeq E$ で、
+同型 $E\to E_B$ をさらに選ぶパラメータ空間は
+コホモロジーの基底変換によりその上の直線束の零切断の補集合である。
+これを $E_o\to F_o$ の核に写すと像はまさに $F_{U'}\simeq F$ の集合で、
+各ファイバーは $\operatorname{Isom}(F_{U'},F)$ である。
+実際、$E\to F$ は核 $U'$ に対する上方変換からの同型に一意に延びる。
+これは基底を局所的に選んで上の格子で確認でき、双数環上でも成り立つ。
+従って写像の微分の階数は常に $k(N-k)+1-h^0(Y,\End F)$ である。
+微分像は $\ker\delta$ に含まれるので一致する。
+定階数定理による局所像では Hamilton 場が接し接空間を張るから、
+各局所像はその葉の開集合である。この像全体は連結であり、また各点を通る
+Hamilton 場の局所フローをこの像内で積分できる。
+同型類による分割の各部分が葉の中で開となるので、各部分が一つの葉である。
+
+次に一般の $U$ で $F_U$ が半安定であることを示す。
+飽和な不安定化部分束を $A'\subset F_U$ とし、$A=A'\cap E$ の階数を $a$、
+次数を $e$、$A'/A$ の長さを $j$ とする。$A$ は $E$ の飽和部分束で、
+$A'\subset A(o)$ から $\dim(A_o\cap U)\ge j$ である。また
+\[
+      0<ad-Ne<Nj-ka,\qquad 1\le j\le\min(a,k).
+\]
+従って数値は有限通りである。$A$ を動かす Quot スキームの接次元は
+$h^0(Y,\Hom(A,E/A))=ad-Ne$ である。
+実際 $\Hom(E/A,A)=0$ は $E$ の単純性による。
+一方、$A$ を固定した $U$ の条件の余次元は
+\[
+  j(N-a-k+j)=Nj-ka+(a-j)(k-j)\ \ge\ Nj-ka
+\]
+である。従ってこの入射の像は稠密でなく、
+さらに $Nj-ka-ad+Ne$ は $g$ の倍数なので、不安定集合は余次元 $g$ 以上である。
+
+$n=N/g$、$m=(d+k)/g$ と置く。
+傾き $m/n$ の安定束は全て階数 $n$ で、各次数 $m$ の行列式に一つずつある。
+実際、階数 $n$ のものは $\gcd(n,m)=1$ から上と同じ乗数構成で得られ、
+次数零の線束とのテンソル積で全ての行列式をとれる。一意性は上の Atiyah の定理である。
+これで尽くすことは次のようにも分かる。
+同じ傾きの二つの安定束の間の Hom 束は次数零であり、
+次数零の線束で捻ると非零切断を持つ。
+一般に次数零の束 $A_0$ は $A_0(o)$ に階数以上の数の独立な切断を持ち、
+それらの評価が全点で単射ならば正次数の束を自明化してしまう。
+従ってある点で消える非零切断がある。こうして得た安定束間の射は同型である。
+
+半安定束の安定因子は従って重複を含め $g$ 個である。
+異なる安定因子の間では $\Hom$ も $\Ext^1$ も消える。
+一つの安定因子 $A$ のみからなる部分は、長さ $l$ ごとに一意な逐次拡大
+$A_l$ の直和で、$h^0(Y,\End A_l)\ge l$ である。
+これを確認しておく。$A_1=A$ とし
+$0\to A_{l-1}\to A_l\to A\to0$ を非分裂に取る。
+長完全列と Serre 双対により、帰納的に
+$\Hom(A,A_l),\Hom(A_l,A)$ は一次元で、拡大は一意である。
+また $A_l\to A_{l-1}$ の全射がある。
+$l=2$ では明らかで、一般には既に得た全射 $A_{l-1}\to A_{l-2}$ による
+押出しが、$\Hom(A_{l-2},A)\to\Hom(A_{l-1},A)$ の双対により非分裂だからである。
+この全射と包含を反復し $A_j$ を経由させた自己準同型は、
+像が $A_1\subsetneq A_2\subsetneq\cdots\subsetneq A_l$ の順に真に増大するので
+$1\le j\le l$ で独立である。
+最後に $A$ の $\bigoplus A_l$ による拡大は、拡大類が非零の成分のうち
+最大長の一つから他への全射で拡大類を移せるので、
+三角型自己同型によって非零成分を高々一つにできる。これで直和分解も従う。
+
+相異なる安定因子の数を $b$ とする。重複度と直和型を固定すると
+行列式 $(\det E)\otimes\OO_Y(ko)$ の同型類を持つ $F$ は高々 $b-1$ 次元の族である。
+各因子の行列式が楕円曲線を動き、重複付きの積を固定するからである。
+これらは各型の固定した直和因子を Poincaré 線束で捻って代数族で覆える。
+各同型類の次元は上で求めたので、対応する $U$ の集合の次元は
+\[
+  (b-1)+k(N-k)+1-g
+\]
+以下である。ここで族の同型条件は相対同型スキームによる構成可能条件である。
+従って一般には $b=g$ であり、相異なる安定束の直和に対して
+$h^0(Y,\End F)=g$ となる。これで一般階数も従う。
+
+最後に、一般の $F_U$ の安定因子の行列式を順序を忘れて並べると
+$\operatorname{Sym}^g(\operatorname{Pic}^m Y)$ から
+$\operatorname{Pic}^{gm}Y$ への積写像の一つのファイバーに値をとる。
+これは楕円曲線の次数 $g$ の完全線形系 $\PP^{g-1}$ である。
+上記の構成可能な対応は一般の $U$ に対し一価なので、
+標数零により有理写像を定める。
+ファイバーは一つの葉の開部分であり、上で求めた次元によって写像は優勢である。
+一般ファイバーは既約だから、葉に沿って定数である有理関数はこの射影空間から引き戻される。
+実際、その関数を写像に加えた像は底の一般点の上で一点となる。
+逆も明らかであり、中心の主張が従う。
+\end{proof}
+
+$N=5$、$k=2$ では、定理\ref{thm:all-stable-fo-components}および
+系\ref{cor:fo-generic-ranks}との照合は次の通りである。
+\[
+ \begin{array}{c|cccc}
+    r\bmod5&1&2&3&4\\
+    q\bmod5&4&3&2&1\\
+    \mathcal C(q)&\mathcal C_+&\mathcal C_{\mathrm{ref}}&\Crat&\mathcal C_-\\
+    \rank_{\mathrm{gen}}\Pi_q&6&6&2&6
+ \end{array}
+\]
+特に $q=2$ では全ての $M$ 行が自己閉路であり、
+閉路変形を極大階数の場合に限るとこの成分が抜ける。

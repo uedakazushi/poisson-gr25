@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.94
+2026-12-15 / v0.95
+
+[第2軸と零錐の六件](docs/reproduction/sixfold.md)、[第89平面の三件](docs/reproduction/fivefold.md) を再生成し通常照合した。[標準極限での局所環と階数](notes/sixfold_low_complete.md) は既存の同時積分定理を使う。[楕円型の葉と中心](notes/sixfold_low_hecke.md) および行列式の被約性は本文で証明する。
 
 [六様体の六件](docs/reproduction/sixfold.md)、[五様体の第89平面の二件](docs/reproduction/fivefold.md)、[線形切断に由来する二件](docs/reproduction/linear-sections.md) の検証器を追加した。巡回極限での全次数の結論は有限検査と行の制限・復元を合わせて導く。正則な射影トーラスの六十八組は、六十七組の標準基底計算と一組の明示構成による。
 
