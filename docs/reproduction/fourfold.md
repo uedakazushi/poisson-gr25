@@ -1,6 +1,14 @@
 # 四様体の再現手順
 
-2026-12-15 / v0.99
+2026-12-15 / v0.100
+
+## 非 Gaussian 三次補正の被約被覆
+
+~~~sh
+python scripts/verify_fourfold_cubic_cover.py
+~~~
+
+標準 Python で [線形代数による被覆](../../notes/fourfold_cubic_cover.md) の [証明書](../../certificates/fourfold_cubic_cover.json) を検算する。再生成には --write を付ける。
 
 ## 純二次と純三次の線形代数
 

@@ -1,0 +1,247 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.100
+\section{正規化のトーラスと逆形式の自由度}
+\label{sec:sixfold-normal-torus}
+
+$X$ を Picard 数一、次元 $2n\ge4$ の複素有理斉次多様体とする。
+$D$ は既約被約な反標準因子、$(X,D)$ は対数的標準、
+$F_D\ne\varnothing$ と仮定する。$X$ 上の $D$ の安定化群は有限である。
+一方、正規化では二枝の貼合せを忘れることで新たな対称性が現れうる。
+以下ではこの対称性を逆形式の変化に結び付ける。
+
+第\ref{sec:sixfold-prime-residues}節と同じく $\nu:N\to D$ を正規化、
+$B$ を導手因子、$Y$ を $N$ の滑らかな射影的解消とする。
+$H$ は $X$ の豊富な生成元、$H_N=\nu^*(H|_D)$ とする。
+\[
+ \begin{gathered}
+ T=\operatorname{Aut}(N,B,H_N)^\circ,\qquad
+ d=1+\dim T,\qquad q=h^0(Y,\Omega_Y^1),\\
+ h=h^0(N,\Omega_N^{[1]}(\log B)),\qquad
+ m=\dim L_D,\qquad r=1+\dim\mathcal D(X,D).
+ \end{gathered}
+\]
+自己同型は直線束の同型類を保つものとし、対数一形式は
+対が単純正規交差である開集合から反射的に延長する。
+第\ref{sec:sixfold-prime-residues}節の通常二重点の記述、
+定理\ref{thm:sixfold-prime-residues}と命題\ref{prop:sixfold-prime-weights}の
+留数と重みの証明はこの場合にも使える。必要な消滅は
+Schubert 細胞分解で従い、$[D]$ は $H^2(X,\Q)$ を生成する。
+外冪は $n$ 乗、最高 Hodge 次数は $2n$ に替える。
+
+\begin{theorem}\label{thm:sixfold-normal-torus}
+$T$ はトーラスであり、次が成り立つ。
+\[
+       q\le m\le h\le d\le 2n-q,\qquad d-h\in\{0,1\}.
+\]
+$Y$ の Albanese 写像は全射である。また
+\[
+   n\le r\le2n,\qquad q\le 2n-r,\qquad
+   r=2n\ \Longleftrightarrow\ q=0 .
+\]
+$r=n$ と $m=q$ は同値であり、この場合 $q=m=h=d\le n$ となる。
+
+より詳しく、$U=X\setminus D$ とし、$L_D=F^2H^2(U,\C)$ において
+\[
+ L_3=L_D\cap W_3,\qquad L_4=L_D\cap\overline{L_D}
+\]
+と置くと $L_D=L_3\oplus L_4$ である。
+逆形式の非退化性を判定する $n$ 次式はこの分解について
+双次数 $(2n-r,r-n)$ を持つ。
+\end{theorem}
+
+\begin{proof}
+\paragraph{法線方向を加えた作用。}
+$N$ の余次元二以上を除き、$D$ の滑らかな点と二枝の通常交差だけを使う。
+この開集合上で一つの枝の法束は
+\[
+      M=\nu^*(\OO_X(D)|_D)\otimes\OO_N(-B)
+\]
+である。二枝の方程式を $x,y$ として $x=0$ の枝を選べば、
+全方程式 $xy$ のもう一つの因子が $B$ を切る。
+$\mathcal E$ を $M$ の零切断を除いた束 $M^\times$ 上の
+ファイバー倍率不変で $B$ の逆像に接するベクトル場の層とする。
+これは $N$ の上記開集合上の対数 Atiyah 列
+\[
+       0\to\OO_N e\to\mathcal E\to T_N(-\log B)\to0
+\]
+を持つ。$e$ はファイバーの Euler 場である。
+枝上に制限した $X$ の対数接束は $\mathcal E$ に一致する。
+局所枠 $x\partial_x,y\partial_y,\partial_{z_j}$ で最初を $e$ に替えればよく、
+$x'=u x$ による双対枠の変更は $d\log x'=d\log x+d\log u$ である。
+これは法線座標の変更と一致し、エタール局所の同一視が降りる。
+従って $\gamma\in L_D$ は $\mathcal E$ 上に交代形式 $\widehat\gamma$ を与え、
+$\iota_e\widehat\gamma$ は通常の留数である。
+$\omega^n\ne0$ なら $\widehat\omega$ はこの開集合の全点で非退化である。
+実際、$\omega^n$ は $K_X(D)$ の消えない切断である。
+
+$M$ の代わりに $\nu^*(\OO_X(D)|_D)$ を用いても、
+$B$ に接する場にはイデアル $\OO_N(-B)$ への自然な作用があるので
+同じ列を得る。後者の直線束は $H_N$ の正冪である。
+従って $\mathfrak a=H^0(\mathcal E)$ は $T$ の元とこの正冪への持上げの組がなす
+群の単位成分 $\widetilde T$ の Lie 代数である。
+実際、持上げは局所的に導分と一つの正則関数で与えられ、
+正規性で全体へ延びる。$B$ の被約イデアルの保存は各成分の一般点で判定できる。
+逆にそのような導分と持上げは双対数上の対と直線束の自己同型を与える。
+正冪の保存と $H_N$ の保存は単位成分では同値である。
+差は所定の次数の捩れであり標数零で離散的だからである。
+持上げの核は定数倍なので $\dim\mathfrak a=d$ である。
+
+偏極を保つ群は十分高い冪による埋込みを使えば線形代数群である。
+$K_N+B\sim0$ の体積形式と対数的標準性により、
+定理\ref{thm:sixfold-divisor-lc}の証明と同じく非自明な加法群は作用できない。
+実際、加法群は体積を保ち、一般軌道に横断的な切片との積に引き戻せば
+無限遠に二重極を生じる。ゆえに $T$ もその乗法群による拡大 $\widetilde T$ も
+トーラスである。$M$ への作用は $B$ のイデアルを用いて得られ、
+一般点での軌道次元は $d$ である。
+例えば十分豊富な偏極による $N$ の対角表示で、
+恒等的に零でない座標が全て非零の開集合の安定化群は作用の核である。
+法線の倍率を加えても同じ結論となる。
+
+$\widehat\omega$ で $\mathcal E$ とその双対を同一視する。
+双対列の大域切断を取ると
+\[
+ 0\to H^0(N,\Omega_N^{[1]}(\log B))
+ \longrightarrow H^0(\mathcal E^\vee)\xrightarrow{\ \mathrm{ev}_e\ }\C .
+\]
+従って $d-h=0,1$ であり、留数定理から $q\le m\le h$ である。
+しかも左辺の独立な切断は関数体上でも独立である。
+実際、それらに対応する $\mathfrak a$ の元が一般点で独立である。
+特に $q$ 個の独立な正則一形式の外積は非零なので Albanese 写像は全射となる。
+トーラス軌道は有理的なので Albanese 写像で点に移る。
+従って $q\le\dim N-\dim T=2n-d$ である。
+
+\paragraph{外冪の双次数。}
+$H^2(U)$ の重み三の型は $(2,1),(1,2)$、重み四の型は $(2,2)$ である。
+従って $L_3$ とその共役は重み三を直和に分け、$\dim L_3=q$ である。
+重み四の次数商の任意の元を $F^2$ と $\overline{F^2}$ にそれぞれ持ち上げ、
+差をこの直和で分解して補正すれば共通の持上げが一意に得られる。
+これで $L_D=L_3\oplus L_4$ が従う。
+
+$L_3$ から $i$ 個、$L_4$ から $n-i$ 個を取った積は
+\[
+             F^{2n}\cap \overline{F^{2n-i}}\cap W_{4n-i}
+\]
+に入る。これが非零なら重み $4n-i$ の次数商で消えない。
+実際、それより低い純重みでは最初の二条件を同時に満たせない。
+他方、命題\ref{prop:sixfold-prime-weights}の最高留数の計算から
+$F^{2n}H^{2n}(U)$ は一次元で、その非零元の重みは $2n+r$ である。
+よって $i=2n-r$ となり、双次数と $n\le r\le2n$ を得る。
+
+\paragraph{トーラス方向の縮約と重み。}
+$\widehat\gamma$ は $M^\times$ 上で $\widetilde T$ 不変である。
+実際、任意の $v\in\mathfrak a$ による縮約は $\mathcal E^\vee$ の大域切断となり、
+$\widehat\omega$ で移せば再びトーラスの場である。
+不変性自体は次のように対数性から確認できる。
+$N$ の $T$ による有理商の滑らかな射影的模型を $S$ とする。
+有理商定理 \cite[Theorem 1.1]{BGR17} と分裂トーラスの体上の
+主等質空間が自明なことから、同変双有理表示
+\[
+                 M^\times \sim \widetilde T\times S
+\]
+を取れる。$M$ は $B$ を除いて使えば足りる。
+$Y$ は $T\times S$ に双有理なので $S$ の正則一形式の空間は
+$Y$ のそれと同じである。
+
+対数的解消 $X'\to X$ の上で $Y$ を $D$ の狭義変換とする。
+$\gamma$ は解消上対数的であるから、$Y$ の法束を射影直線束に完備化し、
+零、無限遠と他の境界成分との交叉の逆像を境界に取れば、
+$\widehat\gamma$ はその上で対数的となる。
+実際、局所方程式 $x$ に対する $d\log x$ を法線座標の対数微分に替え、
+残る対数微分と係数を $Y$ に制限すればよい。
+従って適当な滑らかな稠密開集合 $S^0\subset S$ に対して
+$(\PP^1)^d\times S^0$ 上でトーラス境界に沿う対数形式となる。
+有理写像は固有な模型への写像として各素因子の一般点で定義され、
+対数微分の引戻しは対数的である。内部は同変表示を
+積全体で正則な同型となるよう縮めて使える。
+ここで $B$ の外の $N_{\mathrm{reg}}$ 上で $\widehat\gamma$ は正則に延びる。
+除いた部分は余次元二以上であり、$B$ の外では法束は偏極の正冪だからである。
+この開集合は作用で保たれる。
+$(\PP^1)^d$ の対数余接束は指標の対数微分を枠に持ち、
+係数はこの固有な因子上で定数なので不変性が従う。
+
+従ってトーラスの各座標の Euler 場 $v$ での縮約は
+その座標の零での留数を残りの積から引き戻したものである。
+この操作には次の二つの性質がある。
+\[
+ \begin{array}{ll}
+ \gamma\in L_3 &: \iota_v\widehat\gamma\in H^0(S,\Omega_S^1),\\
+ \gamma\in L_4 &: [\iota_v\widehat\gamma]\in
+       F^1\cap\overline{F^1}\subset H^1(\widetilde T\times S^0,\C).
+ \end{array}
+\]
+いずれも引戻しを省略している。
+
+これを混合 Hodge 構造の射で確かめる。
+$X^\circ=X\setminus\operatorname{Sing}D$ とし、
+$X^\circ\times\A^1_t$ の $D_{\mathrm{reg}}\times\{0\}$ に沿う吹上げから
+中央ファイバーと $D_{\mathrm{reg}}\times\A^1$ の狭義変換を除く。
+残った中央の例外因子は $M^\times|_{D_{\mathrm{reg}}}$ で、補集合は
+$U\times\mathbb G_m$ である。この因子に沿って
+$d\log t\wedge\gamma$ の留数を取ると $\widehat\gamma$ となる。
+実際、$x=t z$ と代入すると $d\log x$ の $d\log t$ 部分は消える。
+カップ積と留数の Tate 捻りが相殺するので
+$H^2(U)$ からこの例外因子の $H^2$ への射を得る。
+上で加えた余次元二以上の集合を滑らかな周囲から除いても $H^2$ は変わらない。
+積に制限してさらに座標零で留数を取れば、重みは二、
+両 Hodge 添字は一ずつ下がる。従って第一の場合は
+$W_1\cap F^1$、第二の場合は $F^1\cap\overline{F^1}$ に入る。
+前者は滑らかな射影的完備化から来る正則一形式である。
+これらの等式は形式自身についても使える。
+実際、$S$ の境界を解消すれば、上の固有な模型への有理写像で
+対数性は各素因子の一般点で保たれ、座標零での留数も対数形式である。
+従って対数 Hodge--de Rham 退化によって類への写像が単射である。
+以上は $v$ について線形に全ての $\mathfrak a$ で成り立つ。
+
+\paragraph{必要な重み三の因子数。}
+$\omega=\omega_3+\omega_4$ を非退化とする。
+$\widehat\omega$ との縮約で $Y$ の正則一形式に移る
+$\mathfrak a$ の部分空間を $K$ とすると、最初の同一視から $\dim K=q$ である。
+上の二つの性質と $W_1\cap F^1\cap\overline{F^1}=0$ より
+\[
+       \iota_K\widehat\omega_4=0,\qquad
+       \widehat\omega_3(\mathfrak a,\mathfrak a)=0 .
+\]
+従って $\widehat\omega^n$ に $K$ の基底を挿入すると、
+各ベクトルは相異なる $\widehat\omega_3$ に入る必要がある。
+一般点での独立性と非退化性からこの縮約は非零である。
+双次数以外の積は $X$ で既に零であり、法線への制限も外積を保つから
+$q\le 2n-r$ となる。$q=0$ なら $L_3=0$ より $r=2n$ である。
+
+最後に $r=n$ なら $\omega_3$ だけでも非退化である。その縮約で
+$\mathfrak a$ は $S$ の正則一形式の空間に単射となるので $d\le q$ を得る。
+逆に $m=q$ なら $L_4=0$ で $r=n$ である。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-normal-torus}
+$X=\Gr(2,5)$ とする。$h^0(N,H_N)=10$ なら $m=1$ であり、
+退化因子から非零倍を除いて一意に復元できる。
+切断数によらず $r=4,5$ では $1\le q\le6-r$ かつ $m>q$ である。
+\end{corollary}
+\begin{proof}
+十切断が全空間なら $T$ の作用は $D\subset\PP^9$ を保つ射影変換を誘導する。
+この表現は正規化の双有理性から忠実である。
+$D$ は五次切断なのでそれを含む二次式は $X$ を含み、
+Plücker 二次式は $X$ を切り出す。従って $T$ は
+定理\ref{thm:sixfold-divisor-lc}の有限群に入り、自明である。
+残りは定理\ref{thm:sixfold-normal-torus}による。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-regular-residue-unique}
+$X=\Gr(2,5)$ で既約被約な対数的標準退化因子を固定する。
+一つでも逆形式の全二重留数が零なら、
+逆形式は非零倍を除き一意で $q=h=m=d=1$ である。
+この条件は $r=3$ と同値である。
+特に四次元特異成分の全てで二枝が非分裂ならこの結論が成り立つ。
+\end{corollary}
+\begin{proof}
+二重留数が全て零なら、系\ref{cor:sixfold-prime-nonsplit}の証明により
+留数は解消上で正則である。従ってこの逆形式は $L_3$ に入るから
+$r=3$ である。逆も定理\ref{thm:sixfold-normal-torus}と
+命題\ref{prop:sixfold-prime-weights}の Gysin 列による。
+このとき $q=h=m=d$ である。
+アフィン軌道が閉でなければ系\ref{cor:sixfold-nonclosed-capture}、
+正規なら定理\ref{thm:sixfold-prime-normal}、
+楕円型 $\Pi_1,\Pi_3,\Pi_4$ なら定理\ref{thm:low-inverse}から $m=1$ である。
+残りは定理\ref{thm:low-five-trace-quintic}と
+命題\ref{prop:low-five-albanese}から $q\le6-5=1$ となる。
+\end{proof}

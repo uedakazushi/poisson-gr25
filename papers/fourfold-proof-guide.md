@@ -1,6 +1,8 @@
 # 四様体の被約分類を読むための証明案内
 
-2026-12-15 / v0.99
+2026-12-15 / v0.100
+
+[非 Gaussian 三次の低次補正](sections/fourfold-cubic-cover.tex) の被約被覆は [線形代数の証明書](../certificates/fourfold_cubic_cover.json) で短縮できる。個別の四次成分への帰属と非被約構造には詳細版を使う。
 
 [最高次数二](sections/fourfold-quadratic-cover.tex) では Jacobi 二次式の一次式倍と Gaussian 最高項の補正を用いる。[純三次の行空間と列空間](sections/fourfold-pure-cubic-short.tex) では五つの小行列の核だけで代表が決まる。三次の低次補正と非被約性については詳細版を用いる。
 

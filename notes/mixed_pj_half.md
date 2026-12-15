@@ -1,6 +1,6 @@
 # PJ半方向の全局所問題と正重み五枝
 
-2026-12-15 / v0.86
+2026-12-15 / v0.100
 
 ## 再開点と確定範囲
 
@@ -79,7 +79,7 @@ P1/P2も全五変数族がCstdへ入る（`prop:pj-half-all-linear-standard`）�
 この二次式から全高次idealや第二枝を結論しない。詳細と再開方法は `notes/mixed_pj_half_standard.md`。
 ただし `prop:pj-half-boundary-lines` の実Poisson直線により、両標本にはCstdとは異なる成分も通ることを証明した。
 その非零直線点はG/H軌道21/22・全接27、全5法変数の唯一二次障害が平方なので、追加成分の次元は26以下である。
-s2側には三次四パラメータ族から別の26次元成分C_(26,Ga³,2)^(2,3)を認証した（`notes/mixed_pj_half_two_component.md`）。全族上の第五法方向の多項式一次厚みにより、s2の全完成局所環はC[[u1,…,u26,d]]/(d²)と決まり、通過成分は唯一、一般重複度は2である。s1側にも有理四変数族から別の26次元成分C_(26,Ga³,1)^(2,3)を認証した。二つの型(2,3)成分はproper incidenceで分離する。[s1 の全二重環と通過成分の唯一性](sixfold_local_completion.md)も決定した。[q30 の第二の成分](sixfold_q30_new_component.md)と[三点の二成分](sixfold_ga3_three_points.md)を含め、[全体の成分数の下界は187](topics/sixfold.md)である。
+s2側には三次四パラメータ族から別の26次元成分C_(26,Ga³,2)^(2,3)を認証した（`notes/mixed_pj_half_two_component.md`）。全族上の第五法方向の多項式一次厚みにより、s2の全完成局所環はC[[u1,…,u26,d]]/(d²)と決まり、通過成分は唯一、一般重複度は2である。s1側にも有理四変数族から別の26次元成分C_(26,Ga³,1)^(2,3)を認証した。二つの型(2,3)成分はproper incidenceで分離する。[s1 の全二重環と通過成分の唯一性](sixfold_local_completion.md)も決定した。[q30 の第二の成分](sixfold_q30_new_component.md)と[三点の二成分](sixfold_ga3_three_points.md)を含め、[全体の成分数の下界は188](topics/sixfold.md)である。
 さらに `thm:pj-half-singular-capture` により、r1/r2ではCstd自身は滑らかな唯一の27次元成分であり、
 他の全成分は対応する非零直線点s1/s2を含む。逆も成り立つ。
 従ってr2を通る全成分はCstdと第二型(2,3)成分の正確な二つである。r1の非標準成分分類はs1の全5法変数問題へ厳密に帰着する。

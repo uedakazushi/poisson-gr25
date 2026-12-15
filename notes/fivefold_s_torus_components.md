@@ -1,12 +1,12 @@
 # S=ker(bρ) を一般安定化群に持つ新たな二成分
 
-2026-12-15 / v0.99
+2026-12-15 / v0.100
 
 ## 確定した結果
 
 既存の C15_brho とは別に、同じ二次元トーラス S を一般連結G/H安定化群とする **二つの十五次元大域成分** C15_S1, C15_S2 を認証した。両者は一般に被約・正則、一般G/H軌道次元13/14。各々の通常定数交叉は全W0で、Q000とq*を含む。
 
-原稿の系 cor:fivefold-fortytwo-components は、このノートの二成分と基礎40成分からなる部分集合を扱う。[P1を含む第三成分](fivefold_p1_complete_local.md)・[S4/S5](fivefold_s_fixed_decomposition.md)・[短根の成分](fivefold_ab_component.md) などを合わせた [認証済み222成分](topics/fivefold.md) の次元分布は 21,18×2,17×8,16×17,15×80,14×114 である。一般階数四の218成分中正確に204成分がq*を通り、全222成分のうちQ000を含むものは正確に170個、全W0を含むものは150個である。q*での形式枝数は少なくとも255である。
+原稿の系 cor:fivefold-fortytwo-components は、このノートの二成分と基礎40成分からなる部分集合を扱う。[P1を含む第三成分](fivefold_p1_complete_local.md)・[S4/S5](fivefold_s_fixed_decomposition.md)・[短根の成分](fivefold_ab_component.md) などを合わせた [認証済み223成分](topics/fivefold.md) の次元分布は 21,18×2,17×8,16×17,15×81,14×114 である。一般階数四の219成分中正確に205成分がq*を通り、全223成分のうちQ000を含むものは正確に171個、全W0を含むものは151個である。q*での形式枝数は少なくとも256である。
 
 証明の正本は [fivefold-s-torus-components.tex](../papers/sections/fivefold-s-torus-components.tex)：`thm:fivefold-s-two-new-components`、`prop:fivefold-s-new-constant-intersections`、`cor:fivefold-fortytwo-components`。
 

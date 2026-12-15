@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.99
+2026-12-15 / v0.100
+
+[八開軌道からの延長](docs/reproduction/sixfold.md)、[第19固定平面の非正の層](docs/reproduction/fivefold.md)、[四様体の三次補正](docs/reproduction/fourfold.md) の四証明書を再生成・照合した。[正規化と安定軌道の定理](notes/sixfold_normal_torus.md) は本文の幾何学的論証を用いる。
 
 [六様体の三検証器](docs/reproduction/sixfold.md)、[五様体の第18・19固定平面](docs/reproduction/fivefold.md)、[四様体の二次と三次](docs/reproduction/fourfold.md) を実行した。四件の証明書を再生成して通常照合し、残る三件は既存表の再集計と多項式・小行列の直接計算である。[狭義半安定点の構造定理](notes/sixfold_strict_semistable.md) に使う第一軸の排除は本文で証明する。
 

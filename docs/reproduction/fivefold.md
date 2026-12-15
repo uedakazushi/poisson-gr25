@@ -1,6 +1,6 @@
 # 五様体の再現手順
 
-2026-12-15 / v0.99
+2026-12-15 / v0.100
 
 ## 第85–87・89・90平面
 
@@ -26,9 +26,11 @@ python scripts/verify_fivefold_fixed_101.py
 python scripts/verify_fivefold_fixed_100.py
 python scripts/verify_fivefold_fixed_100_lower.py
 python scripts/verify_fivefold_fixed_111.py
+python scripts/verify_fivefold_fixed_111_quartic.py
+python scripts/verify_fivefold_fixed_111_zero.py
 ~~~
 
-通常実行で既存の JSON と照合し、`--write` で再生成する。SymPy、python-flint、Singular を用いる。[第85平面の全除外と隣の二平面](../../notes/fivefold_plane_eightyfive.md) ではグラフの閉包の被覆、追加トーラスと全次数の横断変形を検証する。[第86・87平面](../../notes/fivefold_plane_lower.md) では正の層が零の場合を扱い、[証明書](../../certificates/fivefold_plane_lower.json) と原稿から新しい七成分を得る。[第89・90平面](../../notes/fivefold_plane_ninety.md) では複体と Lie 括弧の係数条件を検証する。[第90平面の旗](../../notes/fivefold_plane_lie.md) では [78候補への絞り込み](../../certificates/fivefold_plane_lie.json) を照合する。[第86・87平面の尽性](../../notes/fivefold_plane_upper.md) と [第90平面の指標二軌道](../../notes/fivefold_plane_open.md) で、[二成分](../../certificates/fivefold_plane_upper.json) と [十四成分](../../certificates/fivefold_plane_open.json) を追加した。さらに [四つの定数交叉](../../notes/fivefold_plane_values.md) と [残る二指標](../../notes/fivefold_plane_closed.md) から、十四次元成分を一つ加え、認証した全成分の二点の通過を決定した。[第89平面の二次のアンカー](../../notes/fivefold_plane_algebroid.md) では六十一グラフの被覆と除外を検査し、[三次のアンカー](../../notes/fivefold_plane_anchor.md) では全定数空間を含む十四次元成分を一つ加えた。[二次の尽性](../../notes/fivefold_plane_quadratic.md) を検証し、[高々一次](../../notes/fivefold_plane_affine.md) と [三単根型](../../notes/fivefold_plane_fermat.md) から三成分を加える。[第89平面の例外値](../../notes/fivefold_plane_fermat_fibers.md) と [点固定の十五平面](../../notes/fivefold_fixed_planes.md) でさらに六成分を加える。[第15固定平面](../../notes/fivefold_fixed_short_root.md) と [第17固定平面](../../notes/fivefold_fixed_113.md) からさらに三成分を得る。[第16固定平面](../../notes/fivefold_fixed_101.md) では全候補を除き、[第18固定平面の正の層](../../notes/fivefold_fixed_100.md) から六成分を加える。[第18固定平面の非正の層](../../notes/fivefold_fixed_100_lower.md) を解き、[第19固定平面の正の層](../../notes/fivefold_fixed_111.md) からは二成分を得る。
+通常実行で既存の JSON と照合し、`--write` で再生成する。SymPy、python-flint、Singular を用いる。[第85平面の全除外と隣の二平面](../../notes/fivefold_plane_eightyfive.md) ではグラフの閉包の被覆、追加トーラスと全次数の横断変形を検証する。[第86・87平面](../../notes/fivefold_plane_lower.md) では正の層が零の場合を扱い、[証明書](../../certificates/fivefold_plane_lower.json) と原稿から新しい七成分を得る。[第89・90平面](../../notes/fivefold_plane_ninety.md) では複体と Lie 括弧の係数条件を検証する。[第90平面の旗](../../notes/fivefold_plane_lie.md) では [78候補への絞り込み](../../certificates/fivefold_plane_lie.json) を照合する。[第86・87平面の尽性](../../notes/fivefold_plane_upper.md) と [第90平面の指標二軌道](../../notes/fivefold_plane_open.md) で、[二成分](../../certificates/fivefold_plane_upper.json) と [十四成分](../../certificates/fivefold_plane_open.json) を追加した。さらに [四つの定数交叉](../../notes/fivefold_plane_values.md) と [残る二指標](../../notes/fivefold_plane_closed.md) から、十四次元成分を一つ加え、認証した全成分の二点の通過を決定した。[第89平面の二次のアンカー](../../notes/fivefold_plane_algebroid.md) では六十一グラフの被覆と除外を検査し、[三次のアンカー](../../notes/fivefold_plane_anchor.md) では全定数空間を含む十四次元成分を一つ加えた。[二次の尽性](../../notes/fivefold_plane_quadratic.md) を検証し、[高々一次](../../notes/fivefold_plane_affine.md) と [三単根型](../../notes/fivefold_plane_fermat.md) から三成分を加える。[第89平面の例外値](../../notes/fivefold_plane_fermat_fibers.md) と [点固定の十五平面](../../notes/fivefold_fixed_planes.md) でさらに六成分を加える。[第15固定平面](../../notes/fivefold_fixed_short_root.md) と [第17固定平面](../../notes/fivefold_fixed_113.md) からさらに三成分を得る。[第16固定平面](../../notes/fivefold_fixed_101.md) では全候補を除き、[第18固定平面の正の層](../../notes/fivefold_fixed_100.md) から六成分を加える。[第18固定平面の非正の層](../../notes/fivefold_fixed_100_lower.md) を解き、[第19固定平面の正の層](../../notes/fivefold_fixed_111.md) からは二成分を得る。非正の層では [四次式非零](../../notes/fivefold_fixed_111_quartic.md) を除外し、[四次式零](../../notes/fivefold_fixed_111_zero.md) から一成分を得る。
 
 ## 第81・84・88平面
 
@@ -37,7 +39,7 @@ python scripts/verify_fivefold_plane_eightyfour.py
 python scripts/verify_fivefold_plane_eightyone.py
 ~~~
 
-いずれも --write で再生成する。SymPy、python-flint と Singular を用いる。[第84・88平面](../../certificates/fivefold_plane_eightyfour.json) は三つの切片の27表示の被覆、高トーラスまたは弧による除外、横断長13と通常定数交叉を検証する。[第81平面](../../certificates/fivefold_plane_eightyone.json) は二層の58表示、48個の横断変形、重複と障害の階数、定数評価を検証する。一般点への移行と第70平面の二枝を含めた合計255枝以上の根拠は [原稿](../../papers/poisson-gr25.tex) の系 cor:fivefold-twohundredtwentytwo-components と系 cor:fivefold-twohundredtwenty-components による。
+いずれも --write で再生成する。SymPy、python-flint と Singular を用いる。[第84・88平面](../../certificates/fivefold_plane_eightyfour.json) は三つの切片の27表示の被覆、高トーラスまたは弧による除外、横断長13と通常定数交叉を検証する。[第81平面](../../certificates/fivefold_plane_eightyone.json) は二層の58表示、48個の横断変形、重複と障害の階数、定数評価を検証する。一般点への移行と第70平面の二枝を含めた合計256枝以上の根拠は [原稿](../../papers/poisson-gr25.tex) の系 cor:fivefold-twohundredtwentythree-components と系 cor:fivefold-twohundredtwentytwo-components による。
 
 ## せん断型の第66・74平面の比較と第75・78平面の全判定
 
@@ -77,7 +79,7 @@ python scripts/verify_fivefold_plane_pivots.py
 
 ## 二元形式、正則平面と二つの特殊点
 
-[全体の集計](../../notes/topics/fivefold.md) は 21,18×2,17×8,16×17,15×80,14×114 の222成分である。q* を正確に204成分、Q000 を正確に170成分が通り、150成分が全 W₀ を含む。q* の形式枝数は255以上となる。
+[全体の集計](../../notes/topics/fivefold.md) は 21,18×2,17×8,16×17,15×81,14×114 の223成分である。q* を正確に205成分、Q000 を正確に171成分が通り、151成分が全 W₀ を含む。q* の形式枝数は256以上となる。
 
 Python、python-flint、SymPy と PATH 上の Singular を用いる。既存の平面除外を照合し、続く12件を実行する。各検証器の --write は certificates 内の対応する JSON を作り、通常実行は再計算して照合する。assert を無効にしない。
 
@@ -338,9 +340,9 @@ python scripts/verify_fivefold_rank_two_tori.py
 
 [検証器](../../scripts/verify_fivefold_rank_two_tori.py) は [証明書](../../certificates/fivefold_rank_two_tori.json) と有理数上で照合する。三族の全偏極括弧、標本の全Jacobi微分階数111、G・H・表示込みの各階数13・14・15、定数評価階数10、指標と短根の二元四次式を調べる。生成時のみ `--write` を付ける。大域成分の区別には [原稿](../../papers/sections/fivefold-rank-two-tori.tex) の正規化群の議論も必要である。
 
-[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はq*の全33相対137式と全29正模型、一般階数四の218成分中204成分の通過と14成分の非通過、L′の通常交叉Ξ8、Ω8のrank4全軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
+[再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、実際の確認範囲を記す。現行の重点はq*の全33相対137式と全29正模型、一般階数四の219成分中205成分の通過と14成分の非通過、L′の通常交叉Ξ8、Ω8のrank4全軌道である。E全例外層と既存の全局所環も保持する。必要課題から手順を選び、全検証器の一括再実行を再開条件にしない。
 
-[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、認証済み222成分と全局所環を踏まえ、Q000外の定数層を含む成分捕捉と残る全正fiberを調べることである。Q000の局所次元18〜24はその点での結果であり、新16二成分はこの点を含まずq*を含む。全尽性は未決。
+[課題別ノート](../../notes/topics/fivefold.md) を参照する。全126方向の内在的Jacobiを使う。現在の第一課題は、認証済み223成分と全局所環を踏まえ、Q000外の定数層を含む成分捕捉と残る全正fiberを調べることである。Q000の局所次元18〜24はその点での結果であり、新16二成分はこの点を含まずq*を含む。全尽性は未決。
 
 ## q* の次元18と追加の二成分
 
@@ -516,7 +518,7 @@ python scripts/verify_fivefold_p1_complete_local.py
 
 正本は [閉条件](../../notes/fivefold_p1_component_exclusions.md)、[S1/S2](../../notes/fivefold_s_torus_components.md)、[P1全環・S3](../../notes/fivefold_p1_complete_local.md)。作用のsimilitude係数を含む正確な式はΓ_i=t^(1−w_i)(h^−*B(t))_i。独立なチャートLie微分・極消滅・全係数極限も照合した。
 
-全局所次元15から全二法環を(uv,v²)と認識する証明、準素分解(v)∩(u,v)²、nil・深さ・Fittingの帰結は本文に置く。認証済み222成分のうちQ000通過は正確に170、全W0包含は正確に150。一般階数四の218成分中正確に204成分がq*を通り、全q*形式枝は少なくとも255。P1の唯一の通過成分はS3であり、b*の通過成分は正確6、p_a・p_oでは正確7。b*の全準素分解は末尾に示す。p_a と p_o の全準素構造は未決である。
+全局所次元15から全二法環を(uv,v²)と認識する証明、準素分解(v)∩(u,v)²、nil・深さ・Fittingの帰結は本文に置く。認証済み223成分のうちQ000通過は正確に171、全W0包含は正確に151。一般階数四の219成分中正確に205成分がq*を通り、全q*形式枝は少なくとも256。P1の唯一の通過成分はS3であり、b*の通過成分は正確6、p_a・p_oでは正確7。b*の全準素分解は末尾に示す。p_a と p_o の全準素構造は未決である。
 
 ## Ga型の全一般環・六次定数交叉・P1の入力
 
@@ -534,7 +536,7 @@ python scripts/verify_fivefold_qstar_p1_local.py
 | `brho_constants` | 全8変数評価恒等式、全L生成部分群の相対不変性、rank9 minor、六次式・正規化の三関係・導手商・Hilbert級数・q*の二点を確認。既約性・全正規化・導手・成分全体の形式枝下界には本文の平滑Pfaffian写像、grade2、Euler次数零延長、excellent性を併用 |
 | `qstar_p1_local` | P1全接16・H14、評価Pfaffian(-10,4,-2,10,2)とΨ=−320、全14軌道変数を許したPoisson直線の係数から1を作る33項有理線形結合、Ga²固定全27方向の接核7・法像0を確認。C15_brho非帰属は全評価閉条件による。この検証器単独は非線形曲線や全環を扱わず、上のp1_complete_localと本文で決定する |
 
-正本は [Ga型全一般環](../../notes/fivefold_qstar_negative_local.md)、[S型定数交叉と形式枝](../../notes/fivefold_brho_constants.md)、[P1排除](../../notes/fivefold_qstar_p1_local.md)。この三検証器に対応する基礎40成分ではQ000通過36・全W0包含31となる。現行222成分の個数は冒頭に記し、全Poissonの形式枝数と大域成分数を区別する。
+正本は [Ga型全一般環](../../notes/fivefold_qstar_negative_local.md)、[S型定数交叉と形式枝](../../notes/fivefold_brho_constants.md)、[P1排除](../../notes/fivefold_qstar_p1_local.md)。この三検証器に対応する基礎40成分ではQ000通過36・全W0包含31となる。現行223成分の個数は冒頭に記し、全Poissonの形式枝数と大域成分数を区別する。
 
 ## 境界の全閉切片・二つの新15成分・八次障害
 
@@ -556,7 +558,7 @@ python scripts/verify_fivefold_qstar_boundary_octics.py
 | `boundary_p1` | S=ker(bρ)の全三族Jacobi、全正則標本の接15・G13/H14、族込みrank15、トーラス表現による既知型からの分離、定数評価と全Euler収縮によるq*包含を確認。この検証器単独では通常交叉の正確なidealを扱わない。後述brho_constantsで決定し、qstar_p1_localでP1を排除する。全有限群は未決 |
 | `boundary_octics` | 全九法8jetの重み1ブロックを全単項式倍で閉じ、13524×720のexact Macaulay行列の階数656と初期単項式x0^4 x7 x8³を認証。K6にこの一式を加えたidealの根基は五つの二平面の交叉。全8次初期idealや全接錐の同定ではない |
 
-正本は [全閉切片](../../notes/fivefold_qstar_boundary_zero.md)、[二実曲面](../../notes/fivefold_qstar_boundary_groups.md)、[新Ga成分](../../notes/fivefold_qstar_boundary_negative_geometry.md)、[新S成分](../../notes/fivefold_qstar_boundary_p1.md)、[八次障害](../../notes/fivefold_qstar_boundary_local.md)。この群の検証資産は基礎40成分・rank4共通39を支える。追加認証を含む現行全下界は222、q*通過は正確に204、Q000通過は正確に170、全W0包含は150である。既知集合内の通過数と全成分尽性を区別する。
+正本は [全閉切片](../../notes/fivefold_qstar_boundary_zero.md)、[二実曲面](../../notes/fivefold_qstar_boundary_groups.md)、[新Ga成分](../../notes/fivefold_qstar_boundary_negative_geometry.md)、[新S成分](../../notes/fivefold_qstar_boundary_p1.md)、[八次障害](../../notes/fivefold_qstar_boundary_local.md)。この群の検証資産は基礎40成分・rank4共通39を支える。追加認証を含む現行全下界は223、q*通過は正確に205、Q000通過は正確に171、全W0包含は151である。既知集合内の通過数と全成分尽性を区別する。
 
 ## 新14二成分の定数交叉・全群・共通境界
 
@@ -605,7 +607,7 @@ python scripts/verify_fivefold_qstar_open_pencil.py
 | `qstar_open_groups` | 全126作用、法重みと冪単作用、全normalizer係数、Casimir作用。全群の尽性は極大トーラス共役と本文の中心化群計算を用いる |
 | `qstar_open_pencil` | 全EulerからCasimirと五Pfaffian、Grチャート式、有限正規化の消去と行列式ideal、特異台の包含、導手恒等式を計算。正規性・導手逆包含・Stein分解・K_Z.C=1と非Q-Gorenstein性は本文の証明を併用 |
 
-正本は [局所次元](../../notes/fivefold_qstar_open_local.md)・[新14成分](../../notes/fivefold_qstar_open_fourteen.md)・[全群](../../notes/fivefold_qstar_open_groups.md)・[葉閉包](../../notes/fivefold_qstar_open_pencil.md)。新14二成分の通常定数交叉は全W0と認証済みである。現行222成分の定数交叉の判定状況と包含数は冒頭を参照する。p_oの正確次元15とq*の18を区別する。
+正本は [局所次元](../../notes/fivefold_qstar_open_local.md)・[新14成分](../../notes/fivefold_qstar_open_fourteen.md)・[全群](../../notes/fivefold_qstar_open_groups.md)・[葉閉包](../../notes/fivefold_qstar_open_pencil.md)。新14二成分の通常定数交叉は全W0と認証済みである。現行223成分の定数交叉の判定状況と包含数は冒頭を参照する。p_oの正確次元15とq*の18を区別する。
 
 ## 基礎開標本・新17幾何・捕捉閉集合
 
