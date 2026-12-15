@@ -1,4 +1,4 @@
-% 2026-12-15 / v0.100
+% 2026-12-15 / v0.101
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月15日\quad v0.100}
+\date{2026年12月15日\quad v0.101}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -100,7 +100,7 @@ $k(N-k)+1-\gcd(N,r+k)$ である。
 
 四様体のPoissonスキームの被約台を正確三十三個の既約成分で尽くす。
 極大トーラスが直線を保つ全解については三つの次元で各ウェイト部分の一般階数と大域包含先を決定する。
-五様体には少なくとも二百二十三個、六様体には少なくとも百八十八個の全既約成分を認証する。
+五様体には少なくとも二百二十三個、六様体には少なくとも百八十九個の全既約成分を認証する。
 成分性は全接空間と実際のPoisson族の比較から、相異性は群作用の不変量と全normalizerから証明する。
 特に、零pencilと定数評価ファイバーの七次元枝から一般正則十八次元成分を一つずつ、
 非定数境界のトーラス曲線により一般正則十四次元成分を得る。
@@ -268,6 +268,10 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 二十五か二十六であり、後者では楕円曲線の $j$ 不変量が非定数となる。
 既約被約な対数的標準退化因子からの復元には正規化のトーラスを使い、
 全二重留数が零の場合に一意性を得る（系\ref{cor:sixfold-regular-residue-unique}）。
+さらにこの場合、非正規でアフィン軌道が閉なら、
+定理\ref{thm:sixfold-elliptic-classification}により楕円型三族に限る。
+一方、定理\ref{thm:sixfold-cut-line}では同一の非被約退化因子に
+一次元の非同型な構造がある。
 これに対し定理\ref{thm:sixfold-plane-rigid}では滑らかな超平面からの延長を通して
 零錐の中に一般点の安定化群が正次元でトーラス階数零の八成分を構成する。
 定理\ref{thm:sixfold-projective-short}は、アフィン安定化群にトーラスがなく、
@@ -342,8 +346,8 @@ $16,11,10,9^{\times3},8^{\times14},7^{\times13}$。
 $Y_5$ & 少なくとも223成分を認証 &
 $21,18^{\times2},17^{\times8},16^{\times17},15^{\times81},14^{\times114}$。
 系\ref{cor:fivefold-twohundredtwentythree-components}。全尽性は未決。\\[3pt]
-$Y_6$ & 少なくとも188成分を認証 &
-$27^{\times3},26^{\times15},25^{\times29},24^{\times93},23^{\times48}$。
+$Y_6$ & 少なくとも189成分を認証 &
+$27^{\times3},26^{\times15},25^{\times29},24^{\times94},23^{\times48}$。
 定理\ref{thm:main-count}。混合部分の全尽性は未決。\\
 \bottomrule
 \end{tabular}
@@ -1203,6 +1207,7 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fourfold-gaussian-cubic-fibers}
 \input{sections/fourfold-cubic-boundary}
 \input{sections/fourfold-quartic-nonzero}
+\input{sections/fourfold-quartic-high}
 \input{sections/fourfold-quadratic-classification}
 \input{sections/fourfold-nilpotent-corrections}
 \input{sections/fourfold-zero-covariant-corrections}
@@ -2367,6 +2372,11 @@ $q_*$ での形式枝を少なくとも一つ与える。
 定理\ref{thm:fivefold-fixed-111-quartic}からの追加はない。
 \end{proof}
 
+\input{sections/fivefold-fixed-001}
+\input{sections/fivefold-fixed-001-rank-two}
+\input{sections/fivefold-fixed-001-horizontal}
+\input{sections/fivefold-fixed-001-node}
+\input{sections/fivefold-fixed-001-bound}
 \input{sections/fivefold-qstar-open-pencil}
 \input{sections/fivefold-e-resonance}
 \input{sections/fivefold-f-jordan-local}
@@ -2802,6 +2812,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-axis-pencil}
 \input{sections/sixfold-strict-semistable}
 \input{sections/sixfold-cut-fixed}
+\input{sections/sixfold-cut-line}
 \input{sections/sixfold-sl2}
 \input{sections/sixfold-sl2-quotient}
 \input{sections/sixfold-cyclic-interior}
@@ -2858,6 +2869,14 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-stable-complete}
 \input{sections/sixfold-stable-nodes}
 \input{sections/sixfold-stable-ring}
+\input{sections/sixfold-linear-leaves}
+\input{sections/sixfold-stable-kummer}
+\input{sections/sixfold-stable-one-root}
+\input{sections/sixfold-elliptic-ruling}
+\input{sections/sixfold-elliptic-exclusion}
+\input{sections/sixfold-elliptic-planes}
+\input{sections/sixfold-elliptic-lattice}
+\input{sections/sixfold-elliptic-scroll}
 \input{sections/sixfold-heisenberg-singular}
 \input{sections/pure-twenty}
 \input{sections/pure-exhaustiveness}
@@ -2920,7 +2939,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 六様体については全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-純二表現内の被約部分を完全に分類し、全Poissonスキームの188個の相異なる成分を明示した。
+純二表現内の被約部分を完全に分類し、全Poissonスキームの189個の相異なる成分を明示した。
 純部分の20次元成分$\mathcal D_{20}$は
 $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
@@ -3126,7 +3145,7 @@ $crs=0$ 境界、二つの $K$ 由来十六次元成分の全有限群、
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
 \item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、
-$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合186成分または新しい族へ対応させる。
+$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合187成分または新しい族へ対応させる。
 孤立族の代表$q+B_2$は84変数・通常次数上限10の問題へ還元される。
 法錐の固定点法の反復、または必要なblow-upと例外変数での飽和を補助的に用いる。
 13変数閉部分の四枝の帰属は全て決定したが、これだけで全94変数の尽性は結論しない。

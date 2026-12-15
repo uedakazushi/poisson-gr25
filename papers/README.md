@@ -1,6 +1,8 @@
 # 公表用原稿の構成
 
-2026-12-15 / v0.100
+2026-12-15 / v0.101
+
+六様体の [非正規な場合の分類定理](sections/sixfold-elliptic-scroll.tex) と [証明の見取り図](../notes/sixfold_linear_leaves.md) を参照。一般の葉の閉包を決める議論と、[非被約因子で復元できない例](sections/sixfold-cut-line.tex) を分けた。五様体の [旗多様体と二つの射影](sections/fivefold-fixed-001.tex) は第20固定平面の構造を与える。
 
 六様体の [正規化のトーラス](sections/sixfold-normal-torus.tex) では、一般の有理斉次多様体で成り立つ不等式と、[五次曲面切断](sections/sixfold-low-five-trace-quintic.tex) による一意性を分けた。[安定軌道の完備族](sections/sixfold-stable-complete.tex) は半安定部分の全点に仮定を課す。[八開軌道からの延長](sections/sixfold-cut-fixed.tex) は零錐成分を与える。
 

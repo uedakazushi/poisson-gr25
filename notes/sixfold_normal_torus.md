@@ -1,6 +1,6 @@
 # 正規化上のトーラス、留数による一意性と安定軌道の完備族
 
-2026-12-15 / v0.100
+2026-12-15 / v0.101
 
 ## 一般の構造
 
@@ -21,14 +21,14 @@ $$q\le m\le h\le d\le 2n-q,\qquad 0\le d-h\le1,\qquad n\le r\le2n,\qquad q\le 2n
 
 **一つでも逆形式の全二重留数が零なら、固定因子から定数倍を除いて一意に復元できる。** この条件は $r=3$ と同値で、$q=m=h=d=1$ である。導手のどの成分の一般点でも二枝が非分裂なら特に適用できる。別に正規化における Plücker 束の切断が十次元なら $d=1$ より一意である。
 
-[既知の楕円型と非閉軌道](sixfold_low_recognition.md) および正規因子を除いた場合、[二枝の留数和](../papers/sections/sixfold-low-five-trace.tex) から各四次元特異成分の不正則性を得る。[二点を選ぶ切断](../papers/sections/sixfold-low-five-trace-second.tex) と [一点を通る直線の空間での五次曲面](../papers/sections/sixfold-low-five-trace-quintic.tex) により、四次元特異成分は一つで Schubert 係数は $(5,3),(5,4),(5,5)$ のいずれかに絞られる。これら三候補の実現は未決である。二種類の一般平面切断から $q\le1$ が従う。
+[既知の楕円型と非閉軌道](sixfold_low_recognition.md) および正規因子を除いた場合、[二枝の留数和](../papers/sections/sixfold-low-five-trace.tex) から各四次元特異成分の不正則性を得る。[二点を選ぶ切断](../papers/sections/sixfold-low-five-trace-second.tex) と [一点を通る直線の空間での五次曲面](../papers/sections/sixfold-low-five-trace-quintic.tex) により、四次元特異成分は一つで Schubert 係数は $(5,3),(5,4),(5,5)$ のいずれかに絞られる。これら三候補は [葉と平面族の分類](sixfold_linear_leaves.md) により全て排除される。二種類の一般平面切断から $q\le1$ が従う。
 
 ## 半安定部分全体での条件
 
 [狭義半安定点を通る118成分](sixfold_strict_semistable.md) の外で、零錐に含まれない成分を考える。**その全半安定点で**一般階数六かつ対数的標準と仮定する。[完備な商に関する定理](../papers/sections/sixfold-stable-complete.tex) により次元は25か26となる。
 
 - 25次元では非零倍と自己同型を許すと半安定部分は一軌道である。
-- 26次元では射影商は曲線で、正規化上で Albanese 楕円曲線の $j$ は非定数となる。有限値では $r=3$ で上の一意性が成り立ち、極では $r=6$ で留数は有理関数の対数微分の定数倍となる。[各極での節点数](../papers/sections/sixfold-stable-nodes.tex) は両種類の平面切断で増加する。一般の因子が非正規なら第一の節点数は五から六へ増え、二重留数が非零の四次元成分は一つである。
+- 26次元では射影商は曲線で、正規化上で Albanese 楕円曲線の $j$ は非定数となる。有限値では $r=3$ で上の一意性が成り立ち、極では $r=6$ で留数は有理関数の対数微分の定数倍となる。[各極での節点数](../papers/sections/sixfold-stable-nodes.tex) は両種類の平面切断で増加する。[分類定理の系](../papers/sections/sixfold-elliptic-scroll.tex) により一般の因子は正規である。極では非正規となる。
 - [不変式環の正規化](../papers/sections/sixfold-stable-ring.tex) は留数で規格化した Weierstrass 係数が生成する次数四、六の多項式環上の有限自由加群である。
 
 これは必要条件である。次は極での分裂成分と節点の次数条件の両立を調べる。低階数点や対数的標準でない点を半安定部分に含む成分、零錐内の成分には、この次元制限を適用しない。

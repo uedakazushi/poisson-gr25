@@ -1,6 +1,14 @@
 # 四様体の再現手順
 
-2026-12-15 / v0.100
+2026-12-15 / v0.101
+
+## 四次切片の二元五次形式
+
+~~~sh
+python scripts/verify_fourfold_quartic_high.py
+~~~
+
+SymPy で [上位48式と最後の共変量](../../notes/fourfold_quartic_high.md) を検証する。既存の四次切片の検証器を読み込む。別の証明書は必要ない。
 
 ## 非 Gaussian 三次補正の被約被覆
 

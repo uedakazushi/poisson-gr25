@@ -4,7 +4,7 @@
 
 **次数5 del Pezzo 四・五・六様体の正則Poisson構造の分類**
 
-2026-12-15 / v0.100
+2026-12-15 / v0.101
 
 研究を再開するときは、まず [現行研究方針](00_research_plan.md) と [作業・保存指示](AGENTS.md) を読み、着手する課題だけを下表から開く。
 正本はこのリポジトリの **main**。本文と証明を持つ主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex) である。
@@ -15,7 +15,11 @@
 
 **[楕円 M 型の葉と退化因子](notes/sixfold_low_leaves.md) を決定した。** Gr(k,N) では基本変換後の束の傾きで滑らかな既約層に分け、階数低下の全成分と滑らかな点を決定した。一般階数が次元に等しければ、同じ退化因子を持つ全 Poisson 構造は元の構造の非零倍である。六様体では滑らかな楕円曲線に付随する四族の全シンプレクティック葉を分類した。一般階数二の族では、[中心の閉ファイバー](notes/linear_sections.md) は全て次数五の正規 del Pezzo 曲面である。
 
-**六様体では [既約被約な対数的標準退化因子からの一意復元](notes/sixfold_normal_torus.md) を、全二重留数が零のときに証明した。** 非正規で閉軌道の場合、既知の楕円型を除くと四次元特異成分は一つで、Schubert 係数は (5,3), (5,4), (5,5) に限る。Picard 数一の偶数次元有理斉次多様体でも、正規化上のトーラスと混合 Hodge 構造から逆形式の自由度を制限できる。
+**六様体の [非正規な退化因子に対する分類定理](notes/sixfold_linear_leaves.md) を得た。** 一般階数六、退化因子が既約被約かつ非正規、対数的標準、アフィン軌道が閉、全二重留数が零なら、滑らかな楕円曲線から来る Π₁・Π₃・Π₄ に限る。留数の葉を平面族に帰着し、最小次数曲面の二型を調べて残っていた三候補を排除した。下記の条件付き26次元成分では一般の因子は正規となる。
+
+[第17固定平面からの延長](notes/sixfold_cut_line.md) を通る六様体の零錐内の24次元成分は一般階数六で、同じ非被約退化因子に非同型な一次元族がある。五様体の [第20固定平面](notes/fivefold_fixed_001.md) は射影三空間上の構造から高々二つの補正と一次方程式に帰着し、[三次元二次超曲面への射影像](notes/fivefold_fixed_001_horizontal.md) の射影次元は14以下である。[四様体の四次切片](notes/fourfold_quartic_high.md) では上位48式の後に二元五次形式一つで被約な判定ができる。
+
+**六様体では [既約被約な対数的標準退化因子からの一意復元](notes/sixfold_normal_torus.md) を、全二重留数が零のときに証明した。** Picard 数一の偶数次元有理斉次多様体でも、正規化上のトーラスと混合 Hodge 構造から逆形式の自由度を制限できる。
 
 **[安定軌道の完備族](notes/sixfold_normal_torus.md)** では、成分の半安定部分が空でなく、その全点が安定かつ一般階数六で退化因子が対数的標準なら、成分次元は25か26である。後者では商曲線上の j 不変量に極が必要である。このような成分の存在は未確定である。
 
@@ -41,7 +45,7 @@
 
 [第2軸](notes/sixfold_axis_two_closed.md) は全点で対角固定点へ特殊化し、[第6・10軸](notes/sixfold_hexagon_transverse.md) の残り30候補は全てより大きな族に入る。双ベクトルを固定する正次元トーラスがなく、射影類を保つ正則なトーラスがあれば、[68組の全同型類](notes/sixfold_projective_cells.md) を重複なく記述できる。零錐ではこの二軸の横断変形から二成分、[四根の場合](notes/sixfold_projective_four_local.md) から八成分、[第1773片](notes/sixfold_projective_1773.md) から二成分を加えた。
 
-[第86・87平面からの延長](notes/sixfold_plane_seven.md) で七成分、[正則な射影トーラスを使った孤立延長の比較](notes/sixfold_plane_regular.md) で二十七成分、第11軸を離れる変形で一成分を得た。六様体の [認証した188成分](notes/topics/sixfold.md) のうち186成分が混合である。
+[第86・87平面からの延長](notes/sixfold_plane_seven.md) で七成分、[正則な射影トーラスを使った孤立延長の比較](notes/sixfold_plane_regular.md) で二十七成分、第11軸を離れる変形で一成分を得た。六様体の [認証した189成分](notes/topics/sixfold.md) のうち187成分が混合である。
 
 **六様体で [冪単対称性と閉軌道の関係](notes/sixfold_sl2.md) を決定した。** 非自明な冪単対称性があれば、対応する Jordan ブロックごとの Cartan 項へ特殊化する。零錐外でこの対称性が一度でも現れる成分は正確に36個である。
 
@@ -77,7 +81,7 @@
 
 [二次元以上のトーラスによる分類](notes/sixfold_torus_two.md) では、一般 Grassmannian で固定部分の各成分から全成分を得る条件を証明した。六様体で一般点の安定化群の極大トーラスが二次元かつ中心化群が最大トーラスの場合は **54成分で尽きる**。対数的標準な三成分の退化因子はこの場合28軌道である。
 
-六様体では [三次元以上のトーラスが双ベクトルを固定する場合](notes/sixfold_torus_three.md) を尽くした。一般点がこの条件を満たす既約成分は **正確に10個**、修正係数が非零の持上げを一般点で持つ成分は **正確に17個** である。両者には重なりがある。対数的標準な四成分の退化因子は七軌道に分かれ、各射影ファイバーは $\mathbb A^2\times\mathbb C^\times$ である。全体で **188成分以上** を認証した。未知成分の一般点では安定化群のトーラス階数は一以下である。
+六様体では [三次元以上のトーラスが双ベクトルを固定する場合](notes/sixfold_torus_three.md) を尽くした。一般点がこの条件を満たす既約成分は **正確に10個**、修正係数が非零の持上げを一般点で持つ成分は **正確に17個** である。両者には重なりがある。対数的標準な四成分の退化因子は七軌道に分かれ、各射影ファイバーは $\mathbb A^2\times\mathbb C^\times$ である。全体で **189成分以上** を認証した。未知成分の一般点では安定化群のトーラス階数は一以下である。
 
 [退化因子からの復元](notes/sixfold_divisor_recovery.md) は一般の被約因子を線形行列の核で扱う。対数的標準なら接する全双ベクトルが適合し、巡回境界では任意の Gr(k,N) で標準＋Cartan に尽きる。[持上げ](notes/sixfold_lift_obstruction.md) は全点で有限判定でき、相異なる解は高々五個である。[混合射影](notes/sixfold_mixed_projection.md) では Heisenberg 固定値に対する位数五固定ファイバーを決定した。[五様体への制限像](notes/sixfold_cut_criterion.md) は非閉かつ非稠密で、一般 Gaussian 構造の滑らかな Poisson 線形切断は旗で尽きる。
 
@@ -111,7 +115,7 @@
 
 六様体の q30 で [三切断の捩れの全長は45](notes/sixfold_q30_torsion.md) である。切断前から来る捩れの像の長さは22以上45以下で、低次元の随伴素が極小か埋め込まれているかは未決である。
 
-六様体で **[q30 を通る26次元成分と同次元の形式枝](notes/sixfold_q30_multiplicity.md) は正確に四つ**である。[第四成分](notes/sixfold_q30_diamond.md) の [一般横断長は5](notes/sixfold_diamond_length.md) で、他の三成分の寄与と合わせると全重複度は8になる。[四者の被約和](notes/sixfold_q30_four_lines.md) の接次元は28、全環では30である。25次元以下の通過成分と全準素構造は未決であり、大域成分数188は下界である。
+六様体で **[q30 を通る26次元成分と同次元の形式枝](notes/sixfold_q30_multiplicity.md) は正確に四つ**である。[第四成分](notes/sixfold_q30_diamond.md) の [一般横断長は5](notes/sixfold_diamond_length.md) で、他の三成分の寄与と合わせると全重複度は8になる。[四者の被約和](notes/sixfold_q30_four_lines.md) の接次元は28、全環では30である。25次元以下の通過成分と全準素構造は未決であり、大域成分数189は下界である。
 
 五様体では q* での [全環の重複度は44](notes/fivefold_z_special_fiber.md)。[正模型の七次元成分](notes/fivefold_qstar_max_fiber.md) は二つで尽きる。[既知の17次元成分の評価](notes/fivefold_seventeen_evaluation.md) を使い、全定数空間を含む17次元成分の尽性を [一般三切断の残余長が16かどうか](notes/fivefold_general_three_section.md) に帰着した。長さの確定は残る。
 
@@ -137,7 +141,7 @@ Ga型の厚化は[二つの完全有理不変量](notes/fivefold_ga_artin_invari
 | --- | --- | --- |
 | 四様体 | 全Poisson空間の**被約成分は正確33個**。一般階数2が4個、階数4が29個 | 全スキームの厚み、交叉、特殊軌道。[四様体](notes/topics/fourfold.md) |
 | 五様体 | 少なくとも223全成分（21,18×2,17×8,16×17,15×81,14×114）。既知rank4の219成分中正確に205成分がq*を通る。新17成分と四pencilの全帰属を認証。q*の全33法137式・局所次元18、非空22変数開。rank4の全219成分の定数交叉を決定 | **非垂直な切片の極大性と全成分への帰属**、全33相対模型の準素分解と未知成分の捕捉。[五様体](notes/topics/fivefold.md)・[q*の全模型](notes/fivefold_qstar_local.md) |
-| 六様体 Gr(2,5) | 相異なる全成分を**少なくとも188個**認証。純部分の被約尽性は決定 | 退化因子の可能性、混合の尽性、トーラスを持たない一般点。[六様体](notes/topics/sixfold.md) |
+| 六様体 Gr(2,5) | 相異なる全成分を**少なくとも189個**認証。純部分の被約尽性は決定 | 退化因子の可能性、混合の尽性、トーラスを持たない一般点。[六様体](notes/topics/sixfold.md) |
 | 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長、五様体の非延長例 | 四様体の特殊点と二段階延長、五様体の制限像。[制限・延長](notes/topics/extensions.md) |
 
 [五様体の二次元トーラスによる分類](notes/fivefold_torus_exhaustion.md) で、安定化群のトーラス階数が二以上となる点の閉包を全27成分で尽くした。[判別式が消える14次元成分](notes/fivefold_a3b_component.md) は一般階数四で q* も Q000 も含まない。[q* を通る十八次元成分と形式枝の尽性](notes/fivefold_qstar_top_exhaustion.md) を証明した。いずれも Cᶻ₁₈ と C^Ω₁₈ の二つで尽き、全環の重複度は44である。一般定数点での全射影四切断は [33単純点](notes/fivefold_z_general_fiber.md) からなる。

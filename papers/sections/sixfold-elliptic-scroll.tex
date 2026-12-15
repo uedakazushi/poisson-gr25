@@ -1,0 +1,126 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.101
+\subsection{線織面の場合と非正規因子の分類}
+\label{subsec:sixfold-elliptic-scroll}
+
+\begin{theorem}\label{thm:sixfold-elliptic-classification}
+$\Gr(2,5)$ 上の一般階数六の Poisson 構造について、
+退化因子は既約被約かつ非正規で、対は対数的標準とする。
+アフィン軌道が閉で逆二形式の二重留数が全て零ならば、
+$\Pi_1,\Pi_3,\Pi_4$ のいずれかの型である。
+\end{theorem}
+\begin{proof}
+これら三型以外があると仮定し、定理\ref{thm:low-five-trace-quintic}から
+命題\ref{prop:sixfold-elliptic-ruling}の状況に移る。
+定理\ref{thm:sixfold-elliptic-exclusion}、命題\ref{prop:sixfold-elliptic-planes}、
+定理\ref{thm:sixfold-elliptic-lattice}により
+一般の $W_t$ の平面族の完備系の像は次数 $1+c$ の有理正規線織面か平面である。
+
+\paragraph{母線が与える旗。}
+$c=0$ なら補題\ref{lem:low-five-extreme}より $W_t$ は固定直線と交わる全直線である。
+すると $D$ はその固定直線が掃く曲面と交わる直線族となり、
+命題\ref{prop:sixfold-elliptic-ruling}の証明で除外した。
+
+$c\ge1$ とし、線織の一つを選ぶ。完備系から元の Grassmannian への
+射は各母線を直線に同型に写す。従って平面族は
+\[
+        J_r\subset P\subset\PP H_r
+\]
+なる平面 $P$ の鉛筆の合併である。ここで $r$ は射影直線上を動き、
+$J_r$ は射影直線、$\PP H_r$ は超平面である。
+一般の $p\in\PP V$ を含む $P$ はただ一つで、
+その $P$ を与える $r$ も一意である。
+実際、完備系からの射は双有理で、一般の $P$ について母線は一本である。
+一般の $p$ は $J_r$ の合併を避けるので、$p\in\PP H_r$ の解も一つであり、
+$H_r$ はある平面 $\PP A_t$ を軸とする超平面の鉛筆である。
+
+$W_t$ は各 $H_r$ 内で $J_r$ と交わる直線を取って得られる。
+従って定理\ref{thm:sixfold-stable-one-root}の最後の次数計算が適用できる。
+すなわち $J_r$ を核の射影とする階数二の交代形式を飽和して取れば、
+$K_{t,r}$ は同定理の $\wedge^2\mathcal H^\vee(c-1)$ の消えない切断である。
+ここで $m+1=c$ の計算は階数四を使わない。
+$c=1$ なら同じ証明で線形切断となり、定理\ref{thm:sixfold-linear-sweep}に反する。
+従って $c\ge2$ である。この次数では母線族は一意である。
+実際、錐の頂点を通らない直線の射影は底に直線を与え、
+滑らかな場合は一般の三本の互いに交わらない母線を横切る他族があれば、
+三次元射影空間内の二次曲面となる。
+従って $\PP A_t$ は $t$ から有理的に決まる。
+
+\paragraph{軸上の方向。}
+定理\ref{thm:sixfold-elliptic-exclusion}の証明の記号を使う。
+固定直線の排除は階数を使わず、従って $T,k$ が定まる。
+一般の $p\in\PP A_t$ での次数 $c$ の方向曲面について、
+一般の $J_r$ が $\PP A_t$ に含まれなければ同じ証明で既約被約となる。
+実際、$J_r$ と $\PP A_t$ の交わりの合併は高々一次元である。
+全ての $J_r$ が $\PP A_t$ に入る場合、方向の式は
+$r$ について次数 $c$ の二元形式となる。
+これは $p\in J_r$ の条件であり、一般の $p$ では相異なる $c$ 個の根を持つ。
+各 $r$ で $p$ について非零の一次式で切られる既約被約な入射を使えばよい。
+このときは対応する $c$ 個の平面の和となる。
+各々の一般点からやはり $D$ の一般点が得られる。
+実際、$(t,r,p)$ の入射の一般点で $p$ は $J_r$ の一般点であり、
+$p$ を通る $H_r$ 内の一般直線は $W_t$ の一般点を与える。
+従って前と同じ理由で $kc\le5$、$T$ は超平面ではなく、
+一般の $U\in D$ の直線は $\PP A_t$ との交点で $T$ に横断的である。
+最後の主張では $c\ge2$ より、方向曲面全体は一平面には入らないことを使った。
+
+\paragraph{軸の外での二つの可能性。}
+一般の $(t,p')\in E\times T$ について
+$p'\notin\PP A_t$、$p'\notin J_r$、$H_r=A_t+p'$ とする。
+対応する鉛筆は平面 $\langle p',J_r\rangle$ の中にある。
+この平面が $T$ に含まれなければ、鉛筆の一般の直線は $T$ と有限個の点で交わる。
+従って $(t,p',U)$ の五次元の入射は $(t,U)$ 上で一般に有限となり、
+$D$ を支配する。
+すると定理\ref{thm:sixfold-elliptic-exclusion}の残りの線織面と頂点の議論が成り立ち、
+$c=2,k=1,\deg T\ge3$ で、全ての軸が一点 $q$ を共有し、
+$K_{t,\bar v}(q,v)$ は $T$ 上で消える。これは二次式なので恒等的に零である。
+すると全ての一般の $t,r$ で $q\in J_r$ となる。
+従って $V/q$ に恒等的に作用し $q$ を固定する変換が全て $D$ を保ち、
+定理\ref{thm:sixfold-divisor-lc}の有限性と矛盾する。
+
+\paragraph{二次超曲面。}
+よって一般の $(t,p')$ で $\langle p',J_r\rangle\subset T$ となる。
+一般の $t$ と一般の $r$ を固定し、$T\cap\PP H_r$ を見る。
+$\PP A_t$ 外の部分の閉包は既約被約である。
+実際、一般の $s$ に対して $\PP A_s$ と $\PP A_t$ は一点で交わり、
+その交わりが直線以上になる例外の $\PP A_s\ne\PP A_t$ は有限個である。
+従って一般の $\PP H_r$ は $\PP A_t$ 以外の族の平面を含まず、
+残りの部分は直線 $\PP A_s\cap\PP H_r$ の既約な族で覆われる。
+被約性は軸外での一般切断と、軸の一般点での横断性から従う。
+この残りの既約曲面は上の平面 $\langle p',J_r\rangle$ を含むので平面である。
+従って $\deg T=2$ である。
+
+平面を含む既約二次超曲面は階数三か四である。
+階数三は固定直線を生じるので、階数四である。
+このとき $T$ は滑らかな二次曲面上の錐であり、
+$\PP A_t$ の族は一方の線織に対応する。
+従って $k$ は $E$ から射影直線への射の次数で二以上、
+$kc\le5$ より $k=c=2$ である。
+
+一般の $U\in D$ で $\PP U$ と $T$ の第二の交点 $b$ を取る。
+これは $\PP A_t$ の外にあり、$T$ の一般点である。
+後者は命題\ref{prop:sixfold-elliptic-ruling}の付点入射の次元計算による。
+$T\cap\PP H_r$ の残りの平面は $J_r$ を含むから、
+$J_r$ と交わる $\PP U$ はこの平面と $J_r$ 上で交わる。
+従って $b\in J_r$ である。
+ゆえに三次元の入射 $(t,r,b),\ b\in J_r$ は $T$ を支配する。
+各逆像は $S_b$ 内に $H_r/b$ の方向の射影平面を与える。
+それらは互いに異なり、また軸上の次数合計四の部分と成分を共有しない。
+実際、この入射の一般点で $b$ を通る $\PP H_r$ 内の一般直線は
+$D$ の一般点を与え、そこから $t,r$ が復元でき、
+$b$ は軸の外にある。従って五次の上界より逆像はただ一つである。
+すると有理多様体 $T$ が $E$ を支配する。これが最後の矛盾である。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-elliptic-general-normal}
+定理\ref{thm:sixfold-stable-complete}の二十六次元の場合、
+一般の退化因子は正規である。
+\end{corollary}
+\begin{proof}
+一般点では $j$ が有限で二重留数は全て零である。
+一般の因子が非正規なら系\ref{cor:sixfold-stable-pole}により
+$(a,b)=(5,b)$、$3\le b\le5$ である。
+ところが安定点のアフィン軌道は閉なので
+定理\ref{thm:sixfold-elliptic-classification}により楕円型であり、
+定理\ref{thm:low-five-recognition}の三つの係数のいずれとも合わない。
+\end{proof}

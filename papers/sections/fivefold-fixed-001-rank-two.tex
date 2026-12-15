@@ -1,0 +1,94 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.101
+\subsection{第二十固定平面で二次元の台を持つ場合}
+\label{subsec:fivefold-fixed-001-rank-two}
+
+\begin{proposition}\label{prop:fivefold-fixed-001-rank-two}
+一般点の直線安定化群の最大トーラスが $S=S_{(0,0,1)}$ に共役で、
+その直線への作用が自明な全 Poisson 既約成分を考える。
+そのトーラスを $S$ に移し、命題\ref{prop:fivefold-fixed-001-bivectors}の
+表示で $B=0$、$\rank r^\sharp=2$ であるとする。
+このとき $\im r^\sharp$ は正則冪零元の中心化代数である。
+前節の根ベクトル $a,b,c,d$ を用いれば、水平共役と倍率を許して
+\[
+       r=(a+b)\wedge d,\qquad
+       \xi=u(a+b)+v c+w d,\qquad uv\ne0
+\]
+と書ける。ここでの階数二は Lie 代数上の $r$ の階数である。
+\end{proposition}
+\begin{proof}
+定理\ref{thm:fivefold-fixed-001}と系\ref{cor:fivefold-fixed-001-zero}
+から $[r,r]=0,\ [\xi,r]=0$ としてよい。
+特に $\mathfrak f=\im r^\sharp$ は二次元の Lie 部分代数である。
+
+まず $r$ の Lie 安定化代数 $\mathfrak z(r)$ の全ての元が
+冪零であるとしてよい。
+実際、そうでなければ固定した $r$ の上で $\xi$ を
+$\mathfrak z(r)$ の中で動かし、一般の $\xi$ が非零の半単純部分を持つようにできる。
+安定化代数は代数的であるから、この半単純部分は $r,\xi$ を同時に保ち、
+$S$ と独立なトーラスを与える。
+この議論では全成分の一般点を通る既約な変形は同じ成分に属し、
+$\tau=1$ の稠密開部分と交わることを使った。以下の変形でも同様である。
+
+\paragraph{非可換な二次元。}
+$r=X\wedge Y,\ [X,Y]=Y$ と取る。必要なら $r$ の倍率を変える。
+Jordan 分解を $X=X_s+X_n$ とすれば
+$[X_s,Y]=Y,\ [X_n,Y]=0$ である。
+また
+\[
+     \mathfrak z(r)=\C Y+
+             \{Z:[Z,X]=[Z,Y]=0\}
+\]
+となる。実際、$Y=\partial r$ も保つため、$X$ への作用が
+$Y$ の倍になり、$Y$ の作用で打ち消せる。
+$X_n$ も右辺の第二項に属する。
+第二項が零なら $X=X_s$ であり、この半単純元は $r,\xi$ を
+ともに重み一にするから $\tau\ge2$ となる。
+
+第二項が零でなければ、$X_s$ の中心化代数に非零冪零元がある。
+これは階数二の根系で $X_s\ne0$ だから
+一次元の中心と $\mathfrak{sl}_2$ の直和である。
+その中の冪零元だけからなる部分代数は高々一次元なので、
+第二項はこの $\mathfrak{sl}_2$ の正根ベクトル $Z$ で張られると取れる。
+このとき $Y$ も同じ Cartan 部分代数の根ベクトルである。
+実際、$\operatorname{ad}X_s$ の固有値一の根は一つの根列をなす。
+単純根を短根 $\alpha$ と長根 $\beta$ とし、$X_s$ が支配的となるように取ると、
+$\alpha(X_s)=0$ なら $\beta,\alpha+\beta,2\alpha+\beta$、
+$\beta(X_s)=0$ なら $\alpha,\alpha+\beta$ または $2\alpha+\beta$ である。
+各場合に $[Z,Y]=0$ は最高根方向だけを残す。
+
+$X=X_s+s Z$、$\xi=uY+vZ$ と書く。
+$s=0$ なら $Y,Z$ が独立な根なので、両方を同じ非零の重みにする
+一径数部分群が $r,\xi$ の直線を同時に保つ。
+$s\ne0$ なら Cartan 部分代数の元 $H$ を
+$[H,Y]=0,\ [H,Z]=Z$ で選び、$X,\xi$ の両方で
+$Z$ を $Z+tH$ に替える。$[X,Y]=Y$ と $[\xi,r]=0$ は保たれる。
+$t\ne0$ で $Z+tH$ は $tH$ に共役であり、$r,\xi$ を保つ非零半単純元である。
+いずれも $\tau=1$ の一般性に反する。
+
+\paragraph{可換な二次元。}
+$\mathfrak f\subset\mathfrak z(r)$ なので、
+$\mathfrak f$ は冪零元だけからなり、正根空間の和に共役に移せる。
+$\mathfrak f\subset\langle b,c,d\rangle$ なら、
+後者は $\operatorname{GL}_2$ の二元二次式表現である。
+二次元部分空間は双対二次式の階数により二軌道で、
+それぞれ $\langle b,c\rangle,\langle b,d\rangle$ に移る。
+どちらも $r$ を固定する非自明な水平トーラスがあり除かれる。
+
+残りは $[a,b]=c,\ [a,c]=2d$ から
+$\mathfrak f=\langle a+t b+s c,d\rangle$ である。
+$b$ の指数で $s=0$ にでき、$t=0$ は再びトーラスがあるので
+$t=1$ と規格化する。$N=a+b$ は $V$ 上で長さ四の Jordan ブロックであり、
+その中心化代数は $\langle N,N^3\rangle=\langle N,d\rangle$ である。
+実際、可換行列は $N$ の多項式で、シンプレクティック条件は
+奇数次の項だけを残す。
+
+$r=N\wedge d$ を保つ元は $\mathfrak f$ を保つ。
+$\mathfrak f$ の中の階数一以下の行列は $\C d$ だけだから、
+その元を $Z$ として $[Z,N]=xN+y d,\ [Z,d]=-x d$ となる。
+しかし $d$ は $N^3$ の非零倍なので $[Z,d]=3x d$ でもあり $x=0$ である。
+$[c,N]=-2d$ を用いると $\mathfrak z(r)=\langle N,c,d\rangle$ を得る。
+従って一般の $\xi$ で $uv\ne0$ としてよい。
+\end{proof}
+
+ここではこの最後の族の飽和閉包が全成分かどうかは決定していない。

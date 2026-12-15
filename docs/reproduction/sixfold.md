@@ -1,6 +1,14 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.100
+2026-12-15 / v0.101
+
+## 九軌道からの延長と第四軸
+
+~~~sh
+python scripts/verify_sixfold_cut_line.py
+~~~
+
+SymPy と python-flint により [全延長と一般横断長三](../../notes/sixfold_cut_line.md) の [証明書](../../certificates/sixfold_cut_line.json) を有理数体上で検算する。再生成には --write を付ける。
 
 ## 八開軌道からの延長
 
@@ -286,7 +294,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された188成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された189成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

@@ -1,6 +1,8 @@
 # 四様体の被約分類を読むための証明案内
 
-2026-12-15 / v0.100
+2026-12-15 / v0.101
+
+[四次切片](sections/fourfold-quartic-high.tex) の被約点には上位48式と一つの二元五次形式だけを使える。単純根では指定した二つの小行列式の最大公約数により全てのパラメータを扱う。非被約構造には全式を残す。
 
 [非 Gaussian 三次の低次補正](sections/fourfold-cubic-cover.tex) の被約被覆は [線形代数の証明書](../certificates/fourfold_cubic_cover.json) で短縮できる。個別の四次成分への帰属と非被約構造には詳細版を使う。
 

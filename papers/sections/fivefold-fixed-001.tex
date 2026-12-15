@@ -1,0 +1,397 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.101
+\subsection{第二十固定平面と二つの三次元多様体への射影}
+\label{subsec:fivefold-fixed-001}
+
+定理\ref{thm:fivefold-fixed-planes}の最後のトーラス
+$S=S_{(0,0,1)}$ を考える。
+$V$ を根基で割った四次元シンプレクティック空間、
+$\mathfrak s=\mathfrak{sp}(V)$ とし、次を置く。
+\[
+ Q=\operatorname{LG}(2,V),\qquad P=\PP V,\qquad
+ F=\{(L,U):L\in P,\ U\in Q,\ L\subset U\}.
+\]
+$Q$ は滑らかな三次元二次超曲面である。
+$S$ で固定される双ベクトルから、$Q$ と $P$ の双方に
+双ベクトルが得られる。後者を固定した場合の全解を、二次テンソルの
+平方根と線形方程式に帰着する。
+
+\paragraph{二つのベクトル束。}
+$Q$ 上の普遍部分束を $\mathcal U$、$E=\mathcal U^\vee$ とする。
+$P$ 上の普遍直線束を $\mathcal L$、
+$D=\mathcal L^\perp/\mathcal L$ とする。
+根基に補空間を選んで $V$ と同一視し、根基を $\C$ と同一視する。
+$Y_5$ のうち根基と交わらない二平面は、$U\in Q$ から
+根基への線形写像 $\lambda$ のグラフにより $\operatorname{Tot}(E)$ をなす。
+補集合は $P$ で余次元二である。さらに零切断を除くと
+\[
+              M=E^\times\simeq D^\times,\qquad M/S=F
+\]
+となる。実際、$\lambda\ne0$ に対して
+$L=\ker\lambda$ とし、$\lambda(w)=1$ を満たす $w\in U$ の
+$L$ を法とする類を取ればよい。
+逆に $L$ とこの類から $U=L+\C w$ と $\lambda$ を復元できる。
+$S$ は $E$ に通常の倍率で、$D$ に逆倍率で作用する。
+以下 $e$ は $D$ 側の Euler 場である。
+正則多重ベクトルは余次元二以上の補集合を越えて一意に延びるから
+$M$ 上で計算してよい。
+
+\begin{lemma}\label{lem:fivefold-fixed-001-module}
+$\pi$ を $Y_5$ の $S$ 不変 Poisson 構造とする。
+$Q$ と $P$ の各々に $\pi$ は Poisson 構造を誘導する。
+それぞれの底を $X$、対応するベクトル束を $A=E,D$、
+底の誘導構造を $\sigma_X$ と書く。$A^\vee$ の局所切断を
+ファイバー一次関数と見て
+\[
+                \nabla_{df}\lambda=\{f,\lambda\}_\pi
+\]
+と置くと、これは $A^\vee$ の平坦な反変接続を与える。
+特に $X=Q$ では $\det E^\vee=\OO_Q(-1)$ の誘導接続の三乗と
+$K_Q$ の標準接続の差が、$X=P$ では $\det D^\vee=\OO_P$ の
+誘導接続と自明なものとの差が、それぞれ Poisson ベクトル場となる。
+\end{lemma}
+\begin{proof}
+各全空間で重み零の正則関数は底の関数であり、
+重み一のものは双対束の切断である。各々のファイバー倍率で重みを測る。
+関数の括弧により射影と接続ができる。
+$X_f=\sigma_X^\sharp(df)$ を $X_f(g)=\{f,g\}_{\sigma_X}$ の規約で取れば
+\[
+ \nabla_{df}(g\lambda)=X_f(g)\lambda+g\nabla_{df}\lambda,\qquad
+ [\nabla_{df},\nabla_{dg}]=\nabla_{d\{f,g\}_{\sigma_X}}.
+\]
+前者は Leibniz 則、後者は Jacobi 恒等式である。
+最高外冪とテンソル積に移しても平坦性は保たれる。
+$K_X$ 上では $X_f$ による Lie 微分が標準接続となる。
+実際、$X_{fg}=fX_g+gX_f$ の二つの係数の微分は体積に作用させると相殺する。
+同一直線束の平坦な二接続の差は $df$ に対して乗法 $v(f)$ となり、
+平坦性の差が $v\{f,g\}=\{vf,g\}+\{f,vg\}$ を与える。
+\end{proof}
+
+\paragraph{六十次元の表示。}
+$V$ の交代形式に関する随伴を $*$ とし、
+\[
+ W=\{B\in\End V:B^*=B,\ \tr B=0\},\qquad
+ \mathfrak{sl}(V)=\mathfrak s\oplus W
+\]
+と置く。$W$ は原始二形式の五次元表現であり、
+$Q\subset\PP(W)$ はその不変二次形式の零点集合である。
+$X\in\mathfrak s$ の作用場は $\exp(-tX)$ によるものを $X^\#$ として
+Lie 準同型の規約を使う。外積への拡張を $\Phi$ とし、底や旗多様体への
+作用を $\Phi_Q,\Phi_P,\Phi_F$ と書く。
+
+$M$ 上で $B\in W$ に付随する双ベクトル $\Psi_B$ を記述する。
+$L$ の生成元を $q$、$w$ の代表元も $w$ とし、
+$(q,w)$ で一次独立かつ $\langle q,w\rangle=0$ の対の空間を取る。
+この上で微分方向を二成分で書き
+\[
+       A=(w,0),\qquad C_B=(0,Bq),\qquad K_B=(-Bq,Bw),\qquad
+       \widetilde e=(0,w)
+\]
+とすれば、
+\[
+       \Psi_B=\text{像}\left(A\wedge C_B+
+                        \tfrac12\widetilde e\wedge K_B\right).
+\]
+各場は交代形式の方程式に接する。
+この和の像は $q$ の倍率に依存しない。
+$w\mapsto w+cq$ では商方向で、$A$ の押出しは移動先の $A$ に
+$c\widetilde e$ を加えたもの、$K_B$ の押出しは $K_B-2c C_B$ となる。
+従って和が降り、$w$ の倍率に関して不変である。
+$F$ 上での像を $\psi_B$ と書く。
+$A$ は $U$ を、$C_B$ は $L$ を変えず、
+$\widetilde e$ はどちらも変えない。
+よって $\Psi_B$ の $Q,P$ への射影はいずれも零である。
+
+\begin{proposition}\label{prop:fivefold-fixed-001-bivectors}
+任意の $S$ 不変双ベクトルを一意に
+\[
+     \pi=\Phi(r)+\Psi_B+e\wedge\xi^\#,\qquad
+     (r,B,\xi)\in\wedge^2\mathfrak s\oplus W\oplus\mathfrak s
+\]
+と書ける。$P$ への射影 $\Phi_P(r)$ は $r$ と線形に一対一に対応し、
+$Q$ への射影 $\Phi_Q(r)$ は $r$ の随伴表現成分だけを忘れる。
+\end{proposition}
+\begin{proof}
+シンプレクティック基底の順序を $e_1,e_2,f_1,f_2$、
+トーラス重みを $\epsilon_1,\epsilon_2,-\epsilon_1,-\epsilon_2$ とする。
+以下、$V_{ij}$ は最高重み $i\epsilon_1+j\epsilon_2$ の既約表現である。
+使う分解をまとめる。
+\[
+ \begin{aligned}
+ \wedge^2\mathfrak s&=V_{31}\oplus V_{20},\\
+ \wedge^3\mathfrak s&=V_{40}\oplus V_{33}\oplus V_{31}
+                 \oplus V_{22}\oplus V_{11}\oplus V_{00},\\
+ \mathfrak s\otimes W&=V_{31}\oplus V_{20}\oplus V_{11},
+ &\operatorname{Sym}^2W&=V_{22}\oplus V_{00}.
+ \end{aligned}
+\]
+これは $\mathfrak s$ の重みを四正根とその負、零二個、
+$W$ の重みを $(\pm1,\pm1)$ と零一個とし、
+各外積または対称積の重み和を数えた後、
+指標に $\prod_{\alpha>0}(1-\exp(-\alpha))$ を掛けて
+優整重みの係数を取れば得られる。
+正根の根ベクトルを
+\[
+   a=E_{12}-E_{43},\qquad b=E_{24},\qquad
+   c=[a,b]=E_{14}+E_{23},\qquad d=E_{13}
+\]
+とする。$E_{ij}$ はここでは一から数えた行列単位である。
+
+$P$ 上の $L=\C e_1$、$Q$ 上の $U=\langle e_1,e_2\rangle$ における
+作用の双対像は、跡形式で $\mathfrak s$ と同一視すればそれぞれ
+$\langle a,c,d\rangle,\langle b,c,d\rangle$ となる。
+実際、それぞれの安定化代数の直交補である。
+どちらの二乗にも最高重み $(3,1)$ の $c\wedge d$ が現れる。
+Lie 括弧 $\partial:\wedge^2\mathfrak s\to\mathfrak s$ は
+前者の二乗で $[a,c]=2d$ を与え、後者の二乗では零である。
+従って作用写像の階数はそれぞれ $45,35$ である。
+$P$ では Euler 列から $h^0(\Omega^1_P(4))=45$ であり、
+$Q$ では Euler 列の制限と余法列から
+$h^0(\Omega_Q^1(3))=5\cdot14-30-5=35$ である。
+従って両底の双ベクトルはそれぞれ全て得られる。
+
+$\psi_B$ は $F$ 上の二つの射影の相対接直線の外積に入る。
+$\langle w,Bq\rangle\ne0$ の点では $A,C_B$ の両方向が
+$F$ 上で非零なのでそこで消えない。この条件は $Q$ 上の一次式の非消失であり、
+$B\ne0$ ならそのような点がある。
+従って $P$ への射影で $r$ を、残りの $F$ への射影で $B$ を復元できる。
+$\mathfrak s$ は $P$ に忠実に作用するので $\xi$ も一意である。
+定理\ref{thm:fivefold-fixed-planes}より全固定空間はちょうど
+$45+5+10=60$ 次元だから全射性も従う。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-fixed-001}
+命題\ref{prop:fivefold-fixed-001-bivectors}の表示を用いる。
+\begin{enumerate}
+\item $P$ 上の双ベクトルを固定し、対応する $r$ を取る。
+$S$ 不変 Poisson 持上げの $B$ は、$r$ から決まる
+$W$ の対称二乗の無跡部分に $B\otimes B$ の無跡部分が等しいという条件で
+高々二点に絞られ、二点なら符号違いである。
+$B$ ごとに残る方程式は $\xi$ の一次以下の式だけである。
+解があればその全体は
+\[
+      \mathfrak z(r,B)=\{X\in\mathfrak s:[X,r]=0,\ [X,B]=0\}
+\]
+の一つの平行移動である。
+\item 必要条件として
+\[
+      (\xi+B)^\#\in H^0(P,T_P),\qquad
+      (6\xi+\partial r)^\#\in H^0(Q,T_Q)
+\]
+はそれぞれの底の Poisson 構造を保つ。
+第一式では $\mathfrak{sl}(V)$ の作用を使う。
+\item $B=0$ で Poisson となる必要十分条件は
+\[
+                  [r,r]\in(\wedge^3\mathfrak s)^{\mathfrak s},
+                  \qquad [\xi,r]=0
+\]
+である。特に $P$ 上に非零の Poisson ベクトル場がなければ、
+持上げは存在しても一つであり、$B=\xi=0$ である。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\paragraph{旗多様体で平方を求める。}
+$F$ への射影は $\Phi_F(r)+\psi_B$ である。
+$\rho:F\to Q$ とし、二つの相対接直線の和を $\mathcal A$ とする。
+$\det\mathcal A=\rho^*\OO_Q(1)$ である。
+実際、二直線は $\Hom(L,U/L)$ と $\operatorname{Sym}^2(U/L)^\vee$ だからである。
+$\psi_B$ はこの束の一次式 $\langle w,Bq\rangle$ に対応する。
+二直線の括弧による射 $\det\mathcal A\to T_F/\mathcal A$
+は各点で非零である。基準旗での二つの負の単純根の括弧が
+負の根 $-(\epsilon_1+\epsilon_2)$ の方向になるためである。
+従って
+\[
+       \operatorname{Sym}^2 W\longrightarrow H^0(F,\wedge^3T_F),
+              \qquad B^2\longmapsto [\psi_B,\psi_B]
+\]
+は、定数倍を除いて、まず $Q$ 上の二次式を取り、
+上の括弧を使って $(\det\mathcal A)^2$ を $\wedge^3T_F$ に入れる写像である。
+実際、二直線の枠の外積に係数を掛けて括弧を取ると、
+係数の微分を含む項は外積に同じ方向が二度現れて消える。
+従って核は二次曲面の式が張る不変直線で、
+$V_{22}$ 上では単射である。
+
+混合括弧 $[\Phi_F(r),\psi_B]$ は、$\Psi$ の同変性から
+$\mathfrak s\otimes W$ の像に入る。
+実際、$r=X\wedge Y$ のとき
+$X^\#\wedge\psi_{[Y,B]}-Y^\#\wedge\psi_{[X,B]}$ となる。
+この表現に $V_{22}$ は現れないため、Jacobi 条件は
+\[
+   [\psi_B,\psi_B]=-\operatorname{pr}_{22}\Phi_F([r,r])
+\]
+を要求する。ここで $\operatorname{pr}_{22}$ は $V_{22}$ 同型成分への射影である。
+右辺が上述の単射の像に入らなければ解はなく、
+入れば $B\otimes B$ の無跡部分が一意に決まる。
+二つの解の対称平方の差は不変二次形式の逆の定数倍である。
+左辺は階数二以下、右辺は非零なら階数五なので両者は零である。
+よって $B$ は符号を除き決まる。
+
+$r,B$ を固定して $p=\Phi(r)+\Psi_B$ と書けば、残る全条件は
+\[
+               [p,p]+2e\wedge[\xi^\#,p]=0
+\]
+となる。これは $[e,p]=[e,\xi^\#]=0$ による。
+斉次部分の核は $F$ 上で
+$\Phi_F([\xi,r])+\psi_{[\xi,B]}=0$ という条件に等しい。
+命題\ref{prop:fivefold-fixed-001-bivectors}の証明より
+これは $\xi\in\mathfrak z(r,B)$ にほかならない。
+ここでの二点という上界は幾何点での主張であり、
+無跡部分が零のときの方程式の被約性は用いない。
+
+\paragraph{二つの跡。}
+補題\ref{lem:fivefold-fixed-001-module}を $P$ 上で使う。
+$\Phi(r)$ の項は $\mathfrak s$ が $D$ の交代形式を保つので、
+$\det D^\vee$ における差が零である。
+$e\wedge\xi^\#$ の項は一次関数に $-\xi^\#(f)$ を掛けるので
+跡は $-2\xi^\#(f)$ である。
+$\Psi_B$ の項は底を動かさず、$df$ と縮約すると
+\[
+       w\longmapsto df_q(w)\,Bq+\tfrac12 df_q(Bq)\, w
+                 \pmod L
+\]
+である。ここで $f$ を $q$ の零次斉次関数と見た。この跡は
+$2df_q(Bq)=-2B^\#(f)$ である。
+従って $-2(\xi+B)^\#$ は Poisson ベクトル場である。
+
+$Q$ 上では $e$ は負の Euler 場だから
+$(\det E^\vee)^3$ 上で $e\wedge\xi^\#$ の寄与は $6\xi^\#(f)$ である。
+$\Psi_B$ からの寄与は $\mathfrak s$ 同変な
+$W\to H^0(Q,T_Q)=\mathfrak s$ であり零である。
+最後に $r=X\wedge Y$ の場合、$K_Q$ 上での寄与は
+\[
+      X^\#(f)\mathcal L_{Y^\#}-Y^\#(f)\mathcal L_{X^\#}
+       -\mathcal L_{X^\#(f)Y^\#-Y^\#(f)X^\#}
+          =[X,Y]^\#(f)
+\]
+の乗法である。$\mathcal L_Z$ は Lie 微分を表す。
+実際、$(\det E^\vee)^3\simeq K_Q$ は同変同型であり、
+最高形式上では $\mathcal L_{aZ}=a\mathcal L_Z+Z(a)$ である。
+これで第二の対称性も従う。
+
+\paragraph{三重ベクトルの核。}
+$B=0$ のとき第一の対称性と $\Phi_P$ の単射性より $[\xi,r]=0$ である。
+残りの条件は $\Phi([r,r])=0$ となる。
+$\Phi:\wedge^3\mathfrak s\to H^0(M,\wedge^3 T_M)$ の核が不変直線であることを示す。
+$M$ はシンプレクティック群の一軌道であり、
+$(q,w)=(e_1,e_2)$ での安定化代数の直交補は
+\[
+                 \mathfrak m=\langle a,b,c,d,h\rangle,\qquad
+                           h=E_{22}-E_{44}
+\]
+となる。実際、安定化代数は正根空間の和に
+$E_{11}-E_{33}$ を加えたものである。
+従って核は $\wedge^3\mathfrak m$ の全共役の直交補である。
+不変三形式 $\tr([X,Y]Z)$ は $\mathfrak m$ 上で消える。
+
+他の五つの既約成分については、重複度が一なので
+$\wedge^3\mathfrak m$ がそれぞれに非零の射影を持つことを示せばよい。
+$a\wedge c\wedge d,b\wedge c\wedge d$ はそれぞれ重み $(4,0),(3,3)$ の
+最高重みベクトルである。
+$\wedge^3\mathfrak s\to\wedge^2\mathfrak s$ の Lie 代数ホモロジーの微分で
+$a\wedge b\wedge d$ は $c\wedge d$ に移り、$V_{31}$ が得られる。
+$V_{22}$ については、$\mathfrak s$ の $W$ への作用を $R$ として
+\[
+ X\wedge Y\wedge Z\longmapsto
+ \sum_{\mathrm{cyc}}\bigl(R_{[X,Y]}R_Z+R_ZR_{[X,Y]}\bigr)
+\]
+を考える。像は対称部分に入る。
+$W$ を原始二重ベクトルと同一視し、$a\wedge b\wedge c$ の像を
+$f_1\wedge f_2$ に作用させると $-8e_1\wedge e_2$ となる。
+従って無跡部分は非零である。
+最後に $XYZ$ の交代和は自己随伴で、その無跡部分は $W$ に入る。
+$a\wedge b\wedge h$ の交代和は $-2E_{14}+2E_{23}$ となり
+$V_{11}$ への射影も零ではない。
+以上より所要の核が得られ、第三の主張の逆向きも従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-fixed-001-zero}
+$Q$ への射影が零である $S$ 不変 Poisson 構造はちょうど
+$e\wedge\xi^\#$、$\xi\in\mathfrak s$ である。
+この線形族の飽和からは、一般点で $\tau=1$ となる成分は得られない。
+また $B=0$ で $[r,r]\ne0$ の場合にも $\tau\ge3$ である。
+\end{corollary}
+\begin{proof}
+$Q$ への射影が零なら $r\in V_{20}$ である。
+補題\ref{lem:fivefold-fixed-001-module}の接続は
+$\Omega_Q^1\to\End\mathcal U$ の束写像となり、その像は各点で可換である。
+従って無跡部分への射影は階数一以下である。
+これは $\mathfrak{sl}_2$ 内で非零元の中心化代数が一次元だからである。
+
+一方、この無跡部分は $T_Q\otimes\End_0\mathcal U$ の切断である。
+$T_Q=\operatorname{Sym}^2 E$ と $\End_0\mathcal U=T_Q(-1)$ を用いると、
+$T_Q$ の $\OO_Q(2)$ 値の行列式二次形式に関する
+$\End(T_Q)(1)$ の切断と見られる。
+これはスカラー部分と交代部分の和である。
+実際、一点 $U$ で安定化群の Levi 部分群 $\operatorname{GL}(U)$ に制限する。
+$V=U\oplus U^\vee$ として
+\[
+ \mathfrak s=\operatorname{Sym}^2U\oplus\End U\oplus\operatorname{Sym}^2U^\vee,
+ \quad W=\det U\oplus\End_0U\oplus\det U^\vee .
+\]
+評価写像は $\mathfrak s\oplus W\oplus\mathfrak s$ からの同変写像であり、
+標的の対称無跡部分は $\operatorname{Sym}^4U^\vee\otimes\det U$
+なので現れない。
+従って値を $b I+K$、$K$ は交代、と書ける。
+転置との和を取れば $2b I$ の階数は二以下なので $b=0$、
+交代行列の階数が偶数なので $K=0$ である。
+
+残るスカラー部分は $Q$ のベクトル場であり、
+適当な $e\wedge\xi^\#$ を引いてこれを零にできる。
+純垂直部分の自由度は
+\[
+    H^0(Q,\det E\otimes\operatorname{Sym}^2 E^\vee)
+        =H^0(Q,\Omega_Q^1(1))=0
+\]
+である。最後は二次超曲面の余法列と Euler 列による。
+逆に全ての $e\wedge\xi^\#$ は可換な二場の外積なので Poisson である。
+この既約族の一般点で $\xi$ は正則半単純であり、
+$S$ と水平二次元トーラスが双ベクトルを固定する。
+従ってこの飽和閉包の中に一般点を持つ全成分で $\tau=1$ はあり得ない。
+
+最後に $B=0$ で $[r,r]\ne0$ なら
+定理\ref{thm:fivefold-fixed-001}から非零修正型である。
+定理\ref{thm:sixfold-bd-exhaustion}の証明と同じく対称部分を加えて
+\cite[Definition 2.1, Theorem 2.2]{LV26} を使う。
+$C_2$ の二単純根は長さが異なるので、単純根の部分対応は空である。
+従って $r$ は標準項の非零倍に Cartan 項を加えたものに共役である。
+その Lie 括弧 $\partial r$ は正根の和に跡形式で対応する元の非零倍となり正則である。
+$[\xi,r]=0$ より $\xi$ はこの Cartan 部分代数に入り、
+$S$ と Cartan トーラスが同時に固定する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-fixed-001-symmetry}
+全ての $S$ 不変 Poisson 構造について、射影 $\Phi_P(r)$ は必ず
+非零の Poisson ベクトル場を持つ。$B=0$ のときには
+この場を $\mathfrak s$ の中で取れ、$\Phi_Q(r)$ も同時に保つ。
+特に $P$ 上で Lie 安定化代数が零なら持上げはない。
+\end{corollary}
+\begin{proof}
+$\xi+B\ne0$ なら定理\ref{thm:fivefold-fixed-001}を使う。
+$B=0$ では $[\xi,r]=0$ に注意する。
+$\xi+B=0$ なら $\xi=B=0$ であり、
+$r=0$ または $[r,r]\ne0$ なら主張は明らかである。
+後者では系\ref{cor:fivefold-fixed-001-zero}の証明の Cartan 部分代数を使う。
+
+$r\ne0,\ [r,r]=0$ とする。
+$\mathfrak f=\im r^\sharp\subset\mathfrak s$ は Lie 部分代数であり、
+$r$ は $\mathfrak f$ 上の非退化な閉二形式 $\omega$ の逆である。
+実際、$[r,r]$ の一つの引数を $\mathfrak f$ の消滅空間から取れば
+括弧に関する閉性が得られ、残りは逆行列を用いると
+$\sum_{\mathrm{cyc}}\omega([X,Y],Z)=0$ となる。
+$[\mathfrak f,\mathfrak f]\ne\mathfrak f$ なら、その消滅空間から
+零でない $\iota_X\omega$ を取る。
+Cartan の公式により $X$ は $\omega$ を保つので $[X,r]=0$ となる。
+
+最後に非零のシンプレクティック Lie 代数が完全にはなり得ないことを確認する。
+完全であれば $\tr(\operatorname{ad} X)=0$ なので
+最高次数の Lie 代数コホモロジーでは体積形式が零にならない。
+実際、体積形式を $\mu$ として $d\iota_X\mu=0$ である。
+一方、非零の Levi 部分代数を $\mathfrak l$ とすると、
+その作用は Cartan の公式によりコホモロジー上自明である。
+完全可約性を用いて二次の閉形式からコホモロジーへの射を分裂すれば、
+$\omega$ と同じ類の $\mathfrak l$ 不変な閉二形式 $\omega'$ がある。
+各 $Y\in\mathfrak l$ について $\iota_Y\omega'$ は閉一形式なので、
+完全性より零である。従って $\omega'$ の最高外冪は零となり、
+同じ類を表す $\omega$ の最高外冪が体積形式となることに反する。
+\end{proof}

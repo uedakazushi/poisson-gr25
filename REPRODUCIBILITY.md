@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.100
+2026-12-15 / v0.101
+
+[九軌道からの延長](docs/reproduction/sixfold.md) の証明書を再生成・照合し、[四次切片](docs/reproduction/fourfold.md) の検証器を実行した。[六様体の分類定理](notes/sixfold_linear_leaves.md) と [五様体の射影](notes/fivefold_fixed_001.md) は本文の証明による。
 
 [八開軌道からの延長](docs/reproduction/sixfold.md)、[第19固定平面の非正の層](docs/reproduction/fivefold.md)、[四様体の三次補正](docs/reproduction/fourfold.md) の四証明書を再生成・照合した。[正規化と安定軌道の定理](notes/sixfold_normal_torus.md) は本文の幾何学的論証を用いる。
 
