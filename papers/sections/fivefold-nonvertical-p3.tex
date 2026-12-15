@@ -1,0 +1,165 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.76
+\subsection{第三曲面の直線族と極大トーラスの退化}
+\label{subsec:fivefold-nonvertical-p3}
+
+命題\ref{prop:fivefold-omega8-p3}の族 $\pi(r)+\lambda\beta(r)$ の
+$H$ 飽和閉包を $D_3$ と書く。次の五次元線形空間を $\mathcal B$ とする。
+\begin{align*}
+ B(a,d,p,h,j)
+  ={}&\tfrac{d-a}{2}(E_{44}-E_{49}-E_{81})-aE_{92}
+                   -\tfrac{3a+d}{2}(E_{74}+E_{112})\\
+    &+p(E_{51}-E_{53}+2E_{83}-E_{94})+(3p-h)E_{101}+jE_{50}.
+\end{align*}
+この中の超平面 $h=4p$ を $\mathcal B_{\mathrm v}$ とする。
+
+\begin{theorem}\label{thm:fivefold-nonvertical-p3}
+全Poissonスキームの既約成分のうち $C(\mathsf P_3)$ を含むのは
+十六次元成分 $Z_1$ だけであり、
+\[
+ C(\mathsf P_3)=\overline{G\cdot\mathcal B_{\mathrm v}}
+ \ \subsetneq\ D_3=\overline{G\cdot\mathcal B}\ \subsetneq\ Z_1
+\]
+の各包含は余次元一である。$D_3$ 自身の通常の定数交叉も全 $W_0$ である。
+$\pi(2)$ における全Poissonスキームと垂直条件付き閉スキームの完成環は、
+それぞれ十六変数と十四変数の形式冪級数環である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{極大トーラス固定族からの極限.}
+五次行列単位を $e_{ij}$ とし、$N=e_{01}-e_{43},\ X=e_{23},\ Y=e_{24}$ と置く。
+$C_{01},C_{02},C_{12}$ は命題\ref{prop:fivefold-ef-Z1-exact-transport}の
+Cartan外積である。$c=b-(a+d)/2$ として
+\[
+ T=aC_{01}+\tfrac25(bC_{02}+cC_{12})+dE_{19},\qquad
+ T_t=tT+(jt^2/u)E_{19}
+\]
+と置く。$u,t\ne0$ ならば $T_t\in L_1\subset Z_1$ である。
+$g_t=I+(N+uX)/t$ は交代形式を保ち、全Euler係数の計算で
+\[
+ g_t^*T_t=B(a,d,ub,ud,j)+T_t+(jt/u)E_{44}-jtE_{53}
+\]
+を得る。$t\to0$ とすると $dh\ne0$ で $u=h/d,\ b=p/u$ と選べるから、
+閉性により $\mathcal B\subset Z_1$ となる。
+一方 $\mathcal B$ 上での垂直Pfaffianの一方は零で、
+他方は $2d(4p-h)$ と固定した非零多項式の積である。
+
+\paragraph{正則点と垂直条件.}
+次の行列 $g$ は $g^t\omega g=\omega,\ \det g=1$ を満たす。
+\[
+ 1344g=\begin{pmatrix}
+ -896&640&0&42&42\\
+ -1792&512&0&0&-84\\
+ 3136&3616&1344&0&-189\\
+ -14336&-8192&0&0&1344\\
+ -7168&11264&0&-672&-672
+ \end{pmatrix}.
+\]
+引戻しは
+\[
+ g^*\pi(2)=B(-48,240,-2/3,-8/3,-63/4)=:v,\qquad
+ g^*\beta(2)=B(0,0,-7/8,0,-3/2)
+\]
+である。$v$ における全Jacobi微分の階数は百十であるから、
+十六次元成分 $Z_1$ の存在により全正則点である。
+さらにその核で二つの垂直Pfaffianの全係数を微分した階数は二である。
+$O=\g\cdot v$ とすると
+\[
+ \dim O=12,\quad \dim(O+\mathcal B_{\mathrm v})=14,\quad
+ \dim(O+\mathcal B)=15.
+\]
+従って垂直条件付き閉スキームも正則であり、
+$v$ を通るその唯一の成分は $\overline{G\cdot\mathcal B_{\mathrm v}}$ と
+$C(\mathsf P_3)$ の両方に等しい。ここで後者には
+補題\ref{lem:fivefold-omega8-descent}を用いた。
+全成分の一意性も $v$ での正則性から従う。
+
+\paragraph{直線族の飽和.}
+$L_i$ をLie基底とすると、$L_0,L_{10},5L_{12}+5L_{13}+L_{14}$ は
+$\mathcal B$ の全点を保存し、三つの対の外積は全て $\mathcal B$ に入る。
+一般の $\mathcal B_{\mathrm v}$ の点ではこれらが安定化Lie代数の基底である。
+実際、$v$ で軌道次元は十二に達する。従って $C(\mathsf P_3)$ の稠密開上で、
+安定化Lie代数の任意の二元の外積を点に加えたものは
+$G\cdot\mathcal B$ に入る。この性質は $H$ 不変で、
+$\pi(r)$ の $H$ 飽和が稠密なので一般の $r$ で使える。
+これで $D_3\subset\overline{G\cdot\mathcal B}$ となる。
+右辺は対角群が $\mathcal B$ を保ち、さらに $N,X$ の二加法群が
+各点を固定するため、次元は高々 $15+5-5=15$ である。
+命題\ref{prop:fivefold-omega8-p3}の下界から等号を得る。
+
+最後に $(1,2,1)$ で $H\times\A^2$ からの直線族の評価微分の階数は十である。
+従って評価像は $W_0$ に稠密で、Euler倍率による定数への極限を取ると
+$D_3$ は全 $W_0$ を含む。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-nonvertical-p3-orbits}
+$\mathcal B$ の $dh\ne0$ 上で、次の三量の一致が $G$ 同型の必要十分条件である。
+\[
+                   A=a/d,\qquad P=p/h,\qquad J=j/(dh).
+\]
+$H$ 同型では $A,P$ の一致と $J$ の零・非零の一致が必要十分である。
+この範囲における全 $G$ 安定化群は、次の一トーラス $T_0$ と
+$N,X$ の二加法群、および表に該当する場合の追加の一加法群で生成される。
+\[
+ T_0=\{\operatorname{diag}(s,s,s^{-1},s^{-1},s^{-1})\}_{s\ne0},
+ \qquad
+ \begin{array}{c|ccc}
+ (A,P)&(-1/2,1/4)&(1/2,1/4)&(0,0)\\\hline
+ \text{追加生成元}&e_{03}&e_{41}&e_{21}
+ \end{array}
+\]
+$J\ne0$ のとき $H$ 安定化群はこの $G$ 安定化群に等しい。
+$J=0$ のときはさらに
+$\operatorname{diag}(1,c^{-1},c,1,c)$ の引戻しに非零倍率 $c$ を合わせた作用を加える。
+群の表示は射影変換として読む。
+\end{proposition}
+
+\begin{proof}
+対角元 $\operatorname{diag}(\alpha,\beta,\rho,\alpha^{-1},\beta^{-1})$ の
+引戻しは $u=\beta/\alpha,\ v=(\alpha\rho)^{-1}$ として
+$(a,d),(p,h),j$ に順に $u,v,uv$ を掛ける。
+従って $d=h=1$ としてよい。
+
+\paragraph{安定化Lie代数.}
+$T_0,N,X$ の三方向を除くため、Lie作用列のうち第 $0,10,14$ 列を落とす。
+残る列の線形関係を順に調べると、次のEuler行の対で各列の係数を消去できる。
+\[
+\begin{array}{c|rrrrrr}
+ \text{列}&1&2&4&6&7&8\\\hline
+ \text{第一行}&55&116&19&12&10&42\\
+ \text{第二行}&119&118&62&38&13&47\\\hline
+ \text{列}&3&5&9&11&12&13\\\hline
+ \text{第一行}&115&37&39&103&51&44\\
+ \text{第二行}&122&46&48&103&101&74
+\end{array}
+\]
+実際、それぞれの二行では以後の全列が零となる。
+第 $3,5,9$ 列の該当二成分は順に
+$(2A+1,1-4P),(1-2A,4P-1),(-2A,4P)$ であり、
+双方が消える場合にはその列全体が零である。
+他の組では双方が消えることはない。
+従って主張の生成元は安定化Lie代数を張る。
+加法群の行列生成元は互いに可換で、$T_0$ がそれぞれを正規化する。
+従ってこれらは安定化群の単位成分を生成し、$T_0$ はその極大トーラスである。
+
+\paragraph{有限部分を含めた同型.}
+倍率を許す同型も $G$ 安定化群同士を共役するから、
+移送先の単位成分を掛けて $T_0$ を正規化させてよい。
+重複度二と三の固有空間は交換できないので、この元は $T_0$ を中心化する。
+安定化Lie代数で $T_0$ を中心化するのは常に $T_0,N,X$ の三方向であり、
+最初の二座標上での非自明な冪零方向は $N$ だけである。
+従って最初の二座標で上三角となる。さらに交代形式を定数倍で保つ条件から、
+この元は対角元と $N,X,Y$ の加法群の積である。
+実際、最後の二座標への作用は最初の二座標の逆転置の定数倍であり、
+根基への加算は $X,Y$ の二方向だけである。
+
+よって $N,X$ を先に作用させて除き、$I+qY$、対角元の順に作用させる。
+$I+qY$ の引戻し後に第八十三係数から第五十一係数の二倍を引くと $2q$ となる。
+両係数は同じ指標なので、再び $\mathcal B$ に入るためには $q=0$ を要する。
+残る対角作用から $G$ 同型と全 $G$ 安定化群の記述が従う。
+倍率 $c$ を加えれば $J$ が $J/c$ に変わり、$H$ についての主張も得る。
+\end{proof}
+
+これらの恒等式、階数と軌道判定の行の対は
+\path{scripts/verify_fivefold_nonvertical_p3.py} で検証し、
+\path{certificates/fivefold_nonvertical_p3.json} に記録した。

@@ -1,0 +1,189 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.76
+\subsection{等方的な加法群を持つ二成分と垂直因子での交叉}
+\label{subsec:fivefold-nonvertical-p1}
+
+\begin{theorem}\label{thm:fivefold-nonvertical-p1}
+$C(\mathsf P_1)$ を含む全Poisson既約成分は、以下に定義する
+$C^{P,1}_{15},C^{P,2}_{15}$ の二つで尽きる。
+両者は一般に正則で、通常の定数交叉は全 $W_0$ である。
+一般の $G,H$ 軌道次元はそれぞれ十三、十四で、
+安定化群の単位成分は等方的な平方零行列の二次元加法群である。
+両者は系\ref{cor:fivefold-sixtyfive-components}の六十五成分のいずれとも異なる。
+$C(\mathsf P_1)$ の開 $H$ 軌道での全完成環は
+\[
+             \C[[s_1,\ldots,s_{14},x,y]]/(xy)
+\]
+であり、二成分の通常の交叉はここで正則である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{二つの曲線.}
+パラメータを $w$ として
+\[
+ B=13w-528,\quad D=w^2+13w-88,\quad
+ C=4w^3-297w^2-675w+4752
+\]
+と置く。二曲線 $R_1,R_2$ のEuler係数の共通部分を
+\[
+ -E_{55}-\tfrac12 E_{86}+\tfrac52(E_{88}-E_{99}+E_{104})
+       +\tfrac7{32} E_{105}+\tfrac14 E_{106}+\tfrac12 E_{119}
+\]
+とし、残りの係数を表で与える。表にない項は零とする。
+\[
+\begin{array}{c|cc}
+ i&R_1&R_2\\\hline
+32&-D&-B/6\\
+48&-3(w-2)^2&2(w-6)\\
+51&(2w-7)/2&(w-21)/6\\
+53&(11-10w)/2&(33-5w)/6\\
+83&2w-7&(w-21)/3\\
+94,101&(2w-1)/2&(7w-3)/6\\
+103&-(2w^2+7w-32)/64&(192-7w)/384\\
+108&(1-w)/32&(6-w)/192\\
+110&-1/32&(6-w)/(64(w-3))\\
+115&0&-48w/B\\
+122&(w+1)/32&-(C+36w(w-54))/(288B)\\
+124&-1/32&-C/(96(w-3)B)
+\end{array}
+\]
+分母の消えない全域で自己括弧は恒等的に消える。
+命題\ref{prop:fivefold-omega8-transverse}の
+$\mathsf P_1$ の二次曲線を $\gamma$ として
+\[
+ T=\begin{pmatrix}1&1\\2&-2\end{pmatrix},\qquad
+ g(w)=
+ \begin{pmatrix}
+ 1&0&0&0&0\\0&1&0&0&0\\-7/2-w&0&1&0&0\\
+ 20&-4&0&1&0\\-4&5&0&0&1
+ \end{pmatrix}
+ \operatorname{diag}(T,1,T^{-t})
+\]
+と置けば、全Euler係数で $g(w)^*\gamma(w)=R_1(w)$ を得る。
+特に $p=R_1(0)=R_2(0)$ は $C(\mathsf P_1)$ の開軌道上にある。
+
+\paragraph{全環と成分性.}
+各曲線の $H$ 飽和の被約閉包を $C^{P,i}_{15}$ と定める。
+$J=[R_i(w),-]$ を全百二十六列の微分とし、
+$O$ を $H$ 軌道微分とする。次の階数を得る。
+\[
+\begin{array}{c|rrrrr}
+ &\dim G\pi &\rank O &\rank(\mathrm{ev}_o O)&\rank J&\rank(O,R_i')\\\hline
+ p\ (\text{両曲線})&13&14&8&110&15\\
+ R_1(1), R_2(1)&13&14&10&111&15
+\end{array}
+\]
+従って $w=1$ の両点は全接次元十五の正則点で、各閉包は十五次元の全成分である。
+評価微分の階数十と補題\ref{lem:fivefold-constant-evaluation-dominance}により
+各成分は全 $W_0$ を含む。
+
+$p$ で $X=R_1'(0)$、$Y=R_2'(0)$ と置くと
+\[
+       \rank(O,X,Y)=16,\qquad \rank(J,[X,Y])=111.
+\]
+軌道の十四平滑方向を除き $J$ の像百十方向を消去する。
+横断二変数において二曲線は独立な接線を持つので、
+両者が座標軸となる形式座標を取れる。
+残るイデアルは両軸で消えるため $(xy)$ に入る。
+一方で二次余核に $[X,Y]$ の類が残るため、ある元の二次項は
+$xy$ の非零倍となる。この元は $xy$ の単元倍だから全環の表示を得る。
+二枝はそれぞれの飽和の完成像である。
+以下で大域的にも異なると示せば、この二つが全通過成分となる。
+
+\paragraph{一般安定化群と二成分の分離.}
+五次行列の行列単位を $e_{ij}$ と書く。
+$N=e_{04}+e_{13},\ M=e_{23}$ の全ての積は零で、
+$U=\{I+\alpha N+\beta M\}$ は両曲線を点ごとに固定する。
+軌道階数の表により、一般点で $U$ は $G,H$ の両安定化群の単位成分である。
+補題\ref{lem:fivefold-square-zero-pencil-isotropy}の対称行列と行は
+\[
+                  Q=\begin{pmatrix}0&1\\1&0\end{pmatrix},
+                  \qquad r=(1,0)
+\]
+であって $rQ^{-1}r^t=0$ となる。
+
+従って一般点間の同型は $U$ を正規化する。
+式\eqref{eq:fivefold-EF-flag-normalizer}と
+式\eqref{eq:fivefold-EF-normalizer-equations}の議論で上の $Q,r$ を使う。
+$A$ は第一座標直線を保ち、$AQA^t$ が $Q$ の非零倍なので対角である。
+さらに $c^t$ の第一成分は零となる。
+左から $U$ を掛けて $S$ の非対角項と $d^t$ の第一成分を除くと、
+残る代表は
+\begin{equation}\label{eq:fivefold-nonvertical-p1-normalizer}
+ g=\begin{pmatrix}
+ a&0&0&au&0\\0&b&0&0&bv\\0&h&\rho&0&m\\
+ 0&0&0&a^{-1}&0\\0&0&0&0&b^{-1}
+ \end{pmatrix},\qquad ab\rho\ne0 .
+\end{equation}
+各曲線で引戻し後の第115係数は元の $b/a^3$ 倍である。
+第一曲線では恒等的に零、第二曲線では一般に非零なので、
+両飽和の稠密な構成可能部分は交わらず、従って二成分は異なる。
+既に求めた二枝はそれぞれ異なる大域成分に属するので、
+両成分の完成はそれぞれ一枝である。よって交叉の完成は $(x,y)$ により与えられる。
+
+\paragraph{既知成分からの分離.}
+定理\ref{thm:fivefold-F-plus-new-component}までの十五次元成分のうち、
+一般安定化群の単位成分が二次元加法群であるものは
+$E,F,E',F+$ である。
+$E,E'$ は非等方型、$F$ は通常の定数交叉が十次超曲面、$F+$ は一般長二なので異なる。
+ここで定理\ref{thm:fivefold-EF-global-components}、
+\ref{thm:fivefold-F-minus-new-component}、
+\ref{thm:fivefold-EF-exact-constant-intersections}を用いた。
+残る既知の十五次元成分のうち、二次元トーラス固定部分から得たものは
+一般安定化群にトーラスを含む。
+負境界面の加法群の成分と $C(M_0),C(M_1)$ は一般 $G$ 軌道次元が十四なので除かれる。
+これで主張が従う。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-nonvertical-p1-moduli}
+各曲線の一般の二点について
+$\sigma g^*R_i(w)=R_i(W)$ を満たす $g\in G$ が存在する条件は
+\[
+ \begin{array}{c|c}
+ i &(W,\sigma)\\\hline
+ 1 &(w,1)\\
+ 2 &(w,1),\ (36/w,6/w)
+ \end{array}
+\]
+である。両曲線の一般点で全 $G,H$ 安定化群はともに
+$\mathbb G_a^2\times\boldsymbol\mu_2$ である。
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:fivefold-nonvertical-p1-normalizer}を用いる。
+第55と第105係数により $\sigma=ab,\ a\rho=1$ となる。
+第51、53、94係数の比較は順に次の行列が
+$(b-\rho,bw-\rho W,h)^t$ を零に写す条件である。
+\[
+ \begin{pmatrix}-7&2&-3\\11&-10&7\\-1&2&-5\end{pmatrix},\qquad
+ \begin{pmatrix}-21&1&-9\\33&-5&21\\-3&7&-15\end{pmatrix}.
+\]
+第一行列は可逆である。第二行列の核は $(-1,6,3)^t$ の張る直線である。
+後者で $\ell=b/\rho$ と置くと $W=\ell(w+6)-6,\ h=3\rho(1-\ell)$ を得る。
+第48係数はさらに $(\ell-1)(\ell w-6)=0$ を課す。従って表の必要性を得る。
+
+十分性のため、曲線の第32係数を $f(w)$ と書き、
+$\rho^4=f(w)/f(W)$ の任意の根を取る。
+$b=\sigma\rho,\ a=1/\rho,\ h=3\rho(1-\sigma)$ として
+第110、124、106係数をこの順に比較すると、
+$v,u,m$ が順に一次式で一意に定まる。
+これらは一般のパラメータでの等式であり、比較に使う一次係数は
+式変形後も零でない。
+実際、$v,u,m$ を解いた後の全Euler係数差の分子は
+$\Q(w)[\rho]$ で $\rho^4-f(w)/f(W)$ により割り切れる。
+この計算は各々の表の行で、分母の非消滅する開上で行う。
+これにより全ての根から同型を得る。
+
+安定化群では一般に $\sigma=1,\ W=w$ となる。
+$\rho=\pm1$ は射影単位元、$\rho=\pm\sqrt{-1}$ は同じ非自明な射影元を与える。
+実際、代表の全体の符号だけを変えると $\rho$ が反転し、
+$\rho=\sqrt{-1}$ の代表は二乗が $-I$ である。
+$ab=a\rho=1,\ h=0$ なので後者も $U$ を点ごとに中心化する。
+従って直積表示を得た。
+\end{proof}
+
+両証明の計算は \path{scripts/verify_fivefold_nonvertical_p1.py} と
+\path{certificates/fivefold_nonvertical_p1.json} で再現できる。
+第二曲線の自己括弧には $(w-3)B$ を掛けた双ベクトルを使い、
+全係数を有理数上で検査した。
+同型条件と全安定化群を、表示族の全特殊値または飽和閉包の境界へは拡張しない。

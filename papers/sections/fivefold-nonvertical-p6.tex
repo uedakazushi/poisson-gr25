@@ -1,0 +1,199 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.76
+\subsection{曲面 \texorpdfstring{$\mathsf P_6$}{P6} からの十五次元成分と軌道の直線}
+\label{subsec:fivefold-nonvertical-p6}
+
+標準チャートでの十係数を式\eqref{eq:fivefold-E-zero-constant-varieties}の順に並べる。
+$\epsilon=7/16$ とし、三つの定数 $U,x,R$ を用いて
+\begin{equation}\label{eq:fivefold-nonvertical-p6-family}
+ \begin{aligned}
+ (A,B,C)&=(a,0,3c),\\
+ (D,E,F)&=(a(Ua-x),Uab,\epsilon-Uab),\\
+ (G,H,I)&=(-Ub^2+xc/2+2e,-3Uac,-3Ubc),\\
+ J&=2Uae-\epsilon Ub+R\bigl(U(ac-b^2)-xc+2e\bigr)
+ \end{aligned}
+\end{equation}
+と書く。以下 $\Pi(r)$ は $(U,x,R)=(1,1,r)$ の場合を表す。
+
+\begin{theorem}\label{thm:fivefold-nonvertical-p6-component}
+$\Pi(r)$ は全ての $r\in\C$ で大域Poisson双ベクトルである。
+被約閉包
+\[
+              C^{\mathsf P_6}_{15}=\overline{H\cdot\Pi(\A^1)}_{\mathrm{red}}
+\]
+は $C(\mathsf P_6)$ を含む唯一の全Poisson既約成分であり、
+十五次元で一般に正則、一般Poisson階数は四である。
+通常の定数交叉は全 $W_0$ であり、
+系\ref{cor:fivefold-sixtyfive-components}の六十五成分のいずれとも異なる。
+
+$H$ 同値な $\Pi(r),\Pi(r')$ は $r=r'$ を満たす。
+$m,m'\in\C^\times$ に対し、$m\Pi(r)$ と $m'\Pi(r')$ が $G$ 同値であることは
+$(m,r)=(m',r')$ と同値である。
+全 $G,H$ 安定化群はともに $\mathbb G_a^2$ で、軌道次元は十三、十四となる。
+\end{theorem}
+
+\begin{proof}
+\paragraph{三次曲線の正規化.}
+命題\ref{prop:fivefold-omega8-transverse}の $\mathsf P_6$ の曲線を
+$\gamma(x)$ とする。$\gamma(0)$ は全接次元十五であり、
+$H$ 作用と曲線を合わせた微分階数も十五である。
+よってこの点は正則で、曲線の飽和閉包が唯一の通過成分となる。
+その中に十四次元軌道の閉包 $C(\mathsf P_6)$ が入る。
+$\gamma(1)$ では $H$ 軌道の原点評価の階数が十なので、
+補題\ref{lem:fivefold-constant-intersection-grading}により通常の定数交叉は全 $W_0$
+となり、一般のPoisson階数も四である。
+
+この曲線を直接変換する。次の行列 $g$ と三つの関数を使う。
+\[
+ g=\frac18
+ \begin{pmatrix}
+ 4&1&0&-1&-4\\8&-2&0&0&0\\0&0&8&0&0\\0&16&0&0&0\\0&-8&0&8&0
+ \end{pmatrix},\quad
+ U=11-4x,\;
+ k=\frac{4U^2-16U+147}{96U},\;
+ R=\frac{2U^2+5U-345}{16(2U-39)}.
+\]
+$g$ は定義交代形式を保つ。
+$g^*\gamma(x)/(16(1+8x/17))$ に対し、チャート座標を
+\[
+ \begin{aligned}
+ a'&=a-1/4,\qquad b'=b-(2U+7)/(4U),\qquad c'=c-4/3,\\
+ d'&=d-13b/16,\qquad e'=e-13c'/16+k
+ \end{aligned}
+\]
+と取り換える。これは並進と根基へのshearであり、新座標での係数は
+式\eqref{eq:fivefold-nonvertical-p6-family}に一致する。
+一般の $x$ に対して $u^2=U/x,\ v=x/u$ と取り、
+\[
+                (a,b,c,d,e)\mapsto(u^2a,uvb,v^2c,d,ve/u)
+\]
+を施すと、得られる双ベクトルは $x\Pi(R/x)$ である。
+$R/x$ は非定数なので、$\Pi(r)$ の稠密な部分は大域Poisson双ベクトルであり、
+チャート上の大域切断の像の線形性とJacobi条件の閉性から全直線で同じことがいえる。
+また飽和閉包も一致する。
+
+\paragraph{全安定化群と同型.}
+行列単位の添字を零始まりとして
+\[
+            M=e_{23},\qquad N=e_{04}+e_{13}+e_{20}
+\]
+とする。$\Pi(r)$ の全 $H$ 安定化Lie代数は、外部倍率を零として、
+$M,N$ で張られる。実際、$S=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$、
+$y=(d,e)$ として無限小変換を
+\[
+ \dot S=KS+SK^{\mathsf T}+L-SZS,\qquad
+ \dot y=y(\delta I+K^{\mathsf T}-ZS)+pS+q
+\]
+と書く。$L,Z$ は対称である。外部倍率を含む十六変数について、
+$J$ 以外の九係数の不変性が与える線形条件は $r$ に依存せず階数十四となる。
+核は $d$ の並進と $\partial_b+a\partial_d+b\partial_e$ の二方向であり、
+両者とも $J$ の変換を含めて全双ベクトルを保つ。
+$N^2=e_{24}$、$N^3=M^2=MN=NM=0$ である。
+
+従って直線上の任意の二点を移す元はこのLie代数を正規化する。
+根基商で $N$ の像が張るLagrangian平面 $\langle e_0,e_1\rangle$ を保ち、
+その平面の基底変換は
+$\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ の直線を保つので
+対角または反対角である。さらに根基商へ零に移る直線 $\C M$ を保つから
+反対角は起こらない。
+従って座標変換は
+\[
+ \begin{aligned}
+ a'&=u^2a+\alpha,\quad b'=uvb+\beta,\quad c'=v^2c+\delta',\\
+ d'&=u(D_0d+p_0a+q_0b+l),\quad
+ e'=v(D_0e+p_0b+q_0c+n)
+ \end{aligned}
+\]
+と書ける。目標側の $\exp(\C N)$ と $\exp(\C M)$ で $\beta=l=0$ とできる。
+変換後の双ベクトルを $\mu\Pi(r')$ と置く。
+$ab,bc$ の比較から $\mu=uv,\ \alpha=\delta'=0$ となる。
+$cd$ から $D_0=u^2v,\ q_0=0$、$ad$ から $D_0=v$、
+$ae$ から $p_0=0$ を得る。$bd$ の定数項から $uD_0=1$、
+$be$ の定数項から $n=0$ が従う。
+よって $u=v=D_0=\pm1$ で共通符号は自明に作用し、
+$de$ から $r=r'$ が従う。除いた二つの加法群以外に安定化元はない。
+
+\paragraph{既知成分からの分離.}
+系\ref{cor:fivefold-sixtyfive-components}の十五次元三十八成分のうち、
+二十三成分は定理\ref{thm:fivefold-torus-exhaustion}の二次元トーラス型である。
+根基由来五成分、L/V/L$'$、定理\ref{thm:fivefold-boundary-negative-new-component}の
+一成分および定理\ref{thm:fivefold-omega8-open}の二成分は一般の $G$ 安定化次元が高々一である。
+残る四つのうち定理\ref{thm:fivefold-F-plus-new-component}の成分は一般長二であり、
+$E,F,E'$ の三成分では一般の安定化Lie代数のトレース零代表が全て平方零である
+（定理\ref{thm:fivefold-EF-global-components}、\ref{thm:fivefold-F-minus-new-component}）。
+ここでは $N^2\ne0$ なのでいずれとも一致しない。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-nonvertical-p6-branches}
+$C^{\mathsf P_6}_{15}$ の評価の一般ファイバーは $K=\C(W_0)$ 上有理な五次元多様体である。
+この大域成分は有理で、$q_*,Q_{000}$ を含む任意の定数閉点で一枝である。
+\end{proposition}
+
+\begin{proof}
+\paragraph{一般評価の有理逆表示.}
+定理\ref{thm:fivefold-quintic-branches}と同じ十七変数で、
+$\Pi(r)(z)=\mu MqM^{\mathsf T}$ を考える。
+ここで $K=\C(W_0)$、$q$ はその一般点とする。
+左右をそれぞれ一次等方作用で
+\[
+                 B=E=H=I=0,\qquad ACD\ne0
+\]
+に正規化する。実際、右辺の $q$ の変換ではまず二次形式
+$A\xi^2+B\xi\eta+C\eta^2$ に対し、第二行が
+$(p_3,p_4)$ に比例し第一行がその直交方向になる二行二列行列を選ぶ。
+ここで $(p_3,p_4)=(-AI+BG-CE,AH-BF+CD)$ であり、
+Pfaffian共変ベクトルの変換則から $p_3'=0$、また $B'=0$ となる。
+shear $d\mapsto d+sa+tb,\ e\mapsto e+sb+tc$ は
+$E'$ に $sA'$ を加え $H'$ から $tC'$ を引くので、
+これらを零にすれば $I'$ も零となる。
+これは全て $K$ 上でできる。正規化した $q$ の係数を下添字 $0$ で表す。
+残る変換は、第二行とその直交方向を保つことから対角変換のみである。
+
+左辺は安定化群でチャート点の $b,d$ を零に移せる。
+この操作は $b,d$ を別に覚えておけば有理的に戻せる。
+新しい $e$ を同じ文字で表す。$s=0,\ t=-a$ のshearの後、六係数は
+\[
+ \begin{aligned}
+ A&=a,\qquad C=3c,\qquad D=-a,\qquad F=\epsilon,\\
+ G&=c/2+2e-AC,\qquad J=-ac/2+r(ac-c+2e).
+ \end{aligned}
+\]
+対角変換を $g=\operatorname{diag}(l,lw),\ \lambda=l\nu$ とし、
+$\mu'=l^4\mu$ と置くと、比較すべき右辺の六係数は
+\[
+ \mu'\left(w A_0,w^3 C_0,\nu D_0,\nu wF_0,\nu w^2G_0,\nu^2 wJ_0\right).
+\]
+従って $A,D,F$ を比較すると
+\[
+             \nu=-w A_0/D_0,\qquad \mu'=a/(w A_0),\qquad
+             w=-\frac{\epsilon D_0}{aF_0}
+\]
+となる。ここで左辺の $F$ が定数であることを使った。
+実際、$d\mapsto d-a b$ は評価点で $a$ の値を固定したshearであり、
+$\{b,d\}$ の値を変えない。
+$a$ を自由として、$C,G,J$ の順に $c,e,r$ が一次で決まる。
+$ac-c+2e$ は元の表示で恒等的には消えない。
+よって十七変数の関数体は $K$ 上で
+$a,l,b,d$ と原点安定化の対称行列の三成分で生成され、
+次元差七により純超越である。
+
+系\ref{cor:fivefold-quintic-rationality}と同様に、
+同じ双ベクトルを表示する群元は左からの全安定化群による変更と
+共通符号の違いしかない。
+$\exp(\alpha N+\beta M)$ のチャート作用は
+\[
+ (a,b,c,d,e)\mapsto(a,b+\alpha,c,d+\alpha a+\beta,e+\alpha b+\alpha^2/2)
+\]
+なので $b=d=0$ を一意に選べる。
+この切片でも上の逆表示がそのまま使える。
+共通符号は対称行列を保ち $l$ を $-l$ に替える。
+従って $a,l^2$ と対称行列の三成分による一般ファイバーへの支配表示は
+一般に一対一であり、標数零より双有理である。
+これで両有理性が従い、
+補題\ref{lem:fivefold-graded-completion-branches}と
+底 $W_0$ の正規性から、成分は任意の定数閉点で一枝である。
+
+\path{scripts/verify_fivefold_nonvertical_p6.py} は三次曲線、評価階数、
+正規化後の十係数、安定化Lie代数と評価の逆表示を再計算し、
+\path{certificates/fivefold_nonvertical_p6.json} と照合する。
+\end{proof}

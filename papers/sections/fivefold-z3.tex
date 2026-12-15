@@ -1,0 +1,213 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.76
+\subsection{同じ五次超曲面を評価像とする第二の二重成分}
+\label{subsec:fivefold-z3}
+
+命題\ref{prop:fivefold-omega8-transverse}の $\mathsf Z_3$ の直線から
+別の成分を得る。これも一般長二であるが、自己同型群だけで全ての非零倍率を
+実現できる点が異なる。以下の計算は \path{scripts/verify_fivefold_z3.py}
+で再現し、小行列式と係数を \path{certificates/fivefold_z3.json} に収めた。
+
+\paragraph{直線の標準化.}
+\[
+\begin{aligned}
+ p&=-2E_{14}+2E_{27}+6E_{29}+10E_{42}-4E_{47}+2E_{91}
+       +\tfrac12 E_{116}+\tfrac52 E_{118}-\tfrac32 E_{121},\\
+ X&=E_{105}-\tfrac12E_{29},\qquad R(t)=p+tX,\qquad
+ C^{\Theta,2}_{15}=\overline{H\cdot R(\A^1)}_{\mathrm{red}} .
+\end{aligned}
+\]
+チャート上での $R(t)$ の係数を
+式\eqref{eq:fivefold-quintic-theta}と同じく $A,B,C,D,E,F,G,H,I,J$ の順に書くと
+\begin{equation}\label{eq:fivefold-z3-line}
+\begin{aligned}
+ (A,B,C)&=(-b,-4c,0),\\
+ (D,E,F,G)&=(-8ab+d,-8ac-2e,4b^2+t,4bc),\\
+ (H,I,J)&=(16bc,16c^2,-8be+(12-t)b-4cd)
+\end{aligned}
+\end{equation}
+となる。命題\ref{prop:fivefold-omega8-transverse}の
+$\mathsf Z_3$ に対する $\gamma(t)$ に、次の三つの座標変換を上から順に施す。
+各行の出力を次行の入力にする。
+\[
+\begin{aligned}
+ &\bigl(a+b/12+c/576+1/1152,\ b+c/24+1/48,\ c,\ d+e/24,\ e\bigr),\\
+ &\bigl(a-6b^2/h,\ 4b/h,\ (10c-1)/h,\ d-6be/h,\ 4e/h\bigr),
+                   \qquad h=6c+1,\\
+ &\bigl(a,\ b,\ c,\ d+a/4-41b/384+(205-32t)/768,\ e+b/4-41c/384+33/384\bigr).
+\end{aligned}
+\]
+第一行は水平二次形式の基底変換と並進、第二行は第二のシンプレクティック平面での
+行列 $\frac14\left(\begin{smallmatrix}10&-1\\6&1\end{smallmatrix}\right)$、
+第三行は根基方向の変換であり、いずれも $G$ に属する。
+十括弧の変換結果は $4R(t)$ である。
+
+\begin{theorem}\label{thm:fivefold-z3}
+$C^{\Theta,2}_{15}$ は $C(\mathsf Z_3)$ を含む唯一の全Poisson既約成分で、
+次元十五、一般階数四、一般長二である。
+$p$ における全完成環は
+\[
+            \C[[s_1,\ldots,s_{14},t,y,z]]/(ty,y^2,yz,z^2)
+\]
+である。冪零根基は平方零で、被約環上自由階数一の部分と
+$t=0$ に支えられた埋込部分との直和になる。
+\end{theorem}
+
+\begin{proof}
+$D=[p,-]$ とし、Euler基底の順に独立な列を選ぶ。
+対応する基底ベクトルの線形包を $B_*$ とする。
+従属列 $j$ から先行独立列による表示を引いた核ベクトルを $K_j$ とし、
+$Y_*=K_{93},\ Z_0=K_{120}-\tfrac32K_{93}$ と置く。
+次の式で $U_1,U_2$ を定める。
+\[
+\begin{aligned}
+ &DU_1=-[X,Z_0],\qquad U_1-\tfrac12Y_*\in B_*,\\
+ &DU_2=-[X,U_1],\qquad U_2-\tfrac38Y_*\in B_*.
+\end{aligned}
+\]
+両式は解け、次の二式は $t$ について恒等的に成立する。
+\[
+ Z(t)=Z_0+t(U_1-\tfrac34 Z_0)+t^2(U_2-\tfrac34 U_1),\qquad
+ [R(t),R(t)]=[R(t),Z(t)]=0 .
+\]
+実際、最後の次数では $[X,U_2-\tfrac34U_1]=0$ となる。
+また $O$ を $H$ の軌道微分、$T_*=(O,X,Y_*,Z_0)$ とし、
+\[
+   B_2=([X,Y_*],[Y_*,Y_*],[Y_*,Z_0],[Z_0,Z_0])
+\]
+とすると、全チャートでの有理数上の階数は次表の通りである。
+\[
+\begin{array}{c|ccccccc}
+ &\dim Gp&\rank O&\rank(O,X)&\rank T_*&\rank(T_*,B_*)&
+ \rank D&\rank(D,B_2)\\\hline
+ p&14&14&15&17&126&109&113
+\end{array}
+\]
+
+十四の軌道変数を取り除き、$R(t)+yY_*+zZ(t)$ に $B_*$ の方向を加えて
+形式座標を作る。$B_*$ の変数を零とした全Jacobi式は上記の恒等式により
+$I=(ty,y^2,yz,z^2)$ に入る。従って像の百九式から消去される変数も
+$I$ に入り、残る式のイデアルは $I$ に含まれる。二次項は
+$B_2$ の余核での独立性から $I$ の四生成元を張るので、
+中山の補題により残余イデアルは $I$ に等しい。被約環は正則で、
+冪零根基は $z$ と $y$ によりそれぞれ被約環およびその $t$ による商に同型となる。
+これで一般長も従う。
+
+軌道に直線を加えた微分階数十五と局所次元十五が一致するから
+飽和閉包が唯一の通過成分となる。$C(\mathsf Z_3)$ は $p$ の軌道閉包である。
+また式\eqref{eq:fivefold-z3-line}では $p_3=0,\ p_4=4ct$ なので
+一般階数四であり、この軌道閉包は成分上の垂直条件を満たす素因子である。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-z3-evaluation}
+$C^{\Theta,2}_{15}$ の通常の定数交叉は五次超曲面 $Y$ である。
+一般評価ファイバーは幾何整であり、全定数点での形式枝数は
+定理\ref{thm:fivefold-quintic-branches}と同じである。
+特に $q_*$ で二枝となる。この成分は $C^\Theta_{15}$ とも
+系\ref{cor:fivefold-sixtyfive-components}の六十五成分とも異なる。
+\end{theorem}
+
+\begin{proof}
+$C=p_3=0$ より $\Theta$ は消え、評価像は $Y$ に含まれる。
+定理\ref{thm:fivefold-quintic-branches}と同じ十七変数の表示で、
+左辺の双ベクトルを $R(t)$ に取り換える。左辺の水平二方向を交換して
+式\eqref{eq:fivefold-quintic-normal}を適用すると五係数は
+\[
+\begin{aligned}
+ &\bar B=4c,\quad \bar D=16c^2,\quad \bar G=t,\qquad
+ \bar I=d-6ab+(2be-2bt-3b^3)/(4c),\\
+ &\bar J=4c\bar I-12b .
+\end{aligned}
+\]
+一般の $q\in Y$ の正規化後の五係数を $B_0',D_0,G_0,I_0,J_0$ とする。
+正規化後に残る対角変換について $\rho,c,a,e$ を自由として
+\[
+\begin{aligned}
+ \mu'&=4c/(\rho^2B_0'),\qquad
+ \nu=16c^2/(\mu'D_0),\qquad t=\mu'\nu\rho^2G_0,\\
+ \bar I&=\mu'\nu\rho^3I_0,\qquad
+ \bar J=\mu'\nu^2\rho J_0,\qquad b=(4c\bar I-\bar J)/12
+\end{aligned}
+\]
+と取れば $\bar I$ から $d$ も一意に戻る。ここで $B_0'D_0G_0\ne0$ の開は
+$c=t=1$ の上の表示から非空である。
+従って支配性が従い、共通倍率の自由変数 $l$ と対称行列の三成分を加えた
+八変数で関数体の純超越拡大を得る。同定理と同じく中間体から
+一般ファイバーの幾何整性を得て、定数点での枝数も従う。
+通常の定数交叉と評価像の一致は非負次数による。
+$C^\Theta_{15}$ は一般の $G$ 軌道が十三次元だが、本成分は
+$p$ で既に十四次元である。六十五成分には定数交叉が $Y$ となるものがない。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-z3-orbits}
+全 $t,t'\in\C$ と非零倍率 $m,m'$ に対し、$m R(t)$ と $m' R(t')$ が
+$G$ 同値であること、$H$ 同値であること、$t=t'$ は互いに同値である。
+全安定化群は $G$ で $\mathbb G_a\times\mu_2$、
+$H$ で $\mathbb G_a\rtimes(\mathbb G_m\times\mu_2)$ となる。
+\end{proposition}
+
+\begin{proof}
+水平双ベクトルの直線の安定化Lie代数を
+命題\ref{prop:fivefold-quintic-global-orbits}と同じ
+$KS+SK^{\mathsf T}+L-SMS$ の表示で求める。
+倍率込み十一変数で階数八となり、
+$K$ が対角、$L=\operatorname{diag}(s,0)$、$M=0$ で尽きる。
+その中心は第二のシンプレクティック平面での対角方向であり、
+全安定化群はその核と像を保つ。第一平面では導来代数が定める直線を保つため
+上三角、第二平面では対角群を正規化する。
+第二平面の交換元は $(a,b,c)\mapsto(a-b^2/c,b/c,-1/c)$ を与える。
+変換後の初めの二括弧は $3b',4c'$ となり共通倍率がない。
+上三角と対角の積は水平の直線を保つので交換は起こらない。
+
+全 $R(t)$ を保つ変換
+\[
+       (a,b,c,d,e)\longmapsto(a+s,b,c,d+4sb,e+4sc)
+\]
+を使って第一平面の上三角部分を対角にする。残る変換は
+\[
+ (a',b',c',d',e')
+   =\bigl(u^2a,uvb,v^2c,u(rd+pa+qb+k),v(re+pb+qc+l)\bigr)
+\]
+で、$u,v,r$ は非零である。変換後の括弧が $\mu R(t')$ なら
+$\{a',b'\}$ より $\mu=u^2$、$\{c',e'\}$ より $r=u^2v$ である。
+$\{b',d'\}$ の比較で $p=0,\ t'=u^2v^2t$ となり、
+$\{a',d'\}$ と $\{a',e'\}$ より $q=k=l=0$ となる。
+残る $\{d',e'\}$ の差は $12u^3vb(u^2v^2-1)$ だから
+$uv=\pm1$、従って $t'=t$ である。逆にこの条件で全括弧が一致する。
+共通符号で割った対角群の座標は $(u^2,uv)$ で、
+加法群の $s$ に $u^2$ 倍で作用する。$u^2$ は任意の非零倍率を取り、
+これを一に固定すれば $G$ 安定化群を得る。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-z3-geometry}
+$R(t)$ では全 $t$ に対し、有理中心は一変数の純超越体で、
+二組の有理Darboux対が存在する。次の表示で標準アフィンチャートの
+全シンプレクティック葉も決まる。
+\end{proposition}
+
+\begin{proof}
+$w=d-4ab,\ r=e-4ac$ とすると非零になり得る括弧は
+\[
+ \{a,b\}=-b,\quad \{a,w\}=w,\quad \{a,c\}=-4c,\quad
+ \{a,r\}=-2r,\quad \{b,w\}=t,\quad \{w,r\}=(12-t)b
+\]
+となる。$t\ne0$ で $A'=a-bw/t,\ R'=r-(t-12)b^2/(2t)$ と置く。
+全チャートで $(b,w/t)$ は一組のDarboux対をなし、
+これと可換な三変数には $\{A',c\}=-4c,\ \{A',R'\}=-2R'$ だけが残る。
+従って葉は最初の二平面と、$(c,R')\ne(0,0)$ では任意の $A'$ と
+$(c,R')\mapsto(\lambda^2c,\lambda R')$ の一軌道の積、
+原点では $A'$ を固定した一点との積である。
+第二対は $(-A'/(2R'),R')$、中心の生成元は $(R')^2/c$ となる。
+
+$t=0$ で $b\ne0$ なら
+\[
+        (b,a/b),\qquad (bw,r/(12b^2)),\qquad c/b^4
+\]
+が二組のDarboux対と中心の生成元で、葉は最後の座標の各ファイバーである。
+いずれの有理表示も五変数から逆に解けるから、Darboux対と可換な有理関数は
+残る一変数の有理関数に限られる。
+$t=b=0$ はPoisson部分で、$(w,c,r)\ne0$ なら
+重み $(1,-4,-2)$ の乗法群の一軌道と $a$ 直線の積が葉である。
+三変数とも零なら葉は各点である。これらの軌道の記述は
+残る括弧が一つの座標微分と重み付きEuler場の外積となることから従う。
+\end{proof}

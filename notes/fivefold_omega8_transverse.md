@@ -1,6 +1,8 @@
 # 五様体の十四次元軌道を横切る五本の Poisson 曲線
 
-2026-12-15 / v0.75
+2026-12-15 / v0.76
+
+五つの曲線を含む全成分は [帰属表](fivefold_nonvertical.md) を参照する。曲面 P₁ の開軌道では、もう一方の接方向にも曲線を構成できる。
 
 [一般評価ファイバーの曲面](../papers/sections/fivefold-omega8-surfaces.tex) から得られる十四次元閉集合のうち、Z₃、Z₉、P₁、P₆、E₅ に対応する五つは、全 Poisson スキームの十五次元以上の既約成分に真に含まれる。[命題と証明](../papers/sections/fivefold-omega8-transverse.tex) では各閉集合の稠密な H 軌道を横切る多項式曲線を与えた。
 

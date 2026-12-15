@@ -1,8 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.75。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.76。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 評価ファイバーの次元と既知の成分との比較
+
+五様体で [一般階数二の十四次元成分](fivefold_nonvertical_e5.md) が得られた。[Gaussian 成分](fivefold_constant_core.md) と同じ七次元の階数二以下の定数錐を含むが、Gaussian 成分の次元は21であり、十四次元成分の極大性は E₅ を含む十五次元成分との交点で、全 Jacobi 方程式から求めた完成環により示した。定数錐を共有することだけから一般の葉の構造や成分の一致は従わない。
+
+[非垂直な十五次元六成分](fivefold_nonvertical.md) の比較には DKM24 による全自己同型群の記述、二次元トーラスで固定される [既知成分](fivefold_torus_exhaustion.md) の分類、一般安定化 Lie 代数と全接次元を使う。[第一の五次族の特殊点](fivefold_quintic_local.md) は既知の非対称な二トーラスの第二成分にも属する。固定点集合の閉包と成分全体の区別がここで必要になる。[五次超曲面の正規化](fivefold_quintic.md) は最大小行列式の期待高さと Serre の正規性判定を用いる。既存の [六次超曲面](fivefold_brho_constants.md) と導手の台が同じでも、二重被覆の判別式は異なる。以上の七成分について文献上の新規性は未確認である。
 
 [Ω₈ を支配する全次元の分類](fivefold_omega8_vertical.md) では DKM24 の全自己同型群に非零倍率を加えた作用を用いた。垂直条件下の十六曲面のうち、[E₁ と E₇](fivefold_omega8_e17.md) は多項式曲面上の正則点、[E₃ と E₈](fivefold_omega8_tori.md) はトーラス固定点での横断環を使い、[二次元トーラスの固定部分から来る既知成分](fivefold_torus_exhaustion.md) に同定した。新たな六成分は全126方向の Jacobi 微分と、必要な二例では二次障害も用いて確認した。固定部分の既約分解だけから全成分性は従わない。新たな六成分の文献上の初出は未確認である。
 

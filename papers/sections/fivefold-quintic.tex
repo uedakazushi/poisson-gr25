@@ -1,0 +1,609 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.76
+\section{五次超曲面を評価像とする十五次元二重成分}
+\label{sec:fivefold-quintic}
+
+命題\ref{prop:fivefold-omega8-rankone}の $T^{(0)}_0$ の飽和閉包を含む唯一の全成分は
+垂直条件の外に出る。まずこの成分の全完成環を多項式曲線とその上の追加接方向で決め、
+次いで定数交叉の正規化と定数点での形式枝を求める。
+
+\subsection{一変数族と二重構造}
+
+$T^{(0)}_0$ の $\kappa=2,\ A=3$ に Euler 倍率三を掛けて復元した点を
+$p$ とする。次の二つの双ベクトルを使う。
+\[
+ N=E_{67}-\frac{91}{54}E_{29}+\frac89 L,\qquad
+ L=E_{34}+E_{48}+E_{64}-9E_{26}.
+\]
+ここでの $L$ はこの式の双ベクトルを表す。曲線を
+\begin{equation}\label{eq:fivefold-quintic-curve}
+ \Pi(x)=(1-x)^2(p-9xN)-8x^2(1-x)L+\frac{32}{3}x^2(3-x)E_{29}
+\end{equation}
+で定め、$C^\Theta_{15}=\overline{H\cdot\Pi(\A^1)}_{\mathrm{red}}$ と置く。
+
+\begin{theorem}\label{thm:fivefold-quintic-component}
+$C^\Theta_{15}$ は全Poissonスキームの十五次元既約成分であり、一般階数四、
+一般重複度二を持つ。$p$ を通る被約成分はこれだけで、
+$p$ およびこの成分の一般の閉点における全完成環は
+\[
+                 \C[[s_1,\ldots,s_{15},y]]/(y^2)
+\]
+となる。一般の $G,H$ 軌道次元は十三、十四であり、
+いずれの安定化群も単位成分は $\mathbb G_a^2$ である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全族上の恒等式.}
+検証器 \path{scripts/verify_fivefold_quintic.py} は
+命題\ref{prop:fivefold-omega8-model}の復元を行い、
+式\eqref{eq:fivefold-quintic-curve}の全自己括弧が恒等的に消えることを確認する。
+さらに、チャート座標 $a,b,c,d,e$ で
+\begin{equation}\label{eq:fivefold-quintic-pf}
+ \Pi_{ab}=0,\qquad
+ \Pf_{abcd}(\Pi)=0,\qquad
+ \Pf_{abce}(\Pi)=8x(x-1)^3b(1-81a^2)
+\end{equation}
+を得る。最後の式より一般階数は四である。
+また零始まりの行列単位を使うと
+\[
+    U=\mathsf e_{14}-9\mathsf e_{20}+\mathsf e_{23},
+    \qquad V=\mathsf e_{24}
+\]
+の二方向が全曲線を固定する。この二行列のどの二つの積も零である。
+
+\paragraph{法二方向の検査.}
+$p=\Pi(0)$ における全Jacobi微分を $D=[p,-]$ とし、
+軌道の列を $G$ の標準Lie基底、スカラー方向の順に取る。
+$\Pi'(0)$ をこれに加え、$D$ のEuler列を順に掃き出して得た核基底から、
+さらに階数を増す最初の列を $M$ とする。
+両法方向を加えた軌道行列を $T$ として
+\[
+\begin{array}{c|cccccc}
+  &\dim Gp&\dim Hp&\rank[Hp,\Pi'(0)]&\rank T&\rank D&
+       \rank[D,[M,M]]\\ \hline
+ p&13&14&15&16&110&111
+\end{array}
+\]
+を得る。ここで行列内の $Hp$ は軌道の接列を表す。
+$D$ の独立な像列を与えた百十添字を $\mathcal B$ とすれば、
+$T$ に $E_i$ $(i\in\mathcal B)$ を加えた階数は百二十六である。
+前段の二行列が安定化Lie代数を一般に尽くし、その生成する加法群が
+両安定化群の単位成分になることも従う。
+
+$\Pi(x)=\sum_{i=0}^3x^iP_i$ とし、
+$d_j$ を $(1-x)^4(2x+13)/13$ の $x^j$ 係数とする。
+$Z_0=M$ から始めて $j=1,\ldots,7$ について
+\[
+ Z_j-d_jM\in\langle E_i:i\in\mathcal B\rangle,\qquad
+ D Z_j=-\sum_{i=1}^{\min(3,j)}[P_i,Z_{j-i}]
+\]
+を解く。得られた $Z(x)=\sum_{j=0}^7x^j Z_j$ で
+\[
+                       [\Pi(x),Z(x)]=0
+\]
+が最高次まで成立する。$Z(x)$ の全係数と上記の小行列式は
+\path{certificates/fivefold_quintic.json} に収録した。
+
+\paragraph{全完成環と成分性.}
+$H$ 内で $p$ の安定化群に横断する十四次元局所切片を取り、
+\[
+                \Pi(x)+yZ(x)+\sum_{i\in\mathcal B}z_iE_i
+\]
+に作用させる。上の階数百二十六により形式座標が得られる。
+十四個の軌道変数を分離し、像の百十式から $z_i$ を形式的に消去する。
+$z_i=0$ での全式は二つの括弧恒等式により $(y^2)$ に入る。
+従って消去した $z_i$ も $(y^2)$ に入り、残余イデアルは $(y^2)$ に含まれる。
+一方 $[M,M]$ の余核像が非零なので、ある残余式は $y^2$ に単元を掛けたものである。
+これで完成環の主張と、通過成分の一意性を得る。
+この議論に使った非零小行列式は $x=0$ を含む開上で非零であり、
+同じ議論が一般の $x$ でも成り立つ。
+
+族微分と軌道の合計階数十五より $C^\Theta_{15}$ は十五次元以上である。
+$p$ での局所次元と一致し、飽和閉包は既約なので、
+これが $p$ を通る全成分である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-quintic-vertical}
+$\kappa$ を動かした $T^{(0)}_0$ の復元像は $C^\Theta_{15}$ に含まれる。
+また命題\ref{prop:fivefold-omega8-surfaces}の $\mathsf Z_9$ の復元像も同じ成分に含まれる。
+その表示は
+\begin{equation}\label{eq:fivefold-quintic-vertical}
+ q=1,\quad s=\sigma,\quad B=b_0,\qquad
+ e=\frac{4(\kappa-1)\sigma^3}{2b_0\sigma+3},\qquad
+ 2a=8(\kappa-1)\sigma^2-4eb_0-b_0.
+\end{equation}
+ここで他の座標は零、分母は非零とする。
+両族の $H$ 飽和閉包はともに $\overline{Hp}_{\mathrm{red}}$ に等しい。
+従って $C(\mathsf Z_9)$ は $C^\Theta_{15}$ の素因子であり、垂直条件を課した
+$\mathcal P_{\mathrm v}$ の一般に正則な既約成分である。
+\end{corollary}
+
+\begin{proof}
+$T^{(0)}_0$ は $A=r\ne0$ で Euler 倍率 $r$ を掛けると
+\[
+         h=r,\quad A=r^2,\quad a=-r^2/2,\quad f=2(\kappa-1)
+\]
+となる。この復元像は既約で $p$ を含むから第一の主張を得る。
+第二の表示で $\tau=1/\sigma,\ r=b_0/\sigma$、
+$\delta=2r+3\tau^2$ と置き、Euler 倍率 $\tau\delta$ を掛ける。
+\[
+      q=\tau\delta,\quad s=\delta,\quad B=r\delta,\quad
+      e=4(\kappa-1),\quad a=12(\kappa-1)\tau-r\delta/2
+\]
+を得る。両表示で復元した全係数は多項式となり、Jacobi式と垂直条件が
+恒等的に成り立つ。$\tau=0$ で後者は前者の鏡像に Euler 倍率二を
+掛けたものと全係数が一致する。従って後者の $H$ 飽和閉包も
+$p$ を含む既約集合であり、同じ成分に含まれる。
+両飽和閉包は $Hp$ を含む一方、垂直条件から $C^\Theta_{15}$ の真の閉部分となる。
+従って両者とも十四次元の $\overline{Hp}_{\mathrm{red}}$ に等しい。
+
+最後に $p$ における $\mathcal P_{\mathrm v}$ の接空間を調べる。
+式\eqref{eq:fivefold-quintic-pf}の $\Pf_{abce}$ で $b$ の係数の
+$\Pi'(0)$ 方向の微分は $-8$ である。
+$\Pf_{abcd}$ では全係数の同方向の微分が零であり、
+$a^2 b^3$ の係数の $M$ 方向の微分は $-4374/13$ となる。
+よって二条件は軌道を除いた二次元の接空間上で独立である。
+この点で $\mathcal P_{\mathrm v}$ は正則十四次元だから、
+軌道閉包はその既約成分となる。
+さらに $p$ を通る全成分の一意性より、$C(\mathsf Z_9)$ を含む全成分も一つである。
+命題\ref{prop:fivefold-omega8-transverse}の $\mathsf Z_9$ の三次曲線を
+$H$ で動かした閉包も、この素因子を真に含む既約集合なので
+$C^\Theta_{15}$ に一致する。
+\end{proof}
+
+\subsection{通常の定数交叉と正規化}
+
+定数係数 $A,\ldots,J$ と符号付きPfaffian $p_i$ を
+式\eqref{eq:fivefold-brho-Pfaffians}の順に書く。
+\begin{equation}\label{eq:fivefold-quintic-theta}
+\begin{aligned}
+ p_3&=-AI+BG-CE,\qquad p_4=AH-BF+CD,\\
+ \Theta&=A p_3^2+B p_3p_4+C p_4^2,\qquad
+ Y=V(\Theta)\subset W_0 .
+\end{aligned}
+\end{equation}
+
+\begin{theorem}\label{thm:fivefold-quintic-evaluation}
+通常の定数交叉として $C^\Theta_{15}\cap W_0=Y$ である。
+$Y$ は整な五次超曲面であり、$q_*$ を含み $Q_{000}$ を含まない。
+従って $C^\Theta_{15}$ は系\ref{cor:fivefold-sixtyfive-components}の
+六十五成分のいずれとも異なる。
+\end{theorem}
+
+\begin{proof}
+$\C(A,B,C)$ 上で $p_3,p_4$ は独立な混合座標に取れる。
+$B^2-4AC$ はこの体の平方でないので、$\Theta$ はこの体上で既約である。
+$I^2,D^2$ の係数が $A^3,C^3$ で互いに素だから、多項式環でも既約となる。
+
+第\ref{sec:fivefold-constant-intersection}節の原点安定化群の一次作用で
+$U(\xi,\eta)=A\xi^2+B\xi\eta+C\eta^2$ は
+$\det(g)\,U(g^{\mathsf T}(\xi,\eta)^{\mathsf T})$ に移る。
+一方 $p_{\mathrm v}=(p_3,p_4)^{\mathsf T}$ は
+$\lambda\det(g)^4 g^{-\mathsf T}p_{\mathrm v}$ に移る。
+これは符号付きPfaffianの反変性から従い、shear は両方を保つ。
+従って $\Theta=U(p_{\mathrm v})$ は指標 $\lambda^2\det(g)^9$ の
+相対不変式である。Poisson倍率 $\mu$ では $\mu^5$ が掛かる。
+
+式\eqref{eq:fivefold-quintic-pf}によって表示族の全チャート評価は
+$A=p_4=0$ を満たし、従って $\Theta=0$ を満たす。
+チャート並進と原点安定化群の積が稠密なので、全 $H$ 飽和の原点評価が
+$Y$ に入る。一方 $\Pi(2)$ の $H$ 軌道接空間上で原点評価の階数は九である。
+従って評価像は $Y$ に稠密で、補題\ref{lem:fivefold-constant-intersection-grading}
+の非負次数による収縮から、通常の定数交叉も $Y$ に等しい。
+
+$\Theta(q_*)=0$、$\Theta(Q_{000})=-1$ である。
+系\ref{cor:fivefold-sixtyfive-components}の十五次元成分の定数交叉は、
+全 $W_0$、八次元以下のもの、または
+式\eqref{eq:fivefold-F-constant-decic}と式\eqref{eq:fivefold-brho-sextic}
+の整超曲面である。実際、系\ref{cor:fivefold-thirtyeight-components}の
+集合では第\ref{sec:fivefold-qstar-fourteen-constants}節の表を使える。
+次の二成分については第\ref{sec:fivefold-qstar-boundary-negative-geometry}節と
+定理\ref{thm:fivefold-brho-constant-sextic}を使う。
+それ以降の追加は系\ref{cor:fivefold-fiftythree-components}の証明、
+定理\ref{thm:fivefold-torus-exhaustion}および定理\ref{thm:fivefold-omega8-open}
+による。定理\ref{thm:fivefold-omega8-vertical}で加わった六成分は十四次元である。
+従って次元と定数交叉で区別できる。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-quintic-normalization}
+$R=\C[Y]$ とし、$\Delta=B^2-4AC$ とする。
+$Y$ の正規化は、変数 $\zeta$ を加えて
+\begin{equation}\label{eq:fivefold-quintic-normalization}
+       \begin{pmatrix}
+           \zeta+B&2C\\
+           -2A&\zeta-B\\
+           -p_4&p_3
+       \end{pmatrix}
+\end{equation}
+の全二次小行列式を課したスキームである。
+正規化環を $\widetilde R$ と書くと、導手は $(p_3,p_4)$ で
+\[
+  \widetilde R/R\simeq\C[\Omega_8](-1),\qquad
+  \mathrm{Hilb}_{\widetilde R}(z)=\frac{1+2z+2z^2}{(1-z)^9}.
+\]
+特に $\Omega_8$ 上の逆像は $\zeta^2=\Delta$ による有限平坦二重被覆である。
+\end{proposition}
+
+\begin{proof}
+式\eqref{eq:fivefold-quintic-normalization}の小行列式環を $S$ とする。
+最初の二行から $\zeta^2=\Delta$ を得る。残りの二式
+\[
+       (\zeta+B)p_3+2Cp_4=0,\qquad
+       -2Ap_3+(\zeta-B)p_4=0
+\]
+から $\Theta=0$ を得るので $S$ は $R$ 上有限である。
+$p_3,p_4$ の少なくとも一つが非零なら、対応する式で $\zeta$ を復元でき、
+もう一式と二次関係は $\Theta=0$ から従う。よってこの開上で同型である。
+
+従って小行列式イデアルの高さは $11-9=2$ である。
+最大小行列式の期待高さに達するのでHilbert--Burchの定理から
+$S$ はCohen--Macaulayで純九次元となる。
+$A,B,C$ の一つでも非零なら $p_3,p_4$ を混合座標に使える。
+$A\ne0$ では $C=(B^2-\zeta^2)/(4A)$、
+$p_3=(\zeta-B)p_4/(2A)$ と消去でき、残る式は恒等式となる。
+$C\ne0$ でも同様である。$A=C=0,\ B\ne0$ では $\zeta=\pm B$ であり、
+$\zeta^2=\Delta$ は平滑で、$\zeta+B,\zeta-B$ のいずれかを単元として
+$p_3$ または $p_4$ を消去できる。従ってこの開全体で正則である。
+$A=B=C=0$ では有限性から次元は高々七なので、Serreの条件より $S$ は正規である。
+$\Omega_8$ の逆像の次元は八であり、そこにだけ支えられる成分はない。
+先の同型から $S$ は整であり、正規化環に一致する。
+
+商 $S/R$ は $\zeta$ で生成され、二つの一次関係から
+$(p_3,p_4)$ で消える。逆に $r\zeta\in R$ なら
+$S/(p_3,p_4)=\C[\Omega_8][\zeta]/(\zeta^2-\Delta)$ で比較して
+$r\in(p_3,p_4)$ を得る。従って導手と加群の表示が従う。
+$Y$ と二次完全交叉 $\Omega_8$ のHilbert級数を使えば
+\[
+          \frac{1-z^5+z(1-z^2)^2}{(1-z)^{10}}
+          =\frac{1+2z+2z^2}{(1-z)^9}
+\]
+を得る。
+\end{proof}
+
+\subsection{一般評価ファイバーと定数点での全形式枝}
+
+\begin{theorem}\label{thm:fivefold-quintic-branches}
+$C^\Theta_{15}\to Y$ の一般ファイバーは幾何整である。
+任意の定数閉点 $q\in Y$ で
+\[
+    \#\operatorname{Min}\widehat{\OO}_{C^\Theta_{15},q}
+       =
+       \begin{cases}
+        2 & q\in\Omega_8,\quad\Delta(q)\ne0,\\
+        1 & \text{その他}
+       \end{cases}
+\]
+となる。特に $q_*$ での十五次元形式枝はちょうど二つである。
+\end{theorem}
+
+\begin{proof}
+\paragraph{評価を与える十七変数.}
+$x=t/(t-1)$ とし、式\eqref{eq:fivefold-quintic-curve}を
+$Q(t)=\Pi(x)/(x-1)^2$ に取り換える。この変更は $H$ 飽和閉包を変えない。
+チャート点 $z=(a,b,c,d,e)$ への並進を $t_z$ とし、原点を保つ群元 $h$
+の一次微分を $M$ とする。式\eqref{eq:fivefold-full-point-stabilizer}の表示を使う。
+共通中心で割る前の $h$ は、$M$ を指定する七変数と三変数の対称行列 $B_0$ で決まる。
+これに倍率 $\mu$ を加えた十七変数の空間を $\mathcal D$ とすると、
+\[
+ \mathcal D\longrightarrow C^\Theta_{15},\qquad
+       (t,z,h,\mu)\longmapsto \mu^{-1}(t_z h)^*Q(t)
+\]
+は支配的である。原点評価が $q$ となる条件
+\begin{equation}\label{eq:fivefold-quintic-compare}
+                   Q(t)(z)=\mu MqM^{\mathsf T}
+\end{equation}
+を解き、$\C(\mathcal D)$ が $\C(Y)$ 上純超越となることを示す。
+
+\paragraph{五係数への正規化.}
+第\ref{sec:fivefold-brho-two-branches}節の記号で
+$M=T_{u,v}L_{g,\lambda}$ とする。
+一般の $q\in Y$ なら $p_3\ne0$ であり、
+$g=\left(\begin{smallmatrix}1&p_4/p_3\\0&1\end{smallmatrix}\right)$
+によって $p_4=0$ にできる。$\Theta=0$ よりこのとき $A=0$ である。
+式\eqref{eq:fivefold-quintic-compare}の左辺では初めから $A=p_4=0$ である。
+
+いま $A=p_4=0$ で $B\ne0$ とする。$\ell=C/B$ と置くと $F=\ell D$ である。
+$g=\left(\begin{smallmatrix}1&0\\-\ell&1\end{smallmatrix}\right)$
+を作用させると $C,F$ が零になり、$B,D,J$ は変わらず
+\[
+ \begin{aligned}
+ E'&=E-\ell D,\quad G'=G-\ell E,\quad H'=H-\ell^2D,\\
+ I'&=I-\ell H-2\ell G+\ell^2 E+\ell^3 D
+ \end{aligned}
+\]
+となる。次に $(u,v)=(H'/B,-E'/B)$ のshearで $E',H'$ を消去する。
+残る五係数は
+\begin{equation}\label{eq:fivefold-quintic-normal}
+          B,\qquad D,\qquad G',\qquad I',\qquad
+             J'=J+E'(H'-G')/B
+\end{equation}
+である。$q$ を正規化した五係数には下添字 $0$ を付ける。
+
+\paragraph{表示族の五係数.}
+$Q(t)(z)$ の正規化後の五係数を
+$\bar B,\bar D,\bar G,\bar I,\bar J$ と書く。
+\[
+ U=1-9a,\quad V=1+9a,\quad \beta=b/V,\qquad
+ \chi=\frac{t-1}{9\beta},\qquad
+ R=\frac{64}{3}\beta t(2t-1)-96\beta^2(5t-2)
+\]
+とすると、次の恒等式が得られる。
+\begin{equation}\label{eq:fivefold-quintic-normal-identity}
+ \begin{aligned}
+  \bar B&=UV,\qquad \bar D=U^2V,\qquad \bar G=-8tV\beta,\\
+  \frac{\partial\bar I}{\partial d}&=\frac{72\beta}{U},\qquad
+  \bar J=U(1+\chi)\bar I-U\chi+VR.
+ \end{aligned}
+\end{equation}
+式\eqref{eq:fivefold-quintic-normal}とこの恒等式は検証器で
+チャート多項式から有理関数として確認する。
+
+\paragraph{有理逆表示.}
+式\eqref{eq:fivefold-quintic-compare}の両辺を正規化した後の変換を考える。
+水平二次形式は $B\xi\eta$ で、$p_{\mathrm v}$ は第一軸を指定するので、
+$g$ は対角行列になる。対角変換後にも $E=H=0$ だからshearは自明である。
+そこで
+\[
+             g=\operatorname{diag}(l,l\rho),\quad
+             \lambda=l\nu,\quad\mu=l^{-4}\mu'
+\]
+とすると $L_{g,\lambda}=l^2 L_{\operatorname{diag}(1,\rho),\nu}$ だから
+$l$ は自由になり、残る条件は
+\[
+   (\bar B,\bar D,\bar G,\bar I,\bar J)
+   =\mu'(\rho^2B_0',\nu D_0,\nu\rho^2 G_0,\nu\rho^3 I_0,\nu^2\rho J_0)
+\]
+となる。ここで $B_0'$ は $q$ の正規化後の第一係数で、
+群元の対称行列 $B_0$ と区別する。
+
+$w=U\rho$ と置く。第一、第二式で $\mu',\nu$ を消去し、
+第三、第四、第五式に式\eqref{eq:fivefold-quintic-normal-identity}を使うと
+\[
+ \beta=-\frac{w^2G_0}{8tD_0},\qquad
+ \bar I=\frac VU\frac{w^3 I_0}{D_0},\qquad
+ \bar J=V\frac{w^3B_0'J_0}{D_0^2}
+\]
+となる。従って
+\[
+          \frac UV=\frac{1}{\chi}
+           \left(R+(1+\chi)\frac{w^3 I_0}{D_0}
+                   -\frac{w^3B_0'J_0}{D_0^2}\right).
+\]
+右辺は $q,t,w$ のみで決まる。$U+V=2$ から $a,b,\rho$ が復元でき、
+$c,e$ を自由として $\bar I$ の式から $d$ が一次で解ける。
+さらに
+\[
+            \mu'=\frac{\bar B}{\rho^2B_0'},\qquad
+            \nu=\frac{\bar D}{\mu'D_0}
+\]
+と戻し、両正規化を逆にたどると $M$ が得られる。
+必要な非零条件は $t=2,\ z=(1,2,3,4,5),\ M=I_5,\ \mu=1$ で
+同時に成り立つ。
+
+以上で $\C(\mathcal D)$ は $\C(Y)$ 上
+$t,w,c,e,l$ と $B_0$ の三成分の計八変数で生成される。
+次元差は $17-9=8$ だから、これは純超越拡大である。
+中間体 $\C(C^\Theta_{15})$ も $\C(Y)$ の代数閉包をテンソルして整域となり、
+一般ファイバーの幾何整性が従う。
+
+最後に補題\ref{lem:fivefold-graded-completion-branches}によって
+$C^\Theta_{15}$ の定数点での形式枝と $Y$ のその点での形式枝が全単射で対応する。
+命題\ref{prop:fivefold-quintic-normalization}の正規化は
+$\Omega_8$ の外で同型、$\Omega_8$ 上で $\zeta^2=\Delta$ による二重被覆である。
+正規化の上方点と形式枝の対応 \cite[Lemma~15.110.8]{Stacks0C27} から
+主張の個数を得る。
+\end{proof}
+
+\subsection{表示曲線上の同値判定と全安定化群}
+
+\begin{proposition}\label{prop:fivefold-quintic-global-orbits}
+$t\in\C\setminus\{1\}$ で $Q(t)=(t-1)^2\Pi(t/(t-1))$ とする。
+二点 $Q(t),Q(t')$ が $H$ 同値であるための必要十分条件は
+$t=t'$ である。全 $H$ 安定化群は
+\[
+                 \{I_5+\alpha U+\beta V:\alpha,\beta\in\C\}
+                   \simeq\mathbb G_a^2
+\]
+であり、$U,V$ は定理\ref{thm:fivefold-quintic-component}の二行列である。
+従って $mQ(t)$ と $m'Q(t')$ が $G$ 同値となるのは
+$(t,m)=(t',m')$ のときに限る。ここで $m,m'\ne0$ とする。
+\end{proposition}
+
+\begin{proof}
+$Q(t)$ の水平成分は $t$ に依存せず、
+\[
+               A=0,\quad B=1-81a^2,\quad C=3b(1-27a)
+\]
+である。$G$ の水平射影は根基直線で割った四次元空間に対する
+射影シンプレクティック変換だから、同値を与える元の水平部分は
+この水平双ベクトルの直線を保つ。
+
+\paragraph{水平部分の全安定化群.}
+$S=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$ で
+無限小変換を $KS+SK^{\mathsf T}+L-SMS$ と書く。
+$L,M$ は対称である。水平双ベクトルのLie微分がその定数倍となる線形条件を解くと
+\[
+        K=\operatorname{diag}(0,k),\quad
+        L=\operatorname{diag}(m/81,l),\quad
+        M=\operatorname{diag}(m,0)
+\]
+を得る。このLie代数の中心は $m$ 方向で、導来代数は $l$ 方向である。
+従って全安定化群は中心の生成元の像と核、すなわち
+$\langle e_0,e_3\rangle$ と $\langle e_1,e_4\rangle$ をそれぞれ保つ。
+後者では $l$ の直線を保つので上三角である。
+前者では中心の生成元の二固有直線を保つか交換する。
+保つ部分は
+\[
+       \begin{pmatrix}r&s\\81s&r\end{pmatrix},\qquad r^2-81s^2=1
+\]
+である。これと後者の上三角群の積は連結で上記Lie代数を持ち、
+水平の直線を保つ。交換する場合の代表 $\operatorname{diag}(i,-i)$、
+$i^2=-1$ は $(a,b,c)\mapsto(-a,ib,c)$ であり、
+$B,C$ の変換に共通の倍率が存在しない。従って交換は起こらない。
+
+\paragraph{全変換の比較.}
+既知の安定化部分群 $\exp(\C U)$ を使って上三角部分の非対角項を消し、
+$\exp(\C V)$ を使って $e'$ の定数項を除く。
+いずれも目標側で左から作用させる。
+根基方向への四つの線形項を含めた変換式は
+$\delta=81sa+r$ を用いて
+\[
+ \begin{aligned}
+ a'&=(ra+s)/\delta,\qquad b'=u b/\delta,\qquad
+ c'=u^2(c-81s b^2/\delta),\\
+ d'&=(D d+p a+q b+k)/\delta,\qquad
+ e'=u(D e+p b+q c-81s b d')
+ \end{aligned}
+\]
+となる。ここで $u,D\ne0$ であり、この段落の $D,p,q,k$ は群のパラメータである。
+実際、チャートの二列の下二行を単位行列に戻す右乗算が
+\[
+     \begin{pmatrix}\delta&81s b\\0&u^{-1}\end{pmatrix}^{-1}
+\]
+である。
+
+$Q(t)$ による変換後の括弧が $\mu Q(t')$ に等しいとする。
+$\{a',c'\}$ から $\mu=u^2$ となる。
+$Q(t)$ の混合係数は
+\[
+ \{a,d\}=(1-9a)B,\quad\{a,e\}=-9bB,\quad
+ \{b,d\}=(1-9a)C,\quad\{b,e\}=-8tb-9bC .
+\]
+従って $\{a',d'\}$、$b=0$ での $\{a',e'\}$ の順に
+$D=u^2(r-9s),\ q=0$ を得る。$b=0$ で $\{c,e\}=1$ なので、
+同じ制限での $\{c',e'\}$ は $u^3D=u^2$ を与える。
+また $\{b',e'\}$ の $b$ の一次係数は $-8tu^2 D/\delta$ で、
+目標は $-8t'u^3/\delta$ である。従って $t'=t/u^2$ となる。
+
+$b=0$ で $\{d,e\}$ の $d$ 係数は $8(t-1)$ である。
+この制限では $\{a,e\}=\{b,d\}=0$ なので
+$\{d',e'\}$ の $d$ 係数を比較すると
+\[
+             uD^2(t-1)=u^2D(t'-1)
+\]
+となる。よって $t'-1=(t-1)/u^2$ でもあり、$u^2=1$ と $t'=t$ が従う。
+ここで $r-9s=u,\ r^2-81s^2=1$ だから $r=D=u,\ s=0$ となる。
+共通符号を除いて $r=D=u=1$ と取る。
+
+残る変換は $d'=d+p a+k,\ e'=e+p b$ である。
+$\{c,d\}$ の $d$ 係数は $3+81a$ なので
+$\{c',d'\}$ の比較で $-pB=(3+81a)(p a+k)$、
+すなわち $-p=3k,\ 3p+81k=0$ となる。
+従って $p=k=0$ であり、除いた二つの加法群が生成する群以外には安定化元がない。
+水平部分のLie代数を与える線形条件の階数八と上記の括弧係数は、同じ検証器で再計算する。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-quintic-rationality}
+$K=\C(Y)$ と置く。$C^\Theta_{15}\to Y$ の一般ファイバーは $K$ 上有理な六次元多様体であり、
+$C^\Theta_{15}$ 自身も有理である。$H,G$ の不変体は
+それぞれ $\C(t),\C(t,\mu)$ である。
+\end{corollary}
+
+\begin{proof}
+定理\ref{thm:fivefold-quintic-branches}の十七変数表示で、
+命題\ref{prop:fivefold-quintic-global-orbits}によれば
+同じ双ベクトルを与える表示の間では $t$ と $\mu$ は一致し、
+群元 $t_z h$ は左からの $I+\alpha U+\beta V$ 倍および共通符号の違いしかない。
+前者は $z$ を
+\[
+       (a,b,c+\alpha,d+(1-9a)\alpha,e-9\alpha b+\beta)
+\]
+に移すので $c=e=0$ が一意な切片になる。
+実際、この変換を並進と原点安定化群に分け直すと、
+後者には $T_{-9\alpha,0}$ の左乗法だけが生じる。
+切片では上の逆表示で自由変数 $c,e$ を零とすればよい。
+分母の非零条件は $c,e$ によらず、同じ逆表示が有効である。
+共通符号の変更は対称行列 $B_0$ を保ち、$l$ を $-l$ に移す。
+従ってこの符号で割ると一般に一対一の支配写像となり、
+標数零なので
+\[
+     \C(C^\Theta_{15})=K(t,w,l^2,(B_0)_{11},(B_0)_{12},(B_0)_{22})
+\]
+である。$p_3\ne0$ 上で $v=p_4/p_3$ とすれば $A=-Bv-Cv^2$ であり、
+$B,C,v,p_3$ と残る混合四変数および $J$ で $Y$ も有理である。
+不変体については表示空間で群元の変数を除けばよい。
+実際、$G$ 不変関数の引戻しは $t,\mu$ のみに依存し、
+両変数自体が上の一意性から降下する。$H$ ではさらに倍率を除く。
+\end{proof}
+
+\subsection{射影三次曲線の残る二点}
+
+式\eqref{eq:fivefold-quintic-curve}の四係数は独立である。実際、
+$p,N,L,E_{29}$ による係数行列の行列式は $1536$ である。
+従って斉次化は射影三次曲線を与える。
+上の $Q(t)$ で表されなかった二点は
+\[
+  x=1:\quad \tfrac{64}{3}E_{29},\qquad
+  x=\infty:\quad -9(E_{67}-E_{29}/2)
+\]
+である。いずれも $C^\Theta_{15}$ に含まれる。
+以下では五次元空間を根基とその補空間
+$V_4=\langle e_0,e_1,e_3,e_4\rangle$ に分ける。
+$G$ の元を $g\in\operatorname{Sp}(V_4)$、根基への行 $f\in V_4^*$、
+根基倍率 $D\ne0$ により表す。三者の共通符号は同一視する。
+$(g,f,D)$ の押出し倍率を $\chi$ と書けば、
+$H$ 安定化群は引戻しにスカラー $\chi$ を掛けた元からなり、
+$G$ 安定化群はそのうち $\chi=1$ の部分である。
+
+\begin{proposition}\label{prop:fivefold-quintic-endpoints}
+射影三次曲線の相異なる点は $H$ 同値でない。
+上記二点では各々の非零倍率は全て $G$ 同値であり、全安定化群は次で与えられる。
+\begin{enumerate}
+\item $x=1$ では $g$ は二平面
+$V_0'=\langle e_0,e_3\rangle,\ V_1'=\langle e_1,e_4\rangle$ をそれぞれ保つか交換する。
+順に $\varepsilon=1,-1$ とし、$f,D$ は自由、$\chi=\varepsilon D^2$ である。
+\item $x=\infty$ では基底 $(e_1,e_3,e_4,-e_0)$ に関して
+\[
+  g=\begin{pmatrix}A&AB\\0&A^{-\mathsf T}\end{pmatrix},\qquad
+  A=\operatorname{diag}(r,s),\qquad B=B^{\mathsf T}.
+\]
+条件は $D=r^2s,\ f(e_1)=D B_{12}$ であり、$\chi=r^4s^2$ である。
+\end{enumerate}
+両点での軌道次元は $G,H$ ともに順に五、八である。
+\end{proposition}
+
+\begin{proof}
+両点は水平成分が零であり、$Q(t)$ と区別できる。Euler基底で
+\[
+ E_{29}=2b\,\partial_d\wedge\partial_e,\qquad
+ E_{67}=-\partial_c\wedge(a\partial_d+b\partial_e)
+\]
+である。両点のうち前者だけが純垂直なので互いにも区別できる。
+これで命題\ref{prop:fivefold-quintic-global-orbits}と合わせて第一の主張を得る。
+
+\paragraph{純垂直点.}
+$\omega_i$ を $V_i'$ 上の交代形式の零拡張とする。
+$\omega=\omega_0+\omega_1$ とし、$\eta=\omega_1-\omega_0$ と置く。
+チャートの列 $\binom{S}{I_2}$ 上で $\eta$ の値は $2b$ である。
+$g$ の作用後に下二行を単位行列に戻す右乗算を $N$ とすると、
+$\partial_d\wedge\partial_e$ の押出し倍率は $D^2\det N$ であり、
+移った二列上の $\eta$ の値は元の二列上の $g^*\eta$ の値の $\det N$ 倍である。
+従って必要十分条件は $g^*\eta$ が $\eta$ の定数倍になることである。
+実際、全Lagrange二平面で消える交代形式は $\omega$ の倍数に限られ、
+$\eta$ と $g^*\eta$ はともに $\omega$ との外積が零だから、この差の自由度もない。
+$\omega^{-1}\eta$ の固有空間は $V_0',V_1'$ で、固有値は $-1,1$ である。
+これで一番目の群と倍率を得る。
+
+\paragraph{混合成分のある点.}
+$X=\mathsf e_{14}+\mathsf e_{23}$、$Y'=\mathsf e_{20}$ の誘導ベクトル場は
+$\partial_c+\partial_d$、$a\partial_d+b\partial_e$ であるから、
+無限遠点の代表は $9X\wedge Y'$ である。
+混合成分の比較により $g$ は $e_1,e_3$ の二直線を個々に保つ。
+実際、一般のLagrange二平面 $L'$ 上で混合テンソルの二因子は
+$\omega(e_1,-)|_{L'}$ の対称平方と $-\omega(e_3,-)|_{L'}$ である。
+制限が一般の $L'$ で比例する二つの一次形式は比例する。
+その外積が $\omega$ の倍数で、かつ階数が高々二だからである。
+従って $g$ は上記のブロック形となる。
+
+このとき $Y'$ の押出しは $DsY'$ であり、$X$ の押出しは
+水平部分が $r^2\mathsf e_{14}$、根基への行が
+\[
+ r f(e_1)e_4^*+
+     D(s^{-1}e_3^*-r B_{12}e_4^*+s B_{22}e_0^*)
+\]
+となる。外積の比較ではこの行が $e_0^*$ を法として $r^2e_3^*$ に等しいことが
+必要十分である。必要性は上の一次形式の比例条件を再び使えば従う。
+ゆえに二番目の条件を得る。どちらの $\chi$ も全ての非零値を取る。
+軌道次元はこれらの群次元から従い、検証器でも両点の軌道微分で確認した。
+以上の分類はこの三次曲線の錐とその群による飽和についてのものである。
+\end{proof}

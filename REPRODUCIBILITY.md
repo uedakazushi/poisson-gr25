@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.75
+2026-12-15 / v0.76
+
+[五様体の六切片の帰属と一般階数二の成分](docs/reproduction/fivefold.md) について七件の証明書を生成し、通常実行で再計算して照合した。多項式族の全 Jacobi 恒等式、微分と障害、一般評価に必要な変換式、軌道の移送と安定化群の計算を扱う。[成分の極大性と相異性](notes/fivefold_nonvertical.md)、形式枝数、表示族の同型判定は各証明と併用する。形式証明器による検証は行っていない。
 
 [Ω₈ の十四次元以下の判定](docs/reproduction/fivefold.md) に対応する七件の証明書を生成し、各検証器の通常実行で再計算して照合した。十六曲面の被覆、鏡像、全 Jacobi 微分、二次障害、横断族と既知のトーラス固定点への移送を調べた。[降下](papers/sections/fivefold-omega8-descent.tex)、[六成分の有理性と垂直条件下の尽性](papers/sections/fivefold-omega8-vertical.tex) は原稿の証明による。形式証明器による確認は行っていない。
 
