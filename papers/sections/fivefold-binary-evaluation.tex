@@ -1,0 +1,233 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.80
+\subsection{三根型の十四次元成分の六次評価像と双有理分類}
+\label{subsec:fivefold-binary-evaluation}
+
+$X=C^{\mathsf Q}_{14}$、$Y=V(\Psi)$、$K=\C(Y)$ とする。
+ここで $\Psi$ は式\eqref{eq:fivefold-brho-sextic}の六次式である。
+
+\begin{theorem}\label{thm:fivefold-binary-evaluation}
+$X$ の通常の定数交叉は $Y$ である。原点評価による体拡大
+$\C(X)/K$ は超越次数五の純超越拡大となる。
+従って $X$ は有理で、$K$ は $\C(X)$ の中で相対代数閉である。
+各定数閉点 $q\in Y$ で
+\[
+ \#\operatorname{Min}\widehat{\OO}_{X,q}
+ =\begin{cases}
+ 2 & q\in\Omega_8,\quad(p_1^2-4p_0p_2)(q)\ne0,\\
+ 1 & \text{その他}
+ \end{cases}
+\]
+となる。特に $q_*$ で二枝、$Q_{000}$ で一枝を得る。
+\end{theorem}
+
+\begin{proof}
+\paragraph{線形表示と正規化.}
+式\eqref{eq:fivefold-binary-quartic}の $p(t)$ に、
+命題\ref{prop:fivefold-jump-sextics}と同じ水平二組の交換 $w_0w_1$ による
+引戻しを施したものを $\Pi_t$ とする。
+$\sigma=4t-3,\ \kappa=4t-5$ とすると、十係数は次の一次式となる。
+\begin{equation}\label{eq:fivefold-binary-linear}
+ \Pi_t(a,b,c,d,e)=
+ \left(\frac{a+b}2,\frac{3c}2,-\frac{3c}2,
+ \frac{\kappa d}4,\frac{\sigma e}4,\frac{e-\kappa d}4,-\frac{\sigma e}4,0,0,0\right).
+\end{equation}
+符号付きPfaffianは $(0,0,\sigma e^2/16,0,-3ce/8)$ なので
+$\Psi$ は消える。一次作用に対する相対不変性から $X$ の原点評価は $Y$ に入る。
+
+命題\ref{prop:fivefold-jump-sextics}の五係数の切片を用いる。
+$\Pi_t$ の評価値にまず $(0,-\sigma e/(6c))$ のshearを施し、
+次に右上成分 $1/2$ の上単位三角行列を作用させる。
+$h_0=4a+4b+3c$ とすると、切片の五係数は
+\[
+ (A,C,D,F,H)=
+ \left(\frac{h_0}{8},-\frac{3c}{2},
+       -\frac{e(\sigma h_0-12c)}{48c},-\frac{\kappa(2d+e)}8,-\frac{\sigma e}4\right).
+\]
+従って $z=\kappa(2d+e)/(2e)$ と置けば、二つの不変量
+$U=F^2C/(H^2A),\ V=DC/(HA)$ は
+\[
+                   V+1=\frac{12c}{\sigma h_0},\qquad
+                   U=-\frac{z^2(V+1)}{\sigma}
+\]
+を満たす。
+
+\paragraph{有理逆表示.}
+並進 $t_x$、原点安定化群の元 $h$、倍率 $\mu$ により
+$\mu^{-1}(t_xh)^*\Pi_t$ を考える。共通中心で割る前の十七変数を使う。
+原点評価を一般の $q\in Y$ に指定する条件は
+$\Pi_t(x)=\mu M q M^{\mathsf T}$ であり、$M$ は $h$ の原点での微分である。
+上式の $U,V$ に $q$ の不変量を代入し、$b,c,e,z$ を自由に取れば
+\[
+ \sigma=-z^2(V+1)/U,\quad t=(\sigma+3)/4,\quad
+ d=e(z/\kappa-1/2),\quad
+ a=\frac{3c}{\sigma(V+1)}-b-\frac34c
+\]
+で復元できる。必要な分母の非消滅は、例えば
+$t=3,\ x=(1,0,1,1,1)$ で確認できる。
+命題\ref{prop:fivefold-jump-sextics}の通り両辺を正規化した後の作用は
+$g=\operatorname{diag}(l,l\eta)$ と根基倍率 $\lambda$ によるもので、
+$F/H,C,H$ の比較で $\eta,\mu,\lambda$ が一意に戻る。
+$U,V$ の一致より他の二式も満たされる。
+従って原点評価は支配的であり、表示空間の関数体は
+$K$ 上 $b,c,e,z,l$ と式\eqref{eq:fivefold-full-point-stabilizer}の
+対称行列 $B_0$ の三成分の有理関数体である。
+
+\paragraph{重複の除去.}
+定理\ref{thm:fivefold-binary-quartic}と命題\ref{prop:fivefold-binary-quartic-group}により、
+一般表示の重複は $\Pi_t$ の直線安定化群で尽きる。
+水平二組の交換後は並進 $(a,b)\mapsto(a+s,b-s)$ と
+\[
+ (a,b,c,d,e)\longmapsto
+        (\alpha^2 a,\alpha^2 b,\alpha^2 c,\alpha r d,\alpha r e)
+\]
+および反射
+\[
+ (a,b,c,d,e)\longmapsto(-a-2b-c,b+c,-c,d+e,-e)
+\]
+を使えばよい。これらはアフィン変換なので $t_xh$ に左から掛けても
+並進を分け直した後の $B_0$ は変わらない。
+切片への水平正規化行列は一定で、反射の水平ブロックを
+$\mathrm i\left(\begin{smallmatrix}-1&-1\\0&1\end{smallmatrix}\right)$
+と取ると、この正規化行列による共役で
+$\operatorname{diag}(-\mathrm i,\mathrm i)$ となる。
+従って $(z,l)$ は並進で不変、対角変換で $(z,\alpha l)$、
+反射で $(-z,-\mathrm i l)$ となる。共通符号もこの対角群に含まれる。
+
+以上で $b$ を零に、$e,l$ を一にできる。残る反射の作用を除くと
+\[
+                  \C(X)=K(z^2,l^2/c,B_0)
+\]
+を得る。実際、表示した不変量で一般点の重複を尽くし、標数零なので
+体の等号が従う。特に $t$ を固定しない全成分の一般評価ファイバーは
+幾何整で有理である。最後に非負次数による定数交叉と
+補題\ref{lem:fivefold-graded-completion-branches}、
+定理\ref{thm:fivefold-brho-normalization}を用いると枝数が従う。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-binary-geometry}
+任意の $t\in\C$ で $\Pi_t$ は可換な二組の有理Darboux対を持つ。
+有理中心は $t\in\Q$ なら一変数の純超越体であり、それ以外では $\C$ である。
+二点が双有理Poisson同型となる必要十分条件は
+$[6:4t-3]$ が $\mathrm{GL}_2(\Z)$ の同じ軌道にあることである。
+非零倍率を許しても同じ判定となる。
+\end{proposition}
+
+\begin{proof}
+$e\ne0$ で $p=4(a+b)/e,\ y=a-\kappa p d/4$ と置く。
+式\eqref{eq:fivefold-binary-linear}から、座標 $(p,d,y,c,e)$ について
+非零になり得る基本括弧は
+\[
+          \{p,d\}=1,\qquad \{y,c\}=3c/2,\qquad \{y,e\}=\sigma e/4
+\]
+である。第二対に $(2y/(3c),c)$ を取れる。中心元は $p,d,y$ に依存せず、
+$(c,e)$ で重み $(6,\sigma)$ の不変体を取ればよい。
+定理\ref{thm:fivefold-b-birational}と同じく、比が非有理なら $\C$、
+有理なら $[6:\sigma]=[m:n]$ となる互いに素な整数を用いて
+$\C(c^ne^{-m})$ を得る。
+
+単項式による $\mathrm{GL}_2(\Z)$ 変換と $y$ の倍率で十分性が従う。
+双ベクトルの倍率は $p,y$ の倍率で吸収できる。有理比は一つの軌道であり、
+必要性は非有理比同士だけ示せばよい。
+余接空間上の核は閉形式 $\sigma\,dc/c-6\,de/e$ で張られる。
+同型による他方の核の生成元の像はこの形式の定数倍である。
+実際、外微分から比例係数の微分が核に入り、中心は $\C$ である。
+$\C[p,d,y,c^{\pm1},e^{\pm1}]$ の全素因子で留数を取ると、
+非有理性から他方の $c',e'$ の付値はともに零になる。
+従って両者は定数倍を除き $c,e$ の単項式である。
+逆向きも同様なので指数行列は整数上可逆であり、
+$y'$ との括弧を取ると重みの比はこの行列で移る。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-binary-leaves}
+全 $t$ で射影五様体上の $\Pi_t$ の複素解析的シンプレクティック葉は
+以下の規則で尽きる。全葉が局所閉代数的であるための必要十分条件は
+$t\in\Q$ である。$t\notin\Q$ なら一般の葉は射影五様体にZariski稠密となる。
+\end{proposition}
+
+\begin{proof}
+以下で一変数方向 $\partial_z$ と他の変数の場 $T$ の外積が現れるときは、
+$T\ne0$ なら $T$ の積分曲線と $z$ 直線の積を、$T=0$ なら点を取る。
+重み $(u_i)$ の軌道は各座標を $\exp(u_i s)$ 倍し $s\in\C$ を動かすことを表す。
+
+\paragraph{標準チャート.}
+$e\ne0$ では前命題の $(p,d)$ 平面と
+$(c,e)$ 上の重み $(6,\sigma)$ の軌道および $y$ 直線から得る葉との積を取る。
+後者の場が零なら $(c,e,y)$ は固定する。
+$e=0$ では、$x=a+b$ と置くと
+\[
+        \frac14\partial_a\wedge
+          (2x\partial_x+6c\partial_c+\kappa d\partial_d)
+\]
+を座標 $(a,x,c,d)$ で得る。従って上の規則が適用できる。
+特に $t\notin\Q,\ ce\ne0$ では二つの重みが有理独立で、
+対応する四次元葉は五様体にZariski稠密である。
+
+\paragraph{根基を含まない境界.}
+命題\ref{prop:fivefold-jump-quintic-geometry}の表の二チャートを
+順に $\mathcal U_0,\mathcal U_1$ とし、末尾二座標への射影が階数一の部分を調べる。
+$\mathcal U_1$ の境界座標を $(A,B,0,D,E)$ とする。
+四つの自由座標でのPfaffianは $E^2(4t-9)/16$ である。
+$E\ne0,\ t\ne9/4$ のとき、この開部分全体が一つの四次元葉である。
+$E\ne0,\ t=9/4$ なら
+\[
+              E,\qquad E(2B+1)A/4-B(B+1)D
+\]
+の共通値を固定した面が葉となる。実際、両者は中心元であり、
+$\{A,B\}=-B(B+1),\ \{B,D\}=E(2B+1)/4$ は同時には零にならない。
+各面は $B$ 直線上のアフィン直線束である。
+
+$E=0$ では
+\[
+   \partial_A\wedge
+   \left(-B(B+1)\partial_B+\frac{\kappa}4(2B+1)D\partial_D\right)
+\]
+が残る。$B=0,-1$ では $B$ を固定し、$D$ の重み付き軌道を使う。
+その外では $B$ を二点を除く直線上で動かし、出発点を $(B_*,D_*)$ として
+\[
+ D=D_*\exp\left(-\frac{\kappa}4
+             \log\frac{B(B+1)}{B_*(B_*+1)}\right)
+\]
+を全ての道に沿って解析接続する。これが積分曲線である。
+
+$\mathcal U_1$ が覆わない階数一の部分は $\mathcal U_0$ の座標 $(0,0,C,D,E)$ であり、
+\[
+          \frac D4\partial_E\wedge
+                 (6C\partial_C+(\kappa-2)D\partial_D)
+\]
+となる。$D=0$ では点葉で、その外では重み付き軌道を使う。
+末尾射影の階数が零のときは再び水平二組を交換すると
+元の $p(t)$ の $a=b=c=0$ に当たり、各点が葉となる。
+
+\paragraph{根基を含む境界.}
+二平面を $\langle e_2,(A,B,0,1,C)\rangle$ と書く開では
+\[
+  4(\{A,B\},\{A,C\},\{B,C\})
+       =(2A-(4C-3)B,\ C(2C-3),\ 2C-1)
+\]
+である。階数は常に二で、中心元 $(2C-1)A-C(2C-3)B$ の各ファイバーは
+$C$ 直線上のアフィン直線束だから一つの葉となる。
+残りのうち $\langle e_2,(B,C,0,0,1)\rangle$ では $\{B,C\}=-3C/2$
+であり、$C\ne0$ が一葉、$C=0$ では点葉である。
+最後の $\langle e_2,(A,B,0,0,0)\rangle$ は全て点葉となる。
+
+\paragraph{境界での検査.}
+命題\ref{prop:fivefold-jump-quintic-geometry}の境界計算と同じ有理曲線に沿って
+十括弧を調べる。根基を含み第四行（添字三）の成分を一にした開では
+\[
+       (c/e,1/e,a-bd/e,b-cd/e,-d/e)
+       \quad\text{に}\quad
+       (A-BC,B,0,-C/s,1/s)
+\]
+を代入して $s\to0$ とする。最後の射影直線は
+$(B/A,1/A,C/A)$ の末尾二成分を零にすると括弧が消えるので、
+正則性から直線全体で消える。各層に対し法方向を含む括弧は制限で零となる。
+従って各層を保つ局所Hamilton流の軌道は上記の葉で尽きる。
+$t\in\Q$ なら全ての重み付き軌道は局所閉代数的であり、
+対数の式も有理冪を払った代数曲線の連結成分を与える。
+\end{proof}
+
+\path{scripts/verify_fivefold_binary_evaluation.py} は
+式\eqref{eq:fivefold-binary-linear}から評価切片、重複の変換則、
+有理座標の括弧と全境界への制限を計算し、
+\path{certificates/fivefold_binary_evaluation.json} と照合する。

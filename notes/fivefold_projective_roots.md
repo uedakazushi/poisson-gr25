@@ -1,6 +1,8 @@
 # 直線安定化群の二次元トーラスを中央化する根部分群
 
-2026-12-15 / v0.79
+2026-12-15 / v0.80
+
+第0行で [四次式の三根型](fivefold_binary_quartic.md) から一つの全成分を得る。[重根型](fivefold_binary_repeated.md)、[四次式が零の場合](fivefold_binary_quadratics.md)、[第2行](fivefold_binary_cubic.md) を合わせると、一般点でこの表の二元形式型に入る全成分はこの一つで尽きる。せん断型四個と [対角トーラス型十一個](fivefold_mixed_exclusions.md) も合わせると、直線に非自明に作用する二次元の最大トーラスの場合は正確に十六個である。
 
 [せん断の七行](fivefold_shear_exclusions.md) は五十片に分かれ、全既約成分に達する飽和閉包は四個で尽きる。[二元形式の十行](fivefold_projective_planes.md) からは全既約成分の一般点の候補として第0・2行だけが残る。以下の表は解の存在による分類である。
 

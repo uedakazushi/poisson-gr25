@@ -1,0 +1,139 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.80
+\subsection{平面解族二つの原点評価と定数点での形式枝}
+\label{subsec:fivefold-plane-images}
+
+定理\ref{thm:fivefold-plane-negative}で扱った $A_{6,1},A_{17,3}$ を取る。
+定理\ref{thm:fivefold-plane-regular}のグラフ上で、前者の自由係数
+$x_{11},x_{32},x_{57}$ を一にした点を $P$、後者の
+$x_7,x_{36},x_{48}$ を一にして $x_{61}=t$ とした点を $R(t)$ とする。
+三つずつの指標はそれぞれ一次独立で、これらの表示の $G$ 飽和は稠密である。
+両表示で全指標が原点を通らないアフィン平面に載り、
+非零倍率を対角作用で吸収できる。特に $R(t)$ の各軌道も倍率に関して安定である。
+
+\begin{theorem}\label{thm:fivefold-plane-images}
+通常の定数交叉と原点評価像は一致し、
+\[
+          A_{6,1}\cap W_0=\mathcal A_*,
+       \qquad A_{17,3}\cap W_0=Y=V(\Theta)
+\]
+である。両評価の一般ファイバーは幾何整である。
+定数閉点での各被約成分の形式枝数はそれぞれ
+定理\ref{thm:fivefold-shear-eight}と定理\ref{thm:fivefold-quintic-branches}と
+同じ規則に従う。すなわち二枝となる条件は
+\begin{itemize}
+\item $\mathcal A_*$ 上では三形式の張る空間が一次元で、その生成元が相異なる二根を持つこと、
+\item $Y$ 上では $\Delta\ne0,\ p_3=p_4=0$ であること
+\end{itemize}
+であり、交叉内の他の点では一枝である。
+特に両者とも $q_*$ で二枝を持ち、$Q_{000}$ を含まない。
+$A_{17,3}$ に関する結論は各 $t\ne0$ で
+$\overline{GR(t)}_{\mathrm{red}}$ に対しても成立する。
+\end{theorem}
+
+\begin{proof}
+\paragraph{共通根と五次条件.}
+チャート座標を $(a,b,c,d,e)$ とし、
+\[
+ \delta=ac-b^2,\qquad L=2a^2e-2abd+3b\delta,\qquad T=(16t-5)a^2-10b\delta
+\]
+と置く。評価定数の符号付きPfaffianは $(p_3,p_4)=k(b,-a)$ であり、
+式\eqref{eq:fivefold-E-zero-constant-varieties}の三形式の係数行列
+$\mathcal M$ に対し
+\[
+\begin{array}{c|c|c|c}
+ &k&\Delta&(b^2,-ab,a^2)\mathcal M\\\hline
+ P&4\delta L/5&16a^2\delta^2/25&(0,0,0)\\
+ R(t)&4t\delta T/25&\delta^4&(0,\delta C/b,-\delta A/a)
+\end{array}
+\]
+となる。右下の商は約分して多項式とみなす。従って前者では三形式が共通根を持ち、後者では
+$\Theta=A p_3^2+B p_3p_4+C p_4^2=0$ である。
+閉性と原点安定化群の不変性から全飽和閉包の原点評価にも同じ条件が従う。
+$(1,2,3,4,5)$ で評価した $P,R(2)$ の軌道微分の階数は順に八、九である。
+以下では各 $t\ne0$ の支配性も含め、一般評価を有理的に解く。
+
+\paragraph{比較の正規化.}
+定理\ref{thm:fivefold-quintic-branches}と同じく並進の五変数、
+共通中心を除く前の原点安定化群の十変数、倍率 $\mu$ を用いる。
+$t$ を動かす場合はこれに一変数を加える。
+原点評価を一般の $q$ に指定するには、表示点のチャート評価が
+$\mu MqM^{\mathsf T}$ に等しければよい。ここで $M$ は原点での一次作用である。
+両辺を式\eqref{eq:fivefold-quintic-normal}に従い、上単位三角行列、
+下単位三角行列、せん断の順で正規化する。
+左辺の最初の操作は右上成分 $-a/b$ である。
+正規化後の左辺に上線、$q$ の正規化に添字 $0$ を付けると
+\[
+ (\bar B,\bar D,\bar G,\bar I,\bar J)=
+ \mu'(\rho^2B_0,\nu D_0,\nu\rho^2G_0,\nu\rho^3 I_0,\nu^2\rho J_0).
+\]
+残る作用は水平行列 $\operatorname{diag}(l,l\rho)$ と根基倍率 $l\nu$ で、
+$\mu'=l^4\mu$ である。正規化を戻すときには $l$ と一次作用に現れない
+対称行列の三成分が自由となる。
+
+\paragraph{捕捉閉集合の場合.}
+$P$ に対し $\bar D=D_0=0$ であり
+\[
+\begin{aligned}
+ \bar B&=-4a\delta/5,&\bar G&=-bL/a,\\
+ \bar I&=\frac{b^3(16bL+4ad\delta-3b^2\delta)}{5a^2\delta},
+ &\bar J&=-\frac{4a^3+9\delta L-12b\delta^2}{4a^2}.
+\end{aligned}
+\]
+$a,b,\delta,L$ を自由に取ると、
+$\bar B\bar I\bar J/\bar G^3=B_0I_0J_0/G_0^3$ は $d$ の一次式で
+傾きが非零である。従って $d,c,e$ を順に復元できる。
+$\rho=\bar I G_0/(\bar G I_0)$ とすれば $B,G$ の二式で
+$\mu',\nu$ も定まる。
+
+\paragraph{五次超曲面の場合.}
+$t\ne0$ とする。正規化後の五係数の関数を
+\[
+ r=G/D,\qquad f=(DI-BJ)/D^2,\qquad z=I/D-(16t-5)f/(12t)
+\]
+と置く。これらの比較条件は
+$(\bar r,\bar f,\bar z)=(\rho^2r_0,\rho^3f_0,\rho^3z_0)$ である。
+$R(t)$ について
+\[
+ s=\frac{(16t-5)a^2}{b\delta},\qquad v=\frac{\delta}{b^2}
+\]
+とすると、直接計算は
+\[
+\begin{aligned}
+ \bar B&=\delta^2,\qquad \bar D=-\delta^3/b^3,
+ &\bar G&=4btT/(25\delta),\\
+ \bar r&=-\frac{4t(s-10)}{25bv^3},
+ &\bar z&=\frac{4t(4s^2-30s-75-75v)}{375av^4},
+ \qquad \partial_e\bar f=\frac{12atb^6}{5\delta^4}
+\end{aligned}
+\]
+を与える。自由変数を $\rho,d,w=a\rho v/(b(s-10))$ とする。
+まず $\bar r=\rho^2r_0$ により
+\[
+ h=-\frac{25(16t-5)r_0w^2}{4t}=\frac{s}{s-10},\qquad
+ s=\frac{10h}{h-1}.
+\]
+$\bar z=\rho^3z_0$ から $v$ が決まり、
+\[
+ v=\frac{4s^2-30s-75+15z_0w(s-10)^2/r_0}{75},\qquad
+ b=-\frac{4t(s-10)}{25r_0 v^3\rho^2},\qquad
+ a=\frac{wb(s-10)}{v\rho}
+\]
+となる。この計算は $16t=5$ でも有効である。
+実際、一般の五係数では $r_0,z_0$ は独立であり、各分母は一般点で非零である。
+$\delta,c$ を復元後、$\bar f=\rho^3 f_0$ の非零の傾きから $e$ が決まる。
+$B,D$ の二式で $\mu',\nu$ を決めると全五式が従う。
+
+\paragraph{交叉と枝.}
+いずれも表示空間の関数体は評価像の関数体上、上記の自由変数による純超越拡大である。
+変数の数は順に八、七（$t$ 可変なら八）で次元差に等しい。
+従って中間体を与える被約閉包についても一般評価ファイバーは幾何整である。
+補題\ref{lem:fivefold-constant-intersection-grading}の収縮と整性で通常交叉も決まり、
+補題\ref{lem:fivefold-graded-completion-branches}から形式枝は交叉の形式枝と対応する。
+定理\ref{thm:fivefold-capture-normalization-conductor}と
+命題\ref{prop:fivefold-quintic-normalization}を用いれば主張を得る。
+\end{proof}
+
+\path{scripts/verify_fivefold_plane_images.py} が
+\path{certificates/fivefold_plane_images.json} の表示、評価微分の小行列式、
+正規化した係数と逆表示を検証する。

@@ -1,0 +1,312 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.80
+\subsection{第九行から出る平面と十五次元成分の水平二重被覆}
+\label{subsec:fivefold-jump-plane}
+
+式\eqref{eq:fivefold-mixed-double}の第九行から次の平面を取る。
+\begin{equation}\label{eq:fivefold-jump-plane}
+ P=M_9(1,1,1),\quad Q(u,v)=P+uE_1+vE_{22},\quad
+ C^{\mathsf{P9}}_{15}=\overline{G\cdot Q(\A^2)}_{\mathrm{red}}.
+\end{equation}
+
+\begin{theorem}\label{thm:fivefold-jump-plane}
+$C^{\mathsf{P9}}_{15}$ は系\ref{cor:fivefold-onehundredten-components}の百十成分と異なる
+十五次元の全Poisson既約成分である。一般階数四で、通常定数交叉は全 $W_0$ となる。
+$P$ および $M_9(1,-1,1)$ における全Poisson完成環は
+\[
+ \C[[z_1,\ldots,z_{13},h,s,u,v]]/(s^2,hu,hv,su,sv)
+\]
+である。これらの点を通る全成分は $D_{9,1}$ と $C^{\mathsf{P9}}_{15}$ のみである。
+平面の原点以外の全点では、全Poissonスキームは正則十五次元である。
+
+非零対に対応する二点の $G,H$ 同型条件はともに $[u:v]$ の一致である。
+全安定化群はそれぞれ
+\[
+ \mathbb G_a\times\mu_2,\qquad
+ (\mathbb G_a\rtimes\mathbb G_m)\times\mu_2
+\]
+であり、$G,H$ 軌道次元はともに十四である。
+原点は非零対のどの点とも同型でない。
+\end{theorem}
+
+\begin{proof}
+\paragraph{原点の二枝.}
+$[Q,Q]=0$ が $u,v$ の恒等式として成り立つ。
+$T=\partial_t M_9(1,t,1)|_{t=1}$、
+$R=R_9$ を定理\ref{thm:fivefold-mixed-double}の証明の厚みの方向とする。
+$P$ の $G,H$ 軌道次元はともに十三である。軌道方向に
+$T,R,E_1,E_{22}$ を加えた階数は十七であり、
+階数百九の全Jacobi微分 $[P,-]$ の核を尽くす。
+この微分に五列
+\[
+ [R,R],\quad [T,E_1],\quad [T,E_{22}],\quad [R,E_1],\quad [R,E_{22}]
+\]
+を加えた階数は百十四である。
+
+軌道の十三方向を群作用で分離し、
+$M_9(1,1+h,1)+sR+uE_1+vE_{22}$ に核の補空間の変数を加える。
+$u=v=s^2=0$ および $h=s=0$ では、補空間の変数を零として全式が消える。
+従って微分の像方向を消去した残余イデアルは
+\[
+             (s^2,u,v)\cap(h,s)=(s^2,hu,hv,su,sv)
+\]
+に入る。右辺の五単項式は上記の階数により残余式の二次部で張られるため、
+中山の補題で等号となる。
+被約軸と平面の各飽和の次元は独立な微分により十四以上と十五以上で、
+第一は定理\ref{thm:fivefold-mixed-double}の成分である。
+第二の飽和閉包も次元上界から全成分となる。
+これで二枝と全成分を得る。$t=-1$ の点は
+定理\ref{thm:fivefold-mixed-orbits}で $P$ と同型である。
+$Q(1,0)$ の軌道微分をチャート点 $(1,2,3,4,5)$ で評価した階数は十であり、
+補題\ref{lem:fivefold-constant-evaluation-dominance}から全 $W_0$ を得る。
+
+\paragraph{平面の全非零対.}
+$D(\alpha,\beta,r)=\operatorname{diag}(\alpha,\beta,r,\alpha^{-1},\beta^{-1})$
+の引戻しで $P$ の二群と追加二係数の指標は
+$\beta^2,1/(\beta r),\alpha^2\beta/r$ である。
+従って非零対の共通倍率を自由に選べる。
+五次行列
+\[
+ X=e_{24}-e_{41},\qquad Y=\operatorname{diag}(1,-1,3,-1,1)/2
+\]
+は $[Y,X]=X$ を満たし、全平面上で $Q$ を微分作用により $0,-Q$ に移す。
+
+$Q(1,t)$ の十五の $G$ 作用列を $O$ とし、
+$F=(O,E_{22})$、$J=[Q(1,t),-]$ と置く。
+階数は順に $14,15,111$ である。検査のため $t=1$ で左から独立列を選び、
+行を正逆二通りに並べてピボット行を選ぶ。
+各二小行列式の $\Q[t]$ での最大公約数はモニックに取って
+\[
+                     t+2,\qquad 1,\qquad t(t+1)^2
+\]
+となる。その全根で当該行列の階数を再計算して同じ値を得る。
+上界は $X$ が固定することと $JF=0$ による。
+$Q(0,1)$ も追加列を $E_1$ に替えて同じ三階数になる。
+よって全ての非零対で軌道次元と正則性の主張が従う。
+
+\paragraph{全群と軌道.}
+直線安定化Lie代数は $\C X+\C Y$ である。
+二点を倍率を許して移す元は $X$ を非零倍へ、$Y$ を $Y+cX$ へ共役する。
+$\exp(\C X)$ で補正して $Y$ を固定させる。
+$Y$ の固有値 $1/2$ の空間は添字 $0,4$ で張られ、
+$\ker X$ および $\im X$ と交わる直線は順に添字 $0,4$ の直線である。
+従って両直線を保ち、交代形式により双対の二直線も保つ。
+根基も保つから残る元は対角である。
+
+二群の一致から $r=\beta^{-3}$ が必要であり、
+追加二係数の相対指標は $(\alpha\beta)^2$ である。
+これが同型条件を与える。直線安定化には
+$\epsilon=\alpha\beta=\pm1$ が必要十分で、
+共通符号を除くと対角部の座標は $(\beta^2,\epsilon)$ である。
+$X$ への共役指標と $H$ での補正倍率はともに $\beta^{-2}$ となるので、
+表示した全群を得る。原点の全群は命題\ref{prop:fivefold-mixed-geometry-groups}
+の $9m$ による。
+
+\paragraph{既知成分との分離.}
+系\ref{cor:fivefold-onehundredten-components}の証明で列挙した
+十五次元成分を比較する。定理\ref{thm:fivefold-nonvertical-e5}の証明によれば、
+最初の三十八成分に一般長一、一般軌道次元 $14,14$ のものはない。
+その後の二つの五次交叉の成分は全 $W_0$ を含まず、
+定理\ref{thm:fivefold-nonvertical-p1}、\ref{thm:fivefold-nonvertical-p6-component}
+の三成分は一般 $G$ 軌道次元十三である。
+定理\ref{thm:fivefold-mixed-triple}、\ref{thm:fivefold-shear-exclusions}の
+十五次元成分はそれぞれ一般長三、二である。
+残る $C^{\mathsf E_5}_{15}$ の一般 $G$ 安定化Lie代数は
+Jordan型 $(3,2)$ の元で張られるが、ここでの $X$ は型 $(3,1,1)$ である。
+\end{proof}
+
+\paragraph{軌道ごとの定数交叉.}
+$[u:v]\in\PP^1$ に対して $O_{[u:v]}=\overline{GQ(u,v)}_{\mathrm{red}}$
+と置く。式\eqref{eq:fivefold-capture-relative-invariants}の $\Delta,\mathcal K$ と
+式\eqref{eq:fivefold-F-constant-decic}の $m,r,\Phi$ を使い、
+十五次式を定める。
+\begin{equation}\label{eq:fivefold-jump-plane-fifteen}
+ S=r-\Delta m,\qquad N=\Delta\mathcal K-r,\qquad
+ \Upsilon=16SN^2+12\Phi N+9rS^2 .
+\end{equation}
+
+\begin{theorem}\label{thm:fivefold-jump-plane-evaluation}
+$K=\C(W_0)$、$K'=K(\sqrt\Delta)$ とする。
+$C^{\mathsf{P9}}_{15}$ の関数体は評価により $K'$ 上五変数の純超越拡大である。
+特に成分は有理であり、全定数閉点 $q$ でその形式枝は
+$\Delta(q)\ne0$ なら二本、$\Delta(q)=0$ なら一本である。
+通常の定数交叉は
+\[
+ O_{[u:v]}\cap W_0=
+ \begin{cases}
+ V(\Theta)&u(u+v)=0,\\
+ V(\Upsilon)&u=v,\\
+ W_0&\text{その他}.
+ \end{cases}
+\]
+$\Upsilon$ は既約である。前二行の一般評価ファイバーは幾何整である。
+第三行では関数体内の $K$ の相対代数閉包は $K'$ で、
+形式枝数は上の成分と同じ規則に従う。
+いずれの $O_{[u:v]}$ も $q_*$ においてちょうど二枝を持つ。
+\end{theorem}
+
+\begin{proof}
+\paragraph{順序付きの水平二根.}
+チャート点 $(a,b,c,d,e)$ で $\delta=ac-b^2$ とする。
+$Q(u,v)$ のこの点での評価で
+\[
+ \begin{aligned}
+ \Delta&=4c^2\delta^2,\qquad \Theta=2bc^2u(u+v)\delta^6,\\
+ p_3&=bc(4u+v)\delta^2/2,\qquad
+ p_4=-(4acu+b^2v)\delta^2/2
+ \end{aligned}
+\]
+である。定理\ref{thm:fivefold-quintic-branches}の証明と同じく
+並進 $t_z$ と式\eqref{eq:fivefold-full-point-stabilizer}の原点安定化群の元 $g$
+を使い、$\mu^{-1}(t_z g)^*Q(u,v)$ で表示する。
+原点評価が $q$ となる条件は
+\[
+                    Q(u,v)(z)=\mu MqM^{\mathsf T}
+\]
+である。ただし $z=(a,b,c,d,e)$ で、$M$ は $g$ の原点微分とする。
+
+$g$ の水平二次行列を $A_0$ と書けば
+\[
+                  \sigma=\frac{-2c\delta}{\mu\det(A_0)^2}
+                  \qquad\text{は}\qquad \sigma^2=\Delta(q)
+\]
+を満たす。全成分の表示では $u=1$ としてよい。
+一般の二表示は既に示した同型条件により $v$ が等しく、
+全安定化群と共通符号による重複だけがある。
+$\sigma$ は連結安定化群では符号を変えず、
+他の成分の代表 $\operatorname{diag}(-1,1,1,-1,1)$ は
+$c,\delta,\det(A_0)^2$ を全て保つ。
+従って $\sigma$ は表示によらず、標数零なので成分上の有理関数に降りる。
+同じ議論は非零対を固定した各軌道にも使える。
+固定した比を保ち $(u,v)$ を共通倍しても符号は変わらない。
+実際 $D(\alpha,1,1)$ での引戻しが $\alpha^2$ 倍の対を与え、
+左乗で $\delta,\det(A_0)^2$ は同じ倍率を受ける。
+
+\paragraph{六係数への変換.}
+左辺で水平行列
+\[
+                   \begin{pmatrix}c&-b\\3bc&b^2-4ac\end{pmatrix}
+\]
+を根基倍率一で使い、せん断で $E,H$ を消す。
+$A=C=E=H=0$ となった後の $(B,D,F,G,I,J)$ を
+$(\bar B,\bar x,\bar y,\bar z,\bar w,\bar h)$ と置くと
+\begin{equation}\label{eq:fivefold-jump-plane-normal}
+ \begin{gathered}
+ \bar B=-32c^3\delta^3,\quad\bar x=2bc\delta,\quad
+ \bar y=4cu\delta^3,\quad\bar z=-4bc(u+v)\delta^3,\\
+ \det\bigl(\partial(\bar w,\bar h)/\partial(d,e)\bigr)=128c^3(u-v)\delta^5,\qquad
+ \partial_d\bar w=120bc^3\delta^2.
+ \end{gathered}
+\end{equation}
+ここで $\bar w,\bar h$ は $d,e$ に関しアフィン一次であり、$u=v$ では
+\[
+           4\bar y(\bar B\bar h+\bar y\bar z-\bar x\bar w)
+                      +3\bar x\bar z^2=0
+\]
+も成り立つ。これらは全チャート係数の有理恒等式である。
+
+$q$ も水平二根に順序を付ければ、同じ形の六係数
+$(B,x,y,z,w,h)$ へ有理的に移せる。
+$B$ を水平行列の行列式の平方で割った値が $\sigma$ となる順序を取る。
+両変換後、両根を保つ行列は対角であり、せん断は $E=H=0$ から自明である。
+水平行列 $\operatorname{diag}(l,l\rho)$、根基倍率 $l\nu$、
+$\mu'=l^4\mu$ を用いて残る条件を書くと
+\begin{equation}\label{eq:fivefold-jump-plane-scaling}
+ (\bar B,\bar x,\bar y,\bar z,\bar w,\bar h)=
+ \mu'(\rho^2 B,\nu x,\nu\rho y,\nu\rho^2 z,\nu\rho^3 w,\nu^2\rho h).
+\end{equation}
+
+\paragraph{全定数空間を覆う場合.}
+式\eqref{eq:fivefold-jump-plane-scaling}の中で
+$\bar B,\bar x,\bar y,\bar z$ の四条件は
+\[
+ i:=\frac{xz}{y^2}=-\frac{b^2(u+v)}{2u^2\delta^2},\quad
+ \rho=\frac{\bar y x}{\bar x y},\qquad
+ \mu'=\frac{\bar B}{\rho^2B},\qquad
+ \nu=\frac{\bar x}{\mu' x}
+\]
+と同値である。全成分の場合は $u=1$ として第一式から $v$ を解く。
+比 $v/u=t\ne\pm1$ を固定する場合は $u=-b^2(1+t)/(2i\delta^2)$ とする。
+一般に $u\ne v$ なので、最後の二条件から $d,e$ を一意に解ける。
+従って後者でも評価写像は支配的である。
+いずれも $a,b,c,l$ と $g$ の対称行列 $B_0$ の三変数が自由で、
+二つの六係数への変換を逆にたどれば全変数を復元する。
+表示空間の次元は十七、定数空間は十なので、
+これは $K'$ 上の七変数の純超越拡大を与える。
+$\Delta$ は $K$ の平方でない。よって $\sigma$ の降下と中間体の包含から
+相対代数閉包が $K'$ であることが従う。
+
+\paragraph{全成分の有理性.}
+$u=1$ の表示では安定化群でさらに二変数を除ける。
+$\exp(sX)$ を左から掛けると、水平対称行列 $S_0$ は
+$S_0(I-s e_{11}S_0)^{-1}$ となる。ここで $e_{11}$ は二次行列の右下の単位である。
+従って $(c,\delta)$ は共に $1-sc$ で割られる。
+また対角安定化元は $(c,\delta)$ を $(\beta^2c,\delta)$ へ移す。
+そこで $\delta=c=1$ とできる。
+この切片で $a=1+b^2$ であり、上の復元は一般の $b$ についてなお成り立つ。
+残る重複は共通符号と $\operatorname{diag}(-1,1,1,-1,1)$ だけである。
+$l$ の代わりに、$A_0$ の第二行の一般に非零の成分 $l_0$ を選ぶ。
+実際、水平正規化行列はいずれも $l$ によらないから、
+この行は $l$ と $K'(b)$ 上の非零行の積である。
+対称行列 $B_0$ は両方の重複で不変で、共通符号は $l_0$ だけ、
+残る対合は $b$ だけの符号を変える。
+従って成分の関数体は $K'$ 上 $b^2,l_0^2,B_0$ の三成分を合わせた
+五変数の純超越拡大となる。$K'$ 自体も有理である。
+
+\paragraph{二つの例外交叉.}
+$u(u+v)=0$ では $\Theta=0$ が全評価で成立する。
+定理\ref{thm:fivefold-quintic-evaluation}よりこの超曲面は整である。
+その一般点の水平根のうち、$p_{\mathrm v}=(p_3,p_4)$ が一方を指定する。
+従って $\bar y=0$ または $\bar z=0$ に合わせて、それぞれ
+$y=0$ または $z=0$ となる順序を有理的に選べる。
+$\rho$ を自由に取れば $\bar B,\bar x$ で $\mu',\nu$ が決まり、
+$\bar y,\bar z$ のうち非零の一方で対の共通倍率が決まる。
+$u\ne v$ なので $d,e$ を復元できる。
+
+$u=v$ の場合を調べる。
+$\Upsilon$ は式\eqref{eq:fivefold-capture-relative-invariants}と
+補題\ref{lem:fivefold-F-decic-polynomial}の変換則により相対不変式である。
+$A=C=E=H=0$ の切片では
+\[
+ S=B^3yz,\quad N=B^3 L,\quad L=Bh+yz-xw,\quad
+ \Upsilon=B^9(4yL+3xz^2)(4zL+3y^2w).
+\]
+従ってこの軌道の全評価で $\Upsilon=0$ である。
+$B\ne0$ で二因子は $h$ の原始一次式として各々既約で、相異なる。
+水平二根の交換は二因子を交換する。
+従って $\Delta\ne0$ の部分では、第一因子の零集合を連結な一次作用群で
+動かせば全零集合を得て、既約となる。切片上で一般に単純に消えるので重複もない。
+$A=I=1$ 以外の全係数を零とすると $\Delta=0$ で
+$r^2=1,\ \Phi=2$ より $\Upsilon=r\ne0$ であるから全体でも既約である。
+
+この超曲面の一般点では第一因子を消す順序は一意であり有理的に選べる。
+$t=1$ として前と同じく $i$ から $u$ を解く。
+$e$ を自由に残して $\bar w$ の式で $d$ を決めると、
+$\bar h$ の式は第一因子の消滅から従う。
+以上の例外三軌道では、表示空間の関数体は各超曲面の関数体上
+八変数の純超越拡大である。
+従って評価は支配的で、軌道閉包からの一般評価ファイバーは幾何整である。
+いずれの軌道も非零倍率を吸収するから、定数収縮と
+補題\ref{lem:fivefold-constant-intersection-grading}で全ての通常交叉が従う。
+
+\paragraph{形式枝.}
+定数交叉が $W_0$ の場合は命題\ref{prop:fivefold-mixed-triple-branches}の
+証明末尾を適用する。すなわち、被約座標環に $\sigma$ を添加して
+有限双有理拡大を取る。連結な次数作用は $\sigma^2=\Delta$ を固定するから
+$\sigma$ は次数零である。新しい次数零環は正規な二重被覆
+$\C[W_0][\sigma]/(\sigma^2-\Delta)$ で、一般ファイバーは上記の体の包含から幾何整である。
+補題\ref{lem:fivefold-graded-completion-branches}によりその各上方点は単枝なので、
+拡大前の形式枝数は二重被覆の上方点の個数となる。
+
+例外の場合は同じ補題で通常交叉の形式枝を数えればよい。
+$q_*$ での $V(\Theta)$ の二枝は命題\ref{prop:fivefold-quintic-normalization}から従う。
+$V(\Upsilon)$ では $\Delta(q_*)=1$ なので二根は形式的に分かれ、
+六係数の切片に移す変換を形式的に選べる。
+実際、上および下単位三角の二方向で $A,C$ を、二せん断で $E,H$ を消す微分は
+$B=1$ で可逆である。切片では $x=y=z=w=0,\ B=h=1$ において
+二因子の一次部が $4y,4z$ だから、やはりちょうど二枝を得る。
+\end{proof}
+
+\path{scripts/verify_fivefold_jump_plane.py} が
+\path{certificates/fivefold_jump_plane.json} の全階数、指標、
+水平正規化と十五次式の切片への制限を検証する。
