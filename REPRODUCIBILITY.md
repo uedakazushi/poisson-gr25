@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.80
+2026-12-15 / v0.81
+
+[ウェイト平面と四次式の特殊値](docs/reproduction/fivefold.md) の七件は証明書生成と通常照合を行った。全体の集計は [五様体の表](notes/topics/fivefold.md) と主原稿の系 cor:fivefold-onehundredfiftyfive-components を照合する。
 
 [二元形式と正則平面、混合曲線と B 曲線](docs/reproduction/fivefold.md) では12件を生成して通常照合した。飽和閉包の比較、全形式枝の判定、既知成分との照合の根拠は [主原稿](papers/README.md) にある。計算による一般長の上界と、一般長を確定したものを区別する。
 

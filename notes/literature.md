@@ -1,10 +1,10 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.80。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.81。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 評価ファイバーの次元と既知の成分との比較
 
-[二元四次式の三根型](fivefold_binary_quartic.md) と [正則な四十平面](fivefold_plane_regular.md) の同型比較では DKM24 の群表示により最大トーラスを固定し、正規化群に残る対角作用と Weyl 群を使った。後者で得た開軌道のうち [十四次元の九軌道](fivefold_plane_comparison.md) が既知のものに戻る。一方、同じ五次超曲面を支配する開軌道にも [楕円曲線に由来する一般評価ファイバー](fivefold_plane_constants.md) と [有理な一般評価ファイバー](fivefold_jump_quintic.md) がある。評価像の一致と大域軌道の同型を区別する具体例になる。これらの分類の文献上の初出は未確認である。
+[第83平面の十七次元成分](fivefold_plane_seventeen.md) は相対不変式 K と Ψ の同時消滅を利用する。退化で共通定数点に至らないので、一点での局所分類を全体に移す際の仮定に注意する。六様体の構造定理では、以下の文献が扱う Poisson 群作用、特定の r 行列、対数極や対称性の仮定を分けて比較する。[二元四次式の三根型](fivefold_binary_quartic.md) と [正則な四十平面](fivefold_plane_regular.md) の同型比較では DKM24 の群表示により最大トーラスを固定し、正規化群に残る対角作用と Weyl 群を使った。後者で得た開軌道のうち [十四次元の九軌道](fivefold_plane_comparison.md) が既知のものに戻る。一方、同じ五次超曲面を支配する開軌道にも [楕円曲線に由来する一般評価ファイバー](fivefold_plane_constants.md) と [有理な一般評価ファイバー](fivefold_jump_quintic.md) がある。評価像の一致と大域軌道の同型を区別する具体例になる。これらの分類の文献上の初出は未確認である。
 
 [せん断型の四成分](fivefold_shear_exclusions.md) と [二元形式型の八直線の除外](fivefold_projective_planes.md) は DKM24 の自己同型群から得た十五方向の作用を使う。せん断型 (7,7) の [定数交叉](fivefold_shear_eight.md) は独立に求めた [定数捕捉閉集合](fivefold_constant_capture_reduction.md) の素イデアル・正規化と整合する。三つの二元二次形式の共通根だけでは大域成分の形式枝数を推論できないため、評価の一般ファイバーが幾何整であることも示した。同様に [六次](fivefold_jump_sextics.md) と [五次](fivefold_jump_quintic.md) では従来と同一の定数交叉を持つ開軌道を分離した。これらの主張の文献上の初出は未確認である。
 
