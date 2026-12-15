@@ -1,6 +1,8 @@
 # 六様体の三重外積の核と Yang–Baxter 持上げ
 
-2026-12-15 / v0.82
+2026-12-15 / v0.83
+
+[非零修正係数の全表示と同型](../papers/sections/sixfold-bd-exhaustion.tex) ではこの有限性を使い、一般点が該当する成分を17個に限った。三角型について [一般長二の成分](sixfold_torus_three.md) がある。
 
 対象を $X=\operatorname{Gr}(2,V)$、$\dim V=5$、$\mathfrak g=\mathfrak{sl}(V)$ とする。
 [全証明](../papers/sections/sixfold-lift-obstruction.tex) は
