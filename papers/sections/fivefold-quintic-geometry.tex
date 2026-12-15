@@ -1,0 +1,249 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.77
+\subsection{五次超曲面を支配する第一の表示族の有理中心と射影多様体の全葉}
+\label{subsec:fivefold-quintic-geometry}
+
+命題\ref{prop:fivefold-quintic-global-orbits}の $Q(t)$ を扱う。
+以下の葉は複素解析的シンプレクティック葉である。
+
+\begin{theorem}\label{thm:fivefold-quintic-geometry}
+各 $t\in\C\setminus\{1\}$ で $Q(t)$ は有理Darboux対を一組持ち、
+互いに可換な二組は持たない。有理中心は
+$t\notin\mathbb Q$ で $\C$、$t\in\mathbb Q$ で一変数の有理関数体である。
+従って同じ五次超曲面を支配する第二の表示族
+（命題\ref{prop:fivefold-z3-geometry}）のどの点とも、
+非零倍率を許しても双有理Poisson同型でない。
+\end{theorem}
+
+\begin{proof}
+\paragraph{二つの対角ベクトル場.}
+$U=1-9a,\ V=1+9a$ と置き、標準チャートを次の多項式座標で書く。
+\begin{equation}\label{eq:fivefold-quintic-base}
+ (a,b,z,c,h),\qquad
+ z=d-Uc+\frac{1-3a}{8(t-1)}+\frac83tb-9b^2,\qquad h=e+9bc .
+\end{equation}
+底の三座標 $a,b,z$ は互いに可換で、これらの関数 $f$ に対し
+$\{f,c\}=Xf,\ \{f,h\}=Yf$ となる。二つのベクトル場と残る括弧は
+\[
+\begin{aligned}
+ X&=UV\partial_a+3b(1-27a)\partial_b-3z(1+27a)\partial_z,\\
+ Y&=-8tb\partial_b+8(t-1)z\partial_z,\\
+ K=\{c,h\}&=1+\frac{9b(27a-1)}{8(t-1)}
+                     +81bz-216tb^2+1458b^3 .
+\end{aligned}
+\]
+$[U:V:b:z]$ により底を $\PP^3$ の $U+V\ne0$ と同一視する。
+$X,Y$ は次の二行の対角作用に対応し、特に可換である。
+\begin{equation}\label{eq:fivefold-quintic-weights}
+\begin{array}{c|rrrr}
+    &U&V&b&z\\\hline
+ X&-9&9&3&-3\\
+ Y&0&0&-8t&8(t-1)
+\end{array}
+\end{equation}
+実際、$X$ の作用は第一行から各座標に共通の $81a$ を引いたものとなる。
+
+\paragraph{有理中心.}
+底の二場は一般に独立だから中心元の $c,h$ 偏微分はともに零である。
+従って求める体は底の二場の共通不変体である。
+射影トーラスのLaurent多項式を使えば、不変体は
+\[
+ U^i V^j b^m z^n,\qquad
+ i=-\frac{m+2n}{3},\quad j=-\frac{2m+n}{3},\quad
+                  tm=(t-1)n
+\]
+の整数解から生成される。実際、二つの指数作用のZariski閉包は
+微分がともに零となる指標の核の共通部分である。
+この指標格子は飽和しており、格子の基底を全指標格子の基底に延ばせば
+不変体の記述を得る。$t\notin\mathbb Q$ では零解のみであり、
+$t\in\mathbb Q$ では原始解一つが中心を生成する。
+
+\paragraph{一組の対と第二対の障害.}
+$C=c+f,\ H=h+g$ と置くと $\{C,H\}=K-Xg+Yf$ である。
+次を取るとこの値は一となる。
+\[
+\begin{array}{c|cc}
+ & f & g\\\hline
+ t\ne0 & 81bz/8-27b^2/2+243b^3/(4t) & -3b/(8(t-1))\\
+ t=0,\ U\ne0 &81bz/8& 3b/8+81b^3/U\\
+ t=0,\ V\ne0 &81bz/8& 3b/8-81b^3(V+2)/V^2
+\end{array}
+\]
+従って関数体では $C,H$ を固定して $X,Y$ を延長すると
+\[
+        Q(t)=X\wedge\partial_C+Y\wedge\partial_H+
+                                  \partial_C\wedge\partial_H .
+\]
+この四つの可換な導分が張る部分空間上で、右辺の逆交代形式 $\omega$
+は $\omega(X,Y)=\pm1$ を満たす。
+もし可換な二組 $(p_i,q_i)$ があれば、四微分の制限はこの空間の双対空間の基底をなし、
+$\omega=\pm\sum_i dp_i\wedge dq_i$ となる。
+従って $\alpha=\sum_i p_i\,dq_i$ について
+\[
+                    X(\alpha(Y))-Y(\alpha(X))=\pm1
+\]
+となるはずである。しかし係数体 $\C(C,H)$ 上で $V/U,b/U,z/U$ の
+反復Laurent級数に展開すると、対角導分 $X,Y$ はどちらも
+定数項を消す。これは矛盾である。
+\end{proof}
+
+\paragraph{二つの射影閉部分とその補集合.}
+五次元ベクトル空間での二平面を $L$、Pl\"ucker座標を $p_{ij}$ と書く。
+ここでの $p_{ij}$ は評価行列のPfaffianとは別の記号である。
+\[
+    D_1=\{L:e_2\in L\},\qquad D_2=\{L:L\subset\{x_4=0\}\},
+    \qquad O=Y_5\setminus(D_1\cup D_2)
+\]
+とする。$O$ は $p_{34},p_{04}$ の少なくとも一方が非零の部分である。
+実際、$x_4|_L\ne0$ かつ両小行列式が零ならば
+$L\cap\{x_4=0\}$ は $\langle e_1,e_2\rangle$ の中にある。
+等方性からこの直線は $\langle e_2\rangle$ である。
+次の表示で底への写像 $\varphi$ が得られる。
+\[
+\begin{aligned}
+ O&\longrightarrow B_*=\{[U:V:b:z]\in\PP^3:(U,V)\ne(0,0)\},\\
+ U&=p_{34}-9p_{04},\quad V=p_{34}+9p_{04},\quad b=p_{14},\\
+ z&=p_{24}+p_{13}+9p_{01}
+             +(p_{34}-3p_{04})/(8(t-1))+8tp_{14}/3 .
+\end{aligned}
+\]
+$p_{34}=1$ では式\eqref{eq:fivefold-quintic-base}の射影表示である。
+$p_{04}=1$ では二列を次の形に取り、底の座標とファイバー座標を得る。
+\[
+ \begin{pmatrix}
+  1&0\\ B&C_1\\ D&E\\ A&-B\\0&1
+ \end{pmatrix},
+ \qquad
+ \begin{aligned}
+ &U=A-9,\quad V=A+9,\quad b=B,\\
+ &z=D-B^2+(9-A)C_1+(A-3)/(8(t-1))+8tB/3,\\
+ &c_1=C_1,\qquad h_1=E+BC_1 .
+ \end{aligned}
+\]
+従って両開でアフィン二平面束となる。重なりでは
+$A=1/a,\ B=b/a,\ C_1=c-b^2/a,\ D=d/a,\ E=e-bd/a$ であり、
+$c_1-c,h_1-h$ は底だけに依存する。
+このため第二チャートでも底の関数同士の括弧は零で、
+$c_1,h_1$ との括弧は同じ $X,Y$ である。
+
+\begin{theorem}\label{thm:fivefold-quintic-leaves}
+$D_1,D_2$ はともにPoisson閉部分である。
+$O$ の全葉は次の規則で与えられる。底の点 $P$ において
+零でない座標に対応する式\eqref{eq:fivefold-quintic-weights}の列の
+アフィン包の次元を $r$ とする。
+\begin{enumerate}
+\item $r=2$ では、$\exp(\C X+\C Y)$ による $P$ の軌道の全逆像が一つの四次元葉である。
+全座標非零のとき、$t\notin\mathbb Q$ なら各葉は $Y_5$ にZariski稠密で、
+$t\in\mathbb Q$ なら上の原始単項式の各非零値が一つの葉を与える。
+\item $r=1$ では $Y=\lambda X$ と書き、$L_0=H-\lambda C$ とする。
+一点から出る二次元葉は
+\[
+           P(\tau)=\exp(\tau X)P,\qquad
+           L_0(\tau)=L_0(0)-\tau,\qquad \tau\in\C
+\]
+を満たし、残るファイバー座標は自由である。
+$\lambda$ は台上の任意の二列を結ぶ直線の傾きである。
+$U,V$ がともに非零で第二チャートが必要な場合の $L_0$ は下で与える。
+\item $r=0$ では $P$ 上のアフィン二平面が一つの葉である。
+\end{enumerate}
+$D_1\cup D_2$ に含まれる葉は以下の二つの表示で尽きる。
+\end{theorem}
+
+\begin{proof}
+\paragraph{根基を含む二平面.}
+$D_1\simeq\PP^3$ の $D_2$ 外で
+$L=\langle e_2,(B,C,0,D,1)\rangle$ と書く。
+制限された双ベクトルは
+\[
+     ((3B+D)\partial_B+3(27B+D)\partial_D)\wedge\partial_C .
+\]
+従って $(B,D)\ne(0,0)$ での葉は $C$ 直線と第一因子の軌道の積である。
+この線形場の固有値は $12,-6$ である。$(B,D)=(0,0)$ では各点が葉となる。
+二つの場はともに射影空間の線形作用から来る。
+$\partial_C$ は $D_1\cap D_2$ で零だから、この交叉でも各点が葉である。
+
+\paragraph{第四添字の座標が消える二平面.}
+$D_2\setminus D_1$ の二平面は
+$\langle e_1,e_2\rangle$ と一本の直線で交わる。実際、$x_0,x_3$ への
+射影は等方性により階数が一以下で、零なら $e_2$ を含む。
+交線を $e_1+\ell e_2$ で表し、もう一本を
+$Ae_0+De_2+e_3$、または $e_0+(D/A)e_2+(1/A)e_3$ と取る。
+最初の表示では双ベクトルは
+\[
+ (9A-1)\left((81A^2-1)\partial_A+
+                 (6\ell-8(t-1))\partial_\ell\right)\wedge\partial_D .
+\]
+$A=1/9$ では各点が葉となる。その外で
+$\xi=(9A+1)/(9A-1),\ \eta=\ell-4(t-1)/3$ と置く。
+$(\xi,\eta)=(0,0)$ なら各点が葉であり、その他では
+重み $(-3,1)$ の乗法群の一軌道の上で、残る $D$ または $D/A$ を自由に取ると一つの葉になる。
+実際、括弧内の場の重みは $(-18,6)$ であり、
+無限遠では $\partial_D=A^{-1}\partial_{D/A}$ だから外の係数は単元となる。
+
+\paragraph{境界への制限の検査.}
+上の二つの制限を計算するため、周囲の五次元チャートとして順に
+\[
+   (a/d,1/d,b-ae/d,c-be/d,-e/d),\qquad
+   (a-b^2/c,d-be/c,e/c,b/c,1/c)
+\]
+を使う。これらは二列のうち第 $(2,4)$ 行、または第 $(3,1)$ 行を
+単位行列にするチャートである。各々で $D_1$ は先頭二座標、
+$D_2$ は末尾二座標の消滅で与えられる。
+十括弧を計算し、標準チャートでそれぞれ
+\[
+   (0,B,C-BD,1/s,-D/s),\qquad (A,0,1/s,D,\ell/s)
+\]
+を代入して $s\to0$ とすると、正則性により指定点での値を得る。
+法方向を含む係数は全て零となり、残る係数は上の外積の通りである。
+$D_1$ は射影空間であり、$D_2\setminus D_1$ は上記の $D,D/A$ を座標とする直線束なので、
+稠密開での接性から各閉包のイデアルのPoisson不変性を得る。
+和集合の外の葉はこの境界を越えない。
+
+\paragraph{開部分での葉.}
+底の座標の台は各葉に沿って一定である。これは射影したHamilton場が
+常に二つの対角場の線形結合だからである。
+両場の階数は $r$ に等しく、$r=2$ なら特性分布は底の軌道の
+逆像の全接空間である。軌道もファイバーも連結である。
+射影トーラス上での軌道のZariski閉包は、中心の証明の指標格子で決まり、
+有理な $t$ では作用する連結解析部分群はその二次元代数部分群全体である。
+$r=0$ では $b=z=0$ なので $K=1$ である。
+
+$r=1$ のとき第一行の四つの重みは相異なるため $X\ne0$ であり、
+表の $C,H$ を使うと、当該部分上で双ベクトルは
+$(X-\partial_{L_0})\wedge\partial_C$ となる。
+$U,V$ の一方が零なら標準チャートだけで表示できる。
+両方が非零なら $\lambda=0$ であり、$z=0$ かつ $tb=0$ である。
+$b=0$ では $L_0=h=h_1$ であり、$t=0$ では $U\ne0$ の行の
+$L_0=h+3b/8+81b^3/U$ は第二チャートで
+\[
+                   L_0=h_1+B/8+B^3/(A-9)
+\]
+となる。従ってこれらの場合も第二チャートでは $C$ の代わりに
+$c_1$ を自由に取れる。底の指数軌道上で表示式の各ファイバーが連結なので、
+これで各葉の全域を得る。なお $r=1$ の各葉は底の一次元軌道の全逆像に
+Zariski稠密である。$X$ の整数重みによる非零周期の反復で、同じ底の点の上に
+$L_0$ の無限個の値が現れるからである。
+\end{proof}
+
+\paragraph{表示曲線の端点.}
+命題\ref{prop:fivefold-quintic-endpoints}の二点についても
+非零倍率を省いて有理中心と全葉を決定できる。
+$x=1$ の代表 $b\partial_d\wedge\partial_e$ は
+中心 $\C(a,b,c)$ と有理Darboux対 $(d,e/b)$ を持つ。
+$x=\infty$ の代表は
+$(\partial_c+\partial_d)\wedge(a\partial_d+b\partial_e)$ で、
+中心は $\C(a,b,b(d-c)-ae)$、一組の対は $(c,e/b)$ である。
+いずれも表示した五変数から逆に解ける。
+
+前者は $D_1$ の外では根基で割ったLagrange二平面
+上の二次元ファイバーで、命題\ref{prop:fivefold-quintic-endpoints}の
+$\eta$ の制限が非零ならその全体、零なら各点が葉となる。
+$D_1$ では垂直平行移動は全て消え、各点が葉である。
+実際、定数交代形式 $\eta$ を根基への行の外積の和で表せば、
+その誘導場の外積の和がこの純垂直テンソルの非零倍率となる。
+後者の両場は同命題の可換な二つの大域加法群から来る。
+従ってその二次元軌道はそのまま葉で、低次元軌道では各点が葉である。
+
+以上の座標式と境界の制限は
+\path{scripts/verify_fivefold_quintic_geometry.py} で再計算し、
+\path{certificates/fivefold_quintic_geometry.json} と照合できる。

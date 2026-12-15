@@ -1,0 +1,67 @@
+{
+  "segre": {
+    "weights": [
+      "5*p + 80*q",
+      "3*p + 32*q",
+      "p - 16*q",
+      "6*p + 64*q",
+      "4*p + 16*q"
+    ],
+    "systems": [
+      {
+        "coords": [
+          "b/beta",
+          "a",
+          "c",
+          "-alpha*b**2/(2*beta) + d",
+          "-alpha*b*c/beta + e"
+        ],
+        "det": "-1/beta"
+      },
+      {
+        "coords": [
+          "e/(alpha*c)",
+          "a",
+          "c",
+          "b",
+          "-b*e/c + d"
+        ],
+        "det": "-1/(alpha*c)"
+      },
+      {
+        "coords": [
+          "d/(alpha*b)",
+          "a",
+          "c",
+          "b",
+          "e - c*d/b"
+        ],
+        "det": "1/(alpha*b)"
+      }
+    ]
+  },
+  "plane": {
+    "charts": [
+      {
+        "f": "c/v",
+        "z": "a*c*u + v*(-b**2/2 + d)",
+        "det": "1"
+      },
+      {
+        "f": "(b**2/2 - d)/(a*u)",
+        "z": "a*c*u",
+        "det": "1"
+      }
+    ],
+    "darboux_det": "c**4/(4*b**5)"
+  },
+  "group": {
+    "primitives": [
+      "l**2*(y**2*(4*u + 4*v) + 1)/8",
+      "-x*y**2*(2*u + 2*v) - x + 4*y*z",
+      "(-x*y*(u + v)/2 + z)/l",
+      "-l*y"
+    ],
+    "jacobian": "l/4"
+  }
+}

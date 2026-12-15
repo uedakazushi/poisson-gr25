@@ -1,8 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.76。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.77。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 評価ファイバーの次元と既知の成分との比較
+
+[二次元トーラスで直線を保つ場合](fivefold_projective_lines.md) は、DKM24 の全自己同型群とその極大トーラスの共役性を用いる。極大トーラスが直線に非自明に作用する場合、[テンソルそのものを固定する二次元トーラス](fivefold_torus_exhaustion.md) に課した零ウェイト条件は適用しない。極大トーラス次元が三に上がった点には [既存の非零ウェイトの分類](intrinsic_weight_ranks.md) を使う。
+
+[B 曲線で分離した六成分](fivefold_b_local.md) と [固有空間で得た二成分](fivefold_b_weight.md) は、既認証の七十二成分および相互の非一致を、全 Jacobi 微分と安定化群の比較で証明した。第四の定数交叉は旧 S 型と同じ六次式であり、第五は F 型と異なる十次式である。[定数交叉](fivefold_b_constants.md) からだけでは前者の成分を識別できない。今回の結果の文献上の初出は確認していない。
 
 五様体で [一般階数二の十四次元成分](fivefold_nonvertical_e5.md) が得られた。[Gaussian 成分](fivefold_constant_core.md) と同じ七次元の階数二以下の定数錐を含むが、Gaussian 成分の次元は21であり、十四次元成分の極大性は E₅ を含む十五次元成分との交点で、全 Jacobi 方程式から求めた完成環により示した。定数錐を共有することだけから一般の葉の構造や成分の一致は従わない。
 

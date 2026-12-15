@@ -1,0 +1,293 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.77
+\subsection{階数二の曲面と第五の E 平面の有理中心、双有理同型、全ての葉}
+\label{subsec:fivefold-b-geometry}
+
+\paragraph{全曲面の括弧.}
+$\alpha A(p,q)+\beta D(p,q)$ を考え、両パラメータ対は零でないとする。
+$B(t)$ は $(p,q)=(t,1),\ \alpha=7/(2(t+14)),\ \beta=1/4$ の場合である。
+\[
+ L=p-16q,\qquad M=3p+32q,\qquad
+ (w_a,w_b,w_c,w_d,w_e)=(2M-L,M,L,2M,M+L)
+\]
+と書く。特に $L,M$ は同時には零でない。行列とそれから誘導される
+ベクトル場を同じ記号で書くと、この双ベクトルは
+\begin{equation}\label{eq:fivefold-b-global-wedge}
+ \begin{aligned}
+ X\wedge T,\qquad
+ X&=\beta(e_{04}+e_{13})+\alpha e_{21},\\
+ T&=\operatorname{diag}(w_a/2,L/2,(2M+L)/2,-w_a/2,-L/2)
+ \end{aligned}
+\end{equation}
+となる。実際、標準チャートでは
+$X=\beta\partial_b+\alpha(b\partial_d+c\partial_e)$、
+$T=\sum w_i x_i\partial_{x_i}$ で、外積の十係数が全て一致する。
+従ってこの開での恒等式が射影多様体全体で成り立つ。
+行列の交換子は $[T,X]=MX$ である。
+
+\begin{theorem}\label{thm:fivefold-b-birational}
+この曲面の双ベクトルの全有理Poisson中心と双有理Poisson同型は次で決まる。
+\begin{enumerate}
+\item $[p:q]\in\PP^1(\Q)$ なら、中心は超越次数三の純超越体である。
+      全てこの中心と有理Darboux一対の積に双有理Poisson同型である。
+\item $[p:q]\notin\PP^1(\Q)$ なら、中心は超越次数二の純超越体である。
+      有理Darboux一対を持つ。この場合の二点が双有理Poisson同型となるのは
+      $[L:M]$ が $\mathrm{GL}_2(\Z)$ の同一軌道にあるとき、かつそのときに限る。
+\end{enumerate}
+いずれも $\alpha,\beta$ の選択によらず、非零倍率を許しても条件は変わらない。
+\end{theorem}
+
+\begin{proof}
+次の座標 $(s,x,y,z_1,z_2)$ を使う。
+\[
+\begin{array}{c|ccccc}
+  &s&x&y&z_1&z_2\\\hline
+ \beta\ne0& b/\beta&c&e'/c& ac^3/(e')^2&d'c^2/(e')^2\\
+ \beta=0 &e/(\alpha c)&c&b&ac/b^2&(d-be/c)/b^2
+\end{array}
+\]
+第一行では $d'=d-\alpha b^2/(2\beta),\ e'=e-\alpha bc/\beta$ とした。
+両方とも有理逆写像を持つ。
+$X=\partial_s$ であり、$T$ の $x,y$ 上の重みは $L,M$、
+$z_1,z_2$ 上の重みはともに零なので、
+非零基本括弧は次の二式に限られる。
+\[
+                   \{s,x\}=Lx,\qquad \{s,y\}=My .
+\]
+$L\ne0$ なら $(s/(Lx),x)$ が有理Darboux対であり、$M\ne0$ でも同様である。
+中心は $s$ に依存せず、$Lx\partial_x+My\partial_y$ の不変体である。
+補題\ref{lem:fivefold-affine-weight-centre}と同じ指数関数の独立性を使う。
+$[p:q]\mapsto[L:M]$ の行列式は八十であるから、有理性は同値である。
+非有理なら中心は $K=\C(z_1,z_2)$ に等しい。
+有理なら $(L,M)=\lambda(m,n)$ とし、互いに素な整数対 $(m,n)$ と
+$mi+nj=1$ なる整数対 $(i,j)$ を選ぶ。
+中心は $K(x^ny^{-m})$、$w=x^iy^j$ とすれば
+$(s/(\lambda w),w)$ がこの中心上で関数体を生成するDarboux対である。
+
+\paragraph{非有理な二点の同型の必要条件.}
+中心を同一視し、$K$ 上の相対微分を取る。
+Poisson写像の余接空間での核は閉形式
+$\theta=M\,dx/x-L\,dy/y$ で張られる。
+もう一方の体からの座標を $s',x',y'$、重みを $L',M'$ とすれば
+\[
+                M'\,dx'/x'-L'\,dy'/y'=h\theta
+\]
+である。外微分を取ると $dh\wedge\theta=0$ なので $h$ は中心に属する。
+$K[s,x^{\pm1},y^{\pm1}]$ の任意の素因子に沿う留数を取る。
+右辺の留数は零だから、$x',y'$ の位数の整数対は
+$M'\operatorname{ord}(x')-L'\operatorname{ord}(y')=0$ を満たす。
+非有理性から両位数は零となる。従って $x',y'$ は $K^\times$ 倍を除いて
+$x,y$ のLaurent単項式であり、逆写像にも同じことを適用すると
+指数行列 $U$ は $\mathrm{GL}_2(\Z)$ に入る。
+$s'$ との二括弧を比較して
+\[
+                 (L',M')^{\mathsf T}=(\partial_s s') U (L,M)^{\mathsf T}
+\]
+を得る。逆にこの比例条件があれば、行列 $U$ による単項式変換と
+$s$ の非零定数倍で同型を作れる。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-b-projective-leaves}
+式\eqref{eq:fivefold-b-global-wedge}の任意の点で、
+$X,T$ の値が従属なら点葉である。独立なら点 $P$ の葉は
+\[
+                 \{\exp(rX)\exp(sT)P:r,s\in\C\}
+\]
+である。$T$ の一径数群のZariski閉包を $T_0$ とすると、
+葉のZariski閉包は $\exp(\C X)T_0\cdot P$ の閉包に一致する。
+その次元は二または三で、二のときは葉自体が代数的な軌道に等しい。
+\end{proposition}
+
+\begin{proof}
+行列の交換子の式から、上の連結解析的群の軌道は接空間が
+$X,T$ で張られ、独立な点ではPoisson分布に一致する。
+射影境界でも、Pl\"ucker代表を $\xi$ として
+$\xi,X\xi,T\xi$ の階数が三か否かで独立性を判定できる。
+ここで $X,T$ は外積表現の微分である。
+$T_0$ は、対角成分による無限小指標が零となる全指標の共通核で、
+射影群への像を取ればよい。従って $[p:q]$ が有理なら一次元、
+非有理なら二次元である。$T_0$ は $\C X$ を保つから
+解析的群はこの代数群の正規部分群である。従って代数群の軌道上で
+解析的群の軌道次元は一定である。
+代数群の軌道次元はそのLie代数の作用の階数で計算できる。
+二次元なら解析的群の軌道は全て開で、連結性から一つになる。
+三次元なら二次元の葉はその代数群軌道にZariski稠密となる。
+
+アフィンでは、先の $s$ と、$\beta\ne0$ なら $(a,c,d',e')$、
+$\beta=0,\ c\ne0$ なら $(a,c,b,d-be/c)$ を使う。
+$\beta=0,\ b\ne0$ では $s=d/(\alpha b)$ と $(a,c,b,e-cd/b)$ でもよい。
+残り四座標に非零の重み付き成分があれば、
+$s$ を自由にし、四座標を対応する重みの同時指数で動かして一葉を得る。
+閉包ではその非零成分の重みの整数関係に対応するトーラスを使えばよい。
+$\beta=0,\ b=c=0$ では $X=0$ である。
+\end{proof}
+
+
+\paragraph{平面の非零対.}
+定理\ref{thm:fivefold-nonvertical-e5}の $Q(u,v)$ に移る。
+$(u,v)=(0,0)$ は既に $B(0)$ として扱った。
+
+\begin{theorem}\label{thm:fivefold-e5-geometry}
+非零対の $Q(u,v)$ は全て、有理関数体上で一変数の純超越中心と
+二組のDarboux対の積にPoisson同型である。
+標準チャートの葉はアフィン空間と一次元トーラスの積、またはアフィン空間である。
+\end{theorem}
+
+\begin{proof}
+$d'=d-b^2/2,\ e'=e-bc$ と置くと、十係数は
+\[
+ \partial_b\wedge
+ (20a\partial_a-4c\partial_c+16d'\partial_{d'}+4e'\partial_{e'})
+ +(v\partial_c-au\partial_{d'})\wedge\partial_{e'}
+\]
+となる。$z=vd'+auc$ とし、$v\ne0$ なら $f=c/v$、
+$v=0,\ a\ne0$ なら $f=-d'/(au)$ と置く。
+$y=b-4fe'$ とすれば、$(y,a,z,f,e')$ はこの範囲の座標であり、
+非零基本括弧は
+\[
+             \{y,a\}=20a,\qquad\{y,z\}=16z,\qquad\{f,e'\}=1
+\]
+に限られる。従って $s=a/z,\ h=z^5/a^4$ に対し
+\[
+             \bigl(y/(4s),s\bigr),\qquad (f,e')
+\]
+は互いに可換なDarboux対であり、$h$ が全有理中心を生成する。
+実際、$a=hs^5,\ z=hs^4$ で、$h$ 以外の四変数は標準のシンプレクティック括弧を持つ。
+
+$(a,z)\ne(0,0)$ では $(y,f,e')$ を自由にし、
+$(a,z)$ を $(\lambda^5a,\lambda^4z)$ と動かすと一枚の葉を得る。
+ここで $\lambda\in\C^\times$ である。$(a,z)=(0,0)$ では
+$y$ を固定して $(f,e')$ を動かす二次元葉となる。
+残る $v=0,\ a=0$ はPoisson部分多様体である。
+その上では $(c,d',e')$ の重み $(-4,16,4)$ による同時変換と
+$b$ の並進が、三座標が同時には零でない点での葉を与える。
+三座標が同時に零なら点葉である。
+\end{proof}
+
+\paragraph{第五の E 平面の射影境界を含めた判定.}
+引き続き $(u,v)\ne(0,0)$ とする。
+以下の四行列で生成する連結部分群を $S\subset G$ とする。
+\[
+ \begin{aligned}
+ X&=e_{04}+e_{13}+e_{21},&T&=\operatorname{diag}(10,-2,6,-10,2),\\
+ Y&=v e_{14}-u e_{20},&Z&=e_{24}.
+ \end{aligned}
+\]
+$\kappa=u+v$ と置く。行列の交換子は
+\[
+ [T,X]=8X,\qquad [T,Y]=-4Y,\qquad [T,Z]=4Z,\qquad [X,Y]=\kappa Z
+\]
+であり、他は零である。従って $S$ の座標を
+\[
+        g=\exp(xX+yY+zZ)\exp(sT),\qquad l=\exp(4s)
+\]
+と取れる。実際、第一因子の指数写像は三乗零の行列で打ち切れて
+三次元単冪群との同型を与え、対角群では $\exp(4s)=1$ がちょうど
+射影群で恒等元となる条件である。
+従って $(x,y,z,l)\in\A^3\times\mathbb G_m$ が代数座標である。
+
+\begin{proposition}\label{prop:fivefold-e5-projective-leaves}
+任意の点 $P\in Y_5$ の $S$ 内での安定化Lie代数を $\mathfrak k$ とする。
+$\mathfrak s=\operatorname{Lie}(S)$ の順序付き基底 $(X,T,Y,Z)$ で
+$J:S\to\mathfrak s^*$ を
+\begin{equation}\label{eq:fivefold-e5-primitives}
+ J(g)=\left(
+      \frac{l^2(1+4\kappa y^2)}8,\,
+      -x+4yz-2\kappa xy^2,\,
+      \frac{z-\kappa xy/2}{l},\,
+      -ly\right)
+\end{equation}
+と定める。$J(1)=(1/8,0,0,0)$ である。
+$P$ の葉は
+\[
+       J(g)-J(1)=\xi\in\mathfrak k^\perp
+\]
+を満たす $gP$ の集合である。ただし $\mathfrak k^\perp$ 上で
+$16\xi_X^2=-4\kappa\xi_Z^2$ が恒等的に成り立つ場合に限り、
+$l=1+4\xi_X$ も課す。葉は全て滑らかな局所閉代数部分多様体である。
+\end{proposition}
+
+\begin{proof}
+\paragraph{群上の原始関数.}
+チャート上で $X$ は $\partial_b+b\partial_d+c\partial_e$、
+$Y$ は $v\partial_c-u(a\partial_d+b\partial_e)$、
+$Z$ は $\partial_e$ を誘導する。$T$ の重みは $(20,8,-4,16,4)$ である。
+従って $X\wedge T+Y\wedge Z$ が $Q(u,v)$ を全域で誘導する。
+全ての葉は $S$ 軌道に含まれる。
+実際、局所Hamiltonベクトル場は四つの作用場の正則関数係数の和で、
+各点からの積分曲線は群上の方程式を解いてその軌道内に取れる。
+
+軌道写像 $\pi:S\to S\cdot P$ でこの双ベクトルを与えるのは、
+$S$ 上の同じ外積の右不変延長である。
+右Maurer--Cartan形式 $dg\,g^{-1}$ の四成分を $\theta_i$ とし、
+\[
+      \omega=\theta_X\wedge\theta_T+\theta_Y\wedge\theta_Z
+\]
+とする。この二形式は非退化で、交換子の式より閉である。
+右作用 $g\mapsto g\exp(tW)$ の微分を $W^\ell$ と書くと
+\[
+                  \iota_{W^\ell}\omega=d\langle J,W\rangle
+                   \qquad(W\in\mathfrak s)
+\]
+である。実際、
+\[
+\begin{aligned}
+ \theta_X&=dx-2x\,dl/l,\qquad \theta_T=dl/(4l),\qquad
+ \theta_Y=dy+y\,dl/l,\\
+ \theta_Z&=dz+\kappa(x\,dy-y\,dx)/2+(-4z+6\kappa xy)\,dl/(4l)
+\end{aligned}
+\]
+および $\theta(W^\ell)=\operatorname{Ad}(g)W$ を代入すればよい。
+
+\paragraph{葉への射影.}
+$K=S_P$、$F=J|_{\mathfrak k}$ と書く。
+$W^\ell$ は $W\in\mathfrak k$ を動かすと $\pi$ の垂直接空間を張る。
+従って $F$ は沈め込みで、そのファイバーの接空間は垂直接空間の
+$\omega$ 直交補空間である。これを $\pi$ で射影するとPoisson分布に等しい。
+$F^{-1}(F(1))$ の単位元を含む連結成分の像は正確に葉となる。
+実際、基底の局所Hamilton流は引戻しのHamilton流に持ち上がり、
+後者は $F$ を保つ。逆にファイバー上でこの像の接次元は一定である。
+これを見るには、任意の $k\in K$ に対し右移動 $g\mapsto gk$ が $\omega$ を保つので、
+微分の式から $F(gk)$ が $F(g)$ のアフィン変換であることを使う。
+その線形部分は $W\mapsto\operatorname{Ad}(k)W$ の双対で、
+平行移動項は $g=1$ で決まる。
+従ってファイバーと垂直接空間の接空間の交わりは、
+$F(1)$ のこのアフィン作用に関する安定化Lie代数に対応する。
+
+より詳しく、$F(1)$ の $K$ 軌道を $O$ と置く。
+$O$ は滑らかな局所閉部分多様体で、$F^{-1}(O)$ はその滑らかな逆像である。
+これは $K$ 不変で、$\pi$ は滑らかな開写像だから
+像も滑らかな局所閉部分多様体である。
+実際、閉包とその中の補集合は飽和しており、滑らかさは滑らかな全射で降下する。
+単位元を含むファイバー成分の $K$ 飽和は $F^{-1}(O)$ の開閉部分となる。
+$K\to O$ に沿って引き戻すと $K$ と元のファイバーとの直積であり、
+その中で安定化群が置換する連結成分の和に対応するからである。
+飽和で加わる接方向は垂直なので、射影後の接空間は先のPoisson分布であり、
+この連結な像が最大の積分多様体である。
+
+\paragraph{二重被覆の連結性.}
+$J$ の四成分を $J_i$ と書くと
+\[
+ l^2=8J_X-4\kappa J_Z^2,\quad y=-J_Z/l,\quad
+ x=-J_T-4J_YJ_Z,\quad z=lJ_Y+\kappa xy/2 .
+\]
+従って単位元を通るファイバー全体は、線形空間 $\mathfrak k^\perp$ 上の
+\[
+                 l^2=1+8\xi_X-4\kappa\xi_Z^2,\qquad l\ne0
+\]
+と同型である。右辺は定数項一で二次以下なので、
+平方になるのは命題の恒等式が成立して $(1+4\xi_X)^2$ となる場合に限る。
+このとき単位元を含む成分だけを取るには正符号を選べばよい。
+他の場合は多項式環が一意分解環であるため二重被覆は既約である。
+従って条件は全ての $P$ で必要十分である。
+\end{proof}
+
+$\mathfrak k$ は $P$ のPl\"ucker直線を保つ無限小変換という線形条件で得られる。
+従ってこの表示は葉の所属を代数方程式に帰着し、葉のZariski閉包も
+同じ表示の射影座標への消去で与える。
+ここでの全域の結論は表示した双ベクトルに対するものであり、
+その飽和閉包の他の境界軌道に対する主張は含まない。
+
+\path{scripts/verify_fivefold_b_geometry.py} は曲面と平面のチャート上の全係数、
+Darboux座標、四行列の交換子と式\eqref{eq:fivefold-e5-primitives}の
+微分恒等式を検査し、\path{certificates/fivefold_b_geometry.json} と照合する。
