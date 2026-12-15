@@ -2,6 +2,12 @@
 
 2026-12-15 / v0.103
 
+[第一係数一の数値条件](../../notes/sixfold_split_cost.md) はリポジトリの直下で次のように検算する。Python 標準ライブラリで二式に適合する順不同三組を列挙し、出力が四行になることと各行を照合する。幾何学的な導出および実現可能性はこの検算の対象外である。
+
+~~~sh
+python scripts/verify_sixfold_split_cost.py
+~~~
+
 ## 対数的標準な退化因子の変動と混合項の延長
 
 [変動の上界と有限性](../../notes/sixfold_lc_rigidity.md)、[二枝の交点行列](../../notes/sixfold_split_matrix.md)、[六節点の場合](../../notes/sixfold_split_scroll.md) は主原稿で証明した。数値的な一般点の検査は用いていない。
