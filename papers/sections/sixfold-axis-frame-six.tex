@@ -1,0 +1,372 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.98
+\subsection{第一軸の枠の一般階数六の排除}
+\label{subsec:axis-frame-six-nonzero}
+
+定理\ref{thm:sixfold-axis-one}の第一の場合で、閉軌道で安定化群の階数が
+一であると仮定する。前と同じく
+$A_\alpha(x)=R_r(x\otimes\alpha)$、
+$P(x)^\sharp\alpha=A_\alpha(x)x$ と書く。
+$P$ は $V$ 上の Poisson 双ベクトルで、$P$ の射影像は零でない。
+実際、$P$ は $p$ の作用から Euler 場と $D$ の作用の外積を引いたものである。
+特に $[D,P]=0$ である。
+以下では二列上の $\Xi$ の像分布 $\mathcal D$ が一般に階数六として矛盾を導く。
+
+\paragraph{分布と列変換。}
+$\omega=\iota_{\Xi^{\wedge3}}\nu_W$ とする。
+定理\ref{thm:axis-frame-moment}の $m=0$ と $dm_Z=-\iota_Z\theta$ によって
+$\mathcal D$ は列の $\mathfrak{sl}_2$ の作用
+\[
+ H=(x,-y),\qquad N=(0,x),\qquad M=(y,0)
+\]
+を含む。$[\Xi,\Xi]$ は $H\wedge N\wedge M$ の定数倍なので
+$\mathcal D$ は対合的である。実際、Hamilton 場どうしの括弧と
+関数の括弧の Hamilton 場との差が $\mathcal D$ に入る。
+一般の $(x,y)$ において第一列への微分は
+$\mathcal D$ を $V$ に全射する。
+その像は $x,y$ と $\im P(x)^\sharp$ を含み、
+$P$ の射影像が非零だからである。
+第二列だけの方向からなる核は従って二次元である。
+
+\begin{lemma}\label{lem:axis-six-moment}
+葉上の逆形式を $\theta$ とし、
+$\iota_{\Xi^\sharp\beta}\theta=\beta|_{\mathcal D}$ の規約を使う。
+$\mathfrak{sl}_2$ の場 $Z$ に対し
+\[
+             m_{[X,Y]}=-\theta(X,Y)
+\]
+で定める有理関数 $m_Z$ は零でない線形な同変族である。
+特に $m_N$ は零でなく、$x,y$ に関して双次数 $(1,-1)$ である。
+$m_N$ の既約分数表示の分母の $y$ 次数は二以上である。
+\end{lemma}
+
+\begin{proof}
+$\wedge^2\mathfrak{sl}_2\to\mathfrak{sl}_2$ は括弧で同型だから
+定義は一意である。逆形式の葉上の微分は
+\[
+ d_{\mathcal D}\theta
+    =c\,\iota_H\theta\wedge\iota_N\theta\wedge\iota_M\theta
+\]
+である。これは三つの Hamilton 場を入れれば Jacobiator の式から従う。
+列変換が $\theta$ を保つので Cartan の公式により
+\[
+ \iota_{[X,Y]}\theta=d_{\mathcal D}m_{[X,Y]}+
+                       \iota_Y\iota_X d_{\mathcal D}\theta .
+\]
+最後の項は $m_{[X,Y]}$ と $X,Y$ によらない一形式との積である。
+実際、三つの一形式の外積に二場を入れると、
+各係数は $\theta$ の二行二列の小行列式であり、
+交代性より $\theta(X,Y)$ が共通因子となる。
+従ってある共通の場 $U$ により
+\[
+                 \Xi^\sharp dm_Z=Z+m_Z U
+\]
+と書ける。これから各非零の $Z$ で $m_Z\ne0$ となる。
+双次数は $[H,N]=2N$ と二列の倍率変換から分かる。
+
+三成分の最小共通分母を $J$ とし、$f_Z=Jm_Z$ とする。
+$J$ は定数倍を除いて一意であり、$\SL_2$ には指標がないので不変である。
+また全体の倍率で斉次だから双次数は $(j,j)$ となる。
+分母の各既約因子に対して、その因子の指数が最大となる $m_Z$ を選べる。
+従って一般の $Z$ で $m_Z$ の分母は $J$ である。
+さらに $J$ の既約因子も連結性から $\SL_2$ 不変で、
+$N$ の共役は $\mathfrak{sl}_2$ を張るので $m_N$ の分母も $J$ である。
+
+ある有理場 $W_0$ を使って
+\[
+                   \Xi^\sharp df_Z=JZ+f_Z W_0
+\]
+と書ける。$f_Z$ の全成分には共通因子がないので $W_0$ は正則である。
+従って次数と列変換不変性によって $W_0=(Lx,Ly)$ となる。
+$Nf_N=0$ だから $W_0 f_N=0$ である。
+一方 $\Xi^\sharp d\log f_N=W_0+(J/f_N)N$ による $\Xi$ の Lie 微分は
+$N\wedge TW$ に属する。実際、Jacobiator の $d\log f_N$ による
+縮約は $Nf_N=0$ によってこの空間に入る。
+$N$ は $\Xi$ を保つので、$W_0$ による Lie 微分も同じ空間に入る。
+これは列変換不変な双ベクトルだから零である。
+実際、各点で $N$ の共役の張る三次元空間の全ての方向を
+外積の因子に持つ非零の双ベクトルは存在しない。
+ゆえに $[L,r]=0$、従って $L$ はスカラーである。
+$f_N$ は正次数なので $W_0=0$ を得る。
+もし $j=1$ なら $f_N$ は $x$ の二次形式で、
+$\Xi^\sharp df_N=JN$ の第一列より $P^\sharp df_N=0$ である。
+第二列からも
+\[
+               R_r(x\otimes df_N(x))=x\otimes J(x,-)
+\]
+を得る。根基 $U\ne0$ のときは $U\subset\ker J$ であり、偏極から
+$R_r(U\otimes U^\perp)\subset U\otimes U^\perp$ となるので
+閉軌道の仮定に反する。
+根基が零なら $f_N$ の正規直交基底で $df_N(x)=2x^t$ と書ける。
+上式を基底について足すと $R_r(I)=4D$ より
+$J$ の行列は $D$ の非零定数倍である。従って $D$ は $f_N$ に関して
+交代で、$J$ も保つ。上式に $D$ を作用させれば
+$[D,r]\in\wedge^2\mathfrak{so}(f_N)$ となる。
+実際 $x\otimes df_N(x)$ は自己共役行列を張り、
+$R_{[D,r]}$ はこれを消す。
+しかも $[D,P]=0$ であり、$\wedge^2\mathfrak{so}(f_N)$ の
+$V$ 上の作用は単射である。実際、四添字 $ij,kl$ のテンソルでは
+$(i,j),(k,l)$ の交換で交代し、作用が消えれば入力 $(j,l)$ の交換でも
+交代するので全交代である。一方、二組の交換でも符号が変わるので零となる。
+これは $[D,r]\ne0$ に反する。
+\end{proof}
+
+\begin{lemma}\label{lem:axis-six-vertical}
+一般の $(x,y)$ に対し $\mathcal D$ の第二列だけの方向は
+$y$ によらない二平面 $U_x\subset V$ である。
+\end{lemma}
+\begin{proof}
+$P$ が階数二なら $K_x=\ker P(x)^\sharp$ の二元 $\alpha,\beta$ による
+$A_\alpha(x)y,A_\beta(x)y$ が第二列だけの方向を張る。
+実際、第一列の微分が全射だから、第一列の余接空間は
+$\Xi^\sharp$ によって単射に移る。これらが張る平面は $x$ を含む。
+命題\ref{prop:axis-frame-dichotomy}の冒頭と同じ線形代数で、
+$V/\C x$ 上の二行列が共通の像直線を持てば主張を得る。
+そうでなければ、ある非零の $\alpha\in K_x$ に対して
+$A_\alpha=x\otimes\delta$ である。ここで $x$ に有理的に選べ、$\delta\ne0$ である。
+すると $N=\Xi^\sharp(\alpha,0)/(\delta y)$ であり、
+$m_N$ は $\alpha x/(\delta y)$ の定数倍となって前補題に反する。
+
+$P$ が階数四なら $\alpha=(P(x)^\sharp)^{-1}x$ とし
+$T=A_\alpha(x)+I$ とする。$H$ と
+$\Xi^\sharp(\alpha,0)$ の差を取ると、第二列だけの方向に $Ty$ が入る。
+$T$ は $V/\C x$ に零でない作用を誘導する。
+実際、$Tx=2x$、また $P$ の発散は $-4Dx$ であり、
+Pfaffian を $g(x)$ とすれば $P^\sharp d\log g=-4Dx$ となるので
+$\alpha Dx=1$、従って $\tr T=0$ である。
+商上の階数一なら主張は明らかなので二以上とする。
+第一列を消去する Schur 補元 $Q_x(y)$ は
+第二列だけの方向を像に持つ階数二の双ベクトルで、
+その逆は $\theta$ のこの平面への制限である。
+実際、第一列の余接の $\Xi^\sharp$ による像が非退化であり、
+その直交補がちょうどこの平面である。
+$Q_x(y)$ は $y$ について二次で $x\wedge Ty$ に比例する。
+後者は $y$ について共通因子のない一次式だから
+$Q_x(y)=\ell_x(y)x\wedge Ty$、$\ell_x$ は一次式である。
+$H=\Xi^\sharp(\alpha,0)-(0,Ty)$ より $m_N$ は
+$1/\ell_x(y)$ の定数倍となり、再び前補題に反する。
+\end{proof}
+
+\begin{theorem}\label{thm:axis-six-nonzero}
+上の仮定の下で $\Xi$ の一般階数は六ではない。
+\end{theorem}
+
+\begin{proof}
+補題\ref{lem:axis-six-vertical}より
+$\omega_{yy}$ の核は $U_x$ である。
+従って定理\ref{thm:axis-frame-exclusion}と同じ議論で
+$U_x=\langle x,u\rangle$ または $\langle x,Zx\rangle$ となる。
+一次の場合、同じく商での分布の議論によって
+$R_r(u\otimes\beta)=-c\otimes\beta-\beta(u)T$ を得る。
+ここで跡零を使う代わりに、$x$ を $x+tu$ に替えたときの
+$(A_\alpha(x)x,A_\alpha(x)y)$ の商への射影の差を取る。
+$\alpha(u)=\alpha(c)=0$ とすれば $R_r(u\otimes\alpha)$ は $u$ で消え、
+$\overline{A_\alpha(x)u}=\alpha(c)\bar x$ なので
+\[
+        -\alpha(x)\bar c\wedge\bar y
+           -\alpha(y)\bar x\wedge\bar c
+           \ \in\ell_{\bar x\wedge\bar y}.
+\]
+$\bar c\ne0$ なら一般の $\bar x,\bar y$ で左辺は二次元を張って矛盾する。
+従って $c\in\C u$、ゆえに $R_r(u\otimes u^\perp)\subset u\otimes u^\perp$
+となって除外できる。
+
+二次の場合、同定理と同じく $Z$ は階数二の射影または二乗零の行列としてよく、
+$\mathcal D$ は $\mathfrak{sl}_2\otimes\langle I,Z\rangle$ の作用分布に等しい。
+そこで二次元ずつの分解 $V=A\oplus B_0$ を選び、
+$x=(a,b), y=(c,d)$ と書く。
+いずれの場合も $J_0(x,y)=\det(a,c)$ が Casimir である。
+射影の場合は $\det(b,d)$、二乗零の場合は
+$J_1(x,y)=\det(a,d)+\det(b,c)$ も Casimir となる。
+各 $\alpha$ に対して $J_0$ の Casimir 条件は
+$A_\alpha(x)$ の上の二ブロックがある $L,v$ によって
+\[
+              (L,-a\otimes v),\qquad
+              v\in B_0^*,\quad \tr L=v(b)
+\]
+となることを意味する。実際、$d$ の係数を取れば右上のブロックの像が
+$\C a$ に入り、$x$ に関する線形性から $v$ は $x$ によらない。
+残りは二次元の行列の跡の式である。
+$v=\alpha C,\ C:B_0\to V$ と書けば、交代性から
+\[
+          R_r(u\otimes\beta)=Cu\otimes\beta
+                  \qquad(u\in B_0,\ \beta\in A^*)
+\]
+となる。$C$ の $A$ への射影が零なら $B_0$ の重みで除外できる。
+
+\paragraph{射影型。}
+同じ議論を $\det(b,d)$ にも用いれば
+$R_r(w\otimes\gamma)=C'w\otimes\gamma$
+（$w\in A,\ \gamma\in B_0^*$）となる。
+$R_r$ の交代性をこれらの入力で使うと
+$C=(T,kI)$、$C'=(-kI,T')$ となる。
+$T:B_0\to A,\ T':A\to B_0$ はともに零でない。
+さらに
+\[
+        -4D=\begin{pmatrix}-kI&T\\T'&kI\end{pmatrix},\qquad
+        P(x)= a\wedge Tb+b\wedge T'a+
+                         S(a,b)+\tfrac{k}{2}a\wedge b,
+ \qquad S\in\mathfrak{sl}(A)\otimes\mathfrak{sl}(B_0).
+\]
+ここでは $A\otimes B_0=A\wedge B_0$ と書いた。
+第一式は二つの対角ブロックの跡の式である。
+第二式を確かめるには、上と下の非対角ブロックに関わる項はすべて
+上の二つの $R_r$ の式により決まることを使う。
+実際、$T$ の項は基底 $e_i\in A,u_j\in B_0$ を使うと
+$\sum_{i,j}(e_i\otimes u_j^*)\wedge(Tu_j\otimes e_i^*)$
+であり、$T'$ の項も同様である。$k$ の項は
+\[
+ k\sum_{i,j}(e_i\otimes u_j^*)\wedge(u_j\otimes e_i^*)
+                  -\tfrac{k}{2}I_A\wedge I_{B_0}.
+\]
+最後の項は両対角ブロックの跡により決まる。
+残りは $\wedge^2(\mathfrak{sl}(A)\oplus\mathfrak{sl}(B_0))$ に入り、
+交換子による縮約が零である。実際、表示済みの各項が
+$b r=2\tau r$ の条件を満たす。
+二次元では $\wedge^2\mathfrak{sl}_2$ が交換子で $\mathfrak{sl}_2$ に
+同型に移るから残りは $S$ だけである。
+
+$[D,P]=0$ の $A\wedge B_0$ 成分を $b$ の二次と
+$a,b$ の双一次に分けると
+\[
+ \big(S+\tfrac{k}{2}I\big)(Tb,b)=0,\qquad
+ (\mathrm{id}\otimes T')(a\wedge Tb)+(T\otimes\mathrm{id})(b\wedge T'a)=0 .
+\]
+後式では各外積を交代テンソルとして入れた。
+従って $\det(a,Tb)$ と $\det(b,T'a)$ は比例し、
+$T'$ は基底を選べば $T$ の余因子行列の転置に比例する。
+$T$ が同型ならそれで二つの平面を同一視する。
+このとき $T'$ はスカラーであり、$S+\frac{k}{2}I$ は
+対称二乗を消す。しかも一方の因子での部分跡がスカラーだから
+$S+\frac{k}{2}I$ は交代射影の定数倍である。
+実際、$\det(a,b)w$ と書けば部分跡は $w$ の一方の添字を
+行列式で下げた行列である。従って $r$ は二つの面への同時の
+$\SL_2$ 作用で固定され、矛盾する。
+
+$T$ が階数一なら $S+\tfrac{k}{2}I$ は
+$\im T\otimes B_0$ 上で零となり、第二因子の部分跡を取ると $k=0$ となる。
+同じく $S$ は $A\otimes\im T'$ でも零である。
+従って $S$ の両因子はそれぞれ $\im T,\im T'$ を消す跡零行列である。
+また $\ker T'=\im T,\ \ker T=\im T'$ である。
+$\im T\oplus\im T'$ に重み一、補空間に重み零を与えると
+表示した $r$ の全項の重みは非負であり、再び矛盾する。
+
+\paragraph{二乗零型。}
+$Z(a,b)=(0,a)$ とする。$J_1$ の Casimir 条件に
+$x=(0,u),\ \alpha=\beta\in A^*$ を使うと、
+$\det(u,(Cu)_A)=0$ だから $C$ の $A$ への射影は非零スカラーである。
+$A$ を $\im C$ に取替え、$B_0$ の座標を定数倍すれば $Cu=(u,0)$ とできる。
+これらの変更で $Z$ はスカラー倍、$J_1$ はスカラー倍と
+$J_0$ の定数倍の加算しか受けない。
+
+$\alpha=(\eta,\gamma)$ とすると、ブロック表示は
+\[
+ A_\alpha(x)=
+ \begin{pmatrix}
+ b\otimes\eta+L_\gamma(a)&-a\otimes\eta\\
+ *&M_\gamma(a)
+ \end{pmatrix},\qquad
+ \tr L_\gamma(a)=0,\qquad M_\gamma(a)=L_\gamma(a)+a\otimes\delta_\gamma .
+\]
+実際、左上を $L$、右下を $M$ と書くと
+$J_1$ の Casimir 条件の $d$ の係数は
+$\det(a,(M-L)d)+\det(a,b)\eta(d)=0$ となる。
+従って $M-L=-b\otimes\eta+a\otimes\delta_\alpha$ である。
+$x=(0,b)$ のとき $L=b\otimes\eta$ であることは
+$R_r(u\otimes\beta)$ の式と、$\gamma$ の寄与がないことから分かる。
+後者は次のように同時に確認できる。
+$x=(0,b),\ \alpha=(0,\gamma)$ ではまず $M=L$ であり、
+$L$ の跡は零である。
+この共通値を $S(b\otimes\gamma)$ と置くと、右下ブロック同士での
+交代性から $S$ は $\wedge^2\mathfrak{sl}_2$ の作用素である。
+交代性により $x=(a,0),\ \alpha=(\eta,0)$ のときも
+$M=S(a\otimes\eta)$ となる。従って $\tr(M-L)=0$、
+ゆえに $\delta_{(\eta,0)}=0$ で $L=M$ である。
+$A$ に重み一、$B_0$ に重み零を与える。
+非対角ブロック間の対は $R_r(u\otimes\beta)$ の式により現れず、
+$r$ の重み零の部分は $S$ の対角的な持上げだけである。
+$b r=2\tau r$ の重み零を取れば、また交換子の同型から $S=0$ となる。
+従って表示した通りである。
+
+以上から、$A$ の座標に関する次数に着目すると
+$\Xi=\Xi_{-1}+\Xi_1+\Xi_2$ となる。
+添字は括弧が次数をいくつ増やすかを表し、ベクトル場の $A$ 方向の微分は
+次数 $-1$ と数える。$\Xi_{-1}$ は $A$ 同士の括弧だけを与え、
+$\Xi_1$ は混合と $B_0$ 同士、$\Xi_2$ は $B_0$ 同士だけを与える。
+次の形である。
+\[
+ -4D(a,b)=(b,Ta),\quad
+ P_{AA}=a\wedge b,\quad P_{AB_0}=Q(a),\quad
+ P_{B_0B_0}=F(a,b)+G(a).
+\]
+$Q,G$ は二次、$F$ は双一次である。
+$F\ne0$ を確認する。$[D,P]=0$ の混合成分で $a,b$ の双一次の項に
+$b=a$ を代入すると、$F=0$ なら $2Q(a)=0$ である。
+混合成分に戻れば $G=T=0$ も従う。
+このとき $K_x=B_0^*$ で、各 $\gamma\in B_0^*$ について
+$A_\gamma(x)$ は $U_x$ に値を取る。$Q=0$ より
+$L_\gamma(a)a=0$ であり、$L_\gamma(a)$ は $a$ に線形で跡零だから零である。
+$T=0$ より $M_\gamma(a)$ も零となる。
+従って $A_\gamma(x)$ は $(0,a)$ の直線に値を取り、
+各列が $x$ に線形なので $(0,a)\otimes\lambda_\gamma$ の形である。
+$x$ を消すから $\lambda_\gamma=0$、第一列の余接の単射性に反する。
+
+$B_0$ の三座標に対する Jacobiator には $A$ 次数零の項がないので
+$[\Xi,\Xi]$ における $H\wedge N\wedge M$ の係数は零である。
+実際、二つの $B_0$ 座標が独立な枠では後者の $B_0$ 成分は非零である。
+従って $\omega$ は閉じ、一般に
+$\omega=h\,dJ_0\wedge dJ_1$ と書ける。
+$dJ_0\wedge dJ_1$ は $(a,c)\ne(0,0)$ なら非零なので $h$ は多項式である。
+また閉性から $h$ は $J_0,J_1$ のみの関数である。
+実際、$J_0\ne0$ で $(a,c)$ を固定すると $J_1$ の条件は一次式で、
+$(a,c)$ を動かす底も $\SL_2$ と同型であるからファイバーは既約である。
+$J_0\ne0$ 上で切断を取れば $h$ は $J_0^{\pm1},J_1$ の多項式で、
+$J_0=0$ 上でも $J_1$ は任意の値を取るから、負冪は現れない。
+斉次性から $h$ はこの二元の二次式であり、$A$ 次数は二以上である。
+
+ここで $f=hm_N$ と置くと、これは双次数 $(3,1)$ の多項式で、
+$\Xi^\sharp df=hN$ を満たす。実際 $h$ は Casimir であり、
+$m_N\omega$ は非零定数倍を除いて
+$\iota_{\Xi^{\wedge2}\wedge H\wedge N}\nu_W$ に等しいから、
+$dJ_0\wedge dJ_1$ で割れば極はない。
+$h$ は列の $\SL_2$ 不変なので $Nf=0$ であり、
+$f$ の全ての列変換にも同様の微分の式が成り立つ。
+
+$f=\sum_{i=0}^4 f_i$ を $A$ 次数で分ける。
+まず $f_0=0$ である。もし零でなければ
+$Nf_0=0$ より $f_0=q(b)\det(b,d)$、$q$ は非零二次式である。
+$B_0$ 方向の成分のうち $A$ 次数一の項を取れば、
+$\Xi_1$ の $B_0$ 同士のブロックは $df_0$ とその列変換を全て消す。
+第一列の $B_0$ 方向の余接 $\gamma$ に対応するこのブロックの場は
+\[
+ \left(F(a,b)^\sharp\gamma,\ M_\gamma(a)d+K(b,\gamma)c\right),
+ \qquad \delta K(b,\gamma)c=-\gamma M_\delta(c)b .
+\]
+後式は交代性による。$c$ を動かせば、$d$ だけの方向
+$K(b,\gamma)c$ が $f_0$ とその列変換を全て消す。
+しかし $d$ 微分について $q(b)\det(b,d)$ と $q(b,d)\det(b,d)$
+は一般に独立である。後者は列変換の線形包に属し、
+$d$ を $b$ 方向に動かせば独立性が分かる。
+よって $K=0$、従って $M_\delta(c)=0$ で $F=0$ となり、矛盾する。
+
+$0\ne f_i$ の最小の $i\ge1$ を取る。
+$B_0$ 方向の成分を見ると $h$ の $A$ 次数は $i+1$ 以上である。
+従って $A$ 次数 $i-1$ を取って $\Xi_{-1}^\sharp df_i=0$ を得る。
+$(b,d)$ を固定し一般とすると $\Xi_{-1}$ は $(a,c)$ について
+$\mathfrak{gl}_2$ の線形 Lie--Poisson 構造である。
+実際、$(b,d)$ を基底に取れば $X=(a,c)$ の成分の括弧は
+$\{X_{ij},X_{kl}\}=\delta_{kj}X_{il}-\delta_{il}X_{kj}$ となる。
+従って $f_i$ は固定した $(b,d)$ の下で $J_0,J_1$ の多項式である。
+これは対角化可能な一般行列での共役不変性と、跡、行列式の表示から従う。
+二つの係数はそれぞれ行列式と跡に $\det(b,d)$ を掛けたものである。
+この表示で係数は $(b,d)$ に関する多項式でよい。
+実際 $(b,d)\ne(0,0)$ では $J_0,J_1$ は $(a,c)$ の関数として
+代数的独立であるから、係数に因子的な極は生じない。
+
+$y$ 次数が一なので $f_i$ は $J_0 q(b)$ か $J_1 q(b)$ に限り、
+$q$ は非零二次式である。
+ところが第一列の $B_0$ 成分で次数 $i+1$ を取ると、
+$J_0,J_1$ が Casimir であることから
+$F(a,b)^\sharp dq(b)=0$ を得る。これは $F\ne0$ に反する。
+以上で全ての場合を除いた。
+\end{proof}

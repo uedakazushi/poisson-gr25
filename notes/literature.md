@@ -1,6 +1,10 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.97。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.98。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 二列の空間の準 Poisson 構造
+
+[Alekseev–Kosmann-Schwarzbach–Meinrenken, Definition 2.1 と (2)](https://arxiv.org/pdf/math/0006168v1) は不変双ベクトルの自己括弧を Cartan 三テンソルの作用とする。[Alekseev–Kosmann-Schwarzbach, (4.1.8) と直後の式](https://arxiv.org/pdf/math/9909176v1) は補空間を変更したときの捩りと自己括弧の変換を与える。両論文の v1 本文を確認した。二列の空間で列変換の外積を足す操作は、この既知の捩りの特殊な形である。符号と係数は [本文](../papers/sections/sixfold-axis-frame-moment.tex) で直接計算する。同変多項式は Definition 2.2 の群に値を取るモーメント写像とは異なる。Pfaffian の因数の次数と第一軸への帰結は本稿の論証を用い、先行性は未確認である。
 
 ## 葉の特殊化と束の型
 

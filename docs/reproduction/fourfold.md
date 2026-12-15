@@ -1,6 +1,15 @@
 # 四様体の再現手順
 
-2026-12-15 / v0.97
+2026-12-15 / v0.98
+
+## 非零 modular 部分の十八の曲線
+
+~~~sh
+python scripts/verify_fourfold_affine_escapes.py
+python scripts/verify_fourfold_affine_escapes.py --check-table papers/sections/fourfold-affine-arcs.tex
+~~~
+
+[標準 Python の検証器](../../scripts/verify_fourfold_affine_escapes.py) で [証明書](../../certificates/fourfold_affine_escapes.json) と [係数表](../../papers/sections/fourfold-affine-arcs.tex) を照合する。証明書の再生成には --write を付ける。
 
 ## Gaussian 最高項の全補正
 

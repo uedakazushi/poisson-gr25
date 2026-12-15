@@ -1,6 +1,6 @@
 # 第66平面の四成分と定数評価の四次形式
 
-2026-12-15 / v0.89
+2026-12-15 / v0.98
 
 [直線の外の係数で切った五平面](fivefold_plane_pivots.md)の七開軌道を、既出162成分と照合した。新しく加わるのは第66平面の四つである。いずれも14次元、有理、一般 Poisson 階数4で、定数空間 $W_0$ を全て含む。
 
@@ -37,7 +37,7 @@ P=A^2J+AD(H-G)+AEF-BDF+CD^2
 $$
 である。水平行列 $g$ を作用させた後、$P$ を $\det(g)^3$ で割ると第一行の二元四次形式になる。$X_2,X_3$ の評価ではこの四次形式の根を一つ指定する。$X_1$ ではさらに二次方程式の解を選ぶ。四次形式が $q_*$ で二つ、$Q_{000}$ で三つの相異なる根を持ち、追加の二次方程式はそれぞれの根の上で二枝に分かれる。
 
-第66・78平面の七成分のほか [第81平面の七成分](fivefold_plane_eightyone.md)、[第84平面の一成分](fivefold_plane_eightyfour.md)、[第86・87平面の七成分](fivefold_plane_lower.md)、[第86・87平面の二成分](fivefold_plane_upper.md)、[第90平面の十四成分](fivefold_plane_open.md) も含めた [全体](topics/fivefold.md) は214成分以上、$q_*$ で246形式枝以上である。
+第66・78平面の七成分のほか [第81平面の七成分](fivefold_plane_eightyone.md)、[第84平面の一成分](fivefold_plane_eightyfour.md)、[第86・87平面の七成分](fivefold_plane_lower.md)、[第86・87平面の二成分](fivefold_plane_upper.md)、[第90平面の十四成分](fivefold_plane_open.md) も含めた [全体](topics/fivefold.md) は220成分以上、$q_*$ で253形式枝以上である。
 
 ## 再現
 

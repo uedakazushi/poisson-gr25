@@ -1,0 +1,862 @@
+{
+  "forms": [
+    {
+      "case": "A",
+      "d": "1/2",
+      "equations": [
+        "x35",
+        "2*a + b + x33*x36 - 8",
+        "x33*(3*a - 5)",
+        "x33*(3*b - 2)",
+        "x36*(3*a - 5)",
+        "x36*(3*b - 2)",
+        "x34*(3*a - 9)",
+        "x34*(3*b - 6)",
+        "x37*(3*a - 9)",
+        "x37*(3*b - 6)",
+        "x38*(3*a - 6)",
+        "x38*(3*b - 12)"
+      ],
+      "ids": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "v": [
+        "-4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "case": "B",
+      "d": "3",
+      "equations": [
+        "x40",
+        "x43",
+        "x35 - 1",
+        "4*a + 4*b + x37*x46 + 32",
+        "x37*(a + 2)",
+        "x37*(b + 2)",
+        "x37*(x35 - 1)",
+        "x46*(a + 2)",
+        "x46*(b + 2)",
+        "x46*(x35 - 1)"
+      ],
+      "ids": [
+        35,
+        37,
+        40,
+        43,
+        46
+      ],
+      "v": [
+        "-8",
+        "8",
+        "8"
+      ]
+    },
+    {
+      "case": "B",
+      "d": "1/3",
+      "equations": [
+        "x40",
+        "x43",
+        "(x35 - 1)*(x35 + 3)",
+        "12*a + 12*b - 16*x35 + 3*x37*x46 - 16",
+        "x37*(a - 2/3)",
+        "x37*(b - 2/3)",
+        "x37*(x35 - 1)",
+        "x46*(a - 2/3)",
+        "x46*(b - 2/3)",
+        "x46*(x35 - 1)"
+      ],
+      "ids": [
+        35,
+        37,
+        40,
+        43,
+        46
+      ],
+      "v": [
+        "-8/3",
+        "-8/3",
+        "8/3"
+      ]
+    },
+    {
+      "case": "E",
+      "d": "1",
+      "equations": [
+        "a - 8",
+        "16*r - 1"
+      ],
+      "ids": [],
+      "v": [
+        "8",
+        "8",
+        "8"
+      ]
+    }
+  ],
+  "sections": {
+    "A": {
+      "positive": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "possible": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        51
+      ],
+      "strata": [
+        {
+          "basis_size": 53,
+          "conditions": [],
+          "dimension": 2,
+          "support": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            51
+          ]
+        },
+        {
+          "basis_size": 36,
+          "conditions": [
+            [
+              "a",
+              "1 - b"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            51
+          ]
+        },
+        {
+          "basis_size": 41,
+          "conditions": [
+            [
+              "a",
+              "b + 1"
+            ]
+          ],
+          "dimension": 2,
+          "support": [
+            33,
+            34,
+            36,
+            37,
+            51
+          ]
+        },
+        {
+          "basis_size": 33,
+          "conditions": [
+            [
+              "t",
+              "-a/2 + b/4"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            51
+          ]
+        },
+        {
+          "basis_size": 33,
+          "conditions": [
+            [
+              "t",
+              "-a/4 + b/2 - 1/4"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            51
+          ]
+        },
+        {
+          "basis_size": 33,
+          "conditions": [
+            [
+              "t",
+              "a/2 - b/4"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            51
+          ]
+        },
+        {
+          "basis_size": 33,
+          "conditions": [
+            [
+              "t",
+              "a/4 - b/2 + 1/4"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            51
+          ]
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "a",
+              "1"
+            ],
+            [
+              "b",
+              "0"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "-b/4 - 1/2"
+            ],
+            [
+              "a",
+              "b + 1"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "1/2 - 3*b/4"
+            ],
+            [
+              "a",
+              "1 - b"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "1/2 - b/4"
+            ],
+            [
+              "a",
+              "b + 1"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "1/6 - b/4"
+            ],
+            [
+              "a",
+              "b - 1/3"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "3*b/4 - 1/2"
+            ],
+            [
+              "a",
+              "1 - b"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "b/4 + 1/2"
+            ],
+            [
+              "a",
+              "b + 1"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "b/4 - 1/2"
+            ],
+            [
+              "a",
+              "b + 1"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "b/4 - 1/6"
+            ],
+            [
+              "a",
+              "b - 1/3"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "-1/2"
+            ],
+            [
+              "a",
+              "1"
+            ],
+            [
+              "b",
+              "0"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "1/2"
+            ],
+            [
+              "a",
+              "1"
+            ],
+            [
+              "b",
+              "0"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        }
+      ]
+    },
+    "B": {
+      "positive": [
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "possible": [
+        35,
+        37,
+        40,
+        43,
+        46,
+        52
+      ],
+      "strata": [
+        {
+          "basis_size": 68,
+          "conditions": [],
+          "dimension": 1,
+          "support": [
+            35,
+            37,
+            40,
+            43,
+            46,
+            52
+          ]
+        },
+        {
+          "basis_size": 44,
+          "conditions": [
+            [
+              "a",
+              "b + 2"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            35,
+            52
+          ]
+        },
+        {
+          "basis_size": 44,
+          "conditions": [
+            [
+              "a",
+              "b - 2"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            35,
+            52
+          ]
+        },
+        {
+          "basis_size": 44,
+          "conditions": [
+            [
+              "t",
+              "-2*a - b + 1"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            35,
+            52
+          ]
+        },
+        {
+          "basis_size": 44,
+          "conditions": [
+            [
+              "t",
+              "-2*a - b - 1"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            35,
+            52
+          ]
+        },
+        {
+          "basis_size": 44,
+          "conditions": [
+            [
+              "t",
+              "-a - 2*b + 1"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            35,
+            52
+          ]
+        },
+        {
+          "basis_size": 44,
+          "conditions": [
+            [
+              "t",
+              "-a - 2*b - 1"
+            ]
+          ],
+          "dimension": 0,
+          "support": [
+            35,
+            52
+          ]
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "-3*b - 1"
+            ],
+            [
+              "a",
+              "b + 2"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "-3*b - 1"
+            ],
+            [
+              "a",
+              "b"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "-3*b - 3"
+            ],
+            [
+              "a",
+              "b + 2"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "-3*b - 5"
+            ],
+            [
+              "a",
+              "b + 2"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "1 - 3*b"
+            ],
+            [
+              "a",
+              "b - 2"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "1 - 3*b"
+            ],
+            [
+              "a",
+              "b"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "3 - 3*b"
+            ],
+            [
+              "a",
+              "b - 2"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "t",
+              "5 - 3*b"
+            ],
+            [
+              "a",
+              "b - 2"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        }
+      ]
+    },
+    "C": {
+      "positive": null,
+      "possible": [],
+      "strata": [
+        {
+          "basis_size": 1,
+          "conditions": [],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "a",
+              "-2"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "a",
+              "1"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "a",
+              "2"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "a",
+              "4"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        }
+      ]
+    },
+    "D": {
+      "positive": null,
+      "possible": [],
+      "strata": [
+        {
+          "basis_size": 1,
+          "conditions": [],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "a",
+              "-4"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "a",
+              "1"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "a",
+              "6"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        }
+      ]
+    },
+    "E": {
+      "positive": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "possible": [
+        53,
+        54,
+        55
+      ],
+      "strata": [
+        {
+          "basis_size": 35,
+          "conditions": [],
+          "dimension": 0,
+          "support": [
+            53,
+            54,
+            55
+          ]
+        },
+        {
+          "basis_size": 1,
+          "conditions": [
+            [
+              "a",
+              "2"
+            ]
+          ],
+          "dimension": -1,
+          "support": []
+        }
+      ]
+    }
+  },
+  "stabilizers": [
+    {
+      "indices": [
+        51
+      ],
+      "invariants": [
+        1
+      ]
+    },
+    {
+      "indices": [
+        51,
+        33,
+        36
+      ],
+      "invariants": [
+        1,
+        3
+      ]
+    },
+    {
+      "indices": [
+        51,
+        34
+      ],
+      "invariants": [
+        1,
+        1
+      ]
+    },
+    {
+      "indices": [
+        51,
+        37
+      ],
+      "invariants": [
+        1,
+        1
+      ]
+    },
+    {
+      "indices": [
+        51,
+        38
+      ],
+      "invariants": [
+        1,
+        1
+      ]
+    },
+    {
+      "indices": [
+        51,
+        34,
+        37
+      ],
+      "invariants": [
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "indices": [
+        52,
+        35
+      ],
+      "invariants": [
+        1
+      ]
+    },
+    {
+      "indices": [
+        52,
+        35,
+        37,
+        46
+      ],
+      "invariants": [
+        1,
+        1
+      ]
+    },
+    {
+      "indices": [
+        53,
+        54,
+        55
+      ],
+      "invariants": [
+        1,
+        1
+      ]
+    }
+  ]
+}

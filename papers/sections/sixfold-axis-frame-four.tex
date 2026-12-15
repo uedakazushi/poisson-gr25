@@ -1,0 +1,186 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.98
+\subsection{第一軸の枠の低階数と一列での核}
+\label{subsec:axis-frame-four}
+
+引き続き定理\ref{thm:sixfold-axis-one}の第一の場合で、
+閉軌道で安定化群の階数が一であるとする。
+$\Xi$ の一般階数が四以下なら $\Xi$ は Poisson である。
+実際、$\Xi^{\wedge3}=0$ の発散から
+$\Xi\wedge[\Xi,\Xi]=0$ であり、
+もし $[\Xi,\Xi]$ が $H\wedge N\wedge M$ の非零倍なら
+$\Xi$ の $\langle H,N,M\rangle$ を法とした像は零である。
+第一列をさらに $V/\langle x,y\rangle$ に射影して
+$x\wedge y\wedge P(x)=0$ を得る。
+$y$ を動かせば $x\wedge P(x)=0$ となり、
+$P$ の射影像が非零であることに反する。
+
+\begin{lemma}\label{lem:axis-frame-trace-kernel}
+$\Xi$ の一般階数が四以下なら、一般の $x$ に対し
+$\alpha\mapsto A_\alpha(x)$ は単射である。
+\end{lemma}
+\begin{proof}
+$\mathcal L=\im R_r\subset\End(V)$ と置く。
+写像に核があれば、交代性より $\mathcal L x$ は一般に三次元以下である。
+$\mathcal L x$ は $\im P(x)^\sharp$ を含むから $P$ の一般階数は二である。
+一般の $(x,y)$ で $\mathcal D=\im\Xi^\sharp$ を第一列に射影した像は
+$\mathcal L x$ に等しい。実際、$\dim\mathcal Lx=2$ の場合は明らかである。
+三次元なら $\alpha\mapsto A_\alpha(x)$ の階数も三であり、
+$\alpha\in\ker P(x)^\sharp$ で $A_\alpha(x)\ne0$ となるものがある。
+従って一般の $y$ で $\alpha$ は混合ブロックにも非零の値を取るから
+第一列への射影の階数が三以上となる。
+
+よって分布 $x\mapsto\mathcal L x$ は対合的である。
+実際、各 $L\in\mathcal L$ に対して第一列が $Lx$ となる
+$\mathcal D$ の局所切断を取れる。二つの切断の括弧の第一列は
+第一列どうしの括弧であり、$\Xi$ は Poisson だから
+$\mathcal D$ は対合的である。
+従って $\mathcal L$ が生成する Lie 代数 $\mathfrak a$ は
+$V$ 上で開軌道を持たない。
+
+一方、$\mathfrak a$ は既約に作用する。実際、共通の非自明な不変部分空間が
+あれば $r\in\wedge^2\mathcal L$ に負の重みが現れない二段の重みが取れる。
+また $\tr A_\alpha(x)=-4\alpha Dx$ なので跡非零の作用素を含む。
+既約線形 Lie 代数の簡約性と Schur の補題から
+$\mathfrak a=\C I\oplus[\mathfrak a,\mathfrak a]$ である。
+四次元に忠実かつ既約に作用する半単純 Lie 代数は
+$\mathfrak{sl}_4,\mathfrak{sp}_4,\mathfrak{sl}_2$ の三次対称冪、
+$\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ の標準表現のテンソル積に限る。
+実際、単純の場合は階数三以下かつ次元十五以下なので
+$A_1,A_2,A_3,B_2,G_2$ に限られ、Weyl の次元公式で
+$A_2,G_2$ は四次元既約表現を持たない。
+直和の場合は四の因数分解が $2\cdot2$ だけである。
+いずれもスカラーと合わせると開軌道がある。
+初めの二つでは非零ベクトル、第三では相異なる三根を持つ二元三次形式、
+最後では可逆な二行二列の行列が開軌道となるからである。
+これは上の結論に反する。
+\end{proof}
+
+\begin{proposition}\label{prop:axis-frame-trace-four}
+$\Xi$ の一般階数が四以下なら $P$ の一般階数は四である。
+\end{proposition}
+\begin{proof}
+$P$ の一般階数を二と仮定する。
+$K_x=\ker P(x)^\sharp$ の基底 $\alpha,\beta$ に対して
+$A_\alpha(x),A_\beta(x)$ は独立である。
+式\eqref{eq:axis-frame-yy}は外積の計算だけなのでここでも使える。
+左辺は零だから、二行列は共通の像直線 $\C v(x)$ を持つ。
+また各行列は跡零である。実際、$P$ の発散は $-4Dx$ であり、
+これは一般の $x$ で $\im P(x)^\sharp$ に属する。
+このことは $P$ が局所的に二場の外積で、それらの張る分布が
+対合的であることから従う。従って $\alpha Dx=\beta Dx=0$ である。
+さらに $v(x)$ は $x$ と独立である。
+実際、$v(x)$ が $x$ に比例しても
+$\alpha A_\beta=\beta A_\alpha$ は $P$ の階数二の条件から成り立つので、
+二行列の独立性により $\alpha x=\beta x=0$ となり、
+$P$ の射影像が零となってしまう。
+
+これで補題\ref{lem:axis-frame-six}の証明の
+$A_\gamma=v(x)\otimes\lambda_{x,\gamma}$ の場合に帰着した。
+同じく $v(x)\in K_x^\perp$ であり、次数の評価 $2d+e\le4$、
+$K_x$ が一定の場合と $d=1$ の排除は全く同じである。
+唯一、$d=0$ で $v(x)=v$ が一定のときの $K_{x+tv}=K_x$ だけは
+発散零の代わりに Poisson 条件を用いる。
+$P=v\wedge Q_0$ なら $v\wedge Q_0\wedge\partial_v Q_0=0$ であり、
+$Q_0$ の $V/\C v$ における像の方向は $v$ 方向に一定となるからである。
+従ってこの場合も同補題と同じ重みで除外できる。
+\end{proof}
+
+\begin{theorem}\label{thm:axis-frame-flat}
+第一軸が極大安定化トーラスである閉軌道では、
+$\Xi,P,\pi$ はいずれも一般階数四で、
+\[
+    B=8D\ne0,\qquad \tr(D^2)=0,\qquad
+       [D,p]=0,\qquad [D,q]\ne0
+\]
+である。$D$ は冪零であるか、ある非零倍が固有値
+$1,1,-1+\sqrt{-2},-1-\sqrt{-2}$ を持つ。
+\end{theorem}
+\begin{proof}
+定理\ref{thm:axis-frame-exclusion}で $D=0$ は除かれ、
+定理\ref{thm:axis-frame-moment}と定理\ref{thm:axis-six-nonzero}によって
+$\Xi$ の一般階数は四以下である。従って $\Xi$ は Poisson であり、
+命題\ref{prop:axis-frame-trace-four}から $P$ と $\Xi$ の一般階数は四となる。
+二列上で Cartan 三ベクトルは非零に作用するから、
+系\ref{cor:axis-frame-full}の証明の分解で $[r,r]$ は共通の像直線を持つ項だけになる。
+Cartan 三形式 $\tr(X[Y,Z])$ はこれらの項を消す。
+一方、Lie ホモロジーの境界 $\partial(r\wedge r)$ は
+$2B\wedge r$ と符号を除き $[r,r]$ との和であり、
+閉じた Cartan 三形式を入れれば $2\tr(B^2)=0$ を得る。
+定理\ref{thm:sixfold-axis-one-resonance}より $D$ は重複固有値を持つ。
+$\tr D=\tr(D^2)=0$ を用いれば主張の二通りになる。
+
+$P(x)$ の Pfaffian を $g(x)$ とし、$g(x)\ne0$ 上で
+\[
+     L_x(v)=R_r\big(x\otimes(P(x)^\sharp)^{-1}v\big),\qquad
+     B_y(x)v=L_x(v)y
+\]
+と置く。ここで $B_y(x)$ は先の交換子縮約 $B$ と区別する。
+$\mathcal D$ は第一列に同型に射影され、$v\mapsto B_y(x)v$ のグラフである。
+したがって
+\[
+ P(y)=\big(\wedge^2 B_y(x)\big)P(x),\qquad
+ \det B_y(x)=g(y)/g(x),\qquad
+ B_y(x)^{-1}=B_x(y)\quad(g(y)\ne0)
+\]
+となる。最後の等式は列の交換による。
+$L_x(x)x=x$ であり、$\tr L_x(x)=-4$ は
+補題\ref{lem:axis-six-vertical}の跡の計算による。
+従って $L_x(x)$ の像は $\C x$ に入らない。
+特に一般の $y$ に対し $\mathcal D$ と
+$\langle(x,0),(0,x)\rangle$ の交わりは零である。
+系\ref{cor:axis-frame-full}の射影で階数は落ちず、$\pi$ の階数も四である。
+\end{proof}
+
+\paragraph{平坦な接続への帰着。}
+このグラフは $g\ne0$ 上の自明ベクトル束に平坦な線形接続
+$dy=L_x(dx)y$ を与える。実際、水平分布の対合性が平坦性を意味する。
+$B_x(x)=I$ だから上の行列式で $y=x+tu$ とすれば、
+\[
+ \tr B_u(x)=d\log g_x(u),\qquad
+ \tr L_x(u)=-d\log g_x(u)
+\]
+を得る。第二式は $\tr A_\alpha(x)=-4\alpha Dx$ と
+$P^\sharp d\log g=-4Dx$ から従う。
+この平坦性、交換則および跡の条件を満たす閉軌道の存在は未決である。
+
+\subsection{可約な退化因子と五様体への制限}
+\label{subsec:sixfold-semistable-restriction}
+
+\begin{corollary}\label{cor:sixfold-semistable-restriction}
+六様体上で半安定かつ一般階数六とし、退化因子 $D$ の台が可約とする。
+このとき全ての構造が定理\ref{thm:sixfold-full-symmetry}の三種類に属する。
+この範囲で $D$ が対数的標準でないことは非零 Cartan 極限を持つことと同値である。
+
+特に滑らかな Poisson 超平面 $Y$ への制限 $\beta$ の安定化群の
+トーラス階数が一以下なら、$D=5Y$ の場合を除き、
+$\beta$ は $C^{L'}_{15}$ の稠密開 $H$ 軌道上にあり、全延長は被約な一点である。
+ここでも周囲の構造には半安定性と一般階数六を仮定する。
+\end{corollary}
+\begin{proof}
+一般に Picard 群が一つの豊富な線束で生成される滑らかな複素射影多様体で、
+一般階数が次元に等しい Poisson 構造を考える。
+退化因子の異なる素因子の方程式を $f_i$、次数を $d_i$ とする。
+$\sum c_i d_i=0$ の下で
+\[
+                \pi^\sharp\left(\sum_i c_i\,df_i/f_i\right)
+\]
+は大域 Poisson ベクトル場である。実際、括弧内は局所自明化によらず、
+各 Hamilton 場は最高外冪を保つので各素因子に接し、極が消える。
+補集合で局所 Hamilton 場だから全体で $\pi$ を保つ。
+さらに一般点での非退化性と各因子での留数からこの対応は単射である。
+従って台が可約なら安定化群は無限で、六様体で第一の主張を得る。
+ここで対数的標準性から切断の半安定性は定理\ref{thm:sixfold-lc-affine}による。
+
+$Y$ は $D$ に含まれるから、$D\ne5Y$ なら台は可約である。
+非零 Cartan 極限があれば命題\ref{prop:sixfold-cartan-center}より
+$\beta$ を二次元以上のトーラスが保つ。従って $D$ は対数的標準であり、
+定理\ref{thm:sixfold-smooth-residue}の $s\le t$ と $t-1\le1$ から
+$s=t=2$ となる。命題\ref{prop:sixfold-smooth-residue-lprime}を適用して結論を得る。
+\end{proof}
+
+従って定理\ref{thm:fivefold-fixed-100}の六開軌道では、六様体への
+半安定な一般階数六の延長があれば、退化因子は $5Y$ である。
+実際、これらの連結安定化群は一次元で、
+既知の $C^{L'}_{15}$ の開軌道とは交わらない。
+この必要条件は零錐に入る延長や一般階数四以下の延長には課さない。

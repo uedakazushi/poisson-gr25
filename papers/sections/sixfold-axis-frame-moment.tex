@@ -1,0 +1,270 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.98
+\subsection{二列の枠での Pfaffian の因数分解と偶奇の障害}
+\label{subsec:axis-frame-moment}
+
+第一軸の残る場合にも二列の議論を適用する。
+二列上の Jacobi 恒等式が破れていても、その誤差が列の
+$\mathfrak{sl}_2$ の作用の最高外積なら、縦の双ベクトルを加えて
+Poisson 構造に直せる。この操作は準 Poisson 構造の捩り
+\cite[(4.1.8)]{AKS99twist}に当たる。
+\cite[Definitions 2.1, 2.2]{AKM00quasi}の不変双ベクトルの方程式を使うが、
+群に値を取るモーメント写像の存在は仮定しない。
+ここでは直した後の最高外冪の因数の次数を調べる。
+
+$V$ は次元 $n\ge2$ とし、$W=V\oplus V$ の点を $(x,y)$ と書く。
+列を変換する場を
+\[
+ e=(0,x),\qquad f=(y,0),\qquad h=(x,-y),\qquad E=(x,y)
+\]
+とする。従って $[e,f]=h$、$[h,e]=2e$、$[h,f]=-2f$ である。
+$\nu$ は定数体積形式とし、$A^\sharp\alpha=\iota_\alpha A$ は
+双ベクトルの第一引数への代入とする。
+発散は $\operatorname{div}(X\wedge Y)=(\operatorname{div} X)Y-
+(\operatorname{div} Y)X+[X,Y]$ の規約を用いる。
+
+\begin{theorem}\label{thm:axis-frame-moment}
+$\Xi$ を $W$ 上の斉次二次双ベクトルとし、
+\[
+ [e,\Xi]=[f,\Xi]=[h,\Xi]=0,\quad
+ \operatorname{div}\Xi=0,\quad [\Xi,\Xi]\in\C e\wedge f\wedge h
+\]
+とする。さらに $V$ に同時に作用して $\Xi$ を保つ行列の Lie 代数は
+$\C I$ とする。次の多項式と二形式を取る。
+\[
+ P=\iota_{\Xi^{\wedge n}/n!}\nu,\quad
+ \theta=\iota_{\Xi^{\wedge(n-1)}/(n-1)!}\nu,\quad
+ m_Z=\frac{1}{2n}\theta(E,Z)\qquad(Z\in\langle e,f,h\rangle).
+\]
+$P\ne0$ なら $m\ne0$ かつ $n$ は奇数であり、
+$\Pi=\Xi+t e\wedge f$ を
+Poisson にする定数 $t$ は非零である。$\Pi$ の Pfaffian は、
+それぞれ次数 $n$ の二つの $\SL_2$ 同変な二元一次形式の、
+一方の最高ウェイト成分と他方の最低ウェイト成分の積になる。
+特に $n$ が偶数なら $P=m=0$ である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{列変換に伴う三つの多項式。}
+発散の積公式から $d\theta$ は $n\ge3$ なら
+$\Xi^{\wedge(n-3)}\wedge[\Xi,\Xi]$ の体積形式への縮約の定数倍であり、
+$n=2$ なら零である。従って $\iota_Zd\theta=0$ である。
+$\mathcal L_Z\theta=0$ より $\iota_Z\theta$ は閉じ、全次数は $2n$ なので
+\[
+ dm_Z=-\iota_Z\theta,\qquad
+ \Xi^\sharp dm_Z=P Z,\qquad
+ Zm_{Z'}=m_{[Z,Z']}=\theta(Z,Z').
+\]
+中央の等式は交代行列とその余因子の公式であり、標準形で直ちに従う。
+従って $P\ne0$ なら $m\ne0$ である。
+
+\paragraph{最大階数での分解。}
+まず $P\ne0$ とする。$[e\wedge f,e\wedge f]=2e\wedge f\wedge h$
+から $\Pi$ が Poisson になるように $t$ を取れる。
+$t=0$ では発散零の Poisson 構造の最高外冪が定数となり、斉次性に反する。
+新しい Pfaffian は
+\[
+                 P_t=P+t\theta(e,f)=P+t m_h
+\]
+であり、$P$ が不変で $m$ は随伴表現に従うから非零である。
+$\operatorname{div}\Pi=t h$ より
+$\Pi^\sharp dP_t=t P_t h$ である。
+実際、Hamilton 場は体積形式 $\nu/P_t$ を保つので、
+その $\nu$ に関する発散と $P_t$ の対数微分への作用が等しい。
+$e m_h=-2m_e,\ f m_h=2m_f$ により
+\[
+ \Xi^\sharp dP=t^2(m_h h+2m_e f+2m_f e).
+\]
+両辺に $2P$ を掛けて $\Xi^\sharp$ の一般点での可逆性と斉次性を使うと
+\begin{equation}\label{eq:axis-frame-disc}
+             P^2=t^2(m_h^2+4m_e m_f)
+\end{equation}
+となる。
+
+そこで階数一の行列を多項式環上で
+\[
+ \begin{pmatrix}2t m_e&-P-tm_h\\P-tm_h&-2t m_f\end{pmatrix}
+       =J\binom{a}{c}\begin{pmatrix} b&u\end{pmatrix}
+\]
+と書く。$J$ は四成分の最大公約元、両ベクトルはそれぞれ原始的に取る。
+これは一意分解性から可能であり、各因子は斉次である。
+左辺は $\SL_2$ の標準表現二つのテンソル積として変換する。
+例えば $e$ は左上を消し、右上と左下を左上に、右下を右上と左下の和に送る。
+従って $J$ は不変で、各ベクトルは標準表現として変換する。
+実際、原始分解の一意性から定数倍の差しかなく、
+それは $\SL_2$ の代数的指標なので自明である。
+
+$P_t=-Jau$ の各因子 $v$ に対して
+$X_v=\Pi^\sharp(dv/v)$ は正則な線形場であり、$\Pi$ を保つ。
+実際、$\Pi^\sharp dP_t=tP_t h$ から各素因子の対数微分についても
+分母が消え、局所的に Hamilton 場となる。
+特に $X_J$ は列変換と可換である。
+ここでは $J$ の不変性から $X_J=\Xi^\sharp(dJ/J)$ を使う。
+従って $X_J$ は同時作用の場であり、$e\wedge f$ も保つから
+$\Xi$ を保つ。仮定から $E$ の倍数であり、$J$ を消すため
+$J$ が非定数なら $X_J=0$、従って $dJ=0$ となって矛盾する。
+よって $J$ は定数である。
+
+\paragraph{二つの次数。}
+$r=\deg a,\ s=\deg u$ とすれば $r+s=2n$ である。
+$h a=a,\ h u=-u$ なので $r,s$ は奇数で、
+$X_a,X_u$ は $h$ と可換である。また
+\[
+ [e,X_a]=t(e\wedge h)^\sharp(da/a)=-t e,\qquad
+ [f,X_u]=t(f\wedge h)^\sharp(du/u)=t f .
+\]
+従って $X_a-th/2$ は $e,h$ と可換なので、
+二列に同じ行列で作用する。実際、$h$ で二つの対角ブロックに分かれ、
+$e$ で両者が一致する。$X_u-th/2$ も同様である。
+これらは $\Pi$ と $e\wedge f$ を保つので、仮定からどちらも $E$ の倍数である。
+$X_a a=X_u u=0$ から
+\[
+             X_a=\tfrac t2(h-E/r),\qquad
+             X_u=\tfrac t2(h+E/s)
+\]
+を得る。和が $t h$ だから $r=s=n$ が従う。
+
+\paragraph{偶数次元での低階数。}
+$n$ を偶数、$P=0$ とする。$m\ne0$ なら一般階数は $2n-2$ であり、
+$\Xi^\sharp dm_Z=0$ なので $m$ の像は次元二以下である。
+補題\ref{lem:axis-frame-horizontal}と同じく像閉包は二元二次形式の階数一以下の錐である。
+従って $m$ は標準表現に値を取る原始ベクトルの平方と不変多項式 $J$ の積になる。
+原始ベクトルの次数は奇数、$m$ の次数は $2n$ なので $\deg J>0$ である。
+同補題の割り切れ方の議論により $\Xi^\sharp(dJ/J)$ は正則な線形場である。
+これは $\Xi$ を保つ。実際、Lie 微分は符号と定数を除けば
+$[\Xi,\Xi]$ と $dJ/J$ の縮約であり、$J$ が不変だから零である。
+従って前と同様に $\Xi^\sharp dJ=0$ であり、$(m,J)$ の像が次元二以下になる。
+しかし $J$ を固定して $m$ の非零値を動かせば二次元の軌道を得るから、
+$J$ は定数になり矛盾する。
+\end{proof}
+
+\begin{corollary}\label{cor:axis-frame-full}
+第一軸に固定される閉軌道の代表 $\pi$ で安定化群の階数が一なら、
+$\pi$ の一般階数は四以下である。
+\end{corollary}
+\begin{proof}
+$V=\C^4$ とし、定理\ref{thm:sixfold-axis-one}の $r$ を取る。
+二列への同時作用で得る双ベクトル $\Xi$ は
+定理\ref{thm:axis-frame-moment}の仮定を満たす。
+実際、線形場の二列での発散は跡の二倍で、行列を線形場に送ると
+交換子の符号が逆になるため、$\Xi$ の発散は $8D-B=0$ に対応する。
+$[D,p]=0$ なので定理\ref{thm:sixfold-axis-one-product}の証明冒頭の三重外積の分解は
+$p\ne0$ でも成り立つ。共通の像直線を持つ項は二列上で消える。
+残る $\Omega_4$ の作用は $e\wedge f\wedge h$ の定数倍である。
+実際、枠を $4\times2$ 行列 $w$、余接を $2\times4$ 行列 $\xi_i$ と書き、
+$\tr(w\xi_1[w\xi_2,w\xi_3])$ の跡を巡回させると
+二行二列の行列 $\xi_i w$ 上の Cartan 三形式を得る。
+二列の間のブロックが $r$ を決めるので、
+同時作用で $\Xi$ を保つ行列は $r$ を保つ。
+補題\ref{lem:axis-frame-horizontal}の証明と同じく、その Lie 代数は $\C I$ である。
+
+一般の $(x,y)$ を $\langle(x,0),(y,1)\rangle$ に送る写像で
+$\Xi$ の像は $\pi$ である。ファイバーの接空間は
+$(E+h)/2$ と $e$ が張るので、像の三乗の消滅は
+\[
+        \theta((E+h)/2,e)=(n+1)m_e=0
+\]
+から従う。
+\end{proof}
+
+\subsection{半安定な最大階数の構造と無限安定化群}
+\label{subsec:sixfold-full-symmetry}
+$G=\PGL_5$ とし、アフィン軌道を用いる。
+双ベクトルと反標準切断はそれぞれ、その軌道閉包が零を含まないとき
+半安定と呼ぶ。安定とは軌道が閉で安定化群が有限であることをいう。
+
+\begin{theorem}\label{thm:sixfold-full-symmetry}
+$\Gr(2,5)$ 上の一般階数六の半安定な Poisson 構造で、
+双ベクトルの安定化群が無限であるものは、次の互いに素な三種類で尽きる。
+\begin{enumerate}
+\item 非零 Cartan 項 $s$ と、それから決まる最小トーラス $S(s)$ に
+固定される零錐の元 $Q$ との和で、
+$(s+Q)^{\wedge3}\ne0$ を満たすもの。
+表示と同型は定理\ref{thm:sixfold-cartan-fiber}による。
+\item 定理\ref{thm:sixfold-cyclic-forests}の森のうち辺が三本以下のもの。
+非零倍率、Cartan 項、森を同定理の二面体作用で割る。
+\item 第十四平面の $\lambda\pi(d)$。
+$\lambda\ne0$ とし、$(\lambda,d)\sim(-\lambda,-d)$ だけを同一視する。
+\end{enumerate}
+この範囲を一点でも通る大域既約成分は正確に七十六個である。
+第一の型では反標準切断の軌道閉包は零を含み、後二型では退化因子が
+対数的標準である。
+\end{theorem}
+
+\begin{proof}
+$\overline{G\pi}$ 内の閉軌道の代表を $p$ とする。
+安定化群の次元は特殊化で下がらない。
+もし $G_p$ の階数が一なら、定理\ref{thm:sixfold-unipotent}より
+$G_p^\circ$ はトーラスである。実際、非自明な冪単元があれば
+$p$ は非零 Cartan 項に共役となる。
+系\ref{cor:sixfold-small-stabilizers}の証明での各軸の排除は
+閉軌道の階数が一と分かった後は通過成分によらないから、第一軸に限る。
+従って $G_p$ は一次元であり、$\dim G_\pi\ge1$ から $G\pi=Gp$ となる。
+これは系\ref{cor:axis-frame-full}に反する。
+階数零も簡約性からあり得ない。
+
+従って定理\ref{thm:sixfold-stabilizer-cut}の三種類の閉軌道を調べればよい。
+非零 Cartan 項の場合は全ての表示に少なくとも二次元のトーラスが残る。
+また $s^{\wedge3}=0$ なので最高外冪の軌道閉包は零を含む。
+標準項が非零の場合は定理\ref{thm:sixfold-cyclic-ranks}から
+$p$ の一般階数も六であり、森の表示が使える。
+辺数を $j$ とすると安定化群の次元は $4-j$ である。
+最後の閉軌道はそれだけで商ファイバーの全点を与える。
+後二型の対数的標準性は系\ref{cor:sixfold-cyclic-components}の証明による。
+
+通過成分を数える。非零 Cartan 項を通る九十成分のうち
+一般階数六のものは六十二個である。実際、一般点での極大トーラスで分けると
+\[
+\begin{array}{c|r|r}
+ \text{トーラスの次元と重複度}&\text{全数}&\text{一般階数六}\\\hline
+ \text{三以上}&10&9\\
+ \text{二、重複なし}&54&10+27\\
+ \text{二、二重一つ}&22&4+2+8\\
+ \text{二、三重一つ}&4&1+1
+\end{array}
+\]
+である。順に定理\ref{thm:sixfold-torus-three}、
+定理\ref{thm:sixfold-t2-pair}と\ref{thm:sixfold-t2-triple}、
+定理\ref{thm:sixfold-torus-one-exhaustion}の三群、
+定理\ref{thm:sixfold-311-components}と\ref{thm:sixfold-311-lower}を使った。
+各成分で半安定かつ一般階数六の開集合は非空であり、
+その中の一般点に二次元以上のトーラスが残る。
+
+非零標準項を持つ一般階数六の閉軌道に会う成分は
+系\ref{cor:sixfold-cyclic-components}の最後の行を除く五十四個である。
+全てその閉軌道上で条件を満たす。
+このうち二次元以上のトーラスが一般点に残るのは
+零、一、二辺の $1+7+32=40$ 個に限る。
+実際、三辺と四辺では安定化群の次元は一以下であり、
+四つの曲線でも一般安定化群は有限である。
+第十四平面の例外は最初の六十二個の一つに属し、他の成分を通らない。
+以上で $62+54-40=76$ を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-full-unstable}
+一般階数六の $\pi$ が安定でないとする。
+このとき $\pi^{\wedge3}$ が半安定であることと、
+その因子が対数的標準であることは同値である。
+従って定理\ref{thm:sixfold-full-symmetry}の七十六成分以外の各成分では、
+一般階数六の点は次のいずれかに属する。
+\begin{enumerate}
+\item 安定点。
+\item 零錐。
+\item 安定化群が有限の非閉な半安定軌道。
+このとき反標準切断は零錐に入り、軌道の境界は
+第一軸を連結安定化群とする一般階数四以下の非零閉軌道一つである。
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+対数的標準性から半安定性は定理\ref{thm:sixfold-lc-affine}である。
+逆に切断が半安定なら、$\overline{G\pi}$ 内の閉軌道は一般階数六で、
+安定化群は無限である。従って直前の定理から標準項が非零か
+第十四平面の例外であり、因子は対数的標準である。
+同じ定理\ref{thm:sixfold-lc-affine}で極限から元へ戻せる。
+
+最後の場合に閉軌道が非零 Cartan 項なら元の点も二次元以上の
+トーラスで固定され、標準項が非零なら一般階数は変わらず、
+第十四平面の例外には非閉な軌道が特殊化しない。
+従って直前の定理の証明から閉軌道の連結安定化群は第一軸に限り、
+軌道次元の差が一なので境界はこの軌道だけである。
+\end{proof}

@@ -1,6 +1,15 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.97
+2026-12-15 / v0.98
+
+## 第1軸の共鳴と楕円型の境界
+
+~~~sh
+python scripts/verify_sixfold_axis_one_resonance.py
+python scripts/verify_sixfold_low_five_nodal.py
+~~~
+
+前者は SymPy と Singular で [正則半単純な共鳴](../../papers/sections/sixfold-axis-one-resonance.tex) の消去と同型を [証明書](../../certificates/sixfold_axis_one_resonance.json) に照合する。再生成には --write を付ける。後者は SymPy と既存基底から [節点五次曲線と射影線織面](../../notes/sixfold_low_recognition.md) の93項と77項の Pfaffian を計算する。証明書を入力とする数値標本検査は使わない。
 
 ## 第1軸の正則半単純な跡の縮約
 

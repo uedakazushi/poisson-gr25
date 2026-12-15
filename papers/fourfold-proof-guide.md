@@ -1,6 +1,8 @@
 # 四様体の被約分類を読むための証明案内
 
-2026-12-15 / v0.97
+2026-12-15 / v0.98
+
+[非零 modular の場合](sections/fourfold-affine-escapes.tex) と [十八の曲線の全係数](sections/fourfold-affine-arcs.tex) により、一次以下の全点被覆を完結できる。個別の包含先が必要な場合は詳細版を用いる。
 
 [被約全点被覆の短縮案](../notes/fourfold_gaussian_lifts.md) では、[Gaussian の二つの極限](sections/fourfold-gaussian-lifts.tex) と [次数一以下の幾何的消去](sections/fourfold-affine-compression.tex) を使える。小階数部分だけの精密な分類と境界の重複判定には既存の節を残す。
 
@@ -16,7 +18,7 @@
 | --- | ---: | ---: | --- |
 | 四 | 1 | 7 | [最高残余と全補正](sections/fourfold-quartic-nonzero.tex) で根の衝突と特殊な定数項を含める。 |
 | 三 | 0 | 5 | [Gaussian 最高項の全ファイバー](sections/fourfold-gaussian-cubic-fibers.tex) と [非 Gaussian 型の境界](sections/fourfold-cubic-boundary.tex) を分ける。三枝のうち四次成分に入る枝は重ねて数えない。 |
-| 二 | 3 | 13 | 共変量が [非零半単純](sections/fourfold-quadratic-classification.tex)、[非零冪零](sections/fourfold-nilpotent-corrections.tex)、[零](sections/fourfold-zero-covariant-corrections.tex) の場合を分ける。例外の [二枝](sections/fourfold-zero-branch-membership.tex) と [残る一枝](sections/fourfold-R1-membership.tex) は三次族に入る。 |
+| 二 | 3 | 13 | 共変量が [非零半単純](sections/fourfold-quadratic-classification.tex)、[非零冪零](sections/fourfold-nilpotent-corrections.tex)、[零](sections/fourfold-zero-covariant-corrections.tex) の場合を分ける。[R₂ は二次と四次の成分に入り、R₃ は二次の成分を与える](sections/fourfold-zero-branch-membership.tex)。[R₁](sections/fourfold-R1-membership.tex) は三次族に入る。 |
 | 一以下 | 0 | 4 | [アフィン階数四の二十三成分](sections/fourfold-affine-classification.tex) を [全空間における包含](sections/fourfold-affine-membership.tex) と [三乗型の包含](sections/fourfold-affine-cube-membership.tex) で整理する。階数二以下は [別の被覆](sections/fourfold-rank-two-classification.tex) で零を含めて扱う。 |
 
 最高次数が同じ族の区別には一般階数と次元を用いる。これらも一致する場合には、三次八次元の二族は一般軌道次元八と七、三次七次元の二族は最高項の Gaussian 性で分かれる。一次の四族では modular ベクトル場の根の型と軌道次元が区別に必要になる。各族の全空間での成分性には Jacobi 微分または完成環による局所次元の上界を使う。
