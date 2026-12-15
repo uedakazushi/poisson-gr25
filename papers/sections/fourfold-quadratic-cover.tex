@@ -1,0 +1,252 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.99
+\subsection{三次式の線形代数による純二次分類と全補正}
+\label{sec:fourfold-quadratic-cover}
+
+最高次数二の全点被覆を示す。最高項 $q$ の Euler 表示を
+\[
+ W_2=(1\wedge\bigwedge\nolimits^2 Q)\oplus(Q\wedge\bigwedge\nolimits^2 L),
+ \qquad q=\kappa+Y,\quad Q=\langle Q_0,Q_1,Q_2\rangle,\quad L=\langle a,b,-d,c\rangle
+\]
+と分ける。$Y$ を三行六列の行列と見なす。
+$\kappa$ の成分の添字は $5,14,29$ であり、
+$1\wedge\bigwedge^2Q$ は $\operatorname{Sym}^2\C^2$ と同型である。
+以下、$[i]=\Theta_i$ と略記する。
+
+\begin{proposition}\label{prop:fourfold-quadratic-cover}
+純二次 Poisson 構造は、$\operatorname{SL}_2$ と非零スカラー倍を除き次で尽くされる。
+\begin{enumerate}
+ \item Gaussian 最高項 $q=Q'\wedge u\wedge v$（$Q'\in Q,\ u,v\in L$）。
+ \item $\kappa=0$ の三点 $P_0,P_1,R_0$。
+ \item 半単純型の四直線 $S_i(t)$ および冪零型の三直線 $N_i(t)$。
+\end{enumerate}
+ここで
+\[
+\begin{aligned}
+ P_0&=[8]+[16]+[24]+2[36], &P_1&=[15]+2[31]+[38],\\
+ P_2&=-2[18]-[30]-[37]+[47],&R_0&=2[8]+3[24]+6[36],\\
+ R_1&=6[15]-[23]+9[31]+6[38],&R_2&=6[18]+3[30]+2[37]
+\end{aligned}
+\]
+とし、直線は次の通りとする。この節の $P_i,R_i$ は以上の六ベクトルを表す。
+\[
+\begin{aligned}
+ K&=[14]-2P_1,\quad (r_0,r_1,r_2,r_3)=([23],P_1,[31],[15]),\qquad
+ S_i(t)=K+tr_i,\\
+ N_0(t)&=[5]-2P_0+t[7],\qquad N_1(t)=[5]+tP_0/2,\\
+ N_2(t)&=[5]-2[8]/3-2[16]+tR_0/6 .
+\end{aligned}
+\]
+\end{proposition}
+
+\begin{proof}
+$\kappa\ne0$ ならば、二進二次式の軌道型により $\kappa=u[14]$ または
+$\kappa=u[5]$ とできる。$u\ne0$ とし、十九変数 $u,Y$ の斉次一次式の空間を $M$、
+$[q,q]$ の全係数の生成する二次式空間を $J_0$ とする。
+次の操作を二回行う。
+\[
+                  J_{i+1}=\{F\in\operatorname{Sym}^2 M:uF\in M J_i\}.
+\]
+$J_i\subset J_{i+1}$ で、$u\ne0$ では零点集合は変化しない。
+これは $M J_i$ の行基本変形で $u$ を含まない三次単項式を先に消去し、
+残った式を $u$ で割るだけである。各空間の次元は
+\[
+\begin{array}{c|rrrrrr}
+ &J_0&MJ_0&J_1&MJ_1&J_2&J_2\cap uM\\\hline
+ [14]&40&735&112&1309&180&14\\
+ {}[5] &40&734&111&1287&174&13
+\end{array}
+\]
+となる。最終列の式を $u$ で割った線形式の共通零空間は、それぞれ
+\[
+\begin{aligned}
+ &uK+A[15]+B[23]+C[31]+D[38],\\
+ &u[5]+A[7]+B[9]+(C+E)[8]/3+C[16]+D[22]+E[24]/2+E[36].
+\end{aligned}
+\]
+$u=1$ として元の Jacobi 条件をこの二空間に制限する。
+
+半単純型では
+\[
+ C(A-D)=BD=A(C-2D)=B(A-D)=B(C-2D)=0.
+\]
+$B\ne0$ なら $A=C=D=0$、$B=0$ なら座標軸または $A=D=C/2$ である。
+$[38]$ 軸は $[15]$ 軸と Weyl 共役なので $S_i$ が得られる。
+冪零型では
+\[
+ \begin{gathered}
+ D(E+C+6)=0,\quad 3BE+4CD+DE=0,\quad CD=2B,\\
+ 2BD=A(E+4),\qquad (C+2)(2C-E)=0.
+ \end{gathered}
+\]
+$D\ne0$ とすると最初の三式から $E=-C-6$ と $(C+2)^2=0$ が従い、
+$E=-4$、$B=-D$ となって第四式に矛盾する。
+従って $B=D=0$ である。残りの二式はちょうど $N_0,N_1,N_2$ を与える。
+
+\paragraph{共変量零の切片}
+今度は $Y$ の十八変数だけに制限して、一次式空間 $M$ と Jacobi 二次式空間 $J_0$ を作る。
+$U=\langle P_0,P_1,P_2,R_0,R_1,R_2\rangle$ は六次元である。
+$G_2$ を、$Y$ の二次小行列式四十五本および各行の Klein 二次式と
+その行間の偏極六本で張られる空間とする。
+$G_2$ の零点は、階数が高々一で各行が分解可能な行列、すなわち第一型である。
+ここで鍵となる計算は
+\[
+ \dim J_0=40,\qquad \dim M J_0=623,\qquad
+                     U^\perp G_2\subset M J_0 .
+\]
+実際、四十式の各変数倍七百二十本を並べた行列に、
+$U^\perp$ の十二個の基底ベクトルと上記五十一本の積を全て追加しても階数は変わらない。
+従って第一型以外の解は $U$ に属する。
+
+$Y=\sum(p_iP_i+r_iR_i)$ と書き、$p,r$ を列ベクトルとする。
+この六空間に制限した Jacobi 条件は
+\[
+  2pr^{\mathsf t}=3(r_0r_2+r_1^2)
+       \begin{pmatrix}0&0&-1\\0&-1&0\\1&0&0\end{pmatrix}.
+\]
+左辺の階数は一以下なので両辺が零であり、$r=0$ または
+$p=0,\ r_0r_2+r_1^2=0$ を得る。
+二つの三空間はともに $\operatorname{Sym}^2\C^2$ である。
+実際、$h$ の重みは各々 $(2,0,-2)$、
+$\mathcal L_e$ の隣の基底へ送る係数は順に $(2,1),(1,-2)$、
+$\mathcal L_f$ の逆向きの係数は $(1,2),(2,-1)$ である。
+従って非零の解の代表が第二型の三点で尽くされる。
+\end{proof}
+
+\begin{proposition}\label{prop:fourfold-quadratic-pencil-fibers}
+前命題の第二・第三型に対して $q+\beta+C$（$\beta\in W_1,\ C\in W_0$）
+が Poisson となる全補正は、並進を除けば次表と Gaussian 補正で尽くされる。
+表にない場合は $\beta=C=0$ で十分である。記号は
+\[
+\begin{aligned}
+ A&=[44]+3[54],\quad c=[42],\quad \xi=[10],\quad
+ \gamma=[39]+[32]-[20],\quad \zeta=[25]-2[17],\\
+ \eta&=[52]+[34]/10+[51]/2,\qquad \eta'=[52]+[51]/3
+\end{aligned}
+\]
+とする。
+\[
+\begin{array}{c|c|l}
+ q & (\rank J_0,\rank J_1,\rank T)&\beta+C\\\hline
+ S_0(3/2)&(5,12,4)&u([54]+[44]/6)\\
+ S_1(9/5)&(5,12,4)&uA\\
+ S_1(3)&(5,12,4)&u[54]\\
+ S_2(9/2)&(5,12,4)&u([54]+2[44]/3)\\
+ S_1(2),\,N_1(0)&(6,8,4)&\text{Gaussian}\\\hline
+ N_1(-10/7)&(6,11,4)&s\eta\\
+ N_1(-2/5)&(5,12,4)&uA\\
+ N_1(2)&(5,11,3)&s\xi+r\gamma+r^2 A/4+uc,\quad sr=0\\
+ N_2(-1)&(6,11,4)&s\eta'\\
+ N_2(2)&(6,11,4)&s\gamma+s^2 A\\
+ N_2(5)&(6,11,3)&s\xi+r\zeta-8r^2c/3\\
+ N_2(8/7)&(5,12,4)&uA\\
+ N_2(16/5)&(5,12,4)&uc
+\end{array}
+\]
+ここで改めて $J_i=[q,-]|_{W_i}$、$T(v)=\mathcal L_v q$（$v$ は並進）と書いた。
+\end{proposition}
+
+\begin{proof}
+全方程式は
+\[
+ J_1\beta=0,\qquad 2J_0C+[\beta,\beta]=0,\qquad [\beta,C]=0
+\]
+である。$\im T\subset\ker J_1$ だから、階数が $(6,12,4)$ ならば
+並進で $\beta$ を零にでき、次いで $C=0$ となる。
+$P_0,P_1,R_0$ ではこの通常階数となる。
+
+各直線での三行列は全て $t$ の一次式である。
+$t=7$ での独立行・列による次数高々 $6,12,4$ の小行列式を一つずつ取る。
+それぞれの次数上界を $n$ として、$0,\ldots,n$ の値から補間できる。
+全て有理一次因子に分解し、三式の根の和集合は $S_0,\ldots,S_3,N_0,N_1,N_2$ の順で
+$9,7,6,8,1,6,11$ 点となる。全根での階数を再計算し、通常階数と異なる点を表に示した。
+根の外では小行列式と $\im T\subset\ker J_1$ から通常階数が従う。
+
+表の一次項は $\ker J_1/\im T$ の基底方向を尽くし、
+$u$ の係数は $\ker J_0$ を張る。
+$N_1(2)$ では $[\xi,\gamma]\notin\im J_0$ なので $sr=0$ が必要である。
+各表示を三式に代入すれば恒等的に消えるため、第二式の解の一意性を
+$\ker J_0$ を除いて使えば全点の尽性が従う。
+Gaussian と記した二点では
+$1\wedge Q_0\wedge Q_j$（順に $j=2,1$）において
+$Q_0,Q_j$ に任意の一次式を加えれば、一次部が八次元の核を尽くす。
+$J_0$ が単射なので全補正が得られる。
+\end{proof}
+
+\begin{corollary}\label{cor:fourfold-quadratic-cover}
+前二命題と命題\ref{prop:fourfold-gaussian-lifts}の全点は
+四様体の三十三成分の候補の和に入る。第二・第三型の帰属には
+最高次数四の全点被覆と以下の特殊化だけを用いる。
+\end{corollary}
+
+\begin{proof}
+以下 $E=\mathcal L_e,F=\mathcal L_f$ とする。
+$S_i$ の飽和閉包は $Z_i$ であり、$P_1$ は $S_1$ の極限、
+$P_0=FP_1$ はその軌道錐の極限である。
+$FK=N_0(0), F^2K=0, F^3r_0=-36[7], F^4r_0=0$ なので
+\[
+ \epsilon\exp(F/\epsilon)(K-t\epsilon^2r_0/6)\ \longrightarrow\ N_0(t).
+\]
+同様に $F([14]+tP_1/2)=N_1(t)$、$FN_1(t)=0$ より
+$N_1$ は $Z_1$ に入る。さらに
+\[
+ N_2(t)=-\frac{t+4}{12}f\wedge h+\frac{8-7t}{60}f\wedge z,\qquad
+ R_2=\tfrac12e\wedge(h-\tfrac75z)
+\]
+だから $N_2$ と $R_0$ は $\mathcal C_{7,\mathrm{Lie}}$ に入る。
+以上で並進のみの点を全て覆った。
+
+$S_i$ の四つの共鳴行は順に
+$\mathcal C^{(2)}_{8,0},C^{\mathrm{oo}}_2,\mathcal C^{(2)}_{8,1},
+\mathcal C^{(2)}_{8,2}$ の代表を含む。$u\ne0$ の値は chart の一様拡大で
+互いに移り、$u=0$ も閉包に入る。
+$N_1(-10/7),N_2(2),N_2(5),N_2(16/5)$ の各行は全パラメータを一とすれば
+それぞれ $\mathcal N_{7,A},\mathcal N_{7,B},\mathcal N_{7,C},\mathcal N_{7,D}$
+の代表を与える。
+一変数の行では同じ一様拡大を使う。$N_2(5)$ の二変数は
+$h$ と外部倍率を合わせて最高項を固定すると重み $3,1$ をもち、
+一様拡大では同じ重みなので、$sr\ne0$ の全点が同じ $H$ 軌道に入る。
+また
+\[
+ N_2(-1)+s\eta'=(f/4+s\partial_a/6)\wedge(z-h)
+\]
+は Weyl 反射と拡大で $s\ne0$ ならば $\mathcal C_{7,\mathrm{aff}}$ の代表へ移る。
+
+残る四つの枝は、既に覆った型へ変形できる。
+$N_1(-2/5)+A$ には $\epsilon S_1(9/5)$ を加えればよい。
+Jacobi 恒等式を保ち、一般の最高項は半単純型である。
+$N_2(8/7)+A$ には
+$\tfrac34\epsilon e\wedge f-\tfrac{27}{16}\epsilon^2[1]$
+を加えると最高次数四の Poisson 構造を得る。
+両方とも拡大と閉包で $A$ の任意の係数を覆う。
+
+交叉する二枝では $n=N_1(2)$ と書き、
+それぞれ $(s,r,u)=(1,0,1),(0,1,1)$ の代表だけを扱えば十分である。
+実際、各枝の二つの自由座標の重みは、最高項を保つ $h$ と倍率の組合せで
+$(3,2)$ と $(-1,2)$、一様拡大でともに $(-1,-2)$ なので、各枝の一般点が
+対応する代表と同値である。$D_i=\mathcal L_{\partial_i}$ とし、
+\[
+ \begin{aligned}
+ q_\epsilon&=N_1(2-2\epsilon),\qquad
+ W_\epsilon=c-2\epsilon([44]+[54])+4\epsilon^2[55],\\
+ \pi_1(\epsilon)&=\exp(D_d/\epsilon)
+             \left(q_\epsilon+\tfrac{\epsilon^2}{6}E^2q_\epsilon\right),\\
+ \pi_2(\epsilon)&=\exp((D_b+D_d/\epsilon)/6)(n+\epsilon E^2n)
+                   +(1-1/(6\epsilon))W_\epsilon
+ \end{aligned}
+\]
+と取る。並進の指数は二次まで展開すればよい。
+$D_dn=0$、$D_d^2E^2n=12c$ であり、極は消える。
+両式はそれぞれ次数三・二の多項式で、Jacobi 括弧は恒等的に零、
+定数項は $n+\xi+c,\ n+\gamma+A/4+c$ となる。
+両最高項の共変量はそれぞれ $[5]+\epsilon^2[29]/3,\ [5]+2\epsilon[29]$
+なので一般に半単純である。
+最後に第一型に命題\ref{prop:fourfold-gaussian-lifts}および
+系\ref{cor:fourfold-gaussian-lift-incidence}を適用する。
+同系に必要な半単純共鳴 $S_0(3/2)$ の包含は上で示した。
+これで全補正を含む各族の包含が従う。
+\end{proof}
+
+有理数線形代数、行列式と全根、Jacobi 恒等式を
+\path{scripts/verify_fourfold_quadratic_cover.py} が再現する。
+証明書は \path{certificates/fourfold_quadratic_cover.json} に置く。

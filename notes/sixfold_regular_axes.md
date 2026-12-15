@@ -1,6 +1,6 @@
 # 六様体の未知成分と閉軌道の安定化群
 
-2026-12-15 / v0.95
+2026-12-15 / v0.99
 
 $G=\mathrm{PGL}_5$ とし、倍率を許さず双ベクトルを固定する群を調べる。
 [本文の二定理](../papers/sections/sixfold-regular-axes.tex) では一般 Poisson 階数や退化因子に仮定を置かない。
@@ -39,4 +39,4 @@ $G=\mathrm{PGL}_5$ とし、倍率を許さず双ベクトルを固定する群�
 
 ## 次に残る範囲
 
-[第2軸](sixfold_axis_two_closed.md)、[第6・10軸](sixfold_hexagon_transverse.md)、[四軸の排除](sixfold_one_root_transverse.md)、[閉軌道での制約](sixfold_axes_middle.md) と [冪単対称性の定理](sixfold_sl2.md) により、未知成分の一般点でトーラスがあれば第1–5・9軸のいずれかが極大である。未知成分上の非零閉軌道では安定化群が有限か、単位成分が第1軸に共役である。半安定で軌道が閉でなければ安定化群は有限である。零錐の点にはこの制約を課さない。
+[第2軸](sixfold_axis_two_closed.md)、[第6・10軸](sixfold_hexagon_transverse.md)、[四軸の排除](sixfold_one_root_transverse.md)、[閉軌道での制約](sixfold_axes_middle.md) と [冪単対称性の定理](sixfold_sl2.md) により、未知成分の一般点でトーラスがあれば第1–5・9軸のいずれかが極大である。[第1軸が極大となる閉軌道を排除した](sixfold_strict_semistable.md) ので、未知成分上の半安定点では軌道が閉で安定化群は有限である。零錐の点にはこの制約を課さない。

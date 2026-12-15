@@ -1,0 +1,21 @@
+{
+  "cases": [
+    {
+      "epsilon": 0,
+      "generators": 302,
+      "reduced_basis": [
+        1
+      ],
+      "variables": 53
+    },
+    {
+      "epsilon": 1,
+      "generators": 304,
+      "reduced_basis": [
+        1
+      ],
+      "variables": 53
+    }
+  ],
+  "jacobi_rows": 303
+}

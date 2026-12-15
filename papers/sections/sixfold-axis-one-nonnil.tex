@@ -1,0 +1,58 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.99
+\subsection{第一軸で二乗の跡が零の場合の重複固有値}
+\label{subsec:sixfold-axis-one-nonnil}
+
+閉軌道の排除には次節以降の幾何学的な議論だけで足りる。
+一方、次の計算は閉性や極大性を仮定せずに使える。
+
+\begin{theorem}\label{thm:sixfold-axis-one-nonnil}
+$\pi=\rho_2r\in\Pois(X)^S$、$B=8D$ とする。
+$D$ が重複固有値を持ち $\tr(D^2)=0$ なら、$D$ は冪零である。
+特に、第一軸が極大安定化トーラスである閉軌道では
+$D$ は零でない冪零行列である。
+\end{theorem}
+
+\begin{proof}
+冪零でないなら $\tr D=\tr(D^2)=0$ より重複固有値は零でない。
+全体の倍率と基底を選び
+\[
+ D=\operatorname{diag}(d)+\epsilon E_{01},\qquad
+ d=(1,1,-1+t,-1-t),\quad t^2+2=0,\quad \epsilon\in\{0,1\}
+\]
+とする。定理\ref{thm:sixfold-axis-one}の $[D,p]=0$ から、
+半単純部分も $p$ を保つ。$p$ の添字は $d_i+d_j=d_k+d_l$、
+$i\ne j$ を満たす。$1,t$ が $\Q$ 上独立なので両対で
+添字 $2,3$ の各出現回数は等しい。
+従って零ウェイトのほかに $0,1$ を交換する根の二方向だけを許せばよい。
+
+対角トーラスに関する零ウェイト部分を
+\[
+ \sum_{i<j}\big((h_{ij}-v_{ij})E_{ii}\wedge E_{jj}
+                 +v_{ij}E_{ij}\wedge E_{ji}\big)
+\]
+と書く。交代行列 $h,v$ の行和はそれぞれ $4d,8d$ であり、
+自由変数は各三つである。ここに $q$ の非零ウェイト四十二本、
+$p$ の次の四本、最後に係数を指定した一本を加える。
+\[
+\begin{aligned}
+ &\tfrac12(E_{ij}\wedge E_{kk}+E_{ik}\wedge E_{kj}-E_{ij}\wedge E_{jj})
+   &&(\{i,j\}=\{0,1\},\ k=2,3),\\
+ &\epsilon\Big(2\sum_{j=0}^3 E_{0j}\wedge E_{j1}+I\wedge E_{01}\Big).
+\end{aligned}
+\]
+実際、第一行は入力対称で縮約が零であり、各根で縮約前の三次元のうち
+核の二次元を張る。第二行は $-2\delta(\epsilon E_{01})+I\wedge\epsilon E_{01}$ である。
+非対角の場合に $[E_{01},p]=0$ の追加条件は使わない。
+
+\path{scripts/verify_sixfold_axis_one_nonnil.py} で
+定理\ref{thm:sixfold-axis-one-regular}と同じ基底の $q$ を使い、
+行和・係数指定前の五十六本から全ての二本の Schouten 括弧を計算した。
+大セルに作用させ、ウェイトごとに行簡約すると Jacobi 式は三百三本となる。
+行和と係数を代入し、$t^2+2$ を加えた五十三変数のイデアルに対し、
+$\Q$ 上で Singular の \texttt{slimgb} を次数逆辞書式順序で実行した。
+$\epsilon=0,1$ のいずれも被約基底は $\{1\}$ である
+（\path{certificates/sixfold_axis_one_nonnil.json}）。
+従ってこの二通りの Jordan 形は生じない。
+最後の主張は定理\ref{thm:axis-frame-flat}に従う。
+\end{proof}

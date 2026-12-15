@@ -1,0 +1,93 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.99
+\subsection{射影方向のファイバーと第一軸の排除}
+\label{subsec:axis-flat-pencil}
+
+\begin{theorem}\label{thm:axis-flat-exclusion}
+第一軸が安定化群の極大トーラスとなる閉軌道は存在しない。
+\end{theorem}
+
+\begin{proof}
+存在を仮定し、補題\ref{lem:axis-square}によって
+$g(x)=Q(x)^2$、$Q(x)=J(x,x)$ と書く。$J$ は対称である。
+補題\ref{lem:axis-flat-negative}の固有値 $\lambda$ に属する
+任意の非零平行場 $Y$ を取り、$u=Y(x)$、$N=dY_x$ とする。
+命題\ref{prop:axis-flat-image}より一般に $\rank N=2$ である。
+$Nu=0,\ Nx=\lambda u$ なので $N$ の像上での階数は一以下である。
+従って
+\[
+             \det(I+tN)=Q(x+tu)^2/Q(x)^2
+\]
+は高々一次であり、一に等しい。従って
+\begin{equation}\label{eq:axis-flat-incidence}
+     J(x,u)=Q(u)=0,\qquad N(\im N)\subset\C u .
+\end{equation}
+実際、$N$ は冪零で、二次元の像上でも冪零である。
+これらは各 $Y$ について開集合から恒等式として続く。
+
+\paragraph{超平面の出現。}
+$[Y]$ は一般に階数一である。局所的な像曲線を $[u(s)]$ と書けば、
+$[Y(x)]=[u(s)]$ のところで
+$T_s=\im N=\langle u(s),u'(s)\rangle$ となる。
+この局所ファイバーの接空間 $N^{-1}(\C u)$ は $T_s$ を含む。
+また $\beta\in T_s^\perp$ なら式\eqref{eq:axis-flat-action}と交代性によって
+\[
+                 R(u(s)\otimes\beta)x=0
+\]
+となる。
+
+ここで一般の $s$ で左辺の行列の一つは非零である。
+実際、全て零なら $\mathcal L=\im R$ の作用は像曲線の錐に接するから、
+その生成 Lie 代数 $\mathfrak a$ も一般の $u(s)$ で二次元以下の軌道しか持たない。
+補題\ref{lem:axis-frame-trace-kernel}の証明での既約性、跡と
+四次元表現のリストを使うと、スカラーとともに
+$\mathfrak{sl}_2$ が三次対称冪で作用する場合しかない。
+実際、標準表現の $\mathfrak{sl}_4,\mathfrak{sp}_4$ は非零ベクトルで
+軌道次元四、行列の表現でも階数一の軌道は三次元である。
+すると $\dim\mathfrak a=4$ であり、$g(x)\ne0$ での評価
+$\mathfrak a\to V$ は全射なので同型である。
+$[r,r]\in\wedge^3\mathfrak a$ は $[P,P]=0$ より零となる。
+従って $\tau[r,r]=8[D,r]=0$ となり矛盾する。
+
+従って各局所ファイバーは原点を通る超平面 $H_s$ の開部分である。
+さらに $T_s\subset H_s$ である。これらの超平面は $s$ とともに動き、
+局所的に $H_s=\ker m_s$ と正則に表示できる。
+
+\paragraph{包絡線。}
+$W_s=\ker m_s\cap\ker m_s'$ は一般に二次元で、
+$u(s)\in W_s$ である。実際、$m_s u(s)=m_s u'(s)=0$ だからよい。
+さらに $W_s\subset\{Q=0\}$ である。これを見るには、
+$m_{s(x)}x=0$ の微分と式\eqref{eq:axis-flat-action}を使い
+\[
+  (m_s'x) A_\alpha(x)u(s)
+     \equiv -m_s(P(x)^\sharp\alpha)u'(s)\pmod{\C u(s)}
+\]
+を得る。両辺は固定した $s$ について $H_s$ 上の多項式なので全体で一致する。
+$W_s$ では $P(x)^\sharp$ の像が $H_s$ に入るから主張を得る。
+
+$Q$ が可約なら、局所的にある固定一次因子 $\ell$ が全ての $W_s$ を消す。
+従って $m_s$ を $\C\ell$ で割った空間でその微分は自分に比例し、
+射影類は一定である。よって $W_s=H_s\cap\ker\ell$ は固定二平面 $K$ となる。
+$u(s)\in K$ なので補題\ref{lem:axis-flat-pencil-end}に反する。
+
+$J$ が非退化なら、式\eqref{eq:axis-flat-incidence}より
+$m_s=J(u(s),-)$ と取れる。従って $W_s=T_s^{\perp_J}$ であり、
+全等方性より $W_s=T_s$ となる。すると $J(u',u')=J(u',u)=0$ の微分から
+$u''\in T_s^{\perp_J}=T_s$ となり、再び $T_s$ は固定二平面である。
+
+\paragraph{階数三と有理性。}
+最後に $J$ が階数三とする。平行場の一価性を仮定せず、
+$L_x(x)$ の $\lambda$ 固有空間を考える。
+これは補題\ref{lem:axis-flat-negative}の証明から固有平行場の値全体に一致し、
+有理関数体 $\C(V)$ 上で定義される。
+この空間は式\eqref{eq:axis-flat-incidence}により
+$x$ に直交し全等方的である。しかも根基には含まれない。
+根基は直線であり、そこに全ての値が入れば $dY$ の階数が二にならないからである。
+
+従って根基で割った三次元空間で、一般の $x$ の直交補に
+$\C(V)$ 上の非零等方ベクトルがある。しかしこの二次元形式の行列式は
+平方類を取ると $Q(x)^{-1}$ である。
+実際、$x$ の像と直交補の基底を並べればよい。
+$Q$ は既約で $-1$ は平方なので、二次元形式が等方的となるための
+判別式の平方性に反する。これで全ての場合が除かれた。
+\end{proof}

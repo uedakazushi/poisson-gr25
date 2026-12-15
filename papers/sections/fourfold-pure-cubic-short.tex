@@ -1,0 +1,46 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.99
+\subsection{純三次の行空間と列空間}
+\label{sec:fourfold-pure-cubic-short}
+
+\begin{proposition}\label{prop:fourfold-pure-cubic-short}
+非零純三次 Poisson 双ベクトルは、Levi 群と非零スカラー倍を除き
+Gaussian 型、$\langle\Theta_0,\Theta_2,\Theta_6,\Theta_{11}\rangle$ の元、
+または $q=\Theta_2-\Theta_6+\Theta_{12}-\Theta_{28}$ で尽くされる。
+\end{proposition}
+
+\begin{proof}
+$W_3=\bigwedge^2Q\otimes L$ を
+$(Q_0\wedge Q_1,Q_0\wedge Q_2,Q_1\wedge Q_2)$ と $(a,b,-d,c)$ の基底で表し、
+係数行列を $M$ とする。
+階数一は Gaussian 型なので全 Jacobi 二次式が消える。
+従ってそれらは $M$ の二次小行列式の線形結合である。
+
+階数二では、列空間が $\bigwedge^2 Q$ 内の二平面である。
+その法線は二進二次式で、第一・第二行だけを残すか、
+第一・第三行だけを残す形に正規化できる。
+残った二行の外積は Jacobi の線形条件により、各々、
+\[
+                  a\wedge b,\qquad -a\wedge(-d)+b\wedge c
+\]
+の倍数となる。実際、二次小行列式六個に対する条件の階数はともに五であり、
+各表示が核に入る。後者の平方は非零なので、行の外積にはなり得ない。
+前者で両行が $\langle a,b\rangle$ に入ることが第二型を与える。
+
+階数三では、行空間の法線が二進三次式なので、
+三重根、二重根、三単根に応じてその基底を順に
+$(b,-d,c),(a,-d,c),(a-d,b,c)$ と取れる。
+各基底での三行の係数行列を $N$ とし、その二次小行列式を
+行対・列対とも辞書式順に並べた三行三列の行列を $N^{(2)}$ とする。
+これに対する Jacobi 線形条件の階数は順に $6,8,8$ である。
+各々の核は以下の通りで、代入と次元で確かめられる。
+\[
+ \begin{pmatrix}0&0&y/2\\0&0&-x/2\\x&y&z\end{pmatrix},\qquad
+ \begin{pmatrix}0&0&0\\0&0&0\\0&0&x\end{pmatrix},\qquad
+ x\begin{pmatrix}1&0&0\\0&0&1\\0&1&0\end{pmatrix}.
+\]
+$N^{(2)}$ は可逆なので最後の場合しか残らない。
+可逆な三行三列の行列は第二外冪からスカラー倍を除いて復元できる。
+従って実際に Jacobi 条件を満たす $q$ が唯一の代表となる。
+五つの小行列の計算は \path{scripts/verify_fourfold_pure_cubic_short.py} で再現できる。
+\end{proof}

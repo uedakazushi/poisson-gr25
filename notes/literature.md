@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.98。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.99。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 準平行移動と平行場
+
+[de Bondt, Quasi-translations and singular Hessians, arXiv:1501.05168v1](https://arxiv.org/pdf/1501.05168v1) の本文で Proposition 1.3 と Theorems 5.2, 5.3 を確認した。多項式写像 $H$ が $dH(H)=0$ を満たすことは $H(x+tH)=H(x)$ と同値である。同次多項式の場合に階数一以下でない微分の階数は $n-2$ 以下であり、階数二の場合は像の線形包も $n-2$ 次元以下である。後者は同論文が Gordan と Nöther に帰する定理である。
+
+[第一軸の平行場](../papers/sections/sixfold-axis-flat-field.tex) は列のせん断から同じ微分方程式を満たすが、局所的に定義され、斉次次数の実部は負である。従って多項式性や大域的な一価性は使わず、二列の階数から単純因子を排除し、[射影ファイバーの包絡線と有理関数体上の二次形式](../papers/sections/sixfold-axis-pencil.tex) で必要な線形包の結論を導いた。狭義半安定点の全階数での帰結を含め、文献全体に対する優先性は未確認である。
 
 ## 二列の空間の準 Poisson 構造
 

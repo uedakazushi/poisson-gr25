@@ -1,6 +1,16 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.98
+2026-12-15 / v0.99
+
+## 狭義半安定点と二種類の平面切断
+
+~~~sh
+python scripts/verify_sixfold_strict_finite.py
+python scripts/verify_sixfold_axis_one_nonnil.py
+python scripts/verify_sixfold_low_five_axes.py
+~~~
+
+一番目は SymPy と既存の [支持](../../certificates/sixfold_cyclic_all.json)・[階数](../../certificates/sixfold_cyclic_ranks.json) を使い、[25型](../../notes/sixfold_strict_semistable.md) の指標格子、安定化群と反転を検査する。二番目は SymPy と Singular で [非冪零の場合の単位イデアル](../../certificates/sixfold_axis_one_nonnil.json) を検算する。再生成には --write を付ける。三番目は [Schubert 係数と節点五次曲線](../../papers/sections/sixfold-low-five-axes.tex) を二平面への代入、Jacobian イデアルと法方向の微分で検算する。
 
 ## 第1軸の共鳴と楕円型の境界
 

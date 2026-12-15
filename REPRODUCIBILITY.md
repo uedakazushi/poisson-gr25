@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.98
+2026-12-15 / v0.99
+
+[六様体の三検証器](docs/reproduction/sixfold.md)、[五様体の第18・19固定平面](docs/reproduction/fivefold.md)、[四様体の二次と三次](docs/reproduction/fourfold.md) を実行した。四件の証明書を再生成して通常照合し、残る三件は既存表の再集計と多項式・小行列の直接計算である。[狭義半安定点の構造定理](notes/sixfold_strict_semistable.md) に使う第一軸の排除は本文で証明する。
 
 [第1軸の共鳴と二つの節点型](docs/reproduction/sixfold.md)、[第16・18固定平面](docs/reproduction/fivefold.md)、[四様体の十八の曲線](docs/reproduction/fourfold.md) の五検証器を実行した。四件は証明書の再生成と照合、一件は二つの多項式恒等式の直接検査である。[二列の偶奇と階数の排除](notes/sixfold_full_symmetry.md) は原稿で証明する。
 

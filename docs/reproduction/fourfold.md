@@ -1,6 +1,15 @@
 # 四様体の再現手順
 
-2026-12-15 / v0.98
+2026-12-15 / v0.99
+
+## 純二次と純三次の線形代数
+
+~~~sh
+python scripts/verify_fourfold_quadratic_cover.py
+python scripts/verify_fourfold_pure_cubic_short.py
+~~~
+
+標準 Python で [二次の被覆](../../notes/fourfold_quadratic_cover.md) の [証明書](../../certificates/fourfold_quadratic_cover.json) と [三次の五つの核](../../papers/sections/fourfold-pure-cubic-short.tex) を検査する。前者の再生成には --write を付ける。
 
 ## 非零 modular 部分の十八の曲線
 

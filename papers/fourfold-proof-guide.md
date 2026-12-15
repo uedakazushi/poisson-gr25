@@ -1,6 +1,8 @@
 # 四様体の被約分類を読むための証明案内
 
-2026-12-15 / v0.98
+2026-12-15 / v0.99
+
+[最高次数二](sections/fourfold-quadratic-cover.tex) では Jacobi 二次式の一次式倍と Gaussian 最高項の補正を用いる。[純三次の行空間と列空間](sections/fourfold-pure-cubic-short.tex) では五つの小行列の核だけで代表が決まる。三次の低次補正と非被約性については詳細版を用いる。
 
 [非零 modular の場合](sections/fourfold-affine-escapes.tex) と [十八の曲線の全係数](sections/fourfold-affine-arcs.tex) により、一次以下の全点被覆を完結できる。個別の包含先が必要な場合は詳細版を用いる。
 

@@ -1,6 +1,8 @@
 # 四様体：全被約分類と残る交叉・軌道
 
-2026-12-15 / v0.98
+2026-12-15 / v0.99
+
+[最高次数二の全点被覆](../fourfold_quadratic_cover.md) と [純三次](../../papers/sections/fourfold-pure-cubic-short.tex) では、三次式までの線形代数と九列以下の行列で分類を短縮した。
 
 [非零 modular 部分](../fourfold_affine_escapes.md) の十八族を四次以下の変形で一度に覆う。一次以下の部分について、単独論文で使える全点被覆がそろった。
 

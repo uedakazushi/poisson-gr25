@@ -1,0 +1,71 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.99
+\subsection{一列の Pfaffian の単純因子}
+\label{subsec:axis-square}
+
+閉軌道で第一軸が極大安定化トーラスであるという仮定の下で、
+定理\ref{thm:axis-frame-flat}の平坦接続を調べる。
+$Z=-4D$、$R=R_r$ と書く。
+以下の議論では $Z$ の Jordan 型を使わない。
+
+\begin{lemma}\label{lem:axis-square}
+四次式 $g$ は二次式の平方である。
+\end{lemma}
+\begin{proof}
+$g$ の重複度一の素因子を $h$ とする。
+$h=0$ の一般点 $u$ では $dg_u\ne0$ なので $P(u)$ は階数二である。
+$\alpha=dh_u$ は $K_u=\ker P(u)^\sharp$ に入る。
+実際、$P^\sharp d\log g=Zx$ だから $P^\sharp dh$ は $h$ で割れる。
+$\alpha,\beta$ を $K_u$ の基底とすると
+\[
+ d(P(\alpha,\beta))_u=\beta A_\alpha(u)-\alpha A_\beta(u)
+          =c\alpha,\qquad c=\beta Zu\ne0.
+\]
+最初の微分は共変ベクトルを固定して取る。$dh$ の微分による寄与は
+$\beta\in K_u$ により零だから、中央の式は $P^\sharp dh$ を微分すれば従う。
+最後の非消失は、階数二で Pfaffian の微分が核上の交代形式の
+微分の非零倍であることによる。
+
+$\tr A_\alpha(u)=\alpha Zu=0$、$\tr A_\beta(u)=c$ である。
+従って $A_\alpha(u),A_\beta(u)$ が従属なら前者は零である。
+独立なら、式\eqref{eq:axis-frame-yy}より全ての $y$ で
+$A_\alpha(u)y,A_\beta(u)y$ は従属だから、ある共通の像直線を持つ。
+このとき $A_\alpha(u)=v\otimes a,A_\beta(u)=v\otimes b$ と書くと
+$\beta(v)a-\alpha(v)b=c\alpha$ である。
+$v$ に入れて $a(v)=0,b(v)=c$ より $\alpha(v)=0$ を得る。
+従って両場合とも
+\[
+                R(u\otimes dh_u)=v(u)\otimes dh_u,\qquad dh_u(v(u))=0 .
+\]
+特に $h$ が一次なら $U=\ker h$ について
+$R(U\otimes U^\perp)\subset U\otimes U^\perp$ となる。
+これは二段の重みに関する負の部分の消滅であり、閉軌道の仮定に反する。
+
+次に $h$ を既約二次とする。$v(u)$ は上の等式により滑らかな部分の全体で
+正則である。階数三以上の二次錐は正規で、特異集合の余次元は二以上なので、
+$v$ は錐上正則であり、斉次次数一だから線形に延長する。従って
+\[
+          R(x\otimes dh_x)=Lx\otimes dh_x+h(x)M
+\]
+となる定行列 $L,M$ がある。$dh_x(Lx)$ は $h$ の定数倍だから、
+$L$ は根基 $U$ を保つ。$U\ne0$ なら $U$ の方向に偏極し、
+$R(U\otimes U^\perp)\subset U\otimes U^\perp$ となる。
+$U=0$ なら $h(x)=x^tx$ の座標で基底について足すと
+$2R(I)=2L+4M$ であり、$R(I)=-Z$ である。
+一方 $P^\sharp d\log h=(2L+M)x$ で、$Z$ は $P$ と $h$ の直線を保つので
+$[Z,2L+M]=0$ である。従って $L,M$ とも $Z$ と可換である。
+上式を $Z$ で微分すれば $R_{[Z,r]}(x\otimes dh_x)=0$ となる。
+補題\ref{lem:axis-six-moment}の末尾と同じく
+$[Z,r]\in\wedge^2\mathfrak{so}(h)$ が $V$ 上で零に作用するので
+$[Z,r]=0$ となり、矛盾する。
+
+以上で平方以外に残るのは $g$ が既約の場合だけである。
+非退化部分で $\iota_{P^\sharp\eta}\omega=\eta$ とし、Euler 場を $E$ と書く。
+$\omega$ は閉で倍率不変だから $\lambda=\iota_E\omega$ は閉じている。
+逆行列の Pfaffian 表示より極は高々単純である。
+滑らかな点の局所座標で $g$ を第一座標にすると、閉性の二位の極から
+極部分は $a\,dg/g$ の形、次いで一位の極から $a|_{g=0}$ は定数と分かる。
+既約性より定数は一つで、これを引いた差は余次元一で正則、従って全体で正則である。
+倍率不変の正則一形式は零だから $\lambda$ は $dg/g$ の定数倍である。
+$\lambda(E)=0$ よりその定数も零となり、非退化性に反する。
+\end{proof}

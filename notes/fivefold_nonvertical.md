@@ -1,6 +1,6 @@
 # 垂直条件の六つの切片を含む全成分と階数二の境界
 
-2026-12-15 / v0.98
+2026-12-15 / v0.99
 
 五様体で、[Ω₈ 上の十六曲面](fivefold_omega8_surfaces.md) のうち、[横断曲線](fivefold_omega8_transverse.md) または [動く直線](fivefold_omega8_p3.md) が得られた六つを扱う。各曲面の復元像の $H$ 飽和閉包を $C(S)$ とする。ここで $G$ は全自己同型群、$H$ はさらに非零倍率を許す群である。
 
@@ -33,4 +33,4 @@ E₅ の平面の原点では次元の異なる二枝が交わる。[全完成�
 
 さらに [B 曲線の特殊点](fivefold_b_local.md) と [固有空間](fivefold_b_weight.md) から一般階数四の十四次元成分を八つ得る。うち [二つの定数超曲面を支配する成分](fivefold_b_constants.md) は $q_*$ で各二枝となる。
 
-[混合ウェイトの七成分](fivefold_mixed_exclusions.md)、[B 型第七〜第十](fivefold_b_sixteen.md)、開軌道十五成分と [せん断型の四成分](fivefold_shear_exclusions.md)、P9、二元形式型と [正則平面](fivefold_plane_regular.md) も含む [全体の集計](topics/fivefold.md) は **220成分以上** となる。認証した220成分のうち一般階数四は216個、一般階数二は4個である。$q_*$ の通過を確認した202成分のうち少なくとも45個に二枝以上、さらに別の二個に各四枝があり、全形式枝は **253本以上** である。全成分の尽性や各飽和閉包の境界の全軌道は未決である。
+[混合ウェイトの七成分](fivefold_mixed_exclusions.md)、[B 型第七〜第十](fivefold_b_sixteen.md)、開軌道十五成分と [せん断型の四成分](fivefold_shear_exclusions.md)、P9、二元形式型と [正則平面](fivefold_plane_regular.md) も含む [全体の集計](topics/fivefold.md) は **222成分以上** となる。認証した222成分のうち一般階数四は218個、一般階数二は4個である。$q_*$ の通過を確認した204成分のうち少なくとも45個に二枝以上、さらに別の二個に各四枝があり、全形式枝は **255本以上** である。全成分の尽性や各飽和閉包の境界の全軌道は未決である。

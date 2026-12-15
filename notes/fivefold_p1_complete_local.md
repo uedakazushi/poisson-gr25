@@ -1,6 +1,6 @@
 # P1の全局所環と第三の新S型成分
 
-2026-12-15 / v0.98
+2026-12-15 / v0.99
 
 ## 確定した結論
 
@@ -42,7 +42,7 @@ raw exterior actionと実射影作用を区別する。λのsimilitudeはtなの
 
 境界トーラス `diag(s,s,1,s^−1,s^−1)` とPoissonスカラーs²により、P1からb*へ全Euler多項式収縮がある。さらにdiag(1,s²,s⁻¹,1,s⁻²)によるb*→p_a収縮とp_a≃p_oの全Euler共役を確認した。従ってb*,p_a,p_oの三点に新S3成分が通る。[全六枝の尽性](fivefold_s45_boundary.md)により、b*の全通過成分はSp1・Torus・Ga・S3と14次元二成分の正確六つで、各被約成分の完成全体は一つの正則枝である。p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。b*の全Poisson完成環は次元15・重複度13・深さ13である。[全接錐と準素分解](fivefold_bstar_cone.md)では、P1軸が四埋込素の一つの台となる。
 
-S4/S5を含む [全S固定分解](fivefold_s_fixed_decomposition.md) と [短根の十五次元成分](fivefold_ab_component.md) などを合わせ、[認証済みの大域成分](topics/fivefold.md) は220個である。一般階数四の216成分中正確に202成分がq*を通り、Q000を含むものは正確に168個、全W0を含むものは148個である。[旧S成分](fivefold_brho_constants.md) はq*で正確に二つの形式枝を持つ。他の成分と合わせ、全被約形式成分数は少なくとも253である。五様体の全尽性は未決である。
+S4/S5を含む [全S固定分解](fivefold_s_fixed_decomposition.md) と [短根の十五次元成分](fivefold_ab_component.md) などを合わせ、[認証済みの大域成分](topics/fivefold.md) は222個である。一般階数四の218成分中正確に204成分がq*を通り、Q000を含むものは正確に170個、全W0を含むものは150個である。[旧S成分](fivefold_brho_constants.md) はq*で正確に二つの形式枝を持つ。他の成分と合わせ、全被約形式成分数は少なくとも255である。五様体の全尽性は未決である。
 
 ## 再現と次の課題
 

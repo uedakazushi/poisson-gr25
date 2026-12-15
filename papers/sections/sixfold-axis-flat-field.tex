@@ -1,0 +1,214 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.99
+\subsection{平坦な接続の平行場とその像}
+\label{subsec:axis-flat-field}
+
+定理\ref{thm:axis-frame-flat}の仮定と記号を用い、
+$g$ は二次形式の平方であるとする。
+$g\ne0$ の単連結な小開集合で、接続 $dy=L_x(dx)y$ の
+正則平行切断を $V$ に値を取るベクトル場として扱う。
+その四次元空間を $\mathcal F$ と書く。$Y\in\mathcal F$ は
+\[
+                dY_x(v)=L_x(v)Y(x)=B_{Y(x)}(x)v
+\]
+を満たす。特に、任意の一点での値が平行場を一意に定める。
+以下で一般の点について使う階数は、このような解析的開集合での
+最大階数でよい。
+
+以下に現れる $dY_x(Y(x))=0$ は、多項式写像であれば
+準平行移動の条件である \cite[Proposition 1.3]{deBondt15quasi}。
+同次多項式の場合には同文献の Theorems 5.2, 5.3 で
+階数と像の線形包の次元が制限される。
+ここでは次数の実部が負の局所正則な場を扱うため、
+これらの定理を仮定せず、接続の式と Pfaffian を用いる。
+
+\begin{lemma}\label{lem:axis-flat-negative}
+ある非零の平行場 $Y$ と $\Re\lambda\le-1$ なる複素数 $\lambda$ について
+\[
+      dY_x(x)=\lambda Y(x),\qquad dY_x(Y(x))=0
+\]
+が成り立つ。$u=Y(x)$、$K_x'=dY_x$ と書けば、さらに
+\[
+ P(u)=(\wedge^2 K_x')P(x),\qquad
+ g(x+tu)=g(x)\det(I+t K_x'),\qquad g(u)=0 .
+\]
+\end{lemma}
+
+\begin{proof}
+恒等写像 $E(x)=x$ は平行場である。
+$\Xi$ は列の線形変換で不変なので、
+$Y$ のグラフを列のせん断で移した
+\[
+                        (x+tY(x),Y(x))
+\]
+も、十分小さい $t$ について平行場のグラフである。
+実際、グラフは $\mathcal D=\im\Xi^\sharp$ の積分多様体であり、
+第一列への射影は局所同型である。必要なら開集合を縮める。
+第一列を固定して $t=0$ で微分すると
+$-dY_x(Y(x))$ が再び平行場となる。
+これを $E$ と $Y$ で偏極し、$dE_x(Y(x))=Y(x)$ を引けば、
+$\mathcal A:Y\mapsto (x\mapsto dY_x(x))$ は
+$\mathcal F$ の自己準同型となる。
+
+点 $x$ での値を介して $\mathcal A$ は $L_x(x)$ に一致し、
+定理\ref{thm:axis-frame-flat}の跡の式から $\tr\mathcal A=-4$ である。
+実部が最小の固有値を $\lambda$、その非零固有ベクトルを $Y$ とする。
+$dY_x(Y(x))$ が零でなければ、Euler 微分により
+$2\lambda-1$ の固有ベクトルとなる。これは実部の最小性に反する。
+最後の二つの変換式は同定理において、それぞれ第二列を
+$u$ と $x+tu$ に取ればよい。$K_x'u=0$ なので四次の係数は零である。
+\end{proof}
+
+\begin{proposition}\label{prop:axis-flat-image}
+補題\ref{lem:axis-flat-negative}の $Y$ に対して $dY$ の一般階数は二である。
+\end{proposition}
+\begin{proof}
+$K_x'x=\lambda u,\ K_x'u=0$ より階数は一以上三以下である。
+階数一なら像の射影方向は一定で、ある固定直線 $\C u_0$ に入る。
+従って任意の $\alpha\in V^*$ に対して
+\begin{equation}\label{eq:axis-flat-action}
+          A_\alpha(x)u=K_x'P(x)^\sharp\alpha
+\end{equation}
+を使えば、一般の $x$ で $A_\alpha(x)$ は $\C u_0$ を保つ。
+$x$ に線形だから $\im R_r$ の全てがこの直線を保つ。
+$r\in\wedge^2(\im R_r)$ なので、この直線に重み一を与えた極限により
+閉軌道の仮定に反する。
+
+階数三とする。$g(u)=0$ だから、像の開部分の Zariski 閉包は
+$\{g=0\}$ の既約成分 $S$ である。実際、像の局所次元が三であり、
+連結開集合の正則像の閉包は既約である。
+一般の $x$ では $u$ は $S$ の滑らかな点で、
+$\im K_x'=T_u S,\ \ker K_x'=\C u$ となる。
+また $P(x)$ は非退化であるから、三次元の商への像 $P(u)$ は階数二である。
+
+$H_u=\ker P(u)^\sharp$ とする。固定した $u$ に対し、
+任意の $z\in V$ において二つの行列 $A_\alpha(u)$
+（$\alpha$ は $H_u$ の基底を動く）の $z$ での値は一次従属である。
+実際、式\eqref{eq:axis-frame-yy}の外積の計算を $(u,z)$ に適用すると、
+$\Xi$ の階数が四以下なので左辺は零である。
+一方、$z=x$ のときそれらの像の線形包はちょうど $\C u$ である。
+これを見るには、$(x,u)$ での $\mathcal D$ を $K_x'$ のグラフと書く。
+$A_\alpha(u)x$ は $\alpha\in H_u$ なら $\ker K_x'$ に入り、
+全ての $\alpha\in V^*$ に対する $A_\alpha(u)x$ の線形包は
+混合ブロックの階数が三だから三次元である。
+従って二次元の $H_u$ 全体では零にならない。
+
+二行列が一般に従属なら、ある非零の $\alpha$ で $A_\alpha(u)=0$ である。
+$A_\alpha(u)x=0$ は $\alpha$ が $K_x'$ の像を消すことと同値なので
+$\C\alpha=(T_uS)^\perp$ である。
+二行列が一般に独立なら、各点での値の従属性から共通の像直線を持ち、
+上の $z=x$ の計算によりその直線は $\C u$ に等しい。
+$P(u)$ は $T_u S$ に値を取るので $(T_u S)^\perp\subset H_u$ である。
+以上のいずれの場合も
+\begin{equation}\label{eq:axis-flat-conormal}
+             \im R_r(u\otimes\alpha)\subset\C u
+                       \quad\big(\alpha\in(T_uS)^\perp\big)
+\end{equation}
+を得る。これは多項式条件なので $S$ の全ての滑らかな点で成立する。
+
+$S$ が超平面なら $0\ne\alpha\in S^\perp$ を固定する。
+$u\mapsto R_r(u\otimes\alpha)$ の各列は $S$ 上で $u$ に比例する線形写像だから
+ある固定共変ベクトル $\delta$ により
+$R_r(u\otimes\alpha)=u\otimes\delta$ となる。
+$\alpha\in H_u$ より $\delta$ は $S$ を消す。
+従って $R_r(S\otimes S^\perp)\subset S\otimes S^\perp$ となり、
+$S$ に重み一を与えた極限によって矛盾する。
+
+残る場合は $g(x)=Q(x)^2$ で、$Q(x)=J(x,x)$ は既約二次形式である。
+$Jx=J(x,-)$ と書く。式\eqref{eq:axis-flat-conormal}を
+$\alpha=Ju$ で使えば、ある線形写像 $\Lambda:V\to V^*$ と $L\in\End(V)$ で
+\[
+                R_r(x\otimes Jx)=x\otimes\Lambda x+Q(x)L
+\]
+と書ける。実際、$S$ 上で各列の $u$ に対する比例係数は
+原点外で正則な一次斉次関数である。
+$S$ は階数三以上の二次錐なので、特異集合の余次元は二以上であり、
+超曲面であることと合わせて正規である。
+従って各係数は原点でも正則で、座標環の一次成分に属する。
+差の各成分は $Q$ の定数倍である。
+$R_r$ の交代性から $u,v\in S$ で
+\[
+          J(u,v)\big((\Lambda u)v+(\Lambda v)u\big)=0
+\]
+を得る。$S$ は $V$ を張るので $\Lambda$ は交代的である。
+
+$U=\ker J\ne0$ なら $U\subset\ker\Lambda$ であり、
+$x$ を $x+w$（$w\in U$）に替えて差を取ると
+$R_r(w\otimes Jx)=w\otimes\Lambda x$ となる。
+よって $R_r(U\otimes U^\perp)\subset U\otimes U^\perp$ で、再び除外できる。
+$J$ が非退化なら $P^\sharp d\log g=-4Dx$ に上式を使い $L=-D$ を得る。
+$J$ の正規直交基底の各元で上式を足すと
+$R_r(I)=4D$ なので $\Lambda$ はこの基底で $D$ の定数倍となる。
+従って $D$ は $J,\Lambda$ を保ち、上式の右辺は $D$ と同変である。
+これから $R_{[D,r]}$ が自己共役行列を消し、
+$[D,r]\in\wedge^2\mathfrak{so}(J)$ となる。
+$[D,P]=0$ と補題\ref{lem:axis-six-moment}の終わりでの
+四添字の交代性の議論により $[D,r]=0$ となり矛盾する。
+\end{proof}
+
+\begin{lemma}\label{lem:axis-flat-pencil-end}
+補題\ref{lem:axis-flat-negative}の $Y$ の射影方向 $[Y(x)]$ が
+ある二次元空間 $K\subset V$ の射影直線上の開集合を動き、
+その局所ファイバーが $K$ を含む超平面の開部分であることはない。
+\end{lemma}
+\begin{proof}
+$[u]\in\PP(K)$ での局所ファイバーを含む超平面を $H_{[u]}$ とする。
+$\beta\in K^\perp$ に対し、
+式\eqref{eq:axis-flat-action} と $R_r$ の交代性から
+\[
+             R_r(u\otimes\beta)x=0
+                       \qquad (x\in H_{[u]})
+\]
+となる。実際、左辺を $\alpha$ で評価すると
+$-\beta A_\alpha(x)u$ であり、ファイバー上で零なので
+$x$ に関する線形性から超平面全体で零である。
+これらの行列が全て零であれば $K$ の重みで除外できる。
+
+従ってある $\beta_0\in K^\perp$ と $\alpha_0\in V^*$ について
+$u\mapsto\alpha_0 R_r(u\otimes\beta_0)$ は零でない線形写像
+$K\to K^\perp$ である。一般の $[u]$ でこの共変ベクトルは
+$H_{[u]}$ を定める。超平面は一定ではないのでこの線形写像は同型である。
+これでファイバーと射影値の対応が射影線形であることも分かった。
+分解 $V=A\oplus K$ と $A\simeq K$ を適切に選び、
+$x=(a,b)$ と書くと
+\[
+        Y(x)=f(x)(0,a),\qquad
+        R_r((0,b)\otimes\beta)(a,d)=\det(b,a)\,v(\beta)
+                        \quad(\beta\in A^*)
+\]
+とできる。実際、$H_{[(0,b)]}$ を $\det(b,a)=0$ と表示すれば、
+右の式は左辺が $d$ によらず $b,a$ に関して交代することから従う。
+ここで $f$ は局所的な非零関数で、$v:A^*\to V$ は線形である。
+
+$v$ の $A$ 成分を $C:A^*\to A$ とする。
+$\eta\in A^*$ とし、添字 $A,K$ は対応する成分を表すとする。
+上の式と交代性から
+\[
+ \big(A_\eta(0,b)(a,0)\big)_A=\det(b,a)C\eta,\qquad
+ \big(A_\eta(a,b)(0,d)\big)_A=\det(a,d)C^t\eta,\qquad
+ A_\eta(0,b)(0,d)=0
+\]
+である。$Y(x)=f(x)(0,a)$ を微分し、
+式\eqref{eq:axis-flat-action}の $K$ 成分を $f(x)$ で割れば
+\[
+      \big(A_\eta(a,b)(0,a)\big)_K-
+                \big(P(a,b)^\sharp\eta\big)_A\ \in\C a .
+\]
+第一項は $b$ によらず、第二項の $b$ に一次の部分は
+$\det(b,a)(C-C^t)\eta$ である。
+従って任意の $a,\eta$ について $(C-C^t)\eta\in\C a$ となり、
+$C=C^t$ を得る。
+
+よって $P$ の $A$ 同士のブロックは $b$ によらず、
+混合ブロックには $b$ の二次の項がない。
+後者は $P(0,b)^\sharp\eta=0$ による。
+従って発散の $A$ 成分には $b$ の項がなく、
+発散が $-4Dx$ なので $D(K)\subset K$ である。
+ここで行列の跡を取ると
+\[
+         \det(b,C\eta)=\tr A_\eta(0,b)=-4\eta D(0,b)=0 .
+\]
+従って $C=0$ であり、
+$R_r(K\otimes K^\perp)\subset K\otimes K^\perp$ となる。
+$K$ に重み一を与えると閉軌道の仮定に反する。
+\end{proof}
