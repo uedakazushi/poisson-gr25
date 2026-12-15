@@ -1,6 +1,8 @@
 # 四様体の被約分類を読むための証明案内
 
-2026-12-15 / v0.96
+2026-12-15 / v0.97
+
+[被約全点被覆の短縮案](../notes/fourfold_gaussian_lifts.md) では、[Gaussian の二つの極限](sections/fourfold-gaussian-lifts.tex) と [次数一以下の幾何的消去](sections/fourfold-affine-compression.tex) を使える。小階数部分だけの精密な分類と境界の重複判定には既存の節を残す。
 
 独立論文では [内在的な Bott 計算](sections/intrinsic-fourfold.tex) で 56 と 128 の次元を求め、[三十三成分の統一的な証明](sections/fourfold-component-slices.tex) により各族の次元と相異性を先に示せる。以下の最高次数別の議論では全点被覆が引き続き必要である。二次の冪零元の計算にはこの被覆を使う。
 

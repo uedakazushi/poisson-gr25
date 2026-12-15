@@ -1,0 +1,139 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.97
+\subsection{第一軸の射影空間への像と三次元の可換積}
+\label{subsec:sixfold-axis-one-product}
+
+定理\ref{thm:sixfold-axis-one}の記号で $B=8D$ とする。
+$X$ から $\PP(V)$ への有理写像は、二平面と $V$ の交線を取る写像である。
+$\pi=\rho_2 r$ のこの射影への像は $p$ が誘導する双ベクトルであり、
+像が零であることと $p=0$ は同値である。
+実際 $\delta D$ の $V$ 上の作用は Euler ベクトル場と線形ベクトル場の外積であり、
+$q$ は $V$ に自明に作用する。
+一方、$p$ の作用は発散零で、射影して消える二次双ベクトルは
+Euler ベクトル場と線形ベクトル場の外積だから、
+その発散も零なら自身が零である。
+
+\begin{theorem}\label{thm:sixfold-axis-one-product}
+$B=8D$、$p=0$、$C=[D,q]\ne0$ とする。
+このとき二次元部分空間 $W\subset V$ が存在し、
+$DW\subset W$ であり、ある $c\in\C$ に対して
+\[
+ R_r(w\otimes\delta)=c\,w\otimes\delta
+           \qquad(w\in W,\ \delta\in W^\perp)
+\]
+が成り立つ。従って閉軌道の安定化群の階数が一なら、
+定理\ref{thm:sixfold-axis-one}の第一の場合にも $p,q$ はともに非零である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{三次元の積。}
+$T=\tfrac12[r,r]$ は
+\[
+ \big(\operatorname{Sym}^3V\otimes\wedge^3V^*\big)\oplus\C\Omega_4
+\]
+に属する。実際、式\eqref{eq:sixfold-axis-one-kernel}の $K$ において
+$b\tau T=0$ の部分は八十一以下の次元である。
+$\dim(K\cap\ker\tau)=36$ で、
+$\tau T$ は $b\tau T=0$ の下では四十五次元の $q$ の空間に入ることによる。
+一方、上の八十次元の第一項は、$u\in V$ を共通の像方向とする三行列の外積で張られ、
+二平面への制限で消えるから $K$ に入る。
+その $\tau$ 収縮では、$u$ を消す二つの共変ベクトルが残るから
+さらに $b$ で消える。$\Omega_4$ も両条件を満たし、第一項とは独立である。
+最後の独立性は、第一項は二入力 $x\otimes\alpha,x\otimes\beta$
+での縮約が常に零であるが、$\Omega_4$ では一般に零でないことから分かる。
+$T$ 自身については $\tau T=4C$ なので主張を得る。
+
+ここで
+\[
+ r'=r+I\wedge D=q-2\delta D+2I\wedge D,\qquad
+ A_\alpha=R_{r'}(x\otimes\alpha)
+\]
+とする。$0\ne x\in V$ を固定して $\alpha,\beta\in V^*$ を動かす。
+$R_{\delta D}=-\operatorname{ad}D$ より $A_\alpha x=0$ であり、
+$x$ に関する偏極と交代性により $\beta A_\alpha=\alpha A_\beta$ である。
+従って
+\[
+ L_\alpha\beta=\alpha*\beta:=\beta A_\alpha
+\]
+は $H=x^\perp$ に値を取る $V^*$ 上の可換積となる。
+
+$\tfrac12[r',r']=T+I\wedge C$ を $x\otimes\alpha,x\otimes\beta$ で縮約する。
+左辺は
+\[
+ [A_\alpha,A_\beta]-R_{r'}([A_\alpha,x\otimes\beta]+[x\otimes\alpha,A_\beta])
+ =[A_\alpha,A_\beta]
+\]
+である。右辺で $\Omega_4$ は
+$x\otimes((\alpha x)\beta-(\beta x)\alpha)$ の定数倍を与え、
+$I\wedge C$ は
+$(\beta x)R_C(x\otimes\alpha)-(\alpha x)R_C(x\otimes\beta)$ を与える。
+従って $\alpha,\beta\in H$、$\theta x=1$ なら
+\[
+ [L_\alpha,L_\beta]=0,\qquad
+ [L_\theta,L_\alpha]\beta=\beta R_C(x\otimes\alpha).
+\]
+第一式は $V^*$ 全体の作用素についての等式である。
+特に $H$ 上の積は結合的であり、$M=L_\theta|_H$ に対し
+$\alpha*(M\beta)=\beta*(M\alpha)$ が成り立つ。
+
+\paragraph{像の直線。}
+$\mathcal A_x=\{\eta\in H:\eta*H=0\}$ と置く。
+$C_x(\alpha,\beta)=\beta R_C(x\otimes\alpha)$ は $H$ 上の対称双線形写像であり、
+\[
+ C_x(H,H)\subset\mathcal A_x,\qquad C_x(\mathcal A_x,H)=0 .
+\]
+実際、$C_x(\alpha,\beta)=M(\alpha*\beta)-\alpha*(M\beta)$ に
+$\gamma\in H$ を掛けると、第一項は $(\alpha*\beta)*(M\gamma)$ となり
+第二項と相殺する。$\alpha\in\mathcal A_x$ の場合も同じ式から従う。
+
+一般の $x$ に対して $C_x\ne0$ である。もし全て零なら、$C$ が
+$V^*$ に誘導する二次双ベクトルは各点 $\alpha$ で
+$x,y\in\ker\alpha$ に対して $\alpha R_C(x\otimes\alpha)y=0$ を満たし、
+$\PP(V^*)$ 上で零となる。しかし $C$ は $q$ の空間にあり、
+冒頭での $p$ と同じ発散の議論で $C=0$ となってしまう。
+また $\tr(L_\alpha|_H)=\tr A_\alpha=-8\alpha Dx$ は
+一般の $x$ で $H$ 上零でない。実際 $L_\alpha$ は $H$ に値を取り、
+$\tau r'=8D$、$D$ は非零跡零である。
+従って $\mathcal A_x$ は二次元以下である。
+二次元なら $H/\mathcal A_x$ は一次元であり、
+$C_x$ の像の線形包はやはり一次元になる。
+
+この像直線の $x$ 依存性を決める。
+$\PP(V)$ 上で $\mathcal H=\ker(V^*\otimes\OO\to\OO(1))$ と置くと
+$C_x$ は $\operatorname{Sym}^2\mathcal H\to V^*\otimes\OO(1)$ を与える。
+像直線を与える互いに共通因子を持たない同次多項式表示を
+$h(x)\in V^*$ とし、次数を $a$ とする。
+$h(x)x=0$ だから $a\ge1$ である。
+表示の同時零点は余次元二以上であり、
+$C_x$ を $h(x)$ で割った係数は局所自由層
+$\operatorname{Sym}^2\mathcal H^*\otimes\OO(1-a)$ の大域切断に延びる。
+\[
+ 0\longrightarrow V\otimes\OO(-1)
+ \longrightarrow\operatorname{Sym}^2 V\otimes\OO
+ \longrightarrow\operatorname{Sym}^2\mathcal H^*\longrightarrow0
+\]
+と直線束のコホモロジーから $a=1$ となり、係数は定数の二次形式で決まる。
+よって非零の交代行列 $J:V\to V^*$ と非零の対称行列 $K_0:V^*\to V$ で
+\[
+ C_x(\alpha,\beta)=(\beta K_0\alpha)Jx\qquad(\alpha,\beta\in H)
+\]
+と書ける。$Jx\in\mathcal A_x$ より $K_0Jx\in\C x$ である。
+ゆえに $K_0J$ はスカラー、かつ跡零だから零である。
+従って $J$ は階数二である。
+
+\paragraph{二平面への収縮。}
+$W=\ker J$ と置く。$Jx\in\mathcal A_x$ は多項式の等式として
+全ての $x$ で使える。$L_{Jx}$ は $H$ 上で零なので
+$(Jx)Dx=0$、従って $DW\subset W$ である。
+さらに $A_{Jx}$ は像が $\C x$ に入る。これは $x$ の斉次二次行列なので、
+成分の割り切れ方により $A_{Jx}=x\otimes J'x$ と書ける。
+$A_{Jx}x=0$ より $J'$ は交代行列であり、$W$ 上零だから $J'=cJ$ である。
+$x$ を $x+w$ に替えて差を取り、
+$\im J=W^\perp$ と $DW\subset W$ を使うと
+\[
+ R_r(w\otimes\delta)=R_{r'}(w\otimes\delta)=c\,w\otimes\delta
+\]
+を得る。$W$ に重み一、補空間に重み零を与えると、
+定理\ref{thm:sixfold-axis-one}の末尾と同様に $r$ は負の重みを持たない。
+極限は $S$ と独立なトーラスにも固定されるので閉軌道の階数一は除かれる。
+\end{proof}

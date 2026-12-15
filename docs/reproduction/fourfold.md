@@ -1,6 +1,14 @@
 # 四様体の再現手順
 
-2026-12-15 / v0.96
+2026-12-15 / v0.97
+
+## Gaussian 最高項の全補正
+
+~~~sh
+python scripts/verify_fourfold_gaussian_lifts.py
+~~~
+
+[検証器](../../scripts/verify_fourfold_gaussian_lifts.py) は Python 標準ライブラリと同梱の基底関数を用いる。[証明書](../../certificates/fourfold_gaussian_lifts.json) の再生成には --write を付ける。全点の被覆に用いる論証と計算の境界は [短縮案](../../notes/fourfold_gaussian_lifts.md) に記す。
 
 ## 全成分の相異性と二次消滅式
 

@@ -1,0 +1,239 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.97
+\subsection{Gaussian 最高項の全補正を二つの極限で調べる}
+\label{sec:fourfold-gaussian-lifts}
+
+$Q=\langle Q_0,Q_1,Q_2\rangle$, $L=\langle a,b,-d,c\rangle$ とする。
+最高項 $\tau$ が二次なら $q\wedge u\wedge v$、
+三次なら $q\wedge q'\wedge u$ の形の場合を考える
+（$q,q'\in Q$, $u,v\in L$）。以下の外積は Euler 表示である。
+補正には最高次数より低い全方向を許す。
+
+\begin{proposition}\label{prop:fourfold-gaussian-lifts}
+上述の非零最高項を持つ全 Poisson 構造は、Gaussian であるか、
+Levi 群、定数倍、並進を除いて以下のいずれかである。
+\begin{enumerate}
+ \item 三次では $\tau=\Theta_0$ に対する下記の三族 $P_1,P_2,P_3$。
+ \item 二次では $\bigwedge^3\langle1,a,b,c,Q_0\rangle$ の点、
+ $\Theta_{22}+x\Theta_{10}+z\Theta_{41}+v\Theta_{42}$、
+ または $\tau=\Theta_7$ に対する下記の三族 $R_1,R_2,R_3$。
+\end{enumerate}
+この主張は被約台についてのものである。
+\end{proposition}
+
+\begin{proof}
+$J_i(\tau)=[\tau,-]|_{W_i}$ と書く。最高次数を $m$ とすると、補正の
+次数 $i$ の変数は重み $m-i$ を持ち、補正空間は原点へ収縮する。
+Gaussian 補正は二次では $\A^5$、三次では $\A^9$ をなす。
+実際、最高項の三平面の各基底を低次数で持ち上げ、他の基底の倍を除けば
+自由度は順に $(3,1,1)$ と $(4,4,1)$ である。
+従って $i=0,\ldots,m-1$ の順で $J_i$ の階数が
+$(5,12)$ または $(6,14,14)$ なら、原点での接次元はこの次元に一致する。
+原点は正則であり全成分がそこを通るので、全補正は Gaussian である。
+
+\paragraph{三次の場合}
+$\PP(\bigwedge^2Q)$ の二軌道の代表を $Q_0\wedge Q_1,Q_0\wedge Q_2$ とする。
+いずれも対角トーラスが作用する $\PP(L)$ 上で、階数低下集合は閉かつ不変である。
+従ってその任意の点について $h$ の最大・最小ウェイトの両極限が同じ集合に入る。
+座標点と二点の和での直接計算は
+\[
+\begin{array}{c|ccc}
+ \tau & \Theta_0 & \Theta_{11},\Theta_{13}
+         & \Theta_2,\Theta_3,\Theta_4,\Theta_6,\Theta_{12},\Theta_{11}+\Theta_{13}\\ \hline
+ (\rank J_0,\rank J_1,\rank J_2)&(5,12,12)&(6,14,13)&(6,14,14)
+\end{array}
+\]
+を与える。第二の型で両極限が $\Theta_{11},\Theta_{13}$ と異なれば、
+それらの和に移り、表から除かれる。Weyl 反射も使えば残りは $\Theta_0,\Theta_{11}$ である。
+
+$\Theta_{11}$ では二次補正の核は添字 $7,14,15,16,36,46,47$ の七方向と
+$\eta=\Theta_{22}-2\Theta_9$ である。
+$\eta$ の係数を $s$ とすると、Jacobi 括弧の
+$a^3\partial_a\wedge\partial_b\wedge\partial_d$ の係数が $4s^2$ になる。
+従って被約台で $s=0$。この式を加えると原点の接次元は九となる。
+Gaussian 補正は全て残るから、この場合も Gaussian のみを得る。
+
+\paragraph{二次の場合}
+$\PP(Q)$ の代表 $Q_0,Q_1$ ごとに $\Gr(2,L)$ 上で同じ議論を行う。
+極限は座標二平面である。実際 $L$ の四つのウェイトは相異なる。
+$Q_0$ について $U=\langle u,v\rangle$ が $\langle a,b,c\rangle$ に含まれなければ、
+最小ウェイト極限に必ず $d$ が現れる。
+これら三点 $\Theta_8,\Theta_{15},\Theta_{18}$ では全て階数対が $(5,12)$ である。
+残る $\PP(\bigwedge^2\langle a,b,c\rangle)$ は
+$\tau=A\Theta_7+B\Theta_9+C\Theta_{16}$ と書ける。
+$Q_0$ を固定する $f$ の微分は $\Theta_{16}\mapsto\Theta_9\mapsto2\Theta_7\mapsto0$
+であり、$C$ と $B^2-AC$ の消失で分けると
+$\Theta_7,\Theta_9,\Theta_{16},\Theta_7+\Theta_{16}$ が代表となる。
+
+$Q_1$ について座標六点のうち $\Theta_{22},\Theta_{33}$ だけが階数対 $(5,11)$、
+他は全て $(5,12)$ である。従って固定点以外に例外があれば
+両端の Pl\"ucker 座標が非零であり
+\[
+ \tau=Q_1\wedge(a-xd+yc)\wedge(b-zd+wc),\qquad xw-yz\ne0.
+\]
+ここで $(x,y,z,w)$ の収縮重みは $(3,2,2,1)$ である。
+次の小さな線形計算でこの可能性を除く。
+$J=J_1(\Theta_{22})$、$R=J_1(\tau)-J$ とし、
+$J$ の核の基底は添字 $10,25,32,40,41$ の五方向とする。
+これ以外の十一列を左から順に、出力の座標を
+$(\text{微分の添字の組},\text{単項式の変数添字の組})$ の辞書式順で掃き出す。
+先頭行を使い、核方向を零とした逆像作用素を $S$ とする。
+$SJ$ はこの十一方向で恒等である。
+
+もし両端を結ぶトーラス軌道上で階数が十一ならば、
+その収縮パラメータの形式近傍で、核五座標を $\Theta_{10}$ と同じにした
+$(J+R)b=0$ の解が存在する。十一列の小行列式が原点で可逆だからである。
+重み $i$ の部分を $[\,\cdot\,]_i$ と書き、
+\[
+ b_0=\Theta_{10},\qquad
+ c_i=[R(b_0+\cdots+b_{i-1})]_i,\quad b_i=-Sc_i
+\]
+とすると、$c_i+Jb_i$ の全成分が零でなければならない。
+$i\le5$ で非零多項式が現れるのは重み四・五だけで、各線形包の次元は二・四である。
+これらに重みが八になるよう単項式を掛けて並べると階数は二十四、
+すなわち重み八の全単項式数に一致する。
+特に $(xw-yz)^2=0$ となり矛盾する。従って Weyl 共役を除く例外は $\Theta_{22}$ だけである。
+
+\paragraph{残る六点での消去}
+$z_i$ を $\Theta_i$ の係数とする。
+次表の第二列は並進で零にできる係数の添字、第三列はその後の自由座標の添字である。
+\[
+\begin{array}{c|l|l}
+ \tau&\text{並進}&\text{自由座標}\\\hline
+ \Theta_{22}&32,25&10,40,41,42\\
+ \Theta_9&10,20,41&17,43,42,45,54\\
+ \Theta_7+\Theta_{16}&17,20,41&10,52,42,45,54\\
+ \Theta_{16}&17,20&10,40,41,48,52,42,45,54\\
+ \Theta_7&10,17&20,25,39,40,41,48,42,45,54\\
+ \Theta_0&5,7,9&8,22,23,24,36,38,10,25,40,41,42
+\end{array}
+\]
+表の計算法と、以下で使う等式の検証方法を述べる。
+並進微分の指定行の階数はその行数に等しい。
+重み $i$ の Jacobi 方程式は、$\beta_0=\tau$、$\beta_i\in W_{m-i}$ として
+\[
+        J_{m-i}\beta_i+\frac12\sum_{0<j<i}[\beta_j,\beta_{i-j}]=0
+        \quad (1\le i<2m).
+\]
+ここで負次数部分は零とする。左の行列の列を Euler 添字順に掃き出し、
+独立列の座標を消去すれば、従属列が自由座標を与える。
+残余式はそのまま保持する。以下の必要条件は各代入後の残余式の線形結合、
+または既得の等式の単項式倍をこれに加えたものである。
+得た各枝では全残余の消失と Euler 座標を再代入で確認する。
+Gaussian 性は、最高項の単位 Pl\"ucker 座標を使った三行の行列の復元で確認できる。
+
+最初の四行は次の通りである。
+\begin{itemize}
+ \item $\Theta_{22}$ では $z_{10}z_{40}^2=0$。
+ $z_{10}=0$ は Gaussian、$z_{40}=0$ は命題に記した族である。
+ \item $\Theta_9,\Theta_7+\Theta_{16},\Theta_{16}$ では順に
+ \[
+ z_{43}(z_{17},z_{42},z_{54})=0,\qquad
+ z_{52}(z_{10},z_{45},z_{42}-z_{54})=0,\qquad
+ z_{52}(z_{10},z_{42},z_{45})=0.
+ \]
+ 最後の場合は先に $v=z_{40}, x=z_{48}$ に対して
+ $vx=v^2+2z_{41}x=x^2+2vz_{52}=0$ から $v=x=0$ とする。
+ いずれも前の一因子が零の枝は
+ $\bigwedge^3\langle1,a,b,c,Q_0\rangle$、括弧内が零の枝は Gaussian に入る。
+\end{itemize}
+
+$\Theta_7$ の行の自由座標を順に $(A,B,C,D,E,N,F,G,H)$ とする。
+$N^2=0$ より $N=0$ とした後、$K=H+2E^2$ と置くと
+\[
+\begin{gathered}
+ 40AD=18C^2+71CD,\quad 10AC=2C^2+9CD,\quad 2AB=BD+CE,\\
+ G(C+4D)+2BK=0,\\
+ 4ABE+2B^2D+2BCE+4BDE+2CE^2-2CH+4DH=0.
+\end{gathered}
+\]
+$D=0$ では $C=0$ であり、$B=0$ が $\mathcal C_{11}$ の枝、
+$A=K=0$ が $R_1$ である。
+$D\ne0$ なら $c=C/D$ は $c(2c-1)(c+4)=0$ を満たす。
+順に $A=B=C=G=H=0$ の Gaussian 枝、
+$A=D,\ 2C=D,\ 2B=E,\ G=K=0$ の $R_2$、
+$10A=D,\ C=-4D,\ B=5E,\ K=0$ の $R_3$ となる。
+三族の実際の表示は共通に
+\begin{align*}
+ \Theta_7&+A\Theta_{20}+B\Theta_{25}+C(\Theta_{39}-\Theta_{32}/2)
+       +D\Theta_{40}+E\Theta_{41}+F\Theta_{42}\\
+ &-BE\Theta_{44}+G\Theta_{45}-(BD+CE/2)\Theta_{53}
+       +H\Theta_{54}+D(A-2C)\Theta_{55}.
+\end{align*}
+
+$\Theta_0$ の行の自由座標を順に $(a,r,p,q,v,y,u,w,z,t,k)$ とする。
+$y^2=0$ より $y=0$ とすれば $vp=v(11a-14q-v)=0$ を得る。
+$v\ne0$ のときは重みで $v=1$ に規格化できる。
+$p=0,\ a=(14q+1)/11$ と置くと $2q-3=r=z=0$、
+次いで $t=w=k=0$ となる。これが $P_1$ である。
+
+$v=0$ のとき $Z=z+ar,\ K=k+ur$ と書き直す。
+$aZ=pZ=qZ=pt=0$、これらに $r$ を掛けた式も用いると $Z^2=0$ となる。
+$Z=0$ とすれば $pt=q^2t=(4a-q)t=0$。
+$t\ne0$ のとき $p=q=a=0$、さらに $(r^2+4w)t=0$ となり $P_2$ を得る。
+$t=0$ なら $pK=(a+q)K=aqK=0$ であるから、$K=0$ の Gaussian 枝と
+$p=a=q=0$ の $P_3$ で尽くされる。
+実際の表示は
+\begin{align*}
+ P_1={}&\Theta_0+u\Theta_{10}
+ +v(2\Theta_8+2\Theta_{16}+\tfrac32\Theta_{24}+\Theta_{36})\\
+ &+v^2(-\Theta_{19}-\tfrac12\Theta_{35}+\tfrac52\Theta_{43}+\Theta_{48})
+       -uv\Theta_{45}+\tfrac32v^3\Theta_{55},\\
+ P_2={}&\Theta_0+u\Theta_{10}+r\Theta_{22}-\tfrac14r^2\Theta_{25}
+       +t(\tfrac12\Theta_{17}+\Theta_{41}+\tfrac12r\Theta_{45})+k\Theta_{42},\\
+ P_3={}&\Theta_0+u\Theta_{10}+r\Theta_{22}+w\Theta_{25}+k\Theta_{42}
+\end{align*}
+である。以上の有限個の有理数線形計算を
+\path{scripts/verify_fourfold_gaussian_lifts.py} が再現する。
+\end{proof}
+
+\begin{corollary}\label{cor:fourfold-gaussian-lift-incidence}
+$P_3$ と $\Theta_{22}$ の例外族は $\mathcal C_{10,4}$ に入る。
+$R_1$ は $P_2$ の $H$ 飽和閉包に、$R_2$ は
+$\mathcal C^{(2)}_{8,0}$ に入る。$R_3$ の $H$ 飽和閉包は $\mathcal Z_8$ である。
+\end{corollary}
+
+\begin{proof}
+$b\mapsto b+u$ による像をプライムで表す。さらに $c\mapsto c+1/t$ と並進すると
+旗
+$\langle Q_0\rangle\subset\langle Q_0,Q_1,Q_2,a,b\rangle$
+の極限は
+\[
+ \langle a\rangle\subset\langle Q'_0,Q'_1,1,a,b+u\rangle
+\]
+である。実際、並進後の旗の基底には
+$a+tQ'_0,Q'_0,Q'_1,1+2tc-t^2Q'_2,b+u$ を取れる。
+従って $\mathcal C_{10,4}$ は
+$a\wedge\bigwedge^2\langle Q'_0,Q'_1,1,b+u\rangle$
+を含む。$u=0$ で $P_3$、$u=-z$ で $\Theta_{22}$ の例外族を得る。
+
+$R_i$ の $H$ 飽和の次元の上界は順に $8,7,8$ である。
+最高項 $\Theta_7$ の軌道は二次元で、残る次元は二並進と各表示の自由度で抑えられる。
+$R_1$ の $(B,E,F,G)=(1,E,0,0)$ に制限しても $E=0$ で $H$ 方向と
+$E$ 微分は八次元を張る。$R_2,R_3$ の $D=1$、他の自由座標零の点 $p_2,p_3$ は
+それぞれ $H$ 軌道次元七、八である。よってこれらの代表を調べればよい。
+
+$R_1$ では $P_2$ の
+\[
+ (u,r,t,k)=(-E/4,-1-2E,E/2,-(1+E+8E^2)/16)
+\]
+を $-4$ 倍し、$(a,b,c)$ 方向へ $(-E,-E,-1/4)$ だけ並進する。
+$\sigma$ をスカラー作用の生成元とすると
+$3\sigma+(3\mathcal L_z/5-\mathcal L_h)/2$ の重みは非零係数上で非負で、
+重み零部分がちょうど指定した $R_1$ の代表である。
+これは $E$ の次数五以下の恒等式である。
+$R_2$ では
+\begin{align*}
+ q={}&p_2+(-4\Theta_5+5\Theta_8-19\Theta_{16}
+             +25\Theta_{18}+8\Theta_{24}+4\Theta_{29}+8\Theta_{30})/9\\
+ &-\Theta_{34}/4+(25\Theta_{36}+5\Theta_{37}+19\Theta_{47})/9
+      -\Theta_{49}-\Theta_{51}/2-\Theta_{52}
+\end{align*}
+を取る。$[q,q]=0$ であり、その二次部分に
+$(-9/8)\exp(-\mathcal L_f/2)\exp(\mathcal L_e)$ を施すと
+$K+\tfrac32r_0$（$K=-3h\wedge z/10$） を得る。半単純最高項の全補正分類から
+$q\in\mathcal C^{(2)}_{8,0}$ である。
+$3\sigma+(\mathcal L_z-\mathcal L_h)/2$ の重みは $q$ 上で非負で、
+重み零部分が $p_2$ となる。二つの作用は必要なら生成元を整数倍して
+一径数部分群を取ればよい。これで各包含が従う。
+\end{proof}

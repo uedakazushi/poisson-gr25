@@ -1,6 +1,10 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.96。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.97。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 葉の特殊化と束の型
+
+[Chirvasitu, Recollection 2.2(4), Theorem 2.4](https://arxiv.org/abs/2401.01252v1) は拡張の射影空間で、Shatz による Harder–Narasimhan 多角形の特殊化条件を述べ、中項となる束を行列式と多角形で判定する。[本稿での特殊化](../papers/sections/sixfold-low-five-order.tex) では Grassmannian の逆基本変換を使って個々の束の特殊化から葉の閉包への包含を示す。六様体での十分性には各安定因子のラベルと重複を用いる。この比較で射影空間の場合を含めた新規性を主張しない。
 
 ## 閉一形式と楕円型の一意復元
 

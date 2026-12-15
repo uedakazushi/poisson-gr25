@@ -1,0 +1,250 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.97
+\subsection{第一軸の二列の枠と閉二形式}
+\label{subsec:axis-frame}
+
+定理\ref{thm:sixfold-axis-one}の第二の場合を考える。
+すなわち $B=D=0$、$p,q\ne0$、
+$[r,r]=F\in\operatorname{Sym}^4V$ とし、
+$G\pi$ が閉で安定化群の階数が一と仮定する。
+$R=R_r$ と書く。$V$ 上で $r$ が誘導する二次双ベクトルを $P$、
+$W=V\oplus V$ の二列 $(x,y)$ に同時に作用させて得るものを $\Xi$ とする。
+$u^4$ に対応する三ベクトルの各因子の値は
+$\C u\oplus\C u$ に入るので $W$ 上で $F$ の作用は零である。
+従って $\Xi$ は Poisson であり、射影 $(x,y)\mapsto x$ による像 $P$ もそうである。
+
+定数体積形式に対してどちらも発散零である。
+実際、$D=0$ より $r\in\wedge^2\mathfrak h$ で、
+各線形場は発散零、さらに $br=0$ である。
+従って各外冪も発散零で、最高次のものは係数が定数となり、
+斉次性から零になる。特に $\Xi$ は階数六以下で、
+$P$ は一般に階数二である。
+ここで $P\ne0$ は $p\ne0$ による。さらに $P$ は射影空間にも
+非零の双ベクトルを誘導する。実際、射影像が零なら
+$x\wedge P(x)=0$ なので座標関数の Koszul 複体の完全性から
+$P(x)=x\wedge Zx$ となる線形写像 $Z$ がある。
+その発散が零なら $4Z=(\tr Z)I$ であり矛盾する。
+
+\begin{lemma}\label{lem:axis-frame-horizontal}
+$W$ 上の定数体積形式を $\nu_W$ とし、
+$\omega=\iota_{\Xi^{\wedge3}}\nu_W$ と置く。
+$\omega$ は閉二形式で、列の変換による $\SL_2$ 作用の全ての
+無限小生成元との縮約が零である。
+\end{lemma}
+\begin{proof}
+$\omega$ の閉性は上の発散の計算であり、$\omega\ne0$ としてよい。
+このとき $\Xi$ の一般階数は六で、
+$\omega$ は一般に分解可能であり、その核は $\im\Xi^\sharp$ に等しい。
+列の $\SL_2$ 作用は $\Xi,\nu_W$ を保つ。
+$W$ の Euler 場を $\mathcal E$ とし
+$\theta=\iota_{\mathcal E}\omega$ と置くと $d\theta=8\omega$ である。
+$Z\in\mathfrak{sl}_2$ の誘導場を $Z_W$ とし、
+\[
+          \mu:W\to\mathfrak{sl}_2^*,\qquad
+          \mu_Z=\theta(Z_W)
+\]
+と置く。これは次数八の同変写像で、
+$d\mu_Z=-8\iota_{Z_W}\omega$ だから各成分が $\Xi$ の Casimir である。
+特に像の次元は二以下である。
+
+$\mu\ne0$ と仮定する。像閉包は $\SL_2$ 不変な錐なので、
+随伴表現の双対を二元二次形式と同一視すると、階数一以下の錐に等しい。
+実際、階数二の形式の $\SL_2$ と倍率による軌道は三次元である。
+多項式環で三成分の最大公約元 $J$ を取る。$\SL_2$ に指標がないから
+$J$ は $\SL_2$ 不変である。三成分を $J$ で割ると、
+階数一の条件と一意分解性から
+\[
+             \mu=J\begin{pmatrix}a^2&ab\\ ab&b^2\end{pmatrix}
+\]
+と書ける。$(a,b)$ は二次形式を平方として与える二次元表現について同変である。
+実際、各群元での変換は共通符号を除き決まり、
+この符号は $\SL_2$ の連結性から正である。
+従って $-I_2$ によって $a,b$ の次数は奇数で、$\deg J>0$ となる。
+
+任意の多項式 Hamilton 場による $J$ の微分は $J$ で割り切れる。
+実際、各既約因子について $\mu$ の三成分のうち、
+その因子の指数が $J$ での指数に等しいものを微分すればよい。
+従って $\Xi^\sharp(dJ/J)$ は正則な線形場である。
+これは $\SL_2$ と可換だから、ある $L\in\mathfrak l$ の二列への同時作用である。
+また局所的に Hamilton 場なので $\Xi$ を保ち、$[L,r]=0$ となる。
+最後の推論では、$\Xi$ の二列の間のブロックが
+$r=\sum X_i\otimes Y_i$ のとき $\sum X_i x\otimes Y_i y$ であり、
+$r$ を一意に決めることを使った。
+第一軸の中心化群と閉軌道の安定化群の共通部分の Lie 代数は
+定理\ref{thm:sixfold-axis-one}の証明の通り $\C I$ である。
+従って $L$ はスカラーであり、$J$ 自身を消すので零である。
+
+こうして $J$ も Casimir になった。$(\mu,J)$ の像は次元二以下なので、
+その既約な像閉包は、ある $J$ の値を固定したまま $\mu$ の非零値を
+$\SL_2$ で動かして得る二次元軌道の閉包に一致する。
+これは $J$ が非定数であることに反する。
+よって $\mu=0$ であり、$d\mu_Z$ の式から主張を得る。
+\end{proof}
+
+一般の $x\in V$ に対し、次の二次元空間と行列を考える。
+\[
+       A_\alpha=R(x\otimes\alpha),\qquad
+       K_x=\ker P(x)^\sharp=\{\alpha\in V^*:A_\alpha x=0\}.
+\]
+\begin{proposition}\label{prop:axis-frame-dichotomy}
+一般の $x$ で次のいずれかが成り立つ。
+\begin{enumerate}
+\item ある非零の $\alpha\in K_x$ について $A_\alpha=0$ である。
+この $\alpha$ は $x$ の有理関数として選べる。
+\item $x$ を含む二平面 $U_x$ が存在し、全ての $\alpha\in K_x$ について
+\[
+                  A_\alpha V\subset U_x,\qquad A_\alpha U_x=0
+\]
+である。さらに $V/\C x$ に誘導される行列は二次元の空間を張り、
+共通の像直線 $U_x/\C x$ を持つ。
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\paragraph{二列目の制限。}
+$\alpha,\beta$ を $K_x$ の基底とする。$\omega$ の第二列だけでの制限は
+\begin{equation}\label{eq:axis-frame-yy}
+              \omega_{yy}=c(x)\,\iota_{A_\alpha y\wedge A_\beta y}\nu
+                     \qquad (c(x)\ne0)
+\end{equation}
+である。実際、第一列の余接基底を $\alpha,\beta$ から補い、
+$\Xi^{\wedge3}$ の第一列四方向、第二列二方向の係数を取る。
+$P(x)$ は階数二なので、第一列だけのブロックから一回、
+二列の間のブロックから二回取る項だけが残り、後者には
+$\alpha,\beta$ に対する縮約が現れる。
+補題\ref{lem:axis-frame-horizontal}を $(0,x)$ に用いれば
+\[
+                         x\wedge A_\alpha y\wedge A_\beta y=0
+                         \qquad (y\in V)
+\]
+が従う。この等式は $\Xi$ の階数が四以下でも成立する。
+従って $V/\C x$ 上の二行列は、従属であるか、共通の像直線を持つ。
+実際、一方の階数が二以上なら、独立な二つの像とその和に関する
+比例係数を比べることで他方がその定数倍と分かる。
+双方が階数一なら一般のベクトルで像直線が一致する。
+
+\paragraph{独立な場合。}
+$\alpha,\beta\in K_x$ に対し $\alpha A_\beta=\beta A_\alpha$ となる。
+実際、$P(x)$ の $\alpha,\beta$ での値を $x$ で微分したものは
+符号を除き両辺の差であり、階数二の双ベクトルの一次変分は
+核の二元上で零である。
+また $[A_\alpha,A_\beta]=0$ である。
+これは $x\otimes\alpha,x\otimes\beta$ で $[r,r]$ を二回縮約すると
+$F$ の表示から零になり、
+$[A_\alpha,x\otimes\beta]+[x\otimes\alpha,A_\beta]=0$
+となることによる。
+
+共通の像直線を $v$ で代表させる。
+$A_\gamma=v\otimes\lambda_\gamma+x\otimes\delta_\gamma$
+（$\gamma=\alpha,\beta$）と書けば
+$\lambda_\gamma x=\delta_\gamma x=\lambda_\gamma v=0$ である。
+最後の等式は跡零性による。可換性から
+$(\delta_\alpha v)\lambda_\beta=(\delta_\beta v)\lambda_\alpha$ となり、
+独立性から $\delta_\alpha v=\delta_\beta v=0$ を得る。
+よって $U_x=\langle x,v\rangle$ が所要の二平面である。
+
+\paragraph{従属な場合。}
+有理関数体上で線形方程式を解き、$\alpha(x)\ne0$ と $\delta(x)$ を
+\[
+              R(x\otimes\alpha(x))=x\otimes\delta(x)
+\]
+となるように取る。$\delta(x)x=0$ は跡零性に従う。
+$\delta=0$ なら第一の場合である。以下 $\delta\ne0$ と仮定する。
+$R$ の交代性によって
+\[
+           \frac{\delta(x)y}{\alpha(x)y}
+                     =-\frac{\delta(y)x}{\alpha(y)x}.
+\]
+もし $\delta(x)$ が $\alpha(x)$ の有理関数倍なら、両辺はそれぞれ
+$x$ と $y$ のみの関数だから、この倍数は零であり矛盾する。
+従って表示の左辺を $\C[x,y]$ で既約分数にすると、
+分子・分母は $y$ に関して斉次一次である。
+実際 $\C(x)[y]$ 上の二つの一次式は比例しないからである。
+右辺も使うと $x$ に関しても斉次一次である。
+従って分子・分母は双線形で、引数の交換により互いに逆符号の
+固有値で変換される。分子は対角上零なので交代的、分母は対称的である。
+一次分数の表示の一意性から共通の有理関数倍を除いて
+$\alpha(x)=Lx,\ \delta(x)=Jx$、$L:V\to V^*$ は対称、$J:V\to V^*$ は交代となる。
+よって全ての $x$ で
+\[
+                  R(x\otimes Lx)=x\otimes Jx
+\]
+を得る。
+
+$L$ が可逆なら $L$ 正規直交基底の各元に対しこの等式を足すと、
+$R(I)=0$ により $J=0$ であり矛盾する。
+そこで $0\ne U=\ker L\subsetneq V$ とすると $U\subset\ker J$ である。
+偏極すれば $R(u\otimes Lx)=u\otimes Jx$ が全ての $u\in U$ で成立する。
+$\im L=U^\perp$、$\im J\subset U^\perp$ だから
+$R(U\otimes U^\perp)\subset U\otimes U^\perp$ である。
+$U$ に重み一、補空間に重み零を与えれば $r$ に負の重みはなく、
+極限は第一軸と独立なトーラスにも固定される。これは閉軌道での
+安定化群の階数に反する。
+\end{proof}
+
+\begin{lemma}\label{lem:axis-frame-six}
+命題\ref{prop:axis-frame-dichotomy}の第二の場合には
+$\Xi$ の一般階数は六であり、$\omega_{yy}\ne0$ である。
+\end{lemma}
+\begin{proof}
+$\omega_{yy}=0$ と仮定する。式\eqref{eq:axis-frame-yy}から今度は
+$V$ 自身の上で $A_\alpha y\wedge A_\beta y=0$ である。
+二行列は独立だから、一般の $x$ に対し共通の像直線 $\C v(x)$ を持つ。
+従って $U_x=\langle x,v(x)\rangle$、
+\[
+       A_\alpha=v(x)\otimes\lambda_{x,\alpha},\qquad
+       K_x\longrightarrow U_x^\perp,\quad\alpha\mapsto\lambda_{x,\alpha}
+\]
+となり、後者は同型である。$\alpha A_\beta=\beta A_\alpha$ と
+$\lambda_{x,\alpha},\lambda_{x,\beta}$ の独立性から
+$v(x)\in K_x^\perp=\im P(x)^\sharp$ である。
+
+共通の像直線を公約元のない斉次多項式 $v(x)$ で表示し、次数を $d$ とする。
+$\iota_{P(x)}\nu$ は $\wedge^2 K_x$ を張る。その像
+\[
+    \big(\wedge^2(\alpha\mapsto R(x\otimes\alpha))\big)(\iota_{P(x)}\nu)
+\]
+は次数四の非零多項式であり、
+$\operatorname{Sym}^2 V\otimes\wedge^2 V^*$ 内で
+$v(x)^2\otimes\iota_{x\wedge v(x)}\nu$ の有理関数倍である。
+$x\wedge v(x)$ の係数の公約元を除いた表示の次数を $e$ とすると、
+$2d+e\le4$ である。実際、公約元を除いた後のテンソルは
+係数に共通因子がなく、倍率は多項式になる。
+$U_x$ は $x$ を含むから一定ではなく、$e\ge1$、従って $d\le1$ である。
+
+$K_x$ が一定の場合は $U=K_x^\perp$ と置けば、一般の $x$ で
+$R(x\otimes U^\perp)$ の像は $U$ に入り、
+各行列は $x$ を消すから、同じことは全ての $x$ で成立する。
+さらに $d=0$ なら、一般の $x\in U$ について $x,v$ は $U$ を張り、
+各行列は $v$ も消すから $R(U\otimes U^\perp)\subset U\otimes U^\perp$ である。
+これは前の命題と同じ重みにより除外される。
+$d=1$ なら $v(x)=Zx$ で $\rank Z\ge2$ である。
+$\alpha\in K_x$ を固定すると $A_\alpha$ の各列は $x$ に線形で
+$Zx$ に比例するから定数倍である。よって
+$A_\alpha=Zx\otimes\lambda_\alpha$ となり、
+$\lambda_\alpha x=0$ が全ての $x$ で成立して矛盾する。
+
+以下 $K_x$ は一定でないとする。$d=0$ なら $v(x)=v$ と書き、
+$P(x)=v\wedge Q_0(x)$ となる二次のベクトル場 $Q_0$ を取れる。
+発散零から $\partial_v Q_0\in\C v$ だから $K_{x+tv}=K_x$ である。
+$A_\alpha$ の $x$ に関する線形性より
+$R(v\otimes K_x)\subset v\otimes v^\perp$ となる。
+動く二次元空間 $K_x$ は三次元空間 $v^\perp$ を張るので、
+$\C v$ に重み一を与えて再び除外できる。
+
+最後に $d=1$ とし $v(x)=Zx$、$\rank Z\ge2$ と書く。
+$Z$ の像が一般の $K_x^\perp$ に入ると、$K_x^\perp=\im Z$ は一定になる。
+従って一般の $x,y$ と一般の $\alpha\in K_x,\beta\in K_y$ に対し、
+$\beta Zx,\alpha Zy$ はともに零でない。交代性により
+\[
+          (\beta Zx)\lambda_{x,\alpha} y
+                   =-(\alpha Zy)\lambda_{y,\beta} x .
+\]
+$x$ を固定すると、$y$ から $K_x^*$ への二つの線形写像
+$y\mapsto(\alpha\mapsto\lambda_{x,\alpha}y)$ と
+$y\mapsto(\alpha\mapsto\alpha Zy)$ の値が常に従属する。
+前者の階数は二、後者は非零だから
+$\lambda_{x,\alpha}=c(x)\alpha Z$ となる。
+すると $c(x)=-c(y)$ が一般の二点で成立し、非零性に反する。
+これで $\omega_{yy}\ne0$ が示された。
+\end{proof}

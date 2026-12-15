@@ -1,0 +1,123 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.97
+\subsection{次数一以下の小階数部分と零 modular 部分の幾何的消去}
+\label{sec:fourfold-affine-compression}
+
+\begin{proposition}\label{prop:fourfold-affine-compression}
+$\pi\in W_0\oplus W_1$ を Poisson 構造とする。
+一般階数が二以下ならば
+\[
+ \pi\in \mathcal G_4\cup\mathcal C_{11}\cup (Z_0\cap Z_3).
+\]
+一般階数が四で $D\pi=0$ ならば $\pi\in\mathcal C_{10,4}$ である。
+\end{proposition}
+
+\begin{proof}
+$U$ を四次元並進空間、$E$ を Euler 場、$\nu$ を標準体積形式とする。
+$Q=\langle ac-b^2,ad-bc,bd-c^2\rangle\subset\operatorname{Sym}^2U^*$ は
+純立方の錐 $T\subset U$ 上で消える二次形式全体である。
+$\pi=C+\beta$ を定数部と一次部に分ける。Euler 表示の一次部は
+\[
+ (1\wedge Q\wedge U^*)\oplus\bigwedge\nolimits^3 U^*.
+\]
+前者は $\iota_\beta\nu=d\alpha$、
+$\alpha\in Q\otimes U^*$ で与えられ、後者は $v\wedge E$ ($v\in U$) 全体である。
+$D\pi$ は前者で零、後者で $-3v$ となる。
+
+まず $D\pi=0$ とする。Jacobi 恒等式から
+$D(\pi\wedge\pi)=2D\pi\wedge\pi=0$ であるから Pfaffian は定数である。
+従って $M=\beta(U)\subset\bigwedge^2 U$ は外積について全等方で $C\perp M$。
+$M$ の全元は分解可能で、その支持二平面は互いに交わる。
+従って共通直線を持つか、一つの三平面に入る。
+実際、異なる二平面の交線を含まない第三の平面は、
+初めの二平面との交線で張られる。三平面の外に出る平面は初めの交線を含み、
+第三の平面と交われない。
+
+共通直線がなければ $\dim M=3$ で、
+ある $\ell\in U^*\setminus\{0\}$ に対し
+$M=\bigwedge^2\ker\ell=M^\perp$ となる。
+このとき $d\ell\wedge d\alpha=0$ なので、$\ell$ 以外の三変数に関する
+多項式の原始関数を取って
+\[
+                     dF=\alpha+R\,d\ell
+\]
+と書ける。$F,R$ はそれぞれ斉次三次、二次である。
+$T$ 上で $\alpha$ は消えるから Euler の公式で $3F=R\ell$ を得る。
+これを $T$ 上で微分すると $\ell\,dR=2R\,d\ell$、
+従って $R|_T=k\ell^2|_T$ である。
+$F-k\ell^3/3$ は $T$ 上で全偏微分が消え、各割線上で二つの二重点を持つので零である。
+ここで純立方曲線の割線は稠密である。実際、三単根の二進三次式は
+二つの純立方の和と同値である。
+従って $\alpha=(k\ell^2-R)d\ell$ で、その係数は $Q$ に属す。
+$C\in M$ も合わせて $\pi$ の Euler 表示は
+$1\wedge\ell\wedge(Q+U^*)$ に入り Gaussian である。
+
+残る $D\pi=0$ の場合は $M\subset v\wedge U$ と書ける。
+一方、階数二以下で $D\pi\ne0$ の場合も
+$D\pi\wedge\pi=D(\pi\wedge\pi)/2=0$ より、
+$v=-D\pi/3$ と取れば $\pi-v\wedge E$ は零 modular で $v$ を因子に持つ。
+従って両場合を
+\[
+ \pi=C+\beta'+\rho v\wedge E,\qquad
+ \iota_{\beta'}\nu=d\alpha,\qquad \iota_v d\alpha=0
+\]
+として一緒に扱える。$\rho\ne0$ なら $C\in v\wedge U$、
+$\rho=0$ なら $C\perp\beta'(U)$ である。
+$R=\iota_v\alpha$ とすると
+$\partial_v\alpha=dR$、従って $R\in Q\cap\operatorname{Sym}^2(\partial_v Q)$ である。
+二進三次式の三型について直ちに
+\[
+\begin{array}{c|c|c}
+ v & \partial_v Q & Q\cap\operatorname{Sym}^2(\partial_v Q)\\ \hline
+ \partial_a+\partial_d & \langle b,c,a+d\rangle&0\\
+ \partial_b &\langle b,c,d\rangle&\langle Q_2\rangle\\
+ \partial_a &\langle c,d\rangle&0
+\end{array}
+\]
+を得る。$\beta'=0$ なら、$\rho\ne0$ の場合は Euler 表示が
+$\bigwedge^3\langle 1,\operatorname{Ann}(v)\rangle$ に入り Gaussian である。
+純定数の場合は末尾で扱う。
+
+上二行では $\partial_v:Q\to U^*$ は単射で、$\alpha$ は $R$ で決まる。
+従って第一行では $\beta'=0$。第二行の $\beta'\ne0$ は
+$\partial_b\wedge(h+E/3)$ の非零倍である。
+実際これは $K=-3h\wedge z/10$ の $b$ 微分と $\partial_b\wedge E$ の線形結合で、
+零 modular である。像は $v\wedge U$ 全体なので常に $C\in v\wedge U$ となる。
+このとき $\pi$ は $v\wedge(\langle h,z\rangle+U)$ に入る。
+$i=0,4$ の各々について $[\partial_b,r_i]=-\Theta_{43}=\partial_b\wedge E$ であり、
+$K,r_i$ の $b$ に関する二階微分は消える。
+従って $q\in\langle K,r_i\rangle$ に対する極限
+\[
+ \lim_{\epsilon\to0}\epsilon\exp(\mathcal L_{\partial_b}/\epsilon)q
+       =\mathcal L_{\partial_b}q
+\]
+は $v\wedge\langle h,z\rangle$ を尽くす。一般の対角場は可逆だから並進で全定数項を
+加えられ、閉包により $\pi\in Z_0\cap Z_3$ を得る。
+
+第三行では $\alpha=Q_2\,d\lambda$、$\lambda\in L'=\langle b,c,d\rangle$。
+$\lambda\ne0$ とする。階数二以下で $\rho\ne0$ なら $C\in v\wedge U$。
+$\rho=0$ なら $C\perp\beta'(U)$ は
+$\iota_C\nu\in \C\,da\wedge d\lambda+\bigwedge^2 L'$ と同値である。
+実際 $dQ_2$ の値は $L'$ 全体を走る。
+この場合も階数二以下なら $\iota_C\nu$ の $da$ 成分が残り得るが、
+それが非零なら $(\iota_C\nu)^2=0$ より $\iota_C\nu$ は $d\lambda$ を因子に持ち、
+$\pi$ は Gaussian となる。
+$C\in v\wedge U$ の場合は $\pi$ が
+$\bigwedge^3\langle 1,b,c,d,Q_2\rangle$ に入り $\mathcal C_{11}$ に属す。
+
+最後に階数四で $\rho=0$ なら Euler 表示は
+\[
+             1\wedge\big((Q_2+\kappa a)\wedge\lambda+\tau\big),
+             \qquad \tau\in\bigwedge\nolimits^2 L'
+\]
+となる。これは $\mathcal C_{10,4}$ に属す。
+実際 $t\kappa\ne0$ で $a\mapsto a+1/(\kappa t^2)$、$c\mapsto c+1/t$ と並進し、
+その像をプライムで表す。
+$\langle Q'_0\rangle\subset\langle Q'_0,Q'_1,Q'_2,a',b\rangle$ は
+$t\to0$ で $\langle1\rangle\subset\langle1,b,c,d,Q_2+\kappa a\rangle$ に収束する。
+基底を順に $\kappa t^3Q'_0,b,-\kappa ta'+\kappa t^2Q'_0,
+\kappa t^2Q'_1,Q'_2+2(c+\kappa t^2Q_0)/t+\kappa a'$ と取り直せばよい。
+従って $Q_0\wedge\bigwedge^2\langle Q_1,Q_2,a,b\rangle$ の並進極限が
+表示の全てを含む。$\kappa\to\infty$ とし $\kappa\lambda$ を固定すれば純定数も全て得る。
+階数二以下の純定数は分解可能なので Gaussian である。
+\end{proof}

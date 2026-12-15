@@ -1,0 +1,176 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.97
+\subsection{第一軸での四次の障害の排除}
+\label{subsec:axis-frame-closure}
+
+以下、$V$ に非自明な二段以上の重みを与えて $r$ が非負の重みしか持たなければ
+矛盾である。実際、極限は第一軸とそれに独立な一径数部分群に固定されるが、
+閉軌道の仮定から元の点と同じ軌道に入る。
+$x$ 依存性を明示するとき $A_\alpha(x)=R(x\otimes\alpha)$ と書く。
+
+\begin{lemma}\label{lem:axis-frame-rzero}
+一般の $x$ に対して $A_{\alpha(x)}(x)=0$ となる非零有理共変ベクトル
+$\alpha(x)$ は存在しない。
+\end{lemma}
+\begin{proof}
+存在を仮定する。斉次な線形方程式の核を $\PP(V)$ の関数体上で解き、
+$[\alpha(x)]$ が射影空間上の有理写像になるように選んでおく。
+$F$ を対称四重線形形式としても書く。一般の $x,y$ について
+\[
+ F(\alpha(x),\alpha(y),-,-)\in\operatorname{Sym}^2\langle x,y\rangle .
+\]
+実際 $[r,r]$ に $x\otimes\alpha(x),y\otimes\alpha(y)$ を入れると、
+各項に $A_{\alpha(x)}(x)$ または $A_{\alpha(y)}(y)$ が現れるので零となる。
+第三の入力を $z\otimes\gamma$ とすれば、四次式の埋め込みの定義から
+$F(\alpha(x),\alpha(y),\gamma,\nu(-,x,y,z))=0$ を得る。
+$z$ を動かせば第四の引数は $\langle x,y\rangle^\perp$ を動く。
+
+$y=x+tz$ として極限を取り、$z$ を動かすと
+$F(\alpha(x),\alpha(x),-,-)\in\C x^2$ となる。
+$\alpha$ の射影像が稠密なら、$F$ の Hessian は一般に階数一以下となる。
+Euler の等式からその像は勾配直線なので射影勾配写像の微分は零である。
+標数零だから勾配の方向は一定であり、四変数を要することに反する。
+
+よって一般の $x$ を固定して、同じ射影値を与える独立な $x,x'$ を選べる。
+一般の $y$ について上の対称二乗の交わりは $\C y^2$ である。
+$x,y$ を交換すれば結局 $F(\alpha(x),\alpha(y),-,-)=0$ となる。
+$\alpha$ の値の線形包を $H$、$U=H^\perp$ と置けば
+$F\in(\operatorname{Sym}^3 U)V$ である。
+$\dim U\le1$ では高々二変数であり、$\dim H=1$ なら
+$R(V\otimes H)=0$ だから $r$ は $U$ に値を取る行列の外積だけで書ける。
+$U$ に重み一、補空間に重み零を与えれば矛盾する。
+
+残る $\dim H=2$ では、$x\mapsto R(x\otimes-)|_H$ の二列は
+線形で各点において従属する。列間の関係が一定なら上と同じく矛盾する。
+従って両列の値は共通の固定直線に入る。
+実際、一次式の列を最大公約元で割った同じ原始列に比例するので、
+比例比が非定数なら原始列は定数である。
+従ってある全射 $T:V\to V/U$ と零でない $L\in\mathfrak h$ について
+\[
+           R(x\otimes\alpha)=\alpha(Tx)L\qquad(\alpha\in H).
+\]
+$R$ の交代性によりこの部分空間上の双線形形式は階数一以下、従って零であり、
+$L$ は $U$ に値を取る。$T$ の跡零の持上げを $Z$ とすれば
+\[
+ r=L\wedge Z+r_0,\qquad
+ r_0\in\wedge^2(\Hom(V,U)\cap\mathfrak h).
+\]
+$br=0$ を $V/U$ に射影すると $TL=0$ である。
+$T|_U$ が単射なら $L=0$、零なら $Z$ も $U$ を保つので上と同じ重みで矛盾する。
+階数一なら $U_0=U\cap\ker T$ は直線で、$\im L\subset U_0$、
+$\tr L=0$ より $L(U_0)=0$ である。
+
+旗 $U_0\subset U\subset V$ の各商に順に重み $2,1,0$ を与える。
+$Z$ は $U_0$ で消えるように取ってから $U/U_0$ 上で跡を調整できるので $L\wedge Z$ の重みは非負である。
+$r_0$ の負の重みは $\wedge^2\mathfrak{sl}(U)$ にしか現れない。
+実際、補空間から $U$ への写像の重みは全て一以上である。
+$\wedge^2\mathfrak{sl}(U)\to\mathfrak{sl}(U)$ は交換子で同型だから
+$br=0$ により負の部分は消える。これで全ての場合が除かれた。
+\end{proof}
+
+\begin{theorem}\label{thm:axis-frame-exclusion}
+定理\ref{thm:sixfold-axis-one}の第二の場合は起こらない。
+\end{theorem}
+\begin{proof}
+補題\ref{lem:axis-frame-rzero}により命題\ref{prop:axis-frame-dichotomy}の
+第二の場合だけを考えればよい。$\mathcal D=\im\Xi^\sharp$ とする。
+補題\ref{lem:axis-frame-six}と式\eqref{eq:axis-frame-yy}より
+$\omega_{yy}$ の核は一般に $U_x$ である。
+$\omega$ は分解可能なので、この核は
+$\{v:(0,v)\in\mathcal D_{(x,y)}\}$ と一致する。
+
+$x\mapsto U_x$ の Pl\"ucker 座標の共通因子を除いた斉次表示を
+$L(x)\in\wedge^2 V$ とし、次数を $e$ とする。
+$\SL_2$ 不変性から
+\[
+ \omega_{yy}(x+ty,y)(v,w)
+   =\omega(x,y)((-tv,v),(-tw,w)).
+\]
+右辺は $t$ の二次以下であり、左辺は $\iota_{L(x+ty)}\nu$ の有理関数倍である。
+一般の射影直線は $L$ の基点に会わないから、直線上での表示の次数も $e$ である。
+従って $e\le2$ であり、$x\in U_x$ より定数の場合はない。
+$x\wedge L(x)=0$ と Koszul 複体から
+\[
+            L(x)=x\wedge u\quad\text{または}\quad L(x)=x\wedge Zx
+\]
+となる。前者の $u$ は定ベクトル、後者の $Z$ は線形写像である。
+
+\paragraph{一次の場合。}
+$\bar V=V/\C u$ と置き、射影を上線で表す。
+$\mathcal D$ は両列の $u$ 方向への並進と $\mathfrak{sl}_2$ の作用を含む。
+従って一般点で
+\[
+                (x,y)\longmapsto z=\bar x\wedge\bar y\in\wedge^2\bar V
+\]
+のファイバーの接空間を含む。実際、射影後の同じ非零外積を持つ枠は
+$\SL_2$ で移り合う。この五次元の接空間を割った $\mathcal D$ の像は
+$z$ で決まる直線 $\ell_z$ である。
+これはファイバーが既約で、$\mathcal D$ が対合的だからである。
+局所的にも、ファイバー方向の座標場で括弧を取れば、
+底方向への射影の比がファイバー方向に一定と分かる。
+
+任意の $\alpha\in V^*$ に対して
+$(A_\alpha(x)x,A_\alpha(x)y)$ は $\mathcal D$ に属する。
+これを射影し、$y$ を $y+tu$ としたときとの差を取ると
+\[
+                \bar x\wedge\overline{A_\alpha(x)u}\in\ell_z .
+\]
+これが一般に非零なら、$z$ を固定して枠を変えると、
+$\ell_z$ は各 $\bar x\wedge\bar V$ に入るから $\ell_z=\C z$ となる。
+すると元の射影の式から $\overline{A_\alpha(x)x}\in\langle\bar x,\bar y\rangle$ であり、
+$y$ を動かせば $A_\alpha(x)x\in\langle x,u\rangle$ となる。
+よって一般に $\im P(x)^\sharp=\langle x,u\rangle$ となり、
+$P$ の射影像が非零であることに反する。
+
+従って $x\mapsto\overline{A_\alpha(x)u}$ は $x\mapsto\bar x$ の定数倍である。
+双線形性から $A_\alpha(x)u=\alpha(c)x+\alpha(Tx)u$ となる
+$c\in V,T\in\End(V)$ がある。交代性により
+$R(u\otimes\beta)=-c\otimes\beta-\beta(u)T$ である。
+$\beta(u)=0$ のとき跡が零だから $c\in\C u$ であり、
+$R(u\otimes u^\perp)\subset u\otimes u^\perp$ となる。
+よって $\C u$ に重み一を与えて除外できる。
+
+\paragraph{二次の場合。}
+$\mathcal D$ は $(0,Zx),(Zy,0)$ と列の $\mathfrak{sl}_2$ の作用を含む。
+括弧を取れば $(Zx,-Zy)$、さらに $(0,Z^2x)$ を含む。
+従って $Z^2x\in\langle x,Zx\rangle$ であり、
+一般ベクトルの最小多項式を考えると $Z$ の最小多項式は二次である。
+$Z$ にスカラーを足すか非零倍してもよい。
+階数一の行列になれば $x\wedge Zx$ に共通因子があるので、
+二次元ずつの固有空間への分解を持つ射影か、階数二で二乗零の場合に限る。
+
+どちらでも、ある非退化な交代形式 $J$ について $J(x,y)$ が Casimir になる。
+実際、$\mathcal D$ は $\mathfrak{sl}_2\otimes\langle I,Z\rangle$
+の作用を含み、両者の一般階数は六である。
+射影の場合は二つの二次元空間で枠を独立に変える作用であり、
+$J$ にはそれぞれの面積形式の直和を取る。
+二乗零の場合は $Z(a,b)=(0,a)$ として
+\[
+           J((a,b),(c,d))=\det(a,d)+\det(b,c)
+\]
+を取る。実際、一般の $(a,c)$ は基底なので、上の Lie 代数の元のうち
+第一成分の枠を動かさないものは $Z$ の係数の三次元だけであり、
+これは第二成分の枠を忠実に動かす。また $Z$ は $J$ に関して自己共役で、
+二つの枠への同時作用と $Z$ を掛けた作用のいずれも $J(x,y)$ を保つ。
+
+各 $\alpha$ に対し三重線形形式
+\[
+ (x,v,w)\longmapsto J(A_\alpha(x)v,w)+J(v,A_\alpha(x)w)
+\]
+を考える。$v=x$ での消滅がちょうど上の Casimir 条件から従うので、
+これは交代三形式である。末二変数で $J^{-1}$ と縮約すると
+$\tr A_\alpha(x)=0$ により消える。
+四次元ではこの縮約 $\wedge^3 V^*\to V^*$ は同型なので、三形式は零である。
+従って $r\in\wedge^2\mathfrak{sp}(V,J)$、特に $[r,r]$ は
+$\wedge^3\mathfrak{sp}(V,J)$ に属する。
+
+しかし $F$ に $x\otimes\alpha,y\otimes\beta$ を入れて得る行列は、
+四次式の埋め込みの定義から $x$ を消す。
+それが $\mathfrak{sp}(V,J)$ に属すれば、像は $J(x,-)$ の核に含まれる。
+従って任意の $z$ について
+\[
+              F(\alpha,\beta,J(x,-),\nu(-,x,y,z))=0 .
+\]
+$y,z$ を選んで最後の引数を $J(x,-)$ にできるから、
+偏極と $J$ の非退化性により $F=0$ となり矛盾する。
+\end{proof}

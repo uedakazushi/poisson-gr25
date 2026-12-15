@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.96
+2026-12-15 / v0.97
+
+[第1軸の正則半単純な場合](docs/reproduction/sixfold.md)、[第15・17固定平面](docs/reproduction/fivefold.md)、[四様体の Gaussian 最高項](docs/reproduction/fourfold.md) で計四件の証明書を再生成し、通常照合した。[第1軸の四次式の排除](notes/sixfold_axis_frame.md) と [楕円型の全葉の閉包](notes/sixfold_low_closures.md) には本文の証明を用いる。
 
 [四様体の33成分](docs/reproduction/fourfold.md)、[五様体の二種類の平面](docs/reproduction/fivefold.md)、[六様体の第1軸](docs/reproduction/sixfold.md) の計四件を再生成・照合した。[楕円型の葉と復元](notes/sixfold_low_leaves.md) の結論は本文の証明による。別に [六様体の数値型](scripts/verify_sixfold_elliptic_leaves.py) を階数五の整数分割と傾きの不等式で検算し、計五件の証明書を再生成・照合した。
 

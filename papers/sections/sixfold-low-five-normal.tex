@@ -1,0 +1,113 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.97
+\subsection{六様体の楕円 M 型の退化因子の正規化と深さ}
+\label{subsec:low-five-normal}
+
+$q=1,3,4$ とし、$\Pi_q$ の退化因子を $D$、
+その正規化を $\nu:\widetilde D\to D$ と書く。
+定理\ref{thm:low-determinants}より $D$ は既約被約である。
+四次元の葉のパラメータを
+\[
+  P=\operatorname{Pic}^1Y,\qquad
+  p=\begin{cases}
+   [L]&q=1,3,\\
+   [\det Q]&q=4
+  \end{cases}
+\]
+とする。$L,Q$ は定理\ref{thm:low-five-fourfold}の束である。
+$p$ に対応する葉の閉包を $W_p$ と書き、被約な入射
+\[
+                I_q=\{(p,U)\in P\times X:U\in W_p\}
+\]
+を取る。$q=4$ では定理\ref{thm:low-five}の数値型 $(2,2),(3,1)$ の層を
+$A\subset X$ と書く。
+
+\begin{theorem}\label{thm:low-five-normal}
+三つの因子に対し $I_q$ は正規であり、第二射影は $D$ へ固有双有理である。
+\begin{enumerate}
+\item $q=1$ では $I_1=\widetilde D$ は滑らかな $\Gr(2,4)$ 束である。
+$q=3$ でも $I_3=\widetilde D$ であり、特異集合は $P$ に同型な曲線で、
+横断型は $\PP^1\times\PP^2$ の Segre 錐である。
+\item $q=4$ では $A$ は滑らかな既約曲面であり、
+$I_4\to\widetilde D$ は $\nu^{-1}(A)$ の外で同型である。
+$A$ の各点の上では、$I_4$ 内の楕円曲線 $P$ を一点に縮約する。
+$\widetilde D$ は $\nu^{-1}(A)$ の全点で Cohen--Macaulay でなく、
+その外では Cohen--Macaulay である。
+また $\nu^{-1}(A)$ の外での特異集合とその横断型は $q=3$ の場合と同じである。
+\end{enumerate}
+特に正規化の滑らかさと Cohen--Macaulay 性だけで三つの族を区別できる。
+\end{theorem}
+\begin{proof}
+\paragraph{入射の局所構造。}
+$q=1,3$ では $K_L$ がベクトル束をなすから、
+定理\ref{thm:low-five-fourfold}の表示は基底上局所自明な族を与える。
+$q=4$ でも $Q$ は少なくとも $P$ の有限エタール被覆上で族に取れ、
+式\eqref{eq:low-five-eval}の階数条件は $Q$ の同型類だけに依存する。
+従ってこの入射も閉じており、局所的には同式の族で調べられる。
+各ファイバーの滑らかな点では前定理の横断性により全空間も滑らかである。
+例外点では前定理の $3\times2$ 行列の成分と基底の局所座標が
+解析座標になるので、解析的には基底と Segre 錐との積となる。
+各例外点は $p$ ごとに一つであるため、これらは $P$ に同型な曲線をなす。
+実際、局所的に特異集合の被約構造は底の座標軸であり、
+射影は固有で一対一だからである。
+
+Segre 錐は正規かつ Cohen--Macaulay である。
+正規性は、二組の変数を重み $1,-1$ で動かすトーラスの
+多項式不変式環としての表示から従う。
+後者は $\PP^1\times\PP^2$ 上の $\OO(j,j)$ の
+一次および二次コホモロジーが全整数 $j$ について消えることから従う。
+実際、頂点の補集合は $\OO(-1,-1)$ の零切断の補集合であり、
+構造層を底へ押し出せばこれらの直和となる。
+局所コホモロジーの完全列を使えば頂点で深さ四となる。
+以上から $I_q$ の正規性と Cohen--Macaulay 性を得る。
+どの成分も底に優勢で、一般ファイバーは既約だから $I_q$ も既約である。
+
+\paragraph{射影のファイバー。}
+像は四次元の葉の合併を含み、定理\ref{thm:low-five-order}により
+各四次元の葉では標識 $p$ はただ一つである。
+従って $D$ への固有双有理射であり、正規化を経由する。
+$q=1,3$ では各 $U\in D$ の標識は $B_1(F_U)$ に現れる線束に限るから、
+有限双有理性により $\widetilde D$ との同型を得る。
+$q=4$ でも $A$ の外では $B_{1/2}(F_U)$ から標識を選ぶので同様である。
+一方 $A$ の各点は全ての $W_p$ に入るので、標識の集合は $P$ 全体となる。
+この曲線は連結で $\nu$ は有限だから、$\widetilde D$ 上の一点に写る。
+
+$A$ は定理\ref{thm:low-hn}によって滑らかな既約曲面である。
+これは閉集合でもある。実際、$F_U$ が階数二、次数二の部分層を持つという
+相対 Quot の閉条件に等しいことは、定理\ref{thm:low-five}の表の
+Harder--Narasimhan 多角形から分かる。
+$I_4$ の特異曲線は $A$ の上にはない。従って
+$I_4\to\widetilde D$ の例外集合は集合として $P\times A$、
+その余次元は二である。
+
+
+\paragraph{縮約後の深さ。}
+$f:I_4\to\widetilde D$ とし、$y\in\nu^{-1}(A)$ を任意の閉点とする。
+ここで $\widetilde D$ が Cohen--Macaulay なら、
+その性質の開性から、$y$ を含む Cohen--Macaulay なアフィン開集合 $U$ を
+特異曲線の像と交わらないように取れる。
+$Z=U\cap\nu^{-1}(A)$ は余次元三なので
+\[
+        H^1(U\setminus Z,\OO)=H_Z^2(U,\OO)=0.
+\]
+$V=f^{-1}(U)$ は滑らかで $f^{-1}(Z)$ はその中で余次元二である。
+よって再び深さにより
+\[
+ H^1(V,\OO)\lhook\joinrel\longrightarrow
+ H^1(V\setminus f^{-1}(Z),\OO)=H^1(U\setminus Z,\OO)=0.
+\]
+他方、第一射影 $V\to P$ には $p\mapsto (p,\nu(y))$ という切断があり、
+$H^1(P,\OO)$ は $H^1(V,\OO)$ に単射で写る。これは $P$ の種数一に反する。
+従って $\nu^{-1}(A)$ の全ての閉点で Cohen--Macaulay 性が破れ、
+開性により同じことがその全点で成り立つ。
+\end{proof}
+
+\begin{corollary}\label{cor:low-five-branches}
+$D$ の点 $U$ における複素解析的な枝数は
+$q=1,3$ なら $B_1(F_U)$ の相異なる同型類の数、
+$q=4$ で $U\notin A$ なら $B_{1/2}(F_U)$ の相異なる同型類の数、
+$q=4$ で $U\in A$ なら一である。
+\end{corollary}
+\begin{proof}
+正規化の点が各解析的枝に対応するので、前定理のファイバーの記述で従う。
+\end{proof}

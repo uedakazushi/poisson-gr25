@@ -1,6 +1,14 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.96
+2026-12-15 / v0.97
+
+## 第1軸の正則半単純な跡の縮約
+
+~~~sh
+python scripts/verify_sixfold_axis_one_regular.py
+~~~
+
+[検証器](../../scripts/verify_sixfold_axis_one_regular.py) は SymPy と Singular による有理数上の計算で、[証明書](../../certificates/sixfold_axis_one_regular.json) と照合する。再生成には --write を付ける。対角型の射影像に対して反対の根の対を調べ、規格化後の228件を除き、残りの支持と正になる重みを検査する。[二列の枠による四次式の排除](../../notes/sixfold_axis_frame.md) は論証による。
 
 ## 楕円 M 型の葉の数値表
 
@@ -16,7 +24,7 @@ Python 標準ライブラリで [四族の表](../../notes/sixfold_low_leaves.md
 python scripts/verify_sixfold_axis_one.py
 ~~~
 
-[作用の核と四次式](../../notes/sixfold_axis_one.md) に関する有理線形代数を検査する。再生成には --write を付ける。有限性と特殊化には [本文](../../papers/sections/sixfold-axis-one.tex) を用いる。二つの残る場合の実在を意味しない。
+[作用の核と四次式](../../notes/sixfold_axis_one.md) に関する有理線形代数を検査する。再生成には --write を付ける。有限性と特殊化には [本文](../../papers/sections/sixfold-axis-one.tex) を用いる。この検査から得る二場合のうち四次式の場合は上記の議論で排除した。
 
 ## 第2軸の閉軌道、零錐の横断曲線と正則な射影トーラス
 
