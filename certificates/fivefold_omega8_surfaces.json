@@ -1,0 +1,1047 @@
+{
+  "coordinate_order": [
+    "A",
+    "B",
+    "n",
+    "t",
+    "h",
+    "s",
+    "epsilon",
+    "z"
+  ],
+  "epsilon_symbol": "e",
+  "model_digest": "d914e7412705bba6be769a4d8cc8782c41815090a5f6cc609d676f08dab1721c",
+  "split_at_epsilon_zero": {
+    "n_zero": {
+      "variables": [
+        "A",
+        "B",
+        "s",
+        "z",
+        "t"
+      ],
+      "fixed": {
+        "e": "0",
+        "n": "0",
+        "h": "0"
+      },
+      "units": [
+        "z",
+        "t"
+      ],
+      "inputs": 18,
+      "sha256": "e0849428f0dce87b063e146b6c8332ce306cf577e46698f1f5f7d099e3de62e5",
+      "basis_size": 3,
+      "zero_normal_form": "t"
+    },
+    "t_zero": {
+      "variables": [
+        "A",
+        "B",
+        "h",
+        "z",
+        "n"
+      ],
+      "fixed": {
+        "e": "0",
+        "t": "0",
+        "s": "0"
+      },
+      "units": [
+        "z",
+        "n"
+      ],
+      "inputs": 16,
+      "sha256": "0016530c7f3f8614f1645a0ae8ead3430cc13316d8bb6b11b6ad661c559e12e5",
+      "basis_size": 3,
+      "zero_normal_form": "n"
+    },
+    "both": {
+      "variables": [
+        "A",
+        "B",
+        "n",
+        "t",
+        "H",
+        "z"
+      ],
+      "fixed": {
+        "e": "0",
+        "h": "H*n",
+        "s": "H*t"
+      },
+      "units": [
+        "z",
+        "n",
+        "t"
+      ],
+      "inputs": 18,
+      "sha256": "740681819d73a5a3e9002fce46321b6343982365246937a581e8d04e4d3a2d0a",
+      "basis_size": 99,
+      "zero_normal_form": "(2*H + 3)*(n**2 - t**2*z)"
+    }
+  },
+  "coverage": {
+    "Z": {
+      "variables": [
+        "A",
+        "B",
+        "n",
+        "t",
+        "h",
+        "s",
+        "e"
+      ],
+      "fixed": {
+        "z": "0"
+      },
+      "units": [],
+      "inputs": 23,
+      "sha256": "6c2814eea9024cbf8cf1599b5700fe5ac530b234e42af18d4bc50868404f37e0",
+      "guard": "1",
+      "closures": {
+        "Z1": {
+          "free": [
+            "A",
+            "B"
+          ],
+          "denominator": "1",
+          "dimension": 2
+        },
+        "Z2": {
+          "free": [
+            "B",
+            "s"
+          ],
+          "denominator": "1",
+          "dimension": 2
+        },
+        "Z3": {
+          "free": [
+            "B",
+            "s"
+          ],
+          "denominator": "1",
+          "dimension": 2
+        },
+        "Z4": {
+          "free": [
+            "B",
+            "s"
+          ],
+          "denominator": "1",
+          "dimension": 2
+        },
+        "Z5": {
+          "free": [
+            "B"
+          ],
+          "denominator": "2",
+          "dimension": 1
+        },
+        "Z6": {
+          "free": [
+            "B",
+            "s"
+          ],
+          "denominator": "1",
+          "dimension": 2
+        },
+        "Z7": {
+          "free": [
+            "B"
+          ],
+          "denominator": "4",
+          "dimension": 1
+        },
+        "Z8": {
+          "free": [
+            "B",
+            "s"
+          ],
+          "denominator": "2*B*s + 16*s**3 + 1",
+          "dimension": 2
+        },
+        "Z9": {
+          "free": [
+            "B",
+            "s"
+          ],
+          "denominator": "2*B*s + 3",
+          "dimension": 2
+        }
+      },
+      "checks": [
+        [
+          "BASIS",
+          "54",
+          "2"
+        ],
+        [
+          "Z1",
+          "2",
+          "0"
+        ],
+        [
+          "Z2",
+          "2",
+          "0"
+        ],
+        [
+          "Z3",
+          "2",
+          "0"
+        ],
+        [
+          "Z4",
+          "2",
+          "0"
+        ],
+        [
+          "Z5",
+          "1",
+          "0"
+        ],
+        [
+          "Z6",
+          "2",
+          "0"
+        ],
+        [
+          "Z7",
+          "1",
+          "0"
+        ],
+        [
+          "Z8",
+          "2",
+          "0"
+        ],
+        [
+          "Z9",
+          "2",
+          "0"
+        ],
+        [
+          "UNION",
+          "21",
+          "2"
+        ],
+        [
+          "POWER",
+          "3",
+          "0"
+        ],
+        [
+          "END"
+        ]
+      ]
+    },
+    "P": {
+      "variables": [
+        "A",
+        "B",
+        "n",
+        "t",
+        "H",
+        "e"
+      ],
+      "fixed": {
+        "z": "n*t",
+        "h": "H*n",
+        "s": "H*t"
+      },
+      "units": [
+        "n",
+        "t",
+        "2*H + 1"
+      ],
+      "inputs": 18,
+      "sha256": "5559c55c74e42cc53a1ce3a4ccd7c54ae745aa7ce0646b00b6783fd3f617cc52",
+      "guard": "e*n*t*(2*H + 1)",
+      "closures": {
+        "P1": {
+          "free": [
+            "e",
+            "t"
+          ],
+          "denominator": "2*t",
+          "dimension": 2
+        },
+        "P2": {
+          "free": [
+            "n",
+            "t"
+          ],
+          "denominator": "2*n**2*t + 2*n*t",
+          "dimension": 2
+        },
+        "P3": {
+          "free": [
+            "H",
+            "t"
+          ],
+          "denominator": "2*t**4 + 2*t",
+          "dimension": 2
+        },
+        "P6": {
+          "free": [
+            "B",
+            "t"
+          ],
+          "denominator": "4*B*t + 2*t**3 - 6",
+          "dimension": 2
+        }
+      },
+      "checks": [
+        [
+          "BASIS",
+          "100",
+          "2"
+        ],
+        [
+          "P1",
+          "2",
+          "0"
+        ],
+        [
+          "P2",
+          "2",
+          "0"
+        ],
+        [
+          "P3",
+          "2",
+          "0"
+        ],
+        [
+          "P6",
+          "2",
+          "0"
+        ],
+        [
+          "UNION",
+          "65",
+          "2"
+        ],
+        [
+          "POWER",
+          "1",
+          "0"
+        ],
+        [
+          "END"
+        ]
+      ]
+    },
+    "J": {
+      "variables": [
+        "A",
+        "B",
+        "h",
+        "s",
+        "z"
+      ],
+      "fixed": {
+        "e": "0",
+        "n": "0",
+        "t": "0"
+      },
+      "units": [
+        "z"
+      ],
+      "inputs": 18,
+      "sha256": "71e5029f8587f2fd7d1b0e9873c272f0067c4c869ba98e661c3ec0a45c283895",
+      "guard": "z",
+      "closures": {
+        "E1": {
+          "free": [
+            "h",
+            "s"
+          ],
+          "denominator": "h*s**2",
+          "dimension": 2
+        },
+        "E2": {
+          "free": [
+            "B",
+            "s"
+          ],
+          "denominator": "1",
+          "dimension": 2
+        },
+        "E3": {
+          "free": [
+            "B",
+            "z"
+          ],
+          "denominator": "1",
+          "dimension": 2
+        }
+      },
+      "checks": [
+        [
+          "BASIS",
+          "10",
+          "2"
+        ],
+        [
+          "E1",
+          "2",
+          "0"
+        ],
+        [
+          "E2",
+          "2",
+          "0"
+        ],
+        [
+          "E3",
+          "2",
+          "0"
+        ],
+        [
+          "UNION",
+          "11",
+          "2"
+        ],
+        [
+          "POWER",
+          "1",
+          "0"
+        ],
+        [
+          "END"
+        ]
+      ]
+    },
+    "K0": {
+      "variables": [
+        "A",
+        "B",
+        "n",
+        "t",
+        "z"
+      ],
+      "fixed": {
+        "e": "0",
+        "h": "-3*n/2",
+        "s": "-3*t/2"
+      },
+      "units": [
+        "z",
+        "n",
+        "t"
+      ],
+      "inputs": 18,
+      "sha256": "6d284f739b3cde687179007535ac13647545f3b8e11bf8c1ee8195eaea8f718a",
+      "guard": "n*t*z",
+      "closures": {
+        "E4": {
+          "free": [
+            "n",
+            "t"
+          ],
+          "denominator": "3*n*t",
+          "dimension": 2
+        }
+      },
+      "checks": [
+        [
+          "BASIS",
+          "11",
+          "2"
+        ],
+        [
+          "E4",
+          "2",
+          "0"
+        ],
+        [
+          "UNION",
+          "9",
+          "2"
+        ],
+        [
+          "POWER",
+          "1",
+          "0"
+        ],
+        [
+          "END"
+        ]
+      ]
+    },
+    "K1": {
+      "variables": [
+        "A",
+        "B",
+        "t",
+        "H",
+        "r"
+      ],
+      "fixed": {
+        "e": "0",
+        "n": "r*t",
+        "h": "H*r*t",
+        "s": "H*t",
+        "z": "r**2"
+      },
+      "units": [
+        "r",
+        "t"
+      ],
+      "inputs": 18,
+      "sha256": "63f8f8ec14e0e7232ab7063e69cac162a7b07d6cd8a7d27d35a1e6392798de6d",
+      "guard": "r*t",
+      "closures": {
+        "E5": {
+          "free": [
+            "B",
+            "t"
+          ],
+          "denominator": "6250",
+          "dimension": 2
+        },
+        "E6": {
+          "free": [
+            "B",
+            "t"
+          ],
+          "denominator": "2",
+          "dimension": 2
+        },
+        "E7": {
+          "free": [
+            "H",
+            "t"
+          ],
+          "denominator": "32*H**2*t - 32*H*t + 8*t",
+          "dimension": 2
+        },
+        "E8": {
+          "free": [
+            "r",
+            "t"
+          ],
+          "denominator": "2*r",
+          "dimension": 2
+        }
+      },
+      "checks": [
+        [
+          "BASIS",
+          "45",
+          "2"
+        ],
+        [
+          "E5",
+          "2",
+          "0"
+        ],
+        [
+          "E6",
+          "2",
+          "0"
+        ],
+        [
+          "E7",
+          "2",
+          "0"
+        ],
+        [
+          "E8",
+          "2",
+          "0"
+        ],
+        [
+          "UNION",
+          "38",
+          "2"
+        ],
+        [
+          "POWER",
+          "2",
+          "0"
+        ],
+        [
+          "END"
+        ]
+      ]
+    }
+  },
+  "closure_inclusions": {
+    "Z1": "POL",
+    "Z5": "E4",
+    "Z7": "P2",
+    "Z8": "POL",
+    "E6": "POL"
+  },
+  "families": {
+    "Z1": {
+      "parameters": [
+        "A",
+        "B"
+      ],
+      "coordinates": [
+        "A",
+        "B",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "Euler_multiplier": "2",
+      "Euler_digest": "00d1e229fdd55243e7d5c4d25d4c287fd669413b803b9ec877d61b76dafad82e",
+      "full_Jacobi_and_both_Pfaffians_zero": true
+    },
+    "Z2": {
+      "parameters": [
+        "B",
+        "s"
+      ],
+      "coordinates": [
+        "0",
+        "B",
+        "0",
+        "-s",
+        "0",
+        "s",
+        "0",
+        "0"
+      ],
+      "Euler_multiplier": "2",
+      "Euler_digest": "b496174c8bd9bf2e3d7278aa03d9833708bed138aebac1ce3f9550fdd20a6bbd",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": false,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 2
+    },
+    "Z3": {
+      "parameters": [
+        "B",
+        "s"
+      ],
+      "coordinates": [
+        "0",
+        "B",
+        "0",
+        "2*s",
+        "0",
+        "s",
+        "0",
+        "0"
+      ],
+      "Euler_multiplier": "2",
+      "Euler_digest": "b0a442f1c4c3e9d2ea80cde8dfe5b39fb31934747c35c5d97505cb8083b18a1e",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": false,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 2
+    },
+    "Z4": {
+      "parameters": [
+        "B",
+        "s"
+      ],
+      "coordinates": [
+        "0",
+        "B",
+        "0",
+        "4*s",
+        "0",
+        "s",
+        "0",
+        "0"
+      ],
+      "Euler_multiplier": "2",
+      "Euler_digest": "38a4b8256ecacb506c28b9ab8938289e390599b10167a5f73cd5c0de7c0f90c3",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": false,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 2
+    },
+    "Z5": {
+      "parameters": [
+        "B"
+      ],
+      "coordinates": [
+        "-5*B",
+        "B",
+        "1",
+        "0",
+        "-3/2",
+        "0",
+        "0",
+        "0"
+      ],
+      "Euler_multiplier": "2",
+      "Euler_digest": "534a98ca3bb49348b781c11cc567531b911e5d4927aa095a5c24f55eb545b954",
+      "full_Jacobi_and_both_Pfaffians_zero": true
+    },
+    "Z6": {
+      "parameters": [
+        "B",
+        "s"
+      ],
+      "coordinates": [
+        "-48*s**2",
+        "B",
+        "0",
+        "-4*s",
+        "0",
+        "s",
+        "0",
+        "0"
+      ],
+      "Euler_multiplier": "2",
+      "Euler_digest": "ff034eba4459d7d038f9a646810090422e90412b1cac5a8b5c9e6abfd7d5525e",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": false,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 2
+    },
+    "Z7": {
+      "parameters": [
+        "B"
+      ],
+      "coordinates": [
+        "-3*B",
+        "B",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "-1/4",
+        "0"
+      ],
+      "Euler_multiplier": "4",
+      "Euler_digest": "6f9f94f7093ebe16d417e98635e9654bed74626ffbbbe662bc4f881ea3d6a765",
+      "full_Jacobi_and_both_Pfaffians_zero": true
+    },
+    "Z8": {
+      "parameters": [
+        "B",
+        "s"
+      ],
+      "coordinates": [
+        "0",
+        "B",
+        "0",
+        "-2*s",
+        "0",
+        "s",
+        "-4*s**3/(2*B*s + 16*s**3 + 1)",
+        "0"
+      ],
+      "Euler_multiplier": "4*B*s + 32*s^3 + 2",
+      "Euler_digest": "0280b5ee79098cabfa717088feab048433cf1c0c0e9699aedabfa3f367a05835",
+      "full_Jacobi_and_both_Pfaffians_zero": true
+    },
+    "Z9": {
+      "parameters": [
+        "B",
+        "s"
+      ],
+      "coordinates": [
+        "0",
+        "B",
+        "0",
+        "0",
+        "0",
+        "s",
+        "4*s**3/(2*B*s + 3)",
+        "0"
+      ],
+      "Euler_multiplier": "4*B*s + 6",
+      "Euler_digest": "8b456e65dafac2466f63e6cb5f61b37aa0547e3e73e343fdded57073df17da72",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": false,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 2
+    },
+    "P1": {
+      "parameters": [
+        "e",
+        "t"
+      ],
+      "coordinates": [
+        "-3*t**5 - 2*t**2",
+        "(-2*t**3 - 3)/t",
+        "t**3",
+        "t",
+        "3*t**3/2",
+        "3*t/2",
+        "e",
+        "t**4"
+      ],
+      "Euler_multiplier": "2*t",
+      "Euler_digest": "48d34729ca1c5bf3f4355f2cd0274ac6e4b1428ec3584115e3eaede88764b524",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 1
+    },
+    "P2": {
+      "parameters": [
+        "n",
+        "t"
+      ],
+      "coordinates": [
+        "(3*n**2 + n*t**3 - 3*n - t**3)/(2*t)",
+        "(-n**2 - 3*n*t**3 + n + 3*t**3)/(2*n*t)",
+        "n",
+        "t",
+        "-n",
+        "-t",
+        "-n/(2*n + 2)",
+        "n*t"
+      ],
+      "Euler_multiplier": "4*n^2*t + 4*n*t",
+      "Euler_digest": "306b597298ad71a7966024d6483019909a9579509c2041f1fa1d2be00832f82e",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 1
+    },
+    "P3": {
+      "parameters": [
+        "H",
+        "t"
+      ],
+      "coordinates": [
+        "-2*H*t**5 - 2*t**2",
+        "(-2*H - 2*t**3)/t",
+        "t**3",
+        "t",
+        "H*t**3",
+        "H*t",
+        "-t**3/(2*t**3 + 2)",
+        "t**4"
+      ],
+      "Euler_multiplier": "2*t^4 + 2*t",
+      "Euler_digest": "dafc58ce9c9585a690a2ff58687e95b2fcefc1f914174070eb32f2fea35be489",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 1
+    },
+    "P6": {
+      "parameters": [
+        "B",
+        "t"
+      ],
+      "coordinates": [
+        "B*t**3 + 2*t**5 - 2*t**2",
+        "B",
+        "t**3",
+        "t",
+        "0",
+        "0",
+        "3*t**3/(4*B*t + 2*t**3 - 6)",
+        "t**4"
+      ],
+      "Euler_multiplier": "4*B*t + 2*t^3 - 6",
+      "Euler_digest": "aa7034d4e25a3fd20ad0928b59cdde3754be3505ef9704c293a470f0337f141e",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 1
+    },
+    "E1": {
+      "parameters": [
+        "r",
+        "s"
+      ],
+      "coordinates": [
+        "-2*r**2*s - 2*r",
+        "(-2*r**2 - 2*s)/r",
+        "0",
+        "0",
+        "r*s",
+        "s",
+        "0",
+        "r**2"
+      ],
+      "Euler_multiplier": "r",
+      "Euler_digest": "df79ea6186681eb325cd3911b1b49a1733b29e4cf951e8327cc6e30149b3f855",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 1
+    },
+    "E2": {
+      "parameters": [
+        "B",
+        "s"
+      ],
+      "coordinates": [
+        "64*B*s**3 + 1536*s**5 - 24*s**2",
+        "B",
+        "0",
+        "0",
+        "16*s**3",
+        "s",
+        "0",
+        "256*s**4"
+      ],
+      "Euler_multiplier": "2",
+      "Euler_digest": "ac318160b0516106029fd2b2c44071d6c001b724e45be5b994d2f4acf61d44a7",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 1
+    },
+    "E3": {
+      "parameters": [
+        "B",
+        "z"
+      ],
+      "coordinates": [
+        "B",
+        "B",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "z"
+      ],
+      "Euler_multiplier": "2",
+      "Euler_digest": "8c0a174e1305ee424212cab03b7e9725dbf2f6da3a35d662feafbd575f860422",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 3
+    },
+    "E4": {
+      "parameters": [
+        "n",
+        "t"
+      ],
+      "coordinates": [
+        "(5*n**2 + 16*n*t**3 - 5*n - 4*t**3)/(3*t)",
+        "(-n**2 - 20*n*t**3 + n + 5*t**3)/(3*n*t)",
+        "n",
+        "t",
+        "-3*n/2",
+        "-3*t/2",
+        "0",
+        "4*n*t"
+      ],
+      "Euler_multiplier": "6*n*t",
+      "Euler_digest": "d5789873af1c5e0cee4af541095d211df9faa317a972c398a220906b77df20cf",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 1
+    },
+    "E5": {
+      "parameters": [
+        "B",
+        "t"
+      ],
+      "coordinates": [
+        "27*B*t**3/125 + 567*t**5/3125 - 21*t**2/25",
+        "B",
+        "9*t**3/25",
+        "t",
+        "-9*t**3/250",
+        "-t/10",
+        "0",
+        "81*t**4/625"
+      ],
+      "Euler_multiplier": "6250",
+      "Euler_digest": "3a788c3e4c7439dc846c26cc8da9e8f4a363102a47f8fd265ca6aeab293ea48f",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 1
+    },
+    "E6": {
+      "parameters": [
+        "B",
+        "t"
+      ],
+      "coordinates": [
+        "-B*t**3 - t**5 - t**2",
+        "B",
+        "t**3",
+        "t",
+        "-t**3/2",
+        "-t/2",
+        "0",
+        "t**4"
+      ],
+      "Euler_multiplier": "2",
+      "Euler_digest": "7990773e2d110947b35109e4bc11aaf6b8edb2c1a1734f98d3e4566e08044d38",
+      "full_Jacobi_and_both_Pfaffians_zero": true
+    },
+    "E7": {
+      "parameters": [
+        "H",
+        "t"
+      ],
+      "coordinates": [
+        "-2*H**5*t**5 + 4*H**4*t**5 - 3*H**3*t**5 + H**2*t**5 - 2*H**2*t**2 - H*t**5/8 + 2*H*t**2 - t**2/2",
+        "(-16*H**4*t**3 + 32*H**3*t**3 - 24*H**2*t**3 + 8*H*t**3 - 16*H - t**3)/(8*H**2*t - 8*H*t + 2*t)",
+        "H**2*t**3 - H*t**3 + t**3/4",
+        "t",
+        "H**3*t**3 - H**2*t**3 + H*t**3/4",
+        "H*t",
+        "0",
+        "H**4*t**4 - 2*H**3*t**4 + 3*H**2*t**4/2 - H*t**4/2 + t**4/16"
+      ],
+      "Euler_multiplier": "64*H^2*t - 64*H*t + 16*t",
+      "Euler_digest": "c862d8964a19381796063d6a8c994a9aaecb010494e8556539d8cdc2f1ecf38a",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 1
+    },
+    "E8": {
+      "parameters": [
+        "r",
+        "t"
+      ],
+      "coordinates": [
+        "-3*r**2*t + 2*r",
+        "(2*r**2 - 3*t)/r",
+        "r*t",
+        "t",
+        "-r*t/2",
+        "-t/2",
+        "0",
+        "r**2"
+      ],
+      "Euler_multiplier": "2*r",
+      "Euler_digest": "9f878b133ea1fbfc86d4055213f97b821bd54d1c018ce14c5d7315122ab6e272",
+      "full_Jacobi_and_both_Pfaffians_zero": true,
+      "mirror_preserves_Euler_closure": true,
+      "order_three_preserves": true,
+      "polar_nonzero_equation": 3
+    },
+    "POL": {
+      "parameters": [
+        "B",
+        "n",
+        "t"
+      ],
+      "coordinates": [
+        "(-B*n*t - n*t**3 - n)/t",
+        "B",
+        "n",
+        "t",
+        "-n/2",
+        "-t/2",
+        "(n - t**3)/(2*B*t + 4*t**3 - 2)",
+        "n*t"
+      ],
+      "Euler_multiplier": "2*B*t^2 + 4*t^4 - 2*t",
+      "Euler_digest": "e35610f1b86df52d3d562585b0e40c2d9d764c8915d4bb1b70c24ba3fb69b6b4",
+      "full_Jacobi_and_both_Pfaffians_zero": true
+    }
+  }
+}

@@ -1,0 +1,66 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.75
+\subsection{十三次元軌道を動かして作るPoisson直線族}
+\label{subsec:fivefold-omega8-p3}
+
+\begin{proposition}\label{prop:fivefold-omega8-p3}
+命題\ref{prop:fivefold-omega8-surfaces}の $\mathsf P_3$ に対し、
+$C(\mathsf P_3)$ は全Poissonスキームの十五次元以上の既約成分に
+真に含まれる。この包含先は垂直条件の外に一般点を持つように取れる。
+\end{proposition}
+
+\begin{proof}
+$\mathsf P_3$ で $\kappa=t=2$ と固定し、$r=h/n=s/t$ を動かす。
+$q=1$ の正模型における曲線は
+\begin{align*}
+ c=d=u=v&=0,\qquad n=8,\quad h=8r,\quad s=2r,\quad z=16,\\
+ A&=-64r-8,\qquad B=-8-r,\qquad e=-4/9,\quad f=-8/9,\\
+ a&=(65r+16)/2,\qquad y=16(r^2+2r+2)
+\end{align*}
+となる。復元した双ベクトル $\pi(r)$ は $r$ について次数四である。
+$\pi(2)$ の $H$ 軌道は十三次元なので、十四次元の $C(\mathsf P_3)$ を
+覆うためにこの曲線方向も使う。
+
+Lie基底を $L_0,\ldots,L_{14}$ とし、
+\[
+ X(r)=-8rL_8-4rL_9+L_{10}+2L_{11}
+\]
+と置く。もう一つのベクトル場 $Y(r)$ を次の線形計算で選ぶ。
+$r^j\mathcal L_{L_i}\pi(r)$ の係数列を
+$0\le j\le3,\ 0\le i\le14$ の辞書式順序で並べる。
+行はチャート上の外積基底、チャート単項式と $r$ の次数で添字付ける。
+六十列の階数は五十四である。各従属列から先行する独立列による表示を引き、
+こうして得た関係 $(b_{ji})$ のうち、ある $b_{j,14}$ が非零となる最初のものを取る。
+\[
+ Y(r)=\sum_{j,i}b_{ji}r^jL_i,\qquad
+ \sum_j b_{j,14}r^j=(2r-1)(2r+3)/90 .
+\]
+両場は $\pi(r)$ を保存する。$\beta(r)=X(r)\wedge Y(r)$ と置くと、
+チャートで全係数を計算して $\Q[r]$ 上の恒等式
+\[
+       [\pi,\pi]=[\pi,\beta]=[\beta,\beta]=0
+\]
+を得る。従って $\pi(r)+\lambda\beta(r)$ は全パラメータでPoissonとなる。
+
+$\pi(2)$ における $H$ 軌道微分を $O$ とする。全係数での階数は
+\[
+   \rank O=13,\qquad
+   \rank(O,\pi'(2))=14,\qquad
+   \rank(O,\pi'(2),\beta(2))=15
+\]
+である。第二の等式から $\pi(r)$ の $H$ 飽和閉包は十四次元以上であり、
+補題\ref{lem:fivefold-omega8-descent}の既約性と次元により
+$C(\mathsf P_3)$ に等しい。第三の等式は
+\[
+ H\times\A^2\longrightarrow\Pois(Y_5),\qquad
+ (g,r,\lambda)\longmapsto g\cdot\bigl(\pi(r)+\lambda\beta(r)\bigr)
+\]
+の $(1,2,0)$ での微分階数を与える。この像の閉包は既約で十五次元以上であり、
+$\lambda=0$ の部分から $C(\mathsf P_3)$ 全体を含む。
+さらに $\pi(2)+\beta(2)$ の原点評価で二つの垂直Pfaffianは
+順に $5/72,5/36$ である。よってこの閉包を含む任意の全既約成分が
+主張を満たす。
+\end{proof}
+
+\path{scripts/verify_fivefold_omega8_p3.py} は係数曲線から二つのベクトル場を
+再現し、三つの括弧、軌道微分への列の追加、原点評価を有理数上で検査する。

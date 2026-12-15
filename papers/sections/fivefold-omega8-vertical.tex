@@ -1,0 +1,110 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.75
+\subsection{垂直条件を満たす全成分の定数点での分類}
+\label{subsec:fivefold-omega8-vertical}
+
+\begin{theorem}\label{thm:fivefold-omega8-vertical}
+五様体の全Poissonスキームで評価像が $\Omega_8$ となる既約成分は
+定理\ref{thm:fivefold-omega8-exhaustion}の五成分および次の六成分で尽きる。
+十一成分はいずれも有理である。表の一般長は全Poissonスキームでの値であり、
+枝数は $q_*$ における各被約成分の形式枝数である。
+\[
+\begin{array}{c|c|c|c|c}
+ S&\dim C(S)&\dim H\pi_{\mathrm{gen}}&\text{一般長}&\text{枝数}\\\hline
+ \mathsf Z_2,\mathsf Z_4&14&14&3&2\\
+ \mathsf Z_6&14&14&1&2\\
+ \mathsf P_2,\mathsf E_2,\mathsf E_4&14&14&1&1
+\end{array}
+\]
+従って $q_*$ を通って垂直条件を満たす全Poisson成分は正確に十五個であり、
+同条件を満たす全完成環の形式枝は正確に二十二本である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{十六曲面の判定.}
+補題\ref{lem:fivefold-omega8-descent}より支配成分は二十二個である。
+そのうち十五次元以上の六つについては、
+$D_{\mathrm{pol}}$ が命題\ref{prop:fivefold-omega8-p1}により全成分ではなく、
+残る五つが全成分である。
+十四次元の場合、系\ref{cor:fivefold-omega8-small-orbits}の表示は
+$j=-1,4$ の順に $\mathsf Z_2,\mathsf Z_4$ と一致する。
+定理\ref{thm:fivefold-omega8-small-orbits}によりこれらは一般長三の全成分である。
+命題\ref{prop:fivefold-omega8-samples}で残る四つの全成分を得た。
+他の十曲面は次の通り全て除かれる。
+\[
+\begin{array}{l|l}
+ \text{曲面}&\text{排除に用いた結果}\\\hline
+ \mathsf Z_3,\mathsf Z_9,\mathsf P_1,\mathsf P_6,\mathsf E_5&
+       \text{命題\ref{prop:fivefold-omega8-transverse}}\\
+ \mathsf P_3&\text{命題\ref{prop:fivefold-omega8-p3}}\\
+ \mathsf E_1,\mathsf E_7&\text{命題\ref{prop:fivefold-omega8-e17}}\\
+ \mathsf E_3,\mathsf E_8&\text{命題\ref{prop:fivefold-omega8-tori}}
+\end{array}
+\]
+従って評価像 $\Omega_8$ での全成分の数は $5+6=11$、枝数は $6+9=15$ である。
+
+\paragraph{六成分の有理性.}
+命題\ref{prop:fivefold-omega8-graphs}と同様に
+$K=\C(\Omega_8)$ 上の一般ファイバーを扱う。
+三つの加法群方向は同命題の平均射影で独立な三変数として降下するので、
+残りの三次元の切片を調べる。
+以下、文字は特に断らない限り Euler 倍率を戻した座標である。
+
+$\mathsf Z_2,\mathsf Z_4,\mathsf Z_6$ の三曲面では、
+$K_2$ 上で分かれた片方について $q,s,B$ が双有理座標になる。
+実際、$q$ で割ると $s/q,B/q$ は独立な二変数である。
+この片を保つ降下作用は三座標に半線形に作用する。
+従って $K_2$ 上有理であり、定理\ref{thm:fivefold-omega8-exhaustion}の
+$C(M_0)$ と同じく全成分は $\C$ 上有理である。
+
+$\mathsf P_2,\mathsf E_4$ では順に $b=1,2$ と置く。
+四座標 $q,z,n,t$ への射影は三次元二次錐
+\[
+                         qz=b^2nt
+\]
+との双有理写像である。$q=1$ のときの自由変数が $n,t$ だからである。
+四座標の線形空間と二次錐は降下作用で保たれる。
+さらに $q=bn,\ z=bt$ で定義される二次元線形部分空間も保たれる。
+実際、対合は二式を交換し、三乗根は各式の両辺を同じ指標で変換する。
+従って降下後の二次錐は底体上の非零正則点を持つ。
+その点からの射影で底体上有理となる。
+
+最後に $\mathsf E_2$ では $x=4s/q$ と置くと
+\[
+      h=x^3q/4,\qquad z=x^4 q,\qquad
+      A=x^3B+\tfrac32(x^5-x^2)q
+\]
+であり、$x,q,B$ が双有理座標である。
+$x$ には対合が $x\mapsto1/x$、三乗根が $x\mapsto\rho^{-1}x$
+で作用し、Euler倍率は自明に作用する。
+この射影直線上の二元は
+\[
+ \begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ \begin{pmatrix}\rho&0\\0&\rho^2\end{pmatrix}
+\]
+に持ち上がる。行列は位数六の二面体群の関係式を満たすので、
+射影作用の群からの持上げが得られる。
+従って降下作用も二次元ベクトル空間の半線形作用に持ち上がり、
+降下後の直線は $\PP^1_K$ である。残る二座標 $(q,B)$ は
+対合で $(z,A)$ に移るから、表示式より $x$ の有理関数を係数として線形に変わる。
+三乗根とEuler倍率も線形である。そこでこの直線の関数体上で
+再びベクトル空間の降下を使えば、切片が $K$ 上有理と分かる。
+$K$ 自身が $\C$ 上純超越なので、これで六成分の有理性が従う。
+
+\paragraph{他の二つの評価像との合計.}
+系\ref{cor:fivefold-qstar-pf-images}と
+定理\ref{thm:fivefold-qstar-xi-exhaustion}、\ref{thm:fivefold-omega7-exhaustion}により、
+$q_*$ を通る垂直条件下の全成分は、評価像が $\Xi_6,\Omega_7$ のものを
+それぞれ一つ、三つ加えれば尽きる。
+定理\ref{thm:fivefold-qstar-pf-exhaustion}での枝数を合わせると
+\[
+\begin{array}{c|rrr|r}
+ \mathrm{ev}_o(C)&\Xi_6&\Omega_7&\Omega_8&\text{合計}\\\hline
+ \text{大域成分数}&1&3&11&15\\
+ \text{形式枝数}&1&6&15&22
+\end{array}
+\]
+を得る。全完成環の極小素への垂直条件はその縮約に対する条件と同値である。
+ここでいう枝は全Poissonスキームの枝であり、
+垂直条件付き閉スキームそのものの全ての枝を数えたものではない。
+\end{proof}

@@ -1,0 +1,100 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.75
+\subsection{垂直条件付きスキームの支配成分}
+\label{subsec:fivefold-omega8-descent}
+
+第\ref{sec:fivefold-qstar-pf-large}節の閉スキーム $\mathcal P_{\mathrm v}$ を用いる。
+この節で支配成分とは、その被約既約成分のうち評価像が $\Omega_8$ に等しいものをいう。
+命題\ref{prop:fivefold-omega8-surfaces}の十六曲面の一つを $S$ とし、
+$C(S)$ を、その表示で $\kappa$ も動かして復元した双ベクトルの
+$H$ 飽和の被約閉包とする。$\mathsf Z_j,\mathsf P_j,\mathsf E_j$ の添字は
+曲面の表を参照し、他節の全成分の記号と区別する。
+
+\begin{lemma}\label{lem:fivefold-omega8-descent}
+支配成分はちょうど二十二個あり、その幾何一般ファイバーに現れる既約成分の
+総数は二十八である。内訳を次表に示す。
+\[
+\begin{array}{l|c|c|c}
+ \text{支配成分}&\dim&\text{個数}&
+     \text{各幾何一般ファイバーの成分数}\\\hline
+ C^\Omega_{18}, C^q_{17}, C^{E,2}_{16}&18,17,16&3&1\\
+ C(M_1),D_{\mathrm{pol}}&15&2&1\\
+ C(M_0)&15&1&2\\
+ C(\mathsf Z_j)&14&5&2\\
+ C(\mathsf P_j),C(\mathsf E_j)&14&11&1
+\end{array}
+\]
+最終列の値は各支配成分自身の $q_*$ での形式枝数にも等しい。
+これら二十二個のうち全Poissonスキームでも既約成分となるものを以下で判定する。
+\end{lemma}
+
+\begin{proof}
+\paragraph{一般ファイバーの成分の復元.}
+$K=\C(\Omega_8)$ とする。$\mathcal P_{\mathrm v}$ は $H$ 不変であり、
+その被約既約成分は連結な $H$ で保たれる。
+底の零でない元による局所化により、支配成分は $K$ 上の一般ファイバーの
+既約成分に一対一に対応する。従って幾何一般ファイバーの既約成分に対する
+$\operatorname{Gal}(\overline K/K)$ の軌道を数えればよい。
+実際、有限Galois拡大で全ての幾何既約成分を定義でき、
+一軌道の和集合は底へ降下する。これが二つの真の閉部分の和なら、
+引き戻して軌道の推移性に反する。
+
+命題\ref{prop:fivefold-omega8-model}に従い、
+幾何一般点を $P_\kappa$ に移し、三つの加法群を除く。
+$H_o$ によるこの移動とその逆は支配成分を保つ。
+各支配成分の切片は、その次元から十一を引いた純次元を持つ。
+また切片の既約成分は正模型自体の既約成分である。
+これで評価を固定した後の真部分集合が、さらに別の支配成分を与える可能性を除ける。
+
+$q\ne0$ 上では Euler 倍率と $q=1$ の切片の積となる。
+したがってこの開集合に会う正模型の既約成分は
+$P_{\mathrm{pol}}$ と十六曲面に倍率を戻した閉包で尽きる。
+$z\ne0$ の部分は対合で覆える。両方の開集合に会うものは
+$P_{\mathrm{pol}}$ と $\mathsf P_j,\mathsf E_j$ であり、どれも個々に対合で保たれる。
+残る $\mathsf Z_j$ の五つは $z=0$ に含まれ、その五つの鏡像は
+$q=0$ に含まれるので別の成分である。
+
+一方、$q=z=0$ に含まれるものは
+定理\ref{thm:fivefold-omega8-exhaustion}の五つの全成分から来る六つで尽きる。
+実際、これらは式\eqref{eq:fivefold-qstar-pf-evaluation}により支配成分から来る。
+残りの可能性は命題\ref{prop:fivefold-omega8-central}、
+系\ref{cor:fivefold-omega8-rankone-limits}とその鏡像によれば
+Euler倍率を戻しても二次元以下の四族とその鏡像だけである。
+この場合の支配成分は十三次元以下となるが、
+系\ref{cor:fivefold-omega8-rankone-small}により
+各点で十四次元以上の $H$ 軌道を持ち矛盾する。
+この議論に必要なのは支配成分の $H$ 不変性だけである。
+
+\paragraph{降下と二枝の条件.}
+以上の成分は正規化後の表示では全て $\C(\kappa)$ 上で定義され、
+$\kappa\in K$ である。従って降下作用による置換は
+標準化に用いた座標変換とそのGalois共役との差から生じる。
+命題\ref{prop:fivefold-omega8-model}の加法群と Euler 倍率は連結なので
+置換を生じない。位数三の元は命題\ref{prop:fivefold-omega8-surfaces}の
+各曲面を保ち、水平二直線を交換する元のみが
+$\mathsf Z_j$ とその鏡像を交換する。
+水平判別式 $\Delta$ は $K$ で平方でないのでこの交換は実際に起こり、
+二つは $K_2=K(\sqrt\Delta)$ 上で個別に定義される。
+$q=z=0$ の場合の同じ判定は定理\ref{thm:fivefold-omega8-exhaustion}で行った。
+従って表の軌道を得る。
+
+各曲面からの飽和閉包 $C(S)$ は、対応する支配成分と一致する。
+実際、一般の $\kappa$ での復元像はその支配成分に入る。
+これは幾何一般点を $P_\kappa$ に移す作用の不変性から従い、
+表示の定義される全域へ閉性で延びる。
+逆に復元像の飽和は幾何一般ファイバーの当該成分に稠密な部分を含む。
+倍率と三つの加法群、および必要なら鏡像も飽和に含まれるからである。
+$D_{\mathrm{pol}}$ も同様である。
+
+幾何一般ファイバーが整のときは
+補題\ref{lem:fivefold-graded-completion-branches}と底の正規性を使う。
+二成分のときは $K_2$ が二成分を分ける最小の拡大であり、
+各々がその上で幾何整である。
+$q_*$ では $\Delta$ が単元なので完成した底の分数体は $K_2$ を含む。
+従って定理\ref{thm:fivefold-omega8-exhaustion}の次数別直積の証明が
+そのまま適用できて、二枝となる。
+\end{proof}
+
+この補題により、評価像 $\Omega_8$ の全Poisson成分について、
+十三次元以下は既に除かれた。十四次元の場合には十六候補を
+各々の稠密部分で検査すれば十分である。

@@ -1,14 +1,16 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-14 / v0.74。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.75。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 評価ファイバーの次元と既知の成分との比較
+
+[Ω₈ を支配する全次元の分類](fivefold_omega8_vertical.md) では DKM24 の全自己同型群に非零倍率を加えた作用を用いた。垂直条件下の十六曲面のうち、[E₁ と E₇](fivefold_omega8_e17.md) は多項式曲面上の正則点、[E₃ と E₈](fivefold_omega8_tori.md) はトーラス固定点での横断環を使い、[二次元トーラスの固定部分から来る既知成分](fivefold_torus_exhaustion.md) に同定した。新たな六成分は全126方向の Jacobi 微分と、必要な二例では二次障害も用いて確認した。固定部分の既約分解だけから全成分性は従わない。新たな六成分の文献上の初出は未確認である。
 
 [Ω₈ の一般評価](fivefold_omega8_exhaustion.md) では第二 E 型と第三 pencil の二成分について、支配族から得ていた幾何一般ファイバーの単有理性を、[線形座標の降下](fivefold_omega8_graphs.md) で有理性に強めた。[二つの開軌道](fivefold_omega8_open.md) は全126方向の接次元と安定化 Lie 代数の行列階数で認識できる。一般の安定化群が一次元の単冪群を単位成分に持つので、[二次元トーラスによる分類](fivefold_torus_exhaustion.md) と両立する。一方、[別の十五次元族](fivefold_omega8_p1.md) の一般安定化群は二次元トーラスを含み、既知の固定部分の二成分に帰属する。全体の成分数は依然として下界である。外部文献での新規性は未確認である。
 
 [Ω₇ 上の尽性](fivefold_omega7_exhaustion.md) では七次元の定数軌道の逆像から三成分を再構成した。既知の [三成分の一般軌道次元と全接次元](fivefold_qstar_unipotent.md) により、開軌道上の三つの六次元の切片を同定できる。[完成環の表示](fivefold_omega7_gluing.md) は各成分を被約にして求めたもので、全 Poisson スキームの第二成分の一般長二と両立する。第一の枝の重複度計算には高さ二の極大小行列式に対する Hilbert–Burch の定理を用いた。外部の成分分類は仮定しておらず、この尽性の文献上の新規性は未確認である。
 
-[垂直条件下の七成分](fivefold_qstar_pf_exhaustion.md) の判定には、DKM24 の自己同型群の記述と整合する根基射影、および本研究の [定数交叉とその群作用](fivefold_e_zero_constants.md) を使う。[Ξ₆ の一意性](fivefold_qstar_xi_exhaustion.md) はこの射影のチャート上で九つの小行列式を追加して証明した。垂直条件を除くと [既知の十七次元成分](fivefold_seventeen_evaluation.md) に評価固定後八次元の例があり、条件の範囲を確認できる。これらの尽性の文献上の新規性は未確認である。
+[垂直条件下で特殊評価ファイバーが八次元以上の七成分](fivefold_qstar_pf_exhaustion.md) の判定には、DKM24 の自己同型群の記述と整合する根基射影、および本研究の [定数交叉とその群作用](fivefold_e_zero_constants.md) を使う。[Ξ₆ の一意性](fivefold_qstar_xi_exhaustion.md) はこの射影のチャート上で九つの小行列式を追加して証明した。垂直条件を除くと [既知の十七次元成分](fivefold_seventeen_evaluation.md) に評価固定後八次元の例があり、条件の範囲を確認できる。これらの尽性の文献上の新規性は未確認である。
 
 [大きな評価ファイバーの分類](fivefold_qstar_six_dimensional.md) は、既知の九つの大域成分のうち、第一と第二の E 型を [零固有値層での交叉](fivefold_e_zero_components.md) から、第二 E 型の八次元の評価固定成分を [二次元トーラス固定部の分類](fivefold_torus_exhaustion.md) から同定した。第二 E 型の九次元部分は第一 E 型に入り、全評価ファイバーの独立の既約成分としては数えない。評価固定後の被約台と固定前の形式枝を区別した結果で、外部文献の新たな分類定理は仮定していない。今回の尽性の文献上の新規性は未確認である。
 

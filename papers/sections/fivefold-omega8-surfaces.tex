@@ -1,0 +1,193 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.75
+\subsection{端の座標を固定した切片の十六曲面}
+\label{subsec:fivefold-omega8-surfaces}
+
+命題\ref{prop:fivefold-omega8-polar}で残った低次元部分を決定する。
+引き続き $P_\kappa$ における正模型の幾何一般ファイバーを扱う。
+
+\begin{proposition}\label{prop:fivefold-omega8-surfaces}
+$q=1$ の切片の被約既約成分は、式\eqref{eq:fivefold-omega8-polar}の
+三次元のグラフの閉包と、以下に表示する十六個の有理曲面
+\[
+  \mathsf Z_2,\mathsf Z_3,\mathsf Z_4,\mathsf Z_6,\mathsf Z_9,\qquad
+  \mathsf P_1,\mathsf P_2,\mathsf P_3,\mathsf P_6,\qquad
+  \mathsf E_1,\mathsf E_2,\mathsf E_3,\mathsf E_4,\mathsf E_5,\mathsf E_7,\mathsf E_8
+\]
+で尽きる。Euler倍率を戻すと、位数三の元は各閉包を保ち、
+$\iota$ は $P_{\mathrm{pol}}$ と $\mathsf P,\mathsf E$ の各閉包を保つ。
+従って正模型で $q\ne0$ または $z\ne0$ に会う被約既約成分は、
+四次元の $P_{\mathrm{pol}}$ と、上の十六曲面および五つの $\mathsf Z$ の鏡像から
+得る三次元の二十一成分である。
+\end{proposition}
+
+\paragraph{曲面の表示.}
+記号は各グラフの閉包を表す。分数は分母が消えない開集合で読む。
+$q=1$ での座標を $(A,B,n,t,h,s,\varepsilon,z)$ とし、
+$e=(\kappa-1)\varepsilon$ と置く。残りは命題\ref{prop:fivefold-omega8-polar}の
+証明中の消去式で一意に定まる。特に $c=d=u=v=0,\ f=et,\ y=nt+2ns+hs+z$ である。
+以下、$m=t^3$ とし、$nt\ne0$ のとき $h=Hn,\ s=Ht$ と書く。
+この $H$ は比を表す局所記号である。
+
+$\mathsf Z$ では $n=h=z=0$ とし、$B,s$ を自由に取る。
+\[
+\begin{array}{c|rrr}
+ &t&A&\varepsilon\\\hline
+ \mathsf Z_2&-s&0&0\\
+ \mathsf Z_3&2s&0&0\\
+ \mathsf Z_4&4s&0&0\\
+ \mathsf Z_6&-4s&-48s^2&0\\
+ \mathsf Z_9&0&0&4s^3/(2Bs+3)
+\end{array}
+\]
+$\mathsf P$ では $z=nt$ とする。
+\[
+\renewcommand{\arraystretch}{1.45}
+\begin{array}{c|c|ccccc}
+ &\text{自由変数}&n&H&B&A&\varepsilon\\\hline
+ \mathsf P_1&t,\varepsilon&m&3/2&-\frac{2m+3}{t}&-(3m+2)t^2&\varepsilon\\
+ \mathsf P_2&n,t&n&-1&\frac{(1-n)(n+3m)}{2nt}&4(1-n)t^2-3Bn&-\frac{n}{2n+2}\\
+ \mathsf P_3&H,t&m&H&-\frac{2(m+H)}{t}&-2(mH+1)t^2&-\frac{m}{2m+2}\\
+ \mathsf P_6&B,t&m&0&B&2(m-1)t^2+Bm&\frac{3m}{4Bt+2m-6}
+\end{array}
+\]
+$\mathsf E$ では $\varepsilon=0$ とする。まず $n=t=0$ の三曲面は次の通りである。
+\[
+\begin{array}{c|c|ccccc}
+ &\text{自由変数}&h&s&z&B&A\\\hline
+ \mathsf E_1&r,s&rs&s&r^2&-2(r^2+s)/r&-2r(rs+1)\\
+ \mathsf E_2&B,s&16s^3&s&256s^4&B&4hB+6zs-24s^2\\
+ \mathsf E_3&B,z&0&0&z&B&B
+\end{array}
+\]
+$\mathsf E_4$ は $n,t$ を自由に取り、
+\[
+ H=-3/2,\quad z=4nt,\quad B=\frac{-20nm+5m-n^2+n}{3nt},
+ \quad A=-5nB-28nt^2+7t^2
+\]
+とする。残る三曲面では $r=n/t,\ z=r^2$ とする。
+\[
+\begin{array}{c|c|cccc}
+ &\text{自由変数}&H&r&B&A\\\hline
+ \mathsf E_5&B,t&-1/10&9t^2/25&B&(21r^2t+9rBt-35r)/15\\
+ \mathsf E_7&H,t&H&(2H-1)^2t^2/4&-2r-2Ht/r&HrBt+(4H-1)t^2/2\\
+ \mathsf E_8&r,t&-1/2&r&2r-3t/r&2r-(3rBt+9t^2)/2
+\end{array}
+\]
+
+\begin{proof}
+\paragraph{必要条件の分割.}
+命題\ref{prop:fivefold-omega8-polar}の証明で得た有理数係数の二十六式を用いる。
+$z=0$ の場合を Z とする。$z\varepsilon\ne0$ なら
+$z=nt,\ h=Hn,\ s=Ht$ である。$2H+1=0$ なら同命題の証明で
+式\eqref{eq:fivefold-omega8-polar}を得ている。$2H+1\ne0$ の場合を P とする。
+
+残る $z\ne0,\ \varepsilon=0$ で $n=t=0$ の場合を J とする。
+$n,t$ のちょうど一方が零という場合は起こらない。
+実際 $ns=ht$ を使い、次の各行で $\varepsilon=0$ と表示の代入を施す。
+各非零式から、指定した単元の因子を除けるだけ除く。表の変数順の
+次数逆辞書式順序で $\Q$ 上の標準基底を計算すると、最終列の式の剰余が零となる。
+\[
+\begin{array}{c|c|c|c|c}
+ \text{代入}&\text{変数}&\text{単元}&\text{基底本数}&\text{剰余が零の式}\\\hline
+ n=h=0 & A,B,s,z,t & z,t &3&t\\
+ t=s=0 & A,B,h,z,n & z,n &3&n\\
+ h=Hn,\ s=Ht&A,B,n,t,H,z&z,n,t&99&(2H+3)(n^2-zt^2)
+\end{array}
+\]
+上二行は単元の消滅を強いる。最終行より $nt\ne0$ の場合は
+$H=-3/2$ の場合 K0 と、$n=rt,\ z=r^2$ の場合 K1 に分けられる。
+
+\paragraph{グラフ閉包による被覆.}
+計算には次の五つの補助グラフも用いる。
+$\mathsf Z_1,\mathsf Z_5,\mathsf Z_7,\mathsf Z_8$ は $z=0$ とし、
+$\mathsf Z_1$ で $A,B$、$\mathsf Z_5,\mathsf Z_7$ で $B$、
+$\mathsf Z_8$ で $B,s$ を自由に取る。
+\[
+\begin{array}{c|cccccc}
+ &n&t&h&s&A&\varepsilon\\\hline
+ \mathsf Z_1&0&0&0&0&A&0\\
+ \mathsf Z_5&1&0&-3/2&0&-5B&0\\
+ \mathsf Z_7&1&0&-1&0&-3B&-1/4\\
+ \mathsf Z_8&0&-2s&0&s&0&-4s^3/(16s^3+2Bs+1)
+\end{array}
+\]
+$\mathsf E_6$ では $B,t$ を自由に取り、
+$\varepsilon=0,\ H=-1/2,\ n=m,\ z=t^4,\ A=-t^5-Bm-t^2$ とする。
+
+各場合で、二十六式に上述の代入を施し、下表の $g$ の各既約因子
+（P の $\varepsilon$ を除く）を各非零式から除けるだけ除く。
+その生成するイデアルを $I$ とする。各グラフの閉包イデアルを求め、
+同じ行でのそれらの共通部分を $J'$ とする。
+具体的には、自由変数を座標の一部とし、他の座標を指定する有理式の
+分母の最小公倍式を $D$ とする。分母を払った式に $UD-1$ を加えて
+$U$ を消去する。$\mathsf E_1$ では $s\ne0$ 上で $r=h/s$ として $h,s$ を
+自由変数にしてよい。この消去で得る素イデアルが閉包イデアルである。
+
+表の変数順の次数逆辞書式順序で計算し、$I\subset J'$ および
+$J'$ の被約標準基底の各元 $F$ に対し
+\[
+                          (gF)^b\in I
+\]
+を剰余で検査する。$N_I,N_{J'}$ はそれぞれの被約標準基底の本数である。
+\[
+\begin{array}{c|c|c|c|rrr}
+ &\text{変数}&g&\text{グラフ}&N_I&N_{J'}&b\\\hline
+ \mathrm Z&A,B,n,t,h,s,\varepsilon&1&\mathsf Z_1,\ldots,\mathsf Z_9&54&21&3\\
+ \mathrm P&A,B,n,t,H,\varepsilon&nt\varepsilon(2H+1)&
+       \mathsf P_1,\mathsf P_2,\mathsf P_3,\mathsf P_6&100&65&1\\
+ \mathrm J&A,B,h,s,z&z&\mathsf E_1,\mathsf E_2,\mathsf E_3&10&11&1\\
+ \mathrm{K0}&A,B,n,t,z&ntz&\mathsf E_4&11&9&1\\
+ \mathrm{K1}&A,B,t,H,r&rt&\mathsf E_5,\mathsf E_6,\mathsf E_7,\mathsf E_8&45&38&2
+\end{array}
+\]
+従って $g\ne0$ 上で $V(I)$ はこれらのグラフ閉包の和集合に一致する。
+切片の座標に戻す写像は各場合で正則なので、閉包の像は像の閉包に含まれる。
+これで各場合の全解が表示した閉包に含まれる。
+
+\paragraph{十分性と補助グラフの吸収.}
+式\eqref{eq:fivefold-omega8-polar}を含む全二十二グラフを検査する。
+この式では稠密開上で
+$\varepsilon=(n-m)/(2(2m+Bt-1))$ として $B,n,t$ を自由に取る。
+重み一の分母の最小公倍式をEuler倍率とし、$y$ にはその二乗を掛ける。
+こうして分母を払うと百六十八式が全て零になる。
+さらに全百二十六係数を復元し、自己括弧と垂直条件の二つのPfaffianが
+$\kappa$ と自由変数の多項式として零であることを検査する。
+稠密開では倍率が非零なので、元のグラフも解であり、解集合の閉性から
+閉包上の全点も解となる。
+
+式\eqref{eq:fivefold-omega8-polar}で $n=-At$ として $t$ を零に近付けると
+$\mathsf Z_1$ を得る。$n=0,\ t=-2s$ とすれば $\mathsf Z_8$ を、
+$n=m$ とすれば $\mathsf E_6$ を得る。また $B$ を極限の自由変数として、
+$\mathsf E_4$ で $n=1-3Bt$、$\mathsf P_2$ で $n=1-2Bt$ と置いて
+$t=0$ に特殊化すると、それぞれ $\mathsf Z_5,\mathsf Z_7$ を得る。
+各特殊化は約分後に一般の自由変数で正則である。
+従って補助グラフの閉包は全て既出の閉包に含まれる。
+
+\paragraph{既約性と対称性.}
+十六グラフはいずれも一般点から自由変数を復元できるので、閉包は有理曲面である。
+$z,\varepsilon$ の消滅の有無で三群を区別できる。
+$\mathsf Z$ の五曲面は $t/s$、$\mathsf P$ の四曲面は $H$ の値またはその非定数性で
+区別できる。$\mathsf E$ では $n=t=0$ の三曲面を $s$ と $h-16s^3$ の
+消滅の有無で、残りを $H$ で区別できる。どの曲面でも
+$2h+n,\ 2s+t,\ z-nt$ の少なくとも一つは恒等的には消えないので
+三次元のグラフの閉包にも含まれない。
+
+命題\ref{prop:fivefold-omega8-model}の二元を作用させ、再び $q=1$ にすると
+$(A,B,n,t,h,s,\varepsilon,z)$ はそれぞれ
+\[
+ \iota\colon z^{-1}(B,A,t,n,s,h,\varepsilon t,1)\quad (z\ne0),
+ \qquad
+ \rho\colon (\rho A,\rho B,n,\rho^2 t,h,\rho^2 s,\varepsilon,\rho^2 z)
+\]
+に移る。各曲面の一般点で、変換後の自由変数を同じ行の式に代入すると
+変換後の全座標を得る。位数三の場合は $\rho^2+\rho+1=0$ を用いる。
+従ってこれらの作用は定義できる各行のEuler倍率を戻した閉包を保つ。
+$P_{\mathrm{pol}}$ は四次元成分の一意性から両元で保たれる。
+$q\ne0$ の開集合は切片と $\mathbb G_m$ の積なので次元は一増える。
+$\mathsf Z$ の五曲面の鏡像だけは一般点で $q=0,\ z\ne0$ となり、
+相異なる五成分を加える。以上で両開集合での主張を得た。
+\end{proof}
+
+\path{scripts/verify_fivefold_omega8_surfaces.py} で各剰余、グラフ上の全条件、
+補助グラフの特殊化と各曲面の対称性を再計算する。

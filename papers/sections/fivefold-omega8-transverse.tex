@@ -1,0 +1,74 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.75
+\subsection{五つの十四次元軌道に横断する多項式曲線}
+\label{subsec:fivefold-omega8-transverse}
+
+\begin{proposition}\label{prop:fivefold-omega8-transverse}
+命題\ref{prop:fivefold-omega8-surfaces}の曲面のうち
+\[
+    S=\mathsf Z_3,\ \mathsf Z_9,\ \mathsf P_1,\ \mathsf P_6,\ \mathsf E_5
+\]
+のそれぞれについて、$C(S)$ は全Poissonスキームの十五次元以上の
+既約成分に真に含まれる。
+\end{proposition}
+
+\begin{proof}
+補題\ref{lem:fivefold-omega8-descent}の十四次元閉集合 $C(S)$ 上で
+$\kappa=2$、$q=1$ の次表の標本を $\pi$ とする。
+$D=[\pi,-]$ は全百二十六方向でのJacobi微分である。
+\[
+\begin{array}{c|c|rr|r|c|r}
+ S &\text{標本の自由変数}&\dim H\cdot\pi&\rank D&j&\lambda&\deg\gamma\\\hline
+ \mathsf Z_3 & B=3,\ s=2 &14&109&105&0&1\\
+ \mathsf Z_9 & B=3,\ s=2 &14&110&105&64/15&3\\
+ \mathsf P_1 & e=2,\ t=2 &14&110&108&0&2\\
+ \mathsf P_6 & B=3,\ t=2 &14&111&106&8/17&3\\
+ \mathsf E_5 & B=3,\ t=2 &14&111&106&0&2
+\end{array}
+\]
+
+\paragraph{横断方向の選び方.}
+Euler基底の番号順に $D$ の列を掃き出す。
+従属列 $j$ ごとに、その列から先行する独立列による表示を引き、
+係数が $E_j$ で一となる核ベクトルを作る。
+これらのうち最初に $T_\pi(H\cdot\pi)$ の外に出るものを $X$ とする。
+その番号 $j$ が表の第五列である。
+例えば $\mathsf Z_3$ では $X=E_{105}+6E_{50}-3E_{48}-2E_{29}$ を得る。
+
+上で選んだ独立列に対応するEuler基底の張る部分空間で
+$D$ を逆にたどり、順に $Y,Z$ を定める。
+五つの標本で次の二式はともに解を持つ。
+\[
+                  DY=[X,X],\qquad DZ=[X,Y].
+\]
+さらに表の $\lambda$ に対し、
+\[
+       [X,Z]=\lambda DZ,\qquad [Y,Y]=[Y,Z]=[Z,Z]=0
+\]
+となる。
+\path{scripts/verify_fivefold_omega8_transverse.py} は有理数上で
+これらの等式を検算する。三つの方向のEuler係数と、後述の曲線の微分を
+軌道方向に加えた行列の非零な十五次小行列式を
+\path{certificates/fivefold_omega8_transverse.json} に記録した。
+
+\paragraph{曲線とその飽和.}
+$\tau$ を変数として
+\[
+   W(\tau)=\pi+\tau X-\tfrac12\tau^2Y,\qquad
+   \gamma(\tau)=(1+\lambda\tau)W(\tau)+\tfrac12\tau^3Z
+\]
+と置く。双ベクトル間の括弧の対称性と上の等式より
+\[
+ [W(\tau),W(\tau)]=-\tau^3 DZ,\qquad
+ [W(\tau),Z]=(1+\lambda\tau)DZ
+\]
+を得る。従って $[\gamma(\tau),\gamma(\tau)]=0$ が多項式として成立する。
+検証器ではこの自己括弧の零次から六次までの全係数も調べる。
+
+$\gamma'(0)=X+\lambda\pi$ であり、$\pi$ はスカラー作用の方向なので、
+$H\times\A^1\to\Pois(Y_5)$、$(g,\tau)\mapsto g\cdot\gamma(\tau)$
+の微分は $(1,0)$ で階数十五である。
+従って像の閉包は既約で十五次元以上である。
+一方、$\pi$ の軌道は十四次元であり、その閉包は $C(S)$ に等しい。
+よって像の閉包を含む任意の全成分が主張を満たす。
+\end{proof}

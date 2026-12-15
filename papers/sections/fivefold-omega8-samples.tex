@@ -1,0 +1,36 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.75
+\subsection{四つの正則な十四次元開軌道}
+\label{subsec:fivefold-omega8-samples}
+
+\begin{proposition}\label{prop:fivefold-omega8-samples}
+$S=\mathsf Z_6,\mathsf P_2,\mathsf E_2,\mathsf E_4$ のそれぞれについて、
+$C(S)$ は全Poissonスキームの既約成分であり、
+正則点からなる十四次元の開 $H$ 軌道を持つ。
+\end{proposition}
+
+\begin{proof}
+$\kappa=2,\ q=1$ で次の四標本を取る。
+$D$ を復元点 $\pi$ における全 Jacobi 微分、$O_H$ を $H$ の軌道微分とする。
+評価の列は $\mathrm{ev}_o O_H$ の階数を表す。
+\[
+\begin{array}{c|c|cccc}
+ S&\text{自由変数}&\dim G\pi&\dim H\pi&\text{評価}&\rank D\\\hline
+ \mathsf Z_6&B=3,\ s=2&14&14&8&112\\
+ \mathsf P_2&n=3,\ t=2&13&14&8&112\\
+ \mathsf E_2&B=3,\ s=2&14&14&8&112\\
+ \mathsf E_4&n=3,\ t=2&14&14&8&112
+\end{array}
+\]
+\path{scripts/verify_fivefold_omega8_samples.py} は分母が消えないことを確かめ、
+各標本で復元した全係数から自己括弧、二つの垂直Pfaffianの消滅と
+表の階数を有理数上で検査する。
+微分の非零小行列式は
+\path{certificates/fivefold_omega8_samples.json} に収めた。
+
+補題\ref{lem:fivefold-omega8-descent}により軌道閉包は対応する $C(S)$ と
+同次元であり、両者は一致する。また全接次元は $126-112=14$ である。
+従って標本は全スキームの正則点であり、
+$C(S)$ がこの点を通る唯一の全成分である。
+四つの開軌道の相異性も同補題により従う。
+\end{proof}

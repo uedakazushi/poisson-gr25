@@ -1,0 +1,128 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.75
+\subsection{評価像が八次元で一般長が三の二つの十四次元成分}
+\label{subsec:fivefold-omega8-small-orbits}
+
+命題\ref{prop:fivefold-omega8-rankone}の二つの一変数族
+$T^{(0)}_4,T^{(0)}_{-1}$ を考える。
+$j\in\{4,-1\}$ とし、正模型の座標を
+\[
+       h=1,\qquad n=j,\qquad A=r,\qquad a=-r/2
+\]
+とする。残りの座標は零である。$m=j+3$ と置くと、復元した双ベクトルは
+\begin{equation}\label{eq:fivefold-omega8-small-orbits}
+\begin{aligned}
+ \pi_j(\kappa,r)={}&P_\kappa+r(E_{67}-E_{29}/2)
+             +3m^2E_2-jmE_{17}\\
+ &+m(E_{25}+E_{28}+E_{30}+2E_{61}-3E_{66})\\
+ &+\big((1-j)\kappa+2(j+1)\big)E_{32}
+        -E_{51}+(j+2)E_{53}\\
+ &+E_{69}+(j+1)E_{83}-jE_{89}+E_{94}.
+\end{aligned}
+\end{equation}
+この表示は全ての $\kappa,r$ に延びる。
+
+\begin{theorem}\label{thm:fivefold-omega8-small-orbits}
+$p_j=\pi_j(2,3)$ とし、$C(T^{(0)}_j)$ を $\kappa,r$ を動かした
+式\eqref{eq:fivefold-omega8-small-orbits}の $H$ 飽和の被約閉包とする。
+$C(T^{(0)}_4)$ と $C(T^{(0)}_{-1})$ は全Poissonスキームの
+相異なる十四次元既約成分であり、評価像はともに $\Omega_8$ である。
+各 $j$ で $Gp_j=Hp_j$ は $C(T^{(0)}_j)$ に開稠密で、
+全Poisson完成環は
+\[
+     \widehat{\mathcal O}_{\mathcal P(Y_5),p_j}
+       \simeq \C[[s_1,\ldots,s_{14},x,y]]/(x,y)^2
+\]
+となる。従って両成分の一般長は三である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{復元と全空間での計算.}
+命題\ref{prop:fivefold-omega8-model}の復元式に代入すると、全百二十六個の
+分子が共通分母で割り切れ、式\eqref{eq:fivefold-omega8-small-orbits}を得る。
+自己括弧と垂直条件の二つのPfaffianは $\kappa,r$ とチャート変数の
+多項式として消える。
+全空間でのJacobi微分を $D_j=[p_j,-]$ とする。
+$\ker D_j$ から軌道接空間を法として独立な二列 $N_1,N_2$ を選び、
+$D_j$ に三列 $[N_1,N_1],[N_1,N_2],[N_2,N_2]$ を追加した行列を $D'_j$ と書く。
+両標本で有理数上の計算が同じ階数を与える。
+\[
+\begin{array}{c|ccccc}
+ j&\dim Gp_j&\dim Hp_j&
+ \operatorname{rank}(d\mathrm{ev}_o|_{T_{p_j}(Hp_j)})&
+ \operatorname{rank}D_j&\operatorname{rank}D'_j\\ \hline
+ 4,-1&14&14&8&110&113
+\end{array}
+\]
+法方向のEuler係数、微分の像基底を与えるEuler列と各階数の小行列式を
+\path{certificates/fivefold_omega8_small_orbits.json} に記録した。
+\path{scripts/verify_fivefold_omega8_small_orbits.py} はこれらを再構成し、
+十四軌道方向、二法方向、像基底の百十個の原像が
+百二十六次元の全空間を張ることも検査する。
+
+\paragraph{全完成環.}
+軌道方向を群作用と形式逆写像定理で分離する。
+残りの切片で $x,y$ を $N_1,N_2$ の座標とし、
+$D_j$ の像に対応する百十式に形式陰関数定理を適用する。
+消去される変数は二次以上から始まる。従って余核に残る式の二次部分は
+\[
+       \tfrac12 x^2[N_1,N_1]+xy[N_1,N_2]+\tfrac12 y^2[N_2,N_2]
+                     \pmod{\operatorname{im}D_j}
+\]
+の係数である。階数差三よりこれらが $(x,y)^2/(x,y)^3$ を張る。
+残余イデアルは $(x,y)^2$ に含まれるので、中山の補題で等号を得る。
+これで完成環の表示が従う。
+
+被約局所環は正則十四次元であるから、標本を通る全成分は一つであり、
+その被約台は十四次元の $H$ 軌道の閉包である。
+式\eqref{eq:fivefold-omega8-small-orbits}の全族の飽和閉包は
+既約で標本を含むため、この成分に一致する。
+$G$ は $H$ の正規部分群で両軌道の次元が等しい。
+従って $G$ 軌道は既約な $H$ 軌道の開部分で、その全移動が互いに一致し、
+$Gp_j=Hp_j$ となる。開軌道ではどの点でも同じ完成環を得るため、
+横断方向の長さ $1+2=3$ が一般長である。
+評価像は垂直条件から $\Omega_8$ に含まれ、微分階数八からこれに稠密である。
+評価像はEuler倍率の零への極限により通常の定数交叉の台と一致し、閉である。
+
+\paragraph{二成分の分離.}
+$\operatorname{Lie}(H_{p_j})$ を
+$\mathfrak{sl}_5\oplus\C$ の中で
+$(U,0),(V,1)$ の二列で表す。トレース零の持上げについて
+\[
+       U^2=0,\quad\operatorname{rank}U=2,\quad [V,U]=U,\qquad
+       \operatorname{tr}(V^2)=
+       \begin{cases}6/5&j=4,\\26/5&j=-1\end{cases}
+\]
+を得る。最後の量は持上げの選び方に依存しない。
+実際、スカラー方向を一とした別の元は $V+\lambda U$ であり、
+$\exp(-\lambda U)$ によって $V$ に共役である。
+この量は $H$ 共役で保たれるので、両開軌道は異なり、閉包も異なる。
+定理\ref{thm:fivefold-fourteen-exact-constants}、
+\ref{thm:fivefold-open-third-fourteen-component}の三つの十四次元成分は
+全 $W_0$ を含む。定理\ref{thm:fivefold-a3b-component}の十四次元成分は
+$q_*$ を含まない。今回の両成分では $\Omega_8$ が $q_*$ を含む
+$W_0$ の真部分集合であるため、これら四成分のいずれとも異なる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-omega8-small-orbits}
+$q=1$ として
+\[
+ s=\sigma,\quad t=j\sigma,\quad B=b,\quad a=-b/2
+\]
+と置き、他の座標を零とした族も、
+$\kappa,\sigma,b$ を動かして復元したときの $H$ 飽和閉包が
+$C(T^{(0)}_j)$ に一致する。
+\end{corollary}
+
+\begin{proof}
+$\sigma\ne0$ の部分で $\tau=1/\sigma,\ r=b/\sigma$ と置き、
+Euler倍率 $\tau$ を施す。得られる表示は
+\[
+            q=\tau,\quad s=1,\quad t=j,\quad B=r,\quad a=-r/2 .
+\]
+復元した全係数は $\kappa,r,\tau$ の多項式であり、自己括弧と二Pfaffianは
+恒等的に消える。$\tau=0$ で式\eqref{eq:fivefold-omega8-small-orbits}の
+鏡像に一致することも同じ検証器で全係数について確認する。
+従ってこの族の飽和閉包は既約で、既約成分 $C(T^{(0)}_j)$ を含む。
+以上で一致が従う。
+\end{proof}
