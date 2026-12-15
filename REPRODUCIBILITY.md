@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.83
+2026-12-15 / v0.84
+
+[二次元トーラスの三件](docs/reproduction/sixfold.md) は生成と再計算による照合を実施した。一般 Grassmannian で固定部分の成分から全成分を得るための証明は [主原稿](papers/sections/sixfold-torus-transfer.tex) にある。
 
 [三次元トーラスの三件](docs/reproduction/sixfold.md) は生成と通常照合を実施した。根の核による固定スキーム、根以外の二種類の指標の全解と全接次元、三角型の全空間での二次障害を扱う。成分としての尽性・修正係数非零の全同型・退化因子の七軌道は [主原稿](papers/README.md) の論証を併用する。
 

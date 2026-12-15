@@ -1,6 +1,18 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.83
+2026-12-15 / v0.84
+
+## 二次元トーラスの候補と根を含まない八平面
+
+リポジトリ直下で次を実行する。各コマンドに --write を付けた証明書の生成と通常照合を実施した。SymPy と python-flint を使用する。
+
+~~~sh
+python scripts/verify_sixfold_torus_weights.py
+python scripts/verify_sixfold_t2_pair.py
+python scripts/verify_sixfold_t2_triple.py
+~~~
+
+第一は安定化群の極大トーラスの候補を列挙し、後二件は固定部分の全解を求める。三方向で非零の正負が共存する場合のイデアル比較・対数座標の括弧・留数の階数を第三の検証器に含めた。成分性と同型の判定には [固定部分の移行定理](../../papers/sections/sixfold-torus-transfer.tex) と [主原稿の論証](../../papers/sections/sixfold-torus-two.tex) を併用する。
 
 ## 三次元トーラスと退化因子の七軌道
 
@@ -67,7 +79,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された42成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された84成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

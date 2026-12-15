@@ -1,0 +1,121 @@
+% 2026-12-15 / v0.84
+\subsection{トーラス固定部分の全成分を大域成分へ移す原理}
+\label{sec:sixfold-torus-transfer}
+
+$X=\Gr(2,5)$、$W=H^0(X,\wedge^2 T_X)$ とする。
+トーラスの次元が二以上なら、固定部分を解いた後に各候補で
+全 Jacobi 方程式の微分を個別に調べる必要がなくなる。
+
+\begin{theorem}\label{thm:sixfold-torus-transfer}
+$S\subset G$ を次元二以上のトーラスとし、
+$\mathfrak s=\operatorname{Lie}S,\ Z=Z_G(S),\ m=\dim G-\dim Z$ とする。
+$Y=\Pois(X)$、$Y^S=Y\cap W^S$ としスキーム構造を保つ。
+\begin{enumerate}
+\item $Y^S$ の任意の既約成分 $C$ に対し、$\overline{GC}$ は $Y$ の既約成分で、
+$\dim\overline{GC}=\dim C+m$ である。一般横断長も保存される。
+\item $C$ の一般点 $x$ では $\operatorname{Lie}G_x\subset\operatorname{Lie}Z$ で、
+\[
+ \widehat{\mathcal O}_{Y,x}\simeq
+ \widehat{\mathcal O}_{Y^S,x}[[z_1,\ldots,z_m]] .
+\]
+この同型は各 $x\in Y^S$ を十分一般の
+$s\in\wedge^2\mathfrak s$ だけ平行移動した点でも成り立つ。
+\item 一般点で $S$ が安定化群の極大トーラスなら、二つの固定成分が同じ
+大域成分を与える必要十分条件は $N_G(S)$ 共役である。
+特に $Z$ が最大トーラスで、出現ウェイトの共通核の単位成分が $S$ なら
+一般点で $(G_x)^\circ=S$ となる。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+まず非零半単純元 $v\in\g$ と同じ記号でそのベクトル場を表す。
+以下の含意が要点である。
+\begin{equation}\label{eq:sixfold-semisimple-wedge}
+ Q\in W,\qquad v\wedge Q=0,\quad [v,Q]=0
+ \quad\Longrightarrow\quad Q=v\wedge u\quad(u\in\g).
+\end{equation}
+$v$ の零集合は固有空間の中の二平面、または異なる二固有空間から
+一本ずつ直線を取った直和である。後者の次元は高々三であり、
+前者で余次元が三未満となるのは四次元固有空間内の
+$\Gr(2,4)$ だけで、その余次元は二である。
+各固定点で固有基底を用いたグラフ座標を取ると $v$ の非零成分は
+法座標の非零定数倍なので、零集合はスキームとして滑らかである。
+
+$v$ との外積による Koszul 複体
+\[
+ \mathcal O_X\longrightarrow T_X\longrightarrow
+ \wedge^2T_X\longrightarrow\wedge^3T_X
+\]
+は法座標の Koszul 複体と接方向の零微分の外積複体のテンソル積に局所分解する。
+従って次数一で完全であり、次数二のコホモロジーは余次元二の成分上でのみ
+生じ、そこで法束の行列式となる。これは $Q$ を制限し法方向に射影したものである。
+その二つの法方向への $v$ の作用は同じ非零固有値を持つので、
+$[v,Q]=0$ なら射影は零である。よって $Q$ は層として
+$T_X/\mathcal O_Xv$ の切断から来る。
+$H^1(X,\mathcal O_X)=0$ により大域切断に持ち上がり、
+式\eqref{eq:sixfold-semisimple-wedge}を得る。
+
+$S$ の非自明なウェイト $\chi$ が $W$ または $\g$ に現れるとき、
+全てについて $v_\chi=\iota_\chi s\ne0$ となる
+$s\in\wedge^2\mathfrak s$ を選べる。二次元なら非零の $s$ は全て使える。
+$W_\chi$ 上の $s$ における Jacobi 微分は非零定数倍を除き
+$v_\chi$ との外積である。$\chi(v_\chi)=0$ なので
+式\eqref{eq:sixfold-semisimple-wedge}により核は
+$v_\chi\wedge\g_\chi$、すなわち軌道微分の像である。
+この軌道微分は単射である。実際、次数一の完全性より
+$v_\chi\wedge u=0$ なら $u$ は $v_\chi$ の定数倍であり、
+$\chi\ne0$ に反する。従って非自明ウェイト部分での接次元はちょうど $m$ である。
+
+任意の $x\in Y^S$ に対し $[x,s]=[s,s]=0$ なので、
+$\wedge^2\mathfrak s$ の加法群は $Y^S$ に平行移動で作用し、各成分を保つ。
+$s+tx$ の一般の $t$ でも非自明ウェイト部分での軌道微分の単射性と
+接次元 $m$ が開条件により保たれる。全体を $t$ で割れば
+$x$ を平行移動した点についても同じである。
+
+この二条件を満たす点を改めて $x$ と書く。
+$\g$ の非自明ウェイト部分を接空間とする滑らかな局所切片 $L\subset G$ を
+単位元で取り、$W$ の非自明ウェイト部分における軌道微分像の補空間を $E$ とする。
+\[
+ L\times W^S\times E\longrightarrow W,\qquad
+ (g,y,e)\longmapsto g(y+e)
+\]
+は $(1,x,0)$ でエタールである。引戻した方程式は $y+e$ の Jacobi 式であり、
+非自明ウェイト部分の式は $e=0$ で恒等的に消える。
+その $e$ に関する微分は単射なので、可逆な小行列を選ぶと
+これらの式は局所的に $e=0$ そのものを生成する。
+従って $L\times Y^S\to Y$ はそこでエタールとなる。
+完成環の表示、成分性、次元式と一般横断長の保存が従う。
+
+最後に一般点の安定化 Lie 環は軌道微分の単射性から $\operatorname{Lie}Z$ に含まれる。
+飽和閉包が等しければ、各固定成分の他成分にない一般点同士を結ぶ
+$g\in G$ が存在する。$S$ が極大なら、安定化群の単位成分内での
+極大トーラスの共役性により $g$ を $N_G(S)$ 内に取れる。
+逆は明らかである。$Z$ が最大トーラスなら安定化群の単位成分は
+その中のウェイトの共通核の単位成分となる。
+\end{proof}
+
+
+\begin{corollary}\label{cor:sixfold-torus-transfer-orbit}
+定理\ref{thm:sixfold-torus-transfer}で $S$ が一般点の安定化群の極大トーラスなら、
+その一般点で $S$ は安定化群の唯一の極大トーラスである。
+一般点同士の同型は $N_G(S)$ の作用に限られ、スカラー倍を許しても同様である。
+一般軌道次元は $m+\dim Zx$、有理商の次元は $\dim C-\dim Zx$ である。
+さらに、個々の二点で $S$ がそれぞれの安定化群の極大トーラスなら
+同型の存在を $N_G(S)$ 内で判定できる。
+\end{corollary}
+
+\begin{proof}
+一般点で $(G_x)^\circ$ が $S$ を中心化するので、
+極大トーラスの共役性から一意性を得る。
+最後の主張は、必要なら同型を移した先の連結安定化群で調整すればよい。
+\end{proof}
+
+\paragraph{他の Grassmann 多様体.}
+この原理は $\Gr(k,n)$、$n\ge5,\ 2\le k\le n-2$ にそのまま成立する。
+実際、$H^1(\mathcal O)=0$ と $H^0(T)=\mathfrak{sl}_n$ を用い、
+双対化で $k\le n/2$ とする。固有空間の次元を $n_i$、固定点となる
+$k$ 平面の各固有空間での次元を $k_i$ とすれば、固定成分の余次元は
+$\sum_i(k-k_i)(n_i-k_i)$ である。$k_i=k$ がなければ
+$n-k\ge3$ 以上であり、ある場合は $k(n-n_i)$ である。
+従って余次元二が起こるのは $k=2,\ n_i=n-1$ だけで、
+二つの法方向はやはり同じ非零固有値を持つ。
