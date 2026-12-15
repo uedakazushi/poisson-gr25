@@ -1,6 +1,22 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.89
+2026-12-15 / v0.90
+
+## 非零 Cartan 極限、根のある三種類の重複度と一般の二平面
+
+~~~sh
+python scripts/verify_sixfold_torus_one_exhaustion.py
+python scripts/verify_sixfold_221_null.py
+python scripts/verify_sixfold_311_positive.py
+python scripts/verify_sixfold_311_boundary.py
+python scripts/verify_sixfold_cyclic_two.py
+~~~
+
+三重ブロックの境界の検査は直接の行列階数検算である。他の四件は通常実行で JSON と照合し、`--write` で再生成する。リポジトリ直下で SymPy、python-flint、Singular のある環境を使う。最後の検証器は Python 標準ライブラリで動く。
+
+* [一組の根](../../notes/sixfold_torus_one_exhaustion.md) では sixfold_torus_one_root と mixed_high_weights の証明書を入力に用いる。半単純な六列からの合流、冪零方向と層の線形空間の包含、置換、階数と既報の第6平面の同定を調べる。
+* [二重ブロック二つ](../../notes/sixfold_221_null.md) では零錐の20成分を求める。三重ブロックでは [次数と各チャートの次元、四族の標準成分への包含](../../papers/sections/sixfold-311-positive.tex) を調べる。どちらも全固定スキームの既約分解とは区別する。
+* [二平面の森](../../notes/sixfold_cyclic_two.md) では N が5から8までの全許容森を検査した。これを超える N の全てで高次残差が消えることはこの計算からは結論しない。
 
 ## 階数を問わない標準極限と Heisenberg 成分
 
@@ -156,7 +172,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された119成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された129成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

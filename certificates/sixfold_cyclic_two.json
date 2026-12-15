@@ -1,0 +1,127 @@
+{
+  "common_source": {
+    "AD": [
+      -5,
+      -3
+    ],
+    "AE": [
+      -9,
+      -5
+    ],
+    "MA": [
+      -5,
+      -3
+    ],
+    "MD": [
+      -8,
+      -6,
+      -4
+    ],
+    "ME": [
+      -10,
+      -6
+    ],
+    "MM": [
+      -6,
+      -4
+    ]
+  },
+  "forests": [
+    {
+      "N": 5,
+      "forests": [
+        1,
+        45,
+        215,
+        120,
+        30
+      ],
+      "max_degree": 6,
+      "max_monoid_degree": 6,
+      "nonzero_terms": 263,
+      "orbits": [
+        1,
+        7,
+        32,
+        21,
+        6
+      ],
+      "solutions_sha256": "f16a0acda9ab32ae1bab6881a909d0f1d8fbe1f2ff37ae2833414a5e06c56e9d"
+    },
+    {
+      "N": 6,
+      "forests": [
+        1,
+        72,
+        759,
+        1146,
+        273,
+        12
+      ],
+      "max_degree": 6,
+      "max_monoid_degree": 8,
+      "nonzero_terms": 986,
+      "orbits": [
+        1,
+        9,
+        82,
+        118,
+        37,
+        2
+      ],
+      "solutions_sha256": "baa610e65e92202f2d537e23b9884027a768ea6baa9e41df3d112a8ee4e39be0"
+    },
+    {
+      "N": 7,
+      "forests": [
+        1,
+        105,
+        1988,
+        7287,
+        4592,
+        567,
+        63
+      ],
+      "max_degree": 12,
+      "max_monoid_degree": 12,
+      "nonzero_terms": 5791,
+      "orbits": [
+        1,
+        11,
+        170,
+        572,
+        387,
+        62,
+        9
+      ],
+      "solutions_sha256": "7cc2bfa378fe550bdd5dac380b17ff212df2739de5f15e57a2ac202b0d6b4a1d"
+    },
+    {
+      "N": 8,
+      "forests": [
+        1,
+        144,
+        4340,
+        31176,
+        50636,
+        16224,
+        1096,
+        56
+      ],
+      "max_degree": 12,
+      "max_monoid_degree": 15,
+      "nonzero_terms": 36057,
+      "orbits": [
+        1,
+        13,
+        313,
+        2046,
+        3350,
+        1108,
+        101,
+        7
+      ],
+      "solutions_sha256": "2cc51dcb7d2dc78e46ed55ab0d9cd69576770bd3e7428b731c19c4343f8edde4"
+    }
+  ]
+}

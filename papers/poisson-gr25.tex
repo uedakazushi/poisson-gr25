@@ -1,4 +1,4 @@
-% 2026-12-15 / v0.89
+% 2026-12-15 / v0.90
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月15日\quad v0.89}
+\date{2026年12月15日\quad v0.90}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -88,7 +88,7 @@ $\Gr(k,N)$ で $k,N-k\ge3$ なら、同じ極限条件での全構造は
 
 四様体のPoissonスキームの被約台を正確三十三個の既約成分で尽くす。
 極大トーラスが直線を保つ全解については三つの次元で各ウェイト部分の一般階数と大域包含先を決定する。
-五様体には少なくとも百七十七個、六様体には少なくとも百十九個の全既約成分を認証する。
+五様体には少なくとも百七十七個、六様体には少なくとも百二十九個の全既約成分を認証する。
 成分性は全接空間と実際のPoisson族の比較から、相異性は群作用の不変量と全normalizerから証明する。
 特に、零pencilと定数評価ファイバーの七次元枝から一般正則十八次元成分を一つずつ、
 非定数境界のトーラス曲線により一般正則十四次元成分を得る。
@@ -225,6 +225,12 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 修正係数が非零の全像とその同型は定理\ref{thm:sixfold-bd-exhaustion}で決定する。
 定理\ref{thm:sixfold-cybe-limit}と定理\ref{thm:sixfold-bd-face}は
 一般の Grassmannian で三角型と非零修正型の軌道閉包を区別する。
+定理\ref{thm:sixfold-cartan-fiber}は非零の Cartan 極限を持つ構造を
+中心化群の零錐と有限群の作用に帰着し、全ての持上げを復元する。
+定理\ref{thm:sixfold-torus-one-exhaustion}は六様体で一組の根を持つ
+二次元トーラスから生じる全成分を固有直線の合流で決定する。
+また定理\ref{thm:sixfold-cyclic-two}では $\Gr(2,N)$ 上の最大階数の巡回極限に対し、
+四種類の共鳴指標と有向森ごとの有限な線形計算で同型類を記述する。
 六様体の一般階数六で退化因子が対数的標準な場合、
 定理\ref{thm:sixfold-lc-lifts}により持上げを許す因子は十四軌道に尽きる。
 持上げを持たない混合構造もあるため、
@@ -264,10 +270,10 @@ $Y_4$ & 被約台を正確33成分で尽くす &
 $16,11,10,9^{\times3},8^{\times14},7^{\times13}$。
 定理\ref{thm:fourfold-full-reduced-classification}。\\[3pt]
 $Y_5$ & 少なくとも177成分を認証 &
-$21,18^{\times2},17^{\times8},16^{\times15},15^{\times63},14^{\times80}$。
+$21,18^{\times2},17^{\times8},16^{\times15},15^{\times64},14^{\times87}$。
 系\ref{cor:fivefold-onehundredseventyseven-components}。全尽性は未決。\\[3pt]
-$Y_6$ & 少なくとも119成分を認証 &
-$27^{\times2},26^{\times14},25^{\times16},24^{\times68},23^{\times6}$。
+$Y_6$ & 少なくとも129成分を認証 &
+$27^{\times3},26^{\times15},25^{\times26},24^{\times78},23^{\times7}$。
 定理\ref{thm:main-count}。混合部分の全尽性は未決。\\
 \bottomrule
 \end{tabular}
@@ -1962,6 +1968,8 @@ $q_*$ における被約形式枝の数は少なくとも百八十七である�
 
 \input{sections/fivefold-plane-eightyfour}
 \input{sections/fivefold-plane-eightyone}
+\input{sections/fivefold-plane-eightyfive}
+\input{sections/fivefold-plane-ninety}
 
 \begin{corollary}\label{cor:fivefold-onehundredseventyseven-components}
 五様体の全 Poisson スキームの既約成分は少なくとも百七十七個である。
@@ -2388,6 +2396,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-torus-two}
 \input{sections/sixfold-torus-one-root}
 \input{sections/sixfold-torus-one-mixed}
+\input{sections/sixfold-torus-one-exhaustion}
 \input{sections/sixfold-torus-multiroot}
 \input{sections/sixfold-torus-221}
 \input{sections/sixfold-divisor-two}
@@ -2410,7 +2419,11 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-cyclic-all}
 \input{sections/sixfold-cyclic-ranks}
 \input{sections/sixfold-cyclic-comparison}
+\input{sections/sixfold-cartan-fiber}
+\input{sections/sixfold-221-null}
+\input{sections/sixfold-311-positive}
 \input{sections/sixfold-cyclic-interior}
+\input{sections/sixfold-cyclic-two}
 \input{sections/sixfold-interior-local}
 \input{sections/sixfold-interior-cycles}
 \input{sections/sixfold-smooth-residue}
@@ -2484,7 +2497,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 六様体については全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-純二表現内の被約部分を完全に分類し、全Poissonスキームの119個の相異なる成分を明示した。
+純二表現内の被約部分を完全に分類し、全Poissonスキームの129個の相異なる成分を明示した。
 純部分の20次元成分$\mathcal D_{20}$は
 $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
@@ -2690,7 +2703,7 @@ $crs=0$ 境界、二つの $K$ 由来十六次元成分の全有限群、
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
 \item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、
-$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合117成分または新しい族へ対応させる。
+$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合127成分または新しい族へ対応させる。
 孤立族の代表$q+B_2$は84変数・通常次数上限10の問題へ還元される。
 法錐の固定点法の反復、または必要なblow-upと例外変数での飽和を補助的に用いる。
 13変数閉部分の四枝の帰属は全て決定したが、これだけで全94変数の尽性は結論しない。

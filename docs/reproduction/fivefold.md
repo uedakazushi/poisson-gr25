@@ -1,6 +1,15 @@
 # 五様体の再現手順
 
-2026-12-15 / v0.89
+2026-12-15 / v0.90
+
+## 第85–87・89・90平面
+
+~~~sh
+python scripts/verify_fivefold_plane_eightyfive.py
+python scripts/verify_fivefold_plane_ninety.py
+~~~
+
+通常実行で既存の JSON と照合し、`--write` で再生成する。SymPy、python-flint、Singular を用いる。[第85平面の全除外と隣の二平面](../../notes/fivefold_plane_eightyfive.md) ではグラフの閉包の被覆、追加トーラスと全次数の横断変形を検証する。[第89・90平面](../../notes/fivefold_plane_ninety.md) では複体と Lie 括弧の係数条件を検証する。後二平面の条件は必要条件であり極大性を主張しない。
 
 ## 第81・84・88平面
 

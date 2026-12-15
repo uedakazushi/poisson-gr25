@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.89
+2026-12-15 / v0.90
+
+[六様体の根の合流、二重・三重ブロックと一般の二平面](docs/reproduction/sixfold.md) の四証明書と [五様体の第85–87・89・90平面](docs/reproduction/fivefold.md) の二証明書を再生成し、通常実行でも照合した。三重ブロックの四族について標準型への包含も別に検算した。商ファイバーのスキーム構造、固定部分からの移行、旗の極限、同型と極大性は [本文の証明](papers/README.md) による。
 
 [六様体の全共鳴・外冪・Heisenberg 成分](docs/reproduction/sixfold.md) の四証明書と [五様体の第81・84・88平面](docs/reproduction/fivefold.md) の二証明書を再生成して通常実行で照合した。別に六様体の既出構成との比較を実行した。全解の尽性、局所環、一般 Grassmannian での分類、正規化の留数と特異台には [原稿の論証](papers/README.md) を併用する。
 

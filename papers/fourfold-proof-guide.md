@@ -1,0 +1,24 @@
+# 四様体の被約分類を読むための証明案内
+
+2026-12-15 / v0.90
+
+滑らかな次数五 del Pezzo 四様体を $Y$ とする。[被約分類の主定理](sections/fourfold-full-classification.tex) は $H^0(Y,\wedge^2 T_Y)$ の中で Jacobi 恒等式を満たす点の集合を、重複のない三十三個の既約閉集合の和として決定する。一般階数二が四個、一般階数四が二十九個である。証明は五・六様体の全分類を必要としない。
+
+## 構成と尽性
+
+[内在的な双ベクトル空間](sections/intrinsic-classification.tex) の五十六次元の模型を使う。開軌道のアフィン座標で係数次数は高々四であり、自己同型群は次数によるフィルトレーションを保つ。各最高項を固定して低次の係数を解き、その族がより高次の族の閉包に入るかを判定する。次表の個数は**一般点の**最高次数で数える。特殊点では次数が下がる。
+
+| 最高次数 | 一般階数二 | 一般階数四 | 全点を覆うための論証 |
+| --- | ---: | ---: | --- |
+| 四 | 1 | 7 | [最高残余と全補正](sections/fourfold-quartic-nonzero.tex) で根の衝突と特殊な定数項を含める。 |
+| 三 | 0 | 5 | [Gaussian 最高項の全ファイバー](sections/fourfold-gaussian-cubic-fibers.tex) と [非 Gaussian 型の境界](sections/fourfold-cubic-boundary.tex) を分ける。三枝のうち四次成分に入る枝は重ねて数えない。 |
+| 二 | 3 | 13 | 共変量が [非零半単純](sections/fourfold-quadratic-classification.tex)、[非零冪零](sections/fourfold-nilpotent-corrections.tex)、[零](sections/fourfold-zero-covariant-corrections.tex) の場合を分ける。例外の [二枝](sections/fourfold-zero-branch-membership.tex) と [残る一枝](sections/fourfold-R1-membership.tex) は三次族に入る。 |
+| 一以下 | 0 | 4 | [アフィン階数四の二十三成分](sections/fourfold-affine-classification.tex) を [全空間における包含](sections/fourfold-affine-membership.tex) と [三乗型の包含](sections/fourfold-affine-cube-membership.tex) で整理する。階数二以下は [別の被覆](sections/fourfold-rank-two-classification.tex) で零を含めて扱う。 |
+
+最高次数が同じ族の区別には一般階数と次元を用いる。これらも一致する場合には、三次八次元の二族は一般軌道次元八と七、三次七次元の二族は最高項の Gaussian 性で分かれる。一次の四族では modular ベクトル場の根の型と軌道次元が区別に必要になる。各族の全空間での成分性には Jacobi 微分または完成環による局所次元の上界を使う。
+
+## 同型とスキーム構造
+
+同じ成分に入ることは同型判定ではない。[全点の同型判定](sections/intrinsic-orbit-test.tex) は自己同型群による同型と、非零スカラー倍も許す同型を区別する。閉包の交点を含めた軌道ごとの簡潔な標準形には未決部分がある。
+
+被約分類の証明に使った局所次元の議論は本文に残し、一般重複度、交叉の全完成環と抽象同型の問題は [別の論点](../notes/topics/fourfold.md) として読むことができる。再現の入口は [四様体の検算手順](../docs/reproduction/fourfold.md) にある。[上下の次元との延長関係](../notes/fourfold_cut_extension.md) は分類の応用である。

@@ -1,6 +1,12 @@
 # 公表用原稿の構成
 
-2026-12-15 / v0.89
+2026-12-15 / v0.90
+
+[四様体の被約分類の証明案内](fourfold-proof-guide.md) は、主定理から各次数の被覆、包含、重複判定、再現手順をたどるための索引である。
+
+[非零 Cartan 極限での構造定理](sections/sixfold-cartan-fiber.tex) は閉軌道、同型、持上げ、有理中心、五様体への制限を一つの表示で扱う。[一組の根を含む消滅平面](sections/sixfold-torus-one-exhaustion.tex) では一般点の安定化群から全22成分を決める。一般横断長8の成分と第6平面の一致は補題 lem:sixfold-long-identification。残る二平面では [(2,2,1) の零錐](sections/sixfold-221-null.tex) と [(3,1,1) の最大次元部分](sections/sixfold-311-positive.tex) を扱う。[Gr(2,N) の四種の共鳴](sections/sixfold-cyclic-two.tex) は Grassmannian 一般への拡張に用いる。
+
+五様体の有限候補については [第85平面と隣の二平面](sections/fivefold-plane-eightyfive.tex)、[第89・90平面と Lie 代数](sections/fivefold-plane-ninety.tex) を参照。
 
 六様体で最初に読む定理は [非零修正型の点への特殊化と87成分の尽性](sections/sixfold-cyclic-all.tex) である。[階数の公式](sections/sixfold-cyclic-ranks.tex) と [不変式による範囲判定と重複](sections/sixfold-cyclic-comparison.tex) が続く。両ブロックの次元が三以上の Grassmannian では [巡回単純根の対応](sections/sixfold-cyclic-interior.tex)、[全完成環](sections/sixfold-interior-local.tex)、[楕円曲線の捩れ点による区別](sections/sixfold-interior-cycles.tex) を一組として読む。
 
