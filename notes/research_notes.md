@@ -1,10 +1,14 @@
 # 研究ノートの入口
 
-2026-12-15 / v0.78
+2026-12-15 / v0.79
+
+五様体では **110成分以上**、q* では **124形式枝以上** を認証した。[接次元の跳躍](fivefold_jump_smooth.md) と [二重成分の特殊点](fivefold_jump_double.md) から一般に正則な十二成分、[さらに一般長二の三成分](fivefold_jump_ribbons.md) を得た。[せん断型の七直線](fivefold_shear_exclusions.md) では五十片のうち四片だけが全成分を与える。このうち一般長23の成分の定数交叉は [捕捉閉集合](fivefold_shear_eight.md) に一致する。
+
+一般点の直線を非自明に保つ最大トーラスについて、[二元形式型の十直線を二本、一次元トーラスの592平面を91枚に絞った](fivefold_projective_planes.md)。[B(−32/3)](fivefold_b_special_plane.md) では局所次元を16と確定した。
 
 五様体で、直線安定化群の極大トーラスが二次元で直線に非自明に作用し、その中央化群が極大トーラスとなる場合を調べた。[130種類の飽和閉包のうち全既約成分になるのは正確に11個](fivefold_mixed_exclusions.md) である。残る119個には一般点を通る横断変形を与えた。
 
-この11個のうち七つが従来の80成分と異なる。さらに [B(±16)](fivefold_b_sixteen.md) を通る四つを加え、五様体全体で **91成分以上**、q* で **101形式枝以上** を得た。[B(−4) の全四枝](fivefold_b_minus_four.md) の帰属と、[新しい階数二の二曲面](fivefold_mixed_geometry.md) の全表示点での同型・有理中心・葉も決定した。
+この11個のうち七つが従来の80成分と異なる。[B(±16)](fivefold_b_sixteen.md) を通る四つとともに集計した。[B(−4) の全四枝](fivefold_b_minus_four.md) の帰属と、[新しい階数二の二曲面](fivefold_mixed_geometry.md) の全表示点での同型・有理中心・葉も決定した。
 
 五様体では、一般階数二の曲線 [B(t) の特殊点から六成分](fivefold_b_local.md)、[曲線を含む固有空間から二成分](fivefold_b_weight.md) を得た。八つとも十四次元で一般階数四である。うち六つは全定数空間を含み、二つは [六次・十次超曲面](fivefold_b_constants.md) を定数交叉に持つ。
 
@@ -70,9 +74,9 @@
 
 Ga型の厚化は[二つの完全有理不変量](fivefold_ga_artin_invariants.md)で、判別式とtraceが非零の開上の抽象代数同型を判定できる。さらに二不変量の写像次数132・199の互いに素性から `C(I,J)=C(a)` を証明した。a=2を含む明示的な非空開では `A_a≅A_b ⇔ a=b` となり、一般パラメータを復元できる。全Poisson完成環や大域構造の同型分類へは拡張しない。
 
-全成分の認証下界は91、既知rank4の87成分中86成分がq*を通る。[旧S型の成分](fivefold_brho_constants.md) 自身は q* で正確に二つの特異な十五次元形式枝に分かれる。全環の被約形式枝の下界は101である。既知91成分内ではQ000包含67・全W0包含60が正確である。詳細な一覧は [五様体](topics/fivefold.md)、全33法137式と未解決の準素分解は [q*の全模型](fivefold_qstar_local.md) を正本とする。
+全成分の認証下界は110、既知rank4の106成分中105成分がq*を通る。[旧S型の成分](fivefold_brho_constants.md) 自身は q* で正確に二つの特異な十五次元形式枝に分かれる。全環の被約形式枝の下界は124である。既知110成分内ではQ000包含84・全W0包含75が正確である。詳細な一覧は [五様体](topics/fivefold.md)、全33法137式と未解決の準素分解は [q*の全模型](fivefold_qstar_local.md) を正本とする。
 
-全S固定部の被約17成分とH飽和閉包の正確8成分（六S型15成分と既知Z0/Z1）は [全固定分解](fivefold_s_fixed_decomposition.md) で決定した。新S4は一般全二重環C[[15,ε]]/(ε²)、S5は一般正則15である。六S型の [一般同型・全安定化群・商体](fivefold_s_torus_moduli.md) を使って境界を調べる。旧C^{bρ}_{15}の通常交叉は [六次超曲面・正規化・導手](fivefold_brho_constants.md)、新S1〜S5は全W0。全q*の形式成分下界は101である。
+全S固定部の被約17成分とH飽和閉包の正確8成分（六S型15成分と既知Z0/Z1）は [全固定分解](fivefold_s_fixed_decomposition.md) で決定した。新S4は一般全二重環C[[15,ε]]/(ε²)、S5は一般正則15である。六S型の [一般同型・全安定化群・商体](fivefold_s_torus_moduli.md) を使って境界を調べる。旧C^{bρ}_{15}の通常交叉は [六次超曲面・正規化・導手](fivefold_brho_constants.md)、新S1〜S5は全W0。全q*の形式成分下界は124である。
 
 六S型を結ぶ五つの14次元交叉軌道の**全126方向の完成環**を決定した。[旧型/S2・S1/S2](fivefold_s_pair_local.md) は `C[[14,x,y]]/(xy)`、[S3/S4・S4/S5](fivefold_s_intersections.md) は `C[[14,r,z]]/(rz²)`、[S2/S4](fivefold_s24_local.md) は `C[[14,r,z,j]]/(jr,jz,z²)` である。最後だけCM型2・非Gorensteinとなり、二重成分の接続方法の違いが現れる。各指定非零層の全通過成分・全準素分解・通常交叉を確定した。S4の `t=1,a≠0` でも全二重環が成立する。零パラメータの全非被約局所環と表示族外の境界は残る。
 

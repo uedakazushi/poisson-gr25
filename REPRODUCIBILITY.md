@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.78
+2026-12-15 / v0.79
+
+[五様体の九件](docs/reproduction/fivefold.md) で証明書を生成し通常照合した。局所環の復元、飽和閉包の極大性、一般評価と定数点の枝の対応、既知成分との比較には [主原稿](papers/README.md) を併用する。二元形式型と平面の [除外証明書](notes/fivefold_projective_planes.md) には未決の枝も収めた。
 
 [五様体の混合ウェイトと B 曲線上の三点](docs/reproduction/fivefold.md) で八件を生成し、通常実行で再計算して照合した。[130閉包のうち119個の除外](notes/fivefold_mixed_exclusions.md) には一般係数上の多項式変形と階数を使う。残る11個の極大性、既知成分との照合、評価ファイバーの幾何と全形式枝の議論には [主原稿](papers/README.md) を併用する。
 

@@ -1,0 +1,145 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.79
+\subsection{定数捕捉閉集合を評価像とするせん断成分}
+\label{subsec:fivefold-shear-eight}
+
+定理\ref{thm:fivefold-shear-exclusions}の $(7,7)$ に対応する被約成分を
+$X=C^{\mathsf{sh},7,7}_{14}$ とする。次の曲線を使う。
+\begin{equation}\label{eq:fivefold-shear-eight}
+ P(t)=-\tfrac23 E_3+(2-t)E_{16}+E_{24}+E_{25}+E_{28}+\tfrac34 E_{29}+tE_{57}.
+\end{equation}
+表の $x_{24}=x_{28}=1,\ x_{30}=0,\ x_{57}=t$ の表示である。
+$\mathcal A_*$ は第\ref{sec:fivefold-qstar-constant-capture}節の三つの
+二元二次形式が共通根を持つ条件で定めた定数捕捉閉集合とする。
+
+\begin{theorem}\label{thm:fivefold-shear-eight}
+通常の定数交叉は $X\cap W_0=\mathcal A_*$ であり、
+原点評価 $X\to\mathcal A_*$ の一般ファイバーは幾何整である。
+$Q_{000}$ は $X$ に属さない。定数閉点 $q\in\mathcal A_*$ での
+$X$ の十四次元形式枝は、三形式が張る空間が
+相異なる二根を持つ二次形式の張る直線である場合に二本、
+それ以外では一本である。特に $q_*$ では二本である。
+
+曲線上の $G,H$ 同型条件はともに $t'=t$ または $t'=2-t$ である。
+各 $t\ne1$ で、被約軌道閉包 $\overline{GP(t)}_{\mathrm{red}}$ についても
+通常交叉は $\mathcal A_*$ であり、同じ形式枝数の規則が成り立つ。
+\end{theorem}
+
+\begin{proof}
+\paragraph{表示と同型.}
+三群の指標は $a^2,a/\rho,\rho^{-2}$ である。
+$U(s)=I+se_{23}$ による $P(t)$ の引戻しでは
+\[
+          x_3=-2/3,\qquad x_{25}=x_{28}=1+s,\qquad x_{30}=-2s/3.
+\]
+従って単一ウェイトへ移ることはない。
+またこのせん断で $x_{30}$ を零にしてから $x_{24},x_{28}$ を
+トーラスで一にする操作は、表の $(7,7)$ の稠密開で可能である。
+実際、$x_{24}=1$ で $x_{30}=r,x_{28}=w$ の表示は
+$P(t)$ の第二群を $w+3r/2$ 倍、第三群をその平方倍して
+$U(-3r/2)$ で引き戻したものである。
+従って $X$ は式\eqref{eq:fivefold-shear-eight}の飽和閉包である。
+定理\ref{thm:fivefold-projective-roots}により、さらに調べるのは
+$b$ の反転のみであり、添字 $1,4$ のブロックを
+$\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ とする代表は
+$t$ を $2-t$ に移す。両代表で $x_{30}=0$ なら残るせん断は自明で、
+対角作用は比 $x_{57}/x_{24}$ を変えない。これで同型条件が従う。
+
+\paragraph{三形式の共通根.}
+ここから $(a,b,c,d,e)$ をチャート座標とし、
+$\delta=ac-b^2,\ L=2ae-2bd-3b$ とする。$P(t)$ のこの点での
+評価定数に対し、式\eqref{eq:fivefold-E-zero-constant-varieties}の
+係数行列と符号付きPfaffianは
+\begin{equation}\label{eq:fivefold-shear-eight-root}
+ \begin{aligned}
+ (b^2,-ab,a^2)\mathcal M&=0,\qquad
+ \Delta=4a^2(t-1)^2\delta^2,\\
+ (p_3,p_4)&=\tfrac23 a(t-1)\delta L\,(b,-a)
+ \end{aligned}
+\end{equation}
+を満たす。従って $[b:-a]$ が共通根であり、$a=b=0$ の場合も
+閉性により $\mathcal A_*$ に属する。
+補題\ref{lem:fivefold-capture-covariants}の不変性と並進を用いると、
+全軌道の原点評価も $\mathcal A_*$ に入る。
+逆に $t=137$ の軌道微分を $(1,2,3,4,5)$ で評価した階数が八なので、
+評価像はこの八次元既約集合に稠密である。
+補題\ref{lem:fivefold-constant-intersection-grading}の収縮と整性により
+通常交叉の等号を得る。
+
+\paragraph{一般評価の有理逆表示.}
+定理\ref{thm:fivefold-quintic-branches}の証明と同じ十七変数を用いる。
+すなわち $t$、並進の五変数、式\eqref{eq:fivefold-full-point-stabilizer}の
+原点安定化群の十変数とPoisson倍率を取る。
+$P(t)$ を並進および原点安定化群の元で引き戻し、$\mu^{-1}$ を掛ける。
+一般の $q\in\mathcal A_*$ がこの原点評価であるための条件は
+\[
+       P(t)(a,b,c,d,e)=\mu M q M^{\mathsf T}
+\]
+となる。ここで $M$ は原点安定化群の一次作用である。
+
+一般の両辺で式\eqref{eq:fivefold-quintic-normal}の正規化が使える。
+実際、共通根を $[1:0]$ に移すと $A=F=D=0$ だから $p_4=0$ である。
+従って $p_{\mathrm v}=(p_3,p_4)$ が非零なら
+その射影類が共通根である。一般点では式\eqref{eq:fivefold-shear-eight-root}より
+$p_3\ne0,\Delta\ne0$ であり、
+上単位三角行列の右上成分を $p_4/p_3$ として共通根を $[1:0]$ に移し、
+続いて下単位三角行列で $C$ を、せん断で $E,H$ を消せる。
+残る四係数を右辺の $q$ では $(B_0,G_0,I_0,J_0)$、
+左辺では $(\bar B,\bar G,\bar I,\bar J)$ と書く。直接計算により
+\[
+ \begin{aligned}
+ K&=\tfrac12 b(3t-5)^2(L+3b)+24\delta(t-1)d,\\
+ \bar B&=-2a(t-1)\delta,\qquad \bar G=-bL/3,\qquad
+ \bar I=-\frac{b^3 K}{18a(t-1)\delta},\qquad \bar J=-L/2.
+ \end{aligned}
+\]
+正規化後の移送は、水平二次形式の二根のうち共通根を区別するから対角であり、
+$E=H=0$ からせん断は自明となる。水平行列を
+$\operatorname{diag}(l,l\rho)$、根基倍率を $l\nu$、$\mu'=l^4\mu$ とすると
+条件は
+\[
+ (\bar B,\bar G,\bar I,\bar J)
+    =\mu'(\rho^2 B_0,\nu\rho^2G_0,\nu\rho^3 I_0,\nu^2\rho J_0).
+\]
+従って
+\[
+ \frac{B_0I_0J_0}{G_0^3}
+   =\frac{\bar B\bar I\bar J}{\bar G^3}=\frac{3K}{2L^2}.
+\]
+$t,a,b,c,L$ を自由に取ると、この式から $K$ が定まり、
+$d$ を一次式で解き、さらに $e$ を復元できる。
+残りは
+\[
+ \rho=\frac{\bar I G_0}{\bar G I_0},\qquad
+ \mu'=\frac{\bar B}{\rho^2 B_0},\qquad
+ \nu=\frac{\bar G}{\mu'\rho^2G_0}
+\]
+と解ける。両辺の正規化を戻せば、$l$ と一次作用に現れない対称行列の
+三変数を自由に残して全変数が復元される。
+従って表示空間の関数体は $\C(\mathcal A_*)$ 上九変数で生成され、
+次元差が九なので純超越である。
+
+同じ計算は $t\ne1$ を任意に固定して成立する。
+実際、一般の $q$ で四係数が非零であり、$d$ の係数
+$24\delta(t-1)$ は零でない。従ってその場合も評価写像は支配的であり、
+表示空間の関数体は八変数の純超越拡大である。
+各軌道は非零倍率を吸収するのでその閉包でも収縮と整性を適用できる。
+いずれの場合も被約閉包の関数体は上記の純超越拡大の中間体だから、
+一般評価ファイバーは幾何整である。
+
+\paragraph{定数点での枝数.}
+補題\ref{lem:fivefold-graded-completion-branches}により
+各被約閉包の定数点における形式枝は $\mathcal A_*$ の同じ点での形式枝と対応する。
+定理\ref{thm:fivefold-capture-normalization-conductor}の有限正規化において、
+三形式が全て零なら逆像は錐頂点の一点である。
+それ以外では式\eqref{eq:fivefold-capture-factor-parametrization}により、
+逆像の点は共通一次因子の選択と一対一に対応する。
+これが二通りなのは定理の条件のときに限る。
+正規化の上方点と形式枝の対応 \cite[Lemma~15.110.8]{Stacks0C27} を用いて結論を得る。
+$q_*$ の三形式は $\xi\eta,0,0$ であり、
+$Q_{000}$ では $\det\mathcal M\ne0$ である。
+\end{proof}
+
+\path{scripts/verify_fivefold_shear_eight.py} が
+\path{certificates/fivefold_shear_eight.json} に記録した
+原点評価の小行列式、チャートの恒等式および有理逆表示を検証する。

@@ -1,0 +1,205 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.79
+\subsection{第十七行の三つの二重開軌道と二つの三枝点}
+\label{subsec:fivefold-jump-ribbons}
+
+$P(t)=M_{17}(1,t,1)$、$R(t)=R_{17}(1,t,1)$ は
+定理\ref{thm:fivefold-mixed-double}の表示とする。
+\[
+\begin{aligned}
+ V_*&=E_{101}-7E_{53}+5E_{94}-5E_{51}-10E_{83},\\
+ Q_{13}&=P(-5/3)+E_{26},\qquad Q_{14}=P(-5/3)+E_{72},\\
+ Q_{15}&=P(-1/9)+E_9,\qquad Q_*=P(-1/9)+V_* .
+\end{aligned}
+\]
+
+\begin{theorem}\label{thm:fivefold-jump-ribbons}
+$i=13,14,15$ に対し
+$C^{\mathsf J,i}_{14}=\overline{GQ_i}_{\mathrm{red}}$ は
+相異なる十四次元の全Poisson既約成分である。
+系\ref{cor:fivefold-ninetyone-components}の九十一成分および
+先の $C^{\mathsf J,i}_{14}$、$1\le i\le12$ とも異なる。
+一般階数は四、通常定数交叉は全 $W_0$、一般長は二であり、
+開軌道 $GQ_i=HQ_i$ の各閉点で全Poisson完成環は
+$\C[[z_1,\ldots,z_{14},s]]/(s^2)$ である。
+
+$P(r)$ における全Poisson完成環は十三個の平滑変数を除き
+$\C[[h,s,x,y]]/I_r$ であり、
+\[
+\begin{aligned}
+ I_{-5/3}&=(s^2,hx,hy,sx,sy+xy^2/60),\\
+ I_{-1/9}&=(s^2,hx,hy,sx,sy,xy^2).
+\end{aligned}
+\]
+各点を通る全成分は三つで、被約化後の座標軸との対応は
+\[
+\begin{array}{c|ccc}
+ r&h&x&y\\\hline
+ -5/3&D_{17,5}& C^{\mathsf J,13}_{14}& C^{\mathsf J,14}_{14}\\
+ -1/9&D_{17,5}& C^{\mathsf J,15}_{14}& C^{\mathsf B,4}_{14}
+\end{array}
+\]
+となる。
+\end{theorem}
+
+\begin{proof}
+\paragraph{軌道の計算.}
+$X=e_{40}+e_{31}$ とし、$Y=\operatorname{diag}(\alpha,\beta,\gamma,-\alpha,-\beta)$
+の三成分と指標 $\eta_i$ を次で指定する。
+\[
+\begin{array}{c|ccc|c}
+ i&\alpha&\beta&\gamma&\eta_i\\\hline
+ 13&-2/3&-1/3&0&a^2/b^4\\
+ 14&-1/2&-1/2&-1/2&b^3/a^3\\
+ 15&-1&0&1&b^2
+\end{array}
+\]
+$D(a,b,\rho)=\operatorname{diag}(a,b,\rho,a^{-1},b^{-1})$ と置く。
+$\rho=b^2/a$ の下で $P$ の指標は $ab$、追加項の指標は $ab\eta_i$ である。
+よって $ab=1$ のまま追加項を任意に非零倍でき、
+$\eta_i=1$ のまま全体を任意に非零倍できる。
+$Q_*$ についても追加項の相対指標 $1/(ab^3)$ により同じことができる。
+さらに定理\ref{thm:fivefold-b-local}の $P_4$ に対し
+\[
+ g=(e_{40}+e_{31}+e_{22}-e_{13}-e_{04})D(-11/(45b),b,b^3),
+ \qquad b^2=-315/11
+\]
+と取ると、$g^*P_4=Q_*$ である。
+
+$i=13,14,15$ の各 $Q_i$ はPoissonであり、無限小作用は
+$XQ_i=0,\ YQ_i=-Q_i$ を満たす。
+$O$ を十五の無限小作用列、$J=[Q_i,-]$ を全百二十六列とする。
+後で与える $W_i$ に対して $[Q_i,W_i]=0$ かつ
+\[
+\begin{array}{c|cccccc}
+ & O &(O,Q_i)&(O,W_i)&J&(J,[W_i,W_i])&\operatorname{ev}_{(1,2,3,4,5)}O\\\hline
+ \rank&14&14&15&111&112&10
+\end{array}
+\]
+となる。従って十四の軌道方向を分離した後、
+$Q_i+sW_i$ に $\ker J$ の補空間の変数を加え、
+$J$ の像方向の式で消去すると、残る一変数の理想は $(s^2)$ となる。
+実際、消去した変数は二次以上であり、余核での二次係数は非零である。
+これで各軌道の閉包は一般長二の全成分となる。
+評価階数と補題\ref{lem:fivefold-constant-evaluation-dominance}から
+通常定数交叉と一般階数が従う。
+
+\paragraph{相異性.}
+三開軌道で $G$ 安定化Lie代数は $\C X$ なので、
+定理\ref{thm:fivefold-jump-smooth}の証明と同じく根基固有値 $\gamma$ は不変である。
+三つの値は相異なる。既知の十四次元成分のうち
+一般長二かつ全 $W_0$ を含むものは $C^{q,1}_{14},C^{q,2}_{14}$ に限る。
+実際、系\ref{cor:fivefold-seventytwo-components}までの分は
+定理\ref{thm:fivefold-b-weight}の証明で比較されており、
+その後は定理\ref{thm:fivefold-b-local}、\ref{thm:fivefold-mixed-smooth}、
+\ref{thm:fivefold-mixed-double}、\ref{thm:fivefold-b-sixteen}、
+\ref{thm:fivefold-jump-smooth}、\ref{thm:fivefold-jump-double}
+の一般長と定数交叉による。
+この二成分の一般 $G$ 軌道次元は定理\ref{thm:fivefold-fourteen-full-groups}
+により十三なので一致しない。
+
+\paragraph{三枝に沿う高次項.}
+次の表で $A,B,C,D$ は補正テンソルである。
+\[
+\begin{array}{c|cc|cccc|c}
+ r&U&V&A&B&C&D&\delta\\\hline
+ -5/3&E_{26}&E_{72}&E_{62}-E_{93}&0&0&-7E_{114}/20&-1/60\\
+ -1/9&E_9&V_*&A_2&B_2&C_2&0&0
+\end{array}
+\]
+ここで
+\[
+\begin{aligned}
+ A_2={}&\tfrac{171}{22}E_{19}-\tfrac{171}{11}E_{52}-\tfrac{135}{11}E_{45}
+      -\tfrac{1863}{176}E_{39}-9E_{82}+\tfrac{1053}{88}E_{46}\\
+     &-\tfrac{639}{22}E_{77}+\tfrac{144}{11}(E_{93}-E_{62}),\\
+ B_2={}&-\tfrac{1215}{32}E_{12}+\tfrac{1053}{88}E_{18}
+         -\tfrac{3645}{352}E_{38}-\tfrac{1215}{44}E_{58}
+         +\tfrac{79947}{1408}E_{40}-\tfrac{2997}{88}E_{76},\\
+ C_2={}&-\tfrac{80919}{5632}E_8 .
+\end{aligned}
+\]
+この表示を使い、$W_{13},W_{15}$ は対応行の $V+A+B+C$、
+$W_{14}$ は第一行の $U+A+\delta R(r)+D$ とする。
+
+$P=P(r),\ R=R(r),\ T=P'(r)$ と書く。
+$P$ において $\rank O=13$、$\rank J=109$ で、
+$O,T,R,U,V$ は $\ker J$ の十七次元を張る。
+十三の軌道方向を群作用で分離し、
+\[
+ P(r+h)+sR(r+h)+xU+yV+xyA+x^2yB+x^3yC+xy^2D
+\]
+に $\ker J$ の補空間の変数を加えて形式座標とする。
+両行で $[U,U]=[V,V]=0$ かつ
+\[
+\begin{aligned}
+ [P+xU,V+xA+x^2B+x^3C]&=0,\\
+ [P+yV,U+y(A+\delta R)+y^2D]&=0\qquad(r=-5/3)
+\end{aligned}
+\]
+が恒等的に成り立つ。従って補空間の変数を零にしたまま
+次の三つのイデアルの各々を法としてJacobi式が消える。
+\[
+ (s^2,x,y),\qquad (h,s,y^2),\qquad
+ \begin{cases}
+ (h,x^2,s-\delta xy)&r=-5/3,\\
+ (h,x,s)&r=-1/9.
+ \end{cases}
+\]
+この三つの共通部分がちょうど $I_r$ である。
+実際に $I_r$ を法として $s$ を含む項を $sf(h)$ に集め、
+他は $h,x,y$ 各一変数の項と混合項に分ける。
+第一行では $sx=0,\ sy=\delta xy^2$ から $x^2y^2=0$ である。
+従って混合項は両行とも $xy\,g(x)$ と、第一行のみ $xy^2 k(y)$ が残る。
+三つの商で順に見れば、これらの表示の一意性が分かる。
+
+\paragraph{消去と余核.}
+$J$ の像方向で消去した変数も残余式も上の共通部分に入る。
+余核において
+\[
+      [R,R],\quad [T,U],\quad[T,V],\quad[R,U],\quad[R,V]
+\]
+は独立であり、第二行ではさらに $[V,A]$ を加えても独立である。
+実際に $J$ にこれらを加えた階数は順に百十四、百十五である。
+最初の五つは非零倍率を除いて二次の五係数であり、
+第二行での $xy^2$ の係数は余核で $2[V,A]$ となる。
+この最後の計算では消去変数の二次部分が $I_r$ の二次部分に属するため、
+その一次項との積は $xy^2$ に寄与しない。
+従って残余式は $I_r$ の極大イデアル倍を法として $I_r$ を生成し、
+中山の補題で等号を得る。
+各軸に十三の軌道方向を戻すと表の成分を支配するので、
+完成の忠実平坦性により通過成分を尽くす。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-jump-ribbons-groups}
+$S_i$ を $\rho=b^2/a,\ \eta_i=1$ を満たす $D(a,b,\rho)$ の射影像とする。
+三開軌道の全直線安定化群は
+$\exp(\C X)\rtimes S_i$ であり、$H$ 安定化群の倍率はその上で $(ab)^{-1}$ である。
+$G$ 安定化群は $i=13,14$ で $\mathbb G_a\times\mu_3$、
+$i=15$ で $\mathbb G_a$ である。三成分はいずれも有理である。
+\end{proposition}
+
+\begin{proof}
+$[Y,X]=X$ なので、直線安定化群の元に $\exp(\C X)$ を掛けて
+$Y$ を固定し $\C X$ を保つようにできる。
+$i=13$ では固有値が相異なるので対角である。
+$i=14$ では定理\ref{thm:fivefold-jump-smooth}の $Q_5,Q_9$ の比較と同じく
+$N=e_{01}+e_{10}+e_{22}+e_{34}+e_{43}$、
+$L=I+p e_{20}+v e_{21}$ を用いて $N^\epsilon L$ と対角元の積になる。
+$\epsilon=1$ では引戻しの $E_{59}$ 係数が対角作用前に $1$ となるので除かれ、
+$\epsilon=0$ では $E_{12},E_{37}$ の係数が $p,v$ となるので $p=v=0$ である。
+$i=15$ では $Y$ の固有空間と根基を保つ条件から、
+添字 $1,4$ の二次元ブロックと $e_{23}$ 方向が対角以外に残る。
+$X$ の像 $\langle e_3,e_4\rangle$ を保つので $e_{23}$ 方向は消え、
+二次元ブロックは下三角となる。
+$I+p e_{41}$ での引戻しの $E_6$ 係数が $8p/9$ なので対角元に限る。
+よって表の指標条件が必要十分である。
+さらに $a=b^{-1}$ を課すと $\eta_i$ は $b^{-6},b^6,b^2$ となる。
+共通符号を除き、$X$ に対する共役指標が $(ab)^{-1}$ であることから
+$G$ 安定化群の式を得る。
+命題\ref{prop:fivefold-jump-smooth-groups}の有理性の証明も、
+同じ基底順で $X$ が真に下三角なので適用できる。
+\end{proof}
+
+検証器 \path{scripts/verify_fivefold_jump_ribbons.py} は
+補正項の恒等式、全階数および同型変換を照合する。

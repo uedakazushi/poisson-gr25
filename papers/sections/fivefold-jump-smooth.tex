@@ -1,0 +1,311 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.79
+\subsection{三つの混合曲線上の接次元十五の点と九つの開軌道}
+\label{subsec:fivefold-jump-smooth}
+
+定理\ref{thm:fivefold-mixed-smooth}の $(j,k)=(8,0),(17,1),(17,6)$ の表示に
+$(u,v)=(r,1)$ を代入したテンソルを $p_{j,k}(r)$ とする。
+命題\ref{prop:fivefold-mixed-smooth-groups}の階数表で
+$G$ 軌道次元が十三、全接次元が十五の点は次の十四個である。
+各行の $p=p_{j,k}(r)$ に対し、二つの方向 $W_i,Z_i$ を表で指定する。
+\begin{equation}\label{eq:fivefold-jump-smooth-directions}
+\begin{array}{c|c|r|l|l}
+ i&(j,k)&r&W_i&Z_i\\\hline
+ 1&(8,0)&-5&E_9&0\\
+ 2&(8,0)&-3/7&E_2&0\\
+ 3&(8,0)&-1/3&E_{22}-E_1/2&0\\
+ 4&(8,0)&3/5&E_{78}&0\\
+ 5&(17,1)&-1&E_{58}&0\\
+ 6&(17,1)&15/13&W_6&0\\
+ 7&(17,6)&-3/7&E_{30}-E_{17}-E_{25}/2&-7E_{32}/16\\
+ 8&(17,6)&1/11&E_{101}+9E_{53}+7E_{51}-5E_{94}+10E_{83}&0\\
+ 9&(17,6)&3&E_{73}-E_{37}/8&0\\\hline
+ \mathsf e&(8,0)&1/7&E_{26}&0\\
+ \mathsf q&(8,0)&1&E_{75}+E_{43}+(E_{68}-E_{73})/2&-E_{78}/4\\\hline
+ \mathsf n_1&(8,0)&-1/5&E_{31}-E_5/2+E_{21}&0\\
+ \mathsf n_2&(8,0)&1/3&W_{\mathsf n_2}&0\\
+ \mathsf n_3&(8,0)&3&E_{76}-E_{58}-E_{18}&0
+\end{array}
+\end{equation}
+\[
+\begin{aligned}
+ W_6&=E_{102}+(18E_{54}+10E_{34}+2E_{64}+13E_{70}-4E_{97})/22,\\
+ W_{\mathsf n_2}&=E_{67}+E_{47}+E_{42}-(5E_{14}+4E_{27}+E_{35})/6 .
+\end{aligned}
+\]
+最初の十一行で $Q_i=p+W_i+Z_i$ と置く。
+各 $Q_i$ について、$G$ 安定化Lie代数の生成元 $X$ のJordan型、
+$H$ 安定化Lie代数の元 $(Y,1)$ の根基固有値 $\gamma$、
+および $G$ 作用の微分を $(1,2,3,4,5)$ で評価した階数 $d$ は次の通りである。
+五次行列は常に交代形式を保つ代表を使う。
+最後の列は後述するトーラス上の指標である。
+\begin{equation}\label{eq:fivefold-jump-smooth-profiles}
+\begin{array}{c|c|r|c|c}
+ i&\text{Jordan型}&\gamma&d&\eta_i\\\hline
+ 1&(4,1)&5/2&10&b^5\rho\\
+ 2&(4,1)&-7/2&9&b^7/\rho\\
+ 3&(4,1)&-5/2&10&b^5/\rho\\
+ 4&(4,1)&-1/2&9&\rho^2/b^2\\
+ 5&(2,2,1)&-1/2&10&b/a\\
+ 6&(3,2)&1&10&b^{-4}\\
+ 7&(2,2,1)&1/4&10&a/b^3\\
+ 8&(3,2)&5/2&10&1/(ab^3)\\
+ 9&(2,2,1)&-1/2&10&b^2/a^2\\
+ \mathsf e&(4,1)&-1/2&8&b^2/\rho^2\\
+ \mathsf q&(4,1)&-1/2&10&\rho/b
+\end{array}
+\end{equation}
+
+\begin{theorem}\label{thm:fivefold-jump-smooth}
+表\eqref{eq:fivefold-jump-smooth-directions}の $p$ での全Poisson完成環は
+十三個の平滑変数を除いて
+\[
+ \begin{cases}
+  \C[[h,w]]/(hw)&i=1,\ldots,9,\mathsf e,\mathsf q,\\
+  \C[[h,w]]/(hw,w^2)&i=\mathsf n_1,\mathsf n_2,\mathsf n_3
+ \end{cases}
+\]
+となる。全ての $h$ 軸は $D_{j,k}$ に対応し、
+第一の場合の $w$ 軸は $Q_i$ の軌道閉包に対応する。
+これらで各点の通過成分が尽きる。
+
+十一個の $Q_i$ で $G,H$ 軌道は一致し、いずれも正則点からなる
+十四次元開軌道である。$Q_{\mathsf e},Q_{\mathsf q}$ の軌道閉包は
+それぞれ $C(\mathsf E_4),C^{q,3}_{14}$ である。残る九個の被約閉包
+\[
+ C^{\mathsf J,i}_{14}=\overline{G\cdot Q_i}_{\mathrm{red}}
+ \qquad(1\le i\le 9)
+\]
+は相異なる一般階数四の全既約成分で、
+系\ref{cor:fivefold-ninetyone-components}の九十一成分とも異なる。
+通常のスキーム交叉は
+\[
+ C^{\mathsf J,i}_{14}\cap W_0=
+ \begin{cases}
+ V(\Psi)&i=2,4,\\
+ W_0&i=1,3,5,6,7,8,9
+ \end{cases}
+\]
+である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全局所環.}
+表の各行で $W=W_i,\ Z=Z_i,\ T=p'_{j,k}(r)$ とし、
+$O$ を $p$ の十五の作用列、$J=[p,-]$ を全Jacobi微分とする。
+全十四点で $[p,W]=0$ かつ
+\[
+ \rank O=13,\qquad \rank(O,T,W)=15,\qquad
+ \rank J=111,\qquad \rank(J,[T,W])=112
+\]
+である。最初の十一点では
+\[
+                 [W,W]+2[p,Z]=[W,Z]=[Z,Z]=0
+\]
+となり、最後の三点では $\rank(J,[T,W],[W,W])=113$ となる。
+これらはチャート多項式の全係数での計算である。
+
+そこで
+\[
+             p_{j,k}(r+h)+wW+w^2Z
+\]
+に $\ker J$ の補空間の百十一変数を加え、群作用で十三の独立な軌道方向に動かす。
+微分の独立性から形式座標を得る。$J$ の像方向の式により補空間変数を消去し、
+残余イデアルを $I\subset\C[[h,w]]$ とする。
+最初の十一点では $h=0$ と $w=0$ の両軸で補空間変数を零として既に
+全式が消えるため $I\subset(hw)$ である。最後の三点でも同様に
+$I\subset(w)\cap(h,w^2)=(hw,w^2)$ である。
+消去変数は二次以上で、二次部分を $J$ の余核で取れば
+$hw$ の係数は $[T,W]$、最後の三点の $w^2$ の係数は $[W,W]/2$ の類である。
+上記の階数により各場合に必要な生成元を全て得るので、
+中山の補題により包含は等号になる。
+
+\paragraph{開軌道と枝の帰属.}
+$\operatorname{diag}(a,b,\rho,a^{-1},b^{-1})$ の射影像のうち、
+第八行で $a=b^3$、第十七行で $\rho=b^2/a$ としたトーラスを
+$S_j$ とし、各々 $\lambda_j=b^2,ab$ と置く。
+最初の十一行の $p,W,Z$ で、零でないものの引戻しの指標は順に
+$\lambda_j,\lambda_j\eta_i,\lambda_j\eta_i^2$ である。
+表\eqref{eq:fivefold-jump-smooth-profiles}の $\eta_i$ は
+$\ker\lambda_j$ に非自明なので、$p+wW+w^2Z$ の $w\ne0$ は一つの $G$ 軌道に入る。
+さらに $\ker\eta_i$ 上で $\lambda_j$ が全射なので、$H$ 軌道もこれと同じである。
+
+全十一個の $Q_i$ で作用微分は階数十四、全Jacobi微分は階数百十二である。
+従って各 $Q_i$ は全スキームの正則点で軌道閉包は十四次元の全成分である。
+この成分の一般 $G$ 軌道次元は十四で、$D_{j,k}$ の十三と異なる。
+先の形式座標で十三の軌道方向に $h$ 軸を加えた枝は $D_{j,k}$ に入り、
+$w$ 軸を加えた枝は $Q_i$ の軌道閉包に入る。
+局所環のどの極小素にも完備化の極小素がその上に存在するので、
+これらで通過成分が尽きる。最後の三点では唯一の枝が $D_{j,k}$ に入る。
+
+\paragraph{評価と定数交叉.}
+評価階数 $d=10$ のとき、並進と定数収縮により全 $W_0$ が入る。
+$d=9$ の二点では、チャート上の双ベクトルの符号付き小Pfaffianを $p_l$ として
+\[
+                 p_0p_4^2-p_1p_3p_4+p_2p_3^2=0
+\]
+が五変数の多項式として成立する。
+これは式\eqref{eq:fivefold-brho-sextic}の $\Psi=0$ である。
+従って補題\ref{lem:fivefold-brho-sextic-identity}の相対不変性と並進から、
+軌道の原点評価は全て $V(\Psi)$ に入る。
+実際、移動先がチャート内の場合から閉性で延長できる。
+$d=8$ の点では $p_3,p_4$ が恒等的に零なので、
+同様に評価像が $\Omega_8$ に入る。
+どちらも評価微分の階数は右辺の次元に等しく、
+補題\ref{lem:fivefold-brho-Pfaffian-smooth}と
+定理\ref{thm:fivefold-E-zero-exact-constant-intersections}によって右辺が既約なので、
+評価像の閉包はそれぞれの右辺に等しい。
+補題\ref{lem:fivefold-constant-intersection-grading}により通常交叉も整でこれに一致する。
+いずれの点でも少なくとも一つの小Pfaffianは恒等的に零ではない。
+
+\paragraph{安定化Lie代数と既知の二軌道.}
+行列単位を $e_{kl}$ とし、$X_0=e_{31}+e_{40}$ と置く。
+$Q_i$ の $G$ 安定化Lie代数の生成元を
+\[
+ X=\begin{cases}
+ e_{10}-e_{34}+2e_{41}&j=8,\\
+ X_0&i=5,7,9,\\
+ X_0+\tfrac{13}{11}e_{24}&i=6,\\
+ X_0+11e_{23}&i=8
+ \end{cases}
+\]
+と取れる。また $Y=\operatorname{diag}(\alpha,\beta,\gamma,-\alpha,-\beta)$ を
+表\eqref{eq:fivefold-jump-smooth-profiles}の $\gamma$ と
+\[
+  (\alpha,\beta)=
+   \begin{cases}
+    (-3/2,-1/2)&j=8,\\
+    (-1-\beta,\beta),\quad\beta=(\gamma-1)/3&j=17
+   \end{cases}
+\]
+で定める。全係数での微分作用は $X$ が $Q_i$ を零へ、$Y$ が $-Q_i$ へ移し、
+$[Y,X]=X$ である。従って $H$ 安定化Lie代数は $(X,0),(Y,1)$ で張られ、
+$X$ が根基上で零であるため $\gamma$ は $(Y,1)$ の選択に依存しない。
+同型ならば $X$ のJordan型と $\gamma$ は一致する。
+また $Y$ を $Y+cX$ へ移す共役には $\exp(\C X)$ を掛けて
+$Y$ 自身を対応させられる。
+
+$Q_{\mathsf e}$ の軌道閉包は定理\ref{thm:fivefold-omega8-vertical}により
+$\Omega_8$ に移る一般に正則な十四次元成分の一つである。
+命題\ref{prop:fivefold-omega8-samples}と定理\ref{thm:fivefold-b-local}の証明での比較から、
+このうち $G$ 軌道次元十四で $X$ のJordan型が $(4,1)$ のものは $C(\mathsf E_4)$ のみである。
+次に
+\[
+ U=e_{30}+e_{41}+e_{22}-e_{03}-e_{14},\quad
+ N=e_{10}+e_{01}+e_{22}+e_{34}+e_{43}
+\]
+と置く。$g=UN(I+4e_{23})\operatorname{diag}(1,1/18,12,1,18)$ は交代形式を保ち、
+$g^*Q_{\mathsf q}=-6r_3$ となる。ここで $r_3$ は
+式\eqref{eq:fivefold-open-third-fourteen-curve}の点である。
+
+\paragraph{九軌道の相異性.}
+同じ既約成分上の開軌道は一致する。
+表\eqref{eq:fivefold-jump-smooth-profiles}で
+Jordan型、$\gamma$ と通常定数交叉を比較すると、九個の間では第五と第九だけが残る。
+両者は $X=X_0$、$Y=\operatorname{diag}(-1,-1,-1,1,1)/2$ を持つ。
+$Y$ を固定し $\C X$ を保つ交代形式の自己同型は
+\[
+           N^\epsilon L(p,s)D,\qquad
+ L(p,s)=I+p e_{20}+s e_{21},\qquad \epsilon=0,1
+\]
+の形である。ここで $D$ は対角元である。
+実際、根基で割ると $Y$ の二つの固有空間上の行列は $A,A^{-\mathsf T}$ で、
+$X$ の条件から $A$ は反対角対称形式を倍率付きで保つ。
+二つの等方直線を置換するから $A$ は対角または反対角である。
+$L(p,s)^*Q_5$ の $E_{59}$ 係数、$(NL(p,s))^*Q_5$ の $E_{72}$ 係数は
+ともに一であり、$Q_9$ ではこの二係数が零なので同型にならない。
+
+\paragraph{先の九十一成分との比較.}
+先の十四次元成分のうち定数交叉が $V(\Psi)$ となるものは、
+定理\ref{thm:fivefold-mixed-double}とその証明から $C^{\mathsf B,4}_{14},D_{17,5}$ だけである。
+前者の生成元のJordan型は $(3,2)$、後者は一般長二であるから、第二、第四とは異なる。
+
+全 $W_0$ を含む一般に正則な十四次元成分については、
+定理\ref{thm:fivefold-b-weight}の証明と系\ref{cor:fivefold-ninetyone-components}の集計を用いる。
+$C^{\mathsf L,4}_{14},C^{\mathsf L,7}_{14}$ と三つの $D_{17,k}$ では
+一般 $G$ 安定化群がトーラスを含み、
+定理\ref{thm:fivefold-b-sixteen}の四成分は一般 $G$ 軌道次元が十三である。
+残る $C^{q,3}_{14}$ および $C^{\mathsf B,i}_{14}$ の $i=1,2,3,6$ は
+順にJordan型と $\gamma$ の組が
+\[
+ ((4,1),-1/2),\quad ((3,2),3/2),\quad ((3,2),1),\quad
+ ((3,2),3/2),\quad ((3,2),1)
+\]
+となる。従って $Q_6$ と $C^{\mathsf B,2}_{14},C^{\mathsf B,6}_{14}$ の比較だけが必要である。
+
+$U^*Q_6$ では $Y=\operatorname{diag}(1,0,1,-1,0)$、
+$X=-e_{04}-e_{13}+(13/11)e_{21}$ となる。
+定理\ref{thm:fivefold-b-minus24}の証明の $P_2,P'_7$ と同じく、
+$Y$ を固定して $X$ の直線を対応させる元は
+$T(p,s)D$、$T(p,s)=I+p e_{20}+s e_{14}$ と書ける。
+実際、固有値 $-1$ の直線とその $X$ 像、根基の三直線を保ち、
+交代形式を保つ条件を使えばよい。
+$T(p,s)^*U^*Q_6$ の $E_{86},E_{88}$ 係数は $-1/13,-11/13$ である。
+両添字の指標は等しく、その比 $1/11$ は $P_2,P'_7$ での $-1/5,-1$ と異なる。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-jump-smooth-groups}
+表\eqref{eq:fivefold-jump-smooth-profiles}の十一点で
+$S_i'=\ker(\eta_i|_{S_j})$、$U_i=\exp(\C X)$ とする。
+全安定化群は
+\[
+ H_{Q_i}\simeq G_{\C Q_i}=U_i\rtimes S_i',\qquad
+ G_{Q_i}=U_i\rtimes\ker(\lambda_j|_{S_i'})
+\]
+である。$H$ のスカラー成分と $S_i'$ の $U_i$ への共役指標はいずれも
+$\lambda_j^{-1}$ となる。$G_{Q_i}$ は
+$i=4,6,7,9,\mathsf e$ で $\mathbb G_a\times\mu_2$、他は $\mathbb G_a$ である。
+一方、$H_{Q_i}$ は $i=4,6,9,\mathsf e$ の四つだけが二つの連結成分を持ち、
+他は連結である。十一個の軌道閉包は全て有理である。
+\end{proposition}
+
+\begin{proof}
+前定理の証明により、直線安定化群の任意の元は $U_i$ を掛けて
+$Y$ を固定し $\C X$ を保つようにできる。その元が対角であることを示す。
+第八行では $Y$ の五固有値が相異なるか、添字 $1,2$ だけが重なる。
+後者でも、根基と添字 $0$ の直線の $X$ 像を保つので対角である。
+$i=7$ では重なりが添字 $2,4$ であり、同じ理由で対角となる。
+$i=8$ は固有値が全て異なる。
+
+$i=5,9$ では先の $N^\epsilon L(p,s)D$ を使う。
+$\epsilon=1$ なら $Q_5$ の場合は前記の $E_{72}$ 係数、
+$Q_9$ の場合は $(NL(p,s))^*Q_9$ の $E_4$ 係数 $1/8$ が矛盾を与える。
+$\epsilon=0$ なら $L(p,s)^*Q_5$ の $E_3,E_{24}$ 係数が $-p,s$ であり、
+両者の消滅が必要となる。
+また $L(p,s)^*Q_9$ では $E_{38}$ 係数が $s$、
+同じ指標の $E_{10},E_{13}$ 係数が $2,p+7$ なので
+$s=p=0$ が必要である。
+最後に $i=6$ は $U^*Q_6$ に移して考える。
+$T(p,s)^*U^*Q_6$ の $E_{112},E_{120}$ 係数は $p,s$ であるため
+この場合も対角元だけが残る。$U$ は対角群を正規化する。
+
+対角元で直線を保つには、元の二ウェイトからまず $S_j$ に属し、
+$W_i$ からさらに $\eta_i=1$ を満たすことが必要十分である。
+$X$ の共役指標は表示した行列単位から計算できる。
+共通符号を除いた $S_j$ の座標は
+$(\lambda_j,z)=(b^2,\rho/b)$ または $(ab,b^2)$ である。
+$\eta_i=\lambda_j^m z^n$ と書けば $H_{Q_i}$ の連結成分数は
+$\gcd(m,n)$、さらに $\lambda_j=1$ とした $G_{Q_i}$ の連結成分数は
+$|n|$ である。特に第七は $\eta_7=\lambda_{17}/z^2$ となり、
+$H_{Q_7}$ の連結なトーラス上で $\lambda_{17}$ は平方指標になる。
+
+\paragraph{有理性.} 開軌道 $G/G_{Q_i}$ を調べる。
+基底順を $0,1,4,3,2$ として下三角Borel部分群を選ぶ。
+根基を除いた四次元空間では交代形式が反対角になり、
+このBorel部分群は $G$ の単冪根基も含む。
+その単冪部分を $V$、対角トーラスを $T$ と書くと、
+$G$ の稠密開は $V^- T V$ の積表示を持つ。
+ここで $V^-$ は四次元シンプレクティック群側の反対の単冪部分である。
+全ての $X$ はこの順序で真に下三角なので $U_i\subset V$ である。
+$v\in V$ の対数で、$X$ の非零成分のうち対角線に最も近い位置を一つ選ぶ。
+$v\mapsto v\exp(cX)$ により、その位置の対数座標は $X$ の対応する成分の $c$ 倍だけ増加する。
+実際、$X$ を含む交換子はより下方にしか寄与しない。
+従ってこの座標を零として $U_i$ を除ける。
+残る有限対角部分はこの切片を保ち、対数座標には対角に、
+$T$ には乗法で作用する。残る自由な対数座標が全て非零の開に制限すれば、
+この商も有限部分群によるトーラスの商となり、有理である。
+\end{proof}
+
+計算は \path{scripts/verify_fivefold_jump_smooth.py} で再現できる。
+
+\path{certificates/fivefold_jump_smooth.json} に小行列式と同型判定の変換を収録した。

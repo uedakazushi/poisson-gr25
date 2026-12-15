@@ -1,0 +1,236 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.79
+\subsection{五次超曲面上の十四次元軌道閉包の評価と全葉}
+\label{subsec:fivefold-jump-quintic}
+
+定理\ref{thm:fivefold-jump-double}の
+$Q_{10}=M_9(1,2/5,1)+E_{21}+E_{11}$ を取り、
+$X=C^{\mathsf J,10}_{14}$ とする。
+$Y=V(\Theta)$ は式\eqref{eq:fivefold-quintic-theta}の五次超曲面とする。
+
+\begin{theorem}\label{thm:fivefold-jump-quintic}
+通常の定数交叉は $X\cap W_0=Y$ である。
+原点評価による体拡大 $\C(X)/\C(Y)$ は超越次数五の純超越拡大である。
+従って相対代数閉包は $\C(Y)$ であり、一般ファイバーは幾何整で有理である。
+$X$ 自身も有理であり、定数閉点 $q\in Y$ における形式枝数は
+\[
+ \#\operatorname{Min}\widehat{\OO}_{X,q}
+ =
+ \begin{cases}
+ 2 & q\in\Omega_8,\quad \Delta(q)\ne0,\\
+ 1 & \text{その他}
+ \end{cases}
+ \qquad(\Delta=B^2-4AC)
+\]
+となる。特に $q_*$ で十四次元の二枝を得る。
+この二枝を交換する $G_{q_*}$ の元は、同じ評価像を持つ
+$C^\Theta_{15},C^{\Theta,2}_{15}$ の各二枝も同時に交換するように取れる。
+\end{theorem}
+
+\begin{proof}
+\paragraph{評価条件の有理逆表示.}
+チャート点 $z=(a,b,c,d,e)$ で $\delta=ac-b^2$ とする。
+$Q_{10}(z)$ の符号付きPfaffianは
+\[
+          p_3=-2c^2\delta^2,\qquad p_4=2bc\delta^2
+\]
+を満たし、$\Theta(Q_{10}(z))=0$ である。相対不変性により
+定理\ref{thm:fivefold-quintic-evaluation}と同じく原点評価は $Y$ に入る。
+並進 $t_z$ と式\eqref{eq:fivefold-full-point-stabilizer}の原点安定化群の元 $h$
+を使い、$\mu^{-1}(t_z h)^*Q_{10}$ で $X$ を支配する。
+共通符号を除く前のこの表示は十六変数を持つ。
+
+$M$ を $h$ の原点での微分とし、評価条件
+$Q_{10}(z)=\mu MqM^{\mathsf T}$ の両辺で
+定理\ref{thm:fivefold-quintic-branches}の正規化を用いる。
+左辺でまず $p_4/p_3=-b/c$ を右上成分とする上単位三角行列を使い、
+式\eqref{eq:fivefold-quintic-normal}を適用する。
+得られる五係数に上線を付けると
+\begin{equation}\label{eq:fivefold-jump-quintic-recovery}
+\begin{aligned}
+ \bar B&=-2c\delta,\qquad
+ \bar D=2b\delta/c^2,\qquad \bar G=c\delta,\\
+ \frac{\bar G}{\bar D}&=\frac{c^3}{2b},\qquad
+ \frac{\bar D\bar I-\bar B\bar J}{\bar D^2}=\frac{3c^4}{5\delta},
+ \qquad
+ \partial_d\left(\frac{\bar I}{\bar D}\right)=-\frac{12c^5}{25\delta^2}.
+\end{aligned}
+\end{equation}
+一方、$q$ の正規化後の五係数を $B',D',G',I',J'$ と書く。
+両辺の正規化後は $g=\operatorname{diag}(l,l\rho),\ \lambda=l\nu$
+の作用だけが残り、$\mu'=l^4\mu$ とすると
+\[
+ (\bar B,\bar D,\bar G,\bar I,\bar J)
+      =\mu'(\rho^2 B',\nu D',\nu\rho^2 G',\nu\rho^3 I',\nu^2\rho J')
+\]
+が必要十分である。従って $c,\rho,e$ を自由として
+\[
+ b=\frac{c^3D'}{2\rho^2G'},\qquad
+ \delta=\frac{3c^4(D')^2}{5\rho^3(D'I'-B'J')},\qquad
+ a=\frac{\delta+b^2}{c}
+\]
+が決まる。$\bar I/\bar D=\rho^3 I'/D'$ は $d$ の一次式であり、
+傾きが非零なので $d$ も一意に戻る。
+最後に $\mu'=\bar B/(\rho^2 B')$、$\nu=\bar D/(\mu'D')$
+とすれば全五式が成立する。必要な非零条件は
+$q=Q_{10}(2,1,1,0,0)$ で上記の恒等式から確認できる。
+両正規化を逆にたどれば $M$ が決まり、$l$ と
+対称行列 $B_0$ の三成分が自由に残る。以上で評価の支配性と、
+十六変数の表示空間の関数体が $\C(Y)$ 上の七変数
+$c,\rho,e,l,(B_0)_{11},(B_0)_{12},(B_0)_{22}$ の有理関数体となることを得た。
+
+\paragraph{直線安定化群による重複の除去.}
+命題\ref{prop:fivefold-jump-double-groups}により、表示の重複は
+$t_z h$ に左から
+\[
+ \operatorname{diag}(\beta^{-3},\beta,\beta^{-3},\beta^3,\beta^{-1})
+ \exp\!\big(s(\mathsf e_{24}-\mathsf e_{41})\big)
+\]
+を掛け、$\mu$ を $\beta^2$ 倍する操作で尽きる。
+$t=\beta^2,\ w=1-sc$ とする。二平面の列表示に左から作用させると
+\[
+       (b,c,\delta)\longmapsto
+       (b/(tw),\,tc/w,\,\delta/(t^2w))
+\]
+となる。$q$ は不変だから、式\eqref{eq:fivefold-jump-quintic-recovery}の
+$c^3/b$ と $c^4/\delta$ の変化から、$\rho$ の二乗と三乗は
+それぞれ $(t^2/w)^2$ 倍、$(t^2/w)^3$ 倍される。
+従って $\rho\mapsto t^2\rho/w$ である。
+$t=c/\rho,\ w=c^2/\rho$ とすれば $c=\rho=1$ に移り、
+この切片を保つのは $s=0,\ \beta=\pm1$ に限られる。
+これは共通符号であり、$l$ の符号だけを変える。
+
+切片の表示は $l^2$ で降りて一般点で一対一であり、
+標数零なので双有理となる。従って
+\[
+      \C(X)=\C(Y)(e,l^2,(B_0)_{11},(B_0)_{12},(B_0)_{22})
+\]
+である。$Y$ 自身も有理である。実際、五係数とその正規化に使った
+上下単位三角行列の二変数およびshearの二変数から一般の $q$ を復元でき、
+変数の総数は $\dim Y=9$ である。
+最後に補題\ref{lem:fivefold-constant-intersection-grading}の非負次数から
+通常の定数交叉が従う。補題\ref{lem:fivefold-graded-completion-branches}を適用し、
+命題\ref{prop:fivefold-quintic-normalization}の正規化で
+$\Omega_8$ 上の方程式 $\zeta^2=\Delta$ を使えば枝数を得る。
+
+実際に $q_*$ 上の二点 $\zeta=\pm1$ を交換するには、$l^4=-1$ とし、
+水平二座標の交換行列を $P$ として $g=lP,\ \lambda=l$ の線形作用を取る。
+微分は $(a,b,c,d,e)\mapsto l^2(c,b,a,e,d)$ であり、定数双ベクトル
+$q_*$ を保つ。評価空間では $A,C$ を交換し、$B$ を保ち、$p_3,p_4$ を交換する。
+式\eqref{eq:fivefold-quintic-normalization}より
+\[
+            \zeta=-B-2C p_4/p_3=B+2A p_3/p_4
+\]
+だから正規化上では $\zeta$ を $-\zeta$ に移す。
+この元は原点を保ち、完成の極小素の対応は評価への縮約によるため同変である。
+従って本成分でも、定理\ref{thm:fivefold-quintic-branches}と
+定理\ref{thm:fivefold-z3-evaluation}の二成分でも同じ交換を得る。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-jump-quintic-geometry}
+$Q_{10}$ の有理中心は一変数の純超越体であり、互いに可換な二組の
+有理Darboux対が存在する。従って命題\ref{prop:fivefold-z3-geometry}の
+$R(t)$ の全てと双有理Poisson同型である。
+定理\ref{thm:fivefold-quintic-geometry}の第一の族のどの表示点とも
+非零倍率を許しても双有理Poisson同型でない。
+以下に示す通り、射影五様体上の全シンプレクティック葉は局所閉代数的である。
+\end{proposition}
+
+\begin{proof}
+\paragraph{アフィン開集合での標準形.}
+水平座標の対 $(x_i,x_{i+3})$ を $(-x_{i+3},x_i)$ に移す変換を
+$w_i$ とする（$i=0,1$）。$w_0w_1$ による押出しを使う。
+座標変換は
+\[
+ (a,b,c,d,e)\longmapsto(-c,b,-a,cd-be,ae-bd)/\delta
+\]
+であり、以後は変換後の座標を再び $a,b,c,d,e$ と書く。
+\[
+ y=e+c^2/2,\qquad u=d+bc-5/2,\qquad v=c-4by/5
+\]
+とすると、$(a,u,v,b,y)$ は多項式座標であり、全括弧は
+\[
+       \frac25(5a\partial_a+u\partial_u)\wedge\partial_v+
+                        \partial_b\wedge\partial_y
+\]
+で与えられる。従って二組の対と中心の生成元は
+\[
+            (u,5v/(2u)),\qquad (b,y),\qquad u^5/a
+\]
+である。実際、これらで関数体を生成し、二組の対と可換な関数には
+最後の変数しか現れない。二組の対の有無は非零倍率に依存しないので、
+引用した二結果から双有理同型についての主張も従う。
+
+$(a,u)\ne(0,0)$ では、重み $(5,1)$ の乗法群の一軌道と
+$(v,b,y)$ の全空間との積が四次元葉である。
+$(a,u)=(0,0)$ では $v$ を固定した $(b,y)$ 平面が葉となる。
+この開集合の補集合がPoisson閉部分であることも次で確認する。
+
+\paragraph{根基を含まない境界.}
+根基を含まない二平面を商空間 $\C^5/\C e_2$ に移し、末尾二座標への射影の階数を調べる。
+二なら直前の開集合である。一なら、像は直線であり、
+核の水平成分は等方性によりこの直線の零化部分空間となる。
+従って次の二チャートで全て覆われる。左欄は境界を含む座標変換、
+右欄は境界での座標値である。
+\[
+\begin{array}{c|l|l}
+ &\text{座標変換}&\text{境界}\\ \hline
+ w_0&(-1/a,b/a,c-b^2/a,d/a,e-bd/a)&(0,B,C,D,E)\\
+ w_1&(a-b^2/c,b/c,-1/c,d-be/c,e/c)&(A,B,0,D,E)
+\end{array}
+\]
+実際、末尾射影の像は順に $(-B,1),(1,-B)$ が張る直線である。
+両チャートの重なりは各行の $B\ne0$ である。
+
+各行で消滅する座標との括弧は境界で全て零となる。
+残る四座標でのPfaffianはいずれも $18B^3/5$ である。
+従って $B\ne0$ の共通部分全体は連結な一つの四次元葉である。
+各行の $B=0$ はPoisson部分であり、第一行では $Y'=E+C^2/2$
+と置くと、制限は順に
+\[
+ \frac45\partial_C\wedge(2D\partial_D+Y'\partial_{Y'}),\qquad
+ \frac25\partial_E\wedge(5A\partial_A+D\partial_D)
+\]
+である。よって $(D,Y')$ または $(A,D)$ が非零なら、
+表示された重みの乗法群の一軌道と残りの直線の積が二次元葉である。
+この対が零なら各点が葉である。
+
+末尾射影の階数が零なら、水平二平面は $\langle e_0,e_1\rangle$ である。
+さらに $w_0w_1$ を施したチャートでは $a=b=c=0$、$(d,e)=(D,E)$
+と書ける。$(w_0w_1)^2$ は根基への行の符号を反転するので、
+元の $Q_{10}$ から直ちに制限
+$(8D/5)\partial_D\wedge\partial_E$ を得る。
+従って $D\ne0$ は一つの二次元葉、$D=0$ では各点が葉である。
+
+\paragraph{根基を含む境界.}
+この閉部分は $\PP^3$ である。
+$L=\langle e_2,(B,C,0,D,1)\rangle$ と書ける開での制限は
+\[
+              \frac25(2B\partial_B-3D\partial_D)\wedge\partial_C
+\]
+である。従って $(B,D)\ne(0,0)$ では重み $(2,-3)$ の乗法群の
+一軌道と $C$ 直線の積が葉となり、対が零なら各点が葉である。
+両ベクトル場は射影線形作用から来ており、第二因子は末尾座標零の
+超平面上で消えるため、そこでも各点が葉である。
+
+\paragraph{境界計算の確認.}
+各境界で法方向を含む十括弧を計算する。
+上表の二行では変換前のチャートに順に
+\[
+ (1/s,B/s,C+B^2/s,D/s,E+BD/s),\qquad
+ (A+B^2/s,B/s,1/s,D+BE/s,E/s)
+\]
+を代入して、変換後の括弧で $s\to0$ とする。
+根基を含む場合は第 $(2,4)$ 行が単位行列となるチャートの座標
+$(a/d,1/d,b-ae/d,c-be/d,-e/d)$ を使い、
+$(0,B,C-BD,1/s,-D/s)$ に沿って同様に計算する。
+大域切断の正則性により各極限は指定点での値となる。
+根基を含む部分と末尾射影の階数零の部分では全ての法成分が消える。
+従ってこれらおよび末尾射影の階数一以下の閉部分は
+Hamilton場の局所フローで保たれ、上の各葉は射影多様体上でも極大である。
+重みは全て整数であり、表示した葉は局所閉代数的である。
+\end{proof}
+
+\path{scripts/verify_fivefold_jump_quintic.py} は評価の恒等式、
+切片の変換則、二組の対、各境界での制限を元のEuler係数から計算し、
+\path{certificates/fivefold_jump_quintic.json} と照合する。
