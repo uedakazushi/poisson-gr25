@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.93
+2026-12-15 / v0.94
+
+[六様体の六件](docs/reproduction/sixfold.md)、[五様体の第89平面の二件](docs/reproduction/fivefold.md)、[線形切断に由来する二件](docs/reproduction/linear-sections.md) の検証器を追加した。巡回極限での全次数の結論は有限検査と行の制限・復元を合わせて導く。正則な射影トーラスの六十八組は、六十七組の標準基底計算と一組の明示構成による。
 
 [冪単固定点・四軸・円周区間](docs/reproduction/sixfold.md) の四件、[第90平面](docs/reproduction/fivefold.md) の二件、[延長と全接空間](docs/reproduction/linear-sections.md) の二件について、証明書を再生成して通常実行で照合した。三つ組への移行、閉軌道の判定と数え上げ、商の正規化、全ての N への帰着、成分の極大性と相異性には [主原稿の論証](papers/README.md) を併用する。
 

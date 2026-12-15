@@ -1,0 +1,537 @@
+{
+  "18": {
+    "axis": 11,
+    "component": {
+      "jacobian_rank": 228,
+      "orbit": 23,
+      "pfaffian": "-1395264*(x0+6*x4)^3*(x0*x5-x1*x4)^2",
+      "prime": 65521,
+      "scaled": 24,
+      "stabilizer": "E12+6E14"
+    },
+    "free": [
+      2,
+      3,
+      7,
+      10
+    ],
+    "linear": [
+      [
+        154,
+        "3*c",
+        7,
+        22
+      ],
+      [
+        110,
+        "12*c",
+        5,
+        11
+      ],
+      [
+        152,
+        "6*c",
+        7,
+        20
+      ],
+      [
+        14,
+        "-6*a",
+        0,
+        15
+      ],
+      [
+        76,
+        "10*b",
+        3,
+        14
+      ],
+      [
+        75,
+        "6*a",
+        3,
+        13
+      ],
+      [
+        131,
+        "-3*c",
+        6,
+        15
+      ],
+      [
+        66,
+        "3*c",
+        3,
+        4
+      ],
+      [
+        36,
+        "10*b",
+        1,
+        15
+      ]
+    ],
+    "quadratic": [
+      [
+        77,
+        "100*b",
+        3,
+        15
+      ],
+      [
+        143,
+        "90*c",
+        7,
+        11
+      ]
+    ],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [],
+    "residues_before_reduction": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "weight": -3
+  },
+  "19": {
+    "axis": 11,
+    "free": [
+      3,
+      5,
+      7,
+      10
+    ],
+    "linear": [
+      [
+        146,
+        "2*a",
+        7,
+        14
+      ],
+      [
+        88,
+        "-2*b + c",
+        4,
+        7
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": -2
+  },
+  "21": {
+    "axis": 11,
+    "free": [
+      3,
+      7,
+      9,
+      10
+    ],
+    "linear": [
+      [
+        114,
+        "a",
+        5,
+        15
+      ],
+      [
+        88,
+        "c",
+        4,
+        7
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": -2
+  },
+  "26": {
+    "axis": 12,
+    "free": [
+      0,
+      2,
+      4,
+      5,
+      10
+    ],
+    "linear": [
+      [
+        210,
+        "1",
+        12,
+        13
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": 3
+  },
+  "27": {
+    "axis": 12,
+    "free": [
+      0,
+      2,
+      4,
+      6,
+      10
+    ],
+    "linear": [
+      [
+        210,
+        "1",
+        12,
+        13
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": 3
+  },
+  "28": {
+    "axis": 12,
+    "free": [
+      0,
+      2,
+      4,
+      6,
+      10
+    ],
+    "linear": [
+      [
+        210,
+        "1",
+        12,
+        13
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": 3
+  },
+  "30": {
+    "axis": 12,
+    "free": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      10
+    ],
+    "linear": [
+      [
+        34,
+        "2*c - 2*d",
+        1,
+        13
+      ],
+      [
+        13,
+        "b + c + d",
+        0,
+        14
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [
+      "c*d - d**2 + e*f"
+    ],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": -1
+  },
+  "31": {
+    "axis": 12,
+    "free": [
+      0,
+      3,
+      4,
+      6,
+      7,
+      10
+    ],
+    "linear": [
+      [
+        34,
+        "-2*d",
+        1,
+        13
+      ],
+      [
+        13,
+        "c + d",
+        0,
+        14
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [
+      "b*d - c*d - d**2 + e*f"
+    ],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": -1
+  },
+  "35": {
+    "axis": 12,
+    "free": [
+      0,
+      2,
+      4,
+      6,
+      9
+    ],
+    "linear": [
+      [
+        156,
+        "-3*b + 3*c - 3*d",
+        8,
+        9
+      ],
+      [
+        89,
+        "a",
+        4,
+        8
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": 3
+  },
+  "36": {
+    "axis": 12,
+    "free": [
+      0,
+      2,
+      4,
+      5,
+      9
+    ],
+    "linear": [
+      [
+        156,
+        "-3*b + 3*c",
+        8,
+        9
+      ],
+      [
+        89,
+        "a",
+        4,
+        8
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": 3
+  },
+  "37": {
+    "axis": 12,
+    "free": [
+      0,
+      2,
+      4,
+      6,
+      9
+    ],
+    "linear": [
+      [
+        156,
+        "-3*b + 3*c - 2*d",
+        8,
+        9
+      ],
+      [
+        89,
+        "a",
+        4,
+        8
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [],
+    "residues_before_reduction": [
+      0,
+      0
+    ],
+    "weight": 3
+  },
+  "38": {
+    "axis": 12,
+    "free": [
+      0,
+      3,
+      4,
+      6,
+      8,
+      9
+    ],
+    "linear": [
+      [
+        180,
+        "6*e*(c + d)",
+        9,
+        19
+      ],
+      [
+        156,
+        "(-3*c - 3*d)*(2*b - 5*c + 3*d)",
+        8,
+        9
+      ],
+      [
+        89,
+        "-2*a*(3*c - d)",
+        4,
+        8
+      ],
+      [
+        100,
+        "8*a*e",
+        4,
+        19
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [
+      "b*d - c*d + d**2 - e*f"
+    ],
+    "residues_before_reduction": [
+      1,
+      0
+    ],
+    "weight": 3
+  },
+  "39": {
+    "axis": 12,
+    "free": [
+      0,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "linear": [
+      [
+        180,
+        "6*e*(b - c + d)",
+        9,
+        19
+      ],
+      [
+        156,
+        "(3*b - 3*c + 3*d)*(3*b + c - 3*d)",
+        8,
+        9
+      ],
+      [
+        89,
+        "-2*a*(3*b + c - d)",
+        4,
+        8
+      ],
+      [
+        100,
+        "8*a*e",
+        4,
+        19
+      ]
+    ],
+    "quadratic": [],
+    "ranks": [
+      22,
+      23
+    ],
+    "relation": [
+      "c*d - d**2 + e*f"
+    ],
+    "residues_before_reduction": [
+      1,
+      0
+    ],
+    "weight": 3
+  }
+}

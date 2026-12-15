@@ -6,7 +6,7 @@
 
 `Y=Z(ell)⊂Gr(2,5)`、`ell=p03+p14` を固定する。全核15変数 `K_Y≅Sym²V` を保持して、Cartan三パラメータ族の全パラメータと、既存のEuler分裂失敗例一つについて、延長ファイバーをスキームとして分類した。証明の正本は `papers/sections/linear-section-nonzero-fiber.tex`。
 
-これは Y 上の指定した構造の分類である。別の族には [延長できない構造](sixfold_cut_criterion.md) が存在する。ファイバーの成分を[六様体の既知140成分](topics/sixfold.md)へ加算しない。具体的な帰結の先行性は未確認。
+これは Y 上の指定した構造の分類である。別の族には [延長できない構造](sixfold_cut_criterion.md) が存在する。ファイバーの成分を[六様体の既知175成分](topics/sixfold.md)へ加算しない。具体的な帰結の先行性は未確認。
 
 ## Cartan族の完全なパラメータ層別
 

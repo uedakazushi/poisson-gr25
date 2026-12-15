@@ -1,0 +1,222 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.94
+\subsection{第二軸で発散が大域ベクトル場となる場合}
+\label{subsec:sixfold-axis-two-global}
+
+第二軸の重みを $(0,0,0,1,1)$ とし、三行二列の行列
+$X=(x,y)$ を大セルの座標に取る。
+第二軸に固定される双ベクトルは斉次二次式である。
+大セルの標準体積での発散を考える。これは大域的とは限らない線形ベクトル場である。
+
+\begin{proposition}\label{prop:sixfold-axis-two-global}
+第二軸に固定される双ベクトル $\pi$ の発散が大域ベクトル場に延長できることは、
+$\pi$ が軸の中心化群の Lie 代数
+$\mathfrak l=\mathfrak{gl}_3\oplus\mathfrak{sl}_2$ の二重外積から来ることと
+同値である。この六十六次元の部分空間上では持上げは一意である。
+さらに $\pi$ が Poisson なら、軌道閉包内の閉軌道の安定化群の階数は
+二以上である。
+\end{proposition}
+
+\begin{proof}
+$\mathfrak a=\mathfrak{gl}_3$ は行作用、$\mathfrak b=\mathfrak{sl}_2$ は列作用とする。
+二重外積の作用の核 $\delta\mathfrak{sl}_5$ の軸不変部分は
+$\mathfrak l$ から来る。これは二つの非対角ブロックの混合外積への射影で
+単射である。実際、トレース形式による双対でこれは
+$\mathfrak l$ の非対角ブロック上の作用の忠実性から従う。
+従って $\wedge^2\mathfrak l$ は単射で作用する。
+
+大域的な線形ベクトル場は軸と可換なので $\mathfrak l$ の元に等しい。
+$\wedge^2\mathfrak l$ の作用の発散はこの中にある。
+一方、非対角ブロックの二つの元の外積は
+$A\wedge(-XBX)$ と書ける。$A$ は三行二列、$B$ は二行三列の定数行列である。
+その発散は
+\[
+        -5A\tr(BX)+ABX+XBA
+\]
+であり、$\mathfrak l$ を法として第一項だけが残る。
+第一項は線形作用素全体を張るので、商を取ると次元 $36-12=24$ を得る。
+固定部分の次元が九十であることから同値性を得る。
+
+\paragraph{三重外積の混合部分。}
+$\wedge^3\mathfrak l$ での作用は
+\[
+ \mathfrak b\otimes\wedge^2\mathfrak a
+   \ \oplus\ \wedge^2\mathfrak b\otimes\mathfrak a
+\]
+上で単射である。実際、この和は列の $\SL_2$ に関し随伴表現の直和である。
+核が非零ならウェイト零の非零元がある。
+$U,V,K$ を $\mathfrak b$ の標準三つ組とすると、対応する関係は
+$K\wedge Q+U\wedge V\wedge B'=0$ である。
+ここで $Q$ は $\wedge^2\mathfrak a$ の作用、$B'$ は $\mathfrak a$ の作用である。
+さらに $K$ を掛けると、$B'$ は階数二の全ての $X$ で
+独立な三元 $U,V,K$ の張る空間に値を取る。
+従って行行列 $B'$ は全ての二平面を保ち、スカラーである。
+列作用の跡零条件からこのスカラーも零となる。
+$Q$ は列の $\SL_2$ に固定されるので、$K$ の共役全てで外積が零である。
+一般点で独立な三つのベクトル場との外積が消える双ベクトルは零である。
+先の二重外積の単射性から矛盾を得る。
+
+\paragraph{混合 Jacobi 式。}
+代表を
+\[
+      r+\sum_i u_i\wedge A_i + q,\qquad
+ r\in\wedge^2\mathfrak a,\quad u_i\in\mathfrak b,\quad A_i\in\mathfrak a,\quad
+ q\in\wedge^2\mathfrak b
+\]
+とし、$F:\mathfrak b^*\to\mathfrak a,\ F(\xi)=\sum_i\xi(u_i)A_i$ と置く。
+$q_0\in\mathfrak b$ を Lie 括弧による $q$ の像とし、
+$\delta_{\mathfrak b}$ を Lie 括弧の双対写像とする。
+両純三重外積は列の $\SL_2$ に関し自明表現である。
+従って混合部分は単独で消え、先の単射性と
+$[q,u]=q_0\wedge u$（$\mathfrak{sl}_2$ の基底で直接従う）から
+\[
+ \begin{aligned}
+ [F(\xi),F(\eta)]&=-\xi(q_0)F(\eta)+\eta(q_0)F(\xi),\\
+ [F(\xi),r]&=-(\wedge^2 F)(\delta_{\mathfrak b}\xi).
+ \end{aligned}
+\]
+
+$q=0$ なら $\im F$ は可換である。
+階数三ならこの像はスカラー行列を含む。
+実際、$\mathfrak{sl}_3$ の可換部分代数の次元は二以下である。
+非零半単純部分のある元があれば、その中心化群は対角群または
+二重ブロック型であり後者でも $\mathfrak{sl}_2$ への射影は一次元以下となる。
+冪零元だけなら同時に狭義上三角にでき、その三次元空間は可換でない。
+従って $\im F$ にスカラーが入るが、その原像に対する第二式は
+$\delta_{\mathfrak b}$ と $\wedge^2 F$ がともに単射なので矛盾である。
+階数二なら第二式より $(\ker F)^\perp\subset\mathfrak b$ は部分代数である。
+実際、$\xi\in\ker F$ はこの部分空間内の任意の二元の括弧を消す。
+階数一以下でも同じ結論は自明である。
+この部分代数は二次元以下で可解だから上三角化できる。
+従って列の対角一径数部分群で正の項を消せば、極限は列の対角群にも固定される。
+
+$q\ne0$ なら $\xi(q_0)=-1$ と取り、
+$A'=F(\xi),\ \mathfrak n=F(q_0^\perp)$ と置く。
+$[A',N]=N$ ($N\in\mathfrak n$) であり、
+$[A',r]$ は $A'\wedge\mathfrak n+\wedge^2\mathfrak n$ に入る。
+従って $A'$ の半単純部分について $r$ のウェイトは $0,1,2$ に限られる。
+実際、それ以外の一般固有空間では $\operatorname{ad}A'$ が可逆である。
+$\mathfrak n\ne0$ のとき $A'$ の半単純部分は非スカラーである。
+その固有値の有理線形包から $\Q$ への線形写像で $1$ を $1$ に送り、
+各固有値の像の分母を一斉に払う。これを各固有空間の整数重みとすれば
+非自明な行の一径数部分群を得る。$r$ も混合項もこの方向で
+ウェイトが非負なので、極限には軸と独立なトーラスが加わる。
+$\mathfrak n=0$ なら混合項は $-q_0\wedge A'$ に等しい。
+$q_0$ は $q$ を固定し、従って代表全体も固定する。
+半単純ならそのトーラスが加わり、冪零なら列作用の三つ組で
+$q_0$ と $q$ を同時に消せる。
+
+いずれの場合も軌道閉包に二次元トーラスの固定点を得た。
+その中心化群でのノルム最小点を取って閉軌道に移しても
+このトーラスは残るので結論を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-axis-two-global-general}
+命題\ref{prop:sixfold-axis-two-global}は
+$\Gr(2,m+2)$、$m\ge3$ でも成り立つ。
+軸は $m$ 次元ブロックと二次元ブロックのスカラー群であり、
+大セルは $m$ 行二列とする。発散が大域的となる固定部分の次元は
+$\binom{m^2+3}{2}$ である。
+\end{corollary}
+\begin{proof}
+同じ議論で $\mathfrak a=\mathfrak{gl}_m$ とし、
+非対角ブロックの外積の発散の第一項の係数を $-(m+2)$ とする。
+軸固定双ベクトル空間の次元は、二重外積の作用核の固定部分を引いて
+\[
+ \binom{m^2+3}{2}+4m^2-(m^2+3)
+\]
+である。従って線形作用素の $\mathfrak l$ による商の次元を引けば
+同じ結論を得る。三重外積の混合部分の単射性もそのまま使える。
+
+$q=0$ で $\rank F=3$ の場合のみ別の議論が必要となる。
+このとき $\mathfrak d=\im F$ は可換であり、
+$[A',r]\in\wedge^2\mathfrak d$ が任意の $A'\in\mathfrak d$ で成り立つ。
+発散の列 $\mathfrak b$ 成分は
+$2\sum_i\tr(A_i)u_i$ に等しい。発散は Poisson ベクトル場で、
+大域的かつ軸と可換である。その列成分が非零なら、
+半単純部分から軸と独立なトーラスを得るか、
+冪零の場合は中心化群内の三つ組の極限で同じ結論を得る。
+従って $\mathfrak d\subset\mathfrak{sl}_m$ としてよい。
+また $(\operatorname{ad}A')^2r=0$ だから、
+各 $A'$ の半単純部分は $r$ と混合項の両方を固定する。
+これが一つでも非零ならやはり軸と独立なトーラスがある。
+
+従って $\mathfrak d$ は全て冪零元からなるとする。
+一般の $N\in\mathfrak d$ を取れば、Jordan 型が有限通りなので
+その行列共役軌道が $\mathfrak d$ の開集合を含む。
+従って
+\[
+ \mathfrak d\subset
+  \im(\operatorname{ad}N)\cap\ker(\operatorname{ad}N).
+\]
+$N$ を昇作用素に取る $\mathfrak{sl}_2$ 三つ組に関し、右辺は
+非自明な既約表現の最高ウェイト直線の和なので全て正の重みを持つ。
+ゆえに $[N,r]\in\wedge^2\mathfrak d$ の全重みは二以上となる。
+昇作用素が負の重みで単射であることから、$r$ の全重みは非負である。
+従ってこの方向で混合項を消し、軸とは独立なトーラスを追加できる。
+\end{proof}
+
+% 2026-12-15 / v0.94
+\begin{proposition}\label{prop:sixfold-axis-two-flag}
+同じ第二軸の固定解について、発散の線形作用を
+$\mathfrak l$ を法として $\mathfrak{sl}_3\otimes\mathfrak{sl}_2$ に射影し
+$M$ とする。列側を上三角化できる、すなわち
+$M$ の列因子が共通の不変直線を持つなら、閉軌道での安定化群の階数は二以上である。
+特にテンソル階数一以下ならこれが成り立つ。
+\end{proposition}
+\begin{proof}
+$M\ne0$ として、列の標準三つ組 $U,V,K$ により
+$M=M_0\otimes K+M_+\otimes U$ と書く。
+列のトーラスのウェイト分解で
+$\pi=\pi_-+\pi_0+\pi_+$ とする（重みは $-2,0,2$）。
+実際、非対角ブロックの混合外積も $\wedge^2\mathfrak l$ も
+列に関して自明表現と随伴表現の直和である。
+前命題の線形分解から
+$\pi_-=V\wedge(A+cK)$、$A\in\mathfrak{gl}_3$ である。
+
+発散は $\pi$ を固定するので $[M,\pi]$ は大域双ベクトルの制限である。
+$M_0\ne0$ ならその負部分、$M_0=0$ なら零部分を取れば、
+それぞれ $(B,D)=(M_0,K),(M_+,U)$ に対し
+$[B\otimes D,\pi_-]$ が大域的である。
+
+階数一の行列 $X=x\otimes u$ でこの条件を測る。
+大域的な軸固定双ベクトルの値は、階数一の錐の接空間を $T_X'$ として
+\[
+          \wedge^2 T_X'+X\wedge\mathrm{Mat}_{3,2}
+\]
+に入る。実際、行列の行作用と列作用は錐を保ち、
+混合外積での $X B' X$ は $X$ の倍数である。
+従って一因子が接する外積の和について、
+法空間と $T_X'/\C X$ のテンソル積への成分は零でなければならない。
+今の括弧は全体の符号を除き
+\[
+ (B\otimes [D,V])\wedge(A+cK)+
+ V\wedge\big([B,A]\otimes D+c B\otimes[D,K]\big).
+\]
+接因子から行の方向を取ると、
+$\overline{Bx}\otimes\overline{[D,V]u}\otimes\overline{Ax}=0$
+となる。上線は $x$ または $u$ の直線を法とする。
+初めの二因子は一般点で非零なので $A$ はスカラーである。
+さらに列の方向から
+\[
+ c\big(\overline{[D,V]u}\otimes\overline{Ku}
+    -\overline{[D,K]u}\otimes\overline{Vu}\big)=0
+\]
+となる。$D=K$ なら括弧内は一般点で非零であり、
+$D=U$ でも $u=(a,b)$ に対し $\det(u,-)$ で両因子を測れば
+$4a^2b^2-2a^2b^2\ne0$ となる。従って $c=0$ である。
+
+$I$ を行の Euler 場とする。
+$\pi_-=0$ なら直ちに列の対角群で収縮できる。
+そうでなければ $\pi_-$ は $I\wedge V$ の非零倍であるから、
+負の Jacobi 式は $I\wedge[V,\pi_0]=0$ を与える。
+式\eqref{eq:sixfold-semisimple-wedge}より $[V,\pi_0]$ は
+$I\wedge\mathfrak l$ に入る（軸固定部分を取る）。
+発散を $\mathfrak l$ を法として取れば $M_0=0$ である。
+また列の随伴表現の重み零から負への作用は単射なので、
+$\pi_0$ は列不変な項と $I\wedge K$ の倍数の和になる。
+従って $[\pi_0,\pi_0]$ は列不変である。
+一方、零ウェイトの Jacobi 式の残る項は
+$I\wedge[V,\pi_+]$ の非零倍で随伴表現の和に入るから、単独で零である。
+再び同じ外積の判定と発散により $M_+=0$ となり矛盾する。
+\end{proof}

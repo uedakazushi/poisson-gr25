@@ -1,6 +1,23 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.93
+2026-12-15 / v0.94
+
+## 巡回極限の積分、閉軌道の制約と射影トーラス
+
+~~~sh
+python scripts/verify_sixfold_low_small.py
+python scripts/verify_sixfold_low_restriction.py
+python scripts/verify_sixfold_one_root_transverse.py
+python scripts/verify_sixfold_hexagon_axes.py
+python scripts/verify_sixfold_axes_middle.py
+python scripts/verify_sixfold_projective_short.py
+~~~
+
+[正の振幅](../../notes/sixfold_cyclic_two.md) では従属する指標を含む1613支持の全 Jacobi 係数と、圧縮後に必要な168列の微分の階数を検査する。共通の列挙部分を改めたため既存の verify_sixfold_low_interval.py も再照合する。一般の N への帰着と原始の復元は [本文](../../papers/sections/sixfold-low-restriction.tex) による。
+
+[十三候補](../../notes/sixfold_one_root_transverse.md) の横断曲線、[二軸](../../notes/sixfold_hexagon_axes.md) の固定部分の被覆と除外、[中央の四軸](../../notes/sixfold_axes_middle.md) のうち第3・4軸の線形消去と例外値を検査する。第5・9軸の議論と第2軸の発散の判定には本文を用いる。
+
+[射影トーラスの次数](../../notes/sixfold_projective_short.md) は Python と Singular を使用する。各有理係数イデアルの標準基底を計算し、非空の場合に四つの座標の番号と次元を記録する。四根の場合は [本文](../../papers/sections/sixfold-projective-short.tex) の構成で存在を示す。非空な座標片を全成分の数には加えない。
 
 ## 冪単対称性、四つの軸、一般次元での障害
 
@@ -205,7 +222,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された140成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された175成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

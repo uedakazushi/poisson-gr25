@@ -1,6 +1,15 @@
 # 線形切断・延長問題の再現手順
 
-2026-12-15 / v0.93
+2026-12-15 / v0.94
+
+## 七つの延長と三十の孤立延長の帰属
+
+~~~sh
+python scripts/verify_sixfold_plane_seven.py
+python scripts/verify_sixfold_plane_regular.py
+~~~
+
+[七点](../../notes/sixfold_plane_seven.md) で全接空間、障害、安定化 Lie 代数、Pfaffian を調べる。[三十点](../../notes/sixfold_plane_regular.md) では重み空間の列挙と同型の比較を行い、二十七成分を得る。検証器は既存の切断の証明書を入力として用いる。これらの点が通る全スキームの成分の一意性、有限群、他の成分との分離は各節の証明と併せて確認する。
 
 ## 第90平面の十五開軌道と六様体での変形
 

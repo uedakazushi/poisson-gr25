@@ -25,8 +25,11 @@ def rank(rows):
     return len(pivots)
 
 
-def candidates(n, k, data, neighbors, o, stats):
+def candidates(n, k, data, neighbors, o, stats, limit=LIMIT):
     tags, x, h, e = data
+    unrestricted = limit is None
+    if unrestricted:
+        limit = len(tags) + 1  # strict upper bound on the support size
     interval = set(range(k))
 
     def visible(J):
@@ -49,7 +52,7 @@ def candidates(n, k, data, neighbors, o, stats):
                 yield {a} | g
             yield from gap_sets(a+1, left)
 
-    for gaps in gap_sets(1, k-LIMIT):
+    for gaps in gap_sets(1, k-limit):
         active = interval-gaps
         if len(active) == n:
             continue
@@ -64,7 +67,7 @@ def candidates(n, k, data, neighbors, o, stats):
                 continue
             if (u-1 in gaps or v+1 in gaps) and kind not in ('D', 'E'):
                 continue
-            if len(active) == LIMIT and kind in ('A', 'E'):
+            if len(active) == limit and kind in ('A', 'E'):
                 continue
             choices[u].add(i)
             allowed.add(i)
@@ -83,7 +86,7 @@ def candidates(n, k, data, neighbors, o, stats):
                 # lie in active. O includes the active set by hypothesis.
                 yield from extend(J, extra)
                 return
-            if len(active) == LIMIT:
+            if len(active) == limit:
                 uncovered = active.difference(*(o[i] for i in J))
                 if len(uncovered) > len(sources)+sum(u-1 not in gaps for u in sources):
                     return
@@ -107,7 +110,7 @@ def candidates(n, k, data, neighbors, o, stats):
             if (any(tags[i][0] != 'M' for i in J)
                     and active <= set().union(*(o[i] for i in J))):
                 yield tuple(sorted(J))
-            if len(J) < LIMIT:
+            if len(J) < limit:
                 for i in extra:
                     if visible(J+[i]):
                         yield from extend(J+[i], [j for j in extra if j > i and j in neighbors[i]])
@@ -117,8 +120,11 @@ def candidates(n, k, data, neighbors, o, stats):
                     [x[i]+[n*z-sum(h[i]) for z in h[i]] for i in J]):
                 continue
             stats['supports'] += 1
+            if unrestricted:
+                yield J, None
+                continue
             # Enumerate every positive multiplicity with bounded sum.
-            for cuts in combinations(range(1, LIMIT+1), len(J)):
+            for cuts in combinations(range(1, limit+1), len(J)):
                 b = tuple(t-s for t, s in zip(cuts, (0,)+cuts))
                 flow = [0]*n
                 for i, m in zip(J, b):
@@ -132,7 +138,7 @@ def candidates(n, k, data, neighbors, o, stats):
                     yield J, b
 
 
-def check(n):
+def setup(n):
     data = list(zip(*ray_data(n)))
     tags, x, h, e = data
     neighbors = [set() for _ in tags]
@@ -143,6 +149,12 @@ def check(n):
             neighbors[j].add(i)
     o = [{'M': {i, j}, 'D': {i, j}, 'A': {j},
           'E': {(i-1) % n, i, (i+1) % n}}[kind] for kind, i, j in tags]
+    return data, neighbors, o
+
+
+def check(n):
+    data, neighbors, o = setup(n)
+    tags, x, h, e = data
     stats = Counter()
     results = []
     for k in range(max(3, n-4), min(n, 2*LIMIT)+1):

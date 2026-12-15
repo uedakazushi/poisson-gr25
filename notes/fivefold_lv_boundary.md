@@ -151,7 +151,7 @@ pは `(t,z,v,r)=(1,4,4,0)` に対応し、r=0はD_Lのh=0部分である。
 Mは軌道型14/15でも十六次元なので除外される。
 この比較により、E′とL′を含む24個の大域成分を認証した。
 この24成分の次元分布は `21,17×2,16×5,15×16`、一般rank4の23成分がQ000を通る。
-その後、L′の通常の定数交叉は [Ξ8](fivefold_qstar_local.md) と決定し、全定数空間A10を含まないことが分かった。[稠密軌道の全群と同型](fivefold_lprime_geometry.md) も決定した。追加の認証分を含む大域成分は [少なくとも201個](topics/fivefold.md) である。
+その後、L′の通常の定数交叉は [Ξ8](fivefold_qstar_local.md) と決定し、全定数空間A10を含まないことが分かった。[稠密軌道の全群と同型](fivefold_lprime_geometry.md) も決定した。追加の認証分を含む大域成分は [少なくとも202個](topics/fivefold.md) である。
 
 証明の正本は [接跳躍の全局所環と新成分](../papers/sections/fivefold-lv-jump-local.tex) の
 `thm:fivefold-LV-jump-three-top-branches`、`thm:fivefold-Lprime-global-component`、

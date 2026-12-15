@@ -1,0 +1,122 @@
+[
+  {
+    "N": 5,
+    "supports": 2,
+    "dependent": 0,
+    "max_degree": 2,
+    "support_sizes": {
+      "2": 1,
+      "4": 1
+    },
+    "sha256": "197e13237e49743b738140cefed35dfd30a53dbe7fea530e38595f1791c61b41"
+  },
+  {
+    "N": 6,
+    "supports": 2,
+    "dependent": 0,
+    "max_degree": 2,
+    "support_sizes": {
+      "2": 1,
+      "4": 1
+    },
+    "sha256": "992981781c04bf4d886f1795a10c73b609e089dc012a72b4bb84df70ddfae881"
+  },
+  {
+    "N": 7,
+    "supports": 6,
+    "dependent": 0,
+    "max_degree": 4,
+    "support_sizes": {
+      "2": 1,
+      "4": 2,
+      "5": 2,
+      "6": 1
+    },
+    "sha256": "05d05a6fd0da1364db204176e1d29f82437a49809f544285a3cb75505c7d182f"
+  },
+  {
+    "N": 8,
+    "supports": 9,
+    "dependent": 0,
+    "max_degree": 4,
+    "support_sizes": {
+      "2": 1,
+      "4": 2,
+      "5": 4,
+      "6": 2
+    },
+    "sha256": "f4baa0c3a2c67265a0233f243fd8aae28ddf5272af79d42acf86ef19b46568f7"
+  },
+  {
+    "N": 9,
+    "supports": 28,
+    "dependent": 1,
+    "max_degree": 6,
+    "support_sizes": {
+      "2": 1,
+      "4": 2,
+      "5": 4,
+      "6": 10,
+      "7": 9,
+      "8": 2
+    },
+    "sha256": "e3f4b8b26f8f8026cd8aae21bb395a0cdfc2364b84b4c6182097a9629dfe58da"
+  },
+  {
+    "N": 10,
+    "supports": 81,
+    "dependent": 10,
+    "max_degree": 6,
+    "support_sizes": {
+      "2": 1,
+      "4": 2,
+      "5": 4,
+      "6": 12,
+      "7": 27,
+      "8": 26,
+      "9": 8,
+      "10": 1
+    },
+    "sha256": "ab3e974e0520d0c52698319b45aa2b4b9be0203e5e37e177487f5760a209acbe"
+  },
+  {
+    "N": 11,
+    "supports": 301,
+    "dependent": 67,
+    "max_degree": 8,
+    "support_sizes": {
+      "2": 1,
+      "4": 2,
+      "5": 4,
+      "6": 13,
+      "7": 39,
+      "8": 93,
+      "9": 91,
+      "10": 46,
+      "11": 11,
+      "12": 1
+    },
+    "sha256": "293e153205c3300872fcd4868389c4cfbab4003e6c928a4dbacc5e58e135cf04"
+  },
+  {
+    "N": 12,
+    "supports": 1184,
+    "dependent": 386,
+    "max_degree": 8,
+    "support_sizes": {
+      "2": 1,
+      "4": 2,
+      "5": 4,
+      "6": 13,
+      "7": 43,
+      "8": 165,
+      "9": 330,
+      "10": 327,
+      "11": 208,
+      "12": 76,
+      "13": 14,
+      "14": 1
+    },
+    "sha256": "395ab839f3542e1e77f9b0c35d05984450f0dafba104f3e2d9b00381be878d2b"
+  }
+]
