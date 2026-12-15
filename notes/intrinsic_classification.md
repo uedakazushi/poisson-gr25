@@ -1,6 +1,6 @@
 # 内在的 Poisson 分類の方法と障害
 
-2026-12-14 / v0.66
+2026-12-15 / v0.82
 
 対象別の到達点と次の具体的作業は [四様体](topics/fourfold.md)・[五様体](topics/fivefold.md)・[六様体](topics/sixfold.md)、全体の優先順位は [研究方針](../00_research_plan.md) を参照する。本書は三つの次元に共通する分類方法と、有効な反例を保持する。
 
@@ -12,7 +12,7 @@
 
 滑らかな次数5 del Pezzo 多様体 `Y_n=Gr(2,5)∩P^(n+3)`、`n=4,5,6` の全正則 Poisson 構造を対象とする。まず被約な全成分の尽性と各族の明示記述を決め、その上で一般・特殊軌道の同型条件、境界、全スキームの厚みを調べる。固定部分や成分数の下界だけでは完全分類とは呼ばない。
 
-Euler 同型は全内在的 bivector を `det L⊗Λ^(n−1)(A/L)` と表す。次元56/126/252の全空間に、**制限後の** Jacobi 条件を課す。選んだ Euler lift `e_L θ` の ambient Jacobi の消滅を条件にしない。このため、四・五様体の Poisson 延長可能性の未解決問題を内在的分類の前提から外せる。証明は主原稿 `sec:intrinsic-classification`、`eq:intrinsic-full-Jacobi`、具体式は [四様体](intrinsic_fourfold.md)・[五様体](intrinsic_fivefold.md) にある。
+Euler 同型は全内在的 bivector を `det L⊗Λ^(n−1)(A/L)` と表す。次元56/126/252の全空間に、**制限後の** Jacobi 条件を課す。選んだ Euler lift `e_L θ` の ambient Jacobi の消滅を条件にしない。このため、内在的分類は周囲への Poisson 延長の可否によらない。実際に[五様体には延長不能例がある](sixfold_cut_criterion.md)。証明は主原稿 `sec:intrinsic-classification`、`eq:intrinsic-full-Jacobi`、具体式は [四様体](intrinsic_fourfold.md)・[五様体](intrinsic_fivefold.md) にある。
 
 | 対象 | 全変数 | Jacobi 二次式・局所入口 | 捕捉の範囲 |
 | --- | ---: | --- | --- |

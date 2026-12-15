@@ -1,6 +1,6 @@
 # 線形切断の全双ベクトル延長と核補正
 
-2026-12-06 / v0.12
+2026-12-15 / v0.82
 
 証明の正本は `papers/sections/linear-section-restriction.tex`。
 主要ラベルは `thm:linear-section-bivector-extension`、`prop:linear-section-euler-splitting`、`prop:linear-section-euler-not-poisson`、`prop:linear-section-jacobi-target`、`thm:linear-section-hyperplane-zero-fiber`。
@@ -17,7 +17,7 @@ X=Gr(2,5)、E=∧²T_X、Y=Z(L)を滑らかな余次元c≤4の線形切断と�
 - この線形分裂はPoisson構造を保たない。四・五様体の両方で、実Poisson延長を持つβのEuler延長が非Poissonとなる明示例を得た。
 - Jacobi障害の標的H0(∧³T_X⊗I_Y)は次元210c−5 binom(c,3)、順に210,420,625,820。
 - smooth超平面上で零となる全ambient Poissonスキームは、対称5×5行列のrank≤1錐と同型。被約既約5次元で、非零点は全て一般rank2。
-- 全Poisson延長の可否はc=1,2では未決。線形余核の消滅と二次Jacobi方程式の可解性を区別する。
+- c=1 では[全補正を許す非延長例](sixfold_cut_criterion.md)がある。c=2 では全延長の可否は未決。線形余核の消滅と二次Jacobi方程式の可解性を区別する。
 
 ## BottとKoszulの入力
 

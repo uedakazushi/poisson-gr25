@@ -1,8 +1,10 @@
 # 線形切断への制限・延長：現行の入口
 
-2026-12-14 / v0.68
+2026-12-15 / v0.82
 
 内在的分類の共通入口は [intrinsic_classification.md](intrinsic_classification.md)。本ノートは、その構成・比較に使う制限・延長の現行結果を保持する。全延長可能性の解決を四・五様体の分類の前提にしない。
+
+[Poisson 切断の判定と非延長性](sixfold_cut_criterion.md) では一般 Gaussian 構造の全滑らかな切断を旗の族として決定した。五様体では、正則平面由来の34成分中8成分の一般点に延長が存在しない。規格化した102グラフの全表示域での判定と閉包の境界は区別する。
 
 ## 目標と現在の結論
 
@@ -16,7 +18,7 @@
 
 | c | dim Y | 内在的全 bivector | dim K_Y | Jacobi 標的 | Poisson 延長の状態 |
 | ---: | ---: | ---: | ---: | ---: | --- |
-| 1 | 5 | 126 | 15 | 210 | 零 fiber は Veronese 錐。Cartan族の全非零 fiber を分類。全延長可能性は未決 |
+| 1 | 5 | 126 | 15 | 210 | 零 fiber は Veronese 錐。Cartan族の全非零 fiber を分類。制限像は非閉・非稠密 |
 | 2 | 4 | 56 | 35 | 420 | 零 fiber の被約二成分は次元6/4、全 nilradical の四乗は零、四次元成分の一般重複度4。全延長可能性は未決 |
 | 3 | 3 | 21 | 60 | 625 | V5 の全幾何点が延長。同変局所 section は存在しない。非同変の場合は未決 |
 | 4 | 2 | 6 | 90 | 820 | 全 Poisson スキームに線形 section |
@@ -74,7 +76,7 @@ Euler 分裂を s_L、内在的 Poisson 構造を beta とすると、全延長�
 
 ## 次に着手する問題
 
-1. **四・五様体の全延長可能性。** Cartan族以外の群作用・Euler族・ambient既知成分から得る beta について全15/35変数 ideal を調べる。全fiberの空性と、選んだliftの失敗を区別する。`verify_linear_section_restriction.py` の `restriction_data(c)` が全核と制限解法の入口。
+1. **四様体の全延長可能性と五様体の制限像。** Cartan族以外の群作用・Euler族・ambient既知成分から得る beta について全15/35変数 ideal を調べる。全fiberの空性と、選んだliftの失敗を区別する。`verify_linear_section_restriction.py` の `restriction_data(c)` が全核と制限解法の入口。
 2. **余次元2の零 fiber の境界。** 一般局所環と重複度4を踏まえ、二成分の交叉、境界の embedded 構造、Nの最小冪零指数を決める。零fiberでKoszul方向が冪零であることを、非零fiberへ無条件に移さない。
 3. **V5の非同変・Artin族の持上げ。** 任意の線形分裂のPoisson条件と、非零kernel点へ原点を送るsectionを区別して調べる。同変不存在・自然なsectionの貼合せ失敗だけで全不存在を結論しない。
 4. **ambient成分との相対incidence。** 既知37成分に接性条件を課し、制限像とfiberを求める。Aut(Y)による内在的同型分類と、埋込み付きPGL5軌道を区別する。ambient未知成分の尽性には従来の混合全局所問題も必要。

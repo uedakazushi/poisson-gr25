@@ -1,16 +1,17 @@
 # 線形切断・延長問題の再現手順
 
-2026-12-08 / v0.35
+2026-12-15 / v0.82
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.35で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/extensions.md) と [線形切断のノート](../../notes/linear_sections.md) を参照する。Eulerによる線形分裂、全核を許すPoisson延長、内在的分類は別の問題である。四・五様体の全Poisson延長可能性は未決。
+[課題別ノート](../../notes/topics/extensions.md) と [線形切断のノート](../../notes/linear_sections.md) を参照する。Eulerによる線形分裂、全核を許すPoisson延長、内在的分類は別の問題である。四様体の全Poisson延長可能性は未決。五様体の非延長性と規格化102グラフの判定は [切断の検証](../../notes/sixfold_cut_criterion.md) を参照する。
 
 ## 通常照合のコマンド
 
 着手課題に必要な検証器を選ぶ。これは一括実行を必須とする順序ではない。
 
 ```sh
+python3 scripts/verify_sixfold_cut_criterion.py
 python3 scripts/verify_linear_section_restriction.py
 python3 scripts/verify_v5_reduced_union.py
 python3 scripts/verify_linear_section_codim2_zero.py --singular Singular

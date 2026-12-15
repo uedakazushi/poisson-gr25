@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.81
+2026-12-15 / v0.82
+
+[六様体の四件](docs/reproduction/sixfold.md) は証明書の生成と通常照合を実行した。巡回因子への全252方向の接性、持上げ上界の有限線形計算、混合括弧の単射性と固定ファイバー、五様体の延長障害を含む。一般 Grassmannian の構造定理と全解の復元は [原稿の証明](papers/sections/sixfold-divisor-recovery.tex) による。旧検証器全件の再実行や形式証明を意味しない。
 
 [ウェイト平面と四次式の特殊値](docs/reproduction/fivefold.md) の七件は証明書生成と通常照合を行った。全体の集計は [五様体の表](notes/topics/fivefold.md) と主原稿の系 cor:fivefold-onehundredfiftyfive-components を照合する。
 

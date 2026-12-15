@@ -1,8 +1,10 @@
 # 研究ノートの入口
 
-2026-12-15 / v0.81
+2026-12-15 / v0.82
 
 **研究の主軸は六様体 Gr(2,5) の構造定理と完全分類である。** 持上げ、混合条件、退化因子による共通構成と尽性を優先する。五様体の完了を待たない。 [研究方針](../00_research_plan.md) の目安は六様体50%、五様体30%、制限・延長10%、四様体の公表準備10%。未知成分を許す範囲と一般化可能な原理を明記する。
+
+[退化因子からの復元](sixfold_divisor_recovery.md) は一般の被約因子を線形行列の核で扱う。対数的標準なら接する全双ベクトルが適合し、巡回境界では任意の Gr(k,N) で標準＋Cartan に尽きる。[持上げ](sixfold_lift_obstruction.md) は全点で有限判定でき、相異なる解は高々五個である。[混合射影](sixfold_mixed_projection.md) では Heisenberg 固定値に対する位数五固定ファイバーを決定した。[五様体への制限像](sixfold_cut_criterion.md) は非閉かつ非稠密で、一般 Gaussian 構造の滑らかな Poisson 線形切断は旗で尽きる。
 
 五様体では **155成分以上**、q* では **173形式枝以上** を認証した。[第83平面からの十七次元成分](fivefold_plane_seventeen.md) は q* を通らず、通常定数交叉は八次元である。[十六次元成分](fivefold_plane_sixteen.md)、[二つの境界枝](fivefold_plane_crossings.md)、[四次式の特殊値](fivefold_quartic_jumps.md)、[せん断](fivefold_plane_shear.md)、[軸](fivefold_plane_axis.md)、[対角](fivefold_plane_diagonal.md) と合わせ、重複を除いて二十成分を得た。
 
@@ -58,7 +60,7 @@
 | --- | --- | --- |
 | 五様体の全成分尽性 | [五様体](topics/fivefold.md) | [Ω₈ の一般評価での復元](fivefold_omega8_model.md)、[垂直成分の全次元での尽性](fivefold_omega8_vertical.md)、[横断曲線](fivefold_omega8_transverse.md)、[E/F大域成分・中心・葉](fivefold_ef_geometry.md)、Q000 の全正 fiber、十九チャート、[L/V成分・評価fiber](fivefold_lv_positive_local.md)、[交叉・頂点・七座標閉制限](fivefold_lv_boundary.md) |
 | 四様体の交叉・特殊軌道 | [四様体](topics/fourfold.md) | 全33被約成分の一覧・証明依存、C3_9 と C10 の交点、境界 |
-| 六様体の混合尽性 | [六様体](topics/sixfold.md) | 既知37成分の一覧、q30、実際の全成分捕捉、相対有限模型 |
+| 六様体の混合尽性 | [六様体](topics/sixfold.md) | 極部分、作用からの持上げ、混合射影、既知37成分と相対有限模型 |
 | 制限・Poisson 延長 | [制限と延長](topics/extensions.md) | 全核を保持した fiber、V5 の幾何点と族の違い |
 | 共通の分類方法・誤った還元を避ける | [内在的分類の方法](intrinsic_classification.md) | 全 Jacobi、Borel 捕捉、成分性の判定、P4 射影に極が生じる実例 |
 

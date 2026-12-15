@@ -1,6 +1,20 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.81。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.82。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 退化因子による復元、巡回境界、混合射影
+
+[復元定理と巡回境界](sixfold_divisor_recovery.md) に直接用いる仮定と結論を次のように区別した。
+
+- [Pym, Constructions and classifications of projective Poisson varieties, §5](https://arxiv.org/pdf/1701.08852) は被約な退化因子での逆対数二形式と対数接束を扱う。本稿では固定因子でのスキーム同型、被約因子を動かすときの行列式層、非被約因子での逆の正則性条件を明記した。
+- [Greb–Kebekus–Kovács–Peternell, Theorem 1.5](https://arxiv.org/pdf/1003.2913) は対数的標準な対における対数形式の直像の反射性を証明する。非 klt 軌跡はここでは因子の全体である。解消上で [Deligne, Théorie de Hodge II, Corollaire 3.2.13(ii)](https://www.numdam.org/item/PMIHES_1971__40__5_0.pdf) の第一項退化を使い、体積との縮約によって全 Schouten 括弧の消滅を得る。被約性だけからこの適用を結論しない。
+- [Lima–Pereira, Theorem 1](https://arxiv.org/pdf/1312.3596) の単純正規交差条件は Gr(2,5) では成立し得ない。巡回境界では初期種子での対数体積を計算し、対数的標準性を直接確認する。
+- [Lam–Speyer, Cohomology of cluster varieties I, §§6.6, 9](https://arxiv.org/pdf/1604.06843) の Theorems 9.3, 9.8 は局所非巡回、全階数のもとで標準微分形式の特徴付け・生成・級数を与える。開 positroid 多様体に対する記述と拡大交換行列の全行階数を確認した。巡回境界の多重ベクトルを標準微分形式に移すには解消上での延長が要る。体積縮約は外積を保たないので、多重ベクトルの外積生成は別に証明した。級数を新規と主張しない。
+- [Gekhtman–Shapiro–Stolin–Vainshtein, Proposition 4.1, §4.2, Theorem 4.3](https://arxiv.org/pdf/0909.0361) では既に適合する括弧と対角群の作用、標準族の Poisson 等質性を扱う。本稿では巡回因子への接性だけを課す。標準部分の係数が零の純 Cartan も線形空間に含める。[Yakimov, Theorem 1.1, Corollary 1.2](https://arxiv.org/pdf/0902.2181) の巡回対称性と反転は既知である。因子の安定化群から固定ファイバー全点の同型条件を得る。
+- [Brown–Goodearl–Yakimov, §§0.5, 1](https://arxiv.org/pdf/math/0501109) では標準 Poisson 群の等質空間としての Grassmannian、矩形行列の Poisson 構造と葉のトーラス軌道を扱う。任意の正則双ベクトルがこの等質性を持つとは限らない。[持上げ障害](sixfold_lift_obstruction.md) は作用からの全代表に関する厳密な判定である。Belavin–Drinfeld の仮定と作用後の商は第11、12節も参照する。
+- [混合射影](sixfold_mixed_projection.md) では既存の射影四次元空間の Heisenberg 不変括弧と六様体上の逆像のスキームとを区別する。[切断の旗](sixfold_cut_criterion.md) は固定の一般 Gaussian 構造に接する全滑らかな切断に関する結論であり、葉層一般の分類ではない。葉層の最小次数、制限の全射性、Euler 表示に関しては下記の BFM23、BKM26、CPV09 との比較を用いる。
+
+以上は対象を限定した一次資料の照合であり、等価な帰結の先行性を含めて新規性を断定しない。
 
 ## 評価ファイバーの次元と既知の成分との比較
 

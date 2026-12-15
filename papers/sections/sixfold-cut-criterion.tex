@@ -1,0 +1,453 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.82
+\section{六様体のPoisson線形切断と五様体からの延長障害}
+\label{sec:sixfold-cut-criterion}
+
+ここでは $X=Y_6=\Gr(2,V)$、$A=\wedge^2V^\vee$ とし、
+$L\subset A$ で切った $Y_L$ を考える。
+まず一つの構造に接する切断を定め、次いで一つの切断に対する
+制限写像を調べる。五様体の内在的な解に、延長不能なものが存在する。
+
+\subsection{Pl\"ucker錐上の判定式}
+
+$R=\bigoplus_{d\ge0}H^0(X,\OO_X(d))$ と置く。
+$R$ は十個のPl\"ucker座標を五つのPl\"ucker二次式で割った環である。
+頂点を除く錐 $C$ は $\OO_X(-1)$ の零切断を除いたもので、
+$K_X=\OO_X(-5)$ による重み五の体積形式 $\Omega$ を持つ。
+大セルで繊維座標を $t=p_{01}$ とすれば
+\[
+            \Omega=t^4\,dt\wedge dx_0\wedge\cdots\wedge dx_5
+\]
+と取れる。以下 $E=t\partial_t$ である。
+
+\begin{lemma}\label{lem:sixfold-volume-lift}
+$X$ の双ベクトル $\pi$ は、$C$ の重み零で
+$d\iota_{\widehat\pi}\Omega=0$ を満たす双ベクトル $\widehat\pi$ に一意に持ち上がる。
+この持上げはPoisson条件を保ち、$\pi$ がPoissonなら
+$R$ に次数零のPoisson括弧を与える。
+式\eqref{eq:phi}の $\pi=\Phi(f_1\wedge\cdots\wedge f_5)$ に対しては
+\[
+            \iota_{\widehat\pi}\Omega=df_1\wedge\cdots\wedge df_5 .
+\]
+\end{lemma}
+\begin{proof}
+最後の式の右辺は閉じており、$E$ で縮約すれば式\eqref{eq:phi}の
+Euler形式になる。命題\ref{prop:phi-isom}よりこれを線形に延ばせる。
+垂直な多重ベクトル、すなわち $E$ を因子に持つものの縮約形式 $\eta$ は
+$\iota_E\eta=0$ を満たす。重み五で閉じていれば
+$5\eta=d\iota_E\eta+\iota_Ed\eta=0$ である。これが一意性を与える。
+発散零の二つの多重ベクトルのSchouten括弧も発散零である。
+実際、その縮約は符号を除き、両者の外積の縮約の外微分となる。
+従って $[\pi,\pi]=0$ ならば $[\widehat\pi,\widehat\pi]$ は垂直かつ
+発散零なので消える。各次数の斉次関数の括弧から $R$ の主張が従う。
+これらの線形恒等式と括弧の計算は係数環の拡大でも成り立つ。
+\end{proof}
+
+\begin{theorem}\label{thm:sixfold-cut-criterion}
+$1\le c=\dim L\le4$、$Y=Y_L$ は滑らかで余次元 $c$ とし、
+$\pi\in\Pois(X)$ を固定する。$Y$ がPoisson部分多様体であるための
+必要十分条件は、線形写像 $b:L\to A/L$ で
+\begin{equation}\label{eq:sixfold-cut-test}
+       \{\ell,a\}_{\widehat\pi}\equiv b(\ell)a\pmod{LA}
+               \quad(\ell\in L,\ a\in A)
+\end{equation}
+を満たすものが存在することである。ここで $LA\subset R_2$ とする。
+$b$ は一意で、余法線Lie代数束
+$\mathcal I_Y/\mathcal I_Y^2=L\otimes\OO_Y(-1)$ の随伴作用の跡の
+$-1/5$ 倍である。特に超平面では $b=0$ であり、
+\[
+                    \{\ell,A\}_{\widehat\pi}\subset\ell A
+\]
+だけで判定できる。
+\end{theorem}
+
+\begin{proof}
+Poisson部分多様体の条件は、各定義式のHamiltonベクトルが
+錐上で $Y$ の上に沿って垂直になることである。
+実際、比 $a/a_0$ はチャート関数を生成し、$\ell/a_0$ が局所定義式になる。
+垂直ベクトルは $E$ の一意的な倍数で、その係数は重み一である。
+式\eqref{eq:linear-section-sections}と同様にKoszul分解を用いると
+$H^0(Y,\OO_Y(1))=A/L$、$H^0(Y,\OO_Y(2))=R_2/LA$ である。
+従って条件はまさに式\eqref{eq:sixfold-cut-test}となる。
+特に $b$ を未知量として消去する線形代数で判定できる。
+各点で単射な $A/L\to\Hom(A,R_2/LA)$ を用いるので、
+切断が動く場合も同じ式が接性のスキームを定める。
+
+$Y$ に適合する座標で $y_i=\ell_i/t$、$1\le i\le c$ とし、
+体積形式を $t^4dt\wedge\omega$ と書く。
+$\widehat\pi=\pi+E\wedge\nu$ と分解すれば
+\[
+     5\nu^i=-\omega_0^{-1}\sum_j\partial_j(\omega_0\pi^{ji})
+\]
+である。ただし $\omega_0$ は底の体積形式 $\omega$ の局所係数とした。
+接性から $\pi^{ij}|_Y=0$ が $i\le c$ の全行で成立し、
+その接方向微分も消える。従って
+\[
+  5\nu^i|_Y=\sum_{j=1}^c\partial_j\pi^{ij}|_Y
+    =\tr(\operatorname{ad}_{\bar y_i}),\qquad
+  \{t y_i,t\}_{\widehat\pi}|_{C|_Y}=-t^2\nu^i|_Y .
+\]
+これで符号も含めて跡の公式を得る。階数一の余法線の括弧は零である。
+\end{proof}
+
+余次元二では、錐の定義イデアルがPoissonイデアルとなるためには
+射影的な接性に加えて余法線の括弧が零であることが必要十分である。
+二次元Lie代数で随伴作用の跡が恒等的に零なら括弧が零だからである。
+実際、標準切断の大セルで $y_1=x_3-x_4$、
+$y_2=-x_2+x_0x_5-x_1x_4$ とすると、
+定理\ref{thm:linear-section-hyperplane-zero-fiber}の
+$\mu(e_3^2,\ell_0)=y_1\partial_2\wedge\partial_3$ は
+切断上で零だが $\{y_1,y_2\}=y_1$ である。
+従って式\eqref{eq:sixfold-cut-test}の補正を落とすとこの解を失う。
+
+\subsection{全超平面と一般階数六での簡約}
+
+\begin{proposition}\label{prop:sixfold-cut-linear-systems}
+固定した $\pi$ のPoisson超平面の被約パラメータ空間は、
+特異超平面も含めて互いに交わらない有限個の射影線形空間の和である。
+各空間は一つの次数零のPoisson導分 $D$ に対する
+\[
+          \PP\{\ell\in A:\ \{\ell,a\}_{\widehat\pi}=\ell D(a)
+                                    \text{ for all }a\in A\}
+\]
+であり、現れる $D$ は互いに可換である。
+
+一般階数が六なら、これらは反標準切断 $F=\pi^{\wedge3}$ の
+相異なる一次因子に対応する高々五点である。
+一次因子が $r$ 個あるとき、その対数Hamilton導分の張る空間の次元は
+$F$ が一次因子のみの積なら $r-1$、それ以外なら $r$ である。
+これは $X$ 上のPoissonベクトル場の空間に単射で入る。
+\end{proposition}
+\begin{proof}
+超平面切断はPicard群の正の生成元で切るため整である。
+特異な場合も滑らかな部分で前定理の余次元一の証明を適用でき、
+消滅は被約切断全体に延びる。
+条件は $\PP A$ 上で閉じている。実際、
+$\OO(-1)\otimes A\to R_2\otimes\OO$ の乗法は各点で単射なので、
+その余核で $\{\ell,A\}_{\widehat\pi}$ の像が消える条件である。
+この閉集合から
+\[
+               [\ell]\longmapsto D_\ell=\{\ell,-\}_{\widehat\pi}/\ell
+                               \in\End(A)
+\]
+は同じ束の単射により正則である。
+完備な被約連結成分からアフィン空間への射は定数なので、
+各連結成分は表示した一つの射影線形空間となる。
+商法則とJacobi恒等式により $D_\ell$ は $R$ のPoisson導分となる。
+異なる二点では $\{\ell,m\}$ が $\ell,m$ の両方で割り切れ、
+両者は互いに異なる素元なので定数倍の $\ell m$ である。
+従って対数Hamilton導分は可換である。
+
+一般階数六なら接する超平面上で階数は四以下であり、
+逆に $F$ の零因子の各被約成分はHamilton流で保たれる。
+重複度があっても一般点で局所方程式の冪に対する微分を取ればよい。
+これが一次因子の判定を与える。
+錐上の $\iota_{\widehat\pi^{\wedge3}}\Omega$ は閉形式である。
+実際 $\widehat\pi$ が発散零かつPoissonなのでその各外冪も発散零となる。
+$E$ による縮約は $F$ の斉次関数表示を与えるから、この一形式は
+$dF/5$ に等しい。従って一般点で $\widehat\pi$ の余接核は
+$dF$ で張られる。
+
+全ての $D_\ell$ は $F$ を消し、$E(F)=5F$ なので、
+これらの和が射影化で零になるなら既に錐上で零である。
+$\sum_i c_i D_{\ell_i}=0$ は一般点で
+\[
+       \sum_i c_i\,d\ell_i/\ell_i
+               =\tfrac15\bigl(\sum_i c_i\bigr)\,dF/F
+\]
+と同値である。実際、比例係数は $E$ への代入で決まる。
+各素因子の留数を比較すると、一次以外の因子があれば関係はなく、
+一次因子だけならその重複度の列が唯一の関係を張る。
+\end{proof}
+
+例えば式\eqref{eq:cyclicD}の階数六の構造ではPoisson超平面は
+ちょうど五つである。各定義交代形式が階数二なので、
+この中に滑らかな五様体は存在しない。
+
+\subsection{一般Gaussian構造では旗の全体と一致する}
+
+\begin{theorem}\label{thm:sixfold-cut-gaussian}
+一般の $U\in\Gr(5,A)$ と $0\ne\xi\in\det U$ に対し、
+$\pi=\Phi(\xi)$ とする。$1\le c\le4$ の各々について、
+$\pi$ に対する滑らかなPoisson線形切断の全スキームは
+\[
+               \Gr(c,U)\cap B_c^{\mathrm{sm}}
+\]
+に等しい。従って次元は順に四、六、六、四であり、いずれも滑らかである。
+\end{theorem}
+
+\begin{proof}
+十分性は命題\ref{prop:linear-section-flag}による。必要性に用いる一般性は
+\[
+    B=X\cap\PP(U^\perp),\qquad
+    B^\vee=\Gr(2,V^\vee)\cap\PP(U)
+\]
+がともに滑らかな既約楕円曲線であることである。
+これはBertiniと随伴公式から従い、両曲線は各々の $\PP^4$ を張る。
+最後の主張は五本の線形切断のKoszul分解を一回捻れば従う。
+
+まず $\pi$ の零集合に滑らかな $Y=Y_L$ 全体が入ることはない。
+実際 $X\setminus B$ 上での零条件は、
+$U$ が定める写像 $f:X\dashrightarrow\PP(U^\vee)$ の微分階数が
+四未満となることである。これは $x=[P]\in X$ について
+\[
+      0\ne\omega\in U,\qquad P\subset\ker\omega
+\]
+となる条件に等しい。実際、五線形形式の一次ジェットに関係があること、
+すなわち $x$ で接する超平面がこの線形系にあることを表す。
+$\omega$ は階数二で、高々一つの射影点を与える。
+二つあれば $B^\vee$ に直線が含まれてしまう。
+従って $Y$ が零集合に入れば $Y\dashrightarrow B^\vee$ が定まる。
+この写像は定数である。非定数なら楕円曲線の正則一形式を引き戻し、
+不定点の余次元が二以上であることから $Y$ 上の非零正則一形式を得るが、
+Fano多様体 $Y$ には存在しない。よって
+$Y\subset\Gr(2,\ker\omega)\simeq\PP^2$ となり、
+$\dim Y\ge2$ かつ次数五に反する。
+
+一般に、射影的な $n$ 次元多様体上の超平面の線形系で
+基点集合が有限または空なら、定める有理写像の像次元は $n-1$ 以上である。
+実際、像閉包の次元が $n-2$ 以下なら、
+標的の一般の $n-1$ 超平面の共通部分は像閉包と交わらない。
+一方、元の多様体上では対応する $n-1$ 本の共通零点は
+少なくとも一次元であり、基点集合に入り得ない。
+
+$Y$ がPoisson切断なら、一般点で $\pi$ の張る二次元分布は
+$Y$ に接し、$f$ の微分の核に入る。従って
+$\dim\overline{f(Y)}\le\dim Y-2$ である。
+上の評価により $B\cap Y$ は正次元で、既約性から $B\subset Y$、
+ゆえに $L\subset U$ となる。
+
+最後に $\ell_1,\ldots,\ell_c$ を $L$ の基底とし、Poisson切断の
+一次変形を $\ell_i+\epsilon a_i$ と書く。
+$\ell_i$ は補題\ref{lem:sixfold-volume-lift}より錐上の中心に属する。
+従って任意の次数零の局所関数 $h$ に対して
+$\{a_i,h\}_{\widehat\pi}|_{C|_Y}=0$ が接性の一次条件から従う。
+実際、変形した定義式を非零局所枠で割ってから括弧を取り、
+その定義式を含む項を捨てればよい。
+$f_0\in U\setminus L$ を取れば $a_i/f_0$ は $Y$ 上の有理Casimirである。
+よって $U+\C a_i$ が $Y$ 上に定める写像も像次元は $\dim Y-2$ 以下である。
+その基点集合は $B\cap Z(a_i)$ だから、再び上の評価で $a_i\in U$ を得る。
+従って各点の接空間も旗の族と一致し、局所次元と接次元の一致から
+求めるスキームは正則である。
+\end{proof}
+
+\subsection{対数Hamilton導分による全延長方程式の削減}
+
+$Y=Z(\ell)$ を滑らかな超平面とし、
+基底を選んで $\ell=p_{03}+p_{14}$ とする。
+交代行列を $\omega=e_{03}+e_{14}-e_{30}-e_{41}$ と書く。
+定理\ref{thm:linear-section-extension-fiber}の線形分裂 $s_L$ を使い、
+固定した $\beta\in\Pois(Y)$ に対する候補を
+$\pi=s_L\beta+\mu(Q,\ell)$ と表示する。
+$Q$ は五次対称行列である。
+
+\begin{theorem}\label{thm:sixfold-cut-obstruction}
+全Poisson延長ファイバー上で次の線形条件がスキームとして成り立つ。
+\begin{equation}\label{eq:sixfold-cut-linear}
+            \mathcal L_{\rho(Q\omega)|_Y}\beta=0 .
+\end{equation}
+従って $\mathfrak h=\{B\in\mathfrak{sl}(V):B^{\mathsf T}\omega+\omega B=0\}$、
+$\mathfrak h_\beta$ をその中の $\beta$ の安定化Lie代数とすると、
+全延長の計算は $1+\dim\mathfrak h_\beta$ 変数の二次系に帰着する。
+特に $\mathfrak h_\beta=0$ ならば、$K=\mu(e_2^2,\ell)$ と置いて
+\[
+      [s_L\beta,s_L\beta]+2z[s_L\beta,K]=0
+\]
+という一変数の連立一次式が全ファイバーを与える。
+従ってこの場合は空、一つの被約点、アフィン直線の三通りに限られる。
+\end{theorem}
+
+\begin{proof}
+$\widehat{s_L\beta}$ は補題\ref{lem:sixfold-volume-lift}より
+$\ell$ を中心に持つ。そこで核補正だけの対数Hamilton導分を計算する。
+大セルで $y=\ell/t=x_3-x_4$ とし、核補正を $y\tau_Q$ と書く。
+式\eqref{eq:sixfold-cut-test}の証明の持上げ公式から、
+$D_\ell$ の射影化は
+\begin{equation}\label{eq:sixfold-cut-logarithmic}
+ \tau_Q(dy,-)-\tfrac15\operatorname{div}(y\tau_Q)
+                          =\tfrac45\rho(Q\omega)
+\end{equation}
+となる。発散は $(\operatorname{div}\pi)^i=\sum_j\partial_j\pi^{ji}$ とした。
+実際、$Q=vv^{\mathsf T}$ として
+\[
+ w_i=v_{2+i}-v_0x_{2i}-v_1x_{2i+1}\quad(0\le i\le2),\qquad
+ U=\sum_i w_i\partial_{2i},\quad V'=\sum_i w_i\partial_{2i+1}
+\]
+と置くと、$\tau_Q=U\wedge V'$ である。
+$\operatorname{div}\tau_Q=4(v_1U-v_0V')$、
+$\tau_Q(dy,-)=-w_1U-w_2V'$ であり、
+$\rho(vv^{\mathsf T}\omega)=-w_1U-w_2V'-y(v_1U-v_0V')$ だから
+等式が従う。対称行列への線形性で十分である。
+
+Poisson延長ならば $D_\ell$ はPoisson導分であり、
+$\ell$ を固定するから式\eqref{eq:sixfold-cut-linear}を得る。
+この議論はファイバーの座標環上の普遍点にも適用できる。
+実際、錐の環で $\ell$ の乗法は任意の係数環への拡大後も単射であり、
+対数微分のJacobi計算で局所化しても情報を失わない。
+$Q\mapsto Q\omega$ の核は $\C e_2^2$ で像の次元は十四である。
+$\mathfrak h$ は四次のシンプレクティックLie代数と根基への四せん断からなり、
+この像に一致する。従って変数の個数を得る。
+定理\ref{thm:linear-section-hyperplane-zero-fiber}より $[K,K]=0$ であり、
+最後の主張も従う。
+\end{proof}
+
+\subsection{延長不能な五様体の解と制限像の非閉性}
+
+\begin{theorem}\label{thm:sixfold-cut-nonextension}
+滑らかな五様体切断への制限
+$r_Y:\Pois(X;Y)\to\Pois(Y)$ は複素点上で全射でなく、
+その像はZariski閉でない。
+
+より詳しく、定理\ref{thm:fivefold-plane-regular}の百二グラフについて、
+自由座標のうち非共線な三ウェイトを持つ辞書式で最初の組を一とし、
+表示分母の非零域の全パラメータを考える。
+次の十四グラフの規格化点はPoisson延長を一つも持たない。
+\[
+ \begin{array}{c|l}
+  n&k\\\hline
+ 22&11\\
+ 23&1,10,24,27\\
+ 32&0,2,17,18,19,20,21\\
+ 38&10\\
+ 39&8
+ \end{array}
+\]
+ほかに延長不能となるのは、次の二例に限る。
+\[
+       (32,28):\ x_{91}=5/8,\qquad (32,31):\ x_{67}=2 .
+\]
+\end{theorem}
+
+\begin{proof}
+\paragraph{全十五変数での直接の反例.}
+五様体のEuler基底で次の点 $\beta$ を取る。これは $(38,10)$ の代表である。
+\[
+\begin{aligned}
+ \beta={}&-\tfrac29 E_{14}-\tfrac13 E_{20}+\tfrac19 E_{27}
+    +E_{32}+\tfrac73 E_{33}-\tfrac59 E_{42}-\tfrac49 E_{47}\\
+    &+\tfrac53 E_{60}-\tfrac43 E_{63}+\tfrac53 E_{65}+E_{91}+E_{96}.
+\end{aligned}
+\]
+大セルで $S=s_L\beta$ とする。具体的には $\ell$ に続いて
+$p_{03}$ を除く九個のPl\"ucker座標から四個を選ぶ。
+四組の辞書式番号を零から数え、各五重外積に $\Phi$ を適用して
+表示係数で足す。$[S,S]$ は $x_3=x_4$ で全成分が消える。
+一方、$J$ を三重ベクトルの $\partial_0\wedge\partial_2\wedge\partial_4$
+成分における $x_2x_4$ の係数とすると
+\[
+    J([S,S])=4/9,\qquad
+    J([S,\mu(Q,\ell)])=J([\mu(Q,\ell),\mu(Q,\ell)])=0
+\]
+である。ここでは $[\pi,\pi]$ を座標Jacobi式の二倍としている。
+式\eqref{eq:phi}と式\eqref{eq:sixfold-cut-logarithmic}の証明中の
+$\tau_Q$ の表示から、十五個の一次係数と百二十個の二次係数を
+全て検算した。従ってどの核補正を加えてもこの係数は $4/9$ であり、
+延長ファイバーは空である。
+
+\paragraph{規格化の意味と全ファイバーの計算.}
+三ウェイトは原点を通らない平面上で非共線なので、
+該当する三座標が非零なら対角作用でこの規格化に移せる。
+この作用は $X$ に延び、非零倍率も延長との両立性を保つ。
+従って結論は規格化点と同型な全点に及ぶ。
+規格化に使った座標が消えるグラフ閉包上の全境界を
+この表で尽くすとは主張しない。
+
+各規格化点 $y$ で式\eqref{eq:sixfold-cut-linear}を対称行列の
+十五個の基底 $Q_{ij}$ により書く。
+$Q_{ij}$ は $(i,j),(j,i)$ の成分を一とし、ほかを零とする。
+列を $(i,j)$ の辞書式、ただし $(2,2)$ を最後として並べ、
+$\mathcal L_{\rho(Q_{ij}\omega)} y$ を百二十六行で表示する。
+核の基底 $B_0,\ldots,B_{d-1}$ を取ると、
+定理\ref{thm:sixfold-cut-obstruction}より求める全イデアルは
+\[
+          \left[s_Ly+\sum_i z_i\mu(B_i,\ell),\
+                s_Ly+\sum_i z_i\mu(B_i,\ell)\right]
+\]
+の全係数で生成される。規格化で変数が残らない七十三行に対して、
+これを有理数体上の辞書式標準基底で検査した。
+単位イデアルになるのが表の十四行である。
+いずれも制限で全Jacobi式が零になることを別途検査した。
+
+\paragraph{四つの一変数族.}
+$Q=uB_0+vQ_{22}$ とし、パラメータ $t$ と $B_0$ を次で指定する。
+\[
+\begin{array}{c|c|l|l}
+ (n,k)&t&B_0&\text{線形条件の階数降下}\\\hline
+ (9,5)&x_{61}& Q_{23}& -1/2,\ 3/2\\
+ (17,3)&x_{61}& Q_{23}&0\\
+ (32,28)&x_{91}&(8t^2-5t)Q_{24}+(2t+1)Q_{33}&\text{なし}\\
+ (32,31)&x_{67}&(2-t)Q_{24}+(2t+2)Q_{33}&\text{なし}
+\end{array}
+\]
+第三行は $t\ne0$ とする。
+線形条件の行列で分母を払って $\Q[t]$ 上のSmith標準形を取ると、
+一般階数は十三で、最後の非零不変因子の零点を表示域に限ったものが右端となる。
+表示した二列は全域で独立なので、階数降下点以外で全核を張る。
+二列による代入後の全Jacobiイデアルは次の通りである。
+\[
+\begin{array}{c|l}
+ (9,5)&((u-3t)(2u-1))\\
+ (17,3)&((5u-3t)(5u-19t+10))\\
+ (32,28)&((8t-5)u+1,\ (2t+1)v)\\
+ (32,31)&((2t-4)u+1,\ (t+1)v)
+\end{array}
+\]
+これは $t$ を変数として保った標準基底の一致で検証した。
+第三行だけは $st-1$ を加えて計算する。
+最初の二行の階数降下点にも表示式の解がある。
+それら三点ではさらに核を取り直して全イデアルを求めた。
+後二行ではそれぞれ $t=5/8,2$ に限り延長がなく、
+ほかの全点には延長がある。特に延長可能な点が
+同じ正則なパラメータ表示内で延長不能な点へ特殊化するので、
+制限像は閉でない。
+
+\paragraph{残る二十五グラフ.}
+七行はEuler延長がそのままPoissonであり、
+$(32,29),(32,32),(38,28)$ の三行では $Q=Q_{24}/2$ で延長できる。
+残る十五行は $n=9,11,17$ に属し、$Q=uQ_{23}$ と代入すると
+全残差が $u$ の同じモニック二次式の定数倍となる。
+二次式の係数は各自由変数の多項式で、任意の特殊化で根を持つ。
+これで全行の判定が終わる。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-cut-generic-fibers}
+定理\ref{thm:fivefold-plane-regular}と\ref{thm:fivefold-plane-negative}の
+正則平面由来の三十四既約成分に対し、一般閉点上の全延長ファイバーは
+次の通りである。どれも被約である。$*$ は一つの被約点を表す。
+\[
+\begin{array}{c|r|l}
+ \text{全延長ファイバー}&\text{個数}&(n,k)\\\hline
+ \varnothing&8&(23,10),(32,2),(32,17),(32,19),(32,20),\\
+ &&(32,21),(38,10),(39,8)\\
+ *&11&(23,25),(32,1),(32,4),(32,22),(32,23),(32,28),\\
+ &&(32,31),(38,5),(38,11),(38,15),(38,24)\\
+ *\sqcup *&10&(23,2),(23,7),(23,8),(32,10),(33,10),(36,9),\\
+ &&(37,16),(38,13),(39,7),(39,15)\\
+ \A^1&1&(23,26)\\
+ *\sqcup\A^1&1&(23,9)\\
+ \A^1\sqcup\A^1&2&(9,5),(17,3)\\
+ V(uv)\subset\A^2&1&(6,1)
+\end{array}
+\]
+従って $r_Y$ の像は $\Pois(Y)$ に稠密でもない。
+\end{corollary}
+\begin{proof}
+四つの一変数族には前定理の表を使う。
+ほかの三十点では、空でない場合の辞書式標準基底は、
+定数の平行移動と不要な変数の除去の後、
+一点、相異なる二根、直線のいずれか、または次の二例である。
+$(23,9)$ は $((z_0-3)(z_0+1),(z_0+1)z_1)$、
+$(6,1)$ は $((z_0-1/5)z_1)$ となる。
+各グラフの規格化点の一般部分の飽和は対応する成分の稠密な構成可能部分であり、
+全自己同型は命題\ref{prop:fivefold-intrinsic-equations}により
+埋込みを保つ自己同型から得られる。
+従って八成分で延長不能な開部分があり、他成分との交叉も除けば
+全空間の非空開が像から外れる。
+\end{proof}
+
+\path{scripts/verify_sixfold_cut_criterion.py} は核の対数微分と、
+規格化点での全Jacobi制限、七十七グラフの全延長イデアル、
+残る二十五グラフの延長式を再構成する。
+\path{certificates/sixfold_cut_criterion.json} に基底と方程式を記録した。
+余次元二の四様体については、この節の判定式から
+全延長可能性の肯否を結論しない。

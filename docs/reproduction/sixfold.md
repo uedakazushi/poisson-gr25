@@ -1,6 +1,22 @@
 # 六様体の再現手順
 
-2026-12-14 / v0.70
+2026-12-15 / v0.82
+
+## 退化因子、持上げ、混合射影、切断
+
+リポジトリ直下で次を実行する。各コマンドに `--write` を付けると対応する証明書を再生成する。通常実行は再計算して照合する。SymPy、python-flint、Singular を既存の環境に従って使用する。
+
+~~~sh
+python scripts/verify_sixfold_divisor_recovery.py
+python scripts/verify_sixfold_lift_obstruction.py
+python scripts/verify_sixfold_mixed_projection.py
+python scripts/verify_sixfold_cut_criterion.py
+~~~
+
+1. [巡回境界](../../notes/sixfold_divisor_recovery.md) では、全 gl₅ の作用の外積から双ベクトルの係数行列と五つの因子の法線成分を作り、有理階数252と245を検証する。一般定理は組合せ・延長定理を用いる論証が本体である。
+2. [持上げ](../../notes/sixfold_lift_obstruction.md) では矩形ブロックの二階数、最高ウェイト軌道の長さ、Heisenberg 固定部分の障害を検証する。
+3. [混合射影](../../notes/sixfold_mixed_projection.md) は非自明指標の単射性と解の特殊化を検証する。非固定全体の尽性は主張しない。
+4. [切断](../../notes/sixfold_cut_criterion.md) は全補正に独立な係数 4/9 と102グラフでの判定を含む。正則平面由来の34成分の一般ファイバーと全境界を区別する。
 
 ## v0.70 の追加検査
 

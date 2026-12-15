@@ -1,4 +1,4 @@
-% 2026-12-15 / v0.81
+% 2026-12-15 / v0.82
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,12 +48,20 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月15日\quad v0.81}
+\date{2026年12月15日\quad v0.82}
 \begin{document}
 \maketitle
 \begin{abstract}
 複素Grassmannian $Y_6=\Gr(2,5)$ とその滑らかな余次元一・二の線形切断
 $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方程式で調べる。
+一般の Grassmannian で巡回 Plücker 因子に接する全多重ベクトルを
+対角群の無限小作用と標準双ベクトルの外積で記述する。
+退化因子を固定した復元問題を閉二形式に移し、対が対数的標準なら
+接する全双ベクトルが互いに適合することを示す。
+六様体では修正古典 Yang--Baxter 方程式への持上げを判定し、
+相異なる持上げの鋭い上界五を得る。混合括弧から一方の射影値を復元する条件を示す。
+滑らかな五様体への Poisson 制限の像は稠密でも閉でもない。
+
 四様体のPoissonスキームの被約台を正確三十三個の既約成分で尽くす。
 極大トーラスが直線を保つ全解については三つの次元で各ウェイト部分の一般階数と大域包含先を決定する。
 五様体には少なくとも百五十五個、六様体には少なくとも三十七個の全既約成分を認証する。
@@ -65,7 +73,7 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方�
 指定開で自己同型群およびスカラーを含めた同型条件を決定する。
 
 五様体では一般階数四の百五十一成分のうち百四十七成分が共通定数点 $q_*$ を通る。
-残る十四次元成分の通常定数交叉は水平二次形式の判別式の零点で、$q_*$ を含まない。
+残る四成分のうち一つの十四次元成分の通常定数交叉は水平二次形式の判別式の零点である。
 安定化群が二次元トーラスを含む点の閉包は二十七成分の和に尽きる。
 定数点 $q_*$ の全完成環を九平滑因子と三十三法変数・百三十七式で表示し、
 非被約・非Cohen--Macaulay性と局所次元十八を得る。
@@ -162,6 +170,24 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 を二次方程式で定義されたアフィンスキームとして扱う。
 スカラー倍は同一視しない。自己同型による同型は$G$作用による軌道の同値である。
 対角最大トーラス$T\subset G$のLie環を$\h$とする。
+
+\subsection{構造を決めるデータ}
+第一に、一般階数六の構造を退化因子とその上の極部分から復元する。
+定理\ref{thm:sixfold-divisor-inverse}は非被約因子も扱う。
+対が対数的標準なら定理\ref{thm:sixfold-divisor-lc}により
+固定因子のファイバーは接する双ベクトルの線形空間の開部分であり、
+因子の既約成分数が連結安定化群を決める。
+定理\ref{thm:sixfold-divisor-cyclic}と系\ref{cor:sixfold-divisor-pentagon}は
+五成分の場合の全構造を標準型で尽くす。
+
+第二に、作用からの持上げを第\ref{sec:sixfold-lift-obstruction}節で調べる。
+三重外積の核を二つに分け、双対射影の Jacobi 条件と
+安定化 Lie 代数での補正を分離する。
+持上げを持たない混合構造もあるため、
+第\ref{sec:sixfold-mixed-projection}節では片側の射影値と混合括弧を直接用いる。
+第三に、定理\ref{thm:sixfold-cut-gaussian}で一般の Gaussian 構造の滑らかな線形切断を
+旗の条件で尽くし、定理\ref{thm:sixfold-cut-nonextension}で五様体の非延長例を示す。
+これらの条件を外した全混合構造の尽性は残る。
 $E_{ij}$は行列単位、$\rho$は無限小作用およびその外冪を表す。
 
 \subsection{分類対象と主要な到達点}
@@ -802,6 +828,9 @@ D=\{p_{12}p_{23}p_{34}p_{45}p_{15}=0\}
 である。これは5つの異なるPlücker超平面切断の被約和である。
 $\Cstd$の一般点は、この因子の$G$移動を退化因子として持つ。
 単純正規交差の条件は満たすと仮定しない。
+
+\input{sections/sixfold-divisor-recovery}
+\input{sections/sixfold-lift-obstruction}
 
 \section{線形系による26次元の階数2成分}\label{sec:rational}
 
@@ -1862,8 +1891,8 @@ $V(\Psi),V(r)$ は $q_*,Q_{000}$ をともに含み、$\Lambda_8$ はともに�
 
 第\ref{part:fourfold}部のEuler分裂と線形全射性を用い、
 ここではPoisson条件を満たす延長ファイバーを調べる。
-四・五様体の全Poisson延長可能性は未決であり、
-線形延長や特定のEuler延長の障害から、その可否を決めることはできない。
+第\ref{sec:sixfold-cut-criterion}節では五様体の非延長性を全補正を許して証明する。
+四様体の全Poisson延長可能性は未決である。
 
 四様体の零ファイバーは第\ref{sec:linear-section-codim2-zero}節、
 五様体のCartan族の非零ファイバーは第\ref{sec:linear-section-nonzero-fiber}節に置く。
@@ -1872,6 +1901,7 @@ $V_5$ の全幾何点の延長と原点の非被約構造は
 幾何点の持上げ、非被約基底上の族の持上げ、同変sectionの存在は異なる問題である。
 最後に第\ref{sec:linear-section-incidence}節で、切断と構造を同時に動かすincidenceを記述する。
 
+\input{sections/sixfold-cut-criterion}
 \input{sections/linear-section-codim2-zero}
 \input{sections/linear-section-nonzero-fiber}
 \input{sections/linear-section-v5}
@@ -2204,6 +2234,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 
 \input{sections/heisenberg-families}
 \input{sections/heisenberg-classification}
+\input{sections/sixfold-mixed-projection}
 \input{sections/cg-deformations}
 \input{sections/elliptic-families}
 \input{sections/pure-twenty}
@@ -2455,6 +2486,11 @@ $C^K_{17}$ の $crs\ne0$ の全同型と全有限安定化群は解決したの�
 $crs=0$ 境界、二つの $K$ 由来十六次元成分の全有限群、
 有理Casimirの特殊ファイバーと極因子上の葉を調べる。
 固定部分だけの方程式や二次障害錐の根基を、全高次局所枝の代用にしない。
+\item 一般階数六で退化因子が対数的標準なら、
+系\ref{cor:sixfold-divisor-pentagon}により未知成分の一般点では因子の成分数は高々四である。
+二成分以上では安定化トーラスを使い、既約の場合は有限安定化群を許して
+対数形式の存在を調べる。対数的標準でない被約因子と重複因子も
+定理\ref{thm:sixfold-divisor-inverse}の対象になる。
 \item 第\ref{sec:classification-reduction}節の混合94変数問題の最小素成分を決定する。
 第\ref{sec:sixfold-q30-dimension}節で $q_{30}$ の局所次元は二十六と決まった。
 非Cohen--Macaulayな全環を持つが、第\ref{sec:sixfold-q30-candidates}節で
@@ -2482,7 +2518,7 @@ $H$作用で代表と特殊値を整理し、それらの点で全局所枝を�
 次数5・任意の正の階数の束のFO成分の一致は解決済みであり、
 固定楕円曲線の明示パラメータ対応を残す。
 \item 制限・延長は必要な構成と比較に用いる。
-四・五様体の全Poisson延長可能性、一般の非零ファイバー、
+四様体の全Poisson延長可能性、五様体の制限像の決定、一般の非零ファイバー、
 余次元2の零ファイバーの境界の厚み、$V_5$の非同変sectionと
 非被約基底上の族の持上げは未解決である。
 これらは各次元の内在的分類と別の問題であり、その解決を分類の前提にしない。

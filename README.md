@@ -4,7 +4,7 @@
 
 **次数5 del Pezzo 四・五・六様体の正則Poisson構造の分類**
 
-2026-12-15 / v0.81
+2026-12-15 / v0.82
 
 研究を再開するときは、まず [現行研究方針](00_research_plan.md) と [作業・保存指示](AGENTS.md) を読み、着手する課題だけを下表から開く。
 正本はこのリポジトリの **main**。本文と証明を持つ主原稿は [papers/poisson-gr25.tex](papers/poisson-gr25.tex) である。
@@ -12,6 +12,8 @@
 ## 現在の到達点と再開先
 
 **研究の主軸は六様体 Gr(2,5) の構造定理と完全分類である。** 持上げ、混合条件、退化因子による共通構成と尽性を優先する。五様体の完了を待たない。 [研究方針](00_research_plan.md) の目安は六様体50%、五様体30%、制限・延長10%、四様体の公表準備10%。未知成分を許す範囲と一般化可能な原理を明記する。
+
+[退化因子からの復元](notes/sixfold_divisor_recovery.md) は一般の被約因子を線形行列の核で扱う。対数的標準なら接する全双ベクトルが適合し、巡回境界では任意の Gr(k,N) で標準＋Cartan に尽きる。[持上げ](notes/sixfold_lift_obstruction.md) は全点で有限判定でき、相異なる解は高々五個である。[混合射影](notes/sixfold_mixed_projection.md) では Heisenberg 固定値に対する位数五固定ファイバーを決定した。[五様体への制限像](notes/sixfold_cut_criterion.md) は非閉かつ非稠密で、一般 Gaussian 構造の滑らかな Poisson 線形切断は旗で尽きる。
 
 五様体では **155成分以上**、q* では **173形式枝以上** を認証した。[第83平面からの十七次元成分](notes/fivefold_plane_seventeen.md) は q* を通らず、通常定数交叉は八次元である。[十六次元成分](notes/fivefold_plane_sixteen.md)、[二つの境界枝](notes/fivefold_plane_crossings.md)、[四次式の特殊値](notes/fivefold_quartic_jumps.md)、[せん断](notes/fivefold_plane_shear.md)、[軸](notes/fivefold_plane_axis.md)、[対角](notes/fivefold_plane_diagonal.md) と合わせ、重複を除いて二十成分を得た。
 
@@ -69,8 +71,8 @@ Ga型の厚化は[二つの完全有理不変量](notes/fivefold_ga_artin_invari
 | --- | --- | --- |
 | 四様体 | 全Poisson空間の**被約成分は正確33個**。一般階数2が4個、階数4が29個 | 全スキームの厚み、交叉、特殊軌道。[四様体](notes/topics/fourfold.md) |
 | 五様体 | 少なくとも155全成分（21,18×2,17×5,16×11,15×62,14×74）。既知rank4の151成分中147成分がq*を通る。新17成分と四pencilの全帰属を認証。q*の全33法137式・局所次元18、非空22変数開。rank4の全151成分の定数交叉を決定 | **非垂直な切片の極大性と全成分への帰属**、全33相対模型の準素分解と未知成分の捕捉。[五様体](notes/topics/fivefold.md)・[q*の全模型](notes/fivefold_qstar_local.md) |
-| 六様体 Gr(2,5) | 相異なる全成分を**少なくとも37個**認証。純部分の被約尽性は決定 | 混合全成分の尽性、q30の全局所環、特殊層。[六様体](notes/topics/sixfold.md) |
-| 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長など | 四・五様体の全Poisson延長可能性等。[制限・延長](notes/topics/extensions.md) |
+| 六様体 Gr(2,5) | 相異なる全成分を**少なくとも37個**認証。純部分の被約尽性は決定 | 退化因子の可能性、混合の尽性、トーラスを持たない一般点。[六様体](notes/topics/sixfold.md) |
+| 制限・延長 | 全双ベクトルのEuler線形分裂、曲面のPoisson section、V5の全幾何点延長、五様体の非延長例 | 四様体の全延長可能性、五様体の制限像。[制限・延長](notes/topics/extensions.md) |
 
 [五様体の二次元トーラスによる分類](notes/fivefold_torus_exhaustion.md) で、安定化群のトーラス階数が二以上となる点の閉包を全27成分で尽くした。[判別式が消える14次元成分](notes/fivefold_a3b_component.md) は一般階数四で q* も Q000 も含まない。[q* を通る十八次元成分と形式枝の尽性](notes/fivefold_qstar_top_exhaustion.md) を証明した。いずれも Cᶻ₁₈ と C^Ω₁₈ の二つで尽き、全環の重複度は44である。一般定数点での全射影四切断は [33単純点](notes/fivefold_z_general_fiber.md) からなる。
 

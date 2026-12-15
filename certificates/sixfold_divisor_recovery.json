@@ -1,0 +1,42 @@
+{
+  "cumulative_tangency_ranks": [
+    99,
+    160,
+    204,
+    234,
+    245
+  ],
+  "cyclic_tangent_dimension": 7,
+  "field": "Q",
+  "full_rank": 252,
+  "full_rows": 1020,
+  "gl5_exterior_square": 300,
+  "ordered_edges_zero_based": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "rows_per_edge": 168,
+  "source_sha256": {
+    "scripts/verify_sixfold_divisor_recovery.py": "01189b2eccd5a7c64d8ce4858f6bec7019f85a5f572ac6540145ea22fb1fdff4",
+    "scripts/verify_torus.py": "ab271c99db8b73058706e774866d8a530ae24b701e83a0a060e7f61c3b7dfcfc"
+  },
+  "standard_and_six_cartan_rank": 7
+}

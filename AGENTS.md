@@ -1,8 +1,10 @@
 # poisson-gr25 の作業・保存指示
 
-2026-12-15 / v0.81
+2026-12-15 / v0.82
 
 **研究の主軸は六様体 Gr(2,5) の構造定理と完全分類である。** 持上げ、混合条件、退化因子による共通構成と尽性を優先する。五様体の完了を待たない。 [研究方針](00_research_plan.md) の目安は六様体50%、五様体30%、制限・延長10%、四様体の公表準備10%。未知成分を許す範囲と一般化可能な原理を明記する。
+
+[退化因子からの復元](notes/sixfold_divisor_recovery.md) は一般の被約因子を線形行列の核で扱う。対数的標準なら接する全双ベクトルが適合し、巡回境界では任意の Gr(k,N) で標準＋Cartan に尽きる。[持上げ](notes/sixfold_lift_obstruction.md) は全点で有限判定でき、相異なる解は高々五個である。[混合射影](notes/sixfold_mixed_projection.md) では Heisenberg 固定値に対する位数五固定ファイバーを決定した。[五様体への制限像](notes/sixfold_cut_criterion.md) は非閉かつ非稠密で、一般 Gaussian 構造の滑らかな Poisson 線形切断は旗で尽きる。
 
 五様体では **155成分以上**、q* では **173形式枝以上** を認証した。[第83平面からの十七次元成分](notes/fivefold_plane_seventeen.md) は q* を通らず、通常定数交叉は八次元である。[十六次元成分](notes/fivefold_plane_sixteen.md)、[二つの境界枝](notes/fivefold_plane_crossings.md)、[四次式の特殊値](notes/fivefold_quartic_jumps.md)、[せん断](notes/fivefold_plane_shear.md)、[軸](notes/fivefold_plane_axis.md)、[対角](notes/fivefold_plane_diagonal.md) と合わせ、重複を除いて二十成分を得た。
 

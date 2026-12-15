@@ -1,0 +1,519 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.82
+\section{六様体の三重外積の核と古典 Yang--Baxter 持上げ}
+\label{sec:sixfold-lift-obstruction}
+
+$X=\Gr(2,V),\ \dim V=5,\ \g=\mathfrak{sl}(V)$ とする。
+命題\ref{prop:action}の $\rho_2,\rho_3$ に対し、商上の Jacobi 条件と
+Lie 代数上の方程式の差を決定する。
+$r_{\mathrm{st}}=\sum_{i<j}E_{ij}\wedge E_{ji}$ とし、
+命題\ref{prop:sixfold-q30-yang-baxter}と同じ
+$\Omega=[r_{\mathrm{st}},r_{\mathrm{st}}]$ を使う。
+$\pi\in\Pois(X)$ の持上げの二つのファイバーを
+\[
+ \mathcal L_\pi=\{A\in\wedge^2\g:\rho_2 A=\pi,\ [A,A]\in\C\Omega\},
+ \qquad
+ \mathcal L^0_\pi=\{A\in\mathcal L_\pi:[A,A]=0\}
+\]
+と書く。前者は修正係数零も許した mCYBE、後者は歪対称な CYBE の
+方程式そのものによるスキームである。
+
+\begin{theorem}\label{thm:sixfold-lift-obstruction}
+三重外積の核は次の直和である。
+\[
+ \ker\rho_3=(\delta\g\wedge\g)\oplus V_{(3,1,0,0)},\qquad
+ \dim(\delta\g\wedge\g)=552.
+\]
+第一項は四つの $\Gr(k,V)$（$1\le k\le4$）に共通する作用の核である。
+第二項は双対射影空間 $\PP(V^*)$ 上での Jacobi 障害を測る。
+この障害が零なら、式\eqref{eq:sixfold-lift-test}で持上げの両ファイバーを
+安定化 Lie 代数内に定められる。
+$\pi\ne0$ では各座標環を単位元と一次座標の線形包の商として計算でき、
+空であるかどうかも有限回の線形代数で判定できる。
+
+相異なる持上げは高々五個で、全て同じ修正係数を持つ。
+修正係数が非零ならファイバーは被約である。
+零でも非零でも五個に達する例がある。
+一方、$\pi\ne0$ における両ファイバーのスキームの長さは高々十六であり、
+いずれの等号も $W_\pm$ の二つの非零最高ウェイト軌道に限る。
+\end{theorem}
+
+以下、この定理を順に証明し、最後に $H_5$ 固定部分へ適用する。
+
+\subsection{二つの幾何的評価に共通する核}
+
+$\langle U,V\rangle=\tr(UV)$ を用い、外積には行列式の双線形形式を入れる。
+$\g\otimes\g=\End(\g)$ の同一視は $a\otimes b:Y\mapsto\langle b,Y\rangle a$ とし、
+$A=a\wedge b$ に対して $R_A=a\otimes b-b\otimes a$ と置く。
+この節の $R_A$ は $W$ 上の Cauchy 反転とは異なる。
+$L_x=\operatorname{ad}x$、$b:\wedge^2\g\to\g$ を Lie 括弧とすると
+\[
+ R_{\delta x}=-L_x,\qquad b\delta=-5\,\mathrm{id}_{\g}.
+\]
+第二式はトレース形式での Killing 形式が $10\langle\ ,\ \rangle$ であり、
+$\langle\delta x,\delta y\rangle=-\tr(L_xL_y)/2$ であることから従う。
+次の二写像を使う。
+\[
+ \Phi(a\otimes b)=\delta a\wedge b,\qquad
+ D(a\otimes b)=L_a L_b.
+\]
+恒等作用素に対応するテンソルを $C$ と書く。
+
+\begin{lemma}\label{lem:sixfold-lift-kernel}
+$\ker\Phi=R_{\delta\g}$ であり、$\Phi$ の対称部分と交代部分の像は直交する。
+それぞれの次元は $300,252$ である。さらに
+\[
+ \ker\rho_3\cap\ker\rho_3^{\PP(V^*)}=\im\Phi,\qquad
+ \Phi(C)=-\tfrac32\Omega .
+\]
+\end{lemma}
+\begin{proof}
+$\Phi$ の随伴を $\Phi^*$ とする。外積の展開は
+\[
+ \langle\delta a\wedge b,\delta c\wedge d\rangle
+   =-5\langle a,c\rangle\langle b,d\rangle+\langle[a,d],[b,c]\rangle
+\]
+を与える。一方 $\langle D(a\otimes b),c\otimes d\rangle
+=-\langle[a,c],[b,d]\rangle$ である。
+従って $\Phi^*\Phi$ は対称部分で $-5-D$、交代部分で $-5+D$ である。
+$D$ は交代部分では $R_A\mapsto L_{bA}$ であり、
+$R_{\delta\g}$ 上で $5$、$R_{\ker b}$ 上で零となる。
+また $\Phi(R_{\delta x})=0$ は Lie 括弧の Jacobi 恒等式である。
+
+対称部分では次の表を得る。
+\[
+\begin{array}{c|rrrr}
+ \text{最高ウェイト}&(0,0,0,0)&(1,0,0,1)&(0,1,1,0)&(2,0,0,2)\\\hline
+ \text{次元}&1&24&75&200\\
+ \text{Casimir 固有値}&0&10&16&24\\
+ D&10&5&2&-2
+\end{array}
+\]
+実際、最初の二表現は $C$ と
+$(x,y)\mapsto xy+yx-\frac25\tr(xy)I$ により現れる。
+他の二表現は対称積で $E_{14}E_{25}-E_{15}E_{24}$ と $E_{15}^2$ を
+最高ウェイトベクトルに持ち、Weyl 次元公式より次元の和は三百となる。
+双対基底を $e_i,e^i$ とすれば $D=-\sum_i L_{e_i}\otimes L_{e^i}$ だから、
+対角作用の Casimir は $20-2D$ である。最高ウェイト $\lambda$ で
+$(\lambda,\lambda+2\varrho)$ を計算すれば表を得る。
+特に対称部分で $D$ も $\Phi^*\Phi$ も可逆である。
+
+両空間で $\delta\g$ の作用による二重外積は零なので、$\im\Phi$ は共通核に入る。
+式\eqref{eq:h3decomp}と射影空間の Euler 完全列により、二つの標的の既約型は
+互いに重ならず、双対射影空間側は $224$ 次元の $V_{(3,1,0,0)}$ である。
+各写像は全射なので、合わせた写像も全射であり、
+共通核の次元は $2024-1248-224=552$ である。これで共通核と直和分解が従う。
+さらに全ての $\Gr(k,V)$ の各点で余接空間は可換な矩形ブロックなので、
+命題\ref{prop:action}と同様に $\delta\g$ は二次で消える。
+従って $\im\Phi$ は全ての $k$ に共通する核であり、
+$k=2,4$ だけで既に等号になる。
+最後に $\Phi(C)$ を $U,V,W$ に評価すると $3\tr(U[V,W])$ となり、
+$\Omega$ の評価は $-2\tr(U[V,W])$ である。
+\end{proof}
+
+\subsection{必要十分な二次式と線形代数による判定}
+
+$\rho_2 r=\pi,\ br=0$ を満たす一意な代表を $r$ とする。
+任意の代表 $\widetilde r$ から $r=\widetilde r+\delta b\widetilde r/5$ で得られる。
+安定化 Lie 代数を $\mathfrak f=\g_\pi$ と置く。代表の一意性から
+$\mathfrak f=\{x:[x,r]=0\}$ である。
+$\pi$ に対応する双対射影空間上の双ベクトルを $\pi^\vee=\rho_2^{\PP(V^*)}r$ とする。
+
+\begin{proposition}\label{prop:sixfold-lift-test}
+$\pi^\vee$ が Poisson でなければ持上げはない。
+Poisson なら $[r,r]=\Phi(T)$ を満たす $T\in\operatorname{Sym}^2\g$ が一意にある。
+$A=r+\delta x$ が $[A,A]=\lambda\Omega$ を満たす条件は
+スキームとして
+\begin{equation}\label{eq:sixfold-lift-test}
+       x\in\mathfrak f,\qquad
+       T+2L_xR_r-L_x^2=-\tfrac23\lambda C
+\end{equation}
+である。全ての閉点の $x$ は $\mathfrak f$ の中心に属する。
+\end{proposition}
+
+\begin{proof}
+Lie 代数のホモロジー境界 $\partial$ の符号を $\partial(a\wedge b)=[a,b]$
+とする。$\partial(r\wedge r)=2br\wedge r-[r,r]$ より
+$\partial[r,r]=0$ である。三次から二次への $\partial$ の随伴は
+$a\wedge b\mapsto\delta a\wedge b-\delta b\wedge a$ である。
+従って $[r,r]$ は $\Phi$ の交代部分の像に直交する。
+$\pi^\vee$ が Poisson なら補題\ref{lem:sixfold-lift-kernel}から
+$[r,r]\in\im\Phi$ であり、同補題の非退化な直交分解で $T$ を得る。
+逆に持上げがあれば $\Omega$ は共通核に入るので $\pi^\vee$ は Poisson である。
+この第一障害は例えば例\ref{ex:pure-minus-projective-failure}で非零である。
+
+任意の $B\in\wedge^2\g$ に対し、$\delta$ の同変性から
+\[
+ [B,\delta x]=\Phi(L_xR_B),\qquad
+ [r+\delta x,r+\delta x]=\Phi(T+2L_xR_r-L_x^2)
+\]
+となる。第二式の括弧内の交代部分は
+$L_xR_r-R_rL_x=R_{[x,r]}$ であり、$b[x,r]=0$ だから
+$\Phi$ はこの部分で単射である。従ってこの交代部分が零となる条件は
+$x\in\mathfrak f$ であり、残る対称部分から式\eqref{eq:sixfold-lift-test}を得る。
+線形な射影と単射しか使わないので方程式イデアルが一致する。
+
+命題\ref{prop:sixfold-q30-yang-baxter}の有限性から
+$\Stab_G(\pi)^\circ$ は各閉点を固定する。
+$r$ も固定するので $x$ は中心に入る。有限性は次の計算からも従う。
+\end{proof}
+
+\paragraph{ファイバーの計算手順.}
+$\pi\ne0$ なら $\mathfrak f\ne\g$ である。
+$x\in\mathfrak f$ に制限した上で対称部分の $D^{-1}$ を適用すると
+\[
+     x\otimes x=D^{-1}(T+2L_xR_r)+\tfrac{\lambda}{15}C .
+\]
+$C$ は全階数なので $\operatorname{Sym}^2\mathfrak f$ に入らない。
+従って補空間への射影で $\lambda$ は $x$ のアフィン一次式となる。
+残る補空間成分の方程式と、必要なら $\lambda=0$ も残す。
+$\mathfrak f$ の座標を $x_1,\dots,x_m$ とすると、
+全ての積 $x_ix_j$ を一次以下の式に書けるので、
+各座標環の長さは $m+1$ 以下である。
+
+実際に $1,x_1,\dots,x_m$ を基底とするベクトル空間に、この積の表で
+単位的可換積を入れる。残った線形関係と全結合子
+$(x_ix_j)x_k-x_i(x_jx_k)$ を含み各 $x_i$ 倍で安定な最小部分空間を、
+乗算と線形包を反復して求める。その商は元の座標環と一致する。
+実際この商は結合的で元の全関係を満たし、逆に最初の基底から座標環への
+線形写像は積を保ち、商で消した全関係を消す。
+従って単位元が消えることが空ファイバーの必要十分条件であり、
+残る場合は可換な乗算行列の同時固有値が全解を与える。
+閉点だけを求めるなら最初に $\mathfrak f$ を中心へ制限してよい。
+また相異なる解の $x$ はアフィン独立である。
+実際、全閉点上の任意の関数が一次以下の式で表せる。
+
+$\pi=0$ では $x\otimes x=\lambda C/15$ となる。
+トレース形式の正規直交基底で異なる変数の積は零、全ての平方は等しく、
+三次式は全て零である。よって $\mathcal L_0$ の長さは $1+24+1=26$、
+$\mathcal L^0_0$ の長さは $1+24=25$ である。
+
+\subsection{持上げの差と相異なる解の上限}
+
+\begin{lemma}\label{lem:sixfold-lift-difference}
+$A\in\mathcal L_\pi$ を $[A,A]=\lambda\Omega$ を満たす閉点とし、
+$R_A$ を $R$ と略記する。
+$A+\delta h$ も閉点なら修正係数は同じであり
+\begin{equation}\label{eq:sixfold-lift-difference}
+       [L_h,R]=0,\qquad 2L_h R=L_h^2,\qquad L_h^4=4\lambda L_h^2 .
+\end{equation}
+逆に最初の二条件を満たせば $A+\delta h$ は同じ係数の持上げである。
+また $A$ におけるファイバーの接空間は
+$\{h\in\g:[h,\im R]=0\}$ と同一視できる。
+\end{lemma}
+
+\begin{proof}
+$h$ は $\mathfrak f$ の中心に属し、$\mathfrak f$ は $A$ を固定する。
+よって $[L_h,R]=0$ である。
+両自己括弧の差を取ると $\Phi(2L_hR-L_h^2)$ が $\Omega$ の倍数になる。
+括弧内は対称なので $C$ の倍数であるが、$h$ への作用は零である。
+これで $2L_hR=L_h^2$ と係数の一致が従い、逆も明らかである。
+一次化においても $h\in\mathfrak f$ が必要で、
+$L_hR$ は対称かつ $h$ を消すから $L_hR=0$ が必要十分である。
+従って接空間の記述を得る。
+
+トレース形式での作用素表示は
+\begin{equation}\label{eq:sixfold-lift-operator}
+ [RU,RV]-R([RU,V]+[U,RV])=-\lambda[U,V]
+\end{equation}
+である。$U=h$ を代入すると
+$[L_{Rh},R]-RL_hR=-\lambda L_h$ となる。
+$[h,Rh]=0$ なので $L_{Rh}$ は $L_h$ と可換であり、
+$RL_h=L_h^2/2$ とも可換である。
+従って右から $L_h$ を掛けると $L_h^4=4\lambda L_h^2$ を得る。
+\end{proof}
+
+\paragraph{修正係数が非零の場合.}
+$\lambda\ne0$ なら式\eqref{eq:sixfold-lift-operator}により
+$\im R$ が生成する Lie 代数は $[\g,\g]=\g$ を含む。
+従って接空間は零であり、有限ファイバーは被約である。
+式\eqref{eq:sixfold-lift-difference}を満たす $h$ は半単純である。
+実際、$h$ に長さ $k\ge2$ の Jordan ブロックがあれば、
+そのブロックの自己準同型への随伴作用は零固有値について
+長さ $2k-1$ のブロックを持つ。これは対角下端の左隅の行列単位に
+随伴作用を $2k-2$ 回施した結果が非零であることからも分かる。
+一方、消去多項式 $u^2(u^2-4\lambda)$ の零での重複度は二である。
+全ての差は互いに可換なので同時対角化でき、
+アフィン独立性から閉点数は高々五となる。
+
+\begin{corollary}\label{cor:sixfold-lift-bd-cuts}
+式\eqref{eq:bd-family}の元に対し、根の部分の係数が
+$\sigma\ne0$ であるとする。
+表示式通りの Lie 代数上の持上げを $A$ とすれば、全持上げは
+\[
+       A+\delta\!\left(2\sigma
+        \left(\sum_{i=1}^k E_{ii}-\tfrac{k}{5}I\right)\right),
+       \qquad k\in\{0,1,2,3,4\}\setminus(D\cup\tau D).
+\]
+すなわち修正係数 $\sigma^2$ を持つ $5-|D\cup\tau D|$ 個の被約点となる。
+係数が零で Cartan 部分だけなら、それ自身が唯一の閉点である。
+\end{corollary}
+
+\begin{proof}
+$A$ の修正係数は $\sigma^2$ である
+（命題\ref{prop:sixfold-q30-yang-baxter}の証明）。
+各矢印に由来する交差項の Lie 括弧は零であり、
+$bA=\sigma\operatorname{diag}(4,2,0,-2,-4)$ となる。
+実際、一つの正根とその反復像は同じ高さで相異なるため差が根にならない。
+補題\ref{lem:sixfold-lift-difference}より $h$ は $A$ を固定し、
+従って正則半単純な $bA$ と可換なので対角である。
+$i<j$ に対する $R_A E_{ij}$ の $E_{ij}$ 係数は $\sigma$ であるから
+$h_i-h_j$ は零または $2\sigma$ でなければならない。
+ゆえに $h$ は表示の形に限られる。
+非対角の根間の項について、$2L_hR_A=L_h^2$ は
+その各出力根が $h$ 上で零となることを要求する。
+両向きの項があるので、単純根だけで $k\notin D\cup\tau D$ が従う。
+逆にこの条件なら全ての交差項の入出力根が $h$ 上で消え、
+式\eqref{eq:sixfold-lift-difference}の最初の二条件を満たす。
+Cartan 部分だけの場合、$\mathfrak f$ は Cartan 部分代数を含むので
+$h$ は対角である。$L_h R_A=0$ より $L_h^2=0$、従って $h=0$ となる。
+\end{proof}
+
+\paragraph{修正係数が零の場合.}
+$\lambda=0$ とする。各差は $L_h^4=0$ より冪零であり、
+上と同じ Jordan ブロックの議論から $h^2=0$ となる。
+$A$ を固定して他の閉点を $A+\delta h_i$ と書く。
+$h_i-h_j$ も二乗零で、$h_i,h_j$ は可換だから $h_i h_j=0$ である。
+従って
+\[
+ U=\sum_i\im h_i\ \subset\ B=\bigcap_i\ker h_i,\qquad
+       h_i\in\Hom(V/B,U).
+\]
+五個以上の $h_i$ があると仮定する。これらは線形独立なので
+$(\dim U,\dim V/B)$ は $(2,3)$ または $(3,2)$ に限り、$U=B$ である。
+必要なら $\g$ の外部自己同型 $X\mapsto-X^{\mathsf T}$ で
+$A,h_i$ を同時に移し、前者としてよい。用いる条件は
+式\eqref{eq:sixfold-lift-difference}だけなので、
+外部自己同型が $X$ 上の Poisson 条件を保つという仮定は要らない。
+
+$h=h_i$ に対して $L_h^2 Y=-2hYh$ だから
+\[
+                         [RY,h]=hYh .
+\]
+従って $RY$ は全ての $\im h_i$ と $\ker h_i$ を保つ。
+$V=U\oplus V/B$ の分裂を一つ選び、$Y$ の左下ブロックだけを
+$Z\in\operatorname{Mat}_{3,2}$ とする。
+$RY$ の対角ブロックを $P(Z),Q(Z)$ とすれば、
+各 $h_i$ を $2\times3$ 行列と見て
+\begin{equation}\label{eq:sixfold-lift-rectangle}
+                 P(Z)h_i-h_iQ(Z)=h_i Z h_i
+\end{equation}
+となる。五個を選ぶとそれらは次の補題に反する。
+
+\begin{lemma}\label{lem:sixfold-lift-rectangle}
+$M=\operatorname{Mat}_{2,3}$ の任意の超平面 $H$ の基底 $h_1,\ldots,h_5$ に対し、
+式\eqref{eq:sixfold-lift-rectangle}を全ての $Z$ について満たす
+線形写像 $P,Q$ は存在しない。
+\end{lemma}
+
+\begin{proof}
+ここだけ添字は零から数える。$M$ の行列単位を行優先で $e_0,\ldots,e_5$ とする。
+行と列の基底変換により、$H$ の定義形式を係数行列の階数 $r=1,2$ に応じ
+$w=e_0+(r-1)e_4$ とできる。$w$ は六成分の列としても用いる。
+$h\in H$ から六次正方行列 $T(h)$ を
+\[
+     T(h)_{ia,jb}=\big(P(E_{aj})h-hQ(E_{aj})\big)_{ib},
+       \quad 0\le i,j<2,\quad 0\le a,b<3
+\]
+で定める。仮定より $T(h_\nu)=h_\nu\otimes h_\nu$ である。
+従って全 $h\in H$ に対し $T(h)$ は対称で、$T(h)w=0$ である。
+
+この二条件だけから、次の表の二つの座標形式 $p,q$ と
+ある $\alpha,\beta\in\C$ について
+\begin{equation}\label{eq:sixfold-lift-pencil}
+ T(h)(up+vq,up+vq)=(\alpha u+\beta v)(up+vq)(h)
+\end{equation}
+が従う。表の座標番号は $e_i$ に対する双対基底の添字である。
+\[
+\begin{array}{c|c|c|cc}
+r&H\text{ の計算基底}&(p,q)&\text{二条件の階数}&
+ \text{式\eqref{eq:sixfold-lift-pencil}を加えた階数}\\\hline
+1&e_1,e_2,e_3,e_4,e_5&(1,2)&61&61\\
+2&e_1,e_2,e_3,e_5,e_0-e_4&(1,3)&66&66
+\end{array}
+\]
+具体的には $Q(Z)_{22}=0$ と正規化する。これは両対角ブロックから
+同じスカラーを引けばよい。六つの $Z$ の行列単位ごとに
+$P,Q$ の十二成分、合計七十二変数を取る。
+各計算基底で対称性十五式と $T(h)w=0$ の六式を課す。
+$p,q$ の添字を $i,j$ とし
+$\alpha=T(e_i)_{ii},\ \beta=T(e_j)_{jj}$ と置いて、
+式\eqref{eq:sixfold-lift-pencil}の $u^2,uv,v^2$ の係数を五基底で加える。
+この有理数上の $105\times72$ 行列と $120\times72$ 行列の階数計算は
+\path{scripts/verify_sixfold_lift_obstruction.py} で再現でき、
+\path{certificates/sixfold_lift_obstruction.json} に小行列式を記録した。
+
+$\alpha u+\beta v=0$ となる非零対を取る。
+式\eqref{eq:sixfold-lift-pencil}の左辺は各 $h_\nu$ で
+$(up+vq)(h_\nu)^2$ である。従って $up+vq$ は $H$ で零となるが、
+表の二座標は $H$ 上で独立である。矛盾を得た。
+\end{proof}
+
+従って三角型でも $A$ 以外の相異なる閉点は四個以下である。
+実際この上限に達する。$j=2,3,4,5$ に対し
+\[
+      v_j=E_{1j},\qquad H_j=I/5-E_{jj},\qquad
+      A=\sum_j H_j\wedge v_j
+\]
+と置く。$[H_i,v_j]=\delta_{ij}v_j$ より $[A,A]=0$ である。
+また $[v_j,A]=0$ かつ
+\[
+ L_{v_j}R_A(Y)=-\tr(v_jY)v_j=\tfrac12 L_{v_j}^2(Y)
+\]
+なので四点 $A+\delta v_j$ が得られる。
+非零修正係数では系\ref{cor:sixfold-lift-bd-cuts}の $D=\varnothing$ が五点を与える。
+
+\subsection{ファイバー長の鋭い上界}
+
+\begin{lemma}\label{lem:sixfold-lift-orbit}
+$0\ne\pi\in W$ なら $\dim\g_\pi\le15$ である。
+等号は $W_-,W_+$ の非零最高ウェイト軌道に限る。
+\end{lemma}
+\begin{proof}
+$W$ における作用微分の階数九以下の斉次な行列式軌跡を考える。
+その射影化の各既約成分は連結群 $G$ で安定だから、
+Borel の固定点定理により標準 Borel の固定点を含む。
+式\eqref{eq:wdecomp}の二つの最高ウェイトが異なるので、候補は二直線だけである。
+転置による外部自己同型が両表現を交換するから
+\[
+            A=E_{14}\wedge E_{15},\quad \pi=\rho_2 A,\quad
+            \lambda=2\varepsilon_1-\varepsilon_4-\varepsilon_5
+\]
+の側を調べる。$bA=0$ であり、この最高ウェイト直線の軌道は
+次元一、三の旗の多様体で次元八、ベクトル軌道の次元は九である。
+
+階数九の点で行列式条件を微分すると、接ベクトル $v$ は
+$\g_\pi v\subset\g\pi$ を満たす。すなわち $W/(\g\pi)$ で
+$\g_\pi$ の固定ベクトルを与える。
+この Lie 代数は $\ker(\lambda:\h\to\C)$ を含むので、
+候補のウェイトは $\lambda$ の倍数である。
+$\wedge^2\g$ のウェイトは二根の和、根または零なので
+可能なのは $\lambda,0,-\lambda$ だけである。
+$\lambda$ の直線は既に $\g\pi$ に入っている。
+$\g\pi$ のウェイトは $\lambda$ と、そこから正根一つを引いたものに限られ、
+いずれの単純根 $\alpha_i$ についても $\alpha_i,-\lambda+\alpha_i$ を含まない。
+従って残る二ウェイトの固定ベクトルの代表は $W$ 上で全ての正の単純根ベクトルに
+消されることになる。これは二つの最高ウェイトのいずれでもないので不可能である。
+従って接空間は軌道接空間に一致し、二つの閉射影軌道が行列式軌跡の全成分である。
+\end{proof}
+
+$\pi\ne0$ なら、式\eqref{eq:sixfold-lift-test}の後の線形包による上界から
+両ファイバーの長さは十六以下である。
+補題\ref{lem:sixfold-lift-orbit}の等号を与える
+$A=E_{14}\wedge E_{15}$ は三角型である。
+$U=\langle E_{14},E_{15}\rangle$ とすると
+$\mathfrak f$ は $U$ を保ちその上でトレース零となる Lie 代数である。
+$U\subset\mathfrak f$ であり、
+$\mathfrak f\to\mathfrak{sl}(U)$ は添字 $4,5$ のブロックにより全射となる。
+従って $x\mapsto L_xR_A$ は
+$\mathfrak f$ から $\operatorname{Sym}^2 U$ への全射で、核は $U$ を含む十二次元である。
+実際、$A$ は二次元空間 $U$ 上で非退化なので、トレース零の作用と合成すると
+全ての対称テンソルが得られる。
+
+$u\in U$ は階数一以下、二乗零なので
+$D(u\otimes u)(Y)=-2uYu=-2\tr(uY)u$ となる。
+従って $D$ は $\operatorname{Sym}^2 U$ 上で $-2$ 倍である。
+$D^{-1}$ を適用した持上げ条件から $\lambda=0$ がスキームとして従い、
+\[
+                    x\otimes x=-L_xR_A
+\]
+となる。$\mathfrak f$ の基底を最初の二元が $U$、最初の十二元が上記の核を
+張るように取る。最初の二座標同士の三つの積が、最後の三座標の
+可逆な線形結合に等しく、他の全ての積は零である。
+従って三座標を消去した局所 Artin 環の Hilbert 関数は
+$(1,12,3)$ となる。もう一方の最高ウェイト軌道も外部自己同型で同じである。
+以上で定理\ref{thm:sixfold-lift-obstruction}の証明を終える。
+
+\subsection{Heisenberg 固定部分での持上げの完全判定}
+
+\begin{theorem}\label{thm:sixfold-lift-heisenberg}
+$\pi\in\Pois(X)^{H_5}$ とする。次の条件は同値である。
+\begin{enumerate}
+\item $\mathcal L_\pi$ が空でない。
+\item $\g_\pi\ne0$。
+\item $\pi$ は式\eqref{eq:heis-planes}の十二個の三次元線形空間のいずれかに属する。
+\end{enumerate}
+$\mathcal L^0_\pi$ が空でないことは、その十二空間の六対の共通平面、
+すなわち $\langle c_1,c_2\rangle$ とその $Q^kF$ による五つの移送先の
+和集合に属することと同値である。
+$\pi\ne0$ ではこの六平面上で両ファイバーは一点に支えられ、
+長さ五、極大イデアルの平方は零である。
+十二空間内の残りの点では $\mathcal L_\pi$ は五つの被約点からなる。
+\end{theorem}
+
+\begin{proof}
+第\ref{sec:heisenberg}節の二生成元の行列を $D_0,S_0$ とする。
+$M_v=D_0^iS_0^j$、$v=(i,j)\in\mathbb F_5^2\setminus\{0\}$ は
+$\g$ の相異なる $H_5$ 指標の基底であり、
+$v,w$ が独立なら $[M_v,M_w]$ は $M_{v+w}$ の非零倍である。
+各 $M_v$ は相異なる五個の五乗根を固有値に持つ。
+
+\paragraph{安定化 Lie 代数が零の場合.}
+持上げが存在すると仮定すれば命題\ref{prop:sixfold-lift-test}より
+それは標準代表 $r$ 一つである。従って $H_5$ 不変であり
+$R_r M_v=t_v M_v$、$t_{-v}=-t_v$ と書ける。
+式\eqref{eq:sixfold-lift-operator}により独立な $v,w$ について
+\[
+                  (t_v+t_w)t_{v+w}=t_vt_w+\lambda
+\]
+となる。
+$\lambda=0$ で独立な二点の値がともに非零なら、その和での値も非零であり、
+逆数は加法的である。$w,w+v,\ldots,w+5v=w$ をたどると
+$5/t_v=0$ となり矛盾する。
+従って非零の値の添字は一つの直線に含まれる。
+すると $\im R_r$ は可換であり、その全ての元が $r$ を固定する。
+$r=0$ の場合も含め、安定化 Lie 代数が零であることに反する。
+
+$\lambda\ne0$ では全ての値を $\sqrt\lambda$ で割り $\lambda=1$ としてよい。
+$t_v=1$ があれば独立な $w$ の符号を選んで $t_w\ne-1$ とできる。
+すると $t_{v+w}=1$ である。独立な二点の値がともに一なら、
+一方に他方を反復して加えることで二通りの差の値がともに一となり、
+$t_{-v}=-t_v$ に反する。
+従って $\pm1$ は現れず、$s_v=(t_v-1)/(t_v+1)$ は零でも一でもなく、
+独立な対で $s_{v+w}=s_vs_w$ となる。
+先と同じ五歩の反復で全ての $s_v$ は五乗根だが、
+ある $k$ で $s_{w+kv}=s_ws_v^k=1$ となるので矛盾である。
+
+\paragraph{安定化 Lie 代数が非零の場合.}
+$\g_\pi$ は $H_5$ 不変なのである $M_v$ を含む。
+その固有基底でウェイトが $M_v$ 上で零なら、五個の五乗根の整数関係は
+全係数が等しいものに限られる。ウェイトは係数の和を零に取れるので
+これは零ウェイトである。従って $\pi$ は $M_v$ の中央化トーラス全体で不変となる。
+六つの射影方向 $[v]$ の中央化トーラスは、対角トーラスとその
+$Q^kF$ による移送先で尽きる。
+実際 $F D_0 F^{-1}=S_0^{-1}$ であり、
+$Q$ の共役で巡回生成元に対角生成元が一つ掛かる。
+
+対角トーラスでは式\eqref{eq:heis-basis}の零ウェイト部分は
+$c_1,c_2,b_{11},b_{22}$ であり、
+定理\ref{thm:heis-full}の直前の計算で二空間 $L_1,L_2$ を得る。
+逆に各空間の点は極大トーラス不変なので、
+定理\ref{thm:torus-intro}より標準構造と Cartan 部分で表され、持上げを持つ。
+これで三条件の同値が分かる。
+
+系\ref{cor:sixfold-lift-bd-cuts}の $D=\varnothing$ の場合を適用すると、
+標準構造の係数が非零なら修正係数も非零で五被約点を得る。
+その係数が零となる部分は対角トーラスの場合
+$\langle c_1,c_2\rangle$ である。
+この平面の非零元は Cartan 部分だけで書ける。
+その作用素の像は巡回置換に不変な対角部分空間なので
+相異なる五固有値を持つ巡回固有ベクトルを含む。
+よってこの像を保つ Lie 代数は対角部分に限る。
+実際、相異なる固有値を持つ対角行列との交換子が対角なら交換子は零である。
+従って $\mathfrak f=\h$、$L_xR_r=0$ であり、
+式\eqref{eq:sixfold-lift-test}に $D^{-1}$ を適用すれば
+$\lambda=0,\ x\otimes x=0$ となる。これが四変数の平方零環を与える。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-lift-five-families}
+四つの FO 成分と Bring 曲線成分の一般点はいずれも修正古典
+Yang--Baxter 持上げを持たない。
+特に双対射影空間の Jacobi 障害の消滅は持上げの十分条件ではない。
+\end{corollary}
+\begin{proof}
+定理\ref{thm:heis-full}の五つの非線形成分は十二空間の和集合に含まれない。
+持上げを持つ軌跡は有限射の像で閉であるから、
+対応する $G$ 飽和閉包の一般点でも持上げは存在しない。
+四つの FO 成分との対応は第\ref{sec:elliptic}節による。
+特に $\mathcal C_+$ では $\pi^\vee$ が恒等的に零である。
+\end{proof}
