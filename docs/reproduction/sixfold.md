@@ -1,6 +1,24 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.86
+2026-12-15 / v0.87
+
+## 巡回小行列式のグラフと Yang–Baxter 持上げ
+
+~~~sh
+python scripts/verify_sixfold_lc_lifts.py
+~~~
+
+Python 標準ライブラリで [全33写像の証明書](../../certificates/sixfold_lc_lifts.json) を照合する。再生成は --write を加える。Cartan 特解と同次解、85組の Pfaffian、切れ目と逆順による同型、グラフの連結成分を比較する。空写像では標準項そのものを使う。任意の次元の [グラフの判定](../../papers/sections/sixfold-bd-forest.tex) と [全アフィン極限の証明](../../papers/sections/sixfold-lc-lifts.tex) は原稿にある。
+
+## 可約な対数的標準退化因子の分類と非閉軌道
+
+~~~sh
+python scripts/verify_sixfold_axis_nine_quadratic.py
+python scripts/verify_sixfold_axis_nine_both.py
+python scripts/verify_sixfold_nonclosed_arcs.py
+~~~
+
+[第9軸の先頭項](../../notes/sixfold_axis_nine_quadratic.md)、[四次行列の合同標準形](../../notes/sixfold_axis_nine_both.md)、[十二の変形と六軌道](../../notes/sixfold_lc_boundary.md) を照合する。最後は下記の二次因子の証明書を使う。SymPy、python-flint、Singular を用い、各行に --write を付けると証明書を再生成する。全群の安定化と切片による尽性の証明は原稿にある。
 
 ## 一次元トーラスと二つの素因子
 

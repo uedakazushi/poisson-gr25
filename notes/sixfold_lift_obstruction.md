@@ -1,6 +1,8 @@
 # 六様体の三重外積の核と Yang–Baxter 持上げ
 
-2026-12-15 / v0.83
+2026-12-15 / v0.87
+
+[一般 Grassmannian での有限射と軌道閉包](sixfold_lc_lifts.md) により、六様体で一般階数六かつ対数的標準な退化因子を持つ場合は、持上げを持つ全解を十四の因子軌道上で決定した。
 
 [非零修正係数の全表示と同型](../papers/sections/sixfold-bd-exhaustion.tex) ではこの有限性を使い、一般点が該当する成分を17個に限った。三角型について [一般長二の成分](sixfold_torus_three.md) がある。
 

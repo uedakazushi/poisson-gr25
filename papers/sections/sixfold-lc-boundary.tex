@@ -1,0 +1,126 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.87
+\section{対数的標準な可約因子の全軌道と既約因子への帰結}
+\label{sec:sixfold-lc-boundary}
+
+\begin{theorem}\label{thm:sixfold-reducible-lc}
+$X=\Gr(2,5)$ 上の一般階数六の Poisson 構造のうち、
+退化因子 $D$ が可約で $(X,D)$ が対数的標準なものを考える。
+$G=\operatorname{PGL}_5$ で割った因子はちょうど六十二軌道である。
+各軌道の代表上の全解から倍率だけを除いた空間は次の通りである。
+\[
+\begin{array}{c|r|l}
+ \#\operatorname{Irr}(D)&\text{軌道数}&\text{射影ファイバー}\\\hline
+ 2&11+10&\text{一点。順に次数分割 }(1,4),(2,3)\\
+ 3&26+7&\C^\times,\ \A^1\\
+ 4&7&\A^2\times\C^\times\\
+ 5&1&\text{標準項と Cartan 項の非退化部分の射影化}
+\end{array}
+\]
+二成分の二十一軌道はすべて全 Poisson スキームの滑らかな点だけからなる。
+それらを通る成分のうち九つでは当該二成分点の倍率を含めた軌道が開であり、
+残りは $\mathcal C_{25,\mathrm{irr}}$ と
+$\mathcal C_+,\mathcal C_-,\mathcal C_{\mathrm{ref}},\mathcal C_{\mathrm B}$ である。
+\end{theorem}
+
+\begin{proof}
+三成分以上は系\ref{cor:sixfold-divisor-many}とその証明の各分類による。
+二成分では系\ref{cor:sixfold-axis-remains}の最後の可能性が
+定理\ref{thm:sixfold-axis-nine-both}で除かれる。
+従って系\ref{cor:sixfold-axis-distinct}の十九軌道と
+定理\ref{thm:sixfold-axis-nine}の二軌道の和となる。
+各因子を固定した射影ファイバーについては、
+因子の連結安定化群が各解の連結安定化群と等しいことと
+定理\ref{thm:sixfold-divisor-modular}を用いる。
+\end{proof}
+
+\subsection{軌道境界での因子数と横断方向}
+\label{subsec:sixfold-lc-slice}
+以下の閉性は倍率を動かさず、双ベクトルのアフィン空間で考える。
+
+軌道の有限性の一般的な機構は Luna の切片定理の系
+\cite[III, Corollaire 2, pp.~98--99]{LunaSlices}、
+斉次空間のアフィン埋込みへの適用
+\cite[Section~3.4]{ArzhantsevEmbeddings}と、
+正規性を仮定しないトーラス軌道の記述
+\cite[Lemma~3.3, Proposition~3.6, Lemma~4.7]{GPTToric}からも従う。
+実際、軌道閉包のアフィン商は一点で、閉軌道の安定化群の単位成分が
+トーラスなら、斉次ファイバー空間のファイバーは有限個のトーラス軌道閉包の和となる。
+ここでは閉でない軌道の点でも使える横断計算によって、
+退化因子の成分数と面の次元の関係を合わせて示す。
+
+\begin{theorem}\label{thm:sixfold-lc-slice}
+$Z$ を偶数次元で Picard 数一の有理斉次多様体、
+$G$ をその自己同型群の単位成分とする。
+一般階数最大の Poisson 構造 $x$ の退化因子は $s$ 成分で、
+対数的標準とする。このとき次が成り立つ。
+\begin{enumerate}
+\item $\overline{Gx}$ は有限個の $G$ 軌道の和である。
+各点の軌道に横断的な切片上で、この閉包は被約集合として
+有限個のトーラス軌道閉包の和で局所的に記述できる。正規性は仮定しない。
+\item $y\in\overline{Gx}$ の退化因子が $s+r$ 成分なら、
+$x$ から $y$ への退化は、各段で因子の成分数を一つ増やす
+$r$ 段階の一径数部分群による極限の列で実現できる。
+各段で $G$ 同型を許す。特に境界は空か純余次元一である。
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+系\ref{cor:sixfold-lc-orbits}から閉包の全点で対数的標準性と
+一般階数最大が保たれる。$W=H^0(Z,\wedge^2T_Z)$ とし、
+$S=G_y^\circ$ は定理\ref{thm:sixfold-divisor-lc}のトーラスである。
+$S$ 不変な補空間を取って
+\[
+ \mathfrak g=\mathfrak s\oplus\mathfrak m,\qquad
+ W=\mathfrak g y\oplus V,\qquad
+ U=\{z\in y+V: W=\mathfrak m z\oplus V,\ \dim\mathfrak m z=\dim\mathfrak m\}
+\]
+と置く。$U$ は $y$ の $S$ 不変開近傍であり、$G\times U\to W$ は
+微分が全射だから滑らかで開である。
+$z\in U$ では $\mathfrak s z\subset V$ ゆえ
+\[
+           \mathfrak g_z=\mathfrak s_z,\qquad
+           (\mathfrak g z)\cap V=\mathfrak s z .
+\]
+従って $U\cap Gx$ は滑らかで各 $S$ 軌道がその中で開である。
+実際、交叉は横断的で、接空間が上式からその軌道の接空間に一致する。
+よってこの交叉は有限個の $S$ 軌道からなる。
+
+作用写像の開性から $U\cap\overline{Gx}$ は $U\cap Gx$ の $U$ 内での閉包である。
+トーラス軌道のアフィン閉包の軌道は、非零座標の指標が張る錐の面に対応する。
+実際、各重み空間で現れる直線を座標軸にすれば、
+軌道閉包の座標環はそれらの指標を生成元とする半群環である。
+点での値が零でない単項式の集合は半群の面であり、
+その上での非零値の比は生成する格子上の指標としてトーラス作用で実現する。
+従って $G U$ 内で閉包の $G$ 軌道は有限個しかなく、
+このような開集合の有限被覆を取れば第一の主張が従う。
+
+特に $y$ はある $S z$、$z\in U\cap Gx$ の閉包にある。
+$z-y$ の重みの錐は零を面に持ち、次元は
+$\dim S-\dim S_z=\dim G_y-\dim G_x=r$ である。
+各面の点は、その面を切る整数線形汎関数の一径数部分群により
+面上の項だけを残して得られる。
+全ての面の軌道は閉包に $y$ を含むので $S$ 不変開集合 $U$ に入る。
+$d$ 次元の面に対応する点では、上式から連結安定化群の次元が
+$\dim S-d$ である。従って錐全体から零まで面の極大鎖を取れば、
+各段で $G$ 軌道次元が一ずつ下がり、退化因子の成分数が一ずつ増える。
+境界の各点は余次元一の軌道の閉包に入り、その個数は有限である。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-nonclosed-capture}
+$\Gr(2,5)$ 上で一般階数六、退化因子が既約で対数的標準な構造のうち、
+アフィン軌道が閉でないものはすべて全スキームの滑らかな点である。
+その通過成分は定理\ref{thm:sixfold-reducible-lc}の最後の五つに限られ、
+固定した因子から非零倍率を除いて一意に復元できる。
+\end{corollary}
+
+\begin{proof}
+前定理により、軌道の境界に二成分の退化因子を持つ点 $y$ がある。
+$y$ は滑らかで通過成分が唯一だから、元の軌道もこの成分に入り滑らかである。
+$y$ で倍率込みの軌道が開なら、元の軌道はその補集合という閉集合に入り、
+そこから $y$ に退化できない。よって最後の五成分だけが残る。
+
+系\ref{cor:sixfold-divisor-incidence}の行列の核は
+$y$ の退化因子で一次元である。実際、射影ファイバーは一点であり、
+核の射影化の非空開部分である。
+核次元の上半連続性から元の因子でも一次元となる。
+\end{proof}

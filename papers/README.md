@@ -1,6 +1,8 @@
 # 公表用原稿の構成
 
-2026-12-15 / v0.86
+2026-12-15 / v0.87
+
+六様体の主結果は [可約な因子と退化の鎖](sections/sixfold-lc-boundary.tex)、[十二の変形](sections/sixfold-nonclosed-arcs.tex)、[全群での六軌道](sections/sixfold-nonclosed.tex)、[持上げの軌道閉包](sections/sixfold-lc-lifts.tex)、[巡回小行列式のグラフ](sections/sixfold-bd-forest.tex)、[五様体への制限](sections/sixfold-smooth-residue.tex) の順で読める。五様体の [三次超曲面](sections/fivefold-plane-cubic.tex) と [せん断型](sections/fivefold-plane-pivots.tex) は一般点の直線を保つトーラスによる判定に加えた。
 
 [反標準切断のアフィン軌道閉包](sections/sixfold-lc-affine.tex) から [五重みの異なる場合](sections/sixfold-axis-comparison.tex)、[二重ブロックの除外](sections/sixfold-axis-five.tex)、[第九軸の一次因子](sections/sixfold-axis-nine-mixed.tex) へ進む。
 
@@ -12,7 +14,7 @@
 
 六様体では [退化因子と巡回境界](sections/sixfold-divisor-recovery.tex) の一般定理、[持上げの障害と上限](sections/sixfold-lift-obstruction.tex)、[混合括弧と射影ファイバー](sections/sixfold-mixed-projection.tex)、[線形切断の旗と五様体の非延長性](sections/sixfold-cut-criterion.tex) が構造別の入口である。先行研究の既知の入力と本稿で証明する範囲は [比較ノート](../notes/literature.md) に区別する。
 
-第 sec:fivefold-planes-with-roots 節の [十七次元成分](sections/fivefold-plane-seventeen.tex) は共通定数点を避ける。二十成分の追加と重複排除は系 cor:fivefold-onehundredsixtyone-components にまとめる。独立原稿の候補を四様体の全被約分類、五様体の構成と尽性、六様体の構造定理、非被約モジュライの四本とし、各々で定理・構成・網羅性・比較・再現性の順を検討する。
+第 sec:fivefold-planes-with-roots 節の [十七次元成分](sections/fivefold-plane-seventeen.tex) は共通定数点を避ける。二十成分の追加と重複排除は系 cor:fivefold-onehundredsixtytwo-components にまとめる。独立原稿の候補を四様体の全被約分類、五様体の構成と尽性、六様体の構造定理、非被約モジュライの四本とし、各々で定理・構成・網羅性・比較・再現性の順を検討する。
 
 **研究の主軸は六様体 Gr(2,5) の構造定理と完全分類である。** 持上げ、混合条件、退化因子による共通構成と尽性を優先する。五様体の完了を待たない。 [研究方針](../00_research_plan.md) の目安は六様体50%、五様体30%、制限・延長10%、四様体の公表準備10%。未知成分を許す範囲と一般化可能な原理を明記する。
 
@@ -56,7 +58,7 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 
 `sec:fivefold-bstar-branches` は滑らかな代数的軸を含む形式枝の一意性から正則十五次元四枝と十四次元二枝を尽くす。`sec:fivefold-s45-boundary` は負軸の必要接錐の重複度11と実在するGa/S3の一般長10+1を一致させ、負軸の全接錐・CM・埋込素なし・nil四乗零を証明する。符号付き曲線の存在により特異な追加枝も排除し、b*の全六枝・全通過成分・全15交叉・四平面支持・重複度13を決定する。各成分の完成全体が単枝正則であり、S4/S5はb*を含まない。全九法の非被約準素構造は残る。p_a/p_oの通過成分数は正確7である。
 
-`sec:fivefold-p1-component-exclusions` は正規根基shear・定数評価・一般被約性による全成分排除を証明する。`sec:fivefold-s-torus-components` はS固定全パラメータ族のJacobi因子分解と全normalizerの不変量から相異なるS1/S2の15次元成分を分離する。`sec:fivefold-p1-complete-local` は第三成分S3とCayley族による実有理退化を構成し、P1の全局所次元15、全環C[[14,u,v]]/(uv,v²)、唯一の通過大域成分S3、全準素分解・平方零nil・深さ14・Fitting特異部分を決定する。S3はb*・p_a・p_oも含む。b*では通過成分は正確6、p_a/p_oでは正確7である。新三成分の通常定数交叉はいずれも全W0である。`sec:fivefold-s-fixed-decomposition` は全S固定部の被約17成分と飽和8成分を尽くし、新S4の一般全二重環とS5の一般正則性を証明する。`sec:fivefold-s-torus-moduli` は六S型の一般全同型・全群・商体、`sec:fivefold-s3-boundary` は第四指定15形式枝と五つの全交叉を決定する。`sec:fivefold-s-pair-local` は旧型/S2・S1/S2の全nodeと全群、`sec:fivefold-s-intersections` はS3/S4・S4/S5の全(rz²)環とS4のt=1二重環、`sec:fivefold-s24-local` はS2/S4の全(jr,jz,z²)環を決定する。全て指定非零層の全126完成で、最後はCM型2・非Gorenstein、各通過成分は正確二つ。`cor:fivefold-onehundredsixtyone-components` が現行の全成分下界161、一般階数四の157成分中 q* 通過147、認証161成分内の Q000 通過123・全 W₀ 包含110、q* での形式枝下界173をまとめる。
+`sec:fivefold-p1-component-exclusions` は正規根基shear・定数評価・一般被約性による全成分排除を証明する。`sec:fivefold-s-torus-components` はS固定全パラメータ族のJacobi因子分解と全normalizerの不変量から相異なるS1/S2の15次元成分を分離する。`sec:fivefold-p1-complete-local` は第三成分S3とCayley族による実有理退化を構成し、P1の全局所次元15、全環C[[14,u,v]]/(uv,v²)、唯一の通過大域成分S3、全準素分解・平方零nil・深さ14・Fitting特異部分を決定する。S3はb*・p_a・p_oも含む。b*では通過成分は正確6、p_a/p_oでは正確7である。新三成分の通常定数交叉はいずれも全W0である。`sec:fivefold-s-fixed-decomposition` は全S固定部の被約17成分と飽和8成分を尽くし、新S4の一般全二重環とS5の一般正則性を証明する。`sec:fivefold-s-torus-moduli` は六S型の一般全同型・全群・商体、`sec:fivefold-s3-boundary` は第四指定15形式枝と五つの全交叉を決定する。`sec:fivefold-s-pair-local` は旧型/S2・S1/S2の全nodeと全群、`sec:fivefold-s-intersections` はS3/S4・S4/S5の全(rz²)環とS4のt=1二重環、`sec:fivefold-s24-local` はS2/S4の全(jr,jz,z²)環を決定する。全て指定非零層の全126完成で、最後はCM型2・非Gorenstein、各通過成分は正確二つ。`cor:fivefold-onehundredsixtytwo-components` が現行の全成分下界162、一般階数四の158成分中 q* 通過147、認証162成分内の Q000 通過123・全 W₀ 包含110、q* での形式枝下界173をまとめる。
 
 `sec:fivefold-ga-artin-variation` はGa型の長さ10のArtin族について非零Kodaira–Spencer類を計算し、基底とnilを混ぜる抽象的同型も含め固定Artin環との積を排除する。`sec:fivefold-s-zero-boundary` は零pencilの全同型t↔1/t・全群・正確12接共鳴点と13次元飽和閉包のb*非帰属を決定する。残る核心はq*全相対環の準素分解・未知成分捕捉、b*の全非被約構造と零pencilの全局所環である。
 

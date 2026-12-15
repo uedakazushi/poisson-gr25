@@ -1,0 +1,248 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.87
+\section{Yang--Baxter 持上げの軌道閉包と退化因子}
+\label{sec:sixfold-lc-lifts}
+
+以下ではアフィン空間で軌道閉包を取る。
+まず三角型と修正係数が非零の型がどのような閉軌道を持つかを調べる。
+
+\subsection{三角型の閉軌道}
+\begin{theorem}\label{thm:sixfold-cybe-limit}
+$\mathfrak g=\mathfrak{sl}_N$ とし、$A\in\wedge^2\mathfrak g$ は
+$[A,A]=0$ を満たすとする。
+$\mathrm{SL}_N$ 軌道の閉包は対角部分代数の二重外積と交わる。
+従って滑らかな偶数次元の射影 $\mathrm{SL}_N$ 多様体 $Z$ で
+$\dim Z>N-1$ なら、$\rho_2(A)$ の最高外冪の軌道閉包は零を含む。
+特に一般階数最大で退化因子が対数的標準な構造は三角型の持上げを持たない。
+\end{theorem}
+\begin{proof}
+$A$ の縮約の像 $\mathfrak a$ は Lie 部分代数であり、
+$A\in\wedge^2\mathfrak a$ の逆形式は非退化な Lie 代数二コサイクルである
+\cite[Section~3]{GG97}\cite[Sections~2--3]{HY04}。
+実際、$[A,A]=0$ に三つの線形形式を代入し、
+一つを $\mathfrak a$ の消滅空間に取れば括弧での閉性を得る。
+残る等式を $\mathfrak a$ 上で書き直すとコサイクル条件になる。
+
+$\C^N$ の $\mathfrak a$ 加群としての組成列を取り、
+適合する基底で $\mathfrak a$ をブロック上三角にする。
+各ブロック上で一定で、上から狭義減少する和が零の整数重みを取る。
+対応する一径数部分群で極限を取れば、ブロック対角射影 $p$ により
+$A'=(\wedge^2p)A$ を得る。これはなお三角型で、縮約の像は
+$p(\mathfrak a)$ に含まれる。従って縮約の階数が下がるか、
+この包含が等号で新たな像が $\C^N$ に完全可約に作用する。
+階数が下がれば同じ操作を繰り返す。
+
+完全可約な場合、像は簡約 Lie 代数で中心は半単純行列からなる。
+実際、可解根基との括弧は全ての単純加群上で零になり、
+中心は各単純加群上でスカラーとして作用する。
+二コサイクルは中心と導来代数の間で零である。
+半単純な導来代数への制限は Whitehead の補題で
+$(u,v)\mapsto\ell([u,v])$ の形になる。
+導来代数が非零ならこの形式は退化する。
+$\ell$ が非零なら Killing 形式で対応する元が核に入るためである。
+従って導来代数は零で、像は同時対角化できる。
+対角トーラスの軌道次元は高々 $N-1$ だから最後の極限で最高外冪は零になる。
+定理\ref{thm:sixfold-lc-affine}から結論を得る。
+\end{proof}
+
+\subsection{Grassmannian 上の有限射と矢印の削除}
+$Z=\Gr(k,N)$、$2\le k\le N-2$、$G_N=\operatorname{PGL}_N$ とする。
+$T_N$ は対角トーラスとし、式\eqref{eq:bd-cartan}の添字を
+$1,\ldots,N-1$ に広げる。$\pi(\sigma,\tau,s)$ は
+第\ref{sec:sixfold-bd-exhaustion}節と同じ規約の Belavin--Drinfeld 表示である。
+$\sigma\ne0$、$I=\operatorname{dom}\tau$、$d=|I|$ とする。
+部分写像の制限による順序は既に \cite[Section~2, after Theorem~2.3]{GG97}
+に記されている。ここでは $\sigma,s$ を固定した個々の軌道の全極限を決定する。
+
+\begin{theorem}\label{thm:sixfold-bd-face}
+以下では $\Omega$ を $\mathfrak{sl}_N$ の標準歪対称解の自己括弧とする。
+\begin{enumerate}
+\item $\{A:[A,A]\in\C\Omega\}$ から作用による像への射は有限である。
+$\pi(\sigma,\tau,s)$ の全持上げは $N-|I\cup\tau I|$ 個の被約点であり、
+使われない辺で円順序を切ることで得られる。
+\item $\pi(\sigma,\tau,s)$ のアフィン軌道閉包は
+\[
+       \bigcup_{J\subset I}G_N\cdot\pi(\sigma,\tau|_J,s)
+\]
+である。Lie 代数上で表示通りの持上げを一つ選ぶと、
+その軌道閉包は $G_N\times^{T_N}\A^d$ に同型であり、
+上の閉包へ有限全射を与える。$N=5$ で $I\ne\varnothing$ ならこれは正規化である。
+\item $\dim Z$ が偶数なら、$\pi(\sigma,\tau,s)$ が一般階数最大で
+退化因子が対数的標準であるための必要十分条件は、
+$P_0+\rho_2(s)$ が一般階数最大であることである。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\paragraph{一般の $N$ での有限性。}
+作用の核は $\delta\mathfrak g$ である。
+実際、$\wedge^2\End(\C^N)$ は
+$\operatorname{Sym}^2\C^N\otimes\wedge^2(\C^N)^*$ とその双対の和で、
+各項は縮約による随伴表現とその核の直和になる。
+核は既約である。第一項で最高ウェイト $2\omega_1+\omega_{N-2}$ の
+次元が Weyl の公式で $(N^2-1)(N^2-4)/4$ となり核次元に等しい。
+スカラー行列との外積を除くと随伴表現は一つだけ残り、
+命題\ref{prop:action}と同じ矩形ブロックの議論で $\delta\mathfrak g$ が消える。
+他の二項の最高ウェイトベクトル
+$E_{1N}\wedge E_{1,N-1}$ と $E_{1N}\wedge E_{2N}$ は
+最後の二基底ベクトルを含み最初の二つを避ける座標 $k$ 平面で非零である。
+
+核と解錐の交わりに非零元があれば、共役と倍率を取って
+$\delta E_{12}$ も交わりに入る。実際、非零の跡零行列は基底を選べば
+$(1,2)$ 成分が非零になり、対角一径数部分群でその成分だけを最高にできる。
+しかし $L=\operatorname{ad}E_{12}$、$U=E_{21}$、$V=E_{23}$ では
+$[U,V]=0$ に対し
+\[
+ [LU,LV]-L^2[U,V]=E_{13}\ne0
+\]
+で、$R_{\delta E_{12}}=-L$ は式\eqref{eq:sixfold-lift-operator}に反する。
+よって次数付き座標環を像の線形座標で割ると有限次元になり、
+次数に関する帰納法で有限性を得る。
+
+\paragraph{全持上げ。}
+任意の解 $B$ に対し $[bB,B]=0$ である。
+実際、Lie 代数のホモロジー境界 $\partial$ について
+$\partial(B\wedge B)=2bB\wedge B-[B,B]$ に再び $\partial$ を施せばよい。
+$\partial\Omega=0$ は不変な二重外積がないことから従う。
+この恒等式は双数上でも成立する。
+
+表示通りの持上げを $A$ とする。交差項の二根は同じ高さで異なるため
+\[
+ bA=\sigma\operatorname{diag}(N-1,N-3,\ldots,1-N)
+\]
+である。第二の持上げ $B=A+\delta h$ に対し、
+$bB=bA-Nh$ は $\pi$ を固定する。よって $h$ も $\pi$ を固定する。
+有限性から $\pi$ の連結安定化群は $A$ を固定するので $[h,A]=0$ であり、
+正則半単純な $bA$ と可換な $h$ は対角である。
+
+$t\in T_N$ に対し各矢印の指標を $z_i=(\alpha_{\tau(i)}-\alpha_i)(t)$
+と書く。鎖の辺の差の独立性から $T_N$ は $(\C^\times)^d$ に全射する。
+単純根の一段の交差項には $z_i$ がそのまま現れ、
+任意の正根の反復の項には、区間内の単純根が各段で使う
+矢印の $z_i$ の積が掛かる。全ての $z_i$ を零に近づけると、
+$B$ の極限での作用素は $i<j$ に対し $E_{ij}$ 上で
+$a_{ij}=\sigma-h_i+h_j$、$E_{ji}$ 上で $-a_{ij}$ となる。
+修正係数を $\mu$ とすると式\eqref{eq:sixfold-lift-operator}を
+$E_{ij},E_{ji}$ および $E_{ij},E_{jk}$ に適用して
+\[
+ a_{ij}^2=\mu,\qquad
+ a_{ij}a_{jk}-(a_{ij}+a_{jk})a_{ik}=-\mu\quad (i<j<k)
+\]
+を得る。従って $\sigma^2=(a_{ij}+a_{jk}-a_{ik})^2=\mu$ である。
+対角差は順序に従って零か $2\sigma$ であり、切れ目は高々一つである。
+$[h,A]=0$ により $\alpha_i(h)=\alpha_{\tau(i)}(h)$ だから
+切れ目は使用される辺にはない。逆にこの条件なら、切れ目で順序を変えても
+各交差項の根区間は切れず、確かに持上げになる。
+
+接ベクトル $B=A+\epsilon\delta h$、$\epsilon^2=0$ にも
+$bB$ による固定を射影して $[h,\pi]=0$ を得る。
+同様に $h$ は対角であり、上の式で $h$ を $\epsilon h$ に替えれば
+$\mu=\sigma^2$、$h=0$ が従う。他の持上げも順序を変えた表示なので同様である。
+
+\paragraph{軌道閉包。}
+$bA$ の共役類は閉で $G_N/T_N$ に同型である。
+従って $\overline{G_N A}$ はその上で $\overline{T_N A}$ をファイバーとする
+随伴束である。実際、$G_N\to G_N/T_N$ で引き戻すと
+作用の逆で自明化でき、滑らかな引戻しは軌道の閉包と可換である。
+上の単項式表示から $\overline{T_N A}$ はグラフで $\A^d$ に同型である。
+非零の $z_i$ を一に揃えれば、その添字集合 $J$ に制限した表示を得る。
+
+有限射は閉なので像での軌道閉包もこれで尽きる。
+$N=5$、$I\ne\varnothing$ なら定理\ref{thm:sixfold-bd-exhaustion}より
+像の安定化群は連結で、有限ファイバーの各点を固定する。
+実際、$k=2,3$ の作用核は同じ $\delta\mathfrak g$ なので、像の同型判定も共通である。
+従って開軌道で同型であり、滑らかな随伴束からの有限双有理射は正規化を与える。
+最後に $J=\varnothing$ の極限に定理\ref{thm:sixfold-lc-affine}を適用する。
+標準項と Cartan 項の和が一般階数最大なら、退化因子は
+定理\ref{thm:sixfold-divisor-cyclic}の対数的標準な巡回境界である。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-bd-normal}
+上記の $N=5$、$I\ne\varnothing$ の軌道閉包は、
+$s$ が五巡回置換で不変なら非正規であり、それ以外では滑らかである。
+\end{corollary}
+\begin{proof}
+正規化の各ファイバーで、持上げは同じ $\sigma$ のまま、
+ある制限 $\tau|_J$ と同じ $s$ を用いた表示に共役である。
+二つの持上げがあれば、切れ目の変更後に $bA$ の固有直線を比較することで、
+定理\ref{thm:sixfold-bd-exhaustion}の証明通り、非自明な巡回移動が
+$s$ を保つ。従って $s$ が巡回不変でなければ全単射となる。
+有限射の各ファイバーが被約一点だから中山の補題で同型となる。
+逆に $s$ が巡回不変なら、$J=\varnothing$ の点で五つの持上げは
+全て同じ $G$ 軌道に入るため、正規化のファイバーに五点ある。
+\end{proof}
+
+\input{sections/sixfold-bd-forest}
+
+\subsection{六様体の全退化因子上での判定}
+
+\begin{theorem}\label{thm:sixfold-lc-lifts}
+$\Gr(2,5)$ の一般階数六では、非零修正係数の持上げを持つ構造の
+退化因子は必ず可約かつ対数的標準である。
+定理\ref{thm:sixfold-reducible-lc}の六十二軌道のうち、
+持上げを許すものは十四軌道で、各因子上の全ファイバーが持ち上がる。
+持上げは全て修正係数が非零で、各点における個数は次の通りである。
+\[
+\begin{array}{c|r|r|l}
+ \#\operatorname{Irr}(D)&\text{全軌道}&\text{持ち上がる軌道}&
+      \text{各点の持上げ数}\\\hline
+ 5&1&1&5\\
+ 4&7&3&3\\
+ 3&33&7&2\ \text{が三軌道、}1\ \text{が四軌道}\\
+ 2&21&3&1
+\end{array}
+\]
+他の四十八軌道にも、既約で対数的標準な退化因子にも持上げはない。
+このため一般階数六で退化因子が対数的標準な構造が滑らかな Poisson 超平面を持てば、
+必ず持上げを持たない。
+\end{theorem}
+\begin{proof}
+三角型は定理\ref{thm:sixfold-cybe-limit}により対数的標準な場合には現れない。
+非零修正係数では定理\ref{thm:sixfold-bd-exhaustion}の表示を使う。
+$\sigma=1$ に規格化し、式\eqref{eq:pfaff}の $Q(1,s)$ を $q(s)$ と略す。
+$\tau$ ごとに、表示の Pfaffian が $q(s)$ と同時に消えることを示す。
+
+空の写像では式\eqref{eq:pfaff}そのものである。
+$d>0$ なら $s$ の自由度は次元 $4-d\le3$ の空間の二重外積であり、
+変化分の外積平方が零なので両者ともアフィン一次式である。
+式\eqref{eq:bd-cartan}を解いて特解 $s_0$ と同次解の基底を取り、
+特解と各基底を一つずつ足した点で比較する。
+表\ref{tab:bd}の順に、$s$ の六座標を辞書式順に消去し
+自由変数を零とした特解における $q$ の値は
+\[
+ 1\ ;\quad 4,0,2,-2\ ;\quad 14,0,0,4,7,4,0,-2,-2,0,2,0
+\]
+となる。三矢印では $123\mapsto234,\ 124\mapsto341,\
+134\mapsto412,\ 234\mapsto123$ の順に $-4,0,4,4$ である。
+ここで数字列は対応する三本の矢印を表す。
+零の行は $q$ と表示の Pfaffian が恒等的に零であり、
+他の行では表示の Pfaffian が特解で非零で、
+それに $q(s)/q(s_0)$ を掛けたものが全パラメータの Pfaffian に等しい。
+三十三写像のうち空写像の原点を含む計八十五組で、
+大セル上の全係数を照合した。従って定理\ref{thm:sixfold-bd-face}から
+非退化な場合は全て対数的標準になる。
+定理\ref{thm:sixfold-bd-forest}により、そのような行は
+$i+1\to\tau(i)-1$ に閉路がない行としても求まる。
+同定理から滑らかな超平面についての主張も従う。
+
+$D$ をその退化因子とすると連結安定化群は $H_\tau$ だから
+定理\ref{thm:sixfold-divisor-lc}より素因子数は $5-d$ である。
+さらに $\mathfrak h_\tau=\operatorname{Lie}H_\tau$ に対して
+\[
+                  A_D^2=\C\pi\oplus\rho_2(\wedge^2\mathfrak h_\tau).
+\]
+実際、右辺は $D$ に接し、対角群は一般点で自由に作用するので
+第二項の次元は $\binom{4-d}{2}$ である。
+全 Pl\"ucker 座標が非零なら、それらの倍率が一致する対角行列は
+スカラーに限る。第二項の階数は高々四で、和は直和である。
+定理\ref{thm:sixfold-reducible-lc}の射影ファイバー次元を使えば等号となる。
+従って同じ写像で Cartan 項を変えた一般階数六の点は全てこの因子を持ち、
+逆に固定因子の全解は同じ写像で表示できる。
+
+二つの表示が同じ因子軌道を与えるならこの議論により共通の点を表示できる。
+よって切れ目変更と逆順による同値だけを調べればよい。
+表\ref{tab:bd}の各行と三矢印の四行はこれらの操作で相異なる。
+実際、五辺上で同時に巡回移動し、必要なら
+$(i,j)\mapsto(5-j,5-i)$ を施して比較する。
+従って $q$ が恒等的に零でない行と、各行で使用しない辺の数を数えれば表を得る。
+\end{proof}

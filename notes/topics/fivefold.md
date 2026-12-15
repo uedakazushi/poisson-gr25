@@ -1,10 +1,12 @@
 # 五様体：全成分尽性の現行課題
 
-2026-12-15 / v0.85
+2026-12-15 / v0.87
+
+[第71・77・80平面の判定](../fivefold_plane_cubic.md) で、通常定数交叉が三次超曲面の十六次元成分を得た。[せん断型五平面](../fivefold_plane_pivots.md) で得た七成分は相互に相異なるが既出との比較を留保し、下界には含めない。[対数的標準な六様体からの制限](../sixfold_smooth_residue.md) の像閉包は八成分である。
 
 [第53平面の六候補](../fivefold_plane_fiftythree.md) のうち三つは十六次元成分で、残る三つには十七次元成分への変形がある。いずれも通常の定数交叉が判別式の零集合に入るため q* を通らない。
 
-五様体では **161成分以上**、q* では **173形式枝以上** を認証した。[第83平面からの十七次元成分](../fivefold_plane_seventeen.md) は q* を通らず、通常定数交叉は八次元である。[十六次元成分](../fivefold_plane_sixteen.md)、[二つの境界枝](../fivefold_plane_crossings.md)、[四次式の特殊値](../fivefold_quartic_jumps.md)、[せん断](../fivefold_plane_shear.md)、[軸](../fivefold_plane_axis.md)、[対角](../fivefold_plane_diagonal.md) と合わせ、重複を除いて二十成分を得た。
+五様体では **162成分以上**、q* では **173形式枝以上** を認証した。[第83平面からの十七次元成分](../fivefold_plane_seventeen.md) は q* を通らず、通常定数交叉は八次元である。[十六次元成分](../fivefold_plane_sixteen.md)、[二つの境界枝](../fivefold_plane_crossings.md)、[四次式の特殊値](../fivefold_quartic_jumps.md)、[せん断](../fivefold_plane_shear.md)、[軸](../fivefold_plane_axis.md)、[対角](../fivefold_plane_diagonal.md) と合わせ、重複を除いて二十成分を得た。
 
 [特殊点の二枝](../fivefold_jump_plane.md) と [二元四次式の三根型](../fivefold_binary_quartic.md) から各一成分、[四十平面の解族](../fivefold_plane_regular.md) から重複を除いて二十三成分を加えた。一般点の直線を保つ最大トーラスの作用が非自明な場合、二次元トーラスでは正確16成分、一次元で中央化群が対角トーラスなら正確34成分である。
 
@@ -63,7 +65,7 @@
 
 十四次元では [一般長3の二成分](../fivefold_omega8_small_orbits.md) と [正則な開 H 軌道を持つ四成分](../fivefold_omega8_samples.md) を得る。残る十曲面は [横断曲線による五つの排除](../fivefold_omega8_transverse.md)、[P₃](../fivefold_omega8_p3.md)、[E₁ と E₇](../fivefold_omega8_e17.md)、[E₃ と E₈](../fivefold_omega8_tori.md) に分けて判定した。
 
-**全126方向で認証済みの全成分は少なくとも161個で、全尽性は未決である。** 次元分布は `21,18×2,17×8,16×14,15×62,14×74`。既知の一般階数四の157成分のうち147成分がq*を通る。q*の全完成環を9平滑因子・33法変数・137式で表示し、全29正模型・7二次CI・三次延長障害・純2閉cut四直線と平方零socleを決定した。全局所環と完成環は非被約・非CMで、次元は18。L/V/L′の通常の定数交叉はΞ8。新17成分と全四pencilの帰属、既知の一般階数四の157成分の通常定数交叉を決定した。十七次元以下の通過成分の尽性、全相対準素分解、q* を通らない成分の捕捉が残る。[22変数開の標本](../fivefold_qstar_open.md)の正確な全局所次元15とSp1/新14二成分帰属・非被約非CM性、[捕捉閉集合の正規化・導手](../fivefold_constant_capture_reduction.md)、[新17表示族の全群・同型・有理体と葉閉包](../fivefold_qstar_new17.md)を次の分解入力に使う。
+**全126方向で認証済みの全成分は少なくとも162個で、全尽性は未決である。** 次元分布は `21,18×2,17×8,16×15,15×62,14×74`。既知の一般階数四の158成分のうち147成分がq*を通る。q*の全完成環を9平滑因子・33法変数・137式で表示し、全29正模型・7二次CI・三次延長障害・純2閉cut四直線と平方零socleを決定した。全局所環と完成環は非被約・非CMで、次元は18。L/V/L′の通常の定数交叉はΞ8。新17成分と全四pencilの帰属、既知の一般階数四の158成分の通常定数交叉を決定した。十七次元以下の通過成分の尽性、全相対準素分解、q* を通らない成分の捕捉が残る。[22変数開の標本](../fivefold_qstar_open.md)の正確な全局所次元15とSp1/新14二成分帰属・非被約非CM性、[捕捉閉集合の正規化・導手](../fivefold_constant_capture_reduction.md)、[新17表示族の全群・同型・有理体と葉閉包](../fivefold_qstar_new17.md)を次の分解入力に使う。
 
 **[q* を通る十八次元成分](../fivefold_qstar_top_exhaustion.md) は C^Ω₁₈ と Cᶻ₁₈ で尽きる。** 両成分の q* での完成は整域で、十八次元形式枝も正確に二つである。前者は正則、後者は特異であり、[全環の重複度](../fivefold_z_special_fiber.md) は 1 + 43 = 44 である。[q* に退化できる定数点](../fivefold_constant_boundary.md) を含む W₀ のある開集合では、局所次元は18で、十八次元形式枝は Ω₈ 上で二つ、その他で一つである。この尽性は q* を通らない十八次元成分の有無を決めない。
 
@@ -81,7 +83,7 @@
 
 **P1の全完成環は C[[s1,…,s14,u,v]]/(uv,v²)** であり、唯一の通過大域成分はC^{S,3}_{15}である。被約枝は正則十五次元、平方零nilは十四次元H軌道上に支持される。新C^{S,3}_{15}はb*・p_a・p_oも含み、b*では正確六つ、p_a/p_oでは正確七つの通過大域成分を得る。非線形な実有理曲線で下界十五を証明している。[旧成分排除・非直線性](../fivefold_qstar_p1_local.md)、[根基shearと評価の閉条件](../fivefold_p1_component_exclusions.md) を保持する。六次式の値−320が排除するのは旧C^{bρ}_{15}だけであり、S型全体ではない。
 
-旧C^{bρ}_{15}の [通常定数交叉・全正規化・導手](../fivefold_brho_constants.md) は整な六次超曲面 Ψ=p0 p4²−p1 p3 p4+p2 p3²=0、導手(p3,p4)、特異台Ω8である。この被約大域成分も非正規で、q*では [正確に二つの特異な十五次元形式枝](../../papers/sections/fivefold-brho-two-branches.tex) を持つ。既知の一般階数四の157成分中147成分がq*を通り、このうち旧 S 型、Cⁿ₁₇、三つの U 型、C(M₀)、C(Z₂)、C(Z₄)、C(Z₆)、五次超曲面上の二成分、B 型第四・第五、D(17,5)、D(19,0)、J2、J4、J10、せん断型 (7,7)、P9、四次式の三根型、A(32,1)、A(6,1)、A(17,3) の計二十四成分が各二枝を持ち、V(r) 上の二成分も各二枝以上を持つため、q* の形式枝下界は 147 + 24 + 2 = 173。既知161成分内ではQ000包含123・全W0包含110が正確である。未知成分の不存在は未証明。
+旧C^{bρ}_{15}の [通常定数交叉・全正規化・導手](../fivefold_brho_constants.md) は整な六次超曲面 Ψ=p0 p4²−p1 p3 p4+p2 p3²=0、導手(p3,p4)、特異台Ω8である。この被約大域成分も非正規で、q*では [正確に二つの特異な十五次元形式枝](../../papers/sections/fivefold-brho-two-branches.tex) を持つ。既知の一般階数四の158成分中147成分がq*を通り、このうち旧 S 型、Cⁿ₁₇、三つの U 型、C(M₀)、C(Z₂)、C(Z₄)、C(Z₆)、五次超曲面上の二成分、B 型第四・第五、D(17,5)、D(19,0)、J2、J4、J10、せん断型 (7,7)、P9、四次式の三根型、A(32,1)、A(6,1)、A(17,3) の計二十四成分が各二枝を持ち、V(r) 上の二成分も各二枝以上を持つため、q* の形式枝下界は 147 + 24 + 2 = 173。既知162成分内ではQ000包含123・全W0包含110が正確である。未知成分の不存在は未証明。
 
 **b*の全被約枝と通過成分は正確に六つで尽くされる。** 十五次元のSp1・Torus・Ga・S3の四枝と十四次元の二枝であり、各被約大域成分の完成全体が対応する一つの正則枝になる。全環の次元は15、接次元22、Hilbert–Samuel重複度13、深さ13である。[全接錐と準素分解](../fivefold_bstar_cone.md)により、九法環の最小関係式27本、接錐の最小斉次生成元42本、六極小素と四埋込素、冪零指数7を決定した。四埋込素の台は L 軸、P1 軸、Ga と Torus の共通軸、九法原点である。全接錐の被約台は四つの既知接平面であり、第五の必要平面は現れない。全15組の通常交叉も決定した。S4/S5はb*を含まない。p_a/p_oには、一般に全Poisson環が正則な新しい14次元成分も通り、別の尽性証明で正確七つとなる。 [全尽性と負軸](../fivefold_s45_boundary.md)・[軸一意性](../fivefold_bstar_branches.md) を参照する。
 
@@ -121,7 +123,7 @@ Ga型の厚化は[二つの完全有理不変量](../fivefold_ga_artin_invariant
 
 ## 次の具体的作業
 
-五様体ではせん断型の七平面、対角型の第71・77平面と第80・81平面の残る根型、第84〜90平面の全体が残る。一般点でのトーラスの直線への作用が自明な場合とトーラスのない場合も含める。
+五様体ではせん断型の第75・78平面、対角型の第81平面の残る根型、第84〜90平面の全体が残る。一般点でのトーラスの直線への作用が自明な場合とトーラスのない場合も含める。
 
 その後は [q*の全模型](../fivefold_qstar_local.md) と [定数交叉](../fivefold_e_zero_constants.md) を読み、既知全環の比較には [E/F大域成分と幾何](../fivefold_ef_geometry.md) と [L/V交叉・頂点・七座標閉制限](../fivefold_lv_boundary.md) の該当項目を読む。
 成分全体・評価fiberの入力は [L/V成分](../fivefold_lv_positive_local.md)、全式は [全正fiber](../fivefold_positive_model.md) にある。
@@ -180,7 +182,7 @@ D_L≅A4、D_V≅(A3/±1)×A1、その被約Gorenstein和集合・Vの二重切�
 
 ### 定数交叉と別点の局所上界
 
-認証した161成分の通常の定数交叉を成分ごとに集計すると、次の表になる。全W0を含む成分は [13次元のG飽和閉包](../fivefold_constant_core.md) も含む。
+認証した162成分の通常の定数交叉を成分ごとに集計すると、次の表になる。全W0を含む成分は [13次元のG飽和閉包](../fivefold_constant_core.md) も含む。
 
 | 通常の定数交叉 | 成分 | 個数 | Q000 | q* |
 | --- | --- | ---: | --- | --- |
@@ -192,6 +194,7 @@ D_L≅A4、D_V≅(A3/±1)×A1、その被約Gorenstein和集合・Vの二重切�
 | 五次超曲面 V(Θ) | [Z₉](../fivefold_quintic.md)、[Z₃](../fivefold_z3.md)、[J10](../fivefold_jump_quintic.md)、[A(32,1)](../fivefold_plane_constants.md)、[A(17,3)](../fivefold_plane_images.md) | 5 | 含まない | 含む |
 | 捕捉閉集合 A_* | [せん断型 (7,7)](../fivefold_shear_eight.md)、[A(6,1)](../fivefold_plane_images.md) | 2 | 含まない | 含む |
 | 五次超曲面 V(r) | [A(49,7)](../fivefold_plane_shear.md)、[A(81,12,3)](../fivefold_plane_diagonal.md) | 2 | 含む | 含む |
+| 三次超曲面 V(𝒦) | [第77平面の横断変形](../fivefold_plane_cubic.md) | 1 | 含まない | 含まない |
 | Λ8 | [第83平面からの変形](../fivefold_plane_seventeen.md) | 1 | 含まない | 含まない |
 | N₈ | [第53平面の十六次元二成分](../fivefold_plane_fiftythree.md) | 2 | 含まない | 含まない |
 | L₇ = N₇ = V(A,B,C) | [A(32,19) と A(32,20)](../fivefold_plane_constants.md)、[第53平面の四成分](../fivefold_plane_fiftythree.md) | 6 | 含まない | 含まない |
@@ -208,7 +211,7 @@ U=0 で T が三単根を持つ点の完成環は、七つの平滑変数と三�
 
 別の実 Poisson 点 `p=Q000+E32+E67` では全接29、G/H 軌道11/12、安定化単位成分 Ga4、全 H 法17で、14二次と真正な追加35三次初期式から全局所次元≤20を得た（[x4 軸上の点](../fivefold_x4_point.md)）。七閉集合は二次障害の被覆であり全形式枝ではない。この上界は **p における上界**で、Q000 の上界24を変更しない。
 
-## 認証済み161成分と一般幾何への入口
+## 認証済み162成分と一般幾何への入口
 
 B 曲線とその射影トーラス飽和では [全同型・安定化群](../fivefold_b_orbits.md) と [双有理型・全葉](../fivefold_b_geometry.md) を決定した。[−32/3](../fivefold_b_special.md) は全接次元23、[局所次元16](../fivefold_b_special_plane.md) であり、[通過十五成分と形式枝数の上下界](../fivefold_b_special_branches.md) を得た。直線安定化群では [根部分群を含む中央化群](../fivefold_projective_roots.md) にも注意する。[第一の五次族の全葉](../fivefold_quintic_geometry.md) は第二の五次族との双有理比較にも使える。
 
@@ -216,6 +219,7 @@ B 曲線とその射影トーラス飽和では [全同型・安定化群](../fi
 
 | 成分群 | 個数・次元 | 現行結果の入口 |
 | --- | --- | --- |
+| 第77平面の横断変形 | 1×16 | [三次超曲面と双有理同型](../fivefold_plane_cubic.md) |
 | 第53平面の六候補 | 3×17、3×16 | [三つの変形と三つの極大グラフ](../fivefold_plane_fiftythree.md) |
 | 非極大な平面内の族の変形 | 1×17、1×16、2×15 | [第83平面](../fivefold_plane_seventeen.md)、[第32平面](../fivefold_plane_sixteen.md)、[第25平面](../fivefold_plane_crossings.md) |
 | 四次式の特殊値 | 1×15、8×14 | [有限パラメータでの全成分](../fivefold_quartic_jumps.md) |

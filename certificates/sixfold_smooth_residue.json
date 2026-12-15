@@ -1,0 +1,1015 @@
+{
+  "axis13": {
+    "beta": {
+      "19": "1",
+      "29": "-4",
+      "35": "2",
+      "39": "4",
+      "46": "8",
+      "52": "-1",
+      "62": "-1",
+      "67": "4",
+      "77": "-1",
+      "82": "1",
+      "93": "2",
+      "95": "1"
+    },
+    "form_ranks_distinct_weights": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "full_extension": {
+      "basis": [
+        {
+          "03": "2",
+          "14": "1"
+        },
+        {
+          "22": "1"
+        }
+      ],
+      "empty": false,
+      "ideal": [
+        "z0 + 1",
+        "z1 - 8"
+      ]
+    },
+    "integer_scale": 20,
+    "modular": [
+      0,
+      20,
+      0,
+      0,
+      20,
+      60,
+      -20,
+      -5,
+      -10,
+      40,
+      0,
+      7,
+      -1,
+      1,
+      7,
+      -1,
+      7,
+      20
+    ],
+    "modular_c": -1,
+    "normalized_restriction_as_beta": "1/4",
+    "normalized_restriction_as_q_Lprime": "1/16",
+    "number": 10,
+    "pencil_as_h": -625
+  },
+  "date": "2026-12-15",
+  "divisors": {
+    "12_0": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "12_1": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        4,
+        4
+      ],
+      "smooth": [
+        "x3 - 2*x4",
+        "2*x1 + x2"
+      ]
+    },
+    "12_10": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "12_12": {
+      "at_boundary": true,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "12_13": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "12_3": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        4,
+        4
+      ],
+      "smooth": [
+        "x3 - 2*x4",
+        "2*x1 + x2"
+      ]
+    },
+    "12_4": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "12_5": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "12_6": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "14_10": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        4
+      ],
+      "smooth": [
+        "x0*x5 - x1*x4 - 2"
+      ]
+    },
+    "14_18": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        4
+      ],
+      "smooth": [
+        "x0*x5 - x1*x4 - 4"
+      ]
+    },
+    "14_20": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        4
+      ],
+      "smooth": [
+        "x0*x5 - x1*x4 - 2"
+      ]
+    },
+    "14_4": {
+      "at_boundary": true,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "14_6": {
+      "at_boundary": true,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "14_8": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        4
+      ],
+      "smooth": [
+        "x0*x5 - x1*x4 - 4"
+      ]
+    },
+    "14_special": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        4
+      ],
+      "smooth": [
+        "x0*x5 - x1*x4 - 1"
+      ]
+    },
+    "311": {
+      "at_boundary": true,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "6_0": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "6_1": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "6_3": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "6_4": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "6_5": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "A0": {
+      "at_boundary": false,
+      "factors": 4,
+      "linear_ranks": [
+        2,
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "A1": {
+      "at_boundary": false,
+      "factors": 4,
+      "linear_ranks": [
+        2,
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "A2": {
+      "at_boundary": false,
+      "factors": 4,
+      "linear_ranks": [
+        2,
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "B0": {
+      "at_boundary": true,
+      "factors": 4,
+      "linear_ranks": [
+        2,
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "D0": {
+      "at_boundary": false,
+      "factors": 4,
+      "linear_ranks": [
+        2,
+        2,
+        4
+      ],
+      "smooth": [
+        "x0*x3 - x1*x2 - 2"
+      ]
+    },
+    "D1": {
+      "at_boundary": false,
+      "factors": 4,
+      "linear_ranks": [
+        2,
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "D2": {
+      "at_boundary": false,
+      "factors": 4,
+      "linear_ranks": [
+        2,
+        2,
+        4
+      ],
+      "smooth": [
+        "x0*x3 - x1*x2 - 2"
+      ]
+    },
+    "cycle": {
+      "at_boundary": true,
+      "factors": 5,
+      "linear_ranks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "pair5--0321": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "pair5--1203": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "pair9++0123": {
+      "at_boundary": true,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "pair9--0123": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "pair9--1023": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "pair9--1302": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "pair9--2013": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "root4_0": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "root4_1": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    },
+    "root8_0": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2,
+        2
+      ],
+      "smooth": []
+    },
+    "root8_1": {
+      "at_boundary": false,
+      "factors": 3,
+      "linear_ranks": [
+        2
+      ],
+      "smooth": []
+    }
+  },
+  "exchanged_pairs": [
+    "12_1",
+    "12_3"
+  ],
+  "flags": {
+    "12_1a": {
+      "linear": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          -1
+        ]
+      ],
+      "pars": [
+        "s5"
+      ],
+      "rank": 2,
+      "rank_with_radical": 3,
+      "residual_degrees": [
+        1,
+        1,
+        2
+      ],
+      "restrictions": [
+        {
+          "19": "1/8",
+          "35": "1/2",
+          "45": "-7/4",
+          "52": "-1/8",
+          "62": "-1/8",
+          "67": "1",
+          "77": "-29/8",
+          "82": "1/8",
+          "93": "15/4",
+          "95": "-27/8"
+        },
+        {
+          "19": "-5/8",
+          "45": "-5/4",
+          "52": "5/8",
+          "62": "5/8",
+          "77": "-15/8",
+          "82": "-5/8",
+          "93": "5/4",
+          "95": "-25/8"
+        }
+      ],
+      "target": "K6",
+      "weyl": "f0"
+    },
+    "12_1b": {
+      "linear": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          2
+        ]
+      ],
+      "pars": [
+        "s5"
+      ],
+      "rank": 2,
+      "rank_with_radical": 3,
+      "residual_degrees": [
+        1,
+        1,
+        2
+      ],
+      "restrictions": [
+        {
+          "113": "-1",
+          "19": "7/4",
+          "45": "-1/8",
+          "50": "-1/2",
+          "52": "-1/8",
+          "62": "-15/4",
+          "77": "-29/8",
+          "82": "27/8",
+          "93": "1/8",
+          "95": "-1/8"
+        },
+        {
+          "19": "5/4",
+          "45": "5/8",
+          "52": "5/8",
+          "62": "-5/4",
+          "77": "-15/8",
+          "82": "25/8",
+          "93": "-5/8",
+          "95": "5/8"
+        }
+      ],
+      "target": "K6",
+      "weyl": "r1"
+    },
+    "12_3a": {
+      "linear": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          -1
+        ]
+      ],
+      "pars": [
+        "s5"
+      ],
+      "rank": 2,
+      "rank_with_radical": 3,
+      "residual_degrees": [
+        1,
+        1,
+        2
+      ],
+      "restrictions": [
+        {
+          "19": "3/8",
+          "35": "1/2",
+          "45": "-5/4",
+          "52": "-3/8",
+          "62": "-3/8",
+          "67": "1/2",
+          "77": "-7/8",
+          "82": "3/8",
+          "93": "5/4",
+          "95": "-17/8"
+        },
+        {
+          "19": "-5/8",
+          "45": "-5/4",
+          "52": "5/8",
+          "62": "5/8",
+          "77": "-15/8",
+          "82": "-5/8",
+          "93": "5/4",
+          "95": "-25/8"
+        }
+      ],
+      "target": "K3",
+      "weyl": "f0"
+    },
+    "12_3b": {
+      "linear": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          2
+        ]
+      ],
+      "pars": [
+        "s5"
+      ],
+      "rank": 2,
+      "rank_with_radical": 3,
+      "residual_degrees": [
+        1,
+        1,
+        2
+      ],
+      "restrictions": [
+        {
+          "113": "-1/2",
+          "19": "5/4",
+          "45": "-3/8",
+          "50": "-1/2",
+          "52": "-3/8",
+          "62": "-5/4",
+          "77": "-7/8",
+          "82": "17/8",
+          "93": "3/8",
+          "95": "-3/8"
+        },
+        {
+          "19": "5/4",
+          "45": "5/8",
+          "52": "5/8",
+          "62": "-5/4",
+          "77": "-15/8",
+          "82": "25/8",
+          "93": "-5/8",
+          "95": "5/8"
+        }
+      ],
+      "target": "K3",
+      "weyl": "r1"
+    },
+    "14_10": {
+      "linear": [
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          1,
+          -2
+        ]
+      ],
+      "pars": [
+        "s3"
+      ],
+      "rank": 2,
+      "rank_with_radical": 2,
+      "residual_degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "restrictions": [
+        {
+          "19": "-3/4",
+          "45": "1/4",
+          "52": "1",
+          "62": "3/4",
+          "77": "-1",
+          "82": "-1/2",
+          "93": "-1/4",
+          "95": "-1/2"
+        },
+        {
+          "52": "1",
+          "77": "-1",
+          "82": "1",
+          "95": "-1"
+        }
+      ],
+      "target": "L7",
+      "weyl": "r0"
+    },
+    "14_18": {
+      "linear": [
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          1,
+          -4
+        ]
+      ],
+      "pars": [
+        "s3"
+      ],
+      "rank": 2,
+      "rank_with_radical": 3,
+      "residual_degrees": [
+        1,
+        1,
+        2
+      ],
+      "restrictions": [
+        {
+          "19": "-3/2",
+          "29": "1/2",
+          "45": "-1/2",
+          "62": "-1/2",
+          "77": "-2",
+          "82": "1",
+          "93": "1/2",
+          "95": "-1"
+        },
+        {
+          "52": "1",
+          "77": "-1",
+          "82": "1",
+          "95": "-1"
+        }
+      ],
+      "target": "Sp2",
+      "weyl": "r1"
+    },
+    "14_20": {
+      "linear": [
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          1,
+          -2
+        ]
+      ],
+      "pars": [
+        "s3"
+      ],
+      "rank": 2,
+      "rank_with_radical": 3,
+      "residual_degrees": [
+        1,
+        1,
+        2
+      ],
+      "restrictions": [
+        {
+          "19": "-1/4",
+          "29": "1/2",
+          "45": "1/4",
+          "52": "3/10",
+          "62": "1/4",
+          "77": "-13/10",
+          "82": "-1/5",
+          "93": "-1/4",
+          "95": "1/5"
+        },
+        {
+          "52": "1",
+          "77": "-1",
+          "82": "1",
+          "95": "-1"
+        }
+      ],
+      "target": "Sp1",
+      "weyl": "f2"
+    },
+    "14_8": {
+      "linear": [
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          1,
+          -4
+        ]
+      ],
+      "pars": [
+        "s3"
+      ],
+      "rank": 2,
+      "rank_with_radical": 2,
+      "residual_degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "restrictions": [
+        {
+          "19": "-9/4",
+          "45": "-1/4",
+          "52": "6/5",
+          "62": "1/4",
+          "77": "-6/5",
+          "82": "7/10",
+          "93": "1/4",
+          "95": "-17/10"
+        },
+        {
+          "52": "1",
+          "77": "-1",
+          "82": "1",
+          "95": "-1"
+        }
+      ],
+      "target": "L1",
+      "weyl": "r0"
+    },
+    "14_special": {
+      "linear": [
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "pars": [
+        "d"
+      ],
+      "rank": 2,
+      "rank_with_radical": 3,
+      "residual_degrees": [
+        1,
+        1,
+        2
+      ],
+      "restrictions": [
+        {
+          "19": "-1/2",
+          "52": "1/2",
+          "62": "-3/2",
+          "77": "1/2",
+          "78": "1",
+          "82": "-1/2",
+          "95": "-1/2"
+        },
+        {
+          "52": "-1",
+          "77": "1",
+          "82": "-1",
+          "95": "1"
+        }
+      ],
+      "target": "Sp3",
+      "weyl": "r1"
+    },
+    "D0": {
+      "linear": [
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          -2
+        ]
+      ],
+      "pars": [
+        "d",
+        "e",
+        "f"
+      ],
+      "rank": 4,
+      "rank_with_radical": 4,
+      "residual_degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "restrictions": [
+        {
+          "19": "1",
+          "45": "1/4",
+          "52": "-9/4",
+          "62": "-1",
+          "77": "-5/4",
+          "82": "7/4",
+          "93": "-1/4",
+          "95": "3/4"
+        },
+        {
+          "19": "5/4",
+          "52": "-3/4",
+          "62": "-5/4",
+          "77": "-7/4",
+          "82": "7/4",
+          "95": "3/4"
+        },
+        {
+          "19": "5/4",
+          "52": "-7/4",
+          "62": "-5/4",
+          "77": "-3/4",
+          "82": "3/4",
+          "95": "7/4"
+        },
+        {
+          "45": "-5/4",
+          "52": "-3/4",
+          "77": "-7/4",
+          "82": "-3/4",
+          "93": "5/4",
+          "95": "-7/4"
+        }
+      ],
+      "target": "L0",
+      "weyl": "r0"
+    },
+    "D2": {
+      "linear": [
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          -2
+        ]
+      ],
+      "pars": [
+        "d",
+        "e",
+        "f"
+      ],
+      "rank": 4,
+      "rank_with_radical": 4,
+      "residual_degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "restrictions": [
+        {
+          "19": "2",
+          "45": "3/4",
+          "52": "-7/4",
+          "77": "-3/4",
+          "82": "9/4",
+          "93": "-3/4",
+          "95": "13/4"
+        },
+        {
+          "19": "5/4",
+          "52": "-3/4",
+          "62": "-5/4",
+          "77": "-7/4",
+          "82": "7/4",
+          "95": "3/4"
+        },
+        {
+          "19": "5/4",
+          "52": "-7/4",
+          "62": "-5/4",
+          "77": "-3/4",
+          "82": "3/4",
+          "95": "7/4"
+        },
+        {
+          "45": "-5/4",
+          "52": "-3/4",
+          "77": "-7/4",
+          "82": "-3/4",
+          "93": "5/4",
+          "95": "-7/4"
+        }
+      ],
+      "target": "L4",
+      "weyl": "r0"
+    }
+  },
+  "version": "0.87"
+}

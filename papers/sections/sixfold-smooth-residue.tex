@@ -1,0 +1,429 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.87
+\section{退化因子の滑らかな超平面成分への制限と八つの像成分}
+\label{sec:sixfold-smooth-residue}
+
+$X=\Gr(2,5)$ 上の一般階数六の Poisson 構造 $\pi$ を取り、
+その反標準退化因子を $D$ とする。
+本節では $(X,D)$ が対数的標準で、$D=Y+E$ の一成分
+$Y=Z(\ell)$ が滑らかな超平面切断である場合を扱う。
+$Y$ は Poisson 部分多様体である。$\beta=\pi|_Y$、
+$F=E|_Y$ と置き、$D,F$ の既約成分数をそれぞれ $s,t$ とする。
+六様体での因子の分類から五様体のどの成分を得るかを決定する前に、
+固定因子での単射性と、延長のために必要な内在的条件を示す。
+最後に定理\ref{thm:sixfold-smooth-residue-eight}で、
+この仮定の下での制限像の被約閉包がちょうど八つの全既約成分の和になることを示す。
+
+\subsection{対数体積の留数と制限の単射性}
+
+\begin{theorem}\label{thm:sixfold-smooth-residue}
+$F$ は被約反標準因子で、$(Y,F)$ は対数的標準である。
+$\beta$ は一般階数四を持ち、$Y$ 上の大域 Poisson ベクトル場 $R$ で
+\[
+                     \operatorname{divisor}(R\wedge\beta^2)=F
+\]
+となるものがある。さらに
+\[
+ \operatorname{Aut}(Y,F)^\circ\simeq(\C^\times)^{t-1}
+\]
+は $\operatorname{Aut}(Y,\beta)$ の極大トーラスであり、
+\[
+            s\le t\le4,\qquad
+            \rank\operatorname{Aut}(Y,\beta)=t-1 .
+\]
+ここで群の階数は極大トーラスの次元を表す。
+$D$ の全成分に接する双ベクトルの線形空間 $A_D^2$ については
+\[
+              A_D^2\longrightarrow H^0(Y,\wedge^2T_Y)
+                  \quad\text{が単射である。}
+\]
+従って同じ $D$ を持つ延長は、存在すれば一意である。
+\end{theorem}
+
+\begin{proof}
+$\nu=1/\pi^3$ を有理体積形式とする。
+対数的解消への引戻しは被約全逆像に沿って高々対数極を持つ。
+$Y$ の狭義変換での留数も対数形式であり、
+これは $Y$ 上の体積形式 $\operatorname{Res}_Y\nu$ の引戻しに等しい。
+後者の極因子は随伴公式により $F$ である。
+狭義変換と残りの全逆像の交叉は単純正規交差なので、
+この解消で計算すれば被約性と対数的標準性を得る。
+
+補題\ref{lem:sixfold-volume-lift}の錐における
+対数 Hamilton 導分 $\{\ell,-\}_{\widehat\pi}/\ell$ の射影化を
+$Y$ に制限したものを $R$ とする。
+これは Poisson ベクトル場である。適合局所座標 $y,z_1,\ldots,z_5$ を取り、
+繊維座標 $r$ に対し $\ell=ry$ とする。
+底の体積形式の局所係数を $b$ と書き、
+\[
+              \pi=y\partial_y\wedge V+B
+\]
+と分解する。$V,B$ は $z$ 方向だけを持ち、$B|_{y=0}=\beta$ である。
+ここでは定理\ref{thm:sixfold-cut-criterion}の発散、
+すなわち $(\operatorname{div}_b B)^i=b^{-1}\sum_j\partial_j(b B^{ji})$ を使う。
+式\eqref{eq:sixfold-divisor-modular}の規約とは逆符号である。
+錐への持上げ公式により
+\[
+ R=\tfrac45 V|_{y=0}-\tfrac15\operatorname{div}_{b|_{y=0}}\beta .
+\]
+最後の項と $\beta^2$ の外積は零である。
+実際、Poisson 双ベクトルに対する外冪の発散公式を
+$\beta^3=0$ に用いればよい。
+一方 $\pi^3=3y\partial_y\wedge V\wedge B^2$ なので、
+$R\wedge\beta^2$ の零因子はちょうど $F$ である。
+
+特に $s=2$ で式\eqref{eq:sixfold-divisor-modular}を
+$f=\ell,\ d=1$ に適用すると、
+$R=(c/5)H|_Y$ となる。実際、同式の規約で
+$\{\ell,-\}_{\widehat\pi}/\ell$ の底への射影は
+$\frac15\operatorname{div}_\mu\pi-\pi^\sharp(\mathrm df)/f$ である。
+実際、$\ell=rf$ より射影は
+$\{r,-\}_{\widehat\pi}/r$ と $\{f,-\}_{\pi}/f$ の射影の和であり、
+$\{f,-\}_{\pi}=-\pi^\sharp(\mathrm df)$ である。
+
+$R$ も $\beta$ の全 Hamilton ベクトル場も $F$ に接する。
+前者については $R$ が $\beta$ を保つことから直ちに従う。
+後者については $R$ と Hamilton ベクトル場の括弧が
+再び Hamilton ベクトル場であり、$\beta^2$ との外積が零になることを使う。
+従って単純正規交差開上で
+\[
+ \Omega_Y^1(\log F)\longrightarrow T_Y(-\log F),\qquad
+       \eta\longmapsto\beta^\sharp\eta+\eta(R)R
+\]
+は同型である。実際、$R\wedge\beta^2$ は対数接束の最高外冪を生成する。
+補集合の余次元は二以上なので反射的延長を取れる。
+定理\ref{thm:sixfold-divisor-lc}の証明は、対数一形式の次元計算と
+加法群の排除については $\operatorname{Pic}Y=\Z$、
+$H^0(Y,\Omega^1_Y)=0$、自己同型群の線形性だけで適用できる。
+従って連結因子安定化群は次元 $t-1$ のトーラスである。
+同定理の括弧消滅からこのトーラスは $\beta$ を保つ。
+その Lie 代数に $R$ が入り、$R$ と可換で $\beta$ を保つ自己同型は
+$R\wedge\beta^2$ を保つから、極大性も従う。
+$X$ の連結因子安定化群は $Y$ 上に忠実に作用する。
+実際、$Y$ は $\PP(\ker\ell)$ を張るので、各点を固定する元は
+$\wedge^2 V$ のこの超平面上でスカラーになる。
+特にトーラス元では、五固有値の二つずつの積十個のうち
+九個が一致するため全固有値が等しい。
+この群の次元 $s-1$ と $\rank\operatorname{Aut}(Y)=3$ から不等式を得る。
+
+最後に $A_D^2$ の元が $Y$ 上で零なら、
+定理\ref{thm:linear-section-hyperplane-zero-fiber}で使った線形表示により
+$\ell\tau_Q$ と書ける。$Q\in\operatorname{Sym}^2 V$ であり、
+$\tau_Q\in H^0(X,\wedge^2T_X(-1))$ は $E$ の各成分に接する。
+従って $\tau_Q^3\in H^0(X,\OO_X(2))$ は次数四の被約因子 $E$ 上で零となり、
+恒等的に零である。点 $[P]$ での $\tau_Q$ は、$V/P$ 上に射影した
+対称テンソルと $P^\vee$ の面積元との積である。
+これは $Q=vv^{\mathsf T}$ の場合の二本のベクトル場の表示からも分かる。
+$\rank Q\ge3$ なら $V^\vee$ の三次元部分空間上で非退化になるものがあるから、
+$\rank Q\le2$ である。
+
+$U=\operatorname{im}(Q:V^\vee\to V)$ が非零と仮定する。
+$P\cap U\ne0$ の点は、$U$ 内の直線を選んでからそれを含む二平面を
+選べば次元高々四である。従って $E$ の各成分の一般点で、
+$\tau_Q$ の像は $\Hom(P,U)\subset\Hom(P,V/P)$ に等しい。
+ゆえに像が $U$ に含まれる任意の行列の誘導場は $E$ に接する。
+$0\ne u\in U$ を取り、$\ell(u,-)\ne0$ なら
+$u\otimes\ell(u,-)$、零なら $u$ を消す非零一次形式 $a$ で
+$u\otimes a$ を取る。いずれも平方零で $\ell$ を保ち、
+非自明な加法群が $D$ を保つことになる。
+定理\ref{thm:sixfold-divisor-lc}に反するので $Q=0$ である。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-smooth-residue-center}
+$F=\sum_i F_i$ とし、$F_i$ の次数を $d_i$、方程式を $f_i$ とする。
+$\beta^\sharp\alpha=0,\ \alpha(R)=1$ を満たす一意な対数一形式は
+\[
+          \alpha=\sum_i c_i\,d\log f_i,\qquad
+          \sum_i c_i d_i=0
+\]
+と書ける。$[c_i]$ が有理点なら、比例する原始整数列 $(m_i)$ に対して
+全有理 Poisson 中心は $\C(\prod_i f_i^{m_i})$ である。
+それ以外では全有理中心は $\C$ で、$Y\setminus F$ を通る各葉は
+$Y$ に Zariski 稠密である。特に安定化群の階数が一なら
+非定数有理 Casimir が必要である。
+\end{corollary}
+
+\begin{proof}
+前定理の同型で $R$ に対応する一形式を用いればよい。
+留数の表示は定理\ref{thm:sixfold-divisor-lc}の証明による。
+中心体が非自明なら階数四により超越次数一であり、
+$Y$ が有理的なので $\C(h)$ と書ける。
+実際、任意の非定数中心元の生成体の $\C(Y)$ 内の相対代数閉包は有限拡大で、
+対応する曲線は単有理的である。
+$\operatorname{Aut}(Y,F)^\circ$ はこの体に作用する。
+$dh$ は $\alpha$ の非零有理関数倍で $R(h)\ne0$ なので作用は非自明であり、
+射影直線の座標を選んで $R(h)=b h$、$b\ne0$ とできる。
+従って $d\log h=b\alpha$ であり、留数から有理性を得る。
+位数の列が原始的でなければ、$\operatorname{Pic}Y$ に捩れがないので
+$h$ は有理関数の真の冪となる。その根も中心元となり生成性に反する。
+逆に有理方向なら表示した積は非定数中心元であり、上の議論で全中心を得る。
+
+中心が自明で、補集合を通る葉の閉包が真部分なら、
+それは Hamilton ベクトル場に不変な素因子である。
+実際、葉は四次元で、葉上で消える方程式の Hamilton 微分も葉上で消える。
+$R$ は葉に横断的なのでトーラスで移すと相異なるそのような因子が
+無限個得られる。方程式を $g_0,g_1,\ldots$ とすれば全て同次数で、
+$\beta^\sharp d\log(g_i/g_0)$ は極を持たない大域ベクトル場となる。
+その有限次元性から $d\log(g_i/g_0)$、$i>0$ の非自明な線形結合が
+$\beta^\sharp$ の核に入る。留数から非零であり $F$ の外に極を持つため、
+$\alpha$ の非定数有理関数倍となる。両形式が閉なので倍率は中心元となり矛盾する。
+\end{proof}
+
+
+\subsection{三成分以上の全制限像}
+
+$Y$ を固定し、六様体で上の仮定を満たす構造を全て動かす。
+$G$ はこの節では $Y$ の自己同型群とし、
+$H=G\times\mathbb G_m$ で第二因子は Poisson 構造の倍率に作用する。
+
+\begin{theorem}\label{thm:sixfold-smooth-residue-image}
+$s\ge3$ では、五様体への制限像の被約閉包は
+\[
+    Z_0\ \cup\ Z_1\
+    \cup\ \bigcup_{j=1}^3 C^{0,\mathrm{Sp}}_{15,j}\
+    \cup\ C^{*,3}_{15}\ \cup\ C^{*,6}_{15}
+\]
+である。特に、定理\ref{thm:fivefold-torus-exhaustion}の二十七成分のうち、
+この条件で一般点が得られるのはちょうど七成分である。
+
+より詳しく、四十一因子軌道のうち滑らかな超平面成分を持つものは九軌道であり、
+全ての選択とその制限先は次表の通りである。座標 $x_0,\ldots,x_5$ は
+$p_{01}=1$ での行順、$U=p_{23},\ V=p_{24}$ とする。
+第 $12,14$ 行の二番目の番号は
+\path{certificates/sixfold_t2_triple.json} の \texttt{index} とする。
+\[
+\begin{array}{c|l|l|c}
+  \text{六様体の表示}&\text{滑らかな成分の式}&
+        \text{制限を含む五様体の成分}&\text{稠密性}\\\hline
+ D_0&U-2&Z_0&\text{有}\\
+ D_2&U-2&Z_1&\text{有}\\
+ (12,1)&2x_1+x_2,\ x_3-2x_4&C^{*,6}_{15}&\text{有}\\
+ (12,3)&2x_1+x_2,\ x_3-2x_4&C^{*,3}_{15}&\text{有}\\
+ (14,8)&V-4&Z_1&\text{無}\\
+ (14,10)&V-2&Z_0&\text{無}\\
+ (14,18)&V-4&C^{0,\mathrm{Sp}}_{15,2}&\text{有}\\
+ (14,20)&V-2&C^{0,\mathrm{Sp}}_{15,1}&\text{有}\\
+ (14,\mathrm{special})&V-1&C^{0,\mathrm{Sp}}_{15,3}&\text{有}
+\end{array}
+\]
+稠密性は各欄の超平面を固定した $Y$ へ移し、
+固定因子の全ファイバーの像を $G$ で飽和して判定する。
+第 $12$ 行の二つずつの選択については各々で成り立つ。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全因子の検査.}
+系\ref{cor:sixfold-divisor-pentagon}、\ref{cor:sixfold-torus-seven}と
+定理\ref{thm:sixfold-divisor-three}により、各軌道で一つの
+非零 Pfaffian を調べればよい。チャート多項式を有理数体上で因数分解する。
+境界 $p_{01}=0$ が成分に入る条件は、この多項式が
+Pl\"ucker 四次式の制限の空間に入ることである。
+十個の Pl\"ucker 一次式の四重積から作った階数四百九十の行列で判定した。
+全ての場合に有理素因子の個数と境界の有無を加えた数が
+既知の幾何的成分数と一致する。従って複素数体上の追加分解はない。
+チャート内に現れた各因子を十個の Pl\"ucker 一次式の線形包と比較し、
+一次なら交代行列の階数が四であるものだけを残す。
+これで四成分の二軌道、三成分の七軌道が残る。
+
+\paragraph{制限と五様体の線形族との比較.}
+表の各因子を $c p_{ij}+b p_{kl}$ と書き、項の順は
+$U-2=p_{23}-2p_{01}$、$2x_1+x_2=2p_{02}-p_{13}$、
+$x_3-2x_4=p_{03}+2p_{14}$、$V-a=p_{24}-a p_{01}$ とする。
+添字 $i,k,j,l$ の行をそれぞれ標準行 $0,1,3,4$ の
+$1/c,1/b,1,1$ 倍、余った行を標準行 $2$ とした単項行列で引き戻す。
+これで方程式は $\ell=p_{03}+p_{14}$ になる。
+上の代表の双ベクトルは全体の倍率を別にすれば
+$D_0,D_2$ で三変数、その他で一変数のアフィン線形族である。
+その定数項と各一次係数について、全十五成分に $x_3=x_4$ を代入し、
+百二十六 Euler 基底で表示した。従って特殊な許容パラメータも含めて検査できる。
+
+追加の Weyl 移動に、行の交換 $(01)(34)$ の行列 $A$ と、
+$(14)$ の行列の第 $4$ 行を負にした $W$ を使う。
+$r_j=(AW)^j,\ f_j=r_j W$ と置く。移動後の線形包を次の表で示す。
+$L_i$ は定理\ref{thm:fivefold-three-components}の固定四平面、
+$K_j$ は定理\ref{thm:fivefold-skew-torus-eight-components}の固定三平面 $D_j$、
+$B$ は定理\ref{thm:fivefold-rank-two-tori}の第二族である。
+$\langle R_i\rangle_{\rho}$ は定理\ref{thm:fivefold-zero-two-global}の
+$R_i(d)$ と根基直線の倍率を動かした線形包とする。
+\[
+\begin{array}{c|c|c|cc}
+  &\text{引戻し}&\text{包含先}&
+   \text{線形包の次元}&\text{根基倍率を加えた次元}\\\hline
+ D_0,\ D_2&r_0&L_0,\ L_4&4&4\\
+ (12,1)&f_0,\ r_1&K_6&2&3\\
+ (12,3)&f_0,\ r_1&K_3&2&3\\
+ (14,8),\ (14,10)&r_0&L_1,\ L_7&2&2\\
+ (14,18)&r_1&\langle R_2\rangle_{\rho}&2&3\\
+ (14,20)&f_2&\langle R_0\rangle_{\rho}&2&3\\
+ (14,\mathrm{special})&r_1&B&2&3
+\end{array}
+\]
+各欄の包含は、表示した係数列を右の族の生成行列に追加しても
+階数が変化しないことによる。第 $12$ 行の二つの引戻しは、
+前表の二つの式の順に対応する。
+
+最後の列が三の各行では、根基倍率 $\operatorname{diag}(1,1,\rho,1,1)$
+が作用する指標は零と一つの非零指標だけで、
+その非零指標部分は一次元である。
+実際、Euler 項の指標は選んだ四組に添字 $2$ が現れる回数から二を引いたものになる。
+従って二平面の零指標空間への射影は二次元であり、非零指標成分が
+消えない開部分では後者を任意の非零値に動かせる。
+全体の倍率と自由変数で元の線形包の稠密開部分を覆うため、
+そこから各三平面の稠密部分を得る。
+$D_0,D_2$ では既に四平面を稠密に覆う。
+$(14,8),(14,10)$ では最大トーラスが固定する二平面に入るから、
+$G$ 飽和次元は $15-3+2=14$ 以下である。
+これらの飽和と相異性に前記の五様体の諸定理を適用すれば結論を得る。
+\end{proof}
+
+\subsection{二成分の場合の全制限と全延長の一意性}
+
+\begin{proposition}\label{prop:sixfold-smooth-residue-lprime}
+$s=2$ で滑らかな超平面成分を持つのは、自己同型と非零倍を除けば
+定理\ref{thm:sixfold-axis-linear}の第十三軸の $\pi_{10}$ だけである。
+固定した $Y$ 上への制限像はちょうど $C^{L'}_{15}$ の稠密開 $H$ 軌道となる。
+この軌道上で、六様体への全 Poisson 延長ファイバーは一つの被約点である。
+特に延長の一意性には階数や退化因子の仮定を要しない。
+\end{proposition}
+
+\begin{proof}
+次数分割は $(1,4)$ である。系\ref{cor:sixfold-divisor-two-axes}の
+第 $5$ 軸は定理\ref{thm:sixfold-axis-five}で除外され、第 $9$ 軸では
+定理\ref{thm:sixfold-axis-nine-mixed}により一次因子が階数二になる。
+残る軸での定理\ref{thm:sixfold-axis-linear}の表では、
+階数四の交代形式は第 $10$ 表示の $f=p_{04}+p_{13}$ だけである。
+従って、この場合には Bring 成分 $\mathcal C_{\mathrm B}$ に属する
+$\pi_{10}$ の制限だけを調べればよい。
+
+$\ell=p_{03}+p_{14}$ を用い、
+\[
+ \beta=E_{19}-4E_{29}+2E_{35}+4E_{39}+8E_{46}-E_{52}
+           -E_{62}+4E_{67}-E_{77}+E_{82}+2E_{93}+E_{95}
+\]
+と置く。$A$ を前述の交換行列、$\mathrm i^2=-1$ とし、
+\[
+  g=A\operatorname{diag}(1,25\mathrm i,\mathrm i,1,(25\mathrm i)^{-1})
+\]
+とすると、全 Euler 座標の計算で $g^*\beta=q_{L'}/4$ を得る。
+従って命題\ref{prop:fivefold-Lprime-canonical-stabilizer}の稠密軌道に入る。
+定理\ref{thm:sixfold-cut-obstruction}の十五変数の線形条件の核は
+\[
+              Q=u(2Q_{03}+Q_{14})+vQ_{22}
+\]
+である。ここで $Q_{ij}$ は定理\ref{thm:sixfold-cut-nonextension}の対称行列基底とした。
+$S=s_{\langle\ell\rangle}\beta$ に対する
+$[S+\mu(Q,\ell),S+\mu(Q,\ell)]$ の全係数イデアルの辞書式標準基底は
+$u+1,\ v-8$ となる。この計算には階数条件や因子の仮定を置いていない。
+
+得られた延長を $\Pi$、添字 $3,4$ の交換を $\sigma$ とする。
+全係数の比較で
+\[
+   5\sigma^*\Pi=20\pi_{10},\qquad
+   (\sigma^*\pi_{10})|_Y=\beta/4,\qquad
+   g^*\bigl((\sigma^*\pi_{10})|_Y\bigr)=q_{L'}/16
+\]
+を得る。ここで $20\pi_{10}$ が
+\path{scripts/verify_sixfold_axis_linear.py} の整数表示であり、
+式\eqref{eq:sixfold-divisor-modular}の係数はこの表示で $-20$、
+$\pi_{10}$ で $-1$ である。$Y$ の全自己同型は埋込みを保って延びるので、
+像と延長についての結論が軌道全体で従う。
+系\ref{cor:fivefold-Lprime-scalar-moduli}により、
+$\lambda\pi_{10}$ からの制限の $G$ 商座標は $\lambda^2/256$ となる。
+従って両側で非零倍率を区別した場合にも、同型類が一対一に対応する。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-smooth-residue-pencil}
+上の $\Pi$ については $F$ は二つの素な二次切断
+\[
+   f_1=-p_{12}p_{04}-2p_{13}p_{01}+p_{04}^2,\qquad
+   f_2=-p_{13}p_{24}+p_{04}p_{34}+2p_{13}^2
+\]
+の和であり、$\beta$ の全有理 Poisson 中心は $\C(f_1/f_2)$ である。
+\end{corollary}
+
+\begin{proof}
+$\Pi$ の Pfaffian を $\ell$ で割って $x_3=x_4$ と置くと、
+非零定数を除いて
+\[
+  (x_0x_5+2x_2+x_5^2)
+  (x_0x_2x_5-x_1x_2x_4+2x_2^2+x_2x_5^2-x_4^2x_5)
+\]
+を得る。これは $p_{01}=1$ 上の $f_1 f_2$ に等しく、
+両辺が四次切断なので大域的にも一致する。
+命題\ref{prop:fivefold-Lprime-canonical-stabilizer}より
+$\beta$ の安定化群の階数は一なので、定理\ref{thm:sixfold-smooth-residue}から
+$t=2$ である。よって両二次切断は素であり、次数が等しいので
+系\ref{cor:sixfold-smooth-residue-center}が中心を与える。
+実際、定理\ref{thm:fivefold-Lprime-rational-product}の座標で
+最後の二行を単位行列、最初の三行を $(a,b),(b,c),(d,e)$ と取ると
+$g^*(f_1/f_2)=-625h$ を得る。
+\end{proof}
+
+\subsection{全制限像の閉包}
+
+\begin{theorem}\label{thm:sixfold-smooth-residue-eight}
+$X$ 上の一般階数六の Poisson 構造で、反標準退化因子との対が対数的標準であり、
+固定した滑らかな超平面切断 $Y$ を Poisson 部分多様体とするものを全て取る。
+$Y$ への制限像の被約閉包は次の相異なる八つの全 Poisson 既約成分の和である。
+\[
+    Z_0\ \cup\ Z_1\
+    \cup\ \bigcup_{j=1}^3 C^{0,\mathrm{Sp}}_{15,j}\
+    \cup\ C^{*,3}_{15}\ \cup\ C^{*,6}_{15}\ \cup\ C^{L'}_{15}.
+\]
+各成分の一般点は実際の制限である。
+従って五様体のこれ以外のどの全成分でも、一般点にはこの条件での延長がない。
+六様体側で滑らかな超平面成分を持つ退化因子は十軌道ある。
+成分を指定した対 $(D,Y)$ も $\PGL_5$ でちょうど十軌道である。
+
+さらに $F$ の成分の次数は、全ての許容パラメータで次表の通りとなる。
+\[
+\begin{array}{c|c|c}
+s&\text{六様体の表示}&F\text{ の次数分割}\\\hline
+ 4 & D_0,D_2 & (1,1,1,1)\\
+ 3 & (14,8),(14,10) & (1,1,1,1)\\
+ 3 & \text{直前の二つ以外} & (1,1,2)\\
+ 2 & \pi_{10} & (2,2)
+\end{array}
+\]
+\end{theorem}
+
+\begin{proof}
+$Y$ が Poisson なら $\pi^3$ は $Y$ で消える。
+対数的標準性から $Y$ の重複度は一、反標準次数が五なので $s\ge2$ となる。
+従って定理\ref{thm:sixfold-smooth-residue-image}と
+命題\ref{prop:sixfold-smooth-residue-lprime}で尽きる。
+七成分と最後の成分は一般安定化群のトーラス階数により区別できる。
+各像は構成可能なので、稠密な像は非空開部分を含む。
+
+滑らかな成分を二通り選べるのは $(12,1),(12,3)$ に限る。
+どちらの場合も、次の行列を用いる。
+\[
+   w=P_{(01)(24)}\operatorname{diag}(-1,1,1,1,1).
+\]
+その引戻しは
+$2p_{02}-p_{13}$ と $p_{03}+2p_{14}$ を符号を除いて交換する。
+しかも各族の全パラメータで $w^*\pi=-\pi$ となる。
+これはチャートでの変換
+\[
+ (x_0,x_1,x_2,x_3,x_4,x_5)\longmapsto
+ (x_5,-x_4,x_3,-x_2,x_1,-x_0)
+\]
+を定数項と一次係数に適用して確認できる。
+よって $w$ は $D$ を保ち、指定した対の軌道数も従う。
+
+次数分割は同じ因子と同じ成分の選択では一定である。
+$s=4$ では $s\le t\le4$ を使う。
+$s=3$ のうち表示 $(14,8),(14,10)$ では全点が最大トーラスで固定され、
+定理\ref{thm:sixfold-smooth-residue}により $t=4$ となる。
+残る各選択からは定理\ref{thm:fivefold-torus-exhaustion}で一般安定化群の
+トーラス階数が二の成分に稠密な像を得るので、同様に $t=3$ である。
+最後の行は系\ref{cor:sixfold-smooth-residue-pencil}による。
+\end{proof}
+
+\path{scripts/verify_sixfold_smooth_residue.py} は
+既出の因子の証明書から滑らかな成分の検査を行い、
+五様体での全係数と線形包、第十三軸での整数表示との比較、
+二次切断の式と全延長計算を
+\path{certificates/sixfold_smooth_residue.json} に記録する。
+対数的標準性を外した場合や一般階数が六未満の場合の延長は、
+上記の一意性を除き、この像閉包の主張の範囲外である。

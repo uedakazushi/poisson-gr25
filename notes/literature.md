@@ -1,6 +1,19 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.86。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.87。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## Yang–Baxter 解の軌道と巡回境界
+
+[Gerstenhaber–Giaquinto, Boundary solutions of the classical Yang–Baxter equation](https://arxiv.org/pdf/q-alg/9609014)（[刊行版](https://doi.org/10.1023/A:1007363911649)）§2、公開原稿7頁は部分写像の制限による順序を先行研究 GGS3 に帰している。§3 の Remark 3.2 の直後と [Hodges–Yakimov](https://arxiv.org/pdf/math/0412082) §3 の式 (3.1) 直後では三角型の担体と非退化二コサイクルの対応を使う。前者の §4 の境界解は修正型から三角型への射影的な極限を扱う。
+
+[本稿の軌道閉包](../papers/sections/sixfold-lc-lifts.tex) は倍率を動かさず、三角型では組成列で対角型まで退化させ、非零修正型では固定 Cartan 項での極限を全て求める。[巡回小行列式のグラフ](../papers/sections/sixfold-bd-forest.tex) では部分写像の矢印の両端をずらして退化因子の次数を読む。この具体的な判定の先行性は未確認である。
+
+## 対数的標準な場合の軌道境界
+
+- [Luna, Slices étales, III, Corollaire 2, 98–99頁](https://www.numdam.org/item/MSMF_1973__33__81_0.pdf) ではアフィン商が一点のとき、閉軌道の安定化群による斉次ファイバー空間表示が得られる。[Arzhantsev, Affine embeddings of homogeneous spaces, §3.4, 20頁](https://arxiv.org/pdf/math/0503563) は軌道閉包への適用を明記する。Luna の98頁の注意の通り、任意の非閉軌道で近傍の全安定化群の包含は使えない。
+- [González Pérez–Teissier, Toric geometry and the Semple–Nash modification, Lemma 3.3, Proposition 3.6, Lemma 4.7](https://arxiv.org/pdf/0912.0593v5) は正規性を仮定せず、半群の面による軌道の記述と一径数部分群の極限を扱う。面を生成錐で取るか双対錐で取るかにより包含の向きが異なる。
+
+この二つの結果から、閉軌道の安定化群の単位成分がトーラスであるときのアフィン軌道閉包の有限軌道性が従う。[本稿の証明](../papers/sections/sixfold-lc-boundary.tex) は非閉点でも切片との交叉の接空間を直接計算する。対数的標準性の保存と組み合わせることで、軌道次元の減少を退化因子の成分数の増加に対応させ、[既約因子を持つ非閉軌道](sixfold_lc_boundary.md) を分類する。具体的分類の優先性は未確認である。
 
 ## 退化因子による復元、巡回境界、混合射影
 
