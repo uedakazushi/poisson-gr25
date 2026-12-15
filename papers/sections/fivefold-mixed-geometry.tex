@@ -1,0 +1,286 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.78
+\subsection{第八行と第九行の階数二の曲面の全軌道と双有理構造}
+\label{subsec:fivefold-mixed-geometry}
+
+$D_{8,0},D_{9,1}$ を与える二曲面の混合点と純ウェイト点をまとめて扱う。
+ここで全軌道とは表示曲面の全点の軌道であり、その飽和の閉包だけに
+加わる点は含めない。$(\alpha,\beta),(u,v)$ をともに零でない対として
+\[
+\begin{aligned}
+ \mathcal R_8={}&\alpha\big((v-u)E_{12}+2vE_{40}+(3u+v)E_{71}\big)\\
+ &+\beta\big(-uE_{20}+vE_{33}+uE_{60}
+                      -\tfrac{u+v}{2}E_{63}+uE_{65}+vE_{96}\big),\\
+ \mathcal R_9={}&\alpha\big(-\tfrac u2E_{12}-(u+v)E_{40}+(u-v)E_{71}\big)\\
+ &+\beta\big(-\tfrac u2E_{34}+vE_{54}-\tfrac u2E_{64}+uE_{97}+vE_{102}\big)
+\end{aligned}
+\]
+と置く。各行とも四つの積の係数ベクトルは独立で、射影化はSegre曲面である。
+各表示は第八行の第零成分と第九行の第一成分の式をそれぞれ満たす。
+これらは三次元既約錐だから、原点も加えた表示像は各成分に一致する。
+
+\paragraph{共通の座標変換.}
+$\delta=ac-b^2$ とし、水平シンプレクティック空間の二組の座標を交換する
+$\left(\begin{smallmatrix}0&I\\-I&0\end{smallmatrix}\right)$ の作用を使う。
+チャートでの変換は
+\[
+ (a,b,c,d,e)\longmapsto
+       (-c,b,-a,cd-be,ae-bd)/\delta
+\]
+である。変換先のチャートの変数を再び $a,b,c,d,e$ とする。
+$R_i$ は第\ref{subsec:fivefold-b-orbits}節での行列とし、
+$D(A,B,F)=\operatorname{diag}(A,B,F,-A,-B)$ と書く。
+$w=u+v$ とすると、変換後の両双ベクトルは次の行列による誘導場の外積
+$N\wedge T_*$ に等しい。
+\begin{equation}\label{eq:fivefold-mixed-geometry}
+\begin{array}{c|c|c|cc}
+ & N & T_* & L & M\\\hline
+ 8 & \alpha R_2+\tfrac{\beta}{2}R_{11}
+   &D(3w/2,w/2,4u-3w/2)& w&4u\\
+ 9 & \alpha R_2-\beta R_4
+   &D(-v,u/2,3u/2)&u&u/2-v
+\end{array}
+\end{equation}
+実際、$N$ の誘導場は順に
+\[
+     \alpha\partial_c+\beta(b\partial_a+\tfrac c2\partial_b
+                         +\tfrac e2\partial_d),
+     \qquad
+     \alpha\partial_c-\beta(b\partial_d+c\partial_e)
+\]
+であり、十括弧を変換して比較すればよい。行列の交換子は $[T_*,N]=LN$ である。
+従ってこの外積は射影多様体全体でのPoisson表示を与える。
+
+\begin{theorem}\label{thm:fivefold-mixed-orbits}
+二曲面の非零代表に対し、$G,H$ の両同型条件は一致する。
+各表示内では $(\alpha,\beta)$ の零・非零の組が同じであり、かつ次を満たすことが必要十分である。
+\begin{enumerate}
+\item 第八行では $[u:v]$ が一致する。
+\item 第九行では $[u:v]$ と $[u:-v]$ を同一視して一致する。
+\end{enumerate}
+二曲面間の同型は両方 $\beta=0$ のときの
+$[u:v]=[3:1]$ と $[2:\pm3]$ の組に限る。
+\end{theorem}
+
+\begin{proof}
+以下では式\eqref{eq:fivefold-mixed-geometry}の変換後の表示を使う。
+対角トーラスを $T=\{\operatorname{diag}(x,y,\rho,x^{-1},y^{-1})\}$ の射影像とする。
+$\alpha,\beta$ に対する押出しの指標は
+第八行では $y^2,x/y$、第九行では $y^2,\rho/y$ であり、
+各行で独立である。従って両係数の非零部分は一にでき、共通倍率も実現できる。
+
+\paragraph{混合部分.}
+二つの指標が等しくなるトーラスは順に
+$S_8=\{x=y^3\},\ S_9=\{\rho=y^3\}$ である。
+いずれも中央化群が $T$ であり、直線を保つ群の極大トーラスとなる。
+従って混合部分同士の同型は極大トーラスの共役性から、
+この二次元トーラスを移す $T$ の正規化群で判定できる。
+両トーラスを対応させるWeyl元はなく、純ウェイト点では極大トーラスの次元が三に上がる。
+第八行の混合同型と全群は定理\ref{thm:fivefold-mixed-smooth}、
+命題\ref{prop:fivefold-mixed-smooth-groups}で求めた。
+第九行の $S_9$ を保つ非自明なWeyl元は $x$ の反転だけである。
+添字 $0,3$ 上の行列
+$\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ を代表 $f$ とすれば、
+$f$ は $R_2,R_4$ を保ち、$T_*$ の $v$ の符号だけを変える。
+
+\paragraph{純ウェイト部分.}
+ここでは $T$ を移す必要がある。$R_2,R_4,R_{11}$ の三指標は
+それぞれ長根、根基への行、短根から来ており、相互にはWeyl共役でない。
+またこの三つの各 $R_i$ で、$D(A,B,F)$ の誘導場と外積を取る写像は
+単射である。実際、十括弧の係数の三変数に関する階数が三となる。
+従って対角行列の三成分を射影的に比較できる。
+$R_2,R_4$ の各指標を保つWeyl群は $f$ が生成する。
+$R_{11}$ では添字 $0,1,2,3,4$ の基底を順に
+$e_4,-e_3,e_2,-e_1,e_0$ に送る元 $g$ が生成する。
+$g$ は $R_{11}$ を保ち、対角三成分を $(-B,-A,F)$ に送る。
+従って第八行ではどちらの反転も $w=0$ のときにしか
+同じ表示内に戻らず、そのときパラメータを保つ。
+第九行では両方とも $v$ の符号を変える。
+最後に両行の $R_2$ 側を比較すると $F=3B$ が必要であり、
+第八行で $4u=3w$ を得る。第一成分の符号を許して比較すると
+第九行で $[u:v]=[2:\pm3]$ となり、逆も成立する。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-mixed-geometry-groups}
+第九行の混合点および両行の純ウェイト点での全直線安定化群は次表で与えられる。
+非零の $\alpha,\beta$ は一に規格化し、$8a,8b$ は第八行の
+$\beta=0,\alpha=0$ を順に表す。第九行も同様で、$9m$ は混合点である。
+数字 $i$ は $\exp(\C R_i)$、$2-4$ は $\exp(\C(R_2-R_4))$ を意味する。
+右欄は左辺が零となるときだけ加える生成元である。
+\[
+\begin{array}{c|c|c|l}
+ &\text{トーラス}&\text{常時}&\text{条件付き生成元}\\\hline
+ 8a&T&2&
+ w:0,1,7,8,f\quad u-3v:3\quad u:5\quad 3u-v:6\\
+ 8b&T&11&
+ w:0,10,g\quad u-v:4\quad u:5\\
+ 9a&T&2&
+ v:0,7,f\quad u:6,f\quad u-2v:1\quad u+2v:8\\
+ &&&3u+2v:3\quad 3u-2v:5\\
+ 9b&T&4&
+ v:0,7,f\quad u:6,10,f\quad u-2v:9\quad u+2v:11\\
+ &&&3u+2v:3\quad 3u-2v:5\\
+ 9m&S_9&2-4&
+ v:0,7,f\quad u:6,f\quad 3u+2v:3\quad 3u-2v:5
+\end{array}
+\]
+$G$ 安定化群は押出し指標の核であり、$H$ 安定化群は各元に
+引戻し倍率の逆数を添えて得る。押出し指標はトーラスで上記の指標、
+$f$ で $u=0$ の第九行のとき $-1$、それ以外の生成元では一である。
+\end{proposition}
+
+\begin{proof}
+$R_i$ によるLie微分の十二列を式\eqref{eq:fivefold-mixed-geometry}で計算する。
+各列は $u,v$ について一次で、純ウェイトでは各列の台と
+対角作用の台が互いに交わらない。$9m$ でも添字二、四の二列が等しいことを
+除けば同様である。恒等零の列と各非零列の係数の最大公約式の零点は、
+表の常時および条件付きの指数群と一致する。
+従って指数群とトーラスから生成される群は、積写像の微分が
+直線安定化群のLie代数を張ることにより単位成分に等しい。
+他の連結成分があれば各々に極大トーラスを保つ元がある。
+前定理の反転のうち $[u:v]$ を保つものを加えたので、全群が得られる。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-mixed-rational}
+$D_{8,0}, D_{9,1}$ はともに有理である。
+\end{corollary}
+
+\begin{proof}
+$\alpha=\beta=u=1,\ v=t$ での表示を $G$ で押し出し、
+さらに倍率 $\mu$ を掛ける。$G$ は共通符号で割る前に
+$(g,\ell,\rho)$ と書く。ここで $g\in\operatorname{Sp}_4$、
+$\ell$ は根基への行、$\rho$ は根基倍率である。
+一般の $t$ で同じ表示を与える自由度は、前二結果と
+命題\ref{prop:fivefold-mixed-smooth-groups}により
+$\exp(\C N)$ と $S_j$ の右乗法および第九行での $f$ の右乗法だけである。
+$S_j$ は $\mu$ に押出し指標の逆数を掛け、$f$ は $t$ を $-t$ に替える。
+共通符号は $S_j$ に含まれる。
+
+第八行では基底 $e_0,e_1,e_4,e_3$ の順で $g$ の開胞を
+下単位三角、対角、上単位三角の積に書く。
+$\exp(\C N)$ の右乗法は上三角因子の $(1,4)$ 成分
+（元の基底添字）を平行移動する。これを零とし、
+次に $S_8$ で対角因子の $e_1$ の成分と根基倍率を一にする。
+これは有理な一意の切片である。実際、単位三角因子の自由座標には
+冪零三角行列の指数座標を使え、上の零条件は隣接成分の一次条件である。
+
+第九行では $g$ が $\langle e_0,e_3\rangle$ を送る非退化二平面をまず指定する。
+これは通常のGrassmannianの開集合で有理である。この平面と直交補空間で
+それぞれ有理的にシンプレクティック基底を選べる。実際、通常の行列チャートで
+基底を選び、その二本目を交代積で割ればよい。
+従って $g$ の残る自由度は二つの行列 $g_0,g_1\in\mathrm{SL}_2$ となる。
+$\exp(\C N)$ で $g_1$ の右上を零、$S_9$ の $y$ で左上を一にできる。
+$S_9$ の残る $x$ に対しては $g_0$ の二列の直線を順に取り、
+根基への行の先の平面に対応する部分 $\ell_0$ を $\ell_0g_0^{-1}$ に取り換える。
+これで得る商は有理である。二直線は相異なり、
+その代表を行列式一に調整すれば $x$ の作用を除き $g_0$ が決まるからである。
+最後に $f$ は二直線の傾き $p,q$ を交換し $t$ の符号を変え、
+他の座標を保つ。この三変数の不変体は
+$\C(p+q,(p-q)^2,t/(p-q))$ である。
+以上の商から各成分への写像は一般に一対一で、標数零なので双有理である。
+\end{proof}
+
+\paragraph{既知の階数二の曲面との比較.}
+定理\ref{thm:fivefold-b-orbits}の曲面との同型も同じ方法で尽くせる。
+同定理の $A(p,q)$ と $D(p,q)$ は、式\eqref{eq:fivefold-b-global-wedge}により
+それぞれ $R_4,R_1$ を用いる。
+混合点の極大トーラスを定める $xy^2/\rho$ は
+$S_8,S_9$ の関係式とWeyl共役でない。
+純ウェイト点での同型は以下に限られる。
+\[
+\begin{array}{c|c|c|c}
+ & [u:v] &\text{既知曲面の点}&[p:q]\\\hline
+ 8b &[1:1]&D(p,q)&[-4:1]\\
+ 8b &[1:0]&D(p,q)&[-14:1]\\
+ 9b &[2:\pm1]&A(p,q)&[-24:1]
+\end{array}
+\]
+実際、$L'=p-16q,\ M'=3p+32q$ と置くと、
+既知曲面の対角三成分は $(M'-L'/2,L'/2,M'+L'/2)$ である。
+$8b$ の指標を $R_1$ の指標に移すには $y$ の反転と必要なら
+$x,y$ の交換を行う。従って対角三成分の第二成分の符号を変え、
+必要なら第一成分と交換する。$9b$ では第一成分の符号だけを許す。
+三成分の比例条件を解けば表となる。
+
+\begin{theorem}\label{thm:fivefold-mixed-geometry}
+式\eqref{eq:fivefold-mixed-geometry}の両曲面上の任意の表示点は
+一組の有理Darboux対を持つ。両曲面と定理\ref{thm:fivefold-b-birational}の
+曲面を合わせても、対応する比 $[L:M]$ を用いて次のように分類できる。
+\begin{enumerate}
+\item 有理比なら中心は三変数純超越であり、全て双有理Poisson同型である。
+\item 非有理比なら中心は二変数純超越であり、双有理Poisson同型の必要十分条件は
+比が $\mathrm{GL}_2(\Z)$ の同じ軌道にあることである。
+\end{enumerate}
+非零倍率を許しても判定は同じである。
+\end{theorem}
+
+\begin{proof}
+各行で $N\tau=1$ となる座標 $\tau$ を選び、残りの四座標は
+$\exp(-\tau N)$ による移動で $N$ 不変にする。
+まず第八行では
+\[
+ \tau=\begin{cases}c/\alpha&\alpha\ne0,\\2d/(\beta e)&\alpha=0,\end{cases}
+ \qquad
+ \begin{aligned}
+ a'&=a-\beta b\tau+\beta^2 c\tau^2/4-\alpha\beta^2\tau^3/12,\\
+ b'&=b-\beta c\tau/2+\alpha\beta\tau^2/4,\qquad
+ d'=d-\beta e\tau/2 .
+ \end{aligned}
+\]
+$(x,y)$ を $\alpha\ne0$ では $(d'/e,d')$、
+$\alpha=0$ では $(c,ce)$ とし、$z_1=a'/x^3,\ z_2=b'/x^2$ とする。
+第九行では
+\[
+  \tau=\begin{cases}c/\alpha&\alpha\ne0,\\-e/(\beta c)&\alpha=0,\end{cases}
+  \qquad d'=d+\beta b\tau,\quad e'=e+\beta c\tau-\alpha\beta\tau^2/2.
+\]
+$y=b$ とし、$(x,z_2)$ を $\alpha\ne0$ では $(d'/b,e'/x^2)$、
+$\alpha=0$ では $(c,d'/(xy))$ と取り、$z_1=ax/y^2$ とする。
+いずれも $(\tau,x,y,z_1,z_2)$ から移動後の五座標を一意に戻せる。
+特に $\alpha\ne0$ なら移動後の $c$ は零であり、
+$\alpha=0$ なら第八行の $d'$、第九行の $e'$ がそれぞれ零である。
+従って逆の指数作用を使えば有理逆写像を得る。
+
+体上の非零になり得る基本括弧は
+$\{\tau,x\}=Lx,\ \{\tau,y\}=My$ のみである。
+よって $L\ne0$ なら $(\tau/(Lx),x)$ が一組であり、
+$L=0$ では $M\ne0$ だから $y$ を使える。
+定理\ref{thm:fivefold-b-birational}の標準形と同じなので、
+中心は $K=\C(z_1,z_2)$、または $[L:M]=[m:n]$ が有理なとき
+互いに素な整数 $m,n$ を使って $K(x^ny^{-m})$ となる。
+非有理比の場合の同型に必要な単項式性は、
+同定理の相対閉形式 $M\,dx/x-L\,dy/y$ の留数による証明がそのまま適用される。
+逆は同じく単項式変換と $\tau$ の非零倍率により従う。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-mixed-leaves}
+両曲面の全表示点で、変換後の射影五様体上の葉は次で尽きる。
+二平面のPl\"ucker代表 $\xi$ に対し $\xi,N\xi,T_*\xi$ が従属なら点葉である。
+独立なら
+\[
+      \{\exp(tN)\exp(hT_*)[\xi]:t,h\in\C\}
+\]
+がその二次元葉である。ここで行列の無限小作用には外積表現を用いる。
+葉のZariski閉包の次元は次の計算で決まる。
+\end{proposition}
+
+\begin{proof}
+独立な場合、式\eqref{eq:fivefold-mixed-geometry}で $T_*=LT_1+MT_2$ と分ける。
+$T_1,T_2$ は有理対角行列で独立であり、射影群でも独立な方向を与える。
+実際、この対角空間はスカラー直線と零でしか交わらない。
+$\exp(\C T_*)$ のZariski閉包のLie代数は有理比では $\C T_*$、
+非有理比では $\C T_1+\C T_2$ である。
+この基底を $A_i$ とすると閉包次元は
+\[
+       \rank(\xi,N\xi,(A_i\xi)_i)-1
+\]
+となる。実際、このトーラスは $\C N$ を保ち、$N$ は冪零行列であるから、
+命題\ref{prop:fivefold-b-projective-leaves}と同じく、
+表示した解析的軌道はそのトーラスと加法群による代数的軌道に稠密である。
+その軌道の次元が二なら葉自体がこの軌道に一致し、三なら葉は真の稠密部分となる。
+\end{proof}
+
+\path{scripts/verify_fivefold_mixed_geometry.py} では十括弧の変換、
+行列の交換子、安定化Lie代数の各列の最大公約式、反転と指標、
+関数体の有理逆変換および基本括弧を検査する。計算結果は
+\path{certificates/fivefold_mixed_geometry.json} に記録した。

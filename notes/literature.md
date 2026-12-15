@@ -1,8 +1,10 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.77。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.78。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
 
 ## 評価ファイバーの次元と既知の成分との比較
+
+[130閉包の極大性](fivefold_mixed_exclusions.md) は DKM24 による自己同型群の記述から得たウェイト直線の分類を入力とする。対象は一般点での直線の安定化群に条件を課した全成分である。既存の B 型固有空間の三成分と短根成分がこの表に再現される。追加の [階数二の二曲面](fivefold_mixed_geometry.md) は Gaussian 成分と同じ定数交叉を持つが、微分と二次障害で全スキームの十四次元成分になる。[第十七行の二重成分](fivefold_mixed_sextic.md) は旧 S 型と B 型第四の両方と同じ六次超曲面を支配する。次元と一般長で三者を区別し、既存の正規化による分岐判定との整合性も確認した。これらの主張の文献上の初出は未確認である。
 
 [二次元トーラスで直線を保つ場合](fivefold_projective_lines.md) は、DKM24 の全自己同型群とその極大トーラスの共役性を用いる。極大トーラスが直線に非自明に作用する場合、[テンソルそのものを固定する二次元トーラス](fivefold_torus_exhaustion.md) に課した零ウェイト条件は適用しない。極大トーラス次元が三に上がった点には [既存の非零ウェイトの分類](intrinsic_weight_ranks.md) を使う。
 
