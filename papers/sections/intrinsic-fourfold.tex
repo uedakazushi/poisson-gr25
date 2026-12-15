@@ -28,7 +28,77 @@ $\nu=da\wedge db\wedge dc\wedge dd$とし、$f,g,h\in B$に対して
  \iota_{\Gamma(f\wedge g\wedge h)}\nu
  =f\,dg\wedge dh+g\,dh\wedge df+h\,df\wedge dg
 \end{equation}
-と置く。Euler写像と随伴同型により、これは大域的な同型
+と置く。
+
+\begin{lemma}\label{lem:fourfold-intrinsic-bott}
+滑らかな余次元二の切断 $Y\subset X=\Gr(2,5)$ に対し
+\[
+       h^0(Y,\wedge^2T_Y)=56,\qquad h^0(Y,\wedge^3T_Y)=128
+\]
+であり、両束の高次コホモロジーは全て消える。
+\end{lemma}
+
+\begin{proof}
+定義方程式の二次元空間を $L$ とし、その行列式の基底を固定する。
+随伴公式は $\omega_Y=\OO_Y(-3)$ を与える。
+$\wedge^2T_Y,\wedge^3T_Y$ はそれぞれ
+$\Omega_Y^2(3),\Omega_Y^1(3)$ に同型である。
+
+まず $X$ 上で次の表を得る。欄は大域切断の次元であり、
+星印の欄だけが正次数のコホモロジー $h^1=1$ を持つ。
+\[
+\begin{array}{c|rrrr}
+ k &0&1&2&3\\\hline
+ \Omega_X^1(k)&0^*&0&45&280\\
+ \Omega_X^2(k)& &0&0&120
+\end{array}
+\]
+実際、普遍部分束と商束を $\mathcal S,\mathcal Q$ とすれば
+$\Omega_X^1=\mathcal S\otimes\mathcal Q^*$ である。
+Borel--Weil--Bott の規則\cite[Theorem~9]{BS23}で使う重みは
+一形式で $(k,k-1,1,0,0)$、二形式では Cauchy 分解により
+$(k,k-2,1,1,0)$ と $(k-1,k-1,2,0,0)$ となる。
+$(4,3,2,1,0)$ を加えると消滅する欄では重複があり、
+星印の欄だけは一回の交換で優越順に直る。
+最後の $120$ は $70+50$ の和である。
+
+各束 $\mathcal F$ の制限に対して
+\[
+ E_1^{-j,q}=\wedge^jL\otimes H^q(X,\mathcal F(-j))
+ \Longrightarrow H^{q-j}(Y,\mathcal F|_Y)
+ \qquad(0\le j\le2)
+\]
+を使う。表から制限後も
+$\Omega_X^1(2),\Omega_X^1(3),\Omega_X^2(3)$ の高次コホモロジーは全て零で、
+大域切断の次元は順に $45-1=44,\ 280-90=190,\ 120$ である。
+最初の引き算は $E_1^{-2,1}$ が総次数 $-1$ にあるためである。
+同様に $\OO_Y(1),\OO_Y(2)$ では $10-2=8,\ 50-20+1=31$ を得る。
+
+最後に余法線完全列とその外積から
+\[
+\begin{aligned}
+ &0\longrightarrow L\otimes\OO_Y(2)
+  \longrightarrow\Omega_X^1(3)|_Y\longrightarrow\Omega_Y^1(3)
+  \longrightarrow0,\\
+ &0\longrightarrow\operatorname{Sym}^2L\otimes\OO_Y(1)
+  \longrightarrow L\otimes\Omega_X^1(2)|_Y
+  \longrightarrow\Omega_X^2(3)|_Y\longrightarrow\Omega_Y^2(3)
+  \longrightarrow0
+\end{aligned}
+\]
+を得る。各左項の高次消滅と $190-2\cdot31=128$、
+$120-2\cdot44+3\cdot8=56$ から従う。
+\end{proof}
+
+従って Euler 式の五十六列の独立性を chart で示せば全双ベクトルを得る。
+さらに全 Jacobi 係数行の階数が百二十八であることは
+\[
+ \operatorname{Sym}^2 H^0(Y,\wedge^2T_Y)
+  \longrightarrow H^0(Y,\wedge^3T_Y),\qquad uv\longmapsto [u,v]
+\]
+が全射であることを意味する。いずれの判定にも上位次元の Poisson 分類は不要である。
+
+Euler写像と随伴同型により、式\eqref{eq:intrinsic-fourfold-euler}は大域的な同型
 \[
  \Gamma:\wedge^3 B\xrightarrow{\sim}H^0(Y,\wedge^2T_Y)=W_4
 \]

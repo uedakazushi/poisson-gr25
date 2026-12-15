@@ -1,0 +1,64 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.96
+\subsection{半安定な重複から生じる余次元三の成分の類}
+\label{subsec:low-repeat-class}
+
+\begin{proposition}\label{prop:low-repeat-class}
+$g\ge3$ とする。$X=\Gr(k,N)$ 上の普遍商束を $\mathcal Q$、
+$\sigma_i=c_i(\mathcal Q)$ とする。
+定理\ref{thm:low-repeat-closure}の既約閉集合 $Z$ の Chow 類は
+\[
+              [Z]=N(\sigma_1\sigma_2-\sigma_3)
+                    +\frac{N(n^2-1)}{3}\,\sigma_1^3 .
+\]
+\end{proposition}
+\begin{proof}
+$T=\operatorname{Pic}^0 Y$、$p:Y\times T\to T$ とし、
+$o$ で自明化した Poincaré 線束を $\mathcal P$ とする。
+一つの安定束 $A_0$ を固定し、
+$\mathcal A=A_0\otimes\mathcal P$ として、定理\ref{thm:low-repeat-closure}の
+入射を $X\times T$ 上で取る。これは普遍部分束 $\mathcal S$ を使う写像
+\[
+   \mathcal S\otimes A_{0,o}^\vee
+        \longrightarrow \mathcal H=R^1p_*(E\otimes\mathcal A^\vee)
+\]
+の余階数二以上の軌跡である。両辺は階数 $kn$ の束で、
+各因子からの引戻しを略した。入射の全成分が余次元四であり、
+一般の $U\in Z$ に対する $A$ は一意だから、
+捻りで行列式が $n$ 倍写像により動くことから
+一般ファイバーは集合として $n^2$ 点である。
+
+この入射は一般点で滑らかである。
+実際、$F_U=A^{\oplus2}\oplus A_3\oplus\cdots\oplus A_g$ の点を取る。
+$U$ の接方向による $F_U$ の変形は
+$\Ext^1(F_U,F_U)$ の跡零部分を尽くす。
+行列式が一定であり、定理\ref{thm:low-hecke}の Čech 計算から
+変形写像の階数が $h(F_U)-1$ だからである。
+$A$ を固定したとき、行列の核から余核への一次変分は
+\[
+    \Hom(A,F_U)\longrightarrow\Ext^1(A,F_U)
+\]
+で、変形類との合成となる。実際、双数環上の連結写像で核のベクトルを
+持ち上げると、像の一次項の余核での類が射を持ち上げる障害である。
+元の短完全列への $\Hom(A,-)$ の導来複体では
+$\Hom(A,E)=0$ かつ点層の一次コホモロジーが零だから、
+この二項写像で障害そのものが計算される。
+従って一次変分は $A^{\oplus2}$ 上の二次正方行列であり、
+他に $A_3$ があるのでこの行列を任意に指定して跡を調整できる。
+これは余階数二の行列の階数層への横断性である。
+
+Grassmannian では Chow 類はコホモロジーで検出できる。
+$\eta$ を $T$ の点の類とすると、Grothendieck--Riemann--Roch により
+$c(\mathcal H)=1+nN\eta$ である。実際、相対 Todd 類は一、
+零次直像は零であり、$p_*(c_1(\mathcal P)^2/2)=-\eta$ を用いた。
+最後の等式は $T\simeq Y$ の下で
+$c_1(\mathcal P)$ が対角線から二つの座標ファイバーを引いた類であることから従う。
+$u_i$ を $c(\mathcal Q)^n$ の余次元 $i$ の項とすれば、差束の Chern 類は
+$c_i=u_i+nN\eta u_{i-1}$ である。
+Thom--Porteous 公式で入射の類は $c_2^2-c_1c_3$ となる。
+$X$ に押し出して
+\[
+                  n^2[Z]=nN(u_1u_2-u_3)
+\]
+を得る。右辺を展開すると主張となる。
+\end{proof}

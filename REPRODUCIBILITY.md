@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.95
+2026-12-15 / v0.96
+
+[四様体の33成分](docs/reproduction/fourfold.md)、[五様体の二種類の平面](docs/reproduction/fivefold.md)、[六様体の第1軸](docs/reproduction/sixfold.md) の計四件を再生成・照合した。[楕円型の葉と復元](notes/sixfold_low_leaves.md) の結論は本文の証明による。別に [六様体の数値型](scripts/verify_sixfold_elliptic_leaves.py) を階数五の整数分割と傾きの不等式で検算し、計五件の証明書を再生成・照合した。
 
 [第2軸と零錐の六件](docs/reproduction/sixfold.md)、[第89平面の三件](docs/reproduction/fivefold.md) を再生成し通常照合した。[標準極限での局所環と階数](notes/sixfold_low_complete.md) は既存の同時積分定理を使う。[楕円型の葉と中心](notes/sixfold_low_hecke.md) および行列式の被約性は本文で証明する。
 

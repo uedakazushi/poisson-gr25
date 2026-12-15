@@ -1,6 +1,14 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.95。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.96。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 閉一形式と楕円型の一意復元
+
+[Jörder, Proposition 1.2](https://arxiv.org/abs/1311.5141v1) は任意の正規複素空間の正則部分上の閉正則一形式の解消への延長を与える。[本稿の復元定理](../papers/sections/sixfold-low-inverse.tex) では正規化の余次元一での極を、節点の二枝の交換と二重留数の反対称性により先に消す。この順序で対数的標準性を仮定せずに使える。高次形式に同じ延長を仮定していない。
+
+[葉の分類](sixfold_low_leaves.md) は Atiyah の楕円曲線上の束の分類、基本変換、相対 Quot と Serre 双対を使う。六様体の尖点外の三族での退化因子からの一意性は本稿の [Heisenberg 固定部分の結果](sixfold_heisenberg_regular.md) と重なる。ここでの証明は任意の N と k の楕円 M 型に適用できる。傾きの実現条件、階数低下成分と一意復元の先行研究について包括的な優先権の確認は未了である。
+
+[Chirvasitu, Compactified symplectic leaves in bundle moduli spaces, Theorem A](https://arxiv.org/abs/2308.06751v1) は楕円曲線上の次数の異なる二つの線束の直和に付随する葉のコンパクト化で、境界が反標準因子であることとその正規化を記述する。[ここでの閉包](../papers/sections/sixfold-low-fibers.tex) は Grassmannian 内の中心写像の各ファイバーを閉じたもので、安定因子の重複まで許している。
 
 ## 楕円曲線の基本変換と配置空間
 

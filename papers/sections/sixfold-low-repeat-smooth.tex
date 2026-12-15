@@ -1,0 +1,73 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.96
+\subsection{階数が二つだけ下がる点の滑らかさと六様体の零スキーム}
+\label{subsec:low-repeat-smooth}
+
+\begin{proposition}\label{prop:low-repeat-smooth}
+$2l=D+1-g$ とする。
+$X$ 上で $\Pi_q^{\wedge l}=0$ によって定めるスキームの滑らかな点は、
+ちょうど $\rank\Pi_q=2l-2$ となる点である。
+これらの点では余次元は、$F_U$ が半安定なら三、非半安定なら $g$ である。
+従ってこのスキームは各成分の一般点で被約である。
+\end{proposition}
+\begin{proof}
+階数が $2l-4$ 以下の点では、外冪の全ての係数の微分が零となる。
+階数が $2l-2$ のとき、係数の微分の張る空間は余法線 Lie 代数の
+導来代数に等しい。実際、一次変分に $\Pi_q^{\wedge(l-1)}$ を掛けると、
+葉に沿う方向を法とした成分だけが残り、その全ての係数が回収できる。
+余法線の二元を代入したその係数の微分は、定義により余法線括弧である。
+よって系\ref{cor:low-conormal}から
+$\Hom(F_U,F_U)/\C$ の導来代数の次元が接空間の余次元となる。
+
+定理\ref{thm:low-hecke}によりこのとき $h(F_U)=g+2$ である。
+半安定なら定理\ref{thm:low-repeat}から、一つのラベルにだけ二ブロックがあり、
+その長さは $j,1$ である。残りの自己準同型環は可換である。
+$j=1$ なら二ブロック上の導来代数は $\mathfrak{sl}_2$ となる。
+$j>1$ なら二ブロックを $\C[t]/(t^j)$ と $\C[t]/(t)$ と表せば、
+導来代数は二つの非対角射とその交換子で張られる。
+前者は自然な射影と $1\mapsto t^{j-1}$ による包含であり、
+後者は符号を除き第一ブロックの $t^{j-1}$ 倍写像である。
+これらはスカラーを法としても三次元である。
+系\ref{cor:low-repeat-drop}で半安定な点を通る成分は余次元三なので滑らかである。
+
+非半安定なら $h(F_U)=g+2$ は、Harder--Narasimhan 因子が二個で
+$c=g$、両者が安定の場合に限る。
+従って最低傾きの因子から最高傾きの因子への射の空間が導来代数となり、
+次元は $g$ である。系\ref{cor:low-unstable}の余次元 $g$ の成分が通るので
+再び滑らかである。各成分の一般点がこれらの型になることから最後の主張が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:low-five-gaussian-zero}
+$X=\Gr(2,5)$、$q=2$ とする。
+任意の滑らかな楕円曲線からの $\Crat$ の表示 $\Pi_2$ の零スキームは、
+次の二つの滑らかな部分多様体の交わりのない和である。
+\begin{enumerate}
+\item 定理\ref{thm:low-determinants}の基点スキームである楕円五次曲線。
+\item $\operatorname{Pic}^m Y$ 上の射影平面束である Pl\"ucker 次数十の三次元多様体。
+$A\in\operatorname{Pic}^m Y$ 上のファイバーは、
+\[
+  K_A=\ker\big(E_o\longrightarrow\Hom(E,A)^\vee\otimes A_o\big)
+\]
+を使った線形平面 $\Gr(2,K_A)$ である。
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+$g=5,n=1$ で一般階数は二である。従って全零点で
+命題\ref{prop:low-repeat-smooth}が適用できる。
+系\ref{cor:low-unstable}で $a=2$ のみが残り、第一の成分は既約で、
+五つの超平面の完全交叉だから次数五、随伴公式から種数一である。
+
+第二の成分は定理\ref{thm:low-repeat-closure}の $Z$ である。
+$\Hom(E,A)$ の次元は二で、$o$ での評価は単射である。
+実際、$\mu(A(-o))<\mu(E)$ なので $\Hom(E,A(-o))=0$ である。
+従って $K_A$ は階数三の束をなし、
+$\dim\ker M_A(U)\ge2$ は $U\subset K_A$ に等しい。
+$Z$ 上の各点で $h(F_U)=7$ であり、第一の成分とは交わらないから、
+全て半安定である。よって定理\ref{thm:low-repeat}から
+該当する $A$ は一意である。
+以上により相対 Grassmannian から $Z$ への射は固有で一対一であり、
+標数零と $Z$ の正規性により同型である。
+最後に命題\ref{prop:low-repeat-class}から
+$[Z]=5(\sigma_1\sigma_2-\sigma_3)=5\sigma_{2,1}$ であり、
+Pieri 則から次数十を得る。
+\end{proof}

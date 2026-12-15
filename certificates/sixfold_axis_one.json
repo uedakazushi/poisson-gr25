@@ -1,0 +1,35 @@
+{
+  "action_size": [
+    1834,
+    560
+  ],
+  "boundary_identity": true,
+  "contraction": 60,
+  "kernel": 96,
+  "pencil_ranks": [
+    117,
+    114,
+    231,
+    120
+  ],
+  "primitive": 45,
+  "quartic": 35,
+  "root_test": [
+    3,
+    [
+      2,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    2
+  ],
+  "vanishing_evaluation": true,
+  "wedge_rank": 371,
+  "wedge_size": [
+    1408,
+    560
+  ]
+}

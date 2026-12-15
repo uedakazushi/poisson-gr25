@@ -1,0 +1,624 @@
+{
+  "by_q": {
+    "4": [
+      {
+        "hn": [
+          [
+            5,
+            3
+          ]
+        ],
+        "dimension": 6,
+        "lengths": [
+          1
+        ],
+        "regular_rank": 6
+      },
+      {
+        "hn": [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "dimension": 5,
+        "lengths": [
+          1,
+          1
+        ],
+        "regular_rank": 4
+      },
+      {
+        "hn": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "dimension": 4,
+        "lengths": [
+          1,
+          2
+        ],
+        "regular_rank": 2
+      },
+      {
+        "hn": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "dimension": 2,
+        "lengths": [
+          2,
+          1
+        ],
+        "regular_rank": 0
+      }
+    ],
+    "3": [
+      {
+        "hn": [
+          [
+            5,
+            4
+          ]
+        ],
+        "dimension": 6,
+        "lengths": [
+          1
+        ],
+        "regular_rank": 6
+      },
+      {
+        "hn": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "dimension": 5,
+        "lengths": [
+          1,
+          1
+        ],
+        "regular_rank": 4
+      },
+      {
+        "hn": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "dimension": 4,
+        "lengths": [
+          2,
+          1
+        ],
+        "regular_rank": 2
+      },
+      {
+        "hn": [
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "dimension": 3,
+        "lengths": [
+          3,
+          1
+        ],
+        "regular_rank": 0
+      }
+    ],
+    "2": [
+      {
+        "hn": [
+          [
+            5,
+            5
+          ]
+        ],
+        "dimension": 6,
+        "lengths": [
+          5
+        ],
+        "regular_rank": 2
+      },
+      {
+        "hn": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "dimension": 1,
+        "lengths": [
+          1,
+          1
+        ],
+        "regular_rank": 0
+      }
+    ],
+    "1": [
+      {
+        "hn": [
+          [
+            5,
+            6
+          ]
+        ],
+        "dimension": 6,
+        "lengths": [
+          1
+        ],
+        "regular_rank": 6
+      },
+      {
+        "hn": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "dimension": 5,
+        "lengths": [
+          1,
+          1
+        ],
+        "regular_rank": 4
+      },
+      {
+        "hn": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "dimension": 4,
+        "lengths": [
+          1,
+          2
+        ],
+        "regular_rank": 2
+      },
+      {
+        "hn": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "dimension": 3,
+        "lengths": [
+          1,
+          3
+        ],
+        "regular_rank": 0
+      }
+    ]
+  },
+  "semistable_q2": [
+    {
+      "blocks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 25,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 17,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "end_dimension": 13,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 11,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          3,
+          2
+        ]
+      ],
+      "end_dimension": 9,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          4,
+          1
+        ]
+      ],
+      "end_dimension": 7,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          5
+        ]
+      ],
+      "end_dimension": 5,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 17,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 11,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "end_dimension": 9,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "end_dimension": 7,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "end_dimension": 5,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 13,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "end_dimension": 9,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          1,
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "end_dimension": 7,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 11,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "end_dimension": 7,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "end_dimension": 5,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 11,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "end_dimension": 7,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "end_dimension": 5,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 9,
+      "occurs": false
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "end_dimension": 7,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "end_dimension": 5,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "end_dimension": 7,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "end_dimension": 5,
+      "occurs": true
+    },
+    {
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "end_dimension": 5,
+      "occurs": true
+    }
+  ]
+}

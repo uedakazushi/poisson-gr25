@@ -6,7 +6,7 @@
 [共通定数退化](fivefold_constant_core.md) により、既知の一般階数4の十九成分はQ000を通り、
 L/V以外の十七個の成分は全定数空間A10を含む。
 [十八次元成分](fivefold_s_zero_component.md) の包含を合わせ、現在の全局所次元は **18≤dim_Q000 P(Y5)≤24**。
-[認証済み205成分](topics/fivefold.md) のうち正確に156個がQ000を通るが、通過成分の全尽性は未決。[新第一16成分](fivefold_e_zero_components.md) はQ000を含まないので、本局所模型だけで全rank4成分は捕捉できない。
+[認証済み211成分](topics/fivefold.md) のうち正確に160個がQ000を通るが、通過成分の全尽性は未決。[新第一16成分](fivefold_e_zero_components.md) はQ000を含まないので、本局所模型だけで全rank4成分は捕捉できない。
 
 ## 現在確定した構造
 

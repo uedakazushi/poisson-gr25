@@ -1,6 +1,22 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.95
+2026-12-15 / v0.96
+
+## 楕円 M 型の葉の数値表
+
+~~~sh
+python scripts/verify_sixfold_elliptic_leaves.py
+~~~
+
+Python 標準ライブラリで [四族の表](../../notes/sixfold_low_leaves.md) を検算する。傾きの区間で可能な階数と次数を列挙し、半安定な場合の分割は二平面の数値判定と自己準同型の次元で比較する。再生成には --write を付ける。傾きの実現、非半安定で二ブロックの場合の存在と非存在、節点と一意復元の証明は原稿による。
+
+## 第1軸の必要条件
+
+~~~sh
+python scripts/verify_sixfold_axis_one.py
+~~~
+
+[作用の核と四次式](../../notes/sixfold_axis_one.md) に関する有理線形代数を検査する。再生成には --write を付ける。有限性と特殊化には [本文](../../papers/sections/sixfold-axis-one.tex) を用いる。二つの残る場合の実在を意味しない。
 
 ## 第2軸の閉軌道、零錐の横断曲線と正則な射影トーラス
 

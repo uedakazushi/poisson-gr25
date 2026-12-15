@@ -1,0 +1,279 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.96
+\subsection{第一軸の安定化行列と四次式の台}
+\label{subsec:sixfold-axis-one}
+
+$V=\C^4$、第一軸 $S$ を $V\oplus\C$ の二ブロックの倍率とする。
+$G=\PGL_5$、$X=\Gr(2,V\oplus\C)$、$I=I_V$、
+$\mathfrak l=\mathfrak{gl}(V)$、$\mathfrak h=\mathfrak{sl}(V)$ と置く。
+$S$ 固定双ベクトルは $r\in\wedge^2\mathfrak l$ で一意に表される。
+実際、$\wedge^2\mathfrak{pgl}_5$ の固定部分には
+$\Hom(V,\C)\wedge\Hom(\C,V)$ がさらに現れるが、
+定理\ref{thm:sixfold-bd-face}の証明にある作用の核の固定部分が
+ここに同型に射影される。双対が二ブロック間の行列単位の交換子であることによる。
+
+第\ref{sec:sixfold-lift-obstruction}節の $b,\delta,R_r$ を
+$\mathfrak l$ に使う。$b\delta=-4$ は $\mathfrak h$ 上での等式である。
+$\tau=\iota_{\tr}$ と置き、
+\[
+ B=br,\qquad D=\tfrac14\tau r,\qquad
+ r=p+q-\tfrac14\delta B+I\wedge D
+\]
+と書く。$p,q$ はそれぞれ
+$\wedge^2 V\otimes\operatorname{Sym}^2V^*$、
+$\operatorname{Sym}^2V\otimes\wedge^2 V^*$ の縮約の核である。
+実際、両空間での縮約は $\mathfrak h$ 上へ全射で、
+$\tau,b$ は出力と入力の対称性から、各縮約を符号を除いて与え、
+一方の空間でだけ相対符号が反転する。
+従って $\ker b\cap\ker\tau$ はこの二つの四十五次元空間の直和である。
+
+\begin{theorem}\label{thm:sixfold-axis-one}
+$\pi=\rho_2r\in\Pois(X)^S$ なら
+\[
+ [D,p]=0,\qquad [B,D]=0,\qquad [B-8D,r]=0 .
+\]
+さらに $p+q$ と $B-8D$ を固定した解は有限個である。
+
+$G\pi$ が閉で安定化群の階数が一なら、次の二場合に限る。
+\begin{enumerate}
+\item $B=8D\ne0$、$[D,q]\ne0$。
+\item $B=D=0$、$p,q\ne0$。
+このとき $[r,r]$ は以下で定める $\operatorname{Sym}^4 V$ の元であり、
+四変数が本質的な四次式を与える。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\paragraph{三重外積と境界。}
+$\partial(X_1\wedge X_2\wedge X_3)=
+\sum_{\mathrm{cyc}}[X_1,X_2]\wedge X_3$ とする。
+$K=\ker(\rho_3:\wedge^3\mathfrak l\to H^0(X,\wedge^3T_X))$ について
+\begin{equation}\label{eq:sixfold-axis-one-kernel}
+\begin{split}
+ \dim K&=96,\qquad\dim\tau K=60,\\
+ \partial T&=2\tau T+\tfrac12\delta b\tau T-\tfrac14 I\wedge b\tau T,
+ \qquad (4+\delta b)\tau T\ \text{は $q$ の空間に属する}\quad(T\in K).
+\end{split}
+\end{equation}
+ここは有理線形代数で検証した。
+\path{scripts/verify_sixfold_axis_one.py} は行列単位の三重外積
+五百六十本を大セルで展開して $1834\times560$ 行列を作り、
+核の全列に対して右辺との差の消滅を調べる。
+最後の主張では、$b,\tau$ が零となることに加え
+$V$ 上で誘導する二次双ベクトルの消滅を調べる。
+これは入力を二つとも $x\in V$ として $p$ 成分を取り出すことに等しい。
+
+$T=[r,r]\in K$ として
+$\partial T=2[B,r]$、$\tau T=8[D,p+q-\delta B/4]$ である。
+$\wedge^2\mathfrak h$ の $\ker b$ 部分へ射影すると
+\[
+ [B-8D,p+q]=0,\qquad [D,p]=0
+\]
+となる。$p+q$ と $Z=B-8D$ を固定すれば、
+Jacobi 方程式の $B$ に関する二次の斉次部分は
+$\rho_3[\delta B,\delta B]/16$ である。実際 $[B,\delta B]=0$ である。
+この斉次方程式には非零解がない。
+もしあれば基底を変えて $B_{01}\ne0$ とし、
+重み $(1,-1,0,0)$ の対角共役と倍率による極限で $E_{01}$ も解となる。
+しかし上の検証器で $\rho_2(\delta E_{01})$ の自己括弧の
+大セルでの非零係数を直接確認できる。
+従って解は無限遠点を持たず有限である。
+$\exp(tZ)$ はこの有限集合に作用するので $[Z,B]=0$、
+従って $[B,D]=[Z,r]=0$ である。
+
+閉軌道なら安定化群は簡約群で、その中での $S$ の中心化群も簡約である。
+$Z\ne0$ なら後者の Lie 代数は $\C I$ を真に含み、階数一に反する。
+同様に $Z=0$ で $D\ne0$ なら $[D,q]\ne0$ を要する。
+
+\paragraph{四次の障害。}
+以下 $B=D=0$ とする。体積形式 $\nu$ を選び、
+$\operatorname{Sym}^4V\hookrightarrow\wedge^3\mathfrak h$ を
+\[
+ u^4\longmapsto
+    \big(\wedge^3(\alpha\mapsto u\otimes\alpha)\big)(\iota_u\nu)
+\]
+で定める。これは $\SL(V)$ 同変で非零だから単射である。
+二平面に制限した三つの共変ベクトルは一次従属だから像は $K$ に入る。
+もう一つ、$\mathfrak h$ の Cartan 三ベクトル $\Omega_4$ も $K$ に入る。
+実際、一般の二平面を $(x,0),(y,1)$ で張り、
+余接空間を $\mathfrak l^*$ へ移すと $x\otimes\alpha+y\otimes\beta$、
+$\alpha x=\beta x=0$ の形になる。これらは同時上三角なので
+$\tr(A[B,C])=0$ である。次元より
+\[
+                    K\cap\ker\tau=\operatorname{Sym}^4 V\oplus\C\Omega_4 .
+\]
+$b r=0$ なので $[r,r]$ は Lie ホモロジーの境界
+$\pm\partial(r\wedge r)$ である。Cartan 三形式は閉で
+$\Omega_4$ 上非零、四次式上は零なので、$[r,r]$ を四次式 $F$ とみなせる。
+$F=0$ なら三角型となり、定理\ref{thm:sixfold-cybe-limit}から
+閉軌道の階数は四となる。
+
+$V^*$ 上の二次双ベクトルは $q$ だけで決まり、これを $Q$ とする。
+$\operatorname{Sym}^4 V$ は $V^*$ 上に単射で作用する。
+例えば $u=e_0$ なら $E_{01}\wedge E_{02}\wedge E_{03}$ の作用は非零である。
+従って $F\ne0$ なら $[Q,Q]\ne0$、特に $q\ne0$ である。
+さらに $Q$ は跡零の作用の外積で $b r=0$ より発散が零だから、
+$Q\wedge Q\ne0$ である。実際 $Q\wedge Q$ の発散は
+符号を除いて $[Q,Q]$ である。
+
+$p=0$ も除外できる。$x\in V$ を固定して
+$A_\alpha=R_r(x\otimes\alpha)$ と書く。
+$q$ のテンソル対称性から
+$A_\alpha x=0$、$\alpha A_\beta=\beta A_\alpha$ である。
+$[r,r]$ の四次式は二入力 $x\otimes\alpha,x\otimes\beta$ による縮約が零なので、
+\[
+ [A_\alpha,A_\beta]=R_r([A_\alpha,x\otimes\beta]+[x\otimes\alpha,A_\beta])=0 .
+\]
+従って $\alpha*\beta=\beta A_\alpha$ は $V^*$ 上の可換結合積である。
+実際、左右乗法が可換だから結合律を満たす。
+各乗法の跡は零、冪も乗法だから全て冪零である。
+一方、$Q(\alpha)$ が非退化なら $x\mapsto\alpha A_\alpha$ は同型であり、
+$x$ を選んで $\alpha*\alpha=\alpha\ne0$ とできて矛盾する。
+
+
+\paragraph{四次式の台。}
+$[r,F]=0$ の制限を使う。写像
+\[
+ \mathfrak l\otimes\operatorname{Sym}^4V\longrightarrow\wedge^4\mathfrak l,
+ \qquad X\otimes f\longmapsto X\wedge f
+\]
+は階数 $371$ である。上の検証器では
+$u^4$ の式を $u$ の単項式で展開し、四重外積の全列の階数を有理数上で取った。
+従って核は、$E_{03}\otimes e_0^4$ が生成する
+最高ウェイト $(5,0,1)$ の既約表現に等しい。
+実際これは核内にあり、Weyl の次元公式で $189=560-371$ 次元である。
+特に核では出力側の五個の $V$ が対称になる。
+$r=\sum X_i\otimes Y_i$ を交代テンソルで書くと
+$\sum X_i\otimes[Y_i,F]$ はこの核に入る。
+従って $\alpha,\beta\in V^*$ に対し
+\[
+ M(\alpha)=R_r(dF_\alpha\otimes\alpha),\quad H(\alpha)=\alpha M(\alpha),
+ \qquad dH_\alpha(\beta)=5\beta M(\alpha).
+\]
+ここで $F$ は $V^*$ 上の四次多項式であり、
+$[Y_i,F](\alpha)=\alpha Y_i dF_\alpha$ を使った。
+
+$U\subset V$ を $dF_\alpha$ の線形包とすると、$F\in\operatorname{Sym}^4U$ である。
+$1\le\dim U\le3$ と仮定し、$\delta_0\in U^\perp$ を任意に取る。
+$M(\alpha+t\delta_0)$ は $t$ の一次以下だから、
+$H(\alpha+t\delta_0)$ の $t^2$ 係数は $\alpha$ に関する全微分が零、
+従って斉次性により零である。
+さらに偏極により任意の $U^\perp$ の方向で $H$ を微分しても
+$t$ 係数は零になる。これから
+\[
+ L_u:=R_r(u\otimes\delta_0)\in\Hom(V,U)\qquad (u\in U)
+\]
+を得る。$U$ 内の積を $L_u w$、右乗法を $J_w u=L_u w$ とする。
+$L_u$ は跡零であり、また
+$\tr J_w=\sum_i\delta_0 Y_i X_i w=-\delta_0(br)w=0$ である。
+後者では $\sum_i\delta_0 Y_i(-) X_i w$ が $V$ 全体でも $U$ に値を取ることが必要である。
+これは、任意の $\gamma\in U^\perp$ と $u\in V$ について
+$\gamma R_r(u\otimes\delta_0)w=-\delta_0 R_r(w\otimes\gamma)u=0$
+となることによる。
+
+$dH$ の式を $\beta,\delta_0$ の二方向で微分して順序を交換し、
+$w\in U$ に作用させると
+\[
+ \beta J_w dF_\alpha
+ =-\beta L_w dF_\alpha-\alpha L_w (d^2F_\alpha)\beta .
+\]
+右辺は $-\alpha L_w dF_\alpha$ の $\beta$ 微分である。
+$U$ の自己準同型 $A$ の $F$ への第 $j$ 因子だけの作用を $A^{(j)}$ と書けば、
+四次式の偏極により
+\begin{equation}\label{eq:sixfold-axis-one-product}
+            J_w^{(1)}F=-\sum_{j=1}^4 L_w^{(j)}F .
+\end{equation}
+特に各 $J_w$ は
+$\mathcal C=\{A\in\End(U): A^{(1)}F=A^{(j)}F\ (1\le j\le4)\}$
+に属する。$\mathcal C$ は可換代数である。
+実際 $A^{(1)}B^{(1)}F$ で二つの作用を順に第二、第三因子へ移すと、
+異なる二因子への作用は交換でき、移動先も自由である。
+これで $AB\in\mathcal C$、$(AB-BA)^{(1)}F=0$ が従い、
+$F$ の台は $U$ 全体だから $AB=BA$ である。
+
+\paragraph{小さい台での積の消滅。}
+$\mathcal C$ の元の一般化固有空間分解 $U=\bigoplus U_i$ では、
+射影も $\mathcal C$ に属するから $F=\sum_i F_i$、$F_i\in\operatorname{Sym}^4 U_i$ となる。
+$w\in U_i$ なら $L_w u=J_u w\in U_i$ である。
+式\eqref{eq:sixfold-axis-one-product}の混合項を見ると
+$j\ne i$ で $L_w|_{U_j}=0$ となる。実際、
+$\sum_k L_w^{(k)} F_j$ は $U_i\otimes\operatorname{Sym}^3 U_j$
+の成分であり、$F_j$ の台は $U_j$ 全体である。
+従って積と二つの跡零条件は各直和因子に分けてよい。
+
+よって $\mathcal C$ の各元が固有値を一つしか持たない場合に帰着した。
+$J_w$ は跡零なので冪零である。
+非零の $J_w$ があるとし、$\mathcal C$ 内の非零冪零元が全て階数一なら、それらは比例する。
+実際 $v\otimes\varphi$ がその一つなら
+$\iota_\varphi F$ は $v^3$ の非零倍であり、像直線は核超平面を決め、逆も成り立つ。
+比例しない二つがあれば和が階数二になってしまう。
+従って $J_w=\psi(w)v\otimes\varphi$ と書ける。
+$L_w=\varphi(w)v\otimes\psi$ なので、$w\in\ker\varphi$ に
+式\eqref{eq:sixfold-axis-one-product}を用いると $\psi(w)=0$ である。
+$\psi$ と $\varphi$ は比例し $L_w=J_w$、
+同式から $5J_w^{(1)}F=0$ となり積は零である。
+
+最後に、階数二の冪零元 $N$ があるなら三次元で
+$Ne_3=e_2,\ Ne_2=e_1,\ Ne_1=0$ とできる。
+$N^{(1)}F=N^{(2)}F$ を係数で書くと
+\[
+ F=a x_1^4+4b x_1^3x_2+4c x_1^3x_3+6c x_1^2x_2^2,\qquad c\ne0
+\]
+となる。ここで $x_i$ は $e_i$ に対応する変数である。
+$N$ の中心化代数は $N$ の多項式なので
+$J_w=\varphi(w)N+\psi(w)N^2$ と書ける。
+$L_{e_1}=0$ から $J_{e_1}=0$、また $\tr L_{e_3}=0$ より $\varphi_2=0$
+（添字は基底での値）となる。
+$L_{e_2}=\varphi_3 N^2$ から $\psi_2=-4\varphi_3$ である。
+$w=e_3$ に式\eqref{eq:sixfold-axis-one-product}を適用して
+$x_1^3x_2$ の係数を比べると
+$4c\varphi_3=-4c\varphi_3-12c\psi_2$ を得る。
+よって $\varphi_3=\psi_2=0$ となり、
+残る $J_{e_3}=L_{e_3}=\psi_3N^2$ も零である。
+
+これで任意の $u\in U$、$\delta_0\in U^\perp$ に対し
+$R_r(u\otimes\delta_0)$ の像は $U$ に入り、$U$ 上で消えることが分かった。
+$V=U\oplus U'$ を選び、$U$ に重み一、$U'$ に重み零を与える。
+$u\otimes\delta_0$ は重み $-1$ の行列全体の双対を張るので、
+$r$ には負の重みの項がない。
+従って極限が存在し、$S$ とこの一径数部分群がともに固定する。
+閉軌道の安定化群の階数一に矛盾するので $\dim U=4$ である。
+\end{proof}
+
+定理\ref{thm:sixfold-axis-one}は必要条件である。
+とくに $D\ne0$ で $q$ が $D$ と可換でない場合、
+また $B=D=0$ で四次の障害が四変数を要する場合の
+階数一の閉軌道の存否はここでは決定していない。
+
+\begin{corollary}\label{cor:sixfold-axis-one-pencil}
+定理\ref{thm:sixfold-axis-one}の第二の場合に生じ得る四次式は
+$\operatorname{Sym}^4 V$ の真の閉部分集合に含まれる。
+また、いかなる基底でも
+\[
+ a\sum_{i=0}^3 x_i^4+b\,x_0 x_1 x_2 x_3
+\]
+の形にはならない。
+\end{corollary}
+
+\begin{proof}
+四次式 $F$ を上の埋め込みによって三ベクトルとみなし、
+$A_F:\wedge^2\mathfrak l\to\wedge^4\mathfrak l$ を $r\mapsto[r,F]$ とする。
+$F=[r,r]\ne0$ なら $\ker A_F\ne0$ が必要である。
+これは小行列式による閉条件である。
+上の二項の基底に対する行列を $A,B$ とする。
+同じ検証器の \texttt{pencil} で、各三ベクトルと行列単位の括弧を展開すると
+\[
+ \operatorname{rank}A=117,\qquad \operatorname{rank}B=114,\qquad
+ \operatorname{rank}(A\ B)=231,\qquad
+ \operatorname{rank}\binom{A}{B}=120
+\]
+となる。検証器では第二項に非零定数倍を用いている。
+従って像が独立で核の交わりが零となり、$ab\ne0$ なら $A_F$ は単射である。
+$a\ne0,\ b=0$ のときは、$\ker A$ の三本の基底が全て
+対角トーラスに固定されることを同じ計算で確認した。
+従って $r$ がこの核に属すれば $[r,r]$ も固定され、第一項とは一致しない。
+最後に $a=0$ なら、第二項の三ベクトルは対角共役不変である。
+実際、四次式の埋め込みには体積形式が入り、四変数の積の指標を打ち消す。
+従って $\ker B$ は対角部分代数の二重外積を含み、六次元だから一致する。
+この上では自己括弧が常に零である。
+\end{proof}

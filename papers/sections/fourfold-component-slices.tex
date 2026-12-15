@@ -1,0 +1,242 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.96
+\section{四様体の三十三成分の共通の判定法と二次の冪零元}
+\label{sec:fourfold-component-slices}
+
+四様体の分類のうち、どの候補が全体の既約成分か、またどの二つも
+異なるかという二つの問いを、同一の手順で検証する。
+前者には次数四までの局所計算、後者には次数二までの大域計算で足りる。
+ここで局所次数、Euler 係数に関する大域次数、Hankel chart の多項式次数は区別する。
+全点の被覆は次数ごとの議論を使う。被覆を必要とするのは
+本節最後の系だけである。
+
+$W=\langle\Theta_0,\ldots,\Theta_{55}\rangle$ を
+式\eqref{eq:intrinsic-fourfold-euler}の双ベクトルの空間とし、
+$G=\operatorname{Aut}(Y_4)$、$H=G\times\mathbb G_m$ とする。
+錐 $X\subset W$ に対して
+\[
+         M_j(X)=\langle x^j:x\in X\rangle\subset\operatorname{Sym}^j W
+\]
+と書く。これは斉次消滅式の空間 $I(X)_j$ の直交補である。
+
+\begin{theorem}\label{thm:fourfold-component-slices}
+表\ref{tab:fourfold-component-slices}の三十三族の閉包は全て
+$\Pois(Y_4)$ の既約成分である。これらの線形包は三十種類であり、
+重複は $\mathcal G_4,\mathcal C_{10,4}$ の組と
+$\mathcal A_{7,\mathrm{dbl}},\mathcal A_{7,\mathrm{cub}},
+\mathcal A_{7,\mathrm{mod2}}$ の組だけである。
+二次の消滅式の空間は三十三個全て異なる。
+\end{theorem}
+
+\paragraph{表示と表の読み方。}
+表の記号を \path{certificates/fourfold_component_slices.json} の
+\texttt{components} のキーとして使う。
+各 \texttt{sample} は Euler 添字と係数の対で標本 $p$ を指定し、
+他の係数は零とする。
+$\mathcal G_4$ は可分解三ベクトルの錐、
+残りの三十二族は $\overline{H(p+E)}$ とする。
+$E$ は次の場合を除いて零である。
+\[
+\begin{array}{c|l}
+ \text{記号}&E\\\hline
+\texttt{C10}&\langle\Theta_7\rangle\\
+\texttt{C11}&\langle\Theta_{46},\ldots,\Theta_{55}\rangle\\
+\texttt{C9}&\langle\Theta_{17}+2\Theta_{41}+\Theta_{45}\rangle\\
+\texttt{Lie}&\langle e\wedge z\rangle\\
+\texttt{Z0},\ldots,\texttt{Z3}&
+       \langle\Theta_{14}-2\Theta_{15}-4\Theta_{31}-2\Theta_{38}\rangle
+\end{array}
+\]
+ここで $e,z$ は Hankel chart の群作用の場である。
+\texttt{C9} では式\eqref{eq:fourfold-R1-cubic-family}の
+$\Psi(1,1,1+2t,1)$ を使う。
+表では $k,r$ が一般の chart 次数と階数、$d$ が成分次元、
+$g,h$ が標本の $G,H$ 軌道次元、$F$ が下記の局所切片の
+極大イデアル進 Hilbert 関数、$m_j=\dim M_j(X)$ である。
+
+\begin{table}[htbp]
+\centering
+\caption{四様体の局所切片と一次・二次の線形包}
+\label{tab:fourfold-component-slices}
+\small
+\setlength{\tabcolsep}{5pt}
+$\begin{array}{ll|rrr|rr|c|rr}
+ X&\text{記号}&k&r&d&g&h&F&m_1&m_2\\\hline
+\mathcal G_4&\texttt{G4}&4&2&16&8&9&(1)&56&1176\\
+\mathcal C_{10,4}&\texttt{C10}&4&4&10&8&9&(1,2,1)&56&1213\\
+D_C&\texttt{DC}&4&4&9&8&9&(1)&36&496\\
+\mathcal E_{9,4}&\texttt{E9}&4&4&9&8&9&(1)&51&1023\\
+C_4^{\mathrm{oo}}&\texttt{C4}&4&4&8&7&8&(1)&40&476\\
+D_A&\texttt{DA}&4&4&8&7&8&(1)&40&570\\
+D_B&\texttt{DB}&4&4&8&7&8&(1)&40&574\\
+\mathcal Q_7&\texttt{Q7}&4&4&7&7&7&(1)&50&714\\
+\hline
+\mathcal C^{(3)}_9&\texttt{C9}&3&4&9&7&8&(1,3,3,3)&43&598\\
+\mathcal C^{(3)}_{8,a}&\texttt{C3\_8\_a}&3&4&8&8&8&(1)&50&799\\
+\mathcal C^{(3)}_{8,b}&\texttt{C3\_8\_b}&3&4&8&7&8&(1)&53&1032\\
+\mathcal C^{(3)}_{7,G}&\texttt{C3\_7\_G}&3&4&7&7&7&(1,1)&46&555\\
+\mathcal C^{(3)}_{7,\mathrm{ng}}&\texttt{C3\_7\_ng}&3&4&7&7&7&(1)&39&548\\
+\hline
+\mathcal C_{11}&\texttt{C11}&2&2&11&7&8&(1,3,1)&37&375\\
+\mathcal C_{7,\mathrm{Lie}}&\texttt{Lie}&2&2&7&6&6&(1)&28&265\\
+\mathcal C_{7,\mathrm{aff}}&\texttt{aff}&2&2&7&7&7&(1)&19&134\\
+Z_0&\texttt{Z0}&2&4&8&6&7&(1)&35&491\\
+Z_1&\texttt{Z1}&2&4&8&6&7&(1)&28&327\\
+Z_2&\texttt{Z2}&2&4&8&6&7&(1)&35&486\\
+Z_3&\texttt{Z3}&2&4&8&6&7&(1)&40&633\\
+C_2^{\mathrm{oo}}&\texttt{C2}&2&4&8&7&8&(1)&21&180\\
+\mathcal C^{(2)}_{8,0}&\texttt{eta0}&2&4&8&7&8&(1)&32&323\\
+\mathcal C^{(2)}_{8,1}&\texttt{eta1}&2&4&8&7&8&(1)&15&106\\
+\mathcal C^{(2)}_{8,2}&\texttt{eta2}&2&4&8&7&8&(1)&30&301\\
+\mathcal Z_8&\texttt{Z8}&2&4&8&8&8&(1,2,2)&29&252\\
+\mathcal N_{7,A}&\texttt{NA}&2&4&7&7&7&(1)&19&134\\
+\mathcal N_{7,B}&\texttt{NB}&2&4&7&7&7&(1)&21&186\\
+\mathcal N_{7,C}&\texttt{NC}&2&4&7&6&7&(1)&25&223\\
+\mathcal N_{7,D}&\texttt{ND}&2&4&7&7&7&(1)&21&169\\
+\hline
+\mathcal A_{7,\mathrm{dbl}}&\texttt{dbl}&1&4&7&7&7&(1,2)&22&177\\
+\mathcal A_{7,\mathrm{cub}}&\texttt{cub}&1&4&7&7&7&(1,2)&22&177\\
+\mathcal A_{7,\mathrm{mod2}}&\texttt{md}&1&4&7&6&7&(1,2)&22&218\\
+\mathcal A_{7,\mathrm{vert}}&\texttt{vt}&1&4&7&7&7&(1,4,5,1)&18&122\\
+\end{array}$
+\end{table}
+
+\begin{proof}
+\paragraph{下界。}
+各族は既約である。可分解な場合は Euler 式から
+$\iota_\pi\nu=f^3d(g/f)\wedge d(h/f)$ となるので Poisson である。
+他の族では $p$ と $E$ の基底の全相互括弧が零であることを確かめる。
+各標本において
+\[
+       T=\g p+\C p+E,\qquad \dim T=d
+\]
+を得る。可分解な場合だけは $E$ として
+$\mathrm{Mat}_{3,8}\to W$ の三次小行列式写像の標本での微分像を取る。
+標本行列は
+\[
+ \begin{pmatrix}
+ 1&0&0&1&2&3&4&5\\0&1&0&2&3&5&7&11\\0&0&1&3&5&7&11&13
+ \end{pmatrix}.
+\]
+従って実際の族の微分により局所次元は $d$ 以上である。
+一般次数は次数のフィルトレーションの不変性と各表示の最高次数から分かる。
+階数四は標本で Pfaffian が非零であること、階数二は
+可分解性または $p+E$ 上で Pfaffian が恒等的に消えることを使う。
+
+\paragraph{上界。}
+$B(u,v)$ を Schouten 括弧とし $J=B(p,-)$ と置く。
+$W=T\oplus N\oplus A$ と分ける。ただし $T\oplus N=\ker J$ とする。
+切片 $p+N+A$ で $N$ の座標を $x$、次数一の対応する元を $u_1(x)$ とし、
+三ベクトル空間を $\im J$ とその補空間に分け、前者への射影を $P$ とする。
+$u_j\in A$、$j\ge2$ として、次数の低い方から
+\[
+    b_j=\sum_{i=1}^{j-1}B(u_i,u_{j-i}),\qquad
+    u_j=-\tfrac12(J|_A)^{-1}P b_j
+\]
+と置く。これは像方向の方程式を形式的に解いた解であり、
+残る全形式方程式は $\sum_{j\ge2}(1-P)b_j=0$ となる。
+
+この残余式の座標の生成イデアルを $I$、変数イデアルを $\mathfrak m$ とする。
+次数 $s$ までの残余式に次数 $s-2$ 以下の全単項式を掛けて
+$\mathfrak m^{s+1}$ を法として行列を作る。
+$s=2,3,4$ と順次進めると、全ての標本で、遅くとも $s=4$ に
+全 $s$ 次単項式がその行空間に入る。$N=0$ ではこの計算は不要である。
+従って $\mathfrak m^s\subset I+\mathfrak m^{s+1}$ となり、
+中山の補題で $\mathfrak m^s\subset I$ である。各段の余次元の差が
+表の $F$ を与える。特に切片の局所次元は零である。
+切片は $d$ 個の一次式で切ったので、全局所次元は高々 $d$ となる。
+下界と合わせて各閉包が全成分である。
+この議論で指定切片の長さを直ちに一般重複度とはしない。
+
+\texttt{C10}, \texttt{C9} の直線はそれぞれ既出の
+$L_6$、$\Psi$ の全表示に含まれ、その全表示も既約な Poisson 族である。
+従って飽和閉包はここで得た全成分に一致する。
+他の線形族についても、\texttt{Z0} から \texttt{Z3} では
+$p$ と追加方向で対応平面を張り、\texttt{C11} では $p\in E$、
+\texttt{Lie} では $h$ によるトーラスで倍率を実現できる。
+$E=0$ で $g=h$ のときは $G$ 飽和閉包だけで同じ全成分を得る。
+
+\paragraph{二次までの計算。}
+$G$ は連結なので、$M_j(X)$ は
+$\operatorname{Sym}^j\langle p,E\rangle$ を含む最小の
+$\g$ 安定部分空間である。実際、純冪は偏極により対称冪を張り、
+$\g$ 安定な部分空間の安定化群は $G$ の Lie 代数全体を含む。
+$h,z$ の同時重みに分け、残る作用は
+$\partial_a,e,f$ で生成できるので、この三つの作用で線形包を閉じる。
+可分解な場合は $\Theta_0^j$ から始め、八つの切断の空間の
+下三角冪単群の単純根七方向で閉じる。その射影軌道は
+$\Gr(3,8)$ の大セルなので十分である。
+
+表の次元を得た後、次元の同じ二空間ごとに基底を合わせた階数を調べる。
+一次の重複は定理の二組だけとなる。二次で次元が等しいのは
+$\mathcal N_{7,A},\mathcal C_{7,\mathrm{aff}}$ と
+$\mathcal A_{7,\mathrm{dbl}},\mathcal A_{7,\mathrm{cub}}$ の二対だけであり、
+いずれも基底を合わせると階数が増す。従って三十三成分は相異なる。
+
+\paragraph{再計算。}
+\path{scripts/verify_fourfold_component_slices.py} は
+Euler 式から直接すべての chart 多項式を作る。
+四つの三重添字の係数を全て残し、括弧の三百二十四行、
+行階数百二十八を再計算する。
+線形消去では Euler 添字の順に像基底を選び、
+核の関係ベクトルを得た順に $T$ で簡約して $N$ を取る。
+$A$ は像基底の選択時の Euler 列で張る。
+余域のピボットは三重添字、続いて chart 単項式を変数添字の昇順列で表した
+辞書順で選ぶ。ピボット位置に成分がない空間が像の補空間となる。
+以上と以下の計算は全て有理数上であり、Python 標準ライブラリだけを使う。
+\end{proof}
+
+\begin{corollary}\label{cor:fourfold-seven-nilpotent-quadrics}
+全 Jacobi イデアルを $J_{\mathrm P}$ とすると
+\[
+ \dim(\sqrt{J_{\mathrm P}})_2=135,\qquad
+ \mathcal N_2=(\sqrt{J_{\mathrm P}})_2/(J_{\mathrm P})_2
+ \simeq\operatorname{Sym}^2\C^2\oplus(\C^2)^{\oplus2}
+ \quad (\SL_2\text{ 表現として}).
+\]
+並進 Lie 代数による $\mathcal N_2$ の像の和は二次元である。
+さらに、成分の一般点 $p$ で
+\[
+          \mathcal N_2\longrightarrow T_p\Pois(Y_4)^*,
+                \qquad [Q]\longmapsto dQ_p|_{T_p\Pois(Y_4)}
+\]
+の階数は $\mathcal C^{(3)}_{7,G}$ で一、他の三十二成分では零である。
+\end{corollary}
+
+\begin{proof}
+定理\ref{thm:fourfold-full-reduced-classification}の全点被覆から、
+$(\sqrt{J_{\mathrm P}})_2$ は三十三個の $M_2(X)$ の和の直交補である。
+この和の次元は $1461$ なので $1596-1461=135$ を得る。
+Jacobi の百二十八行の独立な組をこの直交補の基底に延長する。
+追加する二次式の各項を $z_i z_j$ と書いて、二つの Euler 列の
+chart 次数の和と $\mathcal L_h$ 重みの和を取ると、多重度込みで
+\[
+                (4,-2),(4,0),(4,2),
+                (5,-1)^{\times2},(5,1)^{\times2}
+\]
+となる。ここで $z_i$ は Euler 係数である。
+重み指標から表示の分解を得る。
+四つの並進による微分を Jacobi 式に加えると階数は百三十となる。
+七式の係数は証明書の \texttt{nilpotent\_quadrics} に
+$(i,j,c)$ を $c z_i z_j$ として収録した。
+
+最後の写像は Jacobi 式の微分が接空間で消えるため定義できる。
+$F=(1)$ の標本は正則で、そこでの成分は一般に被約である。
+残るうち $E=0$ の場合、標本の $H$ 軌道が稠密であるから、
+標本で全接基底に七式の微分を代入した行列の階数を取ればよい。
+唯一の非零は表の \texttt{C3\_7\_G} の一である。
+
+\texttt{C9}, \texttt{C10} では、各 $Q$ に対して
+$dQ_u(v)$ が $[u,v]$ の係数の線形結合となることを
+$u\in\langle p,E\rangle,\ v\in W$ の双線形式として確認した。
+\texttt{C11} では
+$u=t_0p+\sum_{i=1}^4t_i\Theta_{45+i}$ とする。
+この表示と群作用の微分像は $u=p$ で十一次元なので、飽和は稠密である。
+$t$ に関する一次式を成分とする $v(t)$ に対し
+\[
+                   [u,v]=0,\qquad dQ_u(v)=0\quad(\text{七式全て})
+\]
+の二次係数を取る。これらは $5\cdot56$ 個の未知係数に関する一次方程式である。
+解の $t=(1,0,0,0,0)$ での値は十四次元を張る。
+同点での全接次元も十四であるから、一般点でも全接方向が七式の微分で消える。
+\end{proof}

@@ -1,6 +1,6 @@
 # 第90平面の Lie 代数の三型と第89平面の複体
 
-2026-12-15 / v0.90
+2026-12-15 / v0.96
 
 [九十一平面](fivefold_projective_planes.md)のうち最後の二枚について、一般点の直線安定化群の極大トーラスが一次元で、その直線への作用が非自明となる全 Poisson 既約成分を考える。二組のシンプレクティック対を交換したチャートで扱う。
 
@@ -35,7 +35,7 @@ $$
 
 チャートの $(d,e)$ 平面上の階数3の Lie algebroid となり、アンカーが零のものを除ける。また、三方向の並進、五つの重み4の双ベクトル、三方向の三ベクトルからなる複体が中央で完全になる必要がある。二つの微分の階数は $(2,3)$ または $(3,2)$ である。
 
-以上は一般点に対する必要条件である。第90平面は後続の [指標 p₀・p₁](fivefold_plane_open.md) と [指標 p₂・p₃](fivefold_plane_closed.md) で決定した。第89平面が残る。
+以上は一般点に対する必要条件である。第90平面は後続の [指標 p₀・p₁](fivefold_plane_open.md) と [指標 p₂・p₃](fivefold_plane_closed.md) で決定した。第89平面も [三次の例外](fivefold_plane_fermat_fibers.md)、[二次](fivefold_plane_quadratic.md)、[高々一次](fivefold_plane_affine.md) を合わせて確定した。
 
 ## 再現
 

@@ -1,6 +1,14 @@
 # 四様体の再現手順
 
-2026-12-14 / v0.70
+2026-12-15 / v0.96
+
+## 全成分の相異性と二次消滅式
+
+~~~sh
+python scripts/verify_fourfold_component_slices.py
+~~~
+
+Python 標準ライブラリだけで [全33成分](../../notes/fourfold_component_slices.md) の表示、切片による次元の上界、二次消滅式とその相異性を検算できる。再生成には --write を付ける。全点の被覆を使う箇所は [証明案内](../../papers/fourfold-proof-guide.md) を参照。
 
 ## v0.70 の追加検査
 
