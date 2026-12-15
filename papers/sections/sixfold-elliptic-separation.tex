@@ -1,0 +1,172 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.92
+\subsection{全閉路の異なる成分の交わり}
+\label{subsec:f-elliptic-separation}
+
+\begin{theorem}\label{thm:f-elliptic-separation}
+定理\ref{thm:f-elliptic}の相異なる二成分の共通点は全て不安定である。
+すなわちそのアフィン $G$ 軌道閉包は零を含む。
+また式\eqref{eq:f-elliptic-M}で滑らかな楕円曲線から得る全点で、
+非零倍率を掛けても双ベクトルの全安定化群は $H_N$ である。
+\end{theorem}
+\begin{proof}
+二成分は $G$ 不変な閉集合だから、非零閉軌道の一致を除けばよい。
+定理\ref{thm:f-elliptic-invariants}のリストを比較する。
+
+\paragraph{$M$ 型での固有直線の内在性。}
+$\g=\mathfrak{sl}_N$ 上の交代形式 $\omega(x,y,z)=\tr(x[y,z])$ を用いる。
+跡形式に関して自己随伴な作用素 $D'$ に対する線形写像
+\[
+       D'\longmapsto
+       \omega(D'x,y,z)+\omega(x,D'y,z)+\omega(x,y,D'z)
+\]
+は単射である。実際、核に入れば
+\[
+                 D'[x,y]+[D'x,y]+[x,D'y]=0.
+\]
+対角元二つで比較して、$D'h$ の根 $\alpha$ 成分は
+$c_\alpha\alpha(h)E_\alpha$ と書ける。
+$\alpha+\beta$ が根になるように $\beta$ を取る。
+$h,E_\beta$ の式の $\alpha+\beta$ 成分を取ると、
+$(D'E_\beta)_{\alpha+\beta}$ に掛かる $\alpha+2\beta$ と
+$c_\alpha$ に掛かる $\alpha$ は独立なので $c_\alpha=0$ である。
+よって対角部分は保たれる。さらに $h,E_\beta$ の式より
+\[
+ D'E_\beta=u_\beta E_\beta+v_\beta E_{-\beta},
+                 \qquad \beta(D'h)=-2u_\beta\beta(h).
+\]
+$\alpha,\beta,\alpha+\beta$ に対する $u$ は後式から同じである一方、
+$E_\alpha,E_\beta$ の式から三つの和が零で $v_{\alpha+\beta}=0$ となる。
+全ての根がこの形であり、単射性が従う。
+
+$R$ を式\eqref{eq:f-elliptic-M}の作用素とする。
+三形式 $\sum_{\mathrm{cyc}}\omega(Rx,Ry,z)$ は上の写像でのある $D'$ の像であり、
+$2D'+R^2$ は $U_{a,b}$ 上で
+\[
+             (-\pi\mathrm i)^{-2}\wp\left(\frac{a\tau-qb}{N}\right)
+\]
+を固有値に持つ。実際、この式で $D'$ を定めれば偶性から自己随伴であり、
+三つの添字の和が零のときは式\eqref{eq:f-elliptic-addition}から
+所要の三形式が得られる。和が非零なら $\omega$ の値は零である。
+倍率を変えれば $2D'+R^2$ にはその二乗が掛かる。
+
+従って二つの滑らかな表示を移す共役は $2D'+R^2$ の固有空間を移す。
+$\wp$ の各ファイバーは符号の対なので、これらは添字 $u,-u$ の二直線の和、
+または $u=-u$ なら一つの直線である。二直線の場合にも、
+その和の中で $\tr(x^2)=0$ がまさに二直線を切り出す。
+従って全ての固有直線 $\C U_{a,b}$ の集合が保たれる。
+行列の積とスカラー交換子から、添字への作用は $\SL_2(\Z/N)$ に属する。
+ここで定理\ref{thm:sixfold-interior-cycles}の復元は滑らかな全ての格子に対し
+適用できるから、二つの表示の $q$ は同じである。
+特に一点を固定する場合、各添字は自分またはその負に移る。
+二つの標準基底とその和を見れば、線形写像は $\pm I$ である。
+$-I$ は非零の $R$ を反転するので除かれる。従って安定化元は各直線を固定する。
+これは $G$ において $D,S$ の双方と可換ということであり、
+中心化群は $H_N$ である。
+
+尖点は正次元安定化群を持つので滑らかな表示とは移り合わない。
+尖点同士を移す変換は、安定化群の単位成分を比較すれば $T$ を正規化する。
+定理\ref{thm:f-all}の空集合の場合から基点間では回転、
+または逆順と符号の変更だけを考えればよい。
+回転は $q$ を保つ。逆順 $i\mapsto-i$ は表\eqref{eq:two-ray-table}の
+$M_{i,i+q}$ を符号を除いて $M_{-i-q-1,-i-1}$ に移し、
+やはり $q$ を保つ。これで $M$ 型同士の比較が終わる。
+
+\paragraph{交換作用素による四次不変式。}
+奇数 $N$ とする。$R$ に対応する括弧核への持上げ
+$r\in\End(\C^N)^{\otimes 2}$ を二重テンソル積上の作用素と見て、
+右から交換作用素 $P_{12}$ を掛ける。
+$rP_{12}$ の第二因子を跡形式で縮約して得る
+$\End(\C^N)$ 上の作用素を $\widetilde R$、
+$\widetilde p_4=\tr(\widetilde R^4)$ と置く。
+これは $G$ 不変な四次式である。
+全ての $\mathcal C(q)$ では $\widetilde p_4=p_4$ となるが、
+$\mathcal B_N$ では $p_2$ と $\widetilde p_4-p_4$ の同時消滅は
+商の原点を与えることを示す。
+
+尖点での計算方法を明記する。
+$B_1(a)=1-2a/N$（$1\le a<N$）、$B_1(0)=0$ とし、
+$c_b=c(\xi^{-b})$（$b\ne0$）、$c_0=0$ とする。
+根 $E_{i,i+a}$ 上の $R$ の値が $B_1(a)$ なら、
+$\widetilde R$ の対角 $D^b$ 上の値は $-c_b$ になる。
+実際、$E_{ij}\otimes E_{ji}$ は右からの交換で
+$E_{ii}\otimes E_{jj}$ となり、
+$\sum_a B_1(a)\xi^{ab}=-c_b$ である。
+逆に $D^b$ 上での値 $c_{jb}$ は
+$E_{i,i+a}$ 上の $-B_1(a/j)$ に移る（$j$ は法 $N$ の単元）。
+従って $M$ 型の尖点では $R$ と $\widetilde R$ の四乗の跡が等しい。
+定理\ref{thm:f-elliptic-invariants}より四次不変式は
+$p_4$ の倍数だけであり、尖点で $p_4\ne0$ だから恒等式を得る。
+
+次に式\eqref{eq:f-elliptic-B}の二つの尖点での
+$\widetilde p_4$ を前節と同じ規約で $\widetilde P_E,\widetilde P_A$ と書く。
+$D^b$ 上の $R$ の固有値は
+$E$ で $2c_b-c_{2b}$、$A$ で $c_{b/2}+c_b$ となる。
+後者は $U_{a,2b}$ の添字に直したことによる。
+従って前節の $S_4$ を使うと
+\[
+\begin{aligned}
+ \widetilde P_E&= S_4+2N\sum_{a=1}^{(N-1)/2}(3B_1(a)-2)^4,\\
+ \widetilde P_A&=16S_4+2N\sum_{a=1}^{(N-1)/2}(3B_1(a)-1)^4.
+\end{aligned}
+\]
+実際、$E$ では根のずれを $2a$ と書いて
+$2B_1(2a)-B_1(a)$、$A$ ではずれを $a$ と書いて
+$B_1(2a)+B_1(a)$ の四乗を足せばよい。
+展開して
+\[
+ 4(\widetilde P_A-P_A)-(\widetilde P_E-P_E)
+                =\frac{(N^2-1)(N^4-11N^2+42)}{N^2}\ne0
+\]
+を得る。従って $\widetilde p_4-p_4$ は $p_2^2$ の倍数でなく、
+$p_4$ と $p_2^2$ の線形結合での $p_4$ 係数は非零である。
+よって $M$ 型と $\mathcal B_N$ の共通点では
+$\mathcal B_N$ の二つの商座標がともに零であり、結論が従う。
+\end{proof}
+
+
+\begin{corollary}\label{cor:f-elliptic-stability}
+式\eqref{eq:f-elliptic-B}でも滑らかな楕円曲線から得る全点の安定化群は有限である。
+従って定理\ref{thm:f-elliptic}の各成分の半安定点のうち安定でないものは、
+ちょうど対応する尖点の基点の非零倍をアフィン軌道閉包に持つものである。
+これらは全て定理\ref{thm:f-all}の範囲に入る。
+\end{corollary}
+
+\begin{proof}
+奇数 $N$ で式\eqref{eq:f-elliptic-B}を取り、
+$R,\widetilde R$ の双方で正規化の共通因子 $1/(-\pi\mathrm i)$ を略す。
+$W_u$、$u\ne0$ 上の $\widetilde R$ の固有値は
+\[
+       \frac1N\sum_{x\ne0}\xi^{2[x,u]}B(z_x)=-2C(2z_u)+C(z_u+L)
+\]
+である。実際、第一式は $rP_{12}$ の積から従う。
+補題\ref{lem:f-half-fourier}の証明で $y\to0$ とすれば
+\[
+       \frac1N\sum_{x\ne0}\xi^{2[x,u]}C(z_x)=-C(2z_u)
+\]
+となる。これは $K(-2z_u,Ny)$ の定数項が $C(-2z_u)$ であることによる。
+$C(2z_x)$ の変換には $x\mapsto 2x$ を使う。最後に同補題の証明から
+\[
+ \frac1N\sum_x\xi^{2[x,u]}C(z_x+L)
+        =-K(L,2z_u)=-C(z_u)-C(z_u+L)+C(2z_u).
+\]
+最後の等号は右辺の非正則項が相殺し、両辺の留数と奇性が一致することから従う。
+従って $3R+2\widetilde R$ の固有値は次の楕円関数の値である。
+\[
+                     f(z)=3C(z)-C(2z)-C(z+L).
+\]
+非正則部分は消え、極は $Y[2]$ の四つの単純極である。
+
+安定化 Lie 代数は $H_N$ 不変だから、零でなければある $W_v$、$v\ne0$ を含む。
+$\operatorname{ad} W_v$ は $3R+2\widetilde R$ と可換であり、
+$[v,u]\ne0$ のとき $[W_v,W_u]$ は $W_{v+u}$ の非零倍である。
+従って $f(z_u)=f(z_u+z_v)$ となる。
+$v$ の位数を $m$ とすれば該当する $u$ は $N^2(1-1/m)>8$ 個ある。
+差の極は高々八個で全て単純だから、差は恒等的に零となる。
+しかし奇数位数の非零点による平行移動は極集合を保たない。これは矛盾である。
+
+これで前定理と合わせて滑らかな表示は全て安定となる。
+安定化群が有限な閉軌道は最大次元であるから、他の軌道の境界には入らない。
+定理\ref{thm:f-elliptic-invariants}のリストに残る非零閉軌道は
+正次元安定化群を持つ尖点だけであり、結論が従う。
+\end{proof}

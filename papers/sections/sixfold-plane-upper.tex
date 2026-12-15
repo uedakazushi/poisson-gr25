@@ -1,0 +1,80 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.92
+\subsection{第86・87平面の九つの開軌道から得る七つの六様体軌道}
+\label{subsec:sixfold-plane-upper}
+
+定理\ref{thm:sixfold-plane-lower}に定理\ref{thm:fivefold-plane-upper}の
+二点を加える。記号 $Q_{ij},\ell,s_L,\mu$ は前者に従う。
+
+\begin{theorem}\label{thm:sixfold-plane-upper}
+$D^{86}_5$ の開軌道の点は六様体に延長できない。
+$D^{87}_4$ の開軌道の点では全延長ファイバーは被約二点であり、
+$v_{87}$ の場合の両延長は
+\[
+        \pi_u=s_Lv_{87}+u\,\mu(6Q_{23}+Q_{34},\ell),
+        \qquad u=1,5
+\]
+である。ともに一般階数四で、六様体での点安定化群は $\mathbb G_a$ である。
+二点は $\PGL_5$ と非零倍率を許しても互いに異なる。
+従って九つの五様体開軌道からは、
+延長不能が四軌道、一点に延長するものが三軌道、二点に延長するものが二軌道で、
+六様体ではちょうど七軌道が得られる。
+\end{theorem}
+
+\begin{proof}
+補正行列として
+\[
+       B_{86}=\tfrac35Q_{12}+\tfrac1{10}Q_{13}+Q_{24},\qquad
+       B_{87}=6Q_{23}+Q_{34}
+\]
+を取ると、$B_{86}\omega=N_{86}/10$、$B_{87}\omega=-N_{87}$ である。
+定理\ref{thm:sixfold-cut-obstruction}の線形条件の核は
+各々 $B_n,Q_{22}$ の二列で、全候補は
+$s_Lv_n+\mu(uB_n+vQ_{22},\ell)$ と書ける。
+Jacobi 式の全係数の辞書式標準基底は順に
+$1$ および $u^2-6u+5,v$ となる。
+両解で大セルの Pfaffian は零、制限の一般階数は四である。
+
+両解で六様体上の点安定化 Lie 代数は $N_{87}$ で張られる。
+定理\ref{thm:sixfold-plane-lower}の証明と同じく $T=tN_{87}$ として
+全ての Poisson 超平面を求める。
+十列行列の最後の不変因子の根と、対応する核の生成元は順に
+\[
+\begin{array}{c|ccc}
+  &\ell&p_{01}&p_{04}-p_{02}/6\\\hline
+ u=1&-4&16&36\\
+ u=5&-20&20&40
+\end{array}
+\]
+である。どの根でも核は一次元で、各交代行列 $L$ について
+$T^{\mathsf T}L+LT=0$ が成立する。
+従って両解とも滑らかな Poisson 超平面は $\ell$ だけである。
+
+よって両解の間の同値を与える元は、倍率を許しても $\ell$ を保つ。
+$\ell$ の安定化群を制限で $G$ と同一視すると、候補は $H_{v_{87}}$ に限られる。
+この群は $G_{v_{87}}=\mathbb G_a$ と
+指定トーラスに逆倍率を添えた部分群とで生成される。
+実際、トーラスの直線上の指標は全射である。
+従って連結で、延長ファイバーの二点を各々固定する。
+これで両解の相異性および全点安定化群が従う。
+前の五延長は滑らかな Poisson 超平面で別の五様体軌道に制限されるため、
+ここで得た二点とも同値にならない。
+\end{proof}
+
+検証器 \path{scripts/verify_sixfold_plane_upper.py} は
+\path{certificates/fivefold_plane_upper.json} の二代表から
+\path{certificates/sixfold_plane_upper.json} を再計算する。
+
+
+\begin{corollary}\label{cor:sixfold-finite-extension-null}
+滑らかな超平面切断上で、非零 Poisson 構造の直線を保ち
+その直線に非自明に作用するトーラスがあるとする。
+固定延長ファイバーが点集合として有限ならば、全ての延長は
+六様体の不安定零錐に属する。特に上記の七軌道は全て零錐に入る。
+\end{corollary}
+\begin{proof}
+超平面を保つ群に移したトーラスに、直線上の指標の逆数を倍率として添える。
+この連結群は固定延長ファイバーに作用するので各点を固定する。
+従って倍率を除いたトーラスは、全ての延長に対し元と同じ指標で作用する。
+その指標が正となる余指標を取れば零に収縮する。
+\end{proof}

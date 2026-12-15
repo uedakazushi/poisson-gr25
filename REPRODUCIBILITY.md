@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.91
+2026-12-15 / v0.92
+
+[六様体の三つの固定部分](docs/reproduction/sixfold.md)、[五様体の二つの尽性検査](docs/reproduction/fivefold.md)、[固定延長](docs/reproduction/linear-sections.md) で計六件の証明書を再生成・照合した。軌道閉包と大域成分の比較は [本文](papers/sections/sixfold-regular-axes.tex) による。[任意 N の楕円関数と低階数](notes/sixfold_cyclic_two.md) は数学的証明による。有限例の数値検算はその証明とは区別する。
 
 [六様体の一組の根と三重ブロック](docs/reproduction/sixfold.md)、[五様体の七成分と Lie 代数による絞り込み](docs/reproduction/fivefold.md)、[七つの開軌道からの全延長](docs/reproduction/linear-sections.md) の計五件の証明書を再生成し、通常実行でも照合した。巡回境界での森は 5≦N≦8 で既存の証明書と比較し、閉路は 5≦N≦10 で独立に列挙した。任意の N≧5 での最大階数の積分と周期の議論は [本文](papers/sections/sixfold-cyclic-integration.tex) による。
 

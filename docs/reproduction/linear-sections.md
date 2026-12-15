@@ -1,6 +1,13 @@
 # 線形切断・延長問題の再現手順
 
-2026-12-15 / v0.91
+2026-12-15 / v0.92
+
+## 第86・87平面の追加二軌道
+
+    python scripts/verify_fivefold_plane_upper.py
+    python scripts/verify_sixfold_plane_upper.py
+
+上から順に通常実行で照合する。再生成には各行に --write を付ける。[九つの開軌道からの延長](../../notes/sixfold_plane_upper.md) のうち追加の二点の補正空間、全 Jacobi イデアル、各延長の Poisson 超平面を確認する。
 
 ## 第86・87平面の七つの開軌道
 

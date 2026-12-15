@@ -1,6 +1,16 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.91
+2026-12-15 / v0.92
+
+## 二次元トーラスの重複ブロックと正則な一次元トーラス
+
+~~~sh
+python scripts/verify_sixfold_221_exhaustion.py
+python scripts/verify_sixfold_311_closed.py
+python scripts/verify_sixfold_regular_axes.py
+~~~
+
+各検証器をリポジトリ直下で実行し、同名の JSON（先頭の verify_ を除く）と照合する。再生成は各行の末尾に --write を加える。SymPy、python-flint、Singular を用いる。[二重ブロック](../../notes/sixfold_221_exhaustion.md) では規格化後の消滅式と標準項上の振幅、[三重ブロック](../../notes/sixfold_311_closed.md) では発散の差、行列の階数と三次式の制約、[正則な軸](../../notes/sixfold_regular_axes.md) では1064通りの規格化と零錐での被覆・横断変形を検証する。極大トーラスの共役性、閉軌道の判定、一般点での排除は原稿の議論を用いる。
 
 ## 閉軌道からの被覆と二平面の巡回境界
 

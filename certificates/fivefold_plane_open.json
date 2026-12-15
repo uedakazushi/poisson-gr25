@@ -1,0 +1,624 @@
+{
+  "equalities": [
+    [
+      "s0_3_6.0",
+      "s0_3_6.1"
+    ],
+    [
+      "s0_3_6.2",
+      "s0_3_6.3"
+    ],
+    [
+      "f1_16.0",
+      "f1_23_1.0"
+    ]
+  ],
+  "records": {
+    "f0_1.0": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 1,
+      "shifts": [],
+      "status": "component"
+    },
+    "f0_10.1": {
+      "dimension": 15,
+      "shifts": [
+        2,
+        4
+      ],
+      "status": "family_arc"
+    },
+    "f0_16.0": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 1,
+      "shifts": [],
+      "status": "component"
+    },
+    "f0_17.2": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        1
+      ],
+      "shifts": [
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "f0_17.3": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        0,
+        1
+      ],
+      "shifts": [
+        0,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "f0_17.4": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 1,
+      "shifts": [],
+      "status": "component"
+    },
+    "f0_2.0": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        1,
+        0
+      ],
+      "shifts": [
+        0,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "f0_22.1": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        0,
+        1
+      ],
+      "shifts": [
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "f0_23_20.0": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        1,
+        0
+      ],
+      "shifts": [
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "f0_3.0": {
+      "dimension": 15,
+      "evaluation": 10,
+      "length": 2,
+      "recurrence": 3,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "f0_4.1": {
+      "dimension": 14,
+      "evaluation": 7,
+      "length": 3,
+      "shifts": [
+        0,
+        2
+      ],
+      "status": "component"
+    },
+    "f0_4.2": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "shifts": [
+        0,
+        2,
+        4
+      ],
+      "status": "orbit_arc"
+    },
+    "f0_8.2": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "shifts": [
+        0,
+        2,
+        4
+      ],
+      "status": "orbit_arc"
+    },
+    "f1_10.0": {
+      "dimension": 14,
+      "evaluation": 9,
+      "length": 1,
+      "shifts": [],
+      "status": "component"
+    },
+    "f1_11.0": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        1
+      ],
+      "shifts": [
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "f1_11.1": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 1,
+      "shifts": [],
+      "status": "component"
+    },
+    "f1_16.0": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 1,
+      "shifts": [],
+      "status": "component"
+    },
+    "f1_18.1": {
+      "degree": 2,
+      "dimension": 14,
+      "direction": [
+        0,
+        5,
+        1
+      ],
+      "shifts": [
+        0,
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "f1_20.1": {
+      "degree": 2,
+      "dimension": 14,
+      "direction": [
+        0,
+        12552,
+        -349
+      ],
+      "shifts": [
+        0,
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "f1_23_1.0": {
+      "dimension": 14,
+      "evaluation": 9,
+      "length": 1,
+      "shifts": [],
+      "status": "component"
+    },
+    "f1_5.0": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        1
+      ],
+      "shifts": [
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "f1_7.0": {
+      "dimension": 15,
+      "evaluation": 9,
+      "length": 2,
+      "recurrence": 6,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "h0_11.0": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        4,
+        0,
+        -21,
+        0,
+        0
+      ],
+      "shifts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "h0_2.1": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        1,
+        0
+      ],
+      "shifts": [
+        0,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "h0_3.1": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shifts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "h0_7.3": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "shifts": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "h0_8.2": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 2,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "h1_0.0": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "shifts": [
+        0,
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "h1_1.0": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "shifts": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "status": "orbit_arc"
+    },
+    "h1_3.0": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "shifts": [
+        0,
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "h1_3.1": {
+      "dimension": 14,
+      "evaluation": 8,
+      "length": 3,
+      "shifts": [
+        2,
+        2
+      ],
+      "status": "component"
+    },
+    "h1_5.0": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "shifts": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "status": "orbit_arc"
+    },
+    "h1_5.1": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        1,
+        0
+      ],
+      "shifts": [
+        0,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "s0_0.0": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        1,
+        0
+      ],
+      "shifts": [
+        2,
+        4
+      ],
+      "status": "orbit_arc"
+    },
+    "s0_0.1": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "shifts": [
+        0,
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "s0_0.2": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        1
+      ],
+      "shifts": [
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "s0_0.3": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 1,
+      "shifts": [],
+      "status": "component"
+    },
+    "s0_0.5": {
+      "degree": 1,
+      "dimension": 14,
+      "direction": [
+        1
+      ],
+      "shifts": [
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "s0_0.6": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 4,
+      "shifts": [
+        0,
+        2
+      ],
+      "status": "component"
+    },
+    "s0_1.7": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        1
+      ],
+      "shifts": [
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "s0_2.0": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        1
+      ],
+      "shifts": [
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "s0_2.1": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 1,
+      "shifts": [],
+      "status": "component"
+    },
+    "s0_2.2": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 2,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "s0_2.3": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 3,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "s0_2.5": {
+      "degree": 2,
+      "dimension": 14,
+      "direction": [
+        1
+      ],
+      "shifts": [
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "s0_2.6": {
+      "dimension": 15,
+      "shifts": [
+        2
+      ],
+      "status": "family_arc"
+    },
+    "s0_3_6.0": {
+      "dimension": 14,
+      "evaluation": 9,
+      "length": 2,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "s0_3_6.1": {
+      "dimension": 14,
+      "evaluation": 9,
+      "length": 2,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "s0_3_6.2": {
+      "dimension": 14,
+      "evaluation": 9,
+      "length": 2,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "s0_3_6.3": {
+      "dimension": 14,
+      "evaluation": 9,
+      "length": 2,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "s1_1.0": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        30943,
+        -736510
+      ],
+      "shifts": [
+        2,
+        2
+      ],
+      "status": "orbit_arc"
+    },
+    "s1_1.2": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 2,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "s1_1.3": {
+      "dimension": 14,
+      "evaluation": 10,
+      "length": 2,
+      "shifts": [
+        2
+      ],
+      "status": "component"
+    },
+    "s1_3_0.0": {
+      "degree": 3,
+      "dimension": 14,
+      "direction": [
+        1
+      ],
+      "shifts": [
+        2
+      ],
+      "status": "orbit_arc"
+    }
+  }
+}

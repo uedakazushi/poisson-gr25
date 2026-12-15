@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.91。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.92。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 安定化群と全閉路の比較
+
+[非零閉軌道の判定](sixfold_regular_axes.md) では複素簡約群についての Kempf–Ness の最小ノルム判定と、アフィン閉軌道の安定化群の簡約性を用いる。平均化で中心化群へ移す議論、固定部分の全成分の計算、一次元トーラスを壊す変形は本文に示した。これらの一般定理から個々の成分数は従わない。
+
+[全閉路](sixfold_cyclic_two.md) の楕円関数の規約は NIST DLMF の [20.5.1](https://dlmf.nist.gov/20.5.E1) と [23.10.6](https://dlmf.nist.gov/23.10.E6) に合わせた。M 型ではループ代数の構成を再利用し、奇数の A・E 型では三つの入力の二平面上での交代性を使う。後者について他の楕円 Poisson 構造との同定は N=5 での比較を越えて主張しない。
 
 ## 非零 Cartan 極限と標準極限で用いる既知の結果
 

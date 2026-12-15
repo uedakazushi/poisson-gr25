@@ -1,0 +1,320 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.92
+\subsection{二平面の全閉路と位数二の点を持つ楕円曲線}
+\label{subsec:f-elliptic}
+
+\begin{theorem}\label{thm:f-elliptic}
+$N\ge5$、$X=\Gr(2,N)$、$G=\PGL_N$ とする。
+系\ref{cor:f-components}で全閉路から得る相異なる大域成分は次の通りである。
+\begin{enumerate}
+\item $M$ 型は $\gcd(q,N)=\gcd(q-2,N)=1$ となる
+$q\in\Z/N$ ごとに一つ。これを $\mathcal C(q)$ と書く。
+\item 奇数 $N$ ではさらに一つの成分 $\mathcal B_N$ がある。
+$A$ 型と $E$ 型の全閉路はともにこの成分を与える。
+\end{enumerate}
+各成分の次元は $N^2+1$、一般点の安定化群は $G$ 共役を除いて
+射影 Heisenberg 群 $H_N\simeq(\Z/N)^2$ である。
+従って全閉路からの成分数は
+\[
+ \#\{q\in\Z/N:\gcd(q(q-2),N)=1\}+\mathbf 1_{\,2\nmid N}
+\]
+となる。$N=5$ のときは三つと一つであり、
+最後の成分は定理\ref{thm:sixfold-heisenberg-traces}の Bring 曲線の成分である。
+\end{theorem}
+
+定理の証明のため、楕円曲線とその位数二の点を使って
+$\mathcal B_N$ の稠密な表示を構成する。
+Jacobi 式では、二平面の三つのベクトルに関する交代性が要点となる。
+
+\paragraph{楕円関数の規約。}
+$\operatorname{Im}\tau>0$、$Y=\C/(\Z+\tau\Z)$、
+$A_z=\operatorname{Im}z/\operatorname{Im}\tau$ とし、
+$\vartheta(z)=\theta_1(\pi z,\exp(\pi\mathrm i\tau))$ と置く。
+以下を用いる。
+\[
+ C(z)=\frac{\vartheta'(z)}{\vartheta(z)}+2\pi\mathrm i A_z,\qquad
+ K(x,y)=\frac{\vartheta'(0)\vartheta(x+y)}{\vartheta(x)\vartheta(y)}
+                  \exp(2\pi\mathrm i y A_x).
+\]
+$C$ は二重周期的な奇関数であり、原点に留数一の極を持つ。
+$\zeta$ をこの格子の Weierstrass ゼータ関数とすると、
+$C-\zeta$ は実線形である。実際、対数微分から $\zeta$ を引いたものは
+奇の整関数で、その微分は二重周期的である。
+従って $z+v+w=0$ が $Y$ で成立し各項が原点と異なるとき
+\begin{equation}\label{eq:f-elliptic-addition}
+       (C(z)+C(v)+C(w))^2=\wp(z)+\wp(v)+\wp(w).
+\end{equation}
+これは和が零になる持上げに対する加法公式である
+（\href{https://dlmf.nist.gov/23.10.E6}{DLMF 23.10.6}）。
+$K$ は第一変数について二重周期的、第二変数について有理型であり、
+$y=0$ の留数は一である。
+$\vartheta(z+1)=-\vartheta(z)$、
+$\vartheta(z+\tau)=-\exp(-\pi\mathrm i\tau-2\pi\mathrm i z)\vartheta(z)$ より
+\begin{equation}\label{eq:f-elliptic-k}
+ K(x,y+m+n\tau)=
+ \exp\big(2\pi\mathrm i(m A_x-n(x-\tau A_x))\big)K(x,y)
+ \qquad(m,n\in\Z).
+\end{equation}
+
+$\xi=\exp(2\pi\mathrm i/N)$、$D v_i=\xi^i v_i$、$S v_i=v_{i+1}$、
+$U_{a,b}=D^b S^{-a}$、$H_N=\langle D,S\rangle\subset G$ とし、
+式\eqref{eq:interior-elliptic-eigen}と同じく、
+$\wedge^2\g$ の Lie 括弧の核への持上げを第二因子で縮約した作用素を $R$ と書く。
+$H_N$ 固定の場合は $\g^{H_N}=0$ により括弧像は自動的に零である。
+$(a,b)\in(\Z/N)^2\setminus\{0\}$ の各 $U_{a,b}$ に対し、
+$M$ 型では固有値を
+\begin{equation}\label{eq:f-elliptic-M}
+     \frac{1}{-\pi\mathrm i}C\left(\frac{a\tau-qb}{N}\right)
+\end{equation}
+とする。実際、$t=\exp(2\pi\mathrm i\tau/N)$ とするとこれは
+式\eqref{eq:interior-elliptic-eigen}である。
+$\vartheta$ の積表示（\href{https://dlmf.nist.gov/20.5.E1}{DLMF 20.5.1}）を
+対数微分すれば分かる。補題\ref{lem:interior-cycle}のループ代数による
+構成では同一点の余接ベクトルの積が零になることだけを使ったので、
+二平面でも Poisson である。
+
+\paragraph{奇数 $N$ の表示。}
+以下、$N$ が奇数のときに限り、
+$L\in Y[2]\setminus\{0\}$ を一つ取る。
+$u=(a,b)\in(\Z/N)^2$ に
+\[
+ z_u=\frac{a\tau-b}{N},\qquad W_u=\xi^{ab}D^b S^{-2a},\qquad
+ [u,v]=ab'-ba'\quad(v=(a',b'))
+\]
+を対応させる。従って $W_uW_v=\xi^{[u,v]}W_{u+v}$、
+$\tr(W_uW_v)=N\delta_{u+v,0}$ である。
+$W_u$、$u\ne0$ 上の新しい固有値を
+\begin{equation}\label{eq:f-elliptic-B}
+       \frac{B(z_u)}{-\pi\mathrm i},\qquad
+       B(z)=C(2z)+C(z)-C(z+L)
+\end{equation}
+とする。これは $u$ に関して奇だから歪作用素を与える。
+
+\begin{lemma}\label{lem:f-half-fourier}
+非零の位数二の点 $H$ につき $C_H(z)=C(z+H)$ と書く。
+これらの係数和零の線形結合 $a$ について
+\[
+  \widehat a(2u):=\frac1N\sum_x \xi^{2[x,u]} a(z_x)=-a(z_u)
+\]
+が成り立つ。和は $(\Z/N)^2$ 全体を走る。
+\end{lemma}
+\begin{proof}
+$u\ne0$ とし、まず $y$ を変数とする恒等式
+\[
+       \frac1N\sum_x \xi^{2[x,u]} C(z_x+y)=K(-2z_u,Ny)
+\]
+を示す。左辺の非正則項は指標和が零なので消える。
+両辺は $y$ を $z_v$ だけ動かすと $\xi^{-2[v,u]}$ 倍になる。
+右辺については式\eqref{eq:f-elliptic-k}による。
+極は $Y[N]$ のみにあり、原点の留数はどちらも $1/N$ である。
+差は正則な二重周期関数であり、指標が非自明なので零となる。
+
+$y=H$ で $K(-2z_u,NH)=K(NH,-2z_u)$ である。
+二変数を交換したときの指数の差を $2\pi\mathrm i$ で割ると
+$NH A_{-2z_u}+2z_u A_{NH}$ であり、$2H,Nz_u$ は格子に属するため整数となる。
+第一変数の周期性と $N$ が奇数であることにより、この値は $-K(H,2z_u)$ に等しい。
+関数 $K(H,2z)$ は $z$ について奇の楕円関数であり、
+式\eqref{eq:f-elliptic-k}により、$Y[2]$ での留数は $0,H$ で $1/2$、
+他の二点で $-1/2$ である。
+従って相異なる $H,H'\ne0$ に対して
+\[
+              K(H,2z)-K(H',2z)=C_H(z)-C_{H'}(z)
+\]
+である。実際、両辺の差は極を持たず奇である。
+これで $u\ne0$ の主張を得る。$u=0$ では奇性から両辺が零である。
+\end{proof}
+
+\begin{lemma}\label{lem:f-half-jacobi}
+式\eqref{eq:f-elliptic-B}の作用素が定める $X$ 上の双ベクトルは Poisson である。
+\end{lemma}
+\begin{proof}
+\paragraph{二変数の係数の分解。}
+$z+v+w=0$ とし
+\[
+       J_f(z,v,w)=f(z)f(v)+f(v)f(w)+f(w)f(z)
+\]
+と置く。$d(z)=C(z)-C(z+L)$、$g(z)=C(2z)$、
+$m=g(z)+g(v)+g(w)$ とし、巡回和を $\sum_{\mathrm{cyc}}$ とする。
+式\eqref{eq:f-elliptic-addition}より $J_g$ は一変数関数の和である。
+また
+\[
+ J_B=J_g+J_d+m\sum_{\mathrm{cyc}}d(z)-\sum_{\mathrm{cyc}}g(z)d(z).
+\]
+そこで一変数関数の和を除き
+\[
+ F(z,v,w)=J_d+m\sum_{\mathrm{cyc}}d(z)
+              -\tfrac12\sum_{\mathrm{cyc}}\big(\wp(z)-\wp(z+L)\big)
+\]
+を調べればよい。$0\ne w\in Y[N]$ を固定すると
+$d$ と $m$ は $z$ について有理型なので、$F$ は楕円関数である。
+
+極は $z$ または $v$ が $Y[2]$ に入るときに限られ、これら二条件は交わらない。
+$z=H\in Y[2]$ で $d(z)$ の留数を
+$r_H=\delta_{H,0}-\delta_{H,L}$ と書く。
+$d(z)$ と $m$ の定数項は零、$m$ の留数は $1/2$ である。
+実際 $g(-w-H)+g(w)=0$ であり、$d,g$ は $H$ を中心に奇である。
+従って $\wp$ の項で二位の極が消え、残る留数は
+\[
+          k_H(w)=(r_H+1/2)(d(w)-d(w+H)).
+\]
+$k_0=0$ で、$d(w+L)=-d(w)$ より $\sum_H k_H=0$ である。
+対称性から $v$ についても同じなので、
+\begin{equation}\label{eq:f-elliptic-split}
+ F(z,v,w)=a_w(z)+a_w(v)+b(w),\qquad
+ a_w(z)=\sum_{H\ne0} k_H(w) C_H(z)
+\end{equation}
+を得る。実際、右辺の初めの二項を引くと $z$ に関して極がない。
+
+\paragraph{Jacobi テンソル。}
+非零倍率を省き、
+$r=N^{-1}\sum_{u\ne0} B(z_u)W_u\otimes W_{-u}$ とする。
+$[r_{12},r_{13}]+[r_{12},r_{23}]+[r_{13},r_{23}]$ の
+$W_u\otimes W_v\otimes W_w$ の係数は、$u+v+w=0$ で各添字が非零のとき
+\[
+  N^{-2}\big(\xi^{[u,v]}-\xi^{-[u,v]}\big)J_B(z_u,z_v,z_w)
+\]
+であり、他は零である。以下 $w$ と $z_w$ を記法上区別し、
+$a_{z_w}$ を $a$ と略記する。
+二平面 $U$ での余接ベクトルは像が $U$ に入り $U$ を殺す行列なので、
+任意の二つの積は零である。
+$J_B$ の一変数項は全てこれらの上で零を与える。
+例えば $w$ のみの項では、初めの二つの行列 $P,Q$ を跡で縮約すると
+\[
+ \frac1{N^2}\sum_{u+v=-w}
+       \tr(W_uP)\tr(W_vQ)(\xi^{[u,v]}-\xi^{-[u,v]})
+\]
+が現れる。これは $[P,Q]$ の $W_w$ 係数である。
+添字零を含む項は指標の差によりもとから零である。
+
+\paragraph{二つの入力の交換。}
+式\eqref{eq:f-elliptic-split}を用い、$w\ne0$ を固定する。
+$h(u)=\xi^{[w,u]}$、$v=-u-w$ とする。
+一変数項を除いた後の最初の二因子は定数倍を除き
+\[
+      T_w=\sum_u k(u)W_u\otimes W_{-w-u},\qquad
+      k(u)=(h(u)-h(u)^{-1})(a(z_u)+a(z_{-w-u}))
+\]
+である。二因子の交換を表す作用素
+$P_{12}=N^{-1}\sum_x W_x\otimes W_{-x}$ を右から掛けると、
+$W_u\otimes W_v$ の係数は
+\[
+ \frac1N\sum_x \xi^{[2x+w,u+w/2]} k(x)
+       =(h(u)-h(u)^{-1})\big(\widehat a(2u)+\widehat a(2v)\big)
+       =-k(u)
+\]
+となる。$w/2$ は $\Z/N$ で取る。
+初めの式は $W$ の積から従う。変換を
+$\widehat a(t)=N^{-1}\sum_x\xi^{[x,t]}a(z_x)$ とする。次の等号には
+$x\mapsto a(z_x)+a(z_{-w-x})$ の Fourier 変換が
+$t$ で $(1-h(t)^{-1})\widehat a(t)$ となることを使う。
+最後は補題\ref{lem:f-half-fourier}による。
+
+三つの余接行列を $x_i\otimes\lambda_i$、
+$x_i\in U,\ \lambda_i\in U^\perp$ としてよい。
+従って $T_wP_{12}=-T_w$ は、$x_1,x_2$ だけを交換すると
+Jacobi テンソルの評価が逆符号となることを表す。
+先に除いた項は交換後も零である。
+巡回対称性により $x_1,x_2,x_3$ について交代的となり、
+$\dim U=2$ から評価は零である。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:f-elliptic}の証明]
+\paragraph{二つの尖点。}
+奇数 $N$ のとき、$h=(N-1)/2$、$l=(N+1)/2$ と書く。
+式\eqref{eq:f-elliptic-B}で $L=1/2$ とし、$U_{a,b}$ で固有値を記す。
+従って $z=((a/2)\tau-b)/N$ であり、$a/2$ は $\Z/N$ で取る。
+$x=\xi^{-b}$、$c(x)=(1+x)/(1-x)$ と置く。
+$t=\exp(2\pi\mathrm i\tau/N)$ に関する定数項は
+\[
+ \begin{cases}
+  1-2a/N&0<a<N,\\
+  2c(x)-c(x^2)&a=0,\ b\ne0 .
+ \end{cases}
+\]
+実際、$a\ne0$ では $C(z)-C(z+1/2)$ の定数項は消え、
+$a=0$ では $c(x)+c(-x)=2c(x^2)$ を使う。
+一次係数は $a=2$ で $4x$、$a=1$ で $2x^2$、
+その負の添字では奇性で決まり、他は零である。
+これは式\eqref{eq:interior-elliptic-eigen}の各級数を三つの項に適用すれば分かる。
+
+次に $L=\tau/2$ とし、$W_{(a,b)}$ を $U_{a,2b}$ に対応させて記す。
+固有直線のこの対応は基底の置換 $v_j\mapsto v_{j/2}$ の共役による。
+式\eqref{eq:f-elliptic-B}の全体を二で割り、$t^{1/2}$ に関して展開すると、
+定数項は $0<a<N$ で同じく $1-2a/N$、
+$a=0$ で $(c(x)+c(x^2))/2$ である。
+実際 $0<a<N$ では $1-2\{a/N+1/2\}$ が
+$C(z+\tau/2)/(-\pi\mathrm i)$ の定数項である（$\{\ \}$ は小数部分）。
+一次係数は $a=l$ で $-x$ とその負の添字での値だけが残る。
+
+両方の定数項の非対角部分は $P_0$ の括弧核への持上げと一致する。
+第 $a$ 巡回対角上で $U_{a,b}$ に $c_0\,\xi^{-jb}$ 倍として働き、
+反対側では交代性に従う項は
+\[
+              c_0\sum_i E_{i+j,i+a+j}\wedge E_{i+a,i}
+\]
+である。従って初めの展開の一次項は $4\sum_i E_i$、
+二番目は $\sum_i A_{i,i+h}$ となる。ここで $E_i,A_{i,i+h}$ は
+表\eqref{eq:two-ray-table}の双ベクトルを指す。
+いずれも Poisson 変形で、一次項の各指標が相異なるから、
+定理\ref{thm:sixfold-two-rays}と命題\ref{prop:f-cycles}により
+定数項はそれぞれ $E$ 型と $A$ 型のただ一つの基点である。
+実際、同命題の逆向きの証明で各族の指標は和零の空間を張るから、
+収縮値が $s$ を一意に決める。
+
+この二つの表示の $G$ と倍率による飽和閉包は一致する。
+実際、格子の基底交換で $L=1/2$ と $L=\tau/2$ は移り合う。
+$C$ は格子の相似に対し次数 $-1$ で変換する。
+これは原点での留数、周期性、奇性と、非正則部分が実線形であることから従う。
+すなわち倍率を補正した二関数の差は極を持たず、
+$\overline\partial$ が定数なので周期性からこれも零である。
+格子の基底交換から $Y[N]$ の添字に誘導される行列は行列式一であり、
+$W$ の積を保つので行列環の内部自己同型で実現する。
+上半平面の非空開集合だけを使っても、固有値の正則性と一致の定理により閉包は変わらない。
+
+\paragraph{成分と安定化群。}
+$M$ 型では式\eqref{eq:f-elliptic-M}の一次項は
+補題\ref{lem:interior-cycle}の $-2\sum_i M_{i,i+q}$ である。
+この式の $M$ は表\eqref{eq:two-ray-table}の行を指す。
+三型とも基点は回転不変であり、
+定理\ref{thm:f-all}の空集合の場合から安定化群は $T\rtimes\langle S\rangle$ となる。
+全指標の対角核は $\langle D\rangle$ である。
+$M$ 型では全単純根の値が等しく、
+$A$ 型では刻み $h$ の隣接比が全て等しいことを使う。
+$E$ 型では対角成分 $t_i$ に対し $t_i/t_{i-1}=t_{i+2}/t_{i+1}$ となり、
+$N$ は奇数である。
+
+これらの解析弧は全て $H_N$ 固定で、根の成分を持たないため線形切片に入る。
+定理\ref{thm:sixfold-interior-cycles}の証明と同じく
+Luna の切片 \cite[pp.~97--98]{LunaSlices} により、
+基点の近傍で全一次指標への射影が非零なら安定化群はちょうど $H_N$ である。
+弧の閉包は既約で、射影像は非定数である。
+一般点同士を移す元は $H_N$ の有限な正規化群に入るから、
+$G$ と倍率による飽和閉包は少なくとも $N^2+1$ 次元である。
+他方、全ての振幅に非零の一次項があるので
+定理\ref{thm:f-complete}により全閉路の形式枝に入り、
+系\ref{cor:f-components}の $N^2+1$ 次元の大域成分に含まれる。
+従って一致する。森からの成分とは、一般安定化群が正次元であるか、
+森に $N-1$ 辺があって次元が $N^2$ となることから区別できる。
+
+\paragraph{相異性。}
+$M$ 型同士は、定理\ref{thm:sixfold-interior-cycles}の捩れ点の復元が
+まったく同じ固有値に対して適用できる。
+実際、一般表示同士が移れば添字の変更は行列式一であるため、
+復元される Weil 対の値 $\xi^q$ が等しくなる。
+残る型との比較には $p_j=\tr(R^j)$ を使う。
+$M$ 型では $p_2=0$ である。
+実際 $\sum_{u\in Y[N]} C(z+u)=N C(Nz)$ は両辺の $\bar\partial$ が等しく、極、周期性、奇性から従う。
+原点で一次項を比較すると $\sum_{u\ne0}\wp(u)=0$ である。
+式\eqref{eq:f-elliptic-addition}を和が零の非零捩れ点三つの順序付き組にわたって足すと
+左辺は $3N^2\sum_{u\ne0} C(u)^2$、右辺は零となる。
+他方、$E$ 型の基点の $p_2$ から $M$ 型の基点の値を引くと
+\[
+ \sum_{x^N=1,\ x\ne1}\left((2c(x)-c(x^2))^2-c(x)^2\right)
+      =2\sum_{x^N=1,\ x\ne1}(c(x)-c(x^2))^2<0.
+\]
+二乗写像が置換であり、各差が零でない純虚数であることを使った。
+従って $\mathcal B_N$ は全ての $\mathcal C(q)$ と異なる。
+$N=5$ の同定は、系\ref{cor:sixfold-cyclic-components}の四曲線のうち
+$p_2$ が恒等的に零でないものが定理\ref{thm:sixfold-heisenberg-traces}の
+Bring 曲線の成分だけであることから従う。
+\end{proof}

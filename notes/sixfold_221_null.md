@@ -1,6 +1,6 @@
 # 二重ウェイト二つの Cartan 収縮
 
-2026-12-15 / v0.90
+2026-12-15 / v0.92
 
 \(S=S_{221}\) は \((01),(23),(4)\) のブロックスカラーで、中心化群の半単純部分を \(L=\mathrm{SL}_2^2\) とする。\(W^S\) の Jacobi 解のうち \(L\) で零に収縮するものを \(\mathcal N\) と書く。これは全 \(S\) 固定解の分類のうち、純 Cartan 点 \(s\in\wedge^2\operatorname{Lie}S\) に収縮する \(s+Q\) の分類を与える。
 
@@ -19,4 +19,4 @@
 
 - [証明](../papers/sections/sixfold-221-null.tex) に被覆・重複判定と収縮式がある。
 - [検証器](../scripts/verify_sixfold_221_null.py) は Singular、SymPy、python-flint を使用する。通常実行で [証明書](../certificates/sixfold_221_null.json) と照合し、再生成時は `--write` を使う。各表示は \(a_0,\ldots,a_5,b_0,\ldots,b_5,x,y\) の順で、D の名前の末尾二数字は \(i,|j|\)、W はブロック交換を表す。
-- 零錐から出る一般の \(S\) 固定構造の分類と、この零錐に沿ったスキーム構造は未決である。
+- [固定構造の全分類](sixfold_221_exhaustion.md) を得た。零錐に沿った全スキーム構造は未決である。
