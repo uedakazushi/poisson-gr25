@@ -1,0 +1,103 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.102
+\section{正則な留数を持つ全構造と残る範囲}
+\label{sec:sixfold-regular-classification}
+
+\subsection{留数の特殊化と軌道閉性}
+
+\begin{proposition}\label{prop:sixfold-regular-closed}
+$Z$ を Picard 数一の偶数次元複素有理斉次多様体とする。
+一般階数最大の Poisson 構造の退化因子 $D$ は既約被約で、
+対は対数的標準とする。
+逆形式の留数が $D$ の滑らかな射影的解消上で正則なら、
+自己同型群の単位成分によるアフィン軌道は閉である。
+\end{proposition}
+\begin{proof}
+解消の Albanese 多様体を $A$、対応する有理写像を $u:D\dashrightarrow A$ とする。
+留数は $A$ 上の不変一形式 $\eta$ の引戻しである。
+定理\ref{thm:sixfold-lc-slice}により、軌道が閉でなければ
+自己同型による移動の後、一径数部分群 $g_t$ による極限 $y$ が存在し、
+その退化因子 $D_y$ は被約で二成分を持つ。
+
+最高外冪の定める相対退化因子上で、$t\ne0$ では
+$(z,t)\mapsto u(g_t^{-1}z)$ により $A$ への有理写像がある。
+$D_y$ の各成分の一般点では相対退化因子は底上滑らかだから、
+$A$ の固有性によりこの写像は各一般点で正則である。
+一方、この近傍で相対逆形式の留数は正則で特殊化と可換である。
+実際、逆行列は最高 Pfaffian を分母に持ち、
+その単純零点で対数微分の係数を取ればよい。
+$t\ne0$ でこれが先の写像による $\eta$ の相対引戻しだから、
+特殊ファイバーの各成分でも同じ等式を得る。
+
+定理\ref{thm:sixfold-divisor-lc}によれば $y$ を保つ一次元トーラスがある。
+その生成場を $v$ とする。両成分で留数は $v$ を消す。
+実際、トーラスの各一般軌道は有理曲線か一点で、$A$ への像は定数である。
+従って $\iota_v y^{-1}$ は両成分で留数零の対数一形式となる。
+これは $Z$ 上の正則一形式だから零であり、非退化性に反する。
+\end{proof}
+
+\subsection{四曲線による分類}
+
+\begin{theorem}\label{thm:sixfold-regular-classification}
+$X=\Gr(2,5)$ 上の一般階数六の Poisson 構造で、
+退化因子 $D$ は既約被約、対 $(X,D)$ は対数的標準とする。
+次の条件は同値である。
+\begin{enumerate}
+\item $D$ の解消の不正則数は正である。
+\item 逆二形式の二重留数は全て零である。
+\item 対の双対複体の次元は二である。
+\item 自己同型を許して、構造は次の四曲線の尖点外の点の非零倍である。
+四次元特異成分の被約和の係数も併記する。
+\[
+ \begin{array}{c|cccc}
+        &\Psi_-&R\Gamma&\Psi_+&B\\\hline
+     \text{型}&\Pi_1&\Pi_3&\Pi_4&\text{Bring}\\
+         (a,b)&(10,5)&(5,10)&(5,0)&(0,0)
+ \end{array}
+\]
+\end{enumerate}
+この範囲では自動的にアフィン軌道が閉となり、
+$D$ から非零倍を除き一意に復元できる。
+自己同型と倍率を許した同型判定は同一曲線内での $A_5$ 軌道で尽きる。
+倍率を動かさない同型判定には $N_G(H_5)/H_5$ の作用を使う。
+\end{theorem}
+\begin{proof}
+最初の三条件の同値は定理\ref{thm:sixfold-split-weights}と
+系\ref{cor:sixfold-regular-residue-unique}による。
+第二条件では留数が解消上で正則となるので
+命題\ref{prop:sixfold-regular-closed}が使える。
+非正規なら定理\ref{thm:sixfold-elliptic-classification}、
+正規なら定理\ref{thm:sixfold-normal-bring}から第四条件を得る。
+三つの楕円型の同定には定理\ref{thm:low-fo}、定理\ref{thm:fo-four-curves}、
+定理\ref{thm:low-five-recognition}と
+定理\ref{thm:sixfold-heisenberg-singular}を用いた。
+逆は系\ref{cor:sixfold-heisenberg-irregularity}による。
+一意性は系\ref{cor:sixfold-regular-residue-unique}、
+同型判定は定理\ref{thm:sixfold-heisenberg-orbits}である。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-stable-twentyfive}
+定理\ref{thm:sixfold-stable-complete}の仮定、すなわち
+既約成分の半安定部分が空でなく、その全点が安定かつ一般階数六で、
+退化因子が対数的標準であるとする。
+このとき次元は二十五に限られる。
+半安定部分は自己同型と倍率で一軌道をなし、各点で $q=0,\ m=1$ である。
+退化因子上での一般のシンプレクティック葉の閉包は、
+分裂成分の二枝の差の主因子関係を生成する有理関数の
+一般ファイバーの閉包となる。
+\end{corollary}
+\begin{proof}
+安定性と定理\ref{thm:sixfold-divisor-lc}から退化因子は既約である。
+上の四曲線の点は定理\ref{thm:sixfold-heisenberg-regular}から
+通過成分が一つだけで、その成分は
+定理\ref{thm:sixfold-heisenberg-semistable}により狭義半安定点を含む。
+よって仮定の成分はこれらの点を含まず、全半安定点で $q=0$ である。
+従って定理\ref{thm:sixfold-stable-complete}の二十六次元の場合は起こらず、
+同定理により $m=1$ と一軌道の主張を得る。
+最後は定理\ref{thm:sixfold-split-lattice}による。
+\end{proof}
+
+この二十五次元の場合の存在は未決である。
+また一般点でだけ階数と対数的標準性を仮定した場合には、
+半安定な特殊点での階数低下や対数的標準性の破れを許すため、
+この系による次元の結論は出ない。

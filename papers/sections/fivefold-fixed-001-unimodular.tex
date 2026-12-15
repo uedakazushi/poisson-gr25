@@ -1,0 +1,124 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.102
+\subsection{第二十固定平面の Lie 括弧による条件}
+\label{subsec:fivefold-fixed-001-unimodular}
+
+\begin{proposition}\label{prop:fivefold-fixed-001-unimodular}
+定理\ref{thm:fivefold-fixed-001-triangular}の全成分の一般点では
+$\partial r\ne0$ である。
+\end{proposition}
+\begin{proof}
+$B\ne0$ として $\partial r=0$ を仮定する。
+定理\ref{thm:fivefold-fixed-001}の二つの跡を併用する。
+$Q$ 側の条件から $[\xi,r]$ は $\Phi_Q$ の核にあり、
+$\partial[\xi,r]=0$ なので $[\xi,r]=0$ である。
+実際、$\partial$ はその核である随伴表現成分に制限すると同型である。
+従って $P$ 側では $B$ 自身が $\Phi_P(r)$ を保つ。
+
+\paragraph{五次元表現の非零元による作用核。}
+$\mathfrak l_B=\{X\in\mathfrak s:[X,B]=0\}$ とすると
+\[
+     \ker\bigl(\mathcal L_{B^\#}:H^0(P,\wedge^2T_P)\to H^0(P,\wedge^2T_P)\bigr)
+          =\Phi_P(\wedge^2\mathfrak l_B).
+\]
+右辺が左辺に入るのは明らかである。
+$\mathfrak s$ は $W$ 上で $\mathfrak{so}_5$ として作用するため、
+$\dim\mathfrak l_B=6$ であり、倍率と共役を除けば非零元は二種類である。
+半単純な $B_0$ と、
+$V=\langle e_1,e_2\rangle\oplus\langle f_1,f_2\rangle$ の分解に関して
+右上ブロックだけが非零の可逆交代行列である $B$ を取る。
+後者の Jordan 型は $(2,2)$ である。
+$B_0$ の作用核は Euler 列で
+\[
+     H^0(P,\Omega_P^1(4))=
+      \ker(V^\vee\otimes\operatorname{Sym}^3V^\vee
+                           \longrightarrow\operatorname{Sym}^4V^\vee)
+\]
+の零重みを数えて $2\cdot2\cdot2\cdot3-3^2=15$ 次元となる。
+後者の $B$ は $\mathfrak{sl}(V)$ 内の $\mathfrak{sl}_2$ の上昇作用素で、
+対応する半単純元は固有値 $1,-1$ を二個ずつ持つ。
+上の表現では重みが全て偶数だから、上昇作用素の核の次元も
+零重みの次元に等しい。$\Phi_P$ の単射性より等式を得た。
+
+従って $r\in\wedge^2\mathfrak l_B$ であり、
+$[\Phi(r),\Psi_B]=0$ となる。
+さらに Jacobi 条件は
+\[
+ \Phi([r,r])+[\Psi_B,\Psi_B]+2e\wedge\Psi_{[\xi,B]}=0
+\]
+となる。以下二つの場合で最後の項は他の二項と異なる重みを持ち、
+従って零となる。ここで $\Phi$ は $\wedge^3\mathfrak l_B$ 上単射である。
+実際、全体の核を張る不変三重ベクトルの台は単純性から
+$\mathfrak s$ 全体である。
+
+\paragraph{半単純の場合。}
+$B=t B_0$ なら $\mathfrak l_B=\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ である。
+$B_0$ 自身がシンプレクティック群の元であり、
+上式の初めの二項を固定する一方、$[\xi,B]$ は非対角ブロックなので
+最後の項の符号を変える。
+$\partial r=0$ から各因子への $r$ の射影が零なので、
+$[r,r]$ の各因子への射影も零となる。
+一方、前節の $\Psi_{B_0}$ の平方の計算と作用の単射性から
+\[
+             [r,r]=4t^2[J_b+J_d,J_b+J_d]
+\]
+となり、どちらの因子への射影も非零だから矛盾する。
+
+\paragraph{冪零の場合。}
+上の右上ブロック表示を用いると
+$\mathfrak l_B=\mathfrak l\ltimes\mathfrak u$ となる。
+$\mathfrak l$ は対角ブロックの $\mathfrak{sl}_2$、
+$\mathfrak u$ は右上対称ブロックで、可換かつ随伴表現と同型である。
+$\partial r=0$ から $\wedge^2\mathfrak l$ 成分は零である。
+$\mathfrak l$ の不変内積で正規直交基底 $v_i$ を取り、
+対応する $\mathfrak u$ の基底を $\bar v_i$ とすれば
+\[
+       r=\sum_{i=1}^3 Rv_i\wedge\bar v_i + r_1,\qquad
+                        r_1\in\wedge^2\mathfrak u
+\]
+と書ける。混合項の括弧が零という条件は $R$ が対称であることに等しい。
+これは $\wedge^2\mathfrak l\to\mathfrak l$ が同型だからである。
+
+$h+k$ の重みは $\mathfrak l$ で零、$\mathfrak u$ で二であり、
+$r$ の重みは二と四だけなので、上の Jacobi 条件の最初の二項の重みは四以上である。
+一方 $[\xi,B]\in W$ の重みは高々二なので最後の項は零である。
+$[r,r]$ の像は $-[\Psi_B,\Psi_B]$ なので、
+$\mathfrak l$ 不変で $h+k$ に関して重み四であり、
+定理\ref{thm:fivefold-fixed-001-triangular}により非零である。
+$h+k$ の重みは $\mathfrak l$ で零、$\mathfrak u$ で二だから、
+単射性より $[r,r]$ は $\mathfrak l\otimes\wedge^2\mathfrak u$ 内の
+不変直線に入る。この成分には $r_1$ は寄与しない。
+従ってある $\kappa\ne0$ に対し
+\[
+       [RX,RY]-R([RX,Y]+[X,RY])=\kappa[X,Y]\qquad(X,Y\in\mathfrak l)
+\]
+となる。実際、上の外積の和の自己括弧の半分に対し、
+二つの $\mathfrak u$ の添字を $X,Y$ と縮約すると、
+$\mathfrak l$ 同士の括弧が第一項を、
+$\mathfrak l$ と $\mathfrak u$ の括弧が内積の不変性により第二項を与える。
+
+三次元の括弧は正規直交基底で外積ベクトルの定数倍である。
+従って $[RX,RY]$ は $[X,Y]$ に $R$ の余因子行列を作用させたもの、
+$[RX,Y]+[X,RY]$ は $(\tr R)I-R$ を作用させたものである。
+対称性と余因子公式により
+\[
+        2R^2-2(\tr R)R+\bigl(\sigma_2(R)-\kappa\bigr)I=0 ,
+\]
+ただし $\sigma_2$ は固有値の第二基本対称式である。
+異なる二固有値なら両者の和が跡となるので重複固有値が零であり、
+式から $\kappa=0$ となってしまう。
+固有値が一つならそれは非零で、上の二次式の単根である。
+よって $R$ は非零スカラーである。
+
+このとき $\mathfrak u$ の指数で $r_1$ を消せる。
+実際、$\bar Z\in\mathfrak u$ の作用は混合項に
+$\sum_i\overline{[Z,v_i]}\wedge\bar v_i$ の非零定数倍を加える。
+これは $\mathfrak u\to\wedge^2\mathfrak u$ の同型を与える。
+従って共役後には $\mathfrak l$ が $r,B$ を同時に保つ。
+また $[\xi,r]=0$ と上の平方の等式から
+$e\wedge\Psi_{[\xi,B]}=0$ であり、
+旗多様体への射影で $[\xi,B]=0$ となる。
+よって $\xi$ は $\mathfrak z(r,B)$ の中を自由に動く。
+ここには $\mathfrak l$ が含まれるから、一般の $\xi$ は非零半単純部分を持ち、
+前節と同じく $\tau=1$ に反する。
+\end{proof}

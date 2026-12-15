@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.101
+2026-12-15 / v0.102
+
+[第20固定平面からの延長](docs/reproduction/sixfold.md) の証明書を再生成・照合し、[四様体の Euler 支持](docs/reproduction/fourfold.md) の検証器を実行した。六様体の [四曲線の分類](notes/sixfold_normal_bring.md) と五様体の [水平射影の次元評価](docs/reproduction/fivefold.md) は原稿で証明した。
 
 [九軌道からの延長](docs/reproduction/sixfold.md) の証明書を再生成・照合し、[四次切片](docs/reproduction/fourfold.md) の検証器を実行した。[六様体の分類定理](notes/sixfold_linear_leaves.md) と [五様体の射影](notes/fivefold_fixed_001.md) は本文の証明による。
 

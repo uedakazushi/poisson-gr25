@@ -1,8 +1,10 @@
 # 五様体：全成分尽性の現行課題
 
-2026-12-15 / v0.101
+2026-12-15 / v0.102
 
-[第20固定平面の二つの射影](../fivefold_fixed_001.md) を使う。射影三空間側は高々二つの補正と一次式で判定でき、二次超曲面側では [水平射影の射影像の次元は高々14](../fivefold_fixed_001_horizontal.md) である。安定化代数による一次式の解空間の跳躍を含めた尽性が残る。
+[第20固定平面](../fivefold_fixed_001.md) が極大トーラスを与え指標自明な成分の一般点では、三角型も非零修正型も除かれ、補正と括弧がともに非零となる。個々の点での対称性とは区別する。[六様体への延長](../sixfold_cut_sp.md) は修正型では全ファイバーを記述できる。
+
+[第20固定平面の二つの射影](../fivefold_fixed_001.md) を使う。射影三空間側は高々二つの補正と一次式で判定でき、二次超曲面側では [水平射影の射影像の次元は高々12](../fivefold_fixed_001_critical_values.md) である。安定化代数による一次式の解空間の跳躍を含めた尽性が残る。
 
 直線安定化群の極大トーラスが一般点で一次元で、指標が第89平面を与える成分は [高々一次の三成分](../fivefold_plane_affine.md)、[二次の四成分](../fivefold_plane_quadratic.md)、[三次の五成分](../fivefold_plane_fermat_fibers.md) の合計十二成分で尽きる。指標が自明な場合は [最初の十五平面](../fivefold_fixed_planes.md) と [第15](../fivefold_fixed_short_root.md)・[第17](../fivefold_fixed_113.md) に続き、[第16](../fivefold_fixed_101.md) と [第18の正の層](../fivefold_fixed_100.md) を完了した。[第18の非正の層](../fivefold_fixed_100_lower.md) と [第19の正の層](../fivefold_fixed_111.md) も解いた。第19の非正の層は [四次式非零](../fivefold_fixed_111_quartic.md) と [四次式零](../fivefold_fixed_111_zero.md) に分けた。残るのは第20全体である。
 

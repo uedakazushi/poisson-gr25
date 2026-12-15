@@ -1,0 +1,272 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.102
+\section{五次元の Euler 支持と射影の分岐}
+\label{sec:fourfold-euler-support}
+
+$H=H^0(Y_4,\OO(1))$ と置く。Euler 表示の $\theta\in\bigwedge^3H$ に対し、
+$\bigwedge^2H^\vee\to H$ の縮約像を $S(\theta)$ と書く。
+これは $\theta\in\bigwedge^3 S$ を満たす最小の部分空間である。
+支持が小さいとき、射影の Jacobian によって二つの非 Gaussian 成分を同時に記述できる。
+以下の被覆は三十三成分の尽性を使わない。
+
+\begin{theorem}\label{thm:fourfold-euler-support}
+Euler 支持の次元が五以下の Poisson 点は正確に
+\[
+                   \mathcal G_4\ \cup\ \mathcal C_{10,4}\ \cup\ \mathcal C_{11}
+\]
+である。支持が五なら階数四の点は $\mathcal C_{10,4}$、
+階数二の点は $\mathcal C_{11}$ に属する。
+$\mathcal C_{10,4}$ の一般点で支持次元を五以下に制限すると、
+法方向の Artin 環は $\C[n,t]/(n,t)^2$ となる。
+\end{theorem}
+
+\subsection{射影の Jacobian と五次元の支持}
+
+一般に $K_Y=-3L$ を満たす滑らかな四様体上で、
+$U\subset H^0(Y,L)$ を五次元とする。基底 $f_0,\ldots,f_4$ を選び、
+局所自明化のもとで
+\[
+             J(U)=\det (f_i,\partial_1 f_i,\ldots,\partial_4 f_i)_{i=0}^4
+\]
+と書く。これは $K_Y+5L=2L$ の切断を基底の行列式倍を除き定める。
+線形系の基点があってもよい。
+支持が五次元の $\theta$ は一意な直線 $\langle\ell\rangle\subset U=S(\theta)$
+について $\ell\wedge\omega$ と書ける。実際、体積形式で $\theta$ を
+$U$ 上の交代形式と見ると、階数四で、その核がこの直線である。
+$\omega\in\bigwedge^2(U/\langle\ell\rangle)$ は非退化である。
+
+\begin{lemma}\label{lem:fourfold-euler-jacobian}
+この Euler 双ベクトルが Poisson となる必要十分条件は
+$J(U)\in\C\ell^2$ である。一般階数四となるのは $J(U)\ne0$ のときである。
+\end{lemma}
+
+\begin{proof}
+$\ell\ne0$ の開集合で $\ell$ によって $L$ を自明化し、
+$\ell^{-3}$ を体積形式 $\nu$ に取る。$f_0=\ell$ とすれば
+$\iota_\pi\nu$ は $d(f_i/\ell)\wedge d(f_j/\ell)$ の定数係数の線形結合である。
+従って $\pi$ の発散は零で、Schouten 括弧と発散の積公式により
+$[\pi,\pi]=0$ は $d(\iota_{\pi\wedge\pi}\nu)=0$ と同値になる。
+括弧内は $\omega$ の非零 Pfaffian の定数倍を除いて $J(U)/\ell^2$ である。
+この議論は Artin 局所環上でも成り立つ。特殊ファイバーで $\ell$ が消えない
+開集合上で係数ごとに微分すればよく、切断の等式は稠密開集合から全体へ延びる。
+\end{proof}
+
+$Y_4$ に戻り、$p=ac-b^2,\ q=ad-bc,\ r=bd-c^2$、
+$Q=\langle p,q,r\rangle$, $L_1=\langle a,b,-d,c\rangle$ とする。
+次の表は補題の旗 $(U,\langle\ell\rangle)$ の全てを自己同型を除いて与える。
+最後の行だけは直線に任意性を残す。
+\[
+\begin{array}{c|l|c|c}
+ & U&\ell& J(U)\text{ の定数倍}\\ \hline
+ 3&\langle p,q,r,a,b\rangle&p&p^2\\
+ 2&\langle p,q,a,b,1\rangle&a&a^2\\
+ 1&\langle p+d,a,b,c,1\rangle&1&1\\
+ 0&\langle a,b,c,d,1\rangle&1&1\\ \hline
+ *&\langle p,a,b,c,1\rangle&\text{任意}&0
+\end{array}
+\]
+
+\begin{proof}[表の証明]
+次数フィルトレーションの随伴次数空間 $\operatorname{gr}U$ における
+二次、一次、定数の次元を $(i,j,k)$ とする。
+$J(U)$ の次数 $2i+j-4$ の部分は $J(\operatorname{gr}U)$ である。
+これが零なら $(i,j,k)=(1,3,1)$ に限る。
+実際、対角トーラスの極限でも消えており、各次数でウェイトが相異なるので
+座標部分空間に移る。八基底から五つを取る五十六個の行列式で零なのは
+表の最終行とその Weyl 共役だけである。
+$(1,3,1)$ の場合、三つの一次形式が消える方向で最高二次形式の微分が零である。
+$Q$ で特異な非零二次形式は $p$ の軌道だけで、$p$ の核は $d$ 方向である。
+従って $U=\langle p+\lambda d,a,b,c,1\rangle$ であり $J=-\lambda$ となる。
+$\lambda\ne0$ なら拡大で一に移せる。
+
+$J(\operatorname{gr}U)\ne0$ なら $2i+j-4$ は偶数である。
+$(0,4,1)$ は表の第四行である。残りは $(2,2,1),(3,2,0)$ であり、
+一次部分の二平面の Pl\"ucker 座標を $(a,b,-d,c)$ の組の辞書式順に並べる。
+先頭に二次形式、次に一次形式、最後に必要なら定数一を置いて行列式を取ると、
+六座標に掛かる係数は次の通りである。
+\[
+\begin{array}{c|rrrrrr}
+  &01&02&03&12&13&23\\ \hline
+ p,q & a^2&-ac-2b^2&2ab&-ad-bc&ac&2bd-c^2\\
+ p,r & ab&ad-4bc&2b^2&-2c^2&bc&cd\\
+ p,q,r &-p^2&q^2-pr&-pq&qr&-pr&-r^2
+\end{array}
+\]
+二次の二平面は最初の二行のいずれかに移る。
+第一行が平方なら $d^2$ がないので $12,23$ 座標は零となる。
+次に $c^2$ がないので $02$ と $13$ は等しく、Pl\"ucker 関係から両方とも零である。
+従って平方根は $a$ の倍数で、$01$ 座標だけが残る。
+第二行では平方根が $\langle b,c\rangle$ に入り $01,02,23$ が零となる。
+$03$ と $12$ の積は零だから、一方だけが残り $13$ も零である。
+いずれも平方根が一次部分の二平面に属さず矛盾する。
+
+従って $(2,2,1)$ での全基底は
+$p+xc+yd,q+zc+wd,a,b,1$ とできる。
+$J=(a+x)(a+w)+y(b-z)$ が平方であるには $y=0,x=w$ が必要で十分で、
+$a,b$ の並進で $x,z$ を除ける。
+$(3,2,0)$ では表の最終行が $\bigwedge^2 L_1\to\operatorname{Sym}^2 Q$ の
+同型を与える。平方根の最高項は $p$ または $q$ に移る。
+$q^2$ の逆像は $02,13$ 座標だけが非零で、Pl\"ucker 関係に反する。
+$p^2$ なら一次部分は $\langle a,b\rangle$ である。
+
+この最後の場合は旗の無限小変形も同時に計算する。
+平方根の最高項を $p+nr$ とする。$p$ の係数を一にし、
+$p\mapsto p+u q+u^2 r,\ q\mapsto q+2u r$ で $q$ 係数を消した。
+$01$ 座標を一にすると $13,23$ 座標は $2n,n^2$ で他は零だから、
+Pl\"ucker 関係は $n^2=0$ となる。
+三つの並進で一次基底の定数二つと $\ell$ の $a$ 係数を消す。
+この三条件は標準旗で $a,b,c$ 方向に独立であり、幾何点では順に消せる。
+こうして
+\[
+ \begin{split}
+ P&=p+xc+yd+k,\quad Q'=q+zc+wd+l,\quad R=r+vc+sd+m,\\
+ U&=\langle P,Q',R,a-2nc,b\rangle,\qquad \ell=P+nR+tb
+ \end{split}
+\]
+を得る。$J(U)+\ell^2$ の $a^2c,a^2d,a^2,abc,abd,ab$ 係数は順に
+$v,s,m,2t-z,-w,-l$ である。これらを消すと $ac^2,acd,ac$ 係数は
+$3x,4y,4k$、さらに $b^2d,b^2$ 係数は $2nt,t^2$ となる。
+残りも $(n,t)^2$ に入るので、四つの群方向を除く旗の方程式は正確に
+$(n,t)^2$ である。特に被約点では表の第一行だけが残る。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:fourfold-euler-support}の証明]
+表の第一行の旗は定理\ref{thm:fourfold-quartic-ten-component}の
+$L_6=p\wedge\bigwedge^2\langle q,r,a,b\rangle$ を与える。
+旗の最初の四行は上から順に特殊化する。
+第一行で $c\mapsto c+T$ として $T\to\infty$ とすると第二行になる。
+次に第二行で $a\mapsto a+T,b\mapsto b+T^2$ とすると、
+二次基底は $p+Tc,q+Td-T^2c$ とできる。第二の基底を $T^2$ で割り、
+第一の基底に第二の $1/T$ 倍を加えれば第三行への収束が分かる。
+最後に $\langle p+\lambda d,a,b,c,1\rangle$ で $\lambda\to\infty$ とすればよい。
+各旗の上にある $\ell\wedge\bigwedge^2(U/\langle\ell\rangle)$ は
+階数六のベクトル束なので、各旗の全点が $\mathcal C_{10,4}$ に入る。
+最終行の $\bigwedge^3U$ は Weyl 共役を除き
+命題\ref{prop:fourfold-constant-factor-fibers}の十平面であり、
+その全飽和は $\mathcal C_{11}$ である。
+支持が五未満なら可分解で、逆にこれら三成分の全点が支持次元の閉条件を満たす。
+
+縮約写像の階数がちょうど五の開集合では、六次小行列式の消滅は
+局所環上でも像が階数五の直和因子であることと同値である。
+補空間方向の係数を読むと $\theta\in\bigwedge^3U$ が従い、
+対応する交代形式の核も直線直和因子となる。
+従ってこの開集合のスキームは補題\ref{lem:fourfold-euler-jacobian}の
+旗の上の階数六の束の開集合であり、上記の横断環を得る。
+特に $\mathcal C_{10,4}$ の一般点では全法環の Hilbert 関数が
+$(1,2,1)$ であることと合わせて、六次小行列式は全法環の極大イデアルの
+二乗をちょうど生成する。
+\end{proof}
+
+\subsection{二成分の交叉と正規化}
+
+$D\subset\PP(L_1^\vee)$ を純立方の捩れ三次曲線とする。
+$v\in D$ を並進方向と見て、$Q$ のうち $\partial_v$ で消える直線を $Q_v$
+と書く。$\widehat T_v D$ を錐の接二平面として
+\[
+ U_v=\C1\oplus v^\perp\oplus Q_v,\qquad
+ R_v=\C1\oplus(\widehat T_v D)^\perp
+\]
+と置く。$v=\partial_d$ では $U_v=\langle1,a,b,c,p\rangle$、
+$R_v=\langle1,a,b\rangle$ である。
+
+\begin{theorem}\label{thm:fourfold-euler-support-intersection}
+被約交叉 $X=(\mathcal C_{10,4}\cap\mathcal C_{11})_{\mathrm{red}}$ は
+既約九次元であり、次の二つの族の像は順に $\mathcal C_{11},X$ である。
+\[
+ \begin{split}
+ \widetilde C&=\{(v,\theta):v\in D,\ \theta\in\textstyle\bigwedge^3 U_v\},\\
+ \widetilde X&=\{(v,\theta)\in\widetilde C:
+              \exists\,0\ne \ell\in R_v,\ \ell\wedge\theta=0\}.
+ \end{split}
+\]
+$\widetilde X$ の各ファイバーは十次元空間内の二つの Pfaffian の正規完全交叉である。
+さらに $\widetilde C$ に引き戻した $\mathcal C_{10,4}$ のイデアルは
+$\widetilde X$ をスキームとして定義する。
+原点を除くと両射は正規化であり、両像の非正規点は共通の三次元錐
+\[
+ \bigcup_{\sigma}\bigwedge\nolimits^3(\C1\oplus\sigma^\perp)
+\]
+に一致する。ここで $\PP(\sigma)$ は $D$ の割線または接線を走る。
+\end{theorem}
+
+\begin{proof}
+$\widetilde C$ の像は表の最終行から分かる。
+まず支持五の交叉点を考える。旗多様体が固有なので、その旗は表の第一行の
+軌道の極限である。実際、旗と $\theta$ を組にした階数六の部分束の像を取ればよく、
+支持五の点では旗は一意である。
+
+極限を一径数で取り、必要なら有限基底変換する。
+最高二次形式の直線は平面二次曲線上を動くので、極限でも正則な Levi 変換により
+この直線を $\langle p\rangle$ に固定できる。
+第一行に $a,b,c$ の並進 $(A,B,C)$ を施すと、直線は
+\[
+ f=p+Ca-2Bb+Ac+AC-B^2
+\]
+で表され、平面は
+\[
+ \langle a+A,\ b+B,\ p+Ac+B^2,\ q+Ad-Bc,\ r+Bd-2Cc-C^2\rangle
+\]
+となる。$d$ の並進は不要である。
+極限が $U_v$ になるには $A,B,C$ のどれかに極が必要である。
+従って極限直線の代表 $\ell$ は一次以下である。
+一次部分が非零なら三つの最大極次数での係数を $\alpha,\beta,\gamma$
+と置くと、$AC-B^2$ の最高項が消えるので $\alpha\gamma=\beta^2$ である。
+一次部分を $D$ 上に制限すると
+\[
+    s(\gamma s^2-2\beta s t+\alpha t^2),\qquad
+    v=[s^3:s^2t:st^2:t^3]
+\]
+となる。これは $v$ で消える。$\alpha\ne0$ の場合、
+平面の第四の基底の極限 $\alpha d-\beta c$ も $U_v$ に属するので、
+$s=0$ は選べない。従って必ず重根であり、$\ell\in R_v$ となる。
+定数の場合も同じ結論である。
+
+逆に $A\to\infty,B=C=0$ とすると平面は $\langle1,b,c,d,r\rangle$、
+直線は $\langle c\rangle$ になる。
+Weyl 共役で $v=\partial_d,\ell=b$ を得る。
+$v$ の安定化群の作用と閉包で $\PP(R_v)$ の全ての直線を得るので、
+$\widetilde X$ の全像は交叉に入る。
+支持三の $S\subset U_v$ なら $\dim(S\cap R_v)\ge1$ だから、これで原点を含む
+全交叉が得られた。
+
+固定した $v$ で $\theta$ に対応する五次交代行列の
+四次主小行列の符号付き Pfaffian を並べたベクトルを $P(\theta)\in U_v$
+とする。条件は $P(\theta)$ の $U_v/R_v$ への二成分が零となることである。
+$\PP(R_v)$ 上の階数六の束がこの零点集合を覆い、支持五のところでは
+直線を一意に正則に復元できる。従って既約八次元で、支持五では滑らかである。
+支持三では $dP$ の像は $S(\theta)$ に一致する。
+これは交代形式を一つの二次ブロックにして確認できる。
+支持三の錐は七次元で、一般の $S(\theta)$ は $U_v/R_v$ に全射するため、
+余次元一でも正則である。従って二式の完全交叉は正規である。
+この構成は $D$ 上で局所自明なので $\widetilde X$ も正規である。
+
+引き戻しには二次式だけを調べればよい。
+$M_2$ を二乗の線形包とし $L_{10}=\langle\Theta_{46},\ldots,\Theta_{55}\rangle$
+を $v=\partial_a$ に対する十平面とする。第\ref{sec:fourfold-component-slices}節の
+群の微分による線形計算で
+\[
+ \dim M_2(\mathcal C_{10,4})=1213,\qquad
+ \dim\big(M_2(\mathcal C_{10,4})+\operatorname{Sym}^2L_{10}\big)=1215
+\]
+となる。具体的には $L_6$ の二次単項式から生成し、
+$46$ から $55$ までの添字の組を辞書式に追加したとき、次元が増すのは
+$(46,51),(46,54)$ である。従って二次消滅式の制限は二次元で、
+既に得た二つの Pfaffian を張る。全ての $v$ で同じなので、
+局所的に二つの制限式の係数行列が可逆となり、相対イデアルを生成する。
+逆包含は $\widetilde X$ が被約であることから従う。
+
+最後に $v\ne w$ なら $U_v\cap U_w=\C1\oplus\langle v,w\rangle^\perp$ は
+三次元で、異なる三点の共通部分は二次元である。
+従って両射は原点の外で固有かつ準有限、従って有限であり、
+支持五で一対一なので正規化である。割線に由来する錐の非零点には二つの逆像がある。
+また $U_v$ の $v$ 方向の微分 $U_v\to H/U_v$ の核は $R_v$ である。
+実際、一次部分では接線に沿った消滅条件となり、$Q_v$ は平面二次曲線上を動く。
+よって $\widetilde C$ からの射の微分の核が非零になるのは
+$S(\theta)=R_v$、すなわち接線の場合だけである。
+割線と接線の外では両射とも単一の被約点をファイバーに持つので、
+中山の補題で局所同型となる。割線による二重点の閉包は接線と原点も含む。
+正規点集合は開であるから、これが両像の非正規点を尽くす。
+\end{proof}
+
+行列式、旗の横断方程式、二次消滅式の制限は \path{scripts/verify_fourfold_euler_support.py}
+で再現できる。

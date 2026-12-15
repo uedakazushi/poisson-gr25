@@ -1,0 +1,274 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.102
+\subsection{根基の倍率を保つ五様体の全延長の判定}
+\label{subsec:sixfold-cut-sp}
+
+第\ref{subsec:fivefold-fixed-001}小節の第二十固定平面を扱う。
+$V$ は四次元で、交代形式の行列を $\Omega$、
+$\mathfrak s=\mathfrak{sp}(V)$ とする。根基の基底を $d$ とし、
+$X=\Gr(2,V\oplus\C d)$、$Y=Z(\ell)$、
+$\ell$ は $\Omega$ を根基上で零に延長したものとする。
+$S$ は $d$ だけを拡大するトーラスである。
+$S$ 不変な五様体上の Poisson 構造を
+\[
+               \beta=\Phi(r)+\Psi_B+e\wedge\xi^\#
+\]
+と書く。延長には対称性を仮定しない。
+まず任意の $B$ について延長の存否を $\mathfrak s$ 内の問題に帰着し、
+次いで $B=0$ の場合に結論を与える。
+
+\paragraph{記号。}
+$X$ の一般点を $(q,w+d)$ の張る平面で表す。
+第\ref{subsec:fivefold-fixed-001}小節で用いた $(q,w)$ の表示から
+$\langle q,w\rangle=0$ の条件を外したものである。
+同じ式で $\Psi_B,e$ を延長する。
+$q$ の倍率と $w\mapsto w+cq$ についての同小節の降下の議論は
+この条件を使わない。$q\ne0$ で $w$ は $q$ と従属でもよく、
+残る補集合 $\Gr(2,V)$ は余次元二なので、正則に延びる。
+$A\in\mathfrak s$ に対し
+\[
+ K_A=\mu(A\Omega^{-1},\ell),\qquad
+ \Gamma_A=\Phi(r)+\Psi_B+e\wedge\xi^\#+K_A
+\]
+と書く。ここで $\mu$ の第一引数は $V$ 内の対称テンソルとし、
+$K_A$ は $(q,w)$ 上の
+$\langle q,w\rangle\sum (A\Omega^{-1})_{ij}\partial_{q_i}\wedge\partial_{w_j}$
+の像である。
+
+$r=\sum X_i\wedge Y_i$ とし、次のテンソルを作る。
+\[
+ C=A\otimes A+\sum_i\big(X_i\otimes[Y_i,A]-Y_i\otimes[X_i,A]\big)
+                    \ \in\mathfrak s\otimes\mathfrak s .
+\]
+この空間における $t,c$ を
+\[
+ t(X\otimes Y)=\tr(XY),\qquad c(X\otimes Y)=(XY+YX)_0
+\]
+とする。添字零は無跡部分であり、$c$ は $W$ に値を取る。
+$\mathfrak s$ の跡形式による双対で $t,c$ の転置の像を取る。
+$\mathfrak s\simeq\operatorname{Sym}^2V$ は $Q\mapsto Q\Omega$ とし、
+$[C]_{14}$ を次の十四次元商での類とする。
+\[
+  \frac{\mathfrak s\otimes\mathfrak s}
+       {\wedge^2\mathfrak s+\operatorname{Sym}^4 V+\im t^\vee+\im c^\vee}.
+\]
+実際、対称部分の次元は $55$、完全対称部分は次元 $35$ で
+$t,c$ はその上で消える。二つの転置は跡形式で直交し、
+それぞれ次元一、五である。
+$\kappa(X\wedge Y\wedge Z)=\tr(X[Y,Z])$ と置く。
+
+\begin{theorem}\label{thm:sixfold-cut-sp}
+$\beta$ の Poisson 延長が存在する必要十分条件は、
+次の方程式を満たす $A\in\mathfrak s$ が存在することである。
+\[
+\begin{aligned}
+ [A,\xi]&=[A,\partial r]=0,\qquad [2\xi-A,r]=0,\\
+ [\partial r-2\xi+4A,B]&=0,\\
+ [C]_{14}&=0,\qquad c(C)=6[A-\xi,B],\\
+ 2t(C)&=4\tr(B^2)-\kappa\big(\tfrac12[r,r]\big).
+\end{aligned}
+\]
+このとき $\Gamma_A$ が延長であり、これが $S$ 不変な全延長スキームを与える。
+最初の二行は一次以下の条件であり、特に $[\xi,\partial r]\ne0$ なら延長できない。
+最後の二行の二次部分は $A\Omega^{-1}$ の二次小行列式の線形包である。
+
+さらに、$v\in V$ と $s\in\C$ に対して
+$L_v=\mu(vd^t+dv^t,\ell),\ K_*=\mu(dd^t,\ell)$ と書くと、
+対称性を仮定しない全延長スキームは
+$\Gamma_A+L_v+sK_*$ に対し上の条件に
+\[
+  [\Gamma_A,L_v]=0,\qquad
+  s[\Gamma_A,K_*]+\tfrac12[L_v,L_v]=0
+\]
+を加えたものである。
+\end{theorem}
+\begin{proof}
+定理\ref{thm:linear-section-hyperplane-zero-fiber}の制限核
+$\operatorname{Sym}^2(V\oplus\C d)$ の $S$ 重みは $0,1,2$ である。
+従って任意の延長は $S$ によってその不変部分に収縮し、これも延長である。
+一般に、余次元一の Poisson 切断で作用するトーラスが制限核に
+非負の重みだけを持つ場合にも同じ議論ができる。
+正の重みの式は定理の通りである。
+実際、$\mu((d+zv)(d+zv)^t,\ell)$ は全ての $z$ で Poisson なので、
+$[K_*,K_*]=[K_*,L_v]=0$ である。
+
+\paragraph{不変部分の Jacobi 式。}
+$D_B=2\Psi_B$ とする。
+次の八つの線形写像の和を $J$ とし、同じ順の引数を
+$(U,M,Z,N,O,T,R,H)$ と記す。括弧内の数字は定義域の次元である。
+\[
+\begin{array}{r|l|l}
+ &\text{定義域}&\text{写像}\\\hline
+120&\wedge^3\mathfrak s&U\mapsto\Phi(U)\\
+50&\mathfrak s\otimes W&X\otimes B\mapsto X^\#\wedge D_B\\
+15&\operatorname{Sym}^2 W&B B'\mapsto [D_B,D_{B'}]\\
+45&\wedge^2\mathfrak s&N\mapsto e\wedge\Phi(N)\\
+5&W&O\mapsto e\wedge D_O\\
+100&\mathfrak s\otimes\mathfrak s&X\otimes Y\mapsto X^\#\wedge K_Y\\
+10&\mathfrak s&R\mapsto e\wedge K_R\\
+50&\mathfrak s\otimes W&X\otimes B\mapsto [K_X,D_B]
+\end{array}
+\]
+$m=\sum_i(X_i\otimes[Y_i,B]-Y_i\otimes[X_i,B])$ とすれば
+$\tfrac12[\Gamma_A,\Gamma_A]$ は $J$ の
+\[
+ \left(\tfrac12[r,r],\ \tfrac12 m,\ \tfrac18 B^2,\ [\xi,r],\
+ \tfrac12[\xi,B],\ C,\ [\xi,A],\ \tfrac12 A\otimes B\right)
+\]
+での値である。実際、$e$ は全ての項を保ち、$\mathfrak s$ に関して
+写像 $K,D$ は同変である。
+$\tfrac12[K_A,K_A]=A^\#\wedge K_A$ は、定数双ベクトルに
+$\langle q,w\rangle$ の微分を第一引数から入れると
+$(Aq,Aw)$ となることから従う。
+
+$J_Y$ はこの八写像を $Y$ に制限したものとする。
+$\wedge(T)$ は $X\otimes Y\mapsto X\wedge Y$ の線形延長、
+$\delta$ は $\mathfrak s\otimes W$ での $X\otimes B\mapsto[X,B]$、
+$\tau(BB')=\tr(BB')$ とする。次の線形写像 $P$ を考える。
+\[
+\begin{aligned}
+ &\kappa(U)-32\tau(Z)+2t(T),\\
+ &6\delta(M)+c(T)+12\delta(H),\quad
+ 12O+c(T)-12\delta(H),\\
+ &2N+\wedge(T),\quad\partial\wedge(T),\quad R,\quad[T]_{14}.
+\end{aligned}
+\]
+ここで次の階数を有理数体上で得る。写像の組は直和への写像を表す。
+\[
+\begin{array}{c|rrrrr}
+ &J&J_Y&P&(J_Y,P)&(J,J_Y,P)\\\hline
+ \text{階数}&254&164&90&254&254
+\end{array}
+\]
+計算にはシンプレクティック基底の順序を $e_1,e_2,f_1,f_2$ とし、
+$q=(1,x,y,z),\ w=(0,l,m,n)$ の大セルを取った。
+$\delta q,\delta w$ の両方からそれぞれ第一成分の $q$ 倍を引いて
+末尾三座標を取る。各列の三重ベクトルの全係数を並べ、
+$J_Y$ ではさらに $m=zl-xn$ とする。
+$P$ の最終成分は表示した分母空間の消滅空間の基底を使う。
+従って $J$ と $(J_Y,P)$ の行空間は等しく、これは係数環を変えても保たれる。
+
+$\beta$ は Poisson なので $J_Y$ への代入は零である。
+$\delta(m)=[\partial r,B]$、$\wedge(C)=-[A,r]$ を用い、
+$P$ の二つの $W$ 値の式の差と後者を取れば主張の条件になる。
+最後に $A\otimes A$ の完全対称部分を除いた射影が二次小行列式を与える。
+実際、$t,c$ と十四次元商は対称部分で合わせて階数二十であり、
+二次小行列式の張る空間も $\operatorname{Sym}^4 V$ の消滅空間である。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-cut-sp-bound}
+$\mathfrak c$ を $\mathfrak s$ 内で $r,B,\xi$ を同時に保つ Lie 代数とする。
+$\mathfrak c$ に階数一の元がなければ、不変延長スキームは有限で、
+長さは $2^{\dim\mathfrak c}$ 以下である。
+特に $\mathfrak c=0$ なら、不変延長は空か被約一点である。
+\end{corollary}
+\begin{proof}
+一次以下の条件の斉次部分の核は $\mathfrak c$ である。
+従って一次条件に解があれば $\mathfrak c$ の平行移動上で二次式を解けばよい。
+無限遠の共通零点は前定理の二次部分から階数一の元に限られる。
+そのような元がなければ、斉次二次部分の一般の $\dim\mathfrak c$ 本の線形結合も
+無限遠に共通零点を持たない。対応する非斉次式の射影閉包で
+Bézout の定理を使えばよい。
+\end{proof}
+
+\subsection{修正型による五様体の全延長と階数の変化}
+\label{subsec:sixfold-cut-sp-modified}
+
+$H(u,v)=\operatorname{diag}(u,v,-u,-v)$、
+$H_1=H(1,0),\ H_2=H(0,1)$ とする。
+一始まりの行列単位を用いて
+\[
+ \begin{aligned}
+ \mathcal R&=\{E_{12}-E_{43},\, E_{24},\, E_{14}+E_{23},\, E_{13}\},\\
+ r_t&=\sum_{X\in\mathcal R}\frac{2X\wedge X^t}{\tr(XX^t)}
+                          +t H_1\wedge H_2
+ \end{aligned}
+\]
+と置く。ここで $X^t$ は転置を表す。
+
+\begin{theorem}\label{thm:sixfold-cut-sp-modified}
+$B=0$ なら、五様体の $\beta$ は必ず延長する。
+特に $[r,r]\ne0$ では、倍率とシンプレクティック基底を選んで
+$r=r_t,\ \xi=H(u,v)$ とできる。
+このとき対称性を仮定しない全延長スキームは
+$b=-1,-3$ に対する次の二つの互いに交わらない部分の和である。
+\[
+   A=H(-1,b),\qquad
+   \Gamma_A+sK_*,\qquad
+   (2u+1)s=(2v-b)s=0 .
+\]
+従って固定した $\beta$ ごとに通常は被約二点であり、
+$(u,v)=(-1/2,b/2)$ ではこの $b$ に対応する一点が被約アフィン直線となる。
+
+一般 Poisson 階数は次で尽きる。
+\begin{itemize}
+\item $\beta$ は $(t,u,v)=(0,0,-1)$ のとき二、他では四である。
+\item $b=-1$ の全延長は $\beta$ と同じ階数である。
+\item $b=-3$ の全延長は $u=0$ のとき四、他では六である。
+\end{itemize}
+従って一般の $\beta$ は階数四と六の両方の延長を一つずつ持つ。
+階数六の延長を固定すると、滑らかな Poisson 超平面切断は $Y$ ただ一つである。
+\end{theorem}
+\begin{proof}
+定理\ref{thm:fivefold-fixed-001}により $[r,r]$ は不変で $[\xi,r]=0$ である。
+$[r,r]=0$ では $A=0$ とすれば二項の和がそのまま延長する。
+$[r,r]\ne0$ の場合は系\ref{cor:fivefold-fixed-001-zero}の証明で得た
+$C_2$ 型の標準表示を使う。Cartan 項は $H_1\wedge H_2$ の倍数であり、
+正規化を上のように取れば $\partial r=H(4,2)$ である。
+これは正則なので $[A,\partial r]=0$ から $A=H(a,b)$ と書ける。
+大セルで $\Gamma_A$ の Jacobi 式の全係数が生成する
+$\Q[a,b,t,u,v]$ のイデアルの辞書式被約 Gröbner 基底は
+\[
+                     a+1,\qquad b^2+4b+3
+\]
+である。従って不変部分はパラメータ全域で二つの切断に分かれる。
+
+残りは定理\ref{thm:sixfold-cut-sp}の正の重みの式である。
+$L$ の引数を基底 $e_1,e_2,f_1,f_2$ に沿って分けると、
+重み一の式は Cartan の四つの相異なるウェイトに分かれる。
+各基底ベクトルを $c$ として $[\Gamma_A,L_c]$ の全係数を
+$t,u,v,1$ の順に並べると、両方の $b$ で各行空間に $(0,0,0,1)$ が入る。
+従って $L$ の係数は全てスキーム上で零である。
+$[\Gamma_A,K_*]$ について同じ計算を行うと行空間は
+\[
+               (0,1,0,1/2),\qquad (0,0,1,-b/2)
+\]
+で張られる。以上で全延長を得る。
+
+\paragraph{外冪。}
+前小節の大セルで $h=m+xn-zl$ とし、$s$ を形式変数のままにする。
+$x,y,z,l,m,n$ の順で $\Gamma_A+sK_*$ の Pfaffian は
+\[
+ \begin{cases}
+ 0 & b=-1,\\
+ 8h(-lny+m^2+mnx)(-2uy+smh) & b=-3
+ \end{cases}
+\]
+となる。特に第二の場合に $u\ne0$ なら $s$ によらず階数六であり、
+$u=0$ なら $s=0$ である。
+$h=0$ として四行の主 Pfaffian の全係数を取ると、
+$\Q[t,u,v]$ で $(t,u,v+1)$ を生成する。
+$\beta$ 自体は $r_t$ の非消失と命題\ref{prop:fivefold-fixed-001-bivectors}から
+零でない。従って残るのは $(0,0,-1)$ での二つの延長の判定である。
+このとき四行の主 Pfaffian は $b=-1$ で全て零、
+$b=-3$ では添字 $x,z,l,m$ のものが $-4h(mx-ly)$ となる。
+
+\paragraph{滑らかな切断の一意性。}
+$e_1,e_2,f_1,f_2,d$ の順に一始まりの添字を使うと、
+階数六の場合の反標準切断は非零定数倍を除き
+\[
+    \ell(p_{13}^2+p_{14}p_{23})(-2u p_{15}p_{35}+s p_{13}\ell),
+              \qquad \ell=p_{13}+p_{24}
+\]
+である。実際、$p_{15}=1$ の大セルで上の Pfaffian の式と一致する。
+第二因子は $m^2+mnx-lny$ で、$y$ の原始一次式なので既約である。
+$s\ne0$ なら第三因子も $y$ の係数が非零定数の一次式である。
+いずれも $p_{15}=0$ に含まれる成分を持たない。
+実際、$e_1,f_1$ の張る平面で第二因子は一、第三因子は $s$ となる。
+$s=0$ なら第三因子は二つの分解可能な二形式の積であり、
+どちらの超平面切断も特異である。
+滑らかな Poisson 超平面切断は退化因子の成分なので結論を得る。
+\end{proof}
+
+両定理は \path{scripts/verify_sixfold_cut_sp.py} により有理数体上で再検算できる。
+証明書は \path{certificates/sixfold_cut_sp.json} である。

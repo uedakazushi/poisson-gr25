@@ -1,4 +1,4 @@
-% 2026-12-15 / v0.101
+% 2026-12-15 / v0.102
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月15日\quad v0.101}
+\date{2026年12月15日\quad v0.102}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -77,6 +77,8 @@ $Y_5,Y_4$ 上の全正則Poisson構造を、全Euler空間の内在的Jacobi方�
 退化は因子数が一つずつ増える列に分解できる。
 六様体で退化因子が既約で対数的標準、双ベクトルのアフィン軌道が閉でない解は
 同型と非零倍を除き六つであり、各々の全安定化群は位数五の巡回群である。
+既約被約な対数的標準退化因子からは非零倍を除き一意に復元できる。
+その解消の不正則数が正なら、全構造を四つの曲線の尖点外から得る。正規な場合は Bring 曲線に限る。
 一般階数六で退化因子が対数的標準な場合の滑らかな超平面への制限像の閉包は
 五様体の八つの既約成分の和となる。
 滑らかな五様体への Poisson 制限の像は稠密でも閉でもない。
@@ -264,12 +266,16 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 定理\ref{thm:sixfold-strict-semistable}では狭義半安定点を全て決定し、
 有限安定化群の場合には系\ref{cor:sixfold-strict-finite}の二十五型を得る。
 さらに半安定部分が空でなく、そこで全て安定で一般階数六かつ退化因子が
-対数的標準なら、定理\ref{thm:sixfold-stable-complete}により成分の次元は
-二十五か二十六であり、後者では楕円曲線の $j$ 不変量が非定数となる。
-既約被約な対数的標準退化因子からの復元には正規化のトーラスを使い、
-全二重留数が零の場合に一意性を得る（系\ref{cor:sixfold-regular-residue-unique}）。
-さらにこの場合、非正規でアフィン軌道が閉なら、
-定理\ref{thm:sixfold-elliptic-classification}により楕円型三族に限る。
+対数的標準なら、系\ref{cor:sixfold-stable-twentyfive}により成分の次元は
+二十五に限られ、半安定部分は自己同型と倍率で一軌道である。
+定理\ref{thm:sixfold-prime-unique}は平面切断と随伴公式から
+既約被約な対数的標準退化因子に対する一意復元を与える。
+その解消の不正則数が正なら、
+定理\ref{thm:sixfold-regular-classification}により逆形式の全二重留数が零となり、
+退化因子から非零倍を除いて構造を復元できる。
+非正規なら楕円型三族、正規なら Bring 曲線の尖点外である。
+正規な場合には三次元特異成分から楕円正規五次曲線を取り出し、
+これが与える平面への接性だけから Heisenberg 対称性を導く。
 一方、定理\ref{thm:sixfold-cut-line}では同一の非被約退化因子に
 一次元の非同型な構造がある。
 これに対し定理\ref{thm:sixfold-plane-rigid}では滑らかな超平面からの延長を通して
@@ -1234,6 +1240,7 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fourfold-rank-two-classification}
 \input{sections/fourfold-full-classification}
 \input{sections/fourfold-component-slices}
+\input{sections/fourfold-euler-support}
 \input{sections/fourfold-affine-compression}
 \input{sections/fourfold-affine-escapes}
 \input{sections/fourfold-affine-arcs}
@@ -2374,9 +2381,14 @@ $q_*$ での形式枝を少なくとも一つ与える。
 
 \input{sections/fivefold-fixed-001}
 \input{sections/fivefold-fixed-001-rank-two}
+\input{sections/fivefold-fixed-001-triangular}
+\input{sections/fivefold-fixed-001-unimodular}
 \input{sections/fivefold-fixed-001-horizontal}
 \input{sections/fivefold-fixed-001-node}
 \input{sections/fivefold-fixed-001-bound}
+\input{sections/fivefold-fixed-001-critical-values}
+\input{sections/fivefold-fixed-001-rat-size}
+\input{sections/fivefold-fixed-001-log}
 \input{sections/fivefold-qstar-open-pencil}
 \input{sections/fivefold-e-resonance}
 \input{sections/fivefold-f-jordan-local}
@@ -2813,6 +2825,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-strict-semistable}
 \input{sections/sixfold-cut-fixed}
 \input{sections/sixfold-cut-line}
+\input{sections/sixfold-cut-sp}
 \input{sections/sixfold-sl2}
 \input{sections/sixfold-sl2-quotient}
 \input{sections/sixfold-cyclic-interior}
@@ -2877,6 +2890,13 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-elliptic-planes}
 \input{sections/sixfold-elliptic-lattice}
 \input{sections/sixfold-elliptic-scroll}
+\input{sections/sixfold-normal-quintic}
+\input{sections/sixfold-normal-trace}
+\input{sections/sixfold-normal-seven}
+\input{sections/sixfold-normal-bring}
+\input{sections/sixfold-prime-unique}
+\input{sections/sixfold-split-weights}
+\input{sections/sixfold-regular-classification}
 \input{sections/sixfold-heisenberg-singular}
 \input{sections/pure-twenty}
 \input{sections/pure-exhaustiveness}

@@ -1,0 +1,162 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.102
+\subsection{楕円曲線上の平面族が強制する対称性}
+\label{subsec:sixfold-normal-symmetry}
+
+$\dim V=5$ とする。楕円曲線 $C$ 上の部分束
+$A\subset V\otimes\OO_C$ を階数三、次数 $-5$ とし、
+$B=(V\otimes\OO_C)/A$ とする。以下の三条件を課す。
+\begin{enumerate}
+\item 全ての $\PP A_x$ に共通の点はない。
+\item 全ての $\PP A_x$ を含む超平面はない。
+\item 全ての $\PP A_x$ と直線以上で交わる固定平面はない。
+\end{enumerate}
+$X=\Gr(2,V)$ 内の平面 $P_x=\Gr(2,A_x)$ を考える。
+
+\begin{theorem}\label{thm:sixfold-normal-symmetry}
+ある基底を取ると、全ての $P_x$ に接する大域双ベクトル場は
+全て標準射影 Heisenberg 群 $H_5$ で固定される。
+ここで接するとは $P_x$ 上で $\wedge^2 T_{P_x}$ に値を取ることをいう。
+特に Jacobi 条件も、一般点における対称性の仮定も必要ない。
+\end{theorem}
+
+\begin{proof}
+\paragraph{二つの安定束。}
+$B,A^\vee$ は大域生成され、自明な線商を持たない。
+後者はそれぞれ第二、第一条件による。
+$B$ が安定でなければ次数二以下の線商があり、
+大域生成性と Riemann--Roch から次数は二である。
+その切断空間は二次元なので、$V$ の固定三次元部分空間が
+全ての点でこの商で消える。するとその空間は各 $A_x$ と
+二次元以上で交わるので第三条件に反する。
+よって $B$ は安定である。
+$A^\vee$ が安定でなければ次数一以下の線商または次数三以下の階数二の商を持つ。
+前者は不可能であり、後者の切断空間は自明な線商がないので
+高々三次元である。従って $V^\vee$ のある固定二次元部分空間が
+その商で消える。これもその消去空間を取れば第三条件に反する。
+両束の全切断は次で与えられる。
+\[
+             V=H^0(C,B),\qquad V^\vee=H^0(C,A^\vee).
+\]
+実際、両方の射は単射で、右辺はそれぞれ五次元である。
+さらに $\wedge^2 A_x$ は合わせて $\wedge^2 V$ を張る。
+さもなければ全ての $A_x$ 上で消える非零交代形式がある。
+階数四ならその核直線は全ての $A_x$ に入る。
+階数二ならその核の射影平面が第三条件に反する。
+
+\paragraph{平行移動の作用。}
+Atiyah の定理 \cite[Theorem 7 と Corollary (i)]{Atiyah57} より
+$C[5]$ の平行移動は $B$ を保つ。安定性から同型は非零倍を除き一意で、
+切断空間 $V$ に射影作用を与え、$A$ も評価の核として保たれる。
+この作用は標準 $H_5$ に共役である。
+実際、二つの平行移動の持上げの交換子はスカラーで、
+その二乗は $\det B$ での交換子に等しい。
+後者は補題\ref{lem:fo-theta-invariance}の証明の非退化な対である。
+また $V$ 上で交換子の行列式は一だから、このスカラー自体が五乗根である。
+従って独立な二元の持上げは原始五乗根を交換子に持ち、
+一方の固有ベクトルを他方で巡回させ、倍率を調整すれば標準基底を得る。
+
+重要なのは、$\PP(A)$ と $\PP(A^\vee)$ の相対双ベクトル場の
+全切断空間にはこの群が自明に作用することである。
+実際、$y\in C$ に対し平行移動 $t_{3y}$ を考える。
+\[
+      t_{3y}^* A\simeq A\otimes M_y,\qquad
+      M_y=t_y^*\det A\otimes(\det A)^{-1}
+\]
+である。両辺の行列式が一致するので、再び安定性と Atiyah の定理を使った。
+この同型は非零倍を除いて一意で、両射影束の同型は $y$ に代数的に依存する。
+実際、二束の間の相対 Hom の順像は各ファイバーで一次元だから直線束であり、
+その局所枠により同型を作れば貼り合う。
+よって相対双ベクトル場の切断空間の一般線形群への射を得る。
+$C$ は完備だからこれは定数であり、原点で恒等である。
+$y\in C[5]$ なら $M_y$ は自明で $3y$ は $C[5]$ 全体を動き、
+この同型は評価列からの同型の射影化に一致する。
+
+\paragraph{二つの制限。}
+$\pi$ を仮定の双ベクトル場とし、命題\ref{prop:projective-poisson-projection}の
+射影を $\eta=\operatorname{pr}_+\pi$ とする。
+$p\in\PP A_x$ と $p\subset U\subset A_x$ に対し、
+$\eta(p)$ の $\wedge^2\Hom(p,V/U)$ への像は、
+$\pi(U)$ を $p$ に制限したものである。
+これは $\dim A_x/U=1$ より零である。
+$U/p$ を $A_x/p$ 内で動かせば
+$\eta(p)\in\wedge^2 T_p\PP A_x$ が従う。
+従って $\eta,\pi$ はそれぞれ $\PP(A),\PP(A^\vee)$ に
+相対双ベクトル場を与える。
+後者では $\Gr(2,A_x)=\PP(A_x^\vee)$ を用いた。
+
+$\PP A_x$ の合併は次数五の超曲面である。
+実際、一般の二平面は一点で交わる。常に直線で交われば固定した二平面の
+交線を含むかその張る超平面に入るので、第一、第二条件に反する。
+さらに $x\mapsto A_x$ の像の Pl\"ucker 次数と射の次数の積が五で、
+直線の場合も第一条件に反する。従ってパラメータは一般に一意である。
+一般の平面と直線で交わる他の平面は有限個だから、
+合併の一般点を通る平面もただ一つで、試験直線で切れば次数五となる。
+よって $\eta$ は上の制限から一意に決まる。
+実際、$\wedge^2T_{\PP V}(-5)=\Omega^2_{\PP V}$ に非零切断はない。
+特に $\eta$ は $H_5$ で固定される。
+
+\paragraph{制限の核。}
+$H_5$ 平均を引いた $\pi$ は $W_-$ に属し、全ての $P_x$ 上で消える。
+この核にも $H_5$ が自明に作用することを示す。
+$W_-$ は
+\[
+ \Hom(\wedge^2 V,\operatorname{Sym}^2 V)/
+ \{\partial h:h\in\End V\},\qquad
+ (\partial h)(u,v)=u\,h(v)-v\,h(u)
+\]
+と表示できる。右辺の積は対称積である。
+実際、$M$ を $U$ に制限し $\operatorname{Sym}^2(V/U)$ に射影すれば
+$\wedge^2U^\vee\otimes\operatorname{Sym}^2(V/U)$ に値を取る。
+$\partial$ の核はスカラーだけで、その像はこの射影で消える。
+非零同変写像の像は既約な $W_-$ であり、次元も $150-24=126$ である。
+
+$M$ が全ての $P_x$ 上で消えるとする。
+各 $x$ に対し $M|_{\wedge^2 A_x}=\partial h_x$ となる
+$h_x:A_x\to V$ が包含の定数倍を除いて一意に存在する。
+実際、$V=A_x\oplus R$ と分けると $\operatorname{Sym}^2 R$ 成分は零である。
+$R$ の各座標について混合項は $u,v$ をその張る空間に送る交代写像である。
+その空間の次元は三である。
+$\wedge^2 A_x\simeq A_x^\vee\otimes\det A_x$ により
+九次元から二次式の六次元への全射の核だからである。
+これは $\partial$ の $R$ の該当座標からの像に等しい。
+同様に $\operatorname{Sym}^2 A_x$ 成分は十八次元から
+三次式の十次元への全射の核に属し、$\partial\End A_x$ を得る。
+ここで全射性は多項式の積の全射性による。
+
+従って $h_x$ の類は次の列の商束の大域切断になる。
+\[
+       0\to\OO_C\to A^\vee\otimes V\to\mathcal Q\to0 .
+\]
+連結準同型を用いて $M$ の類から $H^1(C,\OO_C)$ への
+$H_5$ 同変な単射を得る。
+実際、像が零なら $h_x$ は一つの $h\in\End V$ の制限で取れる。
+$\wedge^2 A_x$ が全体を張るので $M=\partial h$ である。
+平行移動は $H^1(C,\OO_C)$ に自明に作用する。
+従って平均を引いた場は零となる。
+\end{proof}
+
+\subsection{正規な退化因子の分類}
+\label{subsec:sixfold-normal-bring}
+
+\begin{theorem}\label{thm:sixfold-normal-bring}
+$X=\Gr(2,5)$ 上の一般階数六の Poisson 構造について、
+退化因子が既約被約かつ正規で対が対数的標準であることと、
+自己同型と非零倍を除き Bring 曲線の尖点外の点から得られることは同値である。
+パラメータの重複は $A_5$ の作用で尽くされ、全 Poisson スキームは
+これらの点で滑らかな二十六次元である。
+\end{theorem}
+\begin{proof}
+正規性と対数的標準性を仮定する。
+定理\ref{thm:sixfold-normal-seven}の曲線に普遍部分束を制限して
+定理\ref{thm:sixfold-normal-symmetry}を適用すると、
+ある基底で $H_5$ 固定点となる。
+定理\ref{thm:sixfold-divisor-lc}により安定化群は有限である。
+従って定理\ref{thm:sixfold-heisenberg-orbits}から十二平面には入らない。
+定理\ref{thm:heis-full}の五曲線で Gaussian 族は一般階数二であり、
+残る四曲線のうち定理\ref{thm:sixfold-heisenberg-singular}で
+正規なのは Bring 曲線の尖点外だけである。
+逆は同定理と定理\ref{thm:sixfold-heisenberg-lc}による。
+重複と滑らかさはそれぞれ定理\ref{thm:sixfold-heisenberg-orbits}と
+定理\ref{thm:sixfold-heisenberg-regular}から従う。
+\end{proof}

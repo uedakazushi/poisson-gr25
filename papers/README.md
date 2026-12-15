@@ -1,6 +1,8 @@
 # 公表用原稿の構成
 
-2026-12-15 / v0.101
+2026-12-15 / v0.102
+
+[平面切断による降下と全ファイバーの公式](sections/sixfold-prime-unique.tex) と六様体の [正則留数の四曲線による分類](sections/sixfold-regular-classification.tex) を一般階数六の論文の中心とする。[楕円曲線上の平面族と対称性](sections/sixfold-normal-bring.tex) は Jacobi 条件を使わない独立な定理である。[主因子関係](sections/sixfold-split-weights.tex) は非零二重留数のある場合の出発点となる。五様体の [水平射影の次元評価](sections/fivefold-fixed-001-log.tex) と [延長判定](sections/sixfold-cut-sp.tex) は旗多様体による表示を共通に用いる。
 
 六様体の [非正規な場合の分類定理](sections/sixfold-elliptic-scroll.tex) と [証明の見取り図](../notes/sixfold_linear_leaves.md) を参照。一般の葉の閉包を決める議論と、[非被約因子で復元できない例](sections/sixfold-cut-line.tex) を分けた。五様体の [旗多様体と二つの射影](sections/fivefold-fixed-001.tex) は第20固定平面の構造を与える。
 

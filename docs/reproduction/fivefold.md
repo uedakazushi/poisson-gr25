@@ -1,6 +1,8 @@
 # 五様体の再現手順
 
-2026-12-15 / v0.101
+2026-12-15 / v0.102
+
+[三角型の全ての台](../../papers/sections/fivefold-fixed-001-triangular.tex) は根系と明示変形、[跡の条件](../../papers/sections/fivefold-fixed-001-unimodular.tex) は同時中心化代数から得る。[非零水平射影の次元上界12](../../notes/fivefold_fixed_001_critical_values.md) は臨界値、Jordan 型、対数接続で証明する。これらは数値標本に依存しない。第20固定平面の全変数での延長の式は [六様体の手順](sixfold.md) を使う。
 
 [第20固定平面の二つの射影](../../notes/fivefold_fixed_001.md) と [スピノル束の障害](../../notes/fivefold_fixed_001_horizontal.md) は原稿の表現論と幾何学による。数値標本や新規の計算証明書には依存しない。
 

@@ -1,6 +1,8 @@
 # 四様体の被約分類を読むための証明案内
 
-2026-12-15 / v0.101
+2026-12-15 / v0.102
+
+[Euler 三形式の支持](sections/fourfold-euler-support.tex) が五次元以下の場合は、基点を許した射影の Jacobian と旗から Gaussian、C10、C11 の三成分を独立に認識できる。[被約交叉と正規化](../notes/fourfold_euler_support.md) は一般重複度の証明と区別する。
 
 [四次切片](sections/fourfold-quartic-high.tex) の被約点には上位48式と一つの二元五次形式だけを使える。単純根では指定した二つの小行列式の最大公約数により全てのパラメータを扱う。非被約構造には全式を残す。
 

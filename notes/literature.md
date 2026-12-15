@@ -1,6 +1,14 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.101。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.102。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 正規な退化因子と平面族からの対称性
+
+[正規化上の作用の降下](../papers/sections/sixfold-prime-unique.tex) は節点曲線の双対化層の留数表示と随伴公式を使う。二枝での差に対し、次数を一つ上げた評価の独立性を二度使って錐の接ベクトルを消す。これにより本稿の対数的標準な既約退化因子の一意復元を示す。一般の対数的標準な対の延長定理だけから一意性が従うとはしていない。
+
+[Pym, arXiv:1507.05668v1](https://arxiv.org/pdf/1507.05668v1) の Definition 4.2、Theorem 4.5、Table 1 から、楕円型の一般点で Weinstein 分解の後の横断型と重みを使う。六次元で全ての特異点が純楕円型であるという仮定は置かない。[正規な場合の分類](sixfold_normal_bring.md) では三次元成分に対する正則一形式を取り、$\widetilde E_7$ 型から平面族を特定する。
+
+[Atiyah 1957, Theorem 7 直後の Corollary (i)](https://math.berkeley.edu/~nadler/atiyah.classification.pdf) は互いに素な階数と次数での安定束の一意性、[Mumford 1966, §1](https://pazuki.perso.math.cnrs.fr/index_fichiers/Mumford66.pdf) は平行移動の交換子の入力となる。これらの定理と、[平面に接する全双ベクトル場への作用の自明性](../papers/sections/sixfold-normal-bring.tex) を区別する。後者には相対双ベクトル場への制限と残る核の連結準同型が必要である。正規な因子と Bring 曲線の同値や四族の尽性の先行性については引き続き調査する。
 
 ## 三次元二次超曲面上の葉層と持上げ
 

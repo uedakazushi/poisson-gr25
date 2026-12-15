@@ -1,6 +1,14 @@
 # 四様体の再現手順
 
-2026-12-15 / v0.101
+2026-12-15 / v0.102
+
+## Euler 三形式の支持
+
+~~~sh
+python scripts/verify_fourfold_euler_support.py
+~~~
+
+[検証器](../../scripts/verify_fourfold_euler_support.py) は SymPy と既存の四様体の計算を使い、随伴次数空間の56行列式、旗の条件、並進の式、二次式の制限を再計算する。別の証明書を要しない。[射影と既約交叉の証明](../../notes/fourfold_euler_support.md) も参照。
 
 ## 四次切片の二元五次形式
 

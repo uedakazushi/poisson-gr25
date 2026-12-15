@@ -1,0 +1,328 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.102
+\subsection{第二十固定平面で混合項を必要とする理由}
+\label{subsec:fivefold-fixed-001-triangular}
+
+\begin{theorem}\label{thm:fivefold-fixed-001-triangular}
+$Y_5$ の全 Poisson 既約成分の一般点で、直線安定化群の最大トーラスが
+$S_{(0,0,1)}$ に共役であり、直線に自明に作用するとする。
+このトーラスを $S_{(0,0,1)}$ に移したとき、
+命題\ref{prop:fivefold-fixed-001-bivectors}の表示で必ず $B\ne0$ である。
+特に $[r,r]$ は不変三重ベクトルではない。
+\end{theorem}
+
+以下、この定理を証明する。点ごとの対称性と、より大きなトーラスを
+持つ点への変形とを併用する。後者では、一般点が他の全成分上になく、
+かつ当該成分の $\tau=1$ の開部分にあることを使う。
+従ってこの一般点は $\tau\ge2$ の点の閉包にも入らない。
+以下で共役と非零の全体倍率を自由に用いるのはこの条件が保たれるためである。
+$B=0$ と仮定する。系\ref{cor:fivefold-fixed-001-zero}により
+$r\ne0$、$[r,r]=0$、$[\xi,r]=0$ としてよい。
+また命題\ref{prop:fivefold-fixed-001-rank-two}の証明の冒頭と同様、
+$\mathfrak z(r)$ の全ての元は冪零としてよい。
+
+\paragraph{最大トーラスで固定される出発点。}
+$h=E_{11}-E_{33}$、$k=E_{22}-E_{44}$、$\mathfrak t=\langle h,k\rangle$、
+$\mathfrak n=\langle a,b,c,d\rangle$、$\mathfrak b=\mathfrak t+\mathfrak n$
+と書く。$a,b,c,d$ の根を順に $\alpha,\beta,\gamma,\delta$ とする。
+$J_x=x\wedge x^{\mathsf t}$ として
+\[
+  R=\tfrac12(J_a+J_c)+J_b+J_d,\qquad
+  R'=\tfrac12(J_c-J_a)+J_b-J_d,\qquad
+  B_0=\operatorname{diag}(1,-1,1,-1)
+\]
+を取る。次の三つは全て Poisson である。
+\[
+   \Phi(R),\qquad \Phi(R'),\qquad
+   \Phi(J_b+J_d)+\tfrac12\Psi_{B_0}.
+\]
+実際、前二つは正の単純根をそれぞれ
+$(\alpha,\beta)$、$(\gamma,-\delta)$ とした標準修正型である。
+跡形式で双対を同一視すると、対応する作用素 $D$ は正負の根空間で
+符号の異なる $\pm1$、Cartan 部分代数で零となる。
+従って根空間ごとに
+$[DX,DY]-D([DX,Y]+[X,DY])=-[X,Y]$
+となり、定理\ref{thm:fivefold-fixed-001}が使える。
+三つとも $\mathfrak t$ と $e$ により固定されるから、任意の倍率を掛け、
+さらに $\Phi(\wedge^2\mathfrak t)$ と $e\wedge\mathfrak t^\#$ の元を
+自由に加えられる。
+
+第三の式を確認する。$B_0$ の二固有空間上のシンプレクティック群の積は
+双方の項を保ち、混合括弧は零である。
+$M$ 上で $q=e_1+e_2,\ w=f_1-f_2$ を取れば、
+その軌道は開である。実際、各固有空間への $q,w$ の射影が独立な開集合では、
+二つの交代積は互いに逆符号であり、$q$ の倍率により $1,-1$ にできる。
+商接空間内で $(v,0),(0,v)$ の方向をそれぞれ $U_v,V_v$ と書く。
+ここでは周囲の二つのコピーの直和を $(q,0),(0,q)$ で割った空間内で計算し、
+$U_q=V_q=0$ を使う。
+\[
+  \Theta=V_{e_1}\wedge
+       (U_w\wedge U_{e_1}-U_{f_1}\wedge V_{f_1}+U_{f_2}\wedge V_{f_2})
+\]
+と置くと、作用場の符号に注意して
+\[
+ \tfrac12\Phi([J_b+J_d,J_b+J_d])=-\Theta,\qquad
+ \tfrac12[\Psi_{B_0},\Psi_{B_0}]=4\Theta .
+\]
+第一式は $d,d^{\mathsf t},h$ と $b,b^{\mathsf t},k$ の二つの外積の像を足したもの。
+第二式は $\Psi$ の定義の記号で
+$[A,C_{B_0}]=K_{B_0}$、$[A,K_{B_0}]=(-2B_0w,0)$、
+$[C_{B_0},K_{B_0}]=(0,2q)$ を用いると左辺が
+\[
+      A\wedge C_{B_0}\wedge K_{B_0}
+          +\widetilde e\wedge (B_0w,0)\wedge C_{B_0}
+\]
+の像となることから従う。
+
+\paragraph{正則冪零元の中心化代数。}
+$\rank r^\sharp=2$ なら命題\ref{prop:fivefold-fixed-001-rank-two}により
+$N=a+b$ とし、$\exp(\C b)$ と $\exp(\C c)$ による共役で
+\[
+                   r=N\wedge d+\lambda c\wedge d,\qquad \xi=uN
+\]
+とできる。実際、まず $N$ を $N-(v/u)c$ に、次に $d$ の倍だけ移す。
+$T=(3h+k)/2$ とすると
+\[
+ \operatorname{Ad}(\exp(sN))T=T-sN,\qquad
+ \operatorname{Ad}(\exp(sN))h=h-sa+\tfrac{s^2}2c+\tfrac{s^3}3d.
+\]
+さらに $(\operatorname{ad}N)^5R=20c\wedge d$ で六乗以降は零である。
+これは $[N,R]=\tfrac12a\wedge(h-k)+b\wedge k$ から始め、
+$[a,b]=c,[a,c]=2d$ を用いると、四乗が
+$-8a\wedge d+12b\wedge d$ となるためである。
+従って
+\[
+   r_s=3s^{-4}h\wedge T+6\lambda s^{-5}R,\qquad
+   \xi_s=-us^{-1}T
+\]
+を $\exp(sN)$ で共役し $s\to\infty$ とすると、
+上の $r,\xi$ が得られる。各 $s\ne0$ で共役前には三次元トーラスがあり、
+これで階数二は除かれる。
+
+\paragraph{高階数の台は可解。}
+$\mathfrak f=\im r^\sharp$ とし、系\ref{cor:fivefold-fixed-001-symmetry}の証明の
+閉非退化二形式を $\omega$ とする。
+非可解で $\tr(\operatorname{ad}_{\mathfrak f}X)=0$ が全ての $X$ で成り立つ
+Lie 代数にはこのような形式がない。
+実際、同じ証明で Levi 不変な代表 $\omega'$ を取ると、
+Levi 部分代数の元 $Y,Z$ について $\iota_Y\omega'$ は閉であり、
+$\iota_{[Z,Y]}\omega'=\mathcal L_Z\iota_Y\omega'=0$ となる。
+従って $\omega'$ は Levi 部分代数を核に含み、最高次数の類が矛盾する。
+
+$\mathfrak f$ が $V$ 上既約なら可解根基はスカラーとして作用し、
+$\mathfrak s$ 内では零だから上に反する。
+可約なら、不変な真の非零部分空間が非退化の場合は
+$\mathfrak{sp}_2\oplus\mathfrak{sp}_2$ に含まれ、
+退化する場合はその根基を保つ七次元の極大放物型部分代数に含まれる。
+従って残る偶数次元は四と六である。
+四次元非可解なら Levi 分解から $\mathfrak{sl}_2\oplus\C$ となり除かれる。
+六次元非可解の場合、直和全体も除かれ、放物型から
+$\mathfrak{gl}_2$ への射影像は $\mathfrak{sl}_2$ か $\mathfrak{gl}_2$ となる。
+前者なら全逆像で、冪零根基と $\mathfrak{sl}_2$ の半直和なので再び跡が零となる。
+後者なら三次元の冪零根基内に $\mathfrak{sl}_2$ 不変な二次元部分代数が要る。
+平面を保つ放物型では根基は既約な対称二乗、
+直線を保つ放物型では標準表現とその括弧で生じる中心の和なので不可能である。
+以上より可解であり、$\mathfrak f\subset\mathfrak b$ に移せる。
+
+\paragraph{Cartan への射影が全射の場合。}
+このとき正則半単純元を $\mathfrak b$ 内の共役で対角化できる。
+実際、対角成分を正則に選べば、正根の高さの順に正根成分を消せる。
+さらに根の値が相異なるように選べば、固有分解により
+$\mathfrak f$ は $\mathfrak t$ と正根空間の和となる。
+$\omega$ は
+\[
+          \omega(X,Y)=\ell([X,Y])+\eta(X,Y),\qquad
+                      \eta\in\wedge^2\mathfrak t^\vee
+\]
+と書ける。Cartan の公式により非零重みの閉形式は完全であり、
+重み零は対角成分から来るためである。
+
+六次元なら $\mathfrak f=\mathfrak b$ で、$\ell(d)\ne0$ である。
+$a,c$ の指数で順に $\ell(c),\ell(a)$ を零にすると $\ell(b)\ne0$ となる。
+四次元なら二つの根は可換であり、その組は Weyl 共役を除き
+$\{b,d\}$ と $\{c,d\}$ である。
+このとき両根上で $\ell$ は非零である。
+逆行列を取り、独立な根の係数をトーラスで規格化すれば、
+$r=r_0+\lambda X\wedge Y$ として次の表を得る。
+\[
+\begin{array}{c|cc|l}
+\dim\mathfrak f&X&Y&r_0\\ \hline
+ 6& d&b& h\wedge d+a\wedge c+k\wedge b\\
+ 4& d&b& h\wedge d+k\wedge b\\
+ 4& d&c& (h-k)\wedge d+k\wedge c
+\end{array}
+\]
+$\mathfrak f$ は $\mathfrak t$ を含むため自己正規化的であり、
+$\mathfrak z(r)\subset\mathfrak f$ である。
+この中で $\omega$ を保つ元は、$\omega$ との縮約が閉一形式になる元だから
+次元は $\dim(\mathfrak f/[\mathfrak f,\mathfrak f])=2$ であり、
+各行とも $\mathfrak z(r)=\langle X,Y\rangle$ となる。
+
+三行全てを同じ方法で除く。各行に次の $(Z,\Pi)$ を対応させる。
+\[
+\begin{array}{c|l}
+ Z &\Pi\\ \hline
+ -d-b & \Phi(R)\\
+ -d-b & \Phi(J_b+J_d)+\tfrac12\Psi_{B_0}\\
+ d-c & \Phi(R'-\tfrac12 h\wedge k)
+\end{array}
+\]
+いずれも $[Z^\#,\Pi]=\Phi(r_0)$、$[Z,r_0]=0$ である。
+例えば第一行は $[d,R]=-h\wedge d-a\wedge c,\ [b,R]=-k\wedge b$、
+第二行は $[d,B_0]=[b,B_0]=0$、
+第三行は $[d,R']=h\wedge d,\ [c,R']=-\tfrac12(h+k)\wedge c$ から従う。
+$[Z,-]:\mathfrak t\to\langle X,Y\rangle$ は同型だから、
+$[Z,H]=\xi$、$\tfrac12(\operatorname{ad}Z)^2 K=\lambda X\wedge Y$
+となる $H\in\mathfrak t,\ K\in\wedge^2\mathfrak t$ を選べる。
+従って
+\[
+             s^{-1}\bigl(\Pi+e\wedge H^\#\bigr)+s^{-2}\Phi(K)
+\]
+を $\exp(sZ)$ で共役した極限が所要の双ベクトルである。
+三行とも三次元トーラスで固定される構造の共役の閉包に入る。
+第二行の変形には混合項を使っている。
+
+\paragraph{台が $\mathfrak n$ の場合。}
+$\omega$ の閉性は $\omega(b,d)=\omega(c,d)=0$ と同値である。
+従って逆行列は
+\[
+        A a\wedge d+F b\wedge c+G b\wedge d+J c\wedge d,\qquad AF\ne0
+\]
+となる。$a,b$ の指数を順に用いて $G,J$ を消し、
+トーラスで $A=F=1$ とできる。
+$\mathfrak n$ の正規化代数は $\mathfrak b$ であり、
+二つの重みが独立だから $\mathfrak z(r)=\langle c,d\rangle$ である。
+$\xi=p c+q d$ とする。前段の六次元の台からの退化を明示する。
+\[
+\begin{aligned}
+ r_s&=\tfrac1{2s}(h\wedge d+a\wedge c)
+          +\tfrac1{2s^3} k\wedge b-2s\, b\wedge d,\\
+ \xi_s&=(p/s)b+(q-ps)d,\qquad
+ g_s=\exp(sa)\exp(2s^3c).
+\end{aligned}
+\]
+$\operatorname{Ad}(g_s)b=b+sc+s^2d$ であり、展開すると
+\[
+ \operatorname{Ad}(g_s) r_s
+   =a\wedge d+b\wedge c+\tfrac1{2s}h\wedge d
+    +\tfrac1s a\wedge c+\tfrac1{2s^2}a\wedge b
+    +\tfrac1{2s^3}k\wedge(b+sc+s^2d).
+\]
+従って極限は $r,\xi$ となり、閉包の推移性によりこの場合も除かれる。
+
+\paragraph{Cartan への射影が一次元の場合。}
+$\mathfrak f=\C X+\mathfrak u$、$\mathfrak u=\mathfrak f\cap\mathfrak n$
+とする。$\mathfrak u$ は $\mathfrak n$ の余次元一の部分代数なので
+$[\mathfrak n,\mathfrak n]=\langle c,d\rangle$ を含み、
+残りの生成元は $a,b,a+b$ のいずれかに取れる。
+実際、$a,b$ への射影が全射なら、括弧を繰り返して $c,d$ も生成される。
+$X$ の対角成分を $T$ とする。残りの生成元が $a$ なら
+$X=T+m b$、$b$ なら $X=T+m a$ とでき、
+付加する根が $T$ 上で零のとき以外はその根の指数で $m=0$ にできる。
+$a+b$ なら $\alpha(T)=\beta(T)\ne0$ が必要で、
+やはり $b$ の指数で $X=T$ にできる。
+いずれも $\mathfrak u$ は $\mathfrak f$ の冪零根基である。
+実際、$X$ は $\mathfrak u/[\mathfrak u,\mathfrak u]$ 上で非零固有値を持つため、
+その方向を含む冪零イデアルはない。
+従って $\mathfrak z(r)$ は $\mathfrak u$ を正規化する。
+
+\smallskip
+\noindent\emph{可換な根基。}
+$\mathfrak u=\langle b,c,d\rangle$ とする。
+$\omega|_{\mathfrak u}$ は零でなく、$\operatorname{ad}X$ 不変である。
+もし $\alpha(T)=0$ なら $\operatorname{ad}X$ の固有値は
+一つの非零値だけなので不可能である。従って $X=T$ で、
+$\beta(T),\gamma(T),\delta(T)$ のうち二つの和が零となる。
+これらが相異なる等差数列であることと、両端を交換できることから、
+倍率を除き次の二つの場合だけがある。
+\[
+\begin{array}{c|l}
+ (\beta(T),\gamma(T),\delta(T))&r\\ \hline
+ (-2,0,2)&T\wedge c+\lambda b\wedge d\\
+ (-1,1,3)&T\wedge d+\lambda b\wedge c
+\end{array}
+\]
+実際、対をなす二根の指数で $\omega(T,-)$ のその二成分を消し、
+全体倍率を用いた。$\lambda\ne0$ である。
+第一行では $T\in\mathfrak z(r)$ となり除かれる。
+第二行で $\mathfrak u$ の正規化代数は平面 $\langle e_1,e_2\rangle$ の安定化代数で、
+$\mathfrak u$ を法として $\mathfrak{gl}_2$ である。
+この中で $T$ の直線を正規化するのは対角成分だけであり、
+$r$ の二項の重みは独立である。
+よって $\mathfrak z(r)$ は $\mathfrak u$ に入り、
+直接に $\mathfrak z(r)=\C d$ となる。
+$\delta$ と $\beta+\gamma$ が等しい重みを持つ一径数部分群は
+$r,\xi$ を同じ倍率で動かすため、これも除かれる。
+
+\smallskip
+\noindent\emph{Heisenberg 根基。}
+$\mathfrak u=\langle A,c,d\rangle$、
+$A=a$ または $a+b$ とする。
+$[A,c]=2d$ であり、
+\[
+       [X,A]=xA-m c,\qquad [X,c]=y c,\qquad [X,d]=(x+y)d
+\]
+と書く。ここで $x=\alpha(T),\ y=\gamma(T)$ で、
+$m\ne0$ なら $A=a,\ x=y$ である。
+閉性は次の三式となる。
+\[
+ \begin{aligned}
+    2\omega(X,d)&=(x+y)\omega(A,c),\\
+   (2x+y)\omega(A,d)&=m\omega(c,d),&
+   (x+2y)\omega(c,d)&=0 .
+ \end{aligned}
+\]
+$x+y=0$ なら $x,y$ はともに非零で、$d$ が核に入る。
+従って $X$ の倍率を選んで $x+y=1$ とする。
+
+まず $\omega(A,d),\omega(c,d)$ のいずれかが非零なら、
+$A=a,\ m=0$ であり、$a,c$ を交換する Weyl 変換を許せば
+$x=-1,\ y=2,\ \omega(a,d)\ne0$ とできる。
+$a$ の指数で $\omega(a,c)$ を零にすれば $\omega(X,d)=0$ となり、
+$d$ の指数で $\omega(X,a)$ も消せる。
+従って $r=T\wedge c+\lambda a\wedge d$、$\lambda\ne0$ と規格化できる。
+この根基の正規化代数は $\C e_1$ の安定化代数で、
+根基を法として $\C h+\langle k,b,b^{\mathsf t}\rangle$ となる。
+実際、根基の共通核が $\C e_1$ であり、逆に直線の安定化代数の
+冪零根基が $\mathfrak u$ である。
+$T$ の直線の正規化条件から対角成分だけが残り、
+$\gamma$ と $\alpha+\delta$ が独立なので
+$\mathfrak z(r)\subset\mathfrak u$ となる。
+ここで $\mathfrak z(r)=\C c$ であり、再び二つの重みを
+等しくするトーラスにより除かれる。
+
+残りは全体倍率を除き
+\[
+       r=X\wedge d+\tfrac12 A\wedge c+D A\wedge d+E c\wedge d .
+\]
+$[A,r]=y A\wedge d+m c\wedge d$、$[c,r]=x c\wedge d$ だから、
+$xy\ne0$ なら $D,E$ は消去できる。
+$A=a+b$ のとき $T$ は正則であり、
+$\mathfrak f$ の正規化代数は $\mathfrak f$ 自身である。
+実際、$T$ との括弧が $\mathfrak f$ に入る条件から、
+対角成分を除けば $\mathfrak u$ に入り、
+さらに $a+b$ の直線を $\langle c,d\rangle$ を法として保つ対角成分は
+$T$ の倍だけである。従って $\mathfrak z(r)=\C d$、
+$T$ により $r,\xi$ は同じ重みを持つ。
+$A=a,\ m=0,\ xy\ne0$ なら $k\in\mathfrak z(r)$ である。
+
+$A=a,\ m\ne0$ なら $X=h/2+m b$ である。
+直線の安定化代数を再び用いると、根基を法として
+$X$ の直線を保つのは $\langle h,b\rangle$ である。
+従って $\mathfrak z(r)=\langle b,d\rangle$ となる。
+ここで $r,\xi$ 中の $b$ を同時に $b+t k$ で置き換えると、
+$[r,r]=0,\ [\xi,r]=0$ が保たれる。
+実際、$k$ は $h,d,a\wedge c$ と可換である。
+$t\ne0$ では $b+t k$ 自身が非零半単純な共通対称性を与える。
+
+最後に $xy=0$ なら $A=a,\ m=0$ で、$a,c$ の交換により
+$x=0,\ y=1$ とする。$D$ は消せ、$E=0$ なら $k$ によって除かれる。
+$E\ne0$ では、根基を法とする $T$ の直線の正規化条件と
+$[k,r]=E c\wedge d$ より $\mathfrak z(r)=\langle c,d\rangle$ となる。
+$r$ 中の $T$ を $T-tk$ に、$\xi$ 中の $c$ を $c-(t/E)k$ に置き換えると、
+$x=t,\ y=1-t$ となり、依然として三角型である。
+$t\ne0$ では $c-(t/E)k$ が非零半単純な共通対称性となる。
+これで全ての場合に矛盾した。
+$B\ne0$ なら $B\otimes B$ の無跡部分が非零だから、
+定理\ref{thm:fivefold-fixed-001}の証明の $V_{22}$ への射影により
+最後の主張も従う。\qed

@@ -1,6 +1,19 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.101
+2026-12-15 / v0.102
+
+## 正規因子と正則な留数
+
+[既約な場合の一意復元](../../papers/sections/sixfold-prime-unique.tex) は平面曲線の双対化層と錐の接空間を用いる。可約な全62軌道のファイバー次元と合わせ、対数的標準な全因子の統一公式を得る。[四族による分類](../../notes/sixfold_normal_bring.md) は五次曲面の解消、余接方向の幾何、楕円曲線上の束と既存の Heisenberg 固定部分の尽性を使う。正規性から対称性を導く部分と [主因子格子](../../notes/sixfold_split_weights.md) は本文で証明し、新規の数値判定には依存しない。既知の四曲線の階数、軌道、特異台、対数的標準性の検証については下記を参照。
+
+## 第20固定平面からの延長
+
+~~~sh
+python scripts/verify_sixfold_cut_sp.py
+python scripts/verify_sixfold_cut_sp.py --write
+~~~
+
+前者で [証明書](../../certificates/sixfold_cut_sp.json) と照合し、後者で再生成する。[検証器](../../scripts/verify_sixfold_cut_sp.py) は SymPy、python-flint、NumPy のオブジェクト配列を使う。八写像における Jacobi 式の線形包の一致、独立成分数 $254=164+90$、非零修正型の全延長と Pfaffian を標数零で調べる。[重み零への還元と切断の復元](../../notes/sixfold_cut_sp.md) は本文を併用する。
 
 ## 九軌道からの延長と第四軸
 
