@@ -4,7 +4,7 @@
 
 [主原稿の定理と証明](../papers/sections/sixfold_q30_new_component.tex) により、
 六様体の全 Poisson スキームに新たな成分 \(C_{26,*}\) を構成した。
-[相異なる既約成分の下界は132](topics/sixfold.md)、混合94変数問題の最小素 ideal は少なくとも130個である。
+[相異なる既約成分の下界は140](topics/sixfold.md)、混合94変数問題の最小素 ideal は少なくとも138個である。
 
 ## q30 での分離
 

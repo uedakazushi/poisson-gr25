@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.92
+2026-12-15 / v0.93
+
+[冪単固定点・四軸・円周区間](docs/reproduction/sixfold.md) の四件、[第90平面](docs/reproduction/fivefold.md) の二件、[延長と全接空間](docs/reproduction/linear-sections.md) の二件について、証明書を再生成して通常実行で照合した。三つ組への移行、閉軌道の判定と数え上げ、商の正規化、全ての N への帰着、成分の極大性と相異性には [主原稿の論証](papers/README.md) を併用する。
 
 [六様体の三つの固定部分](docs/reproduction/sixfold.md)、[五様体の二つの尽性検査](docs/reproduction/fivefold.md)、[固定延長](docs/reproduction/linear-sections.md) で計六件の証明書を再生成・照合した。軌道閉包と大域成分の比較は [本文](papers/sections/sixfold-regular-axes.tex) による。[任意 N の楕円関数と低階数](notes/sixfold_cyclic_two.md) は数学的証明による。有限例の数値検算はその証明とは区別する。
 

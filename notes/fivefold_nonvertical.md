@@ -33,4 +33,4 @@ E₅ の平面の原点では次元の異なる二枝が交わる。[全完成�
 
 さらに [B 曲線の特殊点](fivefold_b_local.md) と [固有空間](fivefold_b_weight.md) から一般階数四の十四次元成分を八つ得る。うち [二つの定数超曲面を支配する成分](fivefold_b_constants.md) は $q_*$ で各二枝となる。
 
-[混合ウェイトの七成分](fivefold_mixed_exclusions.md)、[B 型第七〜第十](fivefold_b_sixteen.md)、開軌道十五成分と [せん断型の四成分](fivefold_shear_exclusions.md)、P9、二元形式型と [正則平面](fivefold_plane_regular.md) も含む [全体の集計](topics/fivefold.md) は **200成分以上** となる。認証した200成分のうち一般階数四は196個、一般階数二は4個である。$q_*$ の通過を確認した180成分のうち少なくとも37個に二枝以上、さらに別の一個に四枝があり、全形式枝は **220本以上** である。全成分の尽性や各飽和閉包の境界の全軌道は未決である。
+[混合ウェイトの七成分](fivefold_mixed_exclusions.md)、[B 型第七〜第十](fivefold_b_sixteen.md)、開軌道十五成分と [せん断型の四成分](fivefold_shear_exclusions.md)、P9、二元形式型と [正則平面](fivefold_plane_regular.md) も含む [全体の集計](topics/fivefold.md) は **201成分以上** となる。認証した201成分のうち一般階数四は197個、一般階数二は4個である。$q_*$ の通過を確認した184成分のうち少なくとも39個に二枝以上、さらに別の二個に各四枝があり、全形式枝は **229本以上** である。全成分の尽性や各飽和閉包の境界の全軌道は未決である。

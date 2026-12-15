@@ -10,7 +10,7 @@
 | Heisenberg ⊕ ℂ |5|6|5|6|
 | 四次元 filiform |13|9|5|7|
 
-[指標 p₀ と p₁ の54候補](fivefold_plane_open.md) は重複を除いて20成分。残る24候補の極大性と相異性は未決。第90平面に由来する一般 τ=1 の成分の次元は16以下。
+[指標 p₀ と p₁ の54候補](fivefold_plane_open.md) は重複を除いて20成分。残る24候補の極大性と相異性は [指標 p₂・p₃](fivefold_plane_closed.md) で決定した。第90平面に由来する一般 τ=1 の成分は十四次元が19個、十五次元が2個である。
 
 ```sh
 python scripts/verify_fivefold_plane_lie.py

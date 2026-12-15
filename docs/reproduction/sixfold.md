@@ -1,6 +1,17 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.92
+2026-12-15 / v0.93
+
+## 冪単対称性、四つの軸、一般次元での障害
+
+~~~sh
+python scripts/verify_sixfold_sl2.py
+python scripts/verify_sixfold_sl2_root.py
+python scripts/verify_sixfold_one_root_axes.py
+python scripts/verify_sixfold_low_interval.py
+~~~
+
+各行とも --write で再生成、引数なしで照合する。SymPy、python-flint、Singular を使う。[三つ組](../../notes/sixfold_sl2.md) では二つの分割での核とイデアル帰属、標準表現一つでは三階数の比較を検証する。[四つの軸](../../notes/sixfold_one_root_axes.md) では零錐の被覆、横断変形、残る候補の標本と安定化群を検査する。巡回支持の比較には sixfold_cyclic_all.json も用いる。[円周区間](../../notes/sixfold_cyclic_two.md) では既存の verify_sixfold_cyclic_two.py の厳密な係数計算を用い、5≤N≤20 の必要な範囲を列挙する。
 
 ## 二次元トーラスの重複ブロックと正則な一次元トーラス
 
@@ -194,7 +205,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された132成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された140成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

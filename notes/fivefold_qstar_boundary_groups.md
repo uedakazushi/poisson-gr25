@@ -79,7 +79,7 @@ nilradical `(a,b)` は平方零で、軌道の完成環 `C[[u1,…,u14]]` 上自
 
 `q_T` の正重み収縮は `b*` なので、`b*` はこの二トーラス成分にも含まれる。
 既存の収縮と共役により `p_a,p_o` も含まれる。
-この包含に加えて、[Ga型成分](fivefold_qstar_boundary_negative_geometry.md)と[P1から接続するS3成分](fivefold_p1_complete_local.md)も三点を通る。[全六枝の尽性](fivefold_s45_boundary.md)により、`b*` の全通過大域成分は第一Sp成分、`C^{0,T}_{15,n}`、Ga型、S3型、十四次元二成分の正確六つである。各被約成分の完成全体は一つの正則枝となり、S4/S5と旧Cbrhoはb*を含まない。p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。[五様体全体の大域成分下界](topics/fivefold.md)は200である。
+この包含に加えて、[Ga型成分](fivefold_qstar_boundary_negative_geometry.md)と[P1から接続するS3成分](fivefold_p1_complete_local.md)も三点を通る。[全六枝の尽性](fivefold_s45_boundary.md)により、`b*` の全通過大域成分は第一Sp成分、`C^{0,T}_{15,n}`、Ga型、S3型、十四次元二成分の正確六つである。各被約成分の完成全体は一つの正則枝となり、S4/S5と旧Cbrhoはb*を含まない。p_a,p_oの通過大域成分と被約形式枝は[正確七つ](fivefold_pa_rays.md)である。[五様体全体の大域成分下界](topics/fivefold.md)は201である。
 
 別の正切片代表 `P1=(1,−1,2,1,0,0)` は全接16・H軌道14で、
 二法の全二次障害は `(3a+7b)(a,b)`。

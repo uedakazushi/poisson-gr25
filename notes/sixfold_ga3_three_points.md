@@ -2,7 +2,7 @@
 
 2026-12-15 / v0.86
 
-[主原稿の定理と証明](../papers/sections/sixfold_ga3_three_points.tex) で、六様体に二つの相異なる26次元成分 C₂₆,△,₁ と C₂₆,△,₂ を構成した。[成分数の下界は132](topics/sixfold.md) であり、混合94変数模型の極小素は少なくとも130個となる。
+[主原稿の定理と証明](../papers/sections/sixfold_ga3_three_points.tex) で、六様体に二つの相異なる26次元成分 C₂₆,△,₁ と C₂₆,△,₂ を構成した。[成分数の下界は140](topics/sixfold.md) であり、混合94変数模型の極小素は少なくとも138個となる。
 
 ## 安定化代数と分離
 

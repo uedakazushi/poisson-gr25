@@ -1,0 +1,208 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.93
+\subsection{二座標の特殊線形群と対になる二次形式}
+\label{sec:sixfold-sl2-root}
+
+$E=U\oplus V$、$\dim E=N\ge5$、$\dim U=2$ とし、
+$\SL(U)$ を $V$ には自明に作用させる。
+$2\le k\le N-2$、$X=\Gr(k,E)$ とする。
+$\mathfrak{gl}(V)$ は $\mathfrak{pgl}(E)$ の部分代数とみなし、
+$\rho_i$ を $i$ 重外積の作用とする。
+
+\begin{theorem}\label{thm:sixfold-sl2-root}
+$\pi\in\Pois(X)^{\SL(U)}$ とする。
+\begin{enumerate}
+\item $\overline{\mathrm{GL}(V)\pi}$ は
+$\rho_2(\wedge^2\mathfrak{gl}(V))$ と交わる。
+従って $\overline{\PGL(E)\pi}$ の閉軌道の安定化群は少なくとも
+二次元のトーラスを含む。
+\item $k,N-k\ge3$ のとき、または $N=5$ のとき、
+この閉軌道は Cartan 項で代表できる。
+特に六様体で標準表現一つと自明表現三つの直和による
+$\SL_2$ を含む安定化群が、閉軌道上で階数一となることはない。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\paragraph{不変部分と二平面への制限.}
+命題\ref{prop:action}の全射性の証明は一般の $N,k$ でも
+二重外積に適用できる。実際、Cauchy 分解の二項は
+Borel--Weil--Bott により互いに非同型な既約表現を与え、
+ファイバーでの作用が全射だから両者が現れる。
+核は定理\ref{thm:sixfold-bd-face}の証明により $\delta\mathfrak{sl}(E)$ である。
+$\SL(U)$ に関する分解
+\[
+ \mathfrak{pgl}(E)=\mathfrak{sl}(U)\oplus\mathfrak{gl}(V)
+ \oplus\Hom(U,V)\oplus\Hom(V,U)
+\]
+で、後二項の混合外積の不変部分は $\End(V)$ 一つである。
+$\delta\mathfrak{sl}(E)$ の不変部分はこれに同型に射影される。
+実際、トレース形式での双対は後二項の交換子であり、
+$\mathfrak{gl}(V)$ の作用が $\Hom(U,V)$ 上で忠実だからである。
+従って $U$ の体積を選ぶと不変双ベクトルは一意に
+\[
+ C+r+H,\qquad
+ C\in\operatorname{Sym}^2V,\quad
+ r\in\wedge^2\mathfrak{gl}(V),\quad
+ H\in\operatorname{Sym}^2V^*
+\]
+の作用で表される。両端はそれぞれ $\Hom(U,V),\Hom(V,U)$ の二重外積から来る。
+
+$k=N-2$ は双対化してよい。$k\le N-3$ のとき、
+この同じ代表は $\Gr(2,E)$ でも Poisson である。
+実際、二平面の余接空間から階数一の三行列を取る。
+像の和の次元は二以下、核の共通部分の次元は $N-3$ 以上であり、
+前者は後者に含まれる。この間に $k$ 平面を選べば、
+三行列はその余接空間に入る。余接空間は階数一行列で張られるので、
+代表の自己括弧は二平面上でも消える。
+
+\paragraph{四次の項との可換性.}
+$\Gr(2,E)$ の大セルを $U\to V$ の二列 $x,y$ で表す。
+$H$ に対応する対称形式を $h$ とし、
+$W=x\wedge y$、$a=h(x,x),\ b=h(x,y),\ d=h(y,y)$ とする。
+二重ベクトルの成分を $xx,xy,yy$ の三ブロックで書くと、
+$C$ は $(0,C,0)$、$H$ は $(aW,bW,dW)$ となる。
+実際、前者は定数並進の外積であり、後者は
+$X=(x,y)$ に対する二次ベクトル場 $-XBX$、$B:V\to U$ の外積である。
+$r$ は両列に同じ行列を作用させる二次の項である。
+両端はそれぞれ可換部分代数から来るため、次数別に
+\[
+       [r,H]=0,\qquad [r,C]=0,\qquad [r,r]+2[C,H]=0
+\]
+を得る。ここでは大セルでの作用の括弧を取る。
+
+$h\ne0$ として
+\[
+ \mathfrak k_h=\{B\in\mathfrak{gl}(V):h(Bu,v)+h(u,Bv)=0\}
+\]
+と書く。まず $[r,H]=0$ から
+$r\in\wedge^2\mathfrak k_h$ を示す。
+交代テンソルとして $r=\sum_i B_i\otimes A_i$ と書き、
+\[
+ h_i(u,v)=h(A_i u,v)+h(u,A_i v),\quad
+ D(u,v)=\sum_i h_i(u,v)B_i,\quad D_u=D(u,u)
+\]
+とする。括弧を展開すると、全体の符号を除き
+\[
+ \sum_i (B_ix,B_iy)\wedge H_{h_i}(x,y)=0
+\]
+である。$H_{h_i}$ は上の四次項で $h$ を $h_i$ に替えたものとする。
+
+$x,y$ を独立に取り $P=\langle x,y\rangle$ とする。
+後の二因子は $P\oplus P$ 内にあるので、
+第一因子を $(V/P)\oplus(V/P)$ に射影する。
+$xx,xy,yy$ に対応する三つの二重外積が独立だから、
+$D_x,D(x,y),D_y$ は $P$ を保つ。
+$\dim V\ge3$ であり $y$ を動かせば $D_x x\in\C x$ となる。
+一方、$r$ の交代性から
+\[
+ h(D_x x,x)=2\sum_i h(A_i x,x)h(B_i x,x)=0 .
+\]
+一般の $x$ で $h(x,x)\ne0$ なので $D_x x=0$ が恒等的に成り立つ。
+偏極して $2D(x,y)x=-D_x y$、$2D(x,y)y=-D_y x$ を得る。
+
+$D_x y=p x+q y,\ D_y x=u x+v y$ と書く。
+$P\oplus P$ の順序付き基底を
+$e=(x,0), f=(y,0), g=(0,x), l=(0,y)$ とすると、
+残る式は
+\[
+ \begin{aligned}
+ 0={}&(pg+ql)\wedge e\wedge f+(ue+vf)\wedge g\wedge l\\
+ &-\tfrac12(pe+qf+ug+vl)\wedge(e\wedge l+g\wedge f).
+ \end{aligned}
+\]
+四係数は順に $(3/2)(p,q,u,v)$ であり、従って $D_x=0$ である。
+これは $r$ の第一因子を任意に縮約すると第二因子が
+$\mathfrak k_h$ に入ることを意味し、交代性から主張を得る。
+
+
+\paragraph{定数項の像.}
+$C:V^*\to V$ とみなす。
+$\mathfrak k_h$ の全てのベクトル場は $a=h(x,x)$ を消すから
+$[r,r]$ の $da$ との縮約は零である。
+従って $[C,H]$ も同じ条件を満たす。$\ell=h(x,-)$、
+$L=C\ell$、$T=bx-ay$ と置く。
+$xx y$ ブロックで三重ベクトルの成分を展開すると
+\[
+ [C,H]^{x_i x_j y_k}
+  =L_i W_{jk}+L_j W_{ki}-2L_k W_{ij}+C_{ik}T_j-C_{jk}T_i
+\]
+となる。全体の符号は座標 Jacobi 式に合わせた。
+第一添字で $\ell$ と、後の二添字で同じ任意の $\eta\in V^*$ と
+縮約すれば $4\eta(L)\eta(T)=0$ である。
+一般の $x,y$ で $T\ne0$ だから $C\ell=0$ である。
+従って $R=\ker h$ として $C\in\operatorname{Sym}^2R$ を得る。
+
+\paragraph{収縮.}
+$h\ne0$ のとき $R$ 上で指数一、補空間で指数負一の
+$\mathrm{GL}(V)$ の一径数部分群を取る。
+$C,H$ はともに重み二である。
+$\mathfrak k_h$ は $R$ を保つので $r$ の重みは全て非負になる。
+$h=0$ のときは $V$ 上の指数一でよい。
+いずれも $r$ の重み零の部分 $r_0$ の作用へ収縮できる。
+$\rho_2(r_0)$ は $\SL(U)$ と $V$ のスカラー群で固定される。
+これらは二次元の対角トーラスを含む。
+その中心化群の軌道閉包でノルムを最小にする点を取ると、
+系\ref{cor:sixfold-uncovered}の証明の平均化と同じく
+全群の軌道でも最小となる。従って閉軌道にも同じトーラスが残る。
+
+$N=5$ では $\rho_2(r_0)$ が定理\ref{thm:sixfold-311-closed}の
+三重ブロックで固定される。その中心化群は $\mathrm{GL}(V)$ と
+$U$ の対角群からなるため、さらに対角トーラスの固定点へ
+特殊化するときも $\SL(U)$ 不変性は保たれる。
+非零標準項を持つ対角トーラス固定点の連結安定化群は
+定理\ref{thm:sixfold-cyclic-all}により対角トーラスであるから、
+得た点は Cartan 項である。
+
+\paragraph{中間次元.}
+$k,N-k\ge3$ なら $\rho_3$ は
+$\wedge^3\mathfrak{gl}(V)$ 上で単射であることを示す。
+核の元を $v_i\otimes\alpha_i\in\End(V)$
+($v_i\in V,\ \alpha_i\in V^*,\ 1\le i\le3$)
+の三つにトレース形式で評価した多項式を $P$ とする。
+$B=(\alpha_i(v_j))_{i,j}$ の行列式が零なら、
+$u_j\in U,\ \beta_i\in U^*$ で $\beta_i(u_j)=-B_{ij}$ とできる。
+$(u_i+v_i)\otimes(\beta_i+\alpha_i)$ の三つは像の和が核の共通部分に入り、
+両次元はそれぞれ三以下と $N-3$ 以上だから、ある $k$ 平面の余接空間に入る。
+従って $P=0$ である。
+
+$v_j$ を独立に固定して $\alpha_i$ を動かすと、$\det B$ は既約で
+$P$ と同じ三次である。よって $P$ はそのスカラー倍である。
+逆に $\alpha_i$ を独立に固定しても同様なので、一般点上で比は定数である。
+二組の添字を同時に交換すると行列式は変わらず $P$ の符号は変わるから
+$P$ は恒等的に零となる。階数一行列が全空間を張るので単射性が従う。
+こうして $[r_0,r_0]=0$ となり、$\mathfrak{pgl}(E)$ に埋め込んで
+定理\ref{thm:sixfold-cybe-limit}を用いれば結論を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-slk-standard}
+同じ $X$ で今度は $\dim U=k\ge3$ とする。
+$\SL(U)$ 不変な全 Poisson 構造は
+$\wedge^2\mathfrak{gl}(V)$ 内の三角型の解から一意に得られる。
+\end{corollary}
+\begin{proof}
+上と同じ不変部分の計算で、標準表現の二重外積には不変元がないので
+両端が消えて $r$ だけが残る。
+大セルは今度は $V$ の $k$ 本の列であり、最初の三列を任意の $v_i$ に取り、
+各列をそれぞれ $\alpha_i$ で測る余接ベクトルを使えば
+任意の三つの階数一行列への評価ができる。
+よって $\rho_3$ はここでも単射である。
+\end{proof}
+
+\paragraph{六様体での独立検算.}
+\path{scripts/verify_sixfold_sl2_root.py} では $U$ に添字 $0,4$ を取り、
+上の大セルと異なる座標で検算した。
+不変空間は四十八次元、Jacobi 二次式の階数は百四十六である。
+$r$ の三十六列のうち $[r,H]=0$ の核を $K$ とし、
+$J$ を $K$ の各二列の相互括弧（自己括弧を含む）の張る空間とする。
+\[
+ \begin{array}{c|rrr}
+ \rank h & \dim K & \dim J &\dim(J+[H,\operatorname{Sym}^2V])\\\hline
+ 1&15&16&19\\
+ 2&6&3&8\\
+ 3&3&1&7
+ \end{array}
+\]
+各行で $K=\wedge^2\mathfrak k_h$ となり、
+$[H,C]\in J$ となる $C$ はちょうど $\operatorname{Sym}^2(\ker h)$ である。
+有理数上の検証結果を \path{certificates/sixfold_sl2_root.json} に収める。

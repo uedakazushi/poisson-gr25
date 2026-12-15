@@ -1,0 +1,45 @@
+{
+  "fixed": 48,
+  "jacobi": 146,
+  "ranks": [
+    {
+      "rank_form": 1,
+      "kernel": 15,
+      "bracket_rank": 16,
+      "augmented_rank": 19,
+      "pairs_in_kernel": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "rank_form": 2,
+      "kernel": 6,
+      "bracket_rank": 3,
+      "augmented_rank": 8,
+      "pairs_in_kernel": [
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "rank_form": 3,
+      "kernel": 3,
+      "bracket_rank": 1,
+      "augmented_rank": 7,
+      "pairs_in_kernel": []
+    }
+  ]
+}

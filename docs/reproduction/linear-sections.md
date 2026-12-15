@@ -1,6 +1,13 @@
 # 線形切断・延長問題の再現手順
 
-2026-12-15 / v0.92
+2026-12-15 / v0.93
+
+## 第90平面の十五開軌道と六様体での変形
+
+    python scripts/verify_sixfold_plane_open.py
+    python scripts/verify_sixfold_plane_rigid.py
+
+上から順に --write 付きで再生成し、通常実行で照合する。[全延長の証明書](../../certificates/sixfold_plane_open.json) は十五点の補正空間、二変数の Jacobi イデアル、各延長の安定化群と Poisson 超平面の計算を含む。これを入力とする [全法方向の検査](../../certificates/sixfold_plane_rigid.json) は六様体上の全252方向での接次元、補うべき直線、Pfaffian、安定化群の無限小作用と随伴表現の跡を扱う。稠密な表示間の重複判定は [本文](../../papers/sections/sixfold-plane-rigid.tex) を参照。
 
 ## 第86・87平面の追加二軌道
 
