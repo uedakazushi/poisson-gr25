@@ -1,0 +1,356 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.88
+\section{Heisenberg 固定点の全安定化群と五成分の閉軌道}
+\label{sec:sixfold-heisenberg-orbits}
+
+$H=H_5=\langle D,S\rangle$ を第\ref{sec:heisenberg}節の順の二生成元で書き、
+$N=N_G(H)$、$Z=\Pois(X)^H$、$L_*=\bigcup_{L\in\mathcal L}L$
+（式\eqref{eq:heis-planes}）とする。$G_\pi$ と $G_{[\pi]}$ を
+ベクトルと直線の安定化群とする。以下の結果は命題\ref{prop:bring-rational-quotient}
+を特殊点に拡張し、五つの曲線に同じ同型判定を与える。
+
+\begin{theorem}\label{thm:sixfold-heisenberg-orbits}
+$Z$ 上の $G$ 共役は $N$ 共役と一致する。従って式\eqref{eq:heis-planes}
+の $F,Q$ から作る $N/H=\SL_2(\mathbb F_5)$ の120元を試せば十分であり、
+射影共役には $A_5$ の60元で足りる。非零点の全安定化群は次の通りである。
+\begin{enumerate}
+\item $\pi\notin L_*$ なら
+\[
+ G_\pi=H,\qquad G_{[\pi]}=\{n\in N:n[\pi]=[\pi]\}
+ \simeq H\rtimes C_{2e},\qquad e=|(A_5)_{[\pi]}|.
+\]
+ここで $C_m$ は位数 $m$ の巡回群で、$C_{2e}$ は直線に忠実に作用する。
+一般には $e=1$ で補群は $\langle J\rangle$ に取れる。
+四つの有理正規五次曲線では各々 $e=2,3$ の軌道が一つずつ、
+$B$ では $e=2$ の軌道が一つある。
+\item $0\ne\pi\in L_*$ は $N$ で $L_1\cup L_2$ に移す。この表示で
+\[
+ G_\pi=T\rtimes\langle S\rangle,\qquad
+ G_{[\pi]}=T\rtimes(\langle S\rangle\rtimes\langle J\rangle).
+\]
+ただし $\pi$ が $\langle c_1,c_2\rangle$ 上で $M:e_i\mapsto e_{2i}$
+の二本の固有直線の一方にあるときだけ、後者の $\langle J\rangle$
+を $\langle M\rangle$ に換える。
+\item 五曲線上で $L_*$ に入る点を尖点と呼ぶ。これらは $e=5$ の点に一致し、
+各五次曲線で一軌道、$B$ で二軌道である。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{分岐軌道。}
+定理\ref{thm:heis-full}と定理\ref{thm:fo-four-curves}の証明より
+$N/H$ は完全群で中心の $-I$ は $J$ により $W^H$ に $-1$ として作用する。
+各曲線は $A_5$ で保たれ（次数、純性と一般階数で区別できる）、
+全群で不変な直線は存在しないから作用は忠実である。各点の安定化群は巡回群である。
+商は有理曲線であり（$B$ には命題\ref{prop:bring-rational-quotient}）、
+Riemann--Hurwitz で非自明な分岐指数 $e\in\{2,3,5\}$ は
+五次曲線で $(2,3,5)$、$B$ で $(2,5,5)$ となる。
+実際 $\sum(1-1/e)$ は順に $59/30,21/10$ である。
+
+$L_1\cup L_2$ は $T$ 固定なので $Q$ 固定であり、尖点では $e=5$ となる。
+逆に各位数五部分群は $\langle Q\rangle$ と共役である。
+$Q$ の固定点は各五次曲線で二点、$B$ では四点である。
+後者は $Q$ の作用 $t\mapsto\zeta^3t$ からも分かる。
+次表の各行とその $M$ 像でこれらを尽くす。係数は
+$(c_1,c_2,b_{11},b_{22})$ の順で、$M$ は各対に $(a,b)\mapsto(-b,a)$
+と作用する。従って全て $L_1\cup L_2$ に属し、同じ曲線上の表示点は相異なる。
+\begin{equation}\label{eq:sixfold-heis-cusps}
+\begin{array}{c|rrrr|r}
+ &c_1&c_2&b_{11}&b_{22}&\mathrm{Pf}\\\hline
+\Psi_+(1,0)&3&1&3&1&22000\\
+\Psi_-(1,0)&-3&-1&3&1&-22000\\
+10\Gamma(1,0)&-1&3&-3&-1&0\\
+10R\Gamma(1,0)&-3&-1&-1&3&-630000\\
+P_2&-28&4&12&4&-5632000\\
+P_4&-8&-16&-8&24&80640000
+\end{array}
+\end{equation}
+末尾二行では式\eqref{eq:bring-coefficients}を $t^2$ で割った極限を使った。
+$P_i$ における $w-i$ の位数は5である。
+最終列は標準チャート点 $(1,2,3,5,7,11)$ での直接代入である。
+
+\emph{有限安定化群の正規化群。}
+$\pi\notin L_*$ とする。定理\ref{thm:sixfold-lift-heisenberg}により
+$A=G_\pi$ は有限である。$N_{G_{[\pi]}}(H)/H$ は $A_5$ の点安定化群の逆像だから
+位数 $2e$ の巡回群である（$\SL_2(\mathbb F_5)$ の位数二の元は $-I$ のみ）。
+$e=1,2$ ならば $J$ の符号から直線への作用は忠実である。
+$e=3$ では五次曲線上の同変な tautological 直線束 $\mathcal U=\OO(-5)$ を考える。
+$\mathcal U\otimes K^{-2}=\OO(-1)$ による二次元表現
+（双対束の切断空間の双対）は完全性から行列式1で、
+射影作用と中心の符号から忠実である。よって点安定化群はこの直線に忠実に作用する。
+その五乗と $\mathcal U$ の線形化は指標の自明性から一致し、
+$5$ と $6$ は互いに素なので $\mathcal U$ 上も忠実である。
+以上から
+\[
+ N_A(H)=H.
+\]
+
+\emph{一方向の固有基底。}
+$1\ne h\in H$ の五本の固有直線を個々に保つトーラスを $T_h$ と書く。
+このとき $A\cap T_h=\langle h\rangle$ である。実際 $N$ で $h=D$ に帰着できる。
+$\bigwedge^2\g$ のウェイトで $D$ 上自明な非零のものは、
+符号と添字の巡回移動を除き
+\[
+ 2\varepsilon_0-\varepsilon_i-\varepsilon_{-i}\quad(i=1,2),
+ \qquad \varepsilon_1+\varepsilon_4-\varepsilon_2-\varepsilon_3
+\]
+で尽きる。これは二つの正添字と二つの負添字の和が法5で等しいことから従う。
+$\pi$ に少なくとも一つ現れ、$S$ 不変性からその全巡回移動が現れる。
+どの場合も最初の四移動の末座標を消した行列式の絶対値は5であり、
+$X^*(T)$ に生成する部分格子の指数は5となる。
+
+\emph{全群の復元。}
+$5$ 群の真部分群はその正規化群より小さいので $H$ は $A$ の Sylow 部分群である。
+ここで移送を明示する。$a\in A$ と左剰余類代表 $r$ に対して
+$ar=r' h_r$ と書くと $\prod_r h_r$ は $H$ への準同型である。
+$h\in H$ に適用すると、長さ五の巡回は積に寄与しない。
+固定剰余類では $r^{-1}hr=h$ が成り立つ。実際 $H,rHr^{-1}$ は
+$C_A(h)$ の Sylow 部分群なので $c\in C_A(h)$ を選んで
+$cr\in N_A(H)=H$ とできる。従って移送の $H$ への制限は
+$[A:H]$ 乗であり、核 $K$ は位数が5と素な正規補群である。
+
+$\SL_5$ 内の $K$ の逆像にも中心 $\mu_5$ への同じ移送を使うと、
+$K$ と同型な正規補群 $\widetilde K$ が得られる。移送の核は特性部分群なので
+$\widetilde K$ は $A$ の逆像で正規である。
+五次元表現は $H$ の逆像上既約なので $\widetilde K$ に関する等型成分は
+推移的に置換され、一成分または五直線となる。
+一成分なら単純因子の次元は1である。実際、既約指標 $\chi$ の次数 $d$ は
+群位数を割る。共役類和の固有値 $|C|\chi(c)/d$ は代数的整数で、
+$\overline{\chi(c)}$ を掛け全共役類にわたり足すと $|\widetilde K|/d$ を得るからである。
+従ってこの場合はスカラーのみである。五直線なら $H$ が推移的に置換し、
+位数五の核 $\langle h\rangle$ を持つ。この五直線は $h$ の固有直線だから
+$K\subset A\cap T_h=\langle h\rangle$ となる。いずれにしても $K=1$ を得る。
+
+以上で $G_\pi=H$ となり、直線の安定化群も二点間の共役も $H$ を正規化する。
+巡回商の生成元を持ち上げ、その位数の5部分を冪で除けば補群を得る。
+
+\emph{正次元の場合。}
+$L_1\cup L_2$ の非零点の安定化群の単位成分は $T$ である。
+実際その Lie 代数に根空間があれば $S$ による移動の括弧で $\g$ 全体を含む。
+従って直線を移す元も $T$ を正規化し、置換に帰着する。
+射影安定化群の置換部分には $\langle S\rangle$ 以外の位数五部分群はない。
+二つあれば $A_5$ 内に生成する部分群の Sylow 部分群数は6となり、
+指数二の部分群はないから $A_5$ 全体を生成する。一方 $W^T$ は
+対角部分の外積と反対根対の張る空間の像で、双方とも五文字の置換表現の
+外積二乗の商である。二重推移性からそこに $A_5$ 固定元はなく、
+完全性から不変直線もない。よって二点間の置換も $\langle S\rangle$ を正規化し、
+$i\mapsto ai+b$ に限られる。これらは $N$ に属し、$M^2=J$ と
+表\eqref{eq:sixfold-heis-cusps}の前に述べた $M$ の作用から結論を得る。
+\end{proof}
+
+\subsection{アフィン商の正規化と成分の交わり}
+
+\begin{theorem}\label{thm:sixfold-heisenberg-closed}
+$Z$ の各点のアフィン $G$ 軌道は閉である。
+$Y$ を定理\ref{thm:heis-full}の五曲線の一つ、$\widehat Y$ をそのアフィン錐、
+$\mathcal C_Y=\overline{G\widehat Y}$ を対応する26次元成分とする。
+\begin{enumerate}
+\item $\mathcal C_Y$ の閉軌道はちょうど $\widehat Y$ を通る軌道である。
+自然射
+\[
+ \widehat Y/\SL_2(\mathbb F_5)\longrightarrow
+ \operatorname{Spec}\C[\mathcal C_Y]^G
+\]
+は全単射な正規化であり、射影商の正規化は $Y/A_5\simeq\PP^1$ である。
+従って五成分の異なる二つの共通点は全て不安定、すなわち
+そのアフィン軌道閉包が原点を含む。
+\item $\mathcal C_Y$ の半安定点のうち軌道が閉でないものは、
+尖点を表す非零ベクトルへの退化を持つ。
+特に $\mathcal C_+,\mathcal C_-,\mathcal C_{\mathrm{ref}},\mathcal C_{\mathrm B}$
+のいずれかでこの条件を満たす点は例外なく一般階数六で、
+退化因子との対は対数的標準である。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+$W$ にユニタリ群不変な Hermite 計量を取る。
+$z\in Z$ に対し跡零自己共役行列 $A$ 上の実線形汎関数
+\[
+ A\longmapsto \left.\frac{d}{dt}\right|_{t=0}
+              \|\exp(tA)z\|^2
+\]
+は $H$ 不変なので零である。実際、跡形式で対応する行列は $D,S$ と可換である。
+このノルムの二乗は指数関数の非負結合で凸だから、極分解により
+$\|gz\|\ge\|z\|$ となる。$G_z$ が有限なら、単位球面上で二階微分
+$4\|Az\|^2$ は正の下界を持つ。連続性と凸性から $t\to+\infty$ で
+一様に発散するので、収束する軌道列の極分解で自己共役対数は有界となる。
+部分列を取れば極限も軌道上にある。軌道は構成可能なので Zariski 閉である。
+
+$0\ne z\in L_*$ なら、ユニタリ変換で $G_z^\circ=T$ とできる。
+QR 分解で軌道はユニタリ群と上三角ユニポテント群 $U$ の積により得られる。
+$Uz$ は閉である。実際 $u=\exp\sum_{\alpha>0}x_\alpha E_\alpha$ と書くと、
+$uz$ の重み $\alpha$ の成分は $x_\alpha E_\alpha z$ と高さの低い変数の
+多項式の和である。$E_\alpha z\ne0$ なので順に全変数が復元できる。
+従ってコンパクト群を掛けても閉である。
+
+任意の $x\in\mathcal C_Y$ を $x=\lim g_j z_j$、$z_j\in\widehat Y$ と書く。
+これは飽和が構成可能だからできる。上で示したノルムの最小性から $z_j$ は有界であり、
+部分列で $z_j\to z\in\widehat Y$ とできる。全不変多項式が $x,z$ で一致する。
+各軌道閉包は次元最小の軌道を取れば閉軌道を含み、
+相異なる閉軌道は零点定理とコンパクト群での平均により不変多項式で分離される。
+よって $\overline{Gx}$ の唯一の閉軌道は $Gz$ である。
+五曲線は射影的に互いに素で各々 $N$ 不変だから、前定理から共通点の主張が従う。
+
+商への射は前定理と閉軌道の記述から複素点上全単射である
+（アフィン商への全射性は平均作用素を使えば従う）。
+さらに次数を保ち原点の逆像が原点だけなので有限である。
+実際、正次数の像で割ると有限次元となり、その基底を持ち上げれば加群を生成する。
+錐は正規である。五次曲線は Veronese 埋込みであり、
+$B$ は次数 $15\ge 2g+1$ の完全線形系なので正規生成される。
+有限群不変環も正規で、標数零の有限全単射だから結論を得る。
+斉次環の $\operatorname{Proj}$ を取って射影版も従う。
+
+$x$ が半安定で軌道が閉でないと $z\ne0$ かつ $\dim Gz<\dim Gx\le24$
+なので尖点しか残らない。最後の四成分の尖点では式\eqref{eq:sixfold-heis-cusps}
+から一般階数六である。定理\ref{thm:torus-intro}の標準型で最高外積を取ると、
+クラスター座標における対数的定数行列が可逆だから退化因子は巡回境界となる。
+よって定理\ref{thm:sixfold-divisor-cyclic}と
+定理\ref{thm:sixfold-lc-affine}を最高外積に適用すればよい。
+\end{proof}
+
+従ってこの四成分の半安定な非閉軌道には、定理\ref{thm:sixfold-reducible-lc}
+と定理\ref{thm:sixfold-nonclosed}が適用できる。例えば退化因子が既約ならば
+$\mathcal C_+,\mathcal C_-,\mathcal C_{\mathrm{ref}},\mathcal C_{\mathrm B}$
+での射影軌道数はそれぞれ $1,1,1,2$ である。
+
+
+\subsection{転置と楕円曲線の同型判定}
+
+\begin{lemma}\label{lem:sixfold-fo-transpose}
+滑らかな楕円曲線 $C$ 上、次数五で階数 $r=1,2$ の安定束 $\xi$ について
+\[
+ 0\longrightarrow (\xi')^\vee\longrightarrow
+ H^0(C,\xi)\otimes\OO_C\longrightarrow\xi\longrightarrow0
+\]
+とする。$\xi'$ は次数五、階数 $5-r$ の安定束であり、
+$\Ext^1(\xi',\OO_C)\simeq\Ext^1(\xi,\OO_C)^*$ の適当な同一視で
+$\Gr(2,5)$ 上の両 FO 構造は非零倍率を除き
+定理\ref{thm:elliptic-heisenberg}の証明の $\mathsf T$ で対応する。
+\end{lemma}
+
+\begin{proof}
+$\xi(-p)$ の正傾斜から評価は全射である。命題\ref{prop:fo-rank-periodicity}
+と同じ球面的捻りを用いる。$A=\OO_C$ とすると
+$T_A(\xi)=(\xi')^\vee[1]$ であり、$T_A(A)\simeq A$ である。
+従って $\xi'$ は単純であり、次数と階数が互いに素なので安定である。
+捻りの後に導来双対を取る dg 反同値は $A,\xi$ を $A,B=\xi'[-1]$ に移す。
+
+転置の向きを確かめる。
+$u,v\in\Ext^1(\xi,A)$、$\alpha,\beta\in\Hom(A,\xi)$
+で四つの相互 pairing が全て零のものを取る。
+余接ベクトル $u\otimes\alpha,v\otimes\beta$ における値は
+\cite[Lemma 2.2.1, Proposition 2.2.2]{HP25} により、全体符号を除き
+\[
+ \operatorname{Tr}_A\bigl(u\,MP(\alpha,v,\beta)\bigr)
+\]
+である。合成は右から読む。反同値により $u,v$ は次数一の $A\to B$、
+$\alpha,\beta$ は次数零の $B\to A$ となる。像をプライムで表す。
+$\Ext^1(A,A)$ は一次元なので Serre pairing は共通の非零倍を除き保たれる。
+従って $u',v'$ は $\xi'$ の切断、$\alpha',\beta'$ は $\Ext^1(\xi',A)$ の元となり
+主張の双対性を与える。
+
+計算は Dolbeault 複体の内部 Hom で行い、$\operatorname{Tr}$ は
+次数一の超跡と楕円微分形式の積の積分を表す。
+全ての隣接積はコホモロジーで零なので次数零の原始元を
+\[
+ dP=v'\alpha',\qquad dQ=\beta'v',\qquad dR_0=u'\beta'
+\]
+と選べる。Massey 積の定義式の合成順を反転すると、上の値は共通の非零倍を除き
+\[
+ \operatorname{Tr}_A((Q\alpha'-\beta'P)u')
+   =\operatorname{Tr}_A\bigl(\alpha'(R_0v'+u'Q)\bigr).
+\]
+実際、巡回性と $\operatorname{Tr}_B(d(R_0P))=0$ を用いた。
+$B$ のシフトを外すと $\End(B)$ の内部微分は符号が逆になり
+$\End(A)$ では変わらない。従って通常の複体で $-R_0,Q$ を原始元にした
+$MP(u',\beta',v')$ が括弧内の式に全体符号を除き一致する。
+原始元の選択の差は跡を取ると余接条件で消える。
+これは $\xi'$ の余接対 $\alpha'\otimes u',\beta'\otimes v'$ の評価である。
+
+両余接対は行列として互いに転置である。実際、任意の二平面上の
+二つの階数一余接ベクトルについて、双対側には $\alpha,\beta$ を含み
+$u,v$ が消える二平面を取れる。Lie 作用の外積をこれらの対で評価すれば、
+トレース形式からまさに $\mathsf T$ の評価となる。
+階数一の元は各余接空間を張るので結論が従う。
+\end{proof}
+
+\begin{theorem}\label{thm:sixfold-fo-isomorphism}
+補題\ref{lem:fo-level-descent}の四つの $\bar f_r$ はいずれも
+$X(5)$ から像への同型であり、モジュラー曲線の尖点は
+定理\ref{thm:sixfold-heisenberg-orbits}の尖点に対応する。
+従って滑らかな楕円曲線上の次数五の安定束から得た二つの FO 構造が
+射影共役である必要十分条件は、階数の法五の剰余と $j$ 不変量がともに一致することである。
+実際の双ベクトルの比較では、射影共役を一つ固定した後の許容倍率は
+$\mu_{2e}$ であり、$j=0,1728$ では順に $e=3,2$、他は $e=1$ である。
+
+また $B/A_5$ から $\Gamma/A_5$ への次数三の射は、
+モジュラー曲線の忘却射 $X_0(2)\to X(1)$ と同型である。
+従って尖点外での Bring 族の射影共役は楕円曲線と指定した位数二の点の組の同型に一致する。
+\end{theorem}
+
+\begin{proof}
+$r=1,2$ では補題\ref{lem:fo-projective-naturality}により射影先の零点集合は、
+前者で偏極楕円曲線そのもの、後者でその上の偏極された線織面である
+\cite[Theorem 1.2(1)]{CKSleaves23},
+\cite[Lemma 3.2.1(i), Lemma 3.2.3]{MP24}。
+前者の偏極自己同型群は有限、後者も命題\ref{prop:bring-rational-quotient}
+の証明の Albanese 写像と安定性の議論により全ての滑らかな $C$ で有限である。
+$r=3,4$ でも前補題と $\mathsf T(gq)=(g^{-1})^t\mathsf T(q)$ により同じ結論を得る。
+従って $Y(5)$ は尖点に写らない。
+
+定理\ref{thm:fo-four-curves}の非定数写像の次数を $d$ とする。
+像の十二尖点の逆像は $X(5)$ の十二尖点に含まれるので
+$12d-12\le 2d-2$ が Riemann--Hurwitz から従う。よって $d=1$ である。
+以上と同変性、定理\ref{thm:all-stable-fo-components}、
+命題\ref{prop:fo-rank-periodicity}から FO の同型条件を得る。
+$e$ は楕円曲線の原点を保つ自己同型群を $\{\pm1\}$ で割った位数である。
+
+式\eqref{eq:bring-pure-coordinates}の $x$ は五次 Veronese 座標の可逆線形変換だから、
+式\eqref{eq:bring-gaussian-projection}による $B\to\PP^1_t$ は
+$\Gamma$ を基底とする $A_5$ 同変な射である。
+$R$ は $\Gamma$ と $R\Gamma$ を同変に同一視する。
+$R\Gamma$ は階数二の FO 曲線なので、この基底上の $j$ は
+命題\ref{prop:bring-rational-quotient}の証明の線織面の Albanese 曲線 $E_t$ の
+$j$ に一致する。従って基底は $X(1)$ 上で $X(5)$ と同型である。
+命題\ref{prop:bring-two-torsion}により $B$ はこの基底上で位数二の点を一つ選ぶ被覆である。
+この被覆に基底上の非自明な自己同型はない。
+実際、次数三で $t=0$ に分岐指数二の点 $P_4$ があるので Galois でない。
+従ってレベル変更による作用と $N$ からの作用は、
+基底で一致させれば持上げの一意性により全体で一致する。
+これで商の同定が従う。
+\end{proof}
+
+
+\begin{corollary}\label{cor:sixfold-heisenberg-projection}
+定理\ref{thm:sixfold-cyclic-fibers}の $U,V$ 上で六直線の外の
+$\eta$ を取る。$\operatorname{pr}_+\pi=\eta$ を満たす Poisson 構造は
+全てアフィン軌道が閉であり、次のいずれかである。
+\begin{enumerate}
+\item $H$ 固定であり、$U$ 上の一点または $V$ 上の五点のリストに属する。
+\item $G_\pi=1$ であり、上の五つの26次元成分のいずれにも属さない。
+この場合、一般階数が六なら定理\ref{thm:main-count}の百六成分の外にある。
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+$U$ は $\Psi_+$、$V$ は $R\Gamma$ の射影であり、後者も射影座標では埋込みである。
+尖点の射影は六直線に入るから、前定理により尖点外の FO 構造からの射影である。
+前定理の証明の偏極零点集合による上界は、原点を次数五の偏極または行列式に合わせて取れば
+$25\cdot 2e$ であり、射影前の直線安定化群の位数と一致する。
+従って $G_\eta=H$ である。$H$ 固定かつ有限安定化群なので
+定理\ref{thm:sixfold-heisenberg-closed}のノルムの証明により $G\eta$ は閉である。
+$G\pi$ の境界があればその射影像はこの24次元軌道に含まれ、かつ
+$G$ 不変で次元が24未満となり矛盾する。
+$1\ne G_\pi\subset H$ なら定理\ref{thm:sixfold-cyclic-fibers}が適用できる。
+また五つの成分内の閉軌道は全て $H$ の共役を安定化群に含む。
+
+定理\ref{thm:main-count}のうち、上記五成分以外で
+一般階数六かつ安定化群が有限な点を許すのは $\mathcal C_{25,\mathrm{irr}}$ のみである。
+閉軌道で有限安定化群なら、非零の値を取る正次数の斉次不変式により
+倍率を含む軌道次元は25でなければならない。
+しかしこの成分の倍率を含む開軌道は
+定理\ref{thm:sixfold-nonclosed}によればアフィン $G$ 軌道が閉でない。
+\end{proof}
+
+式\eqref{eq:sixfold-heis-cusps}の全係数、Pfaffian およびトーラス指標の格子指数は
+\nolinkurl{verify_sixfold_heisenberg_orbits.py} が有理数上で検証する。

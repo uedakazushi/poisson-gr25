@@ -13,7 +13,7 @@
 次元・一般単位安定化・一般重複度により既知二十四成分から分離する。
 一般被約E/F/E′との分離にnormalizer計算は必要ない。
 評価＋線形等方作用の十次小行列式 `20825/2` により **全定数A10を含む**。
-本結果は既存二十四成分に一つを加える構成である。[T*型8成分](fivefold_skew_torus.md)、[E型の新16二成分](fivefold_e_zero_components.md)、[q*の新17成分](fivefold_qstar_local.md) などを含む [認証済み53成分](topics/fivefold.md) のうち、Q000を含むものは47個、全A10を含むものは42個である。E型新16二成分と新17成分はQ000と全A10を含まない。
+本結果は既存二十四成分に一つを加える構成である。[T*型8成分](fivefold_skew_torus.md)、[E型の新16二成分](fivefold_e_zero_components.md)、[q*の新17成分](fivefold_qstar_local.md) などを含む [認証済み169成分](topics/fivefold.md) のうち、Q000を含むものは128個、全A10を含むものは115個である。E型新16二成分と新17成分はQ000と全A10を含まない。
 
 ## 全環認証の根拠
 

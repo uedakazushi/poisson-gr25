@@ -1,0 +1,166 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.88
+\section{巡回境界への特殊化と全双ベクトルの復元}
+\label{sec:sixfold-cyclic-specialization}
+
+\subsection{反標準切断による軌道閉包の有限射}
+$Z$ は滑らかな複素射影多様体、$G$ はこれに作用する連結簡約群とする。
+アフィン表示空間で考え、Laurent 級数係数の元の位数は各座標の位数の最小値とする。
+\begin{theorem}\label{thm:sixfold-cyclic-finite}
+非零反標準切断 $\sigma$ が対数的標準な因子 $D$ を定めるとき、
+任意の $v\in A_D^p$ と $g\in G(\C((t)))$ に対し
+\[
+             \operatorname{ord}(g\sigma)\le\operatorname{ord}(gv).
+\]
+特に $\dim Z=2n$、$\sigma=\pi^{\wedge n}$、$\pi$ が Poisson なら
+\[
+ n\operatorname{ord}(g\pi)\le\operatorname{ord}(g\sigma)
+ \le\operatorname{ord}(g\pi),\qquad
+ \tfrac1n\operatorname{Newt}(\sigma)\subset
+ \operatorname{Newt}(\pi)\subset\operatorname{Newt}(\sigma).
+\]
+ここで $\operatorname{Newt}$ は任意の同じトーラスについての支持指標の凸包である。
+最高外冪の射 $\overline{G\pi}\to\overline{G\sigma}$ は有限全射であり、
+対応する二点で軌道次元、軌道の閉性および安定性が一致する。
+安定とはアフィン軌道が閉で安定化群が有限であることとする。
+\end{theorem}
+\begin{proof}
+定理\ref{thm:sixfold-divisor-lc}の証明により
+$\iota_v(\sigma^{-1})$ は対数的解消で対数形式となる。
+$Z_{\C[[t]]}$ の特殊ファイバーの一般点の離散付値環を $R$ とする。
+$g^{-1}$ が与える分数体上の点は、固有性によって解消上の $R$ 値点に延びる。
+境界の局所方程式の引戻しが $t^a u$、$u\in R^\times$ なら、
+$\C[[t]]$ 上の相対微分で $\mathrm d\log(t^a u)=\mathrm du/u$ である。
+従って $\iota_{gv}((g\sigma)^{-1})$ は $R$ 上正則である。
+最低次の非零大域切断は一般点でも非零だから所要の不等式を得る。
+$\pi$ は $D$ に接し、他方で最高外冪は $n$ 次である。
+凸包の主張は全ての一径数部分群について最小値を比較すれば従う。
+
+双ベクトルの空間を $W$ とし、射のグラフを
+$\PP(\C\oplus W)\times\overline{G\sigma}$ 内で閉じる。
+無限遠点があれば、そこを通り一般点が元の軌道のグラフに入る曲線を取る。
+定理\ref{thm:sixfold-lc-affine}の証明と同じ有限拡大と正規化により
+$\operatorname{ord}(g\pi)<0\le\operatorname{ord}(g\sigma)$ となり矛盾する。
+従って射は固有かつアフィンで有限、像は閉かつ稠密である。
+有限性から軌道次元は変わらず、閉軌道の像は閉である。
+逆に境界軌道は次元が小さいため閉軌道の上には生じない。
+\end{proof}
+
+\subsection{巡回境界に特殊化する構造}
+$Z=\Gr(k,N)$、$N\ge5$、$2\le k\le N-2$、$k(N-k)=2n$ とする。
+$G=\operatorname{PGL}_N$、$T$ は対角トーラス、$\mathfrak t=\operatorname{Lie}T$ とし、
+作用で得られる場には $\rho$ を略す。
+巡回小行列式と $M_s\colon U\to\mathfrak t$ は
+定理\ref{thm:sixfold-bd-forest}の記号を使う。
+
+\begin{theorem}\label{thm:sixfold-cyclic-specialization}
+$\pi$ は一般階数最大の Poisson 構造とする。
+$\overline{G\pi^{\wedge n}}$ が巡回境界を定める切断を含むと仮定する。
+このとき退化因子 $D$ は対数的標準であり、
+$\mathfrak h=\operatorname{Lie}G_\pi$ として
+\[
+                   A_D^2=\C\pi\oplus\wedge^2\mathfrak h .
+\]
+さらに、同型と非零倍を許すと
+\begin{equation}\label{eq:sixfold-positive-slice}
+ \pi=p+\sum_{\chi\ne0}q_\chi,\qquad
+ p=P_0+s,\quad s\in\wedge^2\mathfrak t,\quad
+ q_\chi\in W_\chi,\quad \mathfrak h=\bigcap_{q_\chi\ne0}\ker\chi
+\end{equation}
+と書ける。ここで $p$ は一般階数最大、非零支持はある一径数部分群で正であり、
+軌道接空間の固定した不変補空間内で取る。
+その錐の各極端半直線の支持指標 $\chi$ は根でなく、一意である。
+$0\ne\chi M_s$ はある二頂点の座標差の定数倍である。
+この二頂点を辺で結んで得るグラフの連結成分は $D$ の素因子に対応し、
+各成分の頂点数は対応する次数に等しい。
+\end{theorem}
+
+\begin{proof}
+\paragraph{切片。}
+定理\ref{thm:sixfold-divisor-cyclic}と定理\ref{thm:sixfold-lc-affine}から
+対数的標準性を得る。前定理で極限を持ち上げると、非零倍を除いて $p$ が得られる。
+実際、対角項だけでは階数は $N-1<2n$ 以下である。
+$Gp$ は閉である。系\ref{cor:sixfold-lc-orbits}により真の境界では
+因子数が $N$ を超えねばならないからである。
+$H=G_p$ の単位成分は定理\ref{thm:sixfold-divisor-lc}から $T$ である。
+
+$W=H^0(Z,\wedge^2T_Z)$ で $\mathfrak g p$ の $H$ 不変補空間 $V$ を取る。
+Luna の切片定理 \cite[pp.~97--98, preuve A et remarque 2]{LunaSlices}
+を滑らかな $W$ と切片 $p+V$ に適用すると、商の $p$ 上のファイバーは
+\[
+       G\times^H\{p+v:v\in V,\ 0\in\overline{Hv}\}
+\]
+と同型である。ここでは点集合について記した。
+実際、切片を縮める $H$ 不変開集合には右辺の切片部分が全て入り、
+商の点への基底変換が同型を与える。従って Poisson 条件を課しても
+この切片上で同型は $H$ 作用に尽き、安定化群も $H$ 内で計算できる。
+$H/T$ は有限だから零への特殊化は $T$ で判定でき、
+これは非零項の全指標を同時に正にできることに等しい。
+以上で式\eqref{eq:sixfold-positive-slice}を得た。
+
+\paragraph{根方向の除去。}
+普遍部分束と商束を $\mathcal S,\mathcal Q$ とする。
+$\wedge^2(\mathcal S^*\otimes\mathcal Q)$ の Cauchy 分解の二項に
+Borel--Weil を適用すると、最高ウェイトは $2\omega_1+\omega_{N-2}$ とその双対である。
+従って定理\ref{thm:sixfold-bd-face}の証明の作用写像は全射であり、
+核は $\delta\mathfrak g$ である。非零ウェイトは根、添字が相異なる
+$\pm(2\varepsilon_i-\varepsilon_j-\varepsilon_l)$、
+$\varepsilon_i+\varepsilon_j-\varepsilon_l-\varepsilon_m$ のみで、
+全て原始的である。よって極端半直線には一指標しかなく、
+その面への極限 $p+q_\chi$ は Poisson で $[p,q_\chi]=0$ となる。
+
+根 $\alpha=\varepsilon_a-\varepsilon_b$ において
+$[p,-]$ の核は軌道接直線だけであることを示す。
+必要なら双対化して $k\le N/2$ とする。双対化は標準項の符号を変え、
+対角部分を保つ。$W_\alpha$ の基底は
+\[
+ E_{ab}\wedge E_{ll},\quad E_{al}\wedge E_{lb}\qquad(l\ne a,b)
+\]
+である。実際、スカラー行列と $\delta E_{ab}$ による関係で
+二つの対角項を消せる。$a,b$ を含む任意の五添字集合 $I$ を取り、
+外の $k-2$ 座標を含み残りの外の座標を使わない $\Gr(2,I)$ に射影する。
+これは外の各座標のトーラスの固定成分であり、不変多重ベクトルの接方向への
+射影は Schouten 括弧と可換である。固定成分上では法方向がちょうど一本の項は消え、
+二本以上なら括弧で全てを消せないからである。
+
+基底のうち $l\in I$ だけが残り、$p$ は標準係数非零の同じ形に移る。
+補題\ref{lem:sixfold-axis-positive}の冒頭の根の計算は
+射影後の一般階数を問わない。従って核の各元の射影は
+$[E_{ab},p]$ の射影に比例する。
+この軌道接元の非零係数に対応する $l_*$ を固定し、
+任意の $l$ と $l_*$ を同時に含む $I$ を使えば比例定数は共通になる。
+従って切片では根の一次核が消え、極端指標は根にならない。
+
+\paragraph{因子を固定した自由度。}
+$v\in A_D^2$ の支持も上の錐に入る。実際、錐に狭義正の任意の一径数部分群で
+最高外冪の位数は零なので、定理\ref{thm:sixfold-cyclic-finite}を使えばよい。
+零ウェイトへの射影は $A_D^2$ 上で単射である。
+$v\ne0$ の最低次数を $a$ とし、動かした $v$ を $t^a$ で割って極限を取る。
+この極限は巡回境界に接する。実際、動く因子の局所方程式を法として
+その微分との縮約が消える条件は、商に $t$ 捩れがないため特殊化で保たれる。
+定理\ref{thm:sixfold-divisor-cyclic}で可能なウェイトは零のみだから $a=0$ である。
+
+従って $\pi$ の定数倍を引いて $v_0=u\in\wedge^2\mathfrak t$ としてよい。
+極端指標 $\chi$ で $v_\chi\ne0$ なら $[v,v]_\chi=0$ より
+$(\iota_\chi u)\wedge v_\chi=0$ となる。
+$v_\chi=0$ なら $[\pi,v]_\chi=0$ より同じ式が $q_\chi$ で成り立つ。
+ここで定理\ref{thm:sixfold-divisor-lc}と、原始な極端指標は錐の中の
+二つの非零ウェイトの和にならないことを使った。
+$\chi(\iota_\chi u)=0$ なので、$\iota_\chi u\ne0$ なら
+式\eqref{eq:sixfold-semisimple-wedge}とその一般 Grassmannian への拡張から、
+非零な項が $(\iota_\chi u)\wedge\mathfrak g_\chi$ に入る。
+これは $\chi$ が根でないことに反する。
+よって $u\in\wedge^2\mathfrak h$ であり、この部分空間はもとから $D$ に接する。
+射影の単射性と階数から直和表示が従う。
+
+\paragraph{辺の由来。}
+各素因子の射影極限は巡回小行列式の部分積となり、頂点の分割を与える。
+定理\ref{thm:sixfold-bd-forest}の最後の対数微分の議論により、
+各部分上で一定な $u\in U$ は $M_su\in\mathfrak h$ を満たす。
+まず $p+q_\chi$ だけを取ると、安定化 Lie 代数は $\ker\chi$ である。
+よって素因子は $N-1$ 個で、ちょうど一対が合併する。
+$M_s$ が可逆なので $\chi M_s$ はこの一対の座標差の非零倍となる。
+元の $\pi$ では全ての辺の両端が同じ部分に入る。
+辺の差の階数は極端指標の階数 $r$ に等しい。
+連結成分数も素因子数も $N-r$ なので一致する。
+\end{proof}

@@ -1,6 +1,14 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.87。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.88。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 巡回境界における平滑化と閉路
+
+[Matviichuk–Pym–Schedler v2](https://arxiv.org/pdf/2010.08692v2) の Proposition 6.14 と49頁、Theorem 6.16 は正規交叉境界で三重交叉を除いた後の周期変分と平滑化座標の積の式を与える。全体で追加障害を排除する十分条件は Corollary 6.23 にある。五角形の各超平面自体が特異であり、この定理を全域に直接適用できない。
+
+[Lu–Matviichuk v2](https://arxiv.org/pdf/2503.05644v2) の Lemma-Definition 2.2.12 と Theorem 2.3.4 はアフィン空間の T-log-symplectic な log-canonical 括弧における森と指標の独立性、独立な場合の同時積分を扱う。[Liu–Voloshyn v1](https://arxiv.org/pdf/2611.21263v1) の Proposition 3.1 と Corollary 3.2 も重み写像の核の基底を仮定する。[Matviichuk v1](https://arxiv.org/pdf/2310.05284v1) の Theorem 4.3 は射影空間の全頂点を通る閉路と楕円括弧を対応させる。
+
+[本稿](../papers/sections/sixfold-cyclic-germs.tex) では Grassmannian の大域 Jacobi 式を使い、Cartan 項を動かした全共鳴と、従属な五指標を含む全局所方程式を求める。閉路では Heisenberg 固定曲線から実際の変形を与えて高次障害を除く。
 
 ## Yang–Baxter 解の軌道と巡回境界
 

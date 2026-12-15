@@ -1,0 +1,342 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.88
+\subsection{第七十五・七十八平面の全判定}
+\label{subsec:fivefold-plane-last-shear}
+
+定理\ref{thm:fivefold-plane-pivots}の記法 $B_{n,r,s}$ を用いる。
+この二平面では次の順序で最初の非零係数を一とする。
+$r=0$ でのみ、最後の欄にあるもう一つの条件を課す。
+\[
+\begin{array}{c|c|l|l}
+ n&(i,j,k,m)&P_n&r=0\text{ の追加条件}\\\hline
+ 75&(3,1,-1,2)&18,58,76,12,38,40,71,35,67,29&x_{20}=0\\
+ 78&(3,1,1,2)&78,43,73,75,12,38,40,71,36&x_{43}=0
+\end{array}
+\]
+グラフの各行は \path{scripts/verify_fivefold_plane_last_shear.py} の
+\texttt{GRAPHS} に記した。
+
+\begin{theorem}\label{thm:fivefold-plane-last-shear}
+この二平面の表示から生じる、一般点で $\tau=1$ の全 Poisson 既約成分は
+表の相異なる八つに尽きる。全て開 $G$ 軌道を持つ。
+表中の $P_1,P_3,P_6$ はこの節だけの記号とする。
+\[
+\begin{array}{c|l|c|c|l}
+ n&(r,s)&\dim&\text{一般長}&B_{n,r,s}\\\hline
+ 75&(7,17),(8,3)&14&1&C^{\mathsf B,5}_{14}\\
+ 78&(0,5)&14&1&C^{\mathsf J,4}_{14}\\
+ 78&(0,6)&15&2&\overline{G P_6}\\
+ 78&(0,7)&14&1&C^{q,3}_{14}\\
+ 78&(4,1)&14&4&\overline{G P_1}\\
+ 78&(4,3)&14&1&\overline{G P_3}\\
+ 78&(4,9)&14&3&C(\mathsf Z_2)\\
+ 78&(4,13)&14&1&C(\mathsf E_4)
+\end{array}
+\]
+ここで $P_j$ は下表の値を対応するグラフの自由係数に入れた点であり、
+その三成分は系\ref{cor:fivefold-onehundredsixtytwo-components}の
+百六十二成分および定理\ref{thm:fivefold-plane-pivots}の七成分と異なる。
+開軌道に横断する全完成環と代表の全安定化群は以下の通りである。
+\[
+\begin{array}{c|c|l|c}
+ &\text{自由係数の値}&\text{横断環}&\Stab_G\\\hline
+ P_1&(x_{26},x_{36},x_{61})=(1,0,5)&
+ \C[[x,y]]/(xy,y^2,x^3)&\exp\C(e_{20}+e_{41})\\
+ P_3&(x_{26},x_{36},x_{28})=(1,0,5)&
+ \C&\exp\C(-3e_{20}+e_{41})\\
+ P_6&(x_{68},x_{75})=(1,3)&
+ \C[[x]]/(x^2)&1
+\end{array}
+\]
+また $S$ を $[\operatorname{diag}(t^3,t,t,t^{-3},t^{-1})]$ で与えられるトーラスとすると、
+$H$ 安定化群は第一因子への射影により
+$\Stab_G(P_j)\rtimes S$ と同型である。
+三成分のいずれの開軌道でも、全ての非零倍が $G$ 同型となる。
+\end{theorem}
+
+\begin{proof}
+\paragraph{せん断を先に使う被覆.}
+第 $75$ 平面では $\exp(t e_{24})$ の引戻しが
+$x_{18}$ を固定して $x_{20}$ を $x_{20}+t x_{18}$ に移す。
+第 $78$ 平面では $\exp(t e_{21})$ が
+$x_{78}$ を固定して $x_{43}$ を $x_{43}+t x_{78}$ に移す。
+これは Lie 作用の二行から分かる。従って追加条件は必ず満たせる。
+移した後でウェイトの支持が共線になる場合も、そこで
+直線を保つ二次元トーラスがあるので $\tau=1$ の候補から除ける。
+
+定理\ref{thm:fivefold-plane-pivots}と同じ方法で、
+各切片を共線部分と有理グラフの閉包で覆う。
+具体的には分母の積を可逆にして消去した各グラフのイデアルが
+切片の Jacobi イデアルを含むことと、
+これらに共線イデアルを加えたリストの共通部分の標準基底の各元の
+四乗が Jacobi イデアルに入ることを確かめる。
+\[
+\begin{array}{c|r|r|r|r|r|r}
+ n&\text{全数}&\tau\ge2&\text{Euler 方向}&
+       \text{一点の弧}&\text{族の弧}&\text{成分}\\\hline
+ 75&25&20&2&1&0&2\\
+ 78&38&24&0&6&1&7
+\end{array}
+\]
+$\tau\ge2$ の欄では、対角作用の三列にせん断の非零列を加えても
+階数が三である。従って非零対角部分を持つ三角行列が点を固定するので
+補題\ref{lem:fivefold-plane-centralizer}が使える。
+Euler 方向は $(75,7,1),(75,7,11)$ でそれぞれ
+$E_{123},E_2$ とする。これらはグラフ全体と両立し、
+その成分への作用微分の寄与はない。
+
+弧の二欄では同じ定理の切片と標本の規約を使う。
+すなわち自由変数を文字列の辞書式順に並べ、零始まりの第 $l$ 変数に
+$7+11l$ を入れる。トーラスで一にした位置と併せて平面を張る
+最初の二変数だけをこの値に固定した小切片を用いる。
+ウェイトによる同次性から、この二変数を固定しても飽和は稠密である。
+一点の七件では小切片の飽和次元と標本の軌道次元が一致する。
+軌道に横断する最初の核方向から同定理の漸化式で多項式弧を作り、
+自己括弧の全係数の消滅を確認する。
+族の一件 $(78,0,2)$ では $x_{75}=a$ を残した小切片
+\[
+  E_{78}+7E_{68}+18E_{73}+a E_{75}+126E_{63}
+     +7a E_{65}-18a E_{71}-126a E_{61}
+\]
+に対し、$126E_1+7E_3+18E_6+E_8$ は Jacobi 微分の核に入る。
+この方向の自己括弧は零で、飽和の微分の階数が十六から十七に増える。
+以上でこの二欄の全件はより大きな既約族に入る。
+一般点で条件を満たす全成分は、この有限被覆のどれかの飽和閉包に
+一致する必要があるため、残る九件の判定で十分である。
+
+\paragraph{全空間での極大性.}
+残る九グラフでは対角三列とせん断列の階数は四であり、
+グラフの自由変数の微分を加えても四である。
+従って中央化群の飽和には稠密な中央化群軌道があり、
+補題\ref{lem:fivefold-plane-centralizer}より一般に $\tau=1$ である。
+標本における $G$ 軌道次元は表の次元に達する。
+一般長一の欄では全接次元もこれに一致する。
+$(78,0,6),(78,4,9)$ では軌道に横断する法接方向が順に一、二本あり、
+その全対称積の括弧の像は Jacobi 微分の余核で一次独立となる。
+よって形式的に軌道方向と像変数を消去した後のイデアルは
+極大イデアルの二乗である。
+
+$(78,4,1)$ については標本を $p$ とし $D=[p,-]$ と置く。
+$\rank D=110$ で、法接方向 $u,v$ の相対次数
+$m-\langle(i,j,k),w\rangle$ は順に $-2,2$ である。
+$Dw_2=-[u,u]/2$ は解を持ち、次の三列は $D$ の余核で一次独立となる。
+\[
+                  [u,v],\qquad [v,v],\qquad [u,w_2].
+\]
+ここで $w_2$ は、添字昇順に $D$ の独立列を選び、その原像の Euler 列で張った部分空間に取る。
+従って残余イデアルの二次部分はちょうど $xy,y^2$ を張る。
+像変数を消去した表示の $x^2$ 係数は $w_2$ なので、
+二次部分が零の式のうち $x^3$ の係数が非零のものがある。
+残余イデアルは $(xy,y^2,x^3)$ に含まれ、極大イデアルとの積を法として
+三生成元を張るから、中山の補題により一致する。
+これで全九件の局所次元が軌道次元と一致し、軌道閉包が唯一の通過成分となる。
+
+
+\paragraph{開軌道の照合.}
+定理\ref{thm:fivefold-plane-comparison}の二十五表示の記号で
+$\mathsf B5,\mathsf J4,q3,\mathsf E4$ を取り、さらに
+定理\ref{thm:fivefold-omega8-small-orbits}の $p_{-1}$ を取る。
+$U_{ij}(t)=I+t e_{ij}$ とし、$L$ を $(0,3)$ 行列ブロックが
+$\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ のほかは
+単位行列である行列とする。さらに
+\[
+ Z=\begin{pmatrix}
+ -1/3&0&0&-3/5&0\\
+ 0&-3/10&0&0&-1\\
+ 1/2&0&1&-9/20&0\\
+ 1&0&0&-6/5&0\\
+ 0&1&0&0&0
+ \end{pmatrix}
+\]
+とする。下表の各行で、既出の代表を指定行列で引き戻し、
+最右列の数で割れば左欄のグラフに入る。全 Euler 係数を比較した。
+\[
+\begin{array}{c|l|c|c}
+(n,r,s)&\text{代表}&\text{行列}&\text{除数}\\\hline
+ (75,7,17)&\mathsf B5&L U_{24}(7/20)&1\\
+ (75,8,3)&\mathsf B5&L&1\\
+ (78,0,5)&\mathsf J4&I&1\\
+ (78,0,7)&q3&U_{21}(4)&-1/4\\
+ (78,4,9)&p_{-1}&Z&-1\\
+ (78,4,13)&\mathsf E4&I&6/7
+\end{array}
+\]
+非零倍率は平面トーラスで吸収できる。従って各行で両方の閉包は一致する。
+
+残る三件は自由係数の値を定理の通りに変えても軌道次元が等しく、
+同じ開軌道に属する。
+第 $78$ 平面において中央化群は $x_{78}$ の消滅を保ち、
+$x_{78}=x_{43}=x_{73}=x_{75}=0$ の部分では
+$(x_{12}:x_{38}:x_{40}:x_{71})$ を変えない。
+この部分の四件 $(4,s)$ では $x_{40}/x_{12}$ が $7,17/3,3,7/3$ と異なる。
+従って補題\ref{lem:fivefold-plane-centralizer}より $P_1,P_3$ の二件は
+互いに異なり、上の既出の開軌道とも重ならない。
+
+系\ref{cor:fivefold-onehundredten-components}までの十四次元成分との比較では、
+定理\ref{thm:fivefold-plane-comparison}の証明と同じく
+一般 $G$ 軌道次元十三または $\tau\ge2$ の場合を除く。
+さらに $C(\mathsf Z_2), C(\mathsf Z_4)$ は一般長三である。
+残る二十五表示で共役の必要条件
+\[
+ \{\lvert\alpha\rvert,\lvert\beta\rvert\}=\{3/2,1/2\},\qquad
+                \lvert\gamma\rvert=1/2
+\]
+を満たすのは上表に登場した四表示だけである。
+以後に追加された十四次元成分については
+系\ref{cor:fivefold-onehundredthirtyfive-components}、
+\ref{cor:fivefold-onehundredsixtytwo-components}の内訳を用いる。
+一般軌道次元が小さいか、商の四指標に重複があるか、
+補題\ref{lem:fivefold-plane-centralizer}の規格化平面が異なる。
+定理\ref{thm:fivefold-plane-pivots}の七件も第 $66,74$ 平面に属する。
+
+十五次元の開 $G$ 軌道については
+系\ref{cor:fivefold-onehundredthirtyfive-components}の証明によれば
+正則平面のほかには $p_4,p_0$ しかなく、その一般長は順に一、三である。
+その後に系\ref{cor:fivefold-onehundredsixtytwo-components}で加わる
+十五次元の開 $G$ 軌道は第 $87$ 平面のものだけである。
+従って $P_6$ の軌道も異なる。
+
+\paragraph{全安定化群.}
+$S$ を平面のトーラスとする。
+$P_1,P_3$ では表の行列が点を固定する Lie 代数に入るので、
+次元から表示した加法群が点安定化群の単位成分である。
+$P_6$ では単位成分は自明である。
+点安定化群の元が $S$ を移した先は直線安定化群の極大トーラスだから、
+直線安定化群の単位成分による共役で $S$ に戻せる。
+この単位成分は点安定化群の単位成分と $S$ の積であり、
+$S$ の作用を取り除いても $S$ に戻る。
+従って有限成分を調べるには点を固定して $S$ を正規化する元だけを考えればよい。
+直線への指標が非自明なので $S$ の反転は許されず、この元は中央化群に入る。
+
+$P_1,P_3$ では $x_{36}=0$ であり、せん断はこの係数に
+$t(x_{38}-x_{40}+x_{71})$ を加える。括弧内は零でないため $t=0$ である。
+$P_6$ でも $x_{43}=0,\ x_{78}=1$ により同じ結論となる。
+対角指標の三行を前二点では $(12,61,26)$、最後の点では $(78,75,68)$
+から取ると行列式の絶対値は二である。
+対角被覆での共通核はスカラー $\{\pm I\}$ だけなので、有限成分はない。
+$S$ の直線上の指標は $t^2$ またはその逆で、$S$ 上の原始指標である。
+ゆえに直線安定化群は点安定化群と $S$ の半直積であり、
+これが $H$ 安定化群の射影像である。射影の逆は直線上の倍率の逆数を付ければよい。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-plane-last-shear-images}
+前定理の三つの開軌道の一般 Poisson 階数は四で、
+通常の定数交叉は
+\[
+ \overline{G P_j}\cap W_0 =
+ \begin{cases}
+   V(\Theta)&j=1,3,\\
+   W_0&j=6.
+ \end{cases}
+\]
+$j=1,3$ の各被約成分の原点評価の一般ファイバーは幾何整であり、
+定数閉点における形式枝数は $\Delta\ne0,\ p_3=p_4=0$ のとき二、
+その他では一である。特に三成分はいずれも $q_*$ を通り、
+そこで合わせて少なくとも五本の被約形式枝がある。
+$Q_{000}$ を通るのは三成分中 $j=6$ だけである。
+\end{theorem}
+
+\begin{proof}
+チャート点 $(1,2,3,4,5)$ で評価した軌道微分の階数は
+$j=1,3,6$ の順に $9,9,10$ となる。
+初めの二点については $(a,b,c,d,e)$ でのチャート評価の
+符号付き Pfaffian は $(p_3,p_4)=k(c,-b)$ であり、
+$\delta=ac-b^2$ と置くと
+\[
+    k=
+    \begin{cases}
+      8\delta(3ac-4b^2+3bce-3c^2d)&j=1,\\
+      -56c\delta(3a-be+cd)/9&j=3 .
+    \end{cases}
+\]
+両方で $\Theta$ は恒等的に零となる。
+定理\ref{thm:fivefold-quintic-evaluation}の相対不変性と既約性から
+各評価像の閉包を得る。原点への収縮から通常の定数交叉も従う。
+どちらの像でも一般の交代行列は階数四である。
+
+$j=1,3$ について定理\ref{thm:fivefold-quintic-branches}と同じく
+式\eqref{eq:fivefold-quintic-compare}の左辺に $P_j$ のチャート評価を置く。
+正規化後の五係数を $\bar B,\bar D,\bar G,\bar I,\bar J$ とする。
+第一変換の上三角成分は $-b/c$ である。
+\[
+     r=\bar G/\bar D,\qquad g=\bar I/\bar D,\qquad
+     h=g-\bar B\bar J/\bar D^2,\qquad
+     z=c(be-cd),\qquad w=bc/\delta
+\]
+と置くと、直接の計算で
+\[
+\begin{array}{c|c|c|c|c}
+ j&\bar B&\bar D&r&\partial_e g\\\hline
+ 1&12c\delta&-12\delta^2/c^2&
+       -c^2(3\delta-b^2+3z)/(18\delta^2)&c^4/(3\delta^2)\\
+ 3&28c\delta/3&28\delta^2/c^2&
+       -c^2(3\delta+3b^2-z)/(42\delta^2)&-2c^4/(21\delta^2)
+\end{array}
+\]
+および
+\[
+ h=\frac{c^5}{\alpha\delta^2}+\beta w r+\gamma w^3,\qquad
+ (\alpha,\beta,\gamma)=
+ \begin{cases}
+  (12,3,-4/27)&j=1,\\
+  (84,12/7,0)&j=3
+ \end{cases}
+\]
+を得る。偏微分では $(b,c,\delta,z)$ を固定する。
+
+一般の評価先の対応する三量に添字 $0$ を付ける。
+同定理の対角作用で $\bar B,\bar D$ の二式から $\mu',\nu$ を消去すると、
+残る条件は
+\[
+        (r,g,h)=(\rho^2 r_0,\rho^3 g_0,\rho^3 h_0)
+\]
+である。$\rho,u=w/\rho,v=c^2/(\delta\rho)$ を自由とし、
+$K=\alpha(h_0-\beta u r_0-\gamma u^3)$ と置くと
+\[
+    c=\rho K/v^2,\qquad
+    \delta=c^2/(v\rho),\qquad b=u\delta\rho/c,\qquad a=(\delta+b^2)/c
+\]
+を得る。$r$ の式で $z$、$g$ の式で $e$ が有理的に決まり、
+$d=(bce-z)/c^2$ である。一般点ではここで用いた分母はいずれも零でない。
+水平の共通倍率と対称行列の三変数を加えると、
+十六変数の表示空間の関数体は九次元評価像の関数体上の七変数純超越拡大となる。
+従って中間体を与える各成分でも一般評価ファイバーは幾何整である。
+補題\ref{lem:fivefold-graded-completion-branches}と
+命題\ref{prop:fivefold-quintic-normalization}により形式枝の主張を得る。
+\end{proof}
+
+\path{scripts/verify_fivefold_plane_last_shear.py} が被覆、横断弧、法方向、
+既出代表との移送、全安定化群に使う指標と評価の逆表示を検証する。
+計算の出力は \path{certificates/fivefold_plane_last_shear.json} に収めた。
+
+\begin{corollary}\label{cor:fivefold-plane-four-distinct}
+五様体の全 Poisson スキームの既約成分で、
+一般点の直線安定化群の極大トーラスが一次元で直線に非自明に作用し、
+根基で割った四次元表現の四指標が相異なるものは、ちょうど五十五個である。
+指標の比較は対角被覆に持ち上げて行う。
+\[
+\begin{array}{c|r|r|r}
+ &\dim=14&\dim=15&\text{計}\\\hline
+ \text{最大トーラスが中央化群}&23&11&34\\
+ \text{中央化群にせん断が一本}&16&5&21\\\hline
+ \text{計}&39&16&55
+\end{array}
+\]
+\end{corollary}
+
+\begin{proof}
+四指標が相異なる条件は、定理\ref{thm:fivefold-projective-planes}の
+規格化で $i>j>0$ となることである。
+$|k|\notin\{i,j\}$ の場合は定理\ref{thm:fivefold-plane-regular}、
+\ref{thm:fivefold-plane-negative}と系\ref{cor:fivefold-torus-line-count}による。
+残る $|k|\in\{i,j\}$ の場合には、九十一枚のうち
+\[
+ \{40,45,49,51,52,54,55,57,62\},\
+ \{63,65,66,72,74\},\
+ \{75,78\}
+\]
+の十六枚だけが残る。定理\ref{thm:fivefold-plane-shear}、
+\ref{thm:fivefold-plane-pivots}、\ref{thm:fivefold-plane-last-shear}により、
+十四次元は $2+7+7$、十五次元は $4+0+1$ である。
+補題\ref{lem:fivefold-plane-centralizer}により異なる平面間の重複はない。
+\end{proof}

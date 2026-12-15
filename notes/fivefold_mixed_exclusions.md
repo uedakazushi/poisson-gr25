@@ -19,7 +19,7 @@
 | (19,0) | 15 | 3 | 4 | [全 $W_0$ と評価の二重被覆](fivefold_mixed_triple.md) |
 | (32,6) | 15 | 3 | 4 | [既知の短根成分](fivefold_ab_component.md)、全 $W_0$ |
 
-このうち第5行の三つと第32行の一つが従来の80成分に入っていた。他の七つと [B(±16) で得た四つ](fivefold_b_sixteen.md) を追加して、現時点の [全体の下界](topics/fivefold.md) が91となる。第8・9行の二つの表示曲面では [全同型・有理中心と葉](fivefold_mixed_geometry.md) も決めた。
+このうち第5行の三つと第32行の一つが従来の80成分に入っていた。他の七つと [B(±16) で得た四つ](fivefold_b_sixteen.md) を追加して、この段階の下界が91となる。[全体の集計](topics/fivefold.md) にはこれ以降の認証分も含める。第8・9行の二つの表示曲面では [全同型・有理中心と葉](fivefold_mixed_geometry.md) も決めた。
 
 ## 残る119閉包に対する反証の読み方
 

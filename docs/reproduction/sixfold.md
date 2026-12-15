@@ -1,6 +1,16 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.87
+2026-12-15 / v0.88
+
+## 巡回境界への特殊化と Heisenberg 固定点
+
+~~~sh
+python scripts/verify_sixfold_torus_nonroot.py
+python scripts/verify_sixfold_cyclic_forests.py
+python scripts/verify_sixfold_heisenberg_orbits.py
+~~~
+
+各コマンドに --write を付けて証明書を再生成できる。第二の検証は SymPy と有理数を用いる。第一の検証の出力から [全45組、森の67型、五閉路](../../certificates/sixfold_cyclic_forests.json) を求める。四辺・五辺への包含判定と二面体移動、各森の構成の全 Jacobi 式を検査する。第三は [Heisenberg 尖点の値と格子指数](../../certificates/sixfold_heisenberg_orbits.json) を検査する。切片での一意性、全完成環の等式、全安定化群の証明には [主原稿](../../papers/README.md) を併用する。
 
 ## 巡回小行列式のグラフと Yang–Baxter 持上げ
 

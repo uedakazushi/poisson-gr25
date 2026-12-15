@@ -1,4 +1,4 @@
-# q* の全相対模型・全正模型・通過する既知51成分
+# q* の全相対模型・全正模型・通過する既知154成分
 
 2026-12-14 / v0.68
 
@@ -15,10 +15,10 @@
 q_*=e_a\wedge e_c+e_d\wedge e_e=E_{125}-E_{103}.
 \]
 
-既知の一般階数4の52成分のうち**51成分がこの一点を通る**。
-このうち42成分は全定数空間W0=A10を含む。残る9成分の通常定数交叉は、L/V/L′のΞ8三つ、Fの十次超曲面、E型新16第一のΞ6、E型新16第二・新17成分・[C18^Ω](fivefold_qstar_omega18.md)のΩ8三つ、旧S型の六次超曲面であり、全て決定済みである（[S型の正規化・導手](fivefold_brho_constants.md)）。
-[第四の十四次元成分](fivefold_a3b_component.md) の通常定数交叉は V(Δ) であり、Δ(q*)=1 のため q* を通らない。全大域成分の下界は53である。[旧S型の成分](fivefold_brho_constants.md) は q* で正確に二つの十五次元形式枝を持ち、両者とも特異である。従って全Poisson完成環の形式枝数は少なくとも52。十七次元以下の枝の尽性と全枝の正確な個数は未決である。
-[新14二成分](fivefold_qstar_open_fourteen.md)もp_oへの全Euler収縮を介してq*を含む。新二成分の[通常定数交叉](fivefold_qstar_fourteen_constants.md)は全W0。Ga型と六つのS型を含む認証済み全53成分内でQ000包含47・全W0包含42は正確である。[新S1/S2](fivefold_s_torus_components.md)と[P1のS3](fivefold_p1_complete_local.md)は全W0を含み、P1の全環・唯一の通過成分も決定した。
+[認証した169成分](topics/fivefold.md) のうち一般階数4は165成分で、**154成分がこの一点を通る**。
+このうち115成分は全定数空間W0=A10を含む。初めの53成分のうち q* を通り全 W0 を含まない9成分の通常定数交叉は、L/V/L′のΞ8三つ、Fの十次超曲面、E型新16第一のΞ6、E型新16第二・新17成分・[C18^Ω](fivefold_qstar_omega18.md)のΩ8三つ、旧S型の六次超曲面であり、全て決定済みである（[S型の正規化・導手](fivefold_brho_constants.md)）。
+[第四の十四次元成分](fivefold_a3b_component.md) の通常定数交叉は V(Δ) であり、Δ(q*)=1 のため q* を通らない。[旧S型の成分](fivefold_brho_constants.md) は q* で正確に二つの十五次元形式枝を持ち、両者とも特異である。[他の成分の枝数](topics/fivefold.md) と合わせ、全Poisson完成環の形式枝数は少なくとも187。十七次元以下の枝の尽性と全枝の正確な個数は未決である。
+[新14二成分](fivefold_qstar_open_fourteen.md)もp_oへの全Euler収縮を介してq*を含む。新二成分の[通常定数交叉](fivefold_qstar_fourteen_constants.md)は全W0。Ga型と六つのS型を含む認証済み全169成分内でQ000包含128・全W0包含115は正確である。[新S1/S2](fivefold_s_torus_components.md)と[P1のS3](fivefold_p1_complete_local.md)は全W0を含み、P1の全環・唯一の通過成分も決定した。
 新14二成分の[全群](fivefold_qstar_fourteen_groups.md)は、第一G=H=Ga²×μ2、第二G=Ga²・H=Ga²⋊μ2で、スカラーのG同型条件はs′=s／±sである。[共通境界](fivefold_qstar_open_local_structure.md)の非定数13次元開軌道では、両被約成分は正則14次元、全交叉はC[[13,u]]/(u²)、被約和集合はA3型となる。
 
 [全六枝の尽性](fivefold_s45_boundary.md)により、b*を通る全大域成分はSp1・Torus・Ga・S3の15次元四成分と14次元二成分に尽きる。各被約成分の完成全体は一つの正則枝であり、全15組の交叉も決定した。S3の全完成と交叉は [境界枝](fivefold_s3_boundary.md) に記す。S4/S5と旧Cbrhoはb*を含まない。b*の全Poisson完成環は次元15・重複度13・深さ13で、[全接錐、最小27式と準素分解](fivefold_bstar_cone.md)により埋込素四つと冪零指数7を得た。p_a,p_oは[七枝と全交叉](fivefold_pa_rays.md)により通過成分も被約形式枝も正確七つである。

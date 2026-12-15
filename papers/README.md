@@ -1,6 +1,8 @@
 # 公表用原稿の構成
 
-2026-12-15 / v0.87
+2026-12-15 / v0.88
+
+六様体の構造定理は [最高外冪の有限射と巡回境界への特殊化](sections/sixfold-cyclic-specialization.tex)、[全解を与える森](sections/sixfold-cyclic-forests.tex)、[閉路の変形と全55成分](sections/sixfold-cyclic-germs.tex) を中心に読む。安定な点については [Heisenberg 固定点と五成分の全閉軌道](sections/sixfold-heisenberg-orbits.tex) が入口となる。
 
 六様体の主結果は [可約な因子と退化の鎖](sections/sixfold-lc-boundary.tex)、[十二の変形](sections/sixfold-nonclosed-arcs.tex)、[全群での六軌道](sections/sixfold-nonclosed.tex)、[持上げの軌道閉包](sections/sixfold-lc-lifts.tex)、[巡回小行列式のグラフ](sections/sixfold-bd-forest.tex)、[五様体への制限](sections/sixfold-smooth-residue.tex) の順で読める。五様体の [三次超曲面](sections/fivefold-plane-cubic.tex) と [せん断型](sections/fivefold-plane-pivots.tex) は一般点の直線を保つトーラスによる判定に加えた。
 
@@ -14,7 +16,7 @@
 
 六様体では [退化因子と巡回境界](sections/sixfold-divisor-recovery.tex) の一般定理、[持上げの障害と上限](sections/sixfold-lift-obstruction.tex)、[混合括弧と射影ファイバー](sections/sixfold-mixed-projection.tex)、[線形切断の旗と五様体の非延長性](sections/sixfold-cut-criterion.tex) が構造別の入口である。先行研究の既知の入力と本稿で証明する範囲は [比較ノート](../notes/literature.md) に区別する。
 
-第 sec:fivefold-planes-with-roots 節の [十七次元成分](sections/fivefold-plane-seventeen.tex) は共通定数点を避ける。二十成分の追加と重複排除は系 cor:fivefold-onehundredsixtytwo-components にまとめる。独立原稿の候補を四様体の全被約分類、五様体の構成と尽性、六様体の構造定理、非被約モジュライの四本とし、各々で定理・構成・網羅性・比較・再現性の順を検討する。
+第 sec:fivefold-planes-with-roots 節の [十七次元成分](sections/fivefold-plane-seventeen.tex) は共通定数点を避ける。系 cor:fivefold-onehundredsixtytwo-components に続き、[第66平面の四成分](sections/fivefold-plane-pivot-orbits.tex) と [第78平面の三成分](sections/fivefold-plane-last-shear.tex) の追加と重複排除を系 cor:fivefold-onehundredsixtynine-components にまとめる。独立原稿の候補を四様体の全被約分類、五様体の構成と尽性、六様体の構造定理、非被約モジュライの四本とし、各々で定理・構成・網羅性・比較・再現性の順を検討する。
 
 **研究の主軸は六様体 Gr(2,5) の構造定理と完全分類である。** 持上げ、混合条件、退化因子による共通構成と尽性を優先する。五様体の完了を待たない。 [研究方針](../00_research_plan.md) の目安は六様体50%、五様体30%、制限・延長10%、四様体の公表準備10%。未知成分を許す範囲と一般化可能な原理を明記する。
 
@@ -28,7 +30,7 @@
 
 [五次超曲面上の二成分](sections/fivefold-quintic.tex) と [第二成分の標準形](sections/fivefold-z3.tex)、[第一成分の例外点](sections/fivefold-quintic-local.tex) を参照する。続く節では [P₁](sections/fivefold-nonvertical-p1.tex)、[P₃](sections/fivefold-nonvertical-p3.tex)、[P₆](sections/fivefold-nonvertical-p6.tex)、[E₅ と階数二の境界](sections/fivefold-nonvertical-e5.tex) を扱う。
 
-五様体で [評価像 Ω₈ の全 Poisson スキームの既約成分](sections/fivefold-omega8-vertical.tex) は次元によらず11個で尽き、すべて有理である。q* での形式枝は計15本である。`sec:fivefold-omega8-surfaces` で [十六曲面](sections/fivefold-omega8-surfaces.tex) を列挙し、`thm:fivefold-omega8-vertical` で尽性を証明し、`cor:fivefold-onehundredthirtyfive-components` に全体の下界をまとめた。
+五様体で [評価像 Ω₈ の全 Poisson スキームの既約成分](sections/fivefold-omega8-vertical.tex) は次元によらず11個で尽き、すべて有理である。q* での形式枝は計15本である。`sec:fivefold-omega8-surfaces` で [十六曲面](sections/fivefold-omega8-surfaces.tex) を列挙し、`thm:fivefold-omega8-vertical` で尽性を証明し、`cor:fivefold-onehundredthirtyfive-components` にそこまでの下界をまとめた。
 
 五様体で評価像が [Ξ₆](../notes/fivefold_qstar_xi_exhaustion.md) または [Ω₇](../notes/fivefold_omega7_exhaustion.md) に等しい成分は、**次元によらずそれぞれ一つ、三つで尽きる**。後者の三成分では [q* における完成環](../notes/fivefold_omega7_gluing.md) を決定した。特殊ファイバーは被約であり、評価写像は q* で平坦でない。
 
@@ -58,7 +60,7 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 
 `sec:fivefold-bstar-branches` は滑らかな代数的軸を含む形式枝の一意性から正則十五次元四枝と十四次元二枝を尽くす。`sec:fivefold-s45-boundary` は負軸の必要接錐の重複度11と実在するGa/S3の一般長10+1を一致させ、負軸の全接錐・CM・埋込素なし・nil四乗零を証明する。符号付き曲線の存在により特異な追加枝も排除し、b*の全六枝・全通過成分・全15交叉・四平面支持・重複度13を決定する。各成分の完成全体が単枝正則であり、S4/S5はb*を含まない。全九法の非被約準素構造は残る。p_a/p_oの通過成分数は正確7である。
 
-`sec:fivefold-p1-component-exclusions` は正規根基shear・定数評価・一般被約性による全成分排除を証明する。`sec:fivefold-s-torus-components` はS固定全パラメータ族のJacobi因子分解と全normalizerの不変量から相異なるS1/S2の15次元成分を分離する。`sec:fivefold-p1-complete-local` は第三成分S3とCayley族による実有理退化を構成し、P1の全局所次元15、全環C[[14,u,v]]/(uv,v²)、唯一の通過大域成分S3、全準素分解・平方零nil・深さ14・Fitting特異部分を決定する。S3はb*・p_a・p_oも含む。b*では通過成分は正確6、p_a/p_oでは正確7である。新三成分の通常定数交叉はいずれも全W0である。`sec:fivefold-s-fixed-decomposition` は全S固定部の被約17成分と飽和8成分を尽くし、新S4の一般全二重環とS5の一般正則性を証明する。`sec:fivefold-s-torus-moduli` は六S型の一般全同型・全群・商体、`sec:fivefold-s3-boundary` は第四指定15形式枝と五つの全交叉を決定する。`sec:fivefold-s-pair-local` は旧型/S2・S1/S2の全nodeと全群、`sec:fivefold-s-intersections` はS3/S4・S4/S5の全(rz²)環とS4のt=1二重環、`sec:fivefold-s24-local` はS2/S4の全(jr,jz,z²)環を決定する。全て指定非零層の全126完成で、最後はCM型2・非Gorenstein、各通過成分は正確二つ。`cor:fivefold-onehundredsixtytwo-components` が現行の全成分下界162、一般階数四の158成分中 q* 通過147、認証162成分内の Q000 通過123・全 W₀ 包含110、q* での形式枝下界173をまとめる。
+`sec:fivefold-p1-component-exclusions` は正規根基shear・定数評価・一般被約性による全成分排除を証明する。`sec:fivefold-s-torus-components` はS固定全パラメータ族のJacobi因子分解と全normalizerの不変量から相異なるS1/S2の15次元成分を分離する。`sec:fivefold-p1-complete-local` は第三成分S3とCayley族による実有理退化を構成し、P1の全局所次元15、全環C[[14,u,v]]/(uv,v²)、唯一の通過大域成分S3、全準素分解・平方零nil・深さ14・Fitting特異部分を決定する。S3はb*・p_a・p_oも含む。b*では通過成分は正確6、p_a/p_oでは正確7である。新三成分の通常定数交叉はいずれも全W0である。`sec:fivefold-s-fixed-decomposition` は全S固定部の被約17成分と飽和8成分を尽くし、新S4の一般全二重環とS5の一般正則性を証明する。`sec:fivefold-s-torus-moduli` は六S型の一般全同型・全群・商体、`sec:fivefold-s3-boundary` は第四指定15形式枝と五つの全交叉を決定する。`sec:fivefold-s-pair-local` は旧型/S2・S1/S2の全nodeと全群、`sec:fivefold-s-intersections` はS3/S4・S4/S5の全(rz²)環とS4のt=1二重環、`sec:fivefold-s24-local` はS2/S4の全(jr,jz,z²)環を決定する。全て指定非零層の全126完成で、最後はCM型2・非Gorenstein、各通過成分は正確二つ。`cor:fivefold-onehundredsixtynine-components` が現行の全成分下界169、一般階数四の165成分中 q* 通過154、認証169成分内の Q000 通過128・全 W₀ 包含115、q* での形式枝下界187をまとめる。
 
 `sec:fivefold-ga-artin-variation` はGa型の長さ10のArtin族について非零Kodaira–Spencer類を計算し、基底とnilを混ぜる抽象的同型も含め固定Artin環との積を排除する。`sec:fivefold-s-zero-boundary` は零pencilの全同型t↔1/t・全群・正確12接共鳴点と13次元飽和閉包のb*非帰属を決定する。残る核心はq*全相対環の準素分解・未知成分捕捉、b*の全非被約構造と零pencilの全局所環である。
 
@@ -83,7 +85,7 @@ E型θ_E=0の全三枝・四枝環は `sec:fivefold-e-zero-local`、新16二成�
 | --- | --- | --- |
 | I 共通構成と六様体の基本成分 | 全局双ベクトル場、全 Jacobi 方程式、純表現、トーラス固定部分、退化因子の復元、作用の核と持上げ、標準成分・線形系成分。六様体の追加成分は V 部へ続く。 | [内在的分類の共通方法](../notes/intrinsic_classification.md)・[六様体](../notes/topics/sixfold.md) |
 | II 線形切断と四様体の全被約分類 | Euler 制限・線形延長と各切断の内在的模型を準備し、最高次数別・階数別の分類を全被約三十三成分へまとめる。結論からは `thm:fourfold-full-reduced-classification` を読む。 | [四様体](../notes/topics/fourfold.md) |
-| III 五様体の成分と全局所模型 | 全成分の下界百三十五（`cor:fivefold-onehundredthirtyfive-components`）、[Ω₈ 上の全次元での尽性](sections/fivefold-omega8-vertical.tex)、定数点・共鳴点の模型、同型・群・中心・葉。L/V成分・評価fiberから交叉・全接層別（`sec:fivefold-lv-strata`）、境界軌道、頂点、七座標全閉制限へ進む。E/Fの一次化・新大域成分・全二平面の接層別と葉は `sec:fivefold-ef-linear-family`、`sec:fivefold-ef-global`、`sec:fivefold-ef-leaves`。全二平面の同型・全群・商体は `sec:fivefold-ef-moduli`、F Jordanと負共鳴の全環は `sec:fivefold-f-jordan-local`。L/Vのh=0全環と新L′成分は `sec:fivefold-lv-jump-local`、新E′成分は `sec:fivefold-f-minus-component`、零定数負共鳴の全三枝環は `sec:fivefold-f-zero-resonance`、正零点の全五枝Gorenstein環は `sec:fivefold-f-positive-zero`、元E/F交点の全81変数模型・実四パラメータ族・局所次元16は `sec:fivefold-ef-intersection-local`。一般に二重なF+成分は `sec:fivefold-f-plus-local`、その共通アフィン幾何は `sec:fivefold-f-plus-geometry`。F正共鳴の全三枝環は `sec:fivefold-f-positive-resonance`、新トーラス型8成分は `sec:fivefold-skew-torus`、八表示族の全同型・全群・商は `sec:fivefold-skew-moduli`、第1/6/7三重交点の全環・準素分解は `sec:fivefold-skew-triple-local`、四二枝交叉の全環と埋込成分は `sec:fivefold-skew-pair-local`、一般中心・葉と第6・7全パラメータ幾何は `sec:fivefold-skew-geometry`、E/F交点の最高次元枝Z1への帰属は `sec:fivefold-ef-component`、E/F二枝の実積分・帰属・共通14次元交叉と閉制限の全準素分解は `sec:fivefold-ef-lower-branches`、元交点の全環・三枝尽性・埋込構造は `sec:fivefold-ef-full-local`。L′稠密軌道の全群・商と有理積表示は `sec:fivefold-lprime-stabilizers`、`sec:fivefold-lprime-leaves`。全尽性には全127式の `sec:fivefold-positive-model` を使う。 | [五様体](../notes/topics/fivefold.md)・[E/F](../notes/fivefold_ef_geometry.md) |
+| III 五様体の成分と全局所模型 | 全成分の下界百六十九（`cor:fivefold-onehundredsixtynine-components`）、[Ω₈ 上の全次元での尽性](sections/fivefold-omega8-vertical.tex)、定数点・共鳴点の模型、同型・群・中心・葉。L/V成分・評価fiberから交叉・全接層別（`sec:fivefold-lv-strata`）、境界軌道、頂点、七座標全閉制限へ進む。E/Fの一次化・新大域成分・全二平面の接層別と葉は `sec:fivefold-ef-linear-family`、`sec:fivefold-ef-global`、`sec:fivefold-ef-leaves`。全二平面の同型・全群・商体は `sec:fivefold-ef-moduli`、F Jordanと負共鳴の全環は `sec:fivefold-f-jordan-local`。L/Vのh=0全環と新L′成分は `sec:fivefold-lv-jump-local`、新E′成分は `sec:fivefold-f-minus-component`、零定数負共鳴の全三枝環は `sec:fivefold-f-zero-resonance`、正零点の全五枝Gorenstein環は `sec:fivefold-f-positive-zero`、元E/F交点の全81変数模型・実四パラメータ族・局所次元16は `sec:fivefold-ef-intersection-local`。一般に二重なF+成分は `sec:fivefold-f-plus-local`、その共通アフィン幾何は `sec:fivefold-f-plus-geometry`。F正共鳴の全三枝環は `sec:fivefold-f-positive-resonance`、新トーラス型8成分は `sec:fivefold-skew-torus`、八表示族の全同型・全群・商は `sec:fivefold-skew-moduli`、第1/6/7三重交点の全環・準素分解は `sec:fivefold-skew-triple-local`、四二枝交叉の全環と埋込成分は `sec:fivefold-skew-pair-local`、一般中心・葉と第6・7全パラメータ幾何は `sec:fivefold-skew-geometry`、E/F交点の最高次元枝Z1への帰属は `sec:fivefold-ef-component`、E/F二枝の実積分・帰属・共通14次元交叉と閉制限の全準素分解は `sec:fivefold-ef-lower-branches`、元交点の全環・三枝尽性・埋込構造は `sec:fivefold-ef-full-local`。L′稠密軌道の全群・商と有理積表示は `sec:fivefold-lprime-stabilizers`、`sec:fivefold-lprime-leaves`。全尽性には全127式の `sec:fivefold-positive-model` を使う。 | [五様体](../notes/topics/fivefold.md)・[E/F](../notes/fivefold_ef_geometry.md) |
 | IV 制限・延長のファイバーと低次元切断 | 五様体の非延長性、一般 Gaussian の旗、四・五様体の延長ファイバー、V5 の全幾何点の延長、非被約基底と同変 section、相対 incidence。線形全射性と Poisson 延長可能性を区別する。 | [制限・延長](../notes/topics/extensions.md) |
 | V 六様体の追加成分と混合問題 | 百六成分の一覧、純部分・固定部分、追加成分、混合問題の有限還元と全局所環。全尽性の入口は `sec:mixed-fixed-atlas`。 | [六様体](../notes/topics/sixfold.md) |
 
