@@ -1,0 +1,263 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.91
+\subsection{一組の根を含む場合の Yang--Baxter 持上げと三角型のスキーム}
+\label{subsec:sixfold-one-lifts}
+
+まず、三角型の持上げで修正係数が冪零になる可能性を除く。
+第\ref{sec:sixfold-lift-obstruction}節の記号を一般の $N$ に用いる。
+
+\begin{proposition}\label{prop:sixfold-triangular-scheme}
+$X=\Gr(k,N)$、$2\le k\le N-2$、$N\ge5$ とする。
+$\pi\ne0$ が三角型の持上げ $A$ を持てば
+$\mathcal L_\pi=\mathcal L^0_\pi$ がスキームとして成立する。
+$\mathfrak f=\g_\pi=\g_A$ と置くと、このスキームは次の方程式で与えられる。
+\begin{equation}\label{eq:sixfold-triangular-scheme}
+ B=A+\delta h,\qquad h\in\mathfrak f,\qquad
+            2L_hR_A=L_h^2 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+定理\ref{thm:sixfold-bd-face}の有限性から安定化群の単位成分は $A$ を固定する。
+任意の $\C$ 代数上で $B\in\mathcal L_\pi$ とすれば、
+同定理の証明により $B=A+\delta h$、$[bB,B]=0$ である。
+$\rho_2$ を施して $bB\in\mathfrak f$、同様に $bA\in\mathfrak f$ となり、
+$b\delta=-N$ から $h\in\mathfrak f$ となる。従って $L_h,R_A$ は可換である。
+
+補題\ref{lem:sixfold-lift-kernel}での $\Phi$ の対称部分への制限は
+一般の $N$ でも単射である。実際、同じ外積の展開で
+$\Phi^*\Phi=-N-D$、対角作用の Casimir は $4N-2D$ となる。
+最高根を $\theta$ とすれば、現れる最高ウェイト $\mu$ は $2\theta$ 以下だから
+$(\mu,\mu+2\varrho)\le(2\theta,2\theta+2\varrho)=4N+4$ であり、
+$D$ の固有値は $-2$ 以上である。
+また同じ評価から $\Phi(C)=-3\Omega/2$ を得る。
+命題\ref{prop:sixfold-lift-test}の展開により、$[B,B]=\lambda\Omega$ は
+対称テンソルの等式
+\[
+                  2L_hR_A-L_h^2=-\tfrac23\lambda C
+\]
+に同値である。
+
+$\mathfrak a=\im R_A$ は $\mathfrak f$ で正規化される非零 Lie 部分代数である。
+$\mathfrak f+\mathfrak a$ は $\C^N$ に可約に作用する。
+実際、既約なら可解根基はスカラーであり、跡零ゆえこの和は半単純である。
+するとイデアル $\mathfrak a$ も半単純となるが、
+定理\ref{thm:sixfold-cybe-limit}の証明で見た非退化二コサイクルの存在に反する。
+従って共通不変部分空間に合わせて両者を二ブロックの上三角にできる。
+各ブロックで一定な非零の跡零実対角行列 $K$ を取り、
+上の作用素等式を $K$ に作用させて $K$ と対にする。
+$[h,K]$ は狭義ブロック上三角だから $R_A K$ とも自身とも直交する。
+左辺は零となり、$\tr(K^2)\ne0$ から $\lambda=0$ が従う。
+この消去は係数環に依存せず、逆も同じ展開で従う。
+\end{proof}
+
+以下 $X=\Gr(2,5)$ とし、定理\ref{thm:sixfold-torus-one-root}、
+\ref{thm:sixfold-torus-one-mixed}、\ref{thm:sixfold-torus-one-exhaustion}の
+$S,T',M,P,Q,R$ と零始まりの添字を用いる。
+$\mathfrak s=\operatorname{Lie}S$、$E=F_{01}$ とし、
+対角行列はスカラーを引いて跡零に直す。$w$ は Cartan 項を表す。
+$P,Q,R,w$ は表示通りの Lie 代数上の外積にも用いる。
+上段 $L$ の六係数を $(x,y,z,l,h,r)$、$(d_2,d_3,d_4)=(l,h,r)$ として
+\begin{equation}\label{eq:sixfold-one-top}
+ U_c=E\wedge\operatorname{diag}(-c,c,x,y,z)
+              +\sum_{i=2}^4(d_i+c)F_{0i}\wedge F_{i1}
+       =U_0-c\delta E
+\end{equation}
+と置く。
+
+\begin{theorem}\label{thm:sixfold-one-lifts}
+一組の根を含む二次元トーラスの二十二成分のうち、
+一般点が持上げを持つのは次の六成分である。
+これら六成分では全点で三角型の持上げが存在する。
+\begin{enumerate}
+\item 定理\ref{thm:sixfold-torus-one-exhaustion}の表の $n=2$ の二個と
+定理\ref{thm:sixfold-torus-one-mixed}の $C_{4,3}$。
+一般閉点の持上げは長さ一の点と長さ二の点の和である。
+\item 同じ表の $n=8$ の三個。一般閉点の持上げは二つの被約点である。
+\end{enumerate}
+さらに四種類の $S$ で固定される全表示について次の判定が成り立つ。
+\begin{enumerate}
+\item $M$ が対角表示で標準係数非零のとき、$R$ に現れる $T$ ウェイトが
+零個なら五個、一個なら零個または三個、二個なら零個の持上げを持つ。
+全て被約で、三角型はない。
+\item $M=w$ の対角表示なら $w+R$ が唯一の閉点である。
+\item $M=w+L$ の上段表示では、閉点は
+$w+U_c+R$ のうち次の条件を満たすもの全てである。
+片側だけなら $l^2=h^2=r^2=a^2$ であり、条件は
+\begin{equation}\label{eq:sixfold-one-test}
+            c^2=a^2,\qquad [U_c,R]=0\quad\text{in }\wedge^3\g
+\end{equation}
+である。$R=0$ も許す。十一個の表に限れば、後者の条件は次表の各式の消滅と同値である。
+$u,v$ は元の表の $R$ 欄の生成元に順に掛ける係数とする。
+\[
+\begin{array}{c|c|l}
+ n&j&\text{追加式}\\\hline
+ 2,8&\text{全て}&\text{なし}\\
+ 4&0,3\ (Q:f_0)&u(y+z-2a)\\
+ 4&1\ (Q:f_0)&u(y+z)\\
+ 4&1\ (\dim V=2)& ua,\ va,\ cv\\
+ 4&3\ (\dim V=2)& ua,\ v(c+a)
+\end{array}
+\]
+ここで $V$ は $R$ 欄の空間である。
+両側が非零なら添字 $0,1$ を交換して下段を上段に移す。
+このとき $R=uP_3+vQ_0$、$uv=l^2-r^2\ne0$、
+$h^2=r^2$、$y+z+h+r=0$ であり、持上げの条件は
+\begin{equation}\label{eq:sixfold-one-both}
+                    c^2=l^2,\qquad h+r=0
+\end{equation}
+となる。従って $C_{4,2}$ の両側表示が持ち上がるのは $h=r=0$ のときに限る。
+\end{enumerate}
+後二項の持上げは全て三角型である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{閉点の制限。}
+有限性により全ての閉点 $B$ は $S$ 固定となる。
+従って $bB\in\g^S=\mathfrak t+\C E+\C F_{10}$ であり、
+代表の曖昧さ $\delta\g^S$ は $T'$ ウェイト零の部分にしかない。
+特に $R$ の持上げは表示のまま一意である。
+さらに像の一径数部分群による極限が存在すれば、各持上げも極限を持つ。
+これは有限射の固有性を付値環に用いればよい。
+修正係数は極限で変わらない。
+
+\paragraph{標準係数が非零の場合。}
+$T'$ で $R$ を零へ送ると、
+系\ref{cor:sixfold-lift-bd-cuts}から $M$ の五つの切断のいずれかになる。
+従って修正係数は非零で、持上げは全て被約である。
+どの切断 $A$ に $R$ を戻せるかは
+各 $T$ ウェイト成分 $R_i$ に対する $[A,R_i]=0$ で判定できる。
+実際、片側の $R$ は Lie 代数上でも $[R,R]=0$ である。
+
+標準係数を一にして定理\ref{thm:sixfold-torus-one-root}の証明書の
+\texttt{single}, \texttt{pairs} を使う。
+順序の末尾に $4$ を加え、左へ $k=0,\ldots,4$ 個巡回した順序での
+標準解に同じ Cartan 項を加えて切断を作る。
+商上の $[M,R_i]=0$ を Cartan 六変数について解いてから
+各切断で Lie 代数上の括弧を取ると、残る三個または一個の自由変数は消える。
+一ウェイトの全件数、そのうち三切断が残る件数、二ウェイトの全件数は順に次の通りである。
+\[
+\begin{array}{c|rrrr}
+ n&2&4&7&8\\\hline
+ P&(4,4,0)&(14,8,0)&(2,2,0)&(20,8,6)\\
+ Q&(16,4,4)&(26,8,6)&(8,2,0)&(20,8,10)
+\end{array}
+\]
+残りは全ての切断が消える。各 $k$ は証明書の \texttt{standard} に
+入力と同じ順で記録した。
+
+\paragraph{Cartan 項を極限とする場合。}
+$\alpha=\varepsilon_0-\varepsilon_1$ とする。
+片側なら $T'$ で $R$ を正にする一径数部分群を十分大きく取り、
+$\alpha$ 上で正のものを加える。両側なら添字を交換した後で
+$\alpha$ の余根だけで $L,P_3,Q_0$ は全て正になる。
+従って $w$ に収縮できる。
+純 Cartan 項の持上げは零も含めて閉点として一意である。
+$bB$ はこの極限で零となるので $\C E$ に属する。
+$M=w$ なら片側で $\alpha$ の符号を逆にも取れるから $bB=0$ となる。
+この場合 $w$ は $R$ の各ウェイトを消すので、$w+R$ 自身が三角型である。
+
+上段がある場合は $bR=0$、$bU_0\in\C E$ なので、
+$b\delta=-5$ により候補は式\eqref{eq:sixfold-one-top}の通りである。
+$w$ は $U_c$ とも $R$ とも可換である。
+片側の場合、$[U_c,U_c]$ の係数の線形包は
+$d_i^2-c^2$ の線形包に等しく、異なる $T'$ ウェイトに残るのは $[U_c,R]$ だけである。
+各行の代入で追加式の表を得る。
+両側の場合、添字交換は六列の下段の各基底を上段の $-2$ 倍へ移すので、
+既出の $x_{12},\ldots,x_{17}$ を $-2$ 倍すれば上段の六係数になる。
+$[U_c+R,U_c+R]$ の係数の線形包は
+\[
+ c^2-l^2,\quad c^2-h^2-uv,\quad h^2-r^2,\quad
+ u(h+r+y+z),\quad v(-h-r+y+z)
+\]
+で生成される。これで式\eqref{eq:sixfold-one-both}を得る。
+これらの線形包の比較は、二次単項式を列とする有理行列で行った。
+六成分での存在は有限射の像が閉であることから閉包に及ぶ。
+一般点の長さは次の計算で従う。
+
+\paragraph{非零 Cartan 項の上でのスキーム。}
+$0\ne w\in\wedge^2\mathfrak s$ とする。
+$\dim S=2$ だから定理\ref{thm:sixfold-cartan-fiber}の最小トーラスは $S$ である。
+従って持上げはスキームとしても $S$ 固定であり、
+命題\ref{prop:sixfold-triangular-scheme}により三角型の方程式だけでよい。
+
+$L\ne0$ のとき、全持上げは
+\[
+ B=w+U_c+R-\delta H,\qquad H=\operatorname{diag}(0,0,H_2,H_3,H_4)
+\]
+で与えられる。方程式は式\eqref{eq:sixfold-one-test}または
+\eqref{eq:sixfold-one-both}に次を加えたものである。
+\begin{equation}\label{eq:sixfold-one-thick}
+ \begin{gathered}
+  H_iH_j=0\quad (2\le i,j\le4),\qquad
+  (c+d_i)H_i=0\quad (2\le i\le4),\\
+  H_i=H_j\quad (R\text{ の非零項に現れる全ての }F_{ij}),\qquad H_0=H_1=0 .
+ \end{gathered}
+\end{equation}
+特に $c$ の方程式の各根 $c_0$ で、局所環の長さは
+$c$ だけの方程式での重複度に、$c=c_0$ での $H$ の線形条件の解空間次元を加えた値である。
+実際、重根なら $c_0=0$ かつ片側では $d_i=0$、
+両側では $d_2=0$ で $H_3=H_4=0$ となり、$cH_i=0$ となる。
+
+これを証明する。$bB$ は表示を固定し、$\g^S$ は $T'$ と可換なので
+$bB$ は $w+L$ を固定する。上段が非零なら $\mathfrak{sl}_2$ 部分は
+$E$ を固定するので $\C E$ に入る。これで $B$ の形が従う。
+$R$ の各側について $H$ はスカラーで作用し、$E$ は冪零に作用する。
+$bB$ が各側を固定するのでこのスカラーは零である。
+実際、非零ベクトルとその冪零作用による像は、像が非零なら一次独立である。
+従って $H$ は $R$ の各 $T$ ウェイト成分を固定する。
+
+$[B,B]=0$ の零ウェイトは $[\delta H,\delta H]=0$、
+$\alpha$ 部分は $[\delta H,U_c]=0$ を与える。
+両側のときの $[P_3,Q_0]$ は $2\alpha$ 部分にのみ現れる。
+第一式は $L_H^2=0$ と同値であり、全ての $(H_i-H_j)^2=0$ から
+全積の消滅を得る。第二式は $H$ が $U_c$ の縮約の像と可換であることと同値である。
+実際、$H$ が固定する任意の二重外積 $U$ について
+$[\delta H,U]=\Phi(L_H R_U)$、$L_H R_U$ は対称である。
+従って補題\ref{lem:sixfold-lift-kernel}を使える。
+$U=U_c$ でこれを書けば $(c+d_i)H_i=0$ を得る。
+
+各側で $\alpha$ の余根に関する最小ウェイト成分 $U$ を取ると、
+$U_c$ との括弧は次数を上げるので $[\delta H,U]=0$ が必要である。
+上と同じ議論から $U$ の各項の両行列単位で $H_i=H_j$ となる。
+第 $2,4$ 行ではどの項でもこれは $H_3=H_4=0$ に等しく、
+第 $7$ 行は一項しかない。
+第 $8$ 行では、持上げの閉点があれば $R$ は最高ウェイトの二項だけに限られる。
+実際、$[U_c,R]$ の係数の線形包には、低い側の各係数
+（$P$ では末尾二個、$Q$ では先頭二個）に
+$x,y,z,l,h,r,c$ のいずれかを掛けた式が全て属する。
+従って $L\ne0$ の下では低い側は消える。閉点がなければ双方のスキームは空である。
+これで全ての $R$ に対する条件が従い、$[\delta H,R]=0$ である。
+残る条件は $H=0$ としたときの式そのものであり、逆も従う。
+
+第 $2$ 行と混合表示では $H_2$ のみが $c=-l$ で残り、
+第 $8$ 行の三表示では一般に二つの係数が非零だから全ての $H_i$ が消える。
+これで一般点の長さも確定する。
+\end{proof}
+
+\paragraph{残る境界での計算法。}
+$0\ne w\in\wedge^2\mathfrak s$ で $M=w$ なら、$A=w+R$ として
+$B=A+\delta Z$、$Z\in\g^S$ を取る。
+$T'$ ウェイトを分けると $[\delta Z,\delta Z]=0$ と
+$[\delta Z,R]=0$ を得る。前者は $D$ の可逆性により $Z$ の全座標の積の消滅と同値である。
+$Z$ は $A$ を固定し $w$ と可換なので、後者は $[Z,\im R_R]=0$ に等しい。
+従って座標環は
+\[
+ \C\oplus \{Z\in\g^S:[Z,\im R_R]=0\}^*
+\]
+で第二項の平方は零である。$R_R$ は表示した外積 $R$ の縮約作用素を表す。
+特に $R=0$ なら長さは七である。
+
+$w=0$ など、上の短い式の仮定から外れる三角型の非零点では、
+定理で決めた一つの持上げ $A$ を式\eqref{eq:sixfold-triangular-scheme}に用いる。
+この場合も、$\mathfrak f$ は一次方程式 $[Z,A]=0$ の核であり、
+$Z\in\mathfrak f$ に対する
+\[
+                  Z\otimes Z=2D^{-1}(L_ZR_A)
+\]
+だけで全座標環が得られる。
+命題\ref{prop:sixfold-lift-test}直後の計算法により
+線形代数だけで長さと乗法が決定できる。
+$w=0$ では $S$ 固定部分だけを取ると微小方向を失うことがある。
+例えば第 $4$ 行の $Q_0=F_{03}\wedge F_{04}$ だけなら
+定理\ref{thm:sixfold-lift-obstruction}の最高ウェイト軌道で長さ十六である。
+原点では既出の通り二つの長さは二十六と二十五で異なる。

@@ -1,6 +1,18 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.90
+2026-12-15 / v0.91
+
+## 閉軌道からの被覆と二平面の巡回境界
+
+~~~sh
+python scripts/verify_sixfold_one_lifts.py
+python scripts/verify_sixfold_311_lower.py
+python scripts/verify_sixfold_cyclic_circuits.py
+~~~
+
+上二件は通常実行で [一組の根の持上げ](../../certificates/sixfold_one_lifts.json) と [三重ブロックの下位層](../../certificates/sixfold_311_lower.json) を照合し、各々の --write オプションで再生成する。後者には Singular も必要。[118成分による被覆](../../notes/sixfold_311_lower.md) と [修正係数の消滅](../../notes/sixfold_one_lifts.md) には本文の証明を併用する。
+
+三件目は JSON を生成せず、5≦N≦10 のラベル付き全閉路を M, A, E の公式と照合する。下記の cyclic_two による 5≦N≦8 の森の検算と区別する。[任意の N≧5 での証明](../../papers/sections/sixfold-cyclic-integration.tex) では通常の交叉をもつ開集合での解を大域化し、閉路では逆二形式の周期を固定する。
 
 ## 非零 Cartan 極限、根のある三種類の重複度と一般の二平面
 
@@ -172,7 +184,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_sixfold_q30_diamond.py
 
 [再現手順の入口](../../REPRODUCIBILITY.md) に環境、通常照合と証明書生成、今回の確認範囲を記す。以下の計算・独立監査の記述は現行資産に対する既存の確認状態であり、v0.66で全検証器を再実行したという意味ではない。コマンドはリポジトリ直下で実行する。
 
-[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された129成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
+[課題別ノート](../../notes/topics/sixfold.md) を参照する。Gr(2,5)の全252方向を扱う。認証された132成分は下界であり、混合部分の全尽性は未決。純部分の被約尽性と全Poissonスキームの分類を区別する。
 
 [階数一軌跡が三点の二族](../../notes/sixfold_ga3_three_points.md) は次のコマンドで [証明書](../../certificates/sixfold_ga3_three_points.json) と照合する。生成時のみ `--write-certificate` を付ける。
 

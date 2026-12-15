@@ -1,6 +1,12 @@
 # 線形切断・延長問題の再現手順
 
-2026-12-15 / v0.87
+2026-12-15 / v0.91
+
+## 第86・87平面の七つの開軌道
+
+    python scripts/verify_sixfold_plane_lower.py
+
+[五様体の代表点](../../certificates/fivefold_plane_lower.json) と全延長の線形条件を使い、SymPy で自己括弧の標準基底、Pfaffian、安定化 Lie 代数、Poisson 超平面の係数行列の核を [証明書](../../certificates/sixfold_plane_lower.json) と照合する。再生成時は --write を付ける。[結論と適用範囲](../../notes/sixfold_plane_lower.md) を参照。
 
 ## 滑らかな超平面成分への制限
 

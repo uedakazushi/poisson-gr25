@@ -1,0 +1,3103 @@
+{
+  "charts": {
+    "f0_0": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_1": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_10": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "rr",
+            "x02",
+            "x13"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_11": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d5",
+            "rr",
+            "x23"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_12": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_13": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_14": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 1
+    },
+    "f0_15": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_16": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_17": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x03"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "rr",
+            "ss"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "x02",
+            "x03"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "rr",
+            "x02"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 1
+    },
+    "f0_18": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_19": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_2": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_20": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_21": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_22": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "rr",
+            "ss"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "x01",
+            "x12"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "rr",
+            "x02"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "x02",
+            "x03"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x03"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 2
+    },
+    "f0_23_0": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0,
+        "x03": 0,
+        "x12": 0,
+        "x13": 0,
+        "x23": 0
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_23_1": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0,
+        "x03": 1,
+        "x12": 0,
+        "x13": 0,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_10": {
+      "fixed": {
+        "x01": 0,
+        "x12": 1,
+        "x13": 1,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_11": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0,
+        "x03": 0,
+        "x12": 0,
+        "x13": 0,
+        "x23": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_12": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0,
+        "x03": 1,
+        "x12": 0,
+        "x13": 0,
+        "x23": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_13": {
+      "fixed": {
+        "x01": 0,
+        "x02": 1,
+        "x12": 0,
+        "x13": 0,
+        "x23": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_14": {
+      "fixed": {
+        "x01": 0,
+        "x12": 0,
+        "x13": 1,
+        "x23": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_15": {
+      "fixed": {
+        "x01": 0,
+        "x12": 1,
+        "x23": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_16": {
+      "fixed": {
+        "x01": 1,
+        "x02": 0,
+        "x03": 0,
+        "x12": 0,
+        "x13": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_17": {
+      "fixed": {
+        "x01": 1,
+        "x02": 0,
+        "x03": 1,
+        "x12": 0,
+        "x13": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_18": {
+      "fixed": {
+        "x01": 1,
+        "x02": 1,
+        "x12": 0,
+        "x13": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_19": {
+      "fixed": {
+        "x01": 1,
+        "x12": 0,
+        "x13": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_2": {
+      "fixed": {
+        "x01": 0,
+        "x02": 1,
+        "x03": 0,
+        "x12": 0,
+        "x13": 0,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_20": {
+      "fixed": {
+        "x01": 1,
+        "x12": 1
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_23_3": {
+      "fixed": {
+        "x01": 0,
+        "x02": 1,
+        "x03": 1,
+        "x12": 0,
+        "x13": 0,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_4": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0,
+        "x03": 0,
+        "x12": 0,
+        "x13": 1,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_5": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0,
+        "x03": 1,
+        "x12": 0,
+        "x13": 1,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_6": {
+      "fixed": {
+        "x01": 0,
+        "x02": 1,
+        "x12": 0,
+        "x13": 1,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_7": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0,
+        "x03": 0,
+        "x12": 1,
+        "x13": 0,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_8": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0,
+        "x03": 1,
+        "x12": 1,
+        "x13": 0,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_23_9": {
+      "fixed": {
+        "x01": 0,
+        "x02": 1,
+        "x12": 1,
+        "x13": 0,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_3": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d5",
+            "rr",
+            "x23"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_4": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "rr",
+            "ss"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "rr",
+            "x13"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_5": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_6": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f0_7": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f0_8": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "rr",
+            "ss"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "rr",
+            "x02"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 1
+    },
+    "f0_9": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_0": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_1": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_10": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "rr",
+            "ss",
+            "x12"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f1_11": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d15",
+            "x03",
+            "x23"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "rr",
+            "x13",
+            "x23"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f1_12": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_13": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_14": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_15": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_16": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "x13"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f1_17": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_18": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d10",
+            "x02"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 2,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "x01",
+            "x02"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 1
+    },
+    "f1_19": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_2": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_20": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d12",
+            "x01",
+            "x12"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 2,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "x01",
+            "x02",
+            "x12"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 1
+    },
+    "f1_21": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_22": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_23_0": {
+      "fixed": {
+        "x02": 0,
+        "x23": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_23_1": {
+      "fixed": {
+        "x02": 0,
+        "x23": 1
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d15"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f1_3": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_4": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_5": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "x13"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f1_6": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_7": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d12",
+            "d13",
+            "rr",
+            "ss"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f1_8": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f1_9": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_0": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_1": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_10": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d11",
+            "d5",
+            "rr",
+            "ss"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 2,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d11",
+            "rr",
+            "ss",
+            "x12"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d11",
+            "rr",
+            "ss",
+            "x02"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 2
+    },
+    "f2_11": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d11",
+            "d5",
+            "x13",
+            "x23"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 2,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d11",
+            "ss",
+            "x13",
+            "x23"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 1
+    },
+    "f2_12": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_13": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_14": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_15": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_16": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_17": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_18": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_19": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_2": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_20": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 1
+    },
+    "f2_21_0": {
+      "fixed": {
+        "x02": 0,
+        "x03": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_22": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_23_0": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_3": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_4": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d5",
+            "rr",
+            "x12"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f2_5": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_6": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_7": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d13",
+            "d5",
+            "rr",
+            "ss"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 1
+    },
+    "f2_8": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f2_9": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_0": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d15",
+            "d5",
+            "d9"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d15",
+            "d5",
+            "rr"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f3_1": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_10": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_11": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_12": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x02"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x02"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f3_13": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_14_0": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d15",
+            "d5",
+            "d6"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 2,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "d6",
+            "ss"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 1
+    },
+    "f3_14_1": {
+      "fixed": {
+        "x01": 0,
+        "x02": 1
+      },
+      "graphs": [
+        {
+          "conjugate_pair": true,
+          "dimension_bound": 6,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x12"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f3_15_0": {
+      "fixed": {
+        "x01": 0,
+        "x03": 0
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d14",
+            "d5",
+            "d6",
+            "rr",
+            "ss",
+            "x23"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 2,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f3_15_1": {
+      "fixed": {
+        "x01": 0,
+        "x03": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_16": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_17": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_18": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_19": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_2": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x12"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f3_20": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_21": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_22": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_23_0": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_3": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_4": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_5": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_6": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x01"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f3_7": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "f3_8": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x02"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x02"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "f3_9": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h0_0": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h0_1": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h0_10": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h0_11": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x01"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x12"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x13"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 2
+    },
+    "h0_2": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x12"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h0_3": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x01"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h0_4": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x12"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h0_5": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h0_6": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h0_7": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 1,
+          "tau": 3,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x01"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x02"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "x01",
+            "x02"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h0_8": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x13"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x12"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 2
+    },
+    "h0_9": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 1,
+          "tau": 3,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x01"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d5",
+            "x02"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "x01",
+            "x02"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h1_0": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d13",
+            "d15"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h1_1": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "d13",
+            "d15"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h1_10": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d10",
+            "x01",
+            "x02"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 2,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 1
+    },
+    "h1_11": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h1_2": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h1_3": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d12",
+            "d13",
+            "x01"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d12",
+            "d13",
+            "d15"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h1_4": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h1_5": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d13",
+            "d15",
+            "x13"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "d13",
+            "d15",
+            "x12"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h1_6": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h1_7": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h1_8": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h1_9": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h2_0": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d10",
+            "d13",
+            "d14",
+            "d5"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h2_1": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h2_10": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d11",
+            "d15",
+            "d5",
+            "d7",
+            "x01"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 2,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d11",
+            "d5",
+            "x01",
+            "x02"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 2,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 2
+    },
+    "h2_11": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d11",
+            "d15",
+            "d5",
+            "d7",
+            "x12"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d11",
+            "d5",
+            "d7",
+            "x12",
+            "x13"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h2_2": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h2_3": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d11",
+            "d13",
+            "d15",
+            "d5",
+            "x01"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h2_4": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h2_5": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d11",
+            "d13",
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 2,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 4,
+          "free": [
+            "d11",
+            "d13",
+            "d5",
+            "x12"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 1
+    },
+    "h2_6": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h2_7": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h2_8": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h2_9": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h3_0": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h3_1": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h3_10": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h3_11_0": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h3_2": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h3_3": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h3_4": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 2,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x02"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x12"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 2
+    },
+    "h3_5": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d10",
+            "d13",
+            "d15",
+            "x12",
+            "x13"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h3_6": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d15",
+            "d5"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 2,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x01"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 5,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "x02"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 2
+    },
+    "h3_7_0": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d5",
+            "d6",
+            "x12"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 2,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d12",
+            "d13",
+            "d14",
+            "d15",
+            "d5",
+            "d6"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    },
+    "h3_7_1": {
+      "fixed": {
+        "x01": 0,
+        "x02": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "h3_8": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d14",
+            "d15",
+            "d5",
+            "d6",
+            "x12",
+            "x13"
+          ],
+          "projective_plus_scalar": 5,
+          "tau": 2,
+          "unipotent_plus_scalar": 4
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 6,
+          "free": [
+            "d14",
+            "d15",
+            "d6",
+            "x03",
+            "x12",
+            "x13"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 1
+    },
+    "h3_9": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s0_0": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb0",
+            "cc0"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb0",
+            "cc1"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb0",
+            "uu"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "cc0",
+            "vv"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb5",
+            "ww"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "cc2",
+            "ww"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "uu",
+            "ww"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "s0_1": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb0",
+            "cc0"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb0",
+            "cc2"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb0",
+            "uu"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb3",
+            "vv"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "cc1",
+            "vv"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "uu",
+            "vv"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "cc0",
+            "ww"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb0",
+            "x00"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "s0_2": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb2",
+            "ww"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "uu",
+            "x00"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "cc2",
+            "x00"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "cc1",
+            "x00"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "bb1",
+            "cc0",
+            "ww"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "vv",
+            "x01"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "bb5",
+            "ww",
+            "x01"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 1
+    },
+    "s0_3_0": {
+      "fixed": {
+        "x00": 0,
+        "x01": 0,
+        "x02": 0
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb4",
+            "ww"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "bb1",
+            "ww"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "s0_3_1": {
+      "fixed": {
+        "x00": 0,
+        "x01": 1,
+        "x02": 0
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "cc0"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "cc2"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "cc1",
+            "ww"
+          ],
+          "projective_plus_scalar": 2,
+          "tau": 2,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "vv"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 1
+    },
+    "s0_3_2": {
+      "fixed": {
+        "x00": 1,
+        "x01": 0,
+        "x02": 0
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "uu"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [
+            "ww"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "s0_3_3": {
+      "fixed": {
+        "x00": 1,
+        "x01": 1,
+        "x02": 0
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "bb5"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "s0_3_4": {
+      "fixed": {
+        "x00": 0,
+        "x01": 0,
+        "x02": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s0_3_5": {
+      "fixed": {
+        "x00": 0,
+        "x01": 1,
+        "x02": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s0_3_6": {
+      "fixed": {
+        "x00": 1,
+        "x02": 1
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 2,
+          "free": [],
+          "projective_plus_scalar": 3,
+          "tau": 1,
+          "unipotent_plus_scalar": 1
+        }
+      ],
+      "max_squarings": 0
+    },
+    "s1_0": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s1_1": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "bb0",
+            "cc2",
+            "uu"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "bb0",
+            "bb5",
+            "cc0"
+          ],
+          "projective_plus_scalar": 3,
+          "tau": 2,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "cc1",
+            "cc2",
+            "uu"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        },
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "cc0",
+            "cc2",
+            "uu"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 1
+    },
+    "s1_2": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s1_3_0": {
+      "fixed": {
+        "x01": 0,
+        "x02": 0
+      },
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 3,
+          "free": [
+            "bb2",
+            "x00"
+          ],
+          "projective_plus_scalar": 4,
+          "tau": 1,
+          "unipotent_plus_scalar": 3
+        }
+      ],
+      "max_squarings": 0
+    },
+    "s1_3_1": {
+      "fixed": {
+        "x01": 0,
+        "x02": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s2_0": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s2_1": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 1
+    },
+    "s2_2": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s2_3_0": {
+      "fixed": {
+        "x00": 0,
+        "x01": 0,
+        "x02": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s2_3_1": {
+      "fixed": {
+        "x00": 0,
+        "x01": 0,
+        "x02": 1
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s3_0": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s3_1": {
+      "fixed": {},
+      "graphs": [],
+      "max_squarings": 1
+    },
+    "s3_2_0": {
+      "fixed": {
+        "x00": 0,
+        "x01": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s3_2_1": {
+      "fixed": {
+        "x00": 1,
+        "x01": 0
+      },
+      "graphs": [],
+      "max_squarings": 0
+    },
+    "s3_2_2": {
+      "fixed": {
+        "x00": 0,
+        "x01": 1
+      },
+      "graphs": [],
+      "max_squarings": 1
+    },
+    "s3_3": {
+      "fixed": {},
+      "graphs": [
+        {
+          "conjugate_pair": false,
+          "dimension_bound": 7,
+          "free": [
+            "bb3",
+            "uu",
+            "vv",
+            "ww",
+            "x00",
+            "x01",
+            "x02"
+          ],
+          "projective_plus_scalar": 6,
+          "tau": 1,
+          "unipotent_plus_scalar": 4
+        }
+      ],
+      "max_squarings": 0
+    }
+  },
+  "summary": {
+    "f0": [
+      27,
+      21,
+      3
+    ],
+    "f1": [
+      11,
+      9,
+      4
+    ],
+    "f2": [
+      7,
+      5,
+      4
+    ],
+    "f3": [
+      14,
+      12,
+      6
+    ],
+    "h0": [
+      24,
+      8,
+      2
+    ],
+    "h1": [
+      7,
+      6,
+      3
+    ],
+    "h2": [
+      8,
+      5,
+      5
+    ],
+    "h3": [
+      13,
+      9,
+      6
+    ],
+    "s0": [
+      35,
+      30,
+      3
+    ],
+    "s1": [
+      5,
+      4,
+      3
+    ],
+    "s2": [
+      0,
+      0,
+      0
+    ],
+    "s3": [
+      1,
+      1,
+      7
+    ]
+  }
+}

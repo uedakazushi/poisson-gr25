@@ -28,7 +28,7 @@ $X=\mathrm{Gr}(2,5)$、$G=\mathrm{PGL}_5$ とする。双ベクトルのアフ�
 
 定数型持上げがあるのは全ての指標が巡回単純根の対応から来て、使わない辺が残る21型に限る。さらに8型は各指標が同じ形でも切れ目がない。残る114型は単純根の対応以外の指標を必要とする。
 
-全 Poisson スキームの局所模型は、軌道と倍率を除き、Cartan 変分 $b$ と各共鳴振幅に対する $y_i\iota_{\chi_i}b=0$ である。これから $\mathcal U$ に会う既約成分は、正集合の82成分と Heisenberg の5成分、計87成分で尽きる。[重複の照合](../papers/sections/sixfold-cyclic-comparison.tex) により、[第6平面の重複の訂正と一根型の尽性](sixfold_torus_one_exhaustion.md) を含めた全体の下界を129成分とした。追加13成分は全て一般階数四である。
+全 Poisson スキームの局所模型は、軌道と倍率を除き、Cartan 変分 $b$ と各共鳴振幅に対する $y_i\iota_{\chi_i}b=0$ である。これから $\mathcal U$ に会う既約成分は、正集合の82成分と Heisenberg の5成分、計87成分で尽きる。[重複の照合](../papers/sections/sixfold-cyclic-comparison.tex) により、[第6平面の重複の訂正と一根型の尽性](sixfold_torus_one_exhaustion.md) と [三重ブロックの三成分](sixfold_311_lower.md) を含めた全体の下界を132成分とした。追加13成分は全て一般階数四である。
 
 | 追加分の支持数 | 指標の階数 | 成分数 | 次元 | 一般の安定化群の次元 |
 |---:|---:|---:|---:|---:|

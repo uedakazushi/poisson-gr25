@@ -37,7 +37,7 @@ P=A^2J+AD(H-G)+AEF-BDF+CD^2
 $$
 である。水平行列 $g$ を作用させた後、$P$ を $\det(g)^3$ で割ると第一行の二元四次形式になる。$X_2,X_3$ の評価ではこの四次形式の根を一つ指定する。$X_1$ ではさらに二次方程式の解を選ぶ。四次形式が $q_*$ で二つ、$Q_{000}$ で三つの相異なる根を持ち、追加の二次方程式はそれぞれの根の上で二枝に分かれる。
 
-第66・78平面の七成分のほか [第81平面の七成分](fivefold_plane_eightyone.md) と [第84平面の一成分](fivefold_plane_eightyfour.md) も含めた [全体](topics/fivefold.md) は177成分以上、$q_*$ で201形式枝以上である。
+第66・78平面の七成分のほか [第81平面の七成分](fivefold_plane_eightyone.md)、[第84平面の一成分](fivefold_plane_eightyfour.md)、[第86・87平面の七成分](fivefold_plane_lower.md) も含めた [全体](topics/fivefold.md) は184成分以上、$q_*$ で208形式枝以上である。
 
 ## 再現
 
