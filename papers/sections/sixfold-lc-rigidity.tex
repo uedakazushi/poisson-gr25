@@ -1,0 +1,116 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.103
+\section{六様体における退化因子の全変動と孤立軌道}
+\label{sec:sixfold-lc-rigidity}
+
+$X=\Gr(2,5)$ とし、前節の記号を用いる。$s$ は $D$ の成分数とする。
+
+\begin{proposition}\label{prop:sixfold-lc-reducible-q}
+$s\ge2$ なら $q=0$ である。特に全ての可約な場合で
+\[
+ H^2(U,\C)=F^2 H^2(U,\C)=L_D,\qquad
+ b_2(U)=1+\binom{s-1}{2}
+\]
+となり、これは純重み四である。
+\end{proposition}
+\begin{proof}
+定理\ref{thm:sixfold-lc-all-fibers}の直和を対数接束と対数余接束の間の
+$\omega$ による同型で移すと
+\[
+             L_D=\C\omega\oplus\wedge^2 H^0(X,\Omega_X^1(\log D))
+\]
+となる。ここでは通常二重交叉までの開集合上で計算し反射的に延ばす。
+右の一形式は定理\ref{thm:sixfold-divisor-lc}の証明の通り、
+有理関数の対数微分で張られる。
+
+$Y_i$ 上に非零正則一形式があるとする。これを留数とし他成分で留数零となる
+$\theta\in L_D$ が存在する。実際、定理\ref{thm:sixfold-prime-residues}の証明と同様、
+通常二重交叉までの開集合 $V$ で両側の二重留数が零なので局所的に持ち上がり、
+$H^1(V,\Omega_V^2)=0$ により大域的に持ち上がる。
+従って $\theta$ は $D_i$ にしか極を持たない。
+
+この $\theta$ は第二直和因子に入らない。実際、対数微分の外積の留数は
+$D_i$ 上の有理関数の対数微分である。局所方程式の冪を括り出せば分かる。
+そのような微分の線形結合が解消上正則なら、主因子の同じ線形結合は零である。
+関係空間は整数ベクトルで張られ、各整数関係の表す有理関数の積は定数なので、
+微分の線形結合も零となってしまう。
+
+よって $\rank\theta\ge6-2\lfloor(s-1)/2\rfloor$ となる。
+一方、$\theta^j$ は対数形式なので極は高々 $D_i$ に沿う単純極である。
+$s=2$ なら $\theta^3\ne0$ は $\deg D_i\le4$ に反する。
+$s=3,4$ なら $\theta^2\ne0$ は $H^0(X,\Omega_X^4(3))=0$ に反し、
+$s=5$ なら $\theta\ne0$ は $H^0(X,\Omega_X^2(1))=0$ に反する。
+実際、前者は $\wedge^2 T_X(-2)$ で二つの重みは
+$(0,-2\mid0,-1,-1),(-1,-1\mid0,0,-2)$、
+後者は $(1,-1\mid1,1,0),(0,0\mid2,0,0)$ でいずれも支配的でない。
+従って $q=0$ であり、前節の重みの計算と固定因子の次元公式で結論を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:sixfold-lc-rigidity}
+一般階数六で退化因子が対数的標準な対を与える点の集合を $\mathcal L$ とする。
+$G=\PGL_5$、$H=G\times\mathbb G_m$ とする。
+$\mathcal L$ で実現する退化因子は $G$ を法として次で尽きる。
+\begin{enumerate}
+\item 可約な六十二軌道。
+\item 既約で構造のアフィン軌道が閉でない六軌道。
+\item 不正則数一の四曲線の尖点外をそれぞれ $A_5$ で割ったもの。
+\item 既約で不正則数零、構造が安定である有限集合 $\mathcal E$。
+\end{enumerate}
+最後の集合の各元に対し、対応する $H$ 軌道は $\Pois(X)$ で開であり、
+その閉包は二十五次元の既約成分で、半安定部分はこの軌道に一致する。
+特に $\mathcal L$ と一点でも交わる全既約成分の個数は
+$55+|\mathcal E|$ である。
+\end{theorem}
+
+\begin{proof}
+系\ref{cor:sixfold-lc-orbits}より全点が半安定である。
+定理\ref{thm:sixfold-reducible-lc}と定理\ref{thm:sixfold-nonclosed}で
+最初の二場合を得る。既約の場合は定理\ref{thm:sixfold-prime-unique}から
+$G$ による因子の同型と $H$ による構造の同型が一致し、
+定理\ref{thm:sixfold-divisor-lc}より安定化群は有限である。
+このとき閉軌道は安定である。よって定理\ref{thm:sixfold-regular-classification}
+と定理\ref{thm:sixfold-lc-variation}が残る二場合を与える。
+
+$\mathcal L$ は開である。実際、一般階数六の開集合で対数的標準閾値は
+前節の層別により有限個の値しか取らず、
+下半連続性 \cite[Main Theorem 0.2(3)]{DKsemicont} と $X$ の固有性が使える。
+ここで解析的開かつ構成可能な集合は Zariski 開である。
+その中の安定部分から第三の場合の四つの $H$ 飽和閉包を除く。
+定理\ref{thm:sixfold-heisenberg-semistable}より、この操作では第四の場合の点は失われない。
+実際、四成分で尖点の上の半安定点は全て狭義半安定である。
+また可約なら正次元の安定化群がある。従って残った開集合は
+$\mathcal E$ に対応する有限個の同じ次元の軌道の和である。
+相異なる同次元の軌道は互いの閉包に含まれないので、各々が開となる。
+
+各軌道の閉包を射影化し、半安定部分から射影 GIT 商への写像を取ると、
+像は一点である。安定点を含むこのファイバーは一軌道なので、
+倍率を戻すと半安定部分の主張を得る。
+一方、最初の二場合を通る成分は系\ref{cor:sixfold-cyclic-components}の
+五十五個で尽き、第三の場合の各点を通る唯一の成分もそこに含まれる。
+ここで定理\ref{thm:sixfold-heisenberg-regular}を用いた。
+従って第四の場合の各成分はこれらと異なり、個数の式を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-lc-isolated}
+上の五十五成分以外の成分が $\mathcal L$ に会えば、
+系\ref{cor:sixfold-stable-twentyfive}の仮定は自動的に成立する。
+また $\mathcal E$ の各元は代数的数を係数とする代表を持ち、
+その元について実際の双ベクトルの同型判定で同一視し得る倍率は $1,-1$ に限る。
+\end{corollary}
+\begin{proof}
+各軌道を射影化すると次元は二十四である。
+この有限個の軌道の和は、上の証明により $\overline{\Q}$ 上の構成可能集合である。
+一般の有理な余次元二十四の射影線形空間を取ると、
+各射影軌道の閉包に有限かつ空でない集合で会い、各境界を避ける。
+従って交点は代数的数体上に取れる。
+重複は行列の行列式と倍率の可逆性を課して作用の方程式を解けば判定できる。
+さらに因子の自己同型は定理\ref{thm:sixfold-split-lattice}の階数一の
+主因子格子に作用する。よって $F$ を定数倍を除いて $F$ または $F^{-1}$ に移す。
+留数が $d\log F$ の定数倍であることと留数による一意性から、
+倍率 $-1$ を同一視するのは格子の向きを逆転する元があるときに限る。
+\end{proof}
+
+$\mathcal E$ が空かどうかは未決である。この有限性は被約な軌道についての主張で、
+開軌道上での全 Poisson スキームの滑らかさを意味しない。
+また一般階数が六未満の成分と、一般階数六でも対数的標準性が破れる成分の
+分類は別に必要である。

@@ -1,6 +1,8 @@
 # 第二十固定平面の延長判定と修正型の全延長
 
-2026-12-15 / v0.102
+2026-12-15 / v0.103
+
+[混合補正の延長](sixfold_cut_mixed.md) では、重み零の候補をさらに [水平成分の安定化 Lie 代数](fivefold_fixed_001_finite.md) の平行移動の中に取れる。
 
 [主原稿](../papers/sections/sixfold-cut-sp.tex) の二定理を参照。
 [第二十固定平面の表示](../papers/sections/fivefold-fixed-001.tex) を用いる。

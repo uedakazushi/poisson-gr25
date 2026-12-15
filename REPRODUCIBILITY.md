@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.102
+2026-12-15 / v0.103
+
+[四様体の支持六次元](docs/reproduction/fourfold.md)、[五様体のスピノル束と有限射](docs/reproduction/fivefold.md)、[混合項の延長](docs/reproduction/sixfold.md) の計四検証器を実行した。[六様体の退化因子の有限性](notes/sixfold_lc_rigidity.md) は原稿による証明であり、未決の有限集合の列挙は行っていない。
 
 [第20固定平面からの延長](docs/reproduction/sixfold.md) の証明書を再生成・照合し、[四様体の Euler 支持](docs/reproduction/fourfold.md) の検証器を実行した。六様体の [四曲線の分類](notes/sixfold_normal_bring.md) と五様体の [水平射影の次元評価](docs/reproduction/fivefold.md) は原稿で証明した。
 

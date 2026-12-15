@@ -1,6 +1,8 @@
 # 公表用原稿の構成
 
-2026-12-15 / v0.102
+2026-12-15 / v0.103
+
+六様体では [退化因子の変動](sections/sixfold-lc-variation.tex) と [全成分への帰結](sections/sixfold-lc-rigidity.tex) を復元と分類の接点とする。四曲線と孤立安定軌道の区別は一般階数六かつ対数的標準な範囲での結論である。五様体の [第20固定平面の帰着](sections/fivefold-fixed-001-reduction.tex) と [混合項の延長](sections/sixfold-cut-mixed.tex) は同じ有限性定理を用いる。
 
 [平面切断による降下と全ファイバーの公式](sections/sixfold-prime-unique.tex) と六様体の [正則留数の四曲線による分類](sections/sixfold-regular-classification.tex) を一般階数六の論文の中心とする。[楕円曲線上の平面族と対称性](sections/sixfold-normal-bring.tex) は Jacobi 条件を使わない独立な定理である。[主因子関係](sections/sixfold-split-weights.tex) は非零二重留数のある場合の出発点となる。五様体の [水平射影の次元評価](sections/fivefold-fixed-001-log.tex) と [延長判定](sections/sixfold-cut-sp.tex) は旗多様体による表示を共通に用いる。
 

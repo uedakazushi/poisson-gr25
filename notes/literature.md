@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.102。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-15 / v0.103。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 退化因子の変動と分裂成分
+
+[Matviichuk–Pym–Schedler, arXiv:2010.08692v2](https://arxiv.org/pdf/2010.08692v2) の Corollary 4.20 と Proposition 5.2 は正規交差のときに二次 Poisson コホモロジーを補集合の二次コホモロジーと平滑化可能な層の寄与で与える。[変動定理](sixfold_lc_rigidity.md) では余次元三以上の特異点を許すため、通常二重交叉までを残して固定多様体上の変形の単射を示し、被約族の一般点で平滑化の寄与が消えることを使う。任意の対数的標準な対で同論文の変形空間全体の記述が成り立つとは仮定しない。
+
+[Kollár–Xu, arXiv:1503.08320v2](https://arxiv.org/pdf/1503.08320v2) の最大交叉の場合の有理連結性と [Ravindra–Srinivas, Theorem 1](https://arxiv.org/pdf/math/0511134v1) の正規多様体の因子類群の切断定理は、[二枝の交点行列](sixfold_split_matrix.md) の計算に用いた。四様体の [六次元支持](fourfold_euler_six.md) では Hitchin の六次元三形式の二次共変量を用いる。各応用の先行性の確定はなお必要である。
 
 ## 正規な退化因子と平面族からの対称性
 

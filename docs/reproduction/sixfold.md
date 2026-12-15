@@ -1,6 +1,16 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.102
+2026-12-15 / v0.103
+
+## 対数的標準な退化因子の変動と混合項の延長
+
+[変動の上界と有限性](../../notes/sixfold_lc_rigidity.md)、[二枝の交点行列](../../notes/sixfold_split_matrix.md)、[六節点の場合](../../notes/sixfold_split_scroll.md) は主原稿で証明した。数値的な一般点の検査は用いていない。
+
+~~~sh
+python scripts/verify_sixfold_cut_mixed.py
+~~~
+
+[検証器](../../scripts/verify_sixfold_cut_mixed.py) は既存の切断写像、NumPy、python-flint、SymPy により正重みの二写像の階数10と46、冪零の例、半単純な族の二次条件の階数5と12、階数分岐と Pfaffian の表示を検証する。[切断を忘れた同値判定](../../notes/sixfold_cut_mixed.md) には大域因子の議論を併用する。
 
 ## 正規因子と正則な留数
 

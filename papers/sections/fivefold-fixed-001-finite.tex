@@ -1,0 +1,177 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.103
+\subsection{二次超曲面への有限射と冪零対称性}
+\label{subsec:fivefold-fixed-001-finite}
+
+第\ref{subsec:fivefold-fixed-001}小節の記号で
+$X=\partial r$、$\sigma=\Phi_Q(r)$、
+$\mathfrak z_\sigma=\{v\in\mathfrak s:[v^\#,\sigma]=0\}$ とする。
+以下では $S$ を固定し、持上げのパラメータを射影化しない。
+
+\begin{theorem}\label{thm:fivefold-fixed-001-finite}
+$\xi=-X/6$ と置いて五様体の Jacobi 方程式を課した
+$(r,B)$ のスキームを $Z$ とする。
+\begin{enumerate}
+\item $Z\to H^0(Q,\wedge^2T_Q)$、$(r,B)\mapsto\sigma$
+は有限であり、零ファイバーの Hilbert 関数は $(1,15,21)$ である。
+従って全ファイバーの長さは高々 $37$ である。
+\item $S$ 不変 Poisson 構造の全ての複素点を、
+重複なく
+\[
+       (r,B)\in Z,\qquad
+       \xi=-X/6+\eta,\quad \eta\in\mathfrak z_\sigma
+\]
+で得る。ここで $\mathfrak z_\sigma=\mathfrak z(r,B)$ である。
+特に $[\xi,X]=0$ である。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+まず $F$ 上の $\Phi_F(r)+\psi_B$ が Poisson であるという
+斉次方程式だけを課す。この円錐から $\sigma$ への射も有限である。
+実際、$\sigma=0$ とすると、底 $Q$ の関数との括弧は
+$\Omega^1_Q\to\End_0\mathcal U$ を与える。
+ここでは相対射影直線上のベクトル場と無跡自己準同型を同一視した。
+Jacobi 恒等式より各点で像は可換で、階数は高々一である。
+$r\in V_{20}$ なので、系\ref{cor:fivefold-fixed-001-zero}の証明と同じ
+Levi 部分群への制限によりこの写像はスカラーと交代部分の和であり、
+階数条件から零となる。すると双ベクトルは純垂直で、相対次元一より零である。
+命題\ref{prop:fivefold-fixed-001-bivectors}の証明より $r=B=0$ となる。
+よって零ファイバーの座標環は有限次元である。その斉次基底の持上げが
+底の多項式環上の加群を生成することは次数の帰納法から従う。
+
+特に $\sigma$ を固定する群の単位成分は有限ファイバーの各点を保つ。
+逆の包含は同変性によるので $\mathfrak z_\sigma=\mathfrak z(r,B)$ である。
+五様体で解があると、定理\ref{thm:fivefold-fixed-001}より
+$6\xi+X\in\mathfrak z_\sigma$ であり、$\xi$ は
+$\mathfrak z(r,B)$ だけ自由に変えられる。これで第二項を得る。
+
+$Z$ も同じ理由で有限射を持つ。零ファイバーの計算には
+定理\ref{thm:sixfold-cut-sp}の証明の $J_Y$ の最初の五ブロックを使う。
+$\partial$ の跡形式による転置を $\partial^*$ とし、
+$r=\partial^*(\partial\partial^*)^{-1}X$ と置く。
+これは $\sigma=0$ の全解を与える線形表示である。
+$X,B$ の十五変数で、二次式の係数行列の階数は $99$、
+各変数を掛けた三次式の係数行列の階数は $680$ である。
+従って次数二の商は $120-99=21$ 次元で、三次以上は零である。
+上の加群生成により各ファイバーの長さの評価も従う。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-fixed-001-unstable}
+$B\ne0$、$\mathfrak z_\sigma\ne0$ とする。
+$S$ 不変解のうち $S$ と可換なもう一つの独立なトーラスに
+固定されるものの閉包を除く。このとき
+\[
+   1\le\dim\mathfrak z_\sigma\le3,\qquad
+   v^2=0\quad(v\in\mathfrak z_\sigma),\qquad
+   0\in\overline{\operatorname{Sp}(V)\cdot(r,B,\xi)}.
+\]
+特に $B^2=0$、$X^4=\xi^4=0$ である。
+\end{theorem}
+
+\begin{proof}
+$\mathfrak z_\sigma$ に非冪零元があれば、前定理で一般の $\eta$ を取ると
+その半単純部分が非零である。この部分は $r,B,\eta$ を保つので、
+対応するトーラスが存在する。従って以下では
+$\mathfrak z_\sigma$ の全ての元が冪零であるとしてよい。
+この代数はある Borel 部分代数の冪零根基に入る。
+
+記号を準備する。$\mathfrak s$ の基底を対称な行列単位
+$E_{ij}+E_{ji}$（対角では $E_{ii}$）に右から交代行列
+$\Omega=\left(\begin{smallmatrix}0&I\\-I&0\end{smallmatrix}\right)$ を
+掛けたものの辞書式順序とする。$W$ の基底は $i<j$、$i+j$ 奇数の
+$(E_{ij}-E_{ji})\Omega$ を辞書式順序に並べ、最後に
+$\operatorname{diag}(1,-1,1,-1)$ を加える。
+$a,b,c,d$ は命題\ref{prop:fivefold-fixed-001-bivectors}の証明の正根ベクトル、
+$h=[d,d^t]$、$k=[b,b^t]$ とする。
+非零冪零元の Jordan 型と代表 $n$、対応する中立元 $H$ を下表に示す。
+これはシンプレクティック空間上では奇数のブロックが偶数個ずつ現れる
+という通常の Jordan 分類による。$A$ は
+$\wedge^2\mathfrak s\oplus W$ における $n$ の核の基底行列とする。
+上の順序を外積でも用い、行簡約の自由変数を順に単位ベクトルに取ってから、
+$H$ の重みの昇順に安定整列する。$j^m$ は重み $j$ が $m$ 個の意味である。
+\[
+\begin{array}{c|c|c|l}
+ & n & H & \text{重み}\\\hline
+ (4)&a+b&3h+k&2^2,4^2,6^2,8,10\\
+ (2,1,1)&d&h&0^7,1^8,2^7,3^2\\
+ (2,2)&b+d&h+k&0^5,2^{10},4^3
+\end{array}
+\]
+第一行では $(r,B)=Ax$ と書くと $B$ の唯一の非自明な座標は $x_4$ であり、
+$Z$ の引き戻したイデアルに $x_4^3$ が入る。
+従って正則冪零元は現れず、$\mathfrak z_\sigma$ の元の平方は零になる。
+Borel の冪零根基は四次元で正則冪零元を含むから次元評価も得る。
+
+ここから $n$ は $\mathfrak z_\sigma$ の中心の非零元を取る。
+この中心は Engel の定理により非零である。
+$(r,B,\eta)$ の $H$ 重みは全て非負なので、
+一径数部分群による極限で重み零部分 $(r_0,B_0,\eta_0)$ が得られる。
+$X_0=\partial r_0$ と置く。$A$ の重み零の列だけを並べた行列を $A_0$ として
+$(r_0,B_0)=A_0x$ と書く。これは $Z$ の点であり、
+重み零の最高重みベクトルだから $n$ の三つ組全体で不変である。
+
+第二行では $B_0$ の最後の座標だけが $x_7$、他は零である。
+$Z$ の引き戻しイデアルには $x_7^3$ と $(\tr X_0^2)^2$ が入り、
+さらに $X_0=0$ を課すと全ての $x_i^2$ が入る。
+従ってこの重み零解の円錐から $X_0$ への射は有限である。
+三つ組を中心化するもう一方の $\mathfrak{sl}_2$ 内で
+$X_0$ と $\eta_0$ は可換な冪零元である。
+従って対応する $\operatorname{SL}_2$ の一径数部分群により両者を同時に零に送れる。
+有限射の固有性と零ファイバーの一意性により $(r_0,B_0)$ も零に収束する。
+
+第三行では $x=(i,j,l,u,w)$ と置くと $B_0$ の座標は $(0,u,u,0,w)$ である。
+引き戻しイデアルに
+\[
+  (i+l)^2-4(u^2+w^2),\quad(i+l)(i-l-u),\quad
+  (u^2+w^2)^2(j-2w)^2
+\]
+が入り、$B_0=0$ を加えると各 $x_m^2$ が入る。
+今度は $B_0$ への射が有限である。三つ組の中心化群の単位成分は
+二つの標準表現の重複空間の $\operatorname{SO}_2$ であり、
+その Lie 代数に入る冪零元 $\eta_0$ は零である。
+$B_0$ は重複空間の無跡対称行列で、平方は $(u^2+w^2)I$ となる。
+従って $u^2+w^2=0$ なら $\operatorname{SO}_2$ の二つの
+非零重みの直線の一方に属し、同様に零に退化する。
+これらの退化では $\xi=-X/6+\eta$ も同時に零となる。
+
+\paragraph{非等方的な場合の変形。}
+最後に $u^2+w^2\ne0$ とする。
+$\operatorname{SO}_2$ と全体のスカラー倍により $(u,w)=(0,1)$ とできる。
+上の三式から
+\[
+       (r_0,B_0)=R_\epsilon=A_0(\epsilon,2,\epsilon,0,1)^t,\qquad
+       \epsilon=\pm1 .
+\]
+$A_m$ を $A$ の第 $m$ 列とし、$U=A_6+A_{14}-A_{11}$ と置く。
+$R_\epsilon$ での $Z$ の式の微分は核基底の重み二の十列上で階数七、
+重み四の三列上で階数三である。重み二の核は
+$c\cdot R_\epsilon,d\cdot R_\epsilon,U$ で張られる。
+ここで点は Lie 代数作用を表す。
+実際、前二者は軌道方向で、三者は独立であり、
+$R_\epsilon+tU$ は全ての $t$ で解である。
+重み二の方程式は微分だけで決まり、$c,d$ は $n$ と可換なので、
+両者の指数写像で重み二を $tU$ にできる。
+重み四は重み二から一意に決まるので、解そのものが $R_\epsilon+tU$ になる。
+$t=0$ なら $H$ の対称性があり、既に除いた閉包に入る。
+
+$T=(-n\wedge n^t,0)$ とする。直接計算で
+\[
+ n\cdot T=U,\qquad
+ R_\epsilon+sT+(s^2/16)R_{-\epsilon}\in Z
+\]
+を得る。後者は $H$ 不変である。$t\ne0$ なら
+$R_\epsilon+tU$ の安定化 Lie 代数は $\C n$ である。
+実際、$H$ の作用で $t=1$ とでき、そのとき軌道写像の微分は階数九である。
+従って任意の $\eta=\lambda n$ に対し、上の $H$ 不変解と
+$\eta_s=-s\lambda H/(2t)$ の組に $\exp((t/s)n)$ を作用させる。
+$s\to0$ で所望の $(R_\epsilon+tU,\lambda n)$ が得られる。
+これでこの場合も除外した閉包に入る。
+\end{proof}
+
+\paragraph{検算。}
+\path{scripts/verify_fivefold_fixed_001_finite.py} は $J_Y$ の
+最初の $235$ 列の行空間の基底を取り、そこに
+$(4[r,r],4m,B^2,8[\xi,r],4[\xi,B])$ を代入する。
+零ファイバーは整数行列の階数、上の冪の所属は有理数体上の
+Gr\"obner 基底による剰余、変形は多項式恒等式として検証する。

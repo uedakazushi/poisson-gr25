@@ -1,0 +1,85 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-15 / v0.103
+\subsection{三枚の超平面と二枝の交点行列}
+\label{subsec:sixfold-split-matrix}
+
+この節では係数の比を二枝の局所的な接続と交点数から決める。
+まず特異点の台を確認する。
+
+\begin{proposition}\label{prop:sixfold-split-support}
+$\operatorname{Sing}D$ の被約台は $Z$ と一致する。
+さらに $D$ と $Z$ の各成分の滑らかな射影的解消は有理連結である。
+\end{proposition}
+\begin{proof}
+$Z$ の外では $D$ は正規で、$F$ は単元である。
+従って逆形式 $\omega$ の留数は局所的に正則関数の微分である。
+その関数を周囲に延長したものを $g$、$D$ の局所方程式を $h$ とすると、
+$\eta=\omega-d\log h\wedge dg$ は余次元一で正則だから正則であり、
+\[
+           h\omega^3=3dh\wedge dg\wedge\eta^2+h\eta^3
+\]
+が消えないため $dh\ne0$ となる。
+
+定理\ref{thm:sixfold-split-weights}により対の双対複体の次元は五であり、
+最大交叉の対数的 Calabi--Yau 対である。
+その dlt 変更で境界の各成分は有理連結となる
+\cite[Theorem 13, Paragraph 18, Proposition 19, Lemma 37 の証明]{KollarXu15dual}。
+ここで境界成分に随伴で得る dlt 対も最大交叉を持つことを用いた。
+特に $D$ の狭義変換に適用できる。
+$Z$ の各成分の一般点を吹き上げると、その例外因子も
+対数的食い違いが零だから、これを抽出する dlt 変更が取れる
+\cite[p.~5, (4) の証明]{KollarXu15dual}。
+実際、対数的解消上でこの因子を残し、正の対数的食い違いの例外因子を
+相対極小モデルで縮約すればよい。
+よって $Z$ の各成分も有理連結な多様体で支配される。
+\end{proof}
+
+三枚の一般 Pl\"ucker 超平面で $X$ を切った三様体を $M$、
+$D$ を切った曲面を $S$ とする。$N$ を $D$ の正規化とし、
+同じ三枚による $N$ の切断を $S^\nu$ とする。
+$S^\nu$ は Bertini の定理で正規であり、$S$ の正規化である。
+$Y\to S^\nu$ を滑らかな射影的解消とする。
+$H$ は Pl\"ucker 類およびその引戻しとする。
+分裂する成分について $C_i=Z_i\cap M$ とし、$H.C_i=d_i$ と書く。
+その二枝に対応する $Y$ 上の曲線を $C_i^\pm$ とし、
+例外曲線全てに直交するように
+\[
+   \Delta_i=C_i^+-C_i^-+\sum_E c_{iE} E,\qquad
+   Q=(-\Delta_i.\Delta_j)_{i,j=1}^s
+\]
+と置く。例外曲線の交点行列の負定値性により係数は有理数として一意である。
+
+\begin{theorem}\label{thm:sixfold-split-matrix}
+$Q$ は半正定値であり、$\ker_{\Q} Q=\Q u$ である。
+さらに $v$ をこの核の $\Z^s$ 内の原始ベクトルとして、
+$u$ は符号を除き次の二条件を満たす最小の正整数倍 $k v$ である。
+\begin{enumerate}
+\item $\Delta(kv)=\sum_i kv_i\Delta_i$ の係数が全て整数である。
+\item $\OO_Y(\Delta(kv))$ の整数係数第一 Chern 類が零である。
+\end{enumerate}
+第一条件を満たせば第二条件は有限群 $H^2(Y,\Z)_{\mathrm{tors}}$ での判定で済む。
+\end{theorem}
+\begin{proof}
+Ravindra--Srinivas の定理 \cite[Theorem 1]{RavindraSrinivas05} を
+順に三枚に適用すると
+\[
+             \operatorname{Cl}(N)\longrightarrow\operatorname{Cl}(S^\nu)
+\]
+は単射であり余核は有限生成である。
+用いる線形系は正規化への引戻しなので基点がなく、対応する直線束は豊富である。
+$N$ の解消は不正則数零だからその Picard 群は有限生成で、
+従ってその商 $\operatorname{Cl}(N)$ も有限生成である。
+よって $\operatorname{Cl}(S^\nu)$ も、これに有限本の例外曲線の類を加えた
+$\operatorname{Pic}(Y)$ も有限生成である。従って $h^1(Y,\OO_Y)=0$ である。
+
+$H^2=25$、$H.\Delta_i=0$ なので Hodge 指数定理より
+$Q$ は半正定値で、核は数値的に自明な組合せを表す。
+また $\sum_i w_i(B_i^+-B_i^-)$ の制限は
+$\sum_i w_i(C_i^+-C_i^-)$ の押出しである。
+後者が $S^\nu$ 上主因子であることと $\Delta(w)$ が $Y$ 上主因子であることは、
+例外曲線による補正の一意性から同値である。
+よって $w\in\Lambda$ は $\Delta(w)$ が主因子となることと同値である。
+数値的に自明な整数係数因子の第一 Chern 類は捩れであり、
+指数完全列からその正の倍は主因子である。
+これで両方の主張が従う。
+\end{proof}

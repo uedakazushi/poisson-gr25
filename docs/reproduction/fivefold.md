@@ -1,6 +1,15 @@
 # 五様体の再現手順
 
-2026-12-15 / v0.102
+2026-12-15 / v0.103
+
+## 第20固定平面の有限性と余接表現
+
+~~~sh
+python scripts/verify_fivefold_fixed_001_spinor.py
+python scripts/verify_fivefold_fixed_001_finite.py
+~~~
+
+[前者](../../scripts/verify_fivefold_fixed_001_spinor.py) は SymPy により無限遠が錐の場合の四次二通り、三次二種類の係数比較を行う。[後者](../../scripts/verify_fivefold_fixed_001_finite.py) は六様体の切断写像、NumPy、python-flint、SymPy を使用する。零ファイバーで次数二と三の商次元21と0、非等方的な両符号での微分の階数7と3、冪零の場合のイデアル所属と変形を検証する。[有限安定化群の場合の排除](../../papers/sections/fivefold-fixed-001-reduction.tex) は本文の平坦条件による。
 
 [三角型の全ての台](../../papers/sections/fivefold-fixed-001-triangular.tex) は根系と明示変形、[跡の条件](../../papers/sections/fivefold-fixed-001-unimodular.tex) は同時中心化代数から得る。[非零水平射影の次元上界12](../../notes/fivefold_fixed_001_critical_values.md) は臨界値、Jordan 型、対数接続で証明する。これらは数値標本に依存しない。第20固定平面の全変数での延長の式は [六様体の手順](sixfold.md) を使う。
 

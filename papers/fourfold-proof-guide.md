@@ -1,6 +1,8 @@
 # 四様体の被約分類を読むための証明案内
 
-2026-12-15 / v0.102
+2026-12-15 / v0.103
+
+[支持六次元の七軌道](sections/fourfold-euler-six.tex) は指数三の四様体に共通する Hitchin の二次共変量による線形判定と、その階数三のファイバーを用いる。全被約分類とは独立に一般階数四を示せる。七つの層と三十三成分の対応は未決である。
 
 [Euler 三形式の支持](sections/fourfold-euler-support.tex) が五次元以下の場合は、基点を許した射影の Jacobian と旗から Gaussian、C10、C11 の三成分を独立に認識できる。[被約交叉と正規化](../notes/fourfold_euler_support.md) は一般重複度の証明と区別する。
 

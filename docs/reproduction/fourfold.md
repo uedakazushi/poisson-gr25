@@ -1,6 +1,14 @@
 # 四様体の再現手順
 
-2026-12-15 / v0.102
+2026-12-15 / v0.103
+
+## 六次元の Euler 支持
+
+~~~sh
+python scripts/verify_fourfold_euler_six.py
+~~~
+
+[検証器](../../scripts/verify_fourfold_euler_six.py) は SymPy と既存の四様体の多項式演算を使い、線形消去、平方零条件の Gröbner 基底、三次小行列式、各型での存在と階数を有理数上で検算する。[七つの支持軌道](../../notes/fourfold_euler_six.md) の証明には射影中心の軌道の議論も用いる。
 
 ## Euler 三形式の支持
 
