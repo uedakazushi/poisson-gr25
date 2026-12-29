@@ -1,0 +1,167 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.108
+\subsection{一般階数二で葉に接する大域ベクトル場}
+\label{subsec:global-tangent-fields}
+
+双ベクトルを固定するベクトル場と、葉の接空間に値を取るベクトル場は
+別の条件である。後者には次の尽性がある。
+
+\begin{theorem}\label{thm:global-tangent-fields}
+$Y=Y_5,Y_6$ のいずれかで、非零正則 Poisson 構造 $\pi$ に対し
+\[
+       \mathfrak t_\pi=\{\xi\in H^0(Y,T_Y):\xi\wedge\pi=0\}
+\]
+とする。$\mathfrak t_\pi\ne0$ であることは、次のいずれかと同値である。
+\begin{enumerate}
+\item $\pi$ は大域ベクトル場の二次元 Lie 部分代数の基底の外積である。
+\item 六様体では $C^{\mathrm{pr}}_{29}$ に属する。
+五様体では $C^{\mathrm{rad}}_{19}$ または定理\ref{thm:fivefold-projection}の
+いずれかの $\mathcal L_v$ に属する。
+\item 五様体で、根基の補空間を選び、非零倍を許すと
+次の双ベクトルである。第\ref{subsec:fivefold-fixed-001-secant}小節の座標で
+\[
+ \Xi=(D\partial_D+R\partial_R)\wedge
+        (D^2\partial_A+DR\partial_{B'}+R^2\partial_C).
+\]
+\end{enumerate}
+第一の場合、部分代数に行列の全代表が階数二以上の元があれば、
+その部分代数は $\mathfrak t_\pi$ に一致する。
+第二、第三の場合で根基または六様体の一点から射影するとき、
+大域場の存在の代わりに、一般階数二で射影した双ベクトルが零という条件からも
+上のリストへの帰属が従う。
+\end{theorem}
+
+\begin{proof}
+$\mathfrak t_\pi\ne0$ なら一般階数は二で、一般点でその元は葉に接する。
+$\xi$ を射影変換の行列 $A$ で表し、
+$m(A)=\min_c\rank(A-cI)$ とする。
+
+\paragraph{零点の余次元。}
+非零の場の零点は余次元二以上、$m(A)\ge2$ なら三以上である。
+実際、零点は $A$ 不変二平面である。$m(A)=1$ なら
+超平面に含まれるか一定の直線を含む二平面であり、
+五様体ではどの超平面上でも $\ell$ が恒等的には消えない。
+
+$m(A)\ge2$ なら一つの固有空間内にある二平面は高々二次元族である。
+異なる固有値の二直線の和は高々三次元族であり、等号なら二つの固有空間の和は
+$E$ である。五様体でこの全てが等方的なら両空間は直交し、
+どちらにも $\ell$ の制限が非零である。実際、両次元は二と三で、根基は一次元である。
+従って共形シンプレクティック条件より両固有値は等しくなって矛盾する。
+残る Jordan 鎖は $N=A-cI$ として
+$x\in\ker N^2\setminus\ker N$ から $\langle x,Nx\rangle$ と得る。
+$x$ の選択に二次元の自由度があるため高々三次元族で、等号なら $N^2=0$ である。
+このとき五様体では $N$ が $\ell$ を無限小に保ち、
+$\ell(-,N-)$ は非零対称形式だから、やはり全ては等方的にならない。
+
+これより $m(A)\ge2$ の元を含む三次元線形空間の場は一般点で独立である。
+実際、射影平面での一般の場の零点は余次元三以上で、
+残りは高々一次元のパラメータで余次元二以上だからである。
+また $m(A)\ge2$ での Koszul 複体の低次完全性から
+\[
+ 0\longrightarrow\OO_Y\xrightarrow{\xi}T_Y\xrightarrow{\xi\wedge}
+       \ker(\xi\wedge:\wedge^2T_Y\longrightarrow\wedge^3 T_Y)
+       \longrightarrow0 .
+\]
+$H^1(\OO_Y)=0$ なので $\xi\in\mathfrak t_\pi$ なら
+$\pi=\xi\wedge\eta$ と大域的に書ける。
+上の独立性により $\mathfrak t_\pi=\langle\xi,\eta\rangle$ であり、
+Jacobi 条件より $[\xi,\eta]$ もここに入る。
+
+\paragraph{一点からの射影。}
+$m(A)=1$ のとき、行列代表の像を $\C v$ とすれば、
+$\xi$ は一点からの射影に関して垂直である。
+五様体で $v$ が根基外なら定理\ref{thm:fivefold-projection}を適用する。
+残る場合は $E=\C v\oplus V$ とし、
+$Z=\Gr(2,V)$ または $\operatorname{LG}(2,V)$、
+$p:Y^\circ=\operatorname{Tot}(\mathcal U^\vee)\to Z$ とする。
+以下、射影が零で一般階数二とだけ仮定する。
+
+双ベクトルの垂直・水平の混合項は内在的に
+$M\in H^0(Y^\circ,p^*(\mathcal U^\vee\otimes T_Z))$ を定め、
+階数は高々一である。$M=0$ なら垂直双ベクトルの係数は
+$p^*\det\mathcal U^\vee=\OO_{Y^\circ}(1)$ の切断なので
+$Y$ 上の Plücker 線形形式 $\omega$ による。
+$\alpha=\omega(v,-)|_V$、これが零なら任意の非零 $\alpha$ を取れば、
+$\alpha|_U$ による平行移動で不変となり第二の場合に入る。
+
+$M\ne0$ とする。第一因子の像を飽和して直線束を取ると、
+$\operatorname{Pic}(Y^\circ)=\Z[\OO(1)]$ だから
+\[
+        M=\sigma\otimes\tau,\qquad
+        \sigma\in H^0(p^*\mathcal U^\vee(-k)),\qquad
+        \tau\in H^0(p^*T_Z(k)).
+\]
+実際、余次元一での飽和で両切断に極がなく、余次元二以上は延長できる。
+$p_*\OO=\bigoplus_{j\ge0}\operatorname{Sym}^j\mathcal U$ の各項は自明束に入る。
+$H^0(\mathcal U^\vee(-1))=H^0(\mathcal U)=0$ と
+$H^0(T_Z(-1))=0$ より $k=0$ である。
+$\sigma$ は $\alpha|_U+cy$ と書ける。
+実際、次数 $j$ の切断は各 $U$ 上で
+$\operatorname{Sym}^j U^\vee\to U^\vee$ であり、
+$H^0(\mathcal U^\vee)=V^\vee$ より
+$\operatorname{Sym}^j V^\vee\to V^\vee$ から誘導される。
+各 $x\in V$ を含む全 $U$ の共通部分は $\C x$ なので、
+双対写像は $x$ を $\C x^j$ に送る。$j=1$ ではスカラー、
+$j>1$ では零である。よって補空間を選び直すと
+$\sigma=\alpha|_U$ または $\sigma=y$ とできる。
+
+\paragraph{平行移動の場合。}
+$\delta$ を対応する垂直場とすれば、
+$\pi=\delta\wedge T$ と局所的に書け、$T$ の射影は $\tau$ である。
+従って Jacobi 条件は $T$ と $[\delta,T]$ が $\delta$ を法として
+従属することであり、特に $\tau\wedge\partial_\delta\tau=0$ である。
+六様体では $\tau=X_Z+\bar w\otimes y$ となる。
+実際、$Y^\circ$ の補集合は余次元三で、
+$p^*\mathcal U^\vee$ は六様体の普遍部分束の双対の制限である。
+よって局所コホモロジーと Borel--Weil--Bott によりその $H^1$ は零となり、
+$\tau$ は六様体の大域場から来る。その行列の $V$ 上のブロックが $X$、
+$v$ の像の $V/U$ への射影が $\bar w$ である。
+
+五様体では
+\[
+              \tau=X_Z+\lambda|_U\odot y+b y^2
+     \qquad(\lambda\in V^\vee,\ b\in\C)
+\]
+である。実際、$T_Z=\operatorname{Sym}^2\mathcal U^\vee$ であり、
+これと $\operatorname{Sym}^j\mathcal U$ のテンソル積の各項の最高重みは
+$(2-i,i-j)$、$0\le i\le\min(2,j)$ である。
+大域切断があるのは $i=j$ のみで、上の三項を得る。
+
+各ファイバーで $\tau$ は $\alpha|_U$ と平行な直線に沿って
+射影的に一定である。五様体で $b\ne0$ なら最高係数は常に
+$b(\alpha|_U)^2$ なので、$y$ を変えると矛盾する。
+一次項も非零ならその方向微分は一般の $U$ で非零であり、
+全 $y$ で $\tau$ がその倍数になる。しかし一次項の像は両様体とも二次元なので
+不可能である。従って $\tau=X_Z$ となる。
+$[\delta,T]$ は垂直で、$X_Z\ne0$ と Jacobi 条件から
+$\delta$ の倍数である。これで第二の場合を得る。
+
+\paragraph{Euler 場の場合。}
+$\epsilon$ を $y$ の Euler 場とする。
+六様体では先の $\tau$ の二項はともに大域場から来るので
+$\epsilon\wedge\pi=0$ の解は $\epsilon$ とその二つの持上げとの外積の和と
+垂直双ベクトルからなる。五様体でこの線形条件の核は二十次元である。
+実際、Euler 基底の十係数のうち水平三係数と、各水平方向について
+二つの混合係数を $D,R$ と外積した三係数を取り、全単項式を比較した階数は
+百六である。上記の五様体の検証器で $\Xi$ が大域的であることも確かめる。
+従って $\epsilon\wedge X^\#$ の十次元、$\Xi$ の一次元、
+垂直双ベクトルの九次元で全てである。
+$X^\#$ は $X$ の自然な作用場を表す。
+
+いずれも水平への非零の射影 $\tau$ があれば、その斉次次数は一つだけである。
+六様体では二つの次数が混じると $\tau\wedge\partial_\epsilon\tau=0$ に反する。
+五様体でも $y^2$ は一定方向に入らないので同様である。
+従って $[\epsilon,\pi]$ は Jacobi 条件からその次数を掛けた $\pi$ となる。
+垂直双ベクトルの重みは $-2,-1$ だけなので垂直な補正は零である。
+六様体の一次項は $v$ を $w$ に送り $V$ を零に送る行列の場を使う。
+この行列と Euler 場は二次元 Lie 部分代数をなし、
+定数項の場合は可換である。$\Xi$ 自身の Jacobi 条件は表示式から従う。
+逆方向はいずれも外積表示から直ちに分かる。
+\end{proof}
+
+$\Xi$ は一般階数二の既約成分を単独で生成しない。
+その水平項 $y^2$ はシンプレクティック群に同変であり、
+対角トーラスの二つの場の外積を加えられる。
+実際、シンプレクティック変換で $\Xi$ を移した差は垂直で重み二なので零である。
+$A=C=D=R=1,\ B'=0$ では対角群の二方向の底への射影と $y^2$ は独立で、
+この加算後の一般階数は四である。

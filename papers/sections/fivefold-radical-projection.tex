@@ -1,0 +1,197 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.108
+\subsection{根基からの射影と一般長五の十九次元成分}
+\label{subsec:fivefold-radical-projection}
+
+$E=V\oplus\C e_0$、$\ell$ を四次元の $V$ 上の非退化交代形式とし、
+$Y_5$ の方程式を $\ell$ とする。根基 $\C e_0$ からの射影の底は
+$Z=\operatorname{LG}(2,V)$、すなわち滑らかな三次元二次超曲面である。
+$\mathcal U$ を底の普遍部分束とし、$y\in U^\vee$ のグラフによって
+$e_0$ を含まない二平面の開集合を $\operatorname{Tot}(\mathcal U^\vee)$ と同一視する。
+この開集合の補集合は余次元二である。
+
+\begin{lemma}\label{lem:tangent-square-zero}
+Jacobi 二次式の零点スキームで、滑らかな $d$ 変数族 $q(x)$ に沿い
+$[q(x),W_a(x)]=0$ を満たす $r$ 個の正則な法方向があるとする。
+ある点で族の微分とこれらの方向が全接空間の基底をなし、
+$[W_a,W_b]$、$a\le b$ が Jacobi 微分の余核で独立なら、
+その点の近傍で族に沿う全完成局所環は
+$\C[[x_1,\ldots,x_d,u_1,\ldots,u_r]]/(u_1,\ldots,u_r)^2$
+である。族のパラメータ空間が既約なら像の閉包は既約成分である。
+\end{lemma}
+\begin{proof}
+線形部分を消去して接次元個の形式変数で全環を表示する。
+$q(x)+\sum u_a W_a(x)$ は $(u)^2$ を法として解であり、
+微分は同型なので形式座標を取り直せば関係イデアル $I$ は $(u)^2$ に含まれる。
+一次補正に対する二次障害は Jacobi 微分の余核における括弧であり、
+二次補正はこの余核に寄与しない。よって独立性から $I$ は
+$(u)^2/\mathfrak m(u)^2$ に全射する。中山の補題により $I=(u)^2$ である。
+これらの階数条件は開である。族に群作用を加える場合は法方向も同時に移し、
+微分が独立になるようパラメータ空間を局所的に切ればよい。
+\end{proof}
+
+\begin{theorem}\label{thm:fivefold-radical-projection}
+$\alpha\in V^\vee\setminus0$ とし、$e_0\alpha$ の作用場を $\delta$ とする。
+\[
+                  \delta\wedge\pi=0,\qquad [\delta,\pi]=0
+\]
+を満たす正則双ベクトルの全体は十六次元線形空間であり、全て Poisson である。
+$[\alpha]$ を動かした和 $C^{\mathrm{rad}}_{19}$ は閉で、
+全 Poisson スキームの有理既約成分となる。一般階数は二であり、
+一般点の全完成局所環は
+\[
+   \C[[x_1,\ldots,x_{19},u_1,\ldots,u_4]]/(u_1,\ldots,u_4)^2
+\]
+である。一般の $G,H$ 安定化群はいずれも $\exp(\C e_0\alpha)$ である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{構成と復元。}
+$\delta$ は $y$ の平行移動 $\alpha|_U$ である。
+$\alpha|_U=0$ となるのは $U$ が $\alpha$ のシンプレクティック双対を含むときで、
+底で余次元二である。これを除けば
+\[
+  (U,y)\longmapsto (U,h=\alpha|_U\wedge y)
+             \ \in\ \operatorname{Tot}(\det\mathcal U^\vee)
+\]
+が加法群の商である。従って定理\ref{thm:sixfold-projection}と同じく、
+商のベクトル場の局所持上げ $T$ を用いた $\pi=\delta\wedge T$ で
+二条件の全解が一意に得られる。局所的に $[\delta,T]$ が $\delta$ の倍数だから
+Jacobi 条件が従う。滑らかな二次超曲面上で $H^0(Z,T_Z(-1))=0$ となる
+同じ Euler 列の議論により、商の場の全体は
+\[
+         X_Z+\big((\theta_X-s)h+\beta\big)\partial_h,\qquad
+         X\in\mathfrak{sp}(V),\quad s\in\C,\quad
+         \beta\in\wedge^2 V^\vee/\C\ell
+\]
+である。ここで $\theta_X$ は行列式直線上への自然な持上げの垂直係数を
+局所枠で $h$ で割ったものである。次元は $10+1+5=16$ となる。
+
+この線形空間は $\PP V^\vee$ 上の部分束をなし、従って像は閉である。
+$X\ne0$ なら一般点で像二平面の中の垂直方向は $\alpha|_U$ だけで、
+この方向の族から $[\alpha]$ を復元できる。
+実際、同じ方向を与える $\alpha'$ があれば $\alpha\wedge\alpha'\in\C\ell$
+となり、階数より外積は零である。ゆえに像は十九次元で有理である。
+
+\paragraph{同型と安定化群。}
+直線を保つ自己同型は $[\alpha]$ を保つ。
+底の変換は $\operatorname{PSp}(V)$ に属し、$X$ をある非零倍に移す。
+商の場は同じ倍率で移り、平行移動では Euler 項 $-s$ が変わらない。
+自然な持上げの同変性と $s\ne0$ により倍率は一となる。
+一般の $X$ は単純スペクトルで、固有基底において $\alpha$ は全成分非零なので、
+底の変換は自明である。残る変換は $y\mapsto ay+\psi|_U$、$a\ne0$、
+$\psi\in V^\vee$ である。商で $h\mapsto ah+\gamma$、
+$\gamma=\alpha\wedge\psi\bmod\C\ell$ だから、定数項の一致条件は
+\[
+    (1-a)\beta=D_{X,s}\gamma,\qquad
+    D_{X,s}\gamma=X_Z(\gamma)-\theta_X\gamma+s\gamma .
+\]
+右辺の作用素は $s$ についての最高次係数が恒等写像なので一般に可逆である。
+$\gamma$ は三次元空間を動くので一般の $\beta$ に対しては
+$a=1,\ \gamma=0$ に限られ、$\psi\in\C\alpha$ を得る。
+逆にこの群は双ベクトルを固定する。
+
+\paragraph{全方向での検証。}
+第\ref{subsec:fivefold-fixed-001-secant}小節のチャートで
+$\delta=\partial_D$ とする。十五個の Euler 基底
+\[
+ E_j,\qquad j=26,27,29,30,32,34,46,48,50,53,101,103,105,108,122
+\]
+に $E_{51}+2E_{83}-E_{94}$ を加えた列を $L_i$ とする。
+$\partial_D$ を含む外積成分しかなく、係数は $D$ に依存しないので
+求めた線形空間の基底である。$q(y)=\sum_i y_i L_i$ とし、
+次の係数で階数を検証する。
+\[
+    4y=(-188,76,82,-68,-148,-12,-92,-172,-8,-45,-5,-124,-44,-52,-28,29).
+\]
+$J=[q,-]$、軌道接列を $A$ とする。
+四つの一次写像 $W_a(y)$ で $[q(y),W_a(y)]=0$ が
+全 $y$ で成り立つものを使う。係数の疎な表と全計算は
+\path{scripts/verify_fivefold_radical_projection.py} に収録した。
+恒等式は各 $i\le j$ で
+$[L_i,W_a(e_j)]+[L_j,W_a(e_i)]=0$ を検査する。
+指定点での有理数上の結果は
+\[
+\begin{array}{c|rrrrrr}
+ \text{列}& A &(A,q)& (A,L)&(A,L,W)& J &(J,[W_a,W_b]_{a\le b})\\\hline
+ \rank &14&15&19&23&103&113
+\end{array}
+\]
+となる。従って補題\ref{lem:tangent-square-zero}が適用できる。
+\end{proof}
+
+\begin{corollary}\label{cor:radical-constants}
+$C^{\mathrm{rad}}_{19}$ の通常の定数交叉は、
+$\operatorname{Sym}^2 U^\vee\oplus U^\vee$ の中で
+像二平面が第二直和因子と非自明に交わる階数二の双ベクトルに零を加えた
+五次元既約錐である。
+\end{corollary}
+\begin{proof}
+原点で $\delta$ は第二直和因子の任意の非零値を取り、
+$X$ と $\beta$ の評価の全射性により残りの方向も任意である。
+第二直和因子内の直線、これを含む二平面、外積の倍率で次元は
+$1+3+1=5$ となる。一般には直線は一意である。
+補題\ref{lem:fivefold-constant-intersection-grading}を適用すればよい。
+\end{proof}
+
+\begin{theorem}\label{thm:radical-cut-extension}
+$C^{\mathrm{rad}}_{19}$ の全点は $C^{\mathrm{pr}}_{29}$ に延長できる。
+一般点の全延長スキームは被約アフィン直線であり、六様体上で
+切断を忘れて同型と倍率を許しても相異なる点は同値でない。
+\end{theorem}
+\begin{proof}
+底を $\Gr(2,V)$ に替え、$\beta$ を $\wedge^2 V^\vee$ に任意に持ち上げる。
+$X$ は $\ell$ を保つので、この構成は切断に接する。
+持上げの自由度は $\C\ell$ で、延長の差は
+$K_0=\mu(e_0 e_0^t,\ell)$ の定数倍である。
+
+定理\ref{thm:sixfold-cut-projection}と同じ一次条件により、一般点では
+延長の差 $\mu(Q,\ell)$ に対し $Q\ell\in\C e_0\alpha$ である。
+従って $K_0$ のほかには $w\in V$ を $\ell(w,-)=\alpha$ で定めて
+$K_1=\mu(e_0 w^t+w e_0^t,\ell)$ の方向だけが残る。
+$w=e_1$ とし、四行の座標を $e_1,e_2,f_1,f_2$ の順に取る。
+$V$ 内の二平面を上段
+$Z_0=\left(\begin{smallmatrix}A&B\\ B'&C\end{smallmatrix}\right)$、
+下段単位行列で表し、$y=(D,R)$ とする。
+$l=B-B'$ とすれば、$\ell$ の値は符号を除き $l$ である。
+延長候補は符号を係数に吸収して
+\[
+ \partial_D\wedge(X_Z+F\partial_R)
+   +u l(\partial_D\wedge\partial_B+\partial_A\wedge\partial_R),
+ \qquad F=(\theta_X-s)R+\beta(Z_0)
+\]
+となる。$\beta$ は持上げの自由度を含む。
+Jacobi 式の $(D,R,B')$ 成分は符号と非零定数倍を除いて
+$u l\,\partial_A(X_Z B')$ である。
+この微分は $X$ の左上ブロックを行列単位 $E_{21}$、
+非対角ブロックを零とすると一だから、一般に $u=0$ を強制する。
+
+最後に底への射影 $X_Z$ は一般の二平面上で階数二の接写像である。
+例えば Lagrange 平面での評価で既に可逆な対称行列を取れる。
+定理\ref{thm:sixfold-cut-projection}と同様に旗
+$\C e_0\subset\ker\alpha$ を復元でき、商上の Euler 項の比較から
+底の変換は $X$ と可換であり、$[\alpha]$ を保つので恒等である。
+従って二つの持上げ $\beta,\beta'$ は
+$\beta'=a\beta+D_{X,s}(\alpha\wedge\psi)$ を満たす。
+$\ell$ を法とした安定化群の計算により
+$a=1$、$\psi\in\C\alpha$ だから $\beta'=\beta$ である。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-twohundredtwentysix-components}
+五様体の全 Poisson スキームには少なくとも二百二十六個の相異なる既約成分がある。
+認証した成分の次元分布は
+\[
+ 21,\quad19^{\times2},\quad18^{\times2},\quad17^{\times8},\quad16^{\times18},
+ \quad15^{\times81},\quad14^{\times114}.
+\]
+一般階数二は六個、一般階数四は二百二十個である。
+このうち $q_*$ を通るものは正確に二百六個、
+$Q_{000}$ を通るものは正確に百七十二個、全 $W_0$ を含むものは正確に百五十二個である。
+$q_*$ での被約形式枝の個数は少なくとも二百五十七である。
+\end{corollary}
+\begin{proof}
+系\ref{cor:fivefold-twohundredtwentyfive-components}の十九次元成分は
+定理\ref{thm:fivefold-projection}の一般に正則な一つだけである。
+従って定理\ref{thm:fivefold-radical-projection}により一つ増える。
+新成分は全点で階数二以下なので、階数四の両点の通過数は変わらない。
+\end{proof}

@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-30 / v0.107。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-30 / v0.108。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 安定な階数二葉層の代数的可積分性
+
+Stéphane Druel, [A decomposition theorem for singular spaces with trivial canonical class of dimension at most five, arXiv:1606.09006v1](https://arxiv.org/pdf/1606.09006v1)。本文第18頁の Theorem 6.1 と Remark 6.4、第24頁の階数二の議論、第26〜27頁の Proposition 8.4 を確認した。[一般階数二の有理商](rank_two_algebraic.md) において、傾き零の階数二反射的層の双対に Theorem 6.1 を適用する。準エタール被覆上での安定性は分岐の純性と単連結性から従う。第二 Chern 数が零になる選択肢は一般完全交叉曲面での平坦性により除かれ、階数三の選択肢もない。残る反射的対称冪の切断の消滅を Proposition 8.4 に入れる。第3頁の Theorem 1.6 には接層の直和分解の仮定があり、それを直接適用していない。これら二つの判定では周囲の次元を五以下とする仮定はない。
+
+[非可換二次元 Lie 部分代数と射影の型](sixfold_affine_pairs.md) 以外の一般階数二成分に対する制限、五・六様体での行列式の自明性、有理中心からの復元と一様次数の議論は [主原稿の証明](../papers/sections/rank-two-algebraic.tex) を参照。消滅と代数性の判定は上記の既知定理である。ここでの適用や各帰結の文献全体に対する新規性は断定しない。
 
 ## 二元形式の鉛筆と Wronski 写像
 
