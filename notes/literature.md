@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-30 / v0.106。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-30 / v0.107。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 二元形式の鉛筆と Wronski 写像
+
+[Purbhoo, arXiv:0902.1321v3](https://arxiv.org/pdf/0902.1321v3) の §1.1、特に2頁の Theorem 1.1 を確認した。Wronski 写像の有限平坦性は Eisenbud–Harris の結果として記載されている。ここでの入力は $d=2,\ n=m+1$ で、射の次数は Grassmannian の Plücker 次数から得る。Eisenbud–Harris 原論文についてはこの確認は二次資料経由である。実根と被約性に関する Theorem 1.2 は用いない。
+
+[旗上の構成](sixfold_split_binary.md) では各直線上で別々に逆像を取ることに加えて、全直線にわたる有理的選択が必要となる。Poisson 退化因子の行列式表示、第二 Chern 類による次数の上界、二次の分岐式の分解条件は主原稿で証明した。この比較から文献全体に対する新規性は断定しない。
 
 ## 旗多様体の相対次元一の射と水平持上げ
 

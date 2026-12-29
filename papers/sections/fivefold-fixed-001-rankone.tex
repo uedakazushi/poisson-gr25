@@ -1,0 +1,153 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.107
+\subsection{第二十固定平面の最後の一次元型と指標自明な場合の尽性}
+\label{subsec:fivefold-fixed-001-rankone}
+
+\begin{theorem}\label{thm:fivefold-fixed-001-rankone}
+第二十固定平面で $B\ne0$、$\mathfrak z_\sigma$ が $\C d$ に共役な点は
+全て $C^{\mathrm{pr}}_{19}\cup C^n_{17}$ に入る。
+第二成分は定理\ref{thm:fivefold-qstar-fifth}のものである。
+従って一般点の直線安定化群の極大トーラスが第二十固定平面の
+$S$ に共役で、直線への指標が自明な全 Poisson 既約成分は
+正確に $C^{\mathrm{sec}}_{16}$ 一つである。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:fivefold-fixed-001-finite}により、
+$\mathfrak z_\sigma=\C d$ とすれば $d$ は $(r_{\mathrm{Lie}},B)$ を消し、
+$\xi=-\partial r_{\mathrm{Lie}}/6+gd$ となる。
+ここでは点が他の成分に入らないことは仮定しない。
+
+\paragraph{二十四変数と重み零部分。}
+定理\ref{thm:fivefold-fixed-001-unstable}の証明の
+$n=d,\ H=h$ の核基底を用いる。座標を $x_1,\ldots,x_{24}$ とし、
+重みは順に $0^7,1^{10},2^5,3^2$ である。特に
+\[
+\begin{aligned}
+ B&=x_{16}B_0+x_{17}(E_{14}-E_{41})\Omega
+              +x_7\operatorname{diag}(1,-1,1,-1),\\
+ X_0&=(2x_1+2x_4)T_4+(2x_2+x_5)T_6+(2x_3+2x_6)T_9
+\end{aligned}
+\]
+と書ける。$T_i,B_0$ は第\ref{subsec:fivefold-fixed-001-secant}小節のもの、
+$X_0$ は $\partial r_{\mathrm{Lie}}$ の重み零部分である。
+同じ証明での重み零の式から $x_7=0$、$X_0$ は冪零であり、
+$X_0=0$ なら $x_1,\ldots,x_6$ は全て零となる。
+これらの式は $d$ の核での恒等式なので、
+同定理のトーラス固定点の閉包に関する仮定は不要である。
+
+$X_0\ne0$ なら $e_2,f_2$ の張る空間に作用する $\mathrm{SL}_2$ により
+$X_0=2b$ とできる。重み零の式にこの条件を加えると
+\[
+  x_1+x_4=1,\qquad x_2=x_3=x_5=x_6=0,\qquad
+                       (x_4-1)(2x_4-1)=0 .
+\]
+よって全体倍率により $x_4=1,\ x_1=m\in\{0,1\}$ とする。
+$\exp(\C b)$ は $x_{16}$ を $x_{17}$ の倍数分だけ動かし、
+$h$ のトーラスは両者を同時に伸縮する。
+$(x_{16},x_{17})=(0,1)$ では、最初の十七変数だけに残る式が単位イデアルを張る。
+従って $(x_{16},x_{17})=(1,0)$ としてよい。
+
+$a,c$ による $(x_{13},x_9)$ の微分はそれぞれ
+$(-1,0),(0,2m-1)$ なので両座標を零とする。
+このとき残る式により $b+(4m-3)c$ は $(r_{\mathrm{Lie}},B)$ を消し、
+安定化代数の仮定に反する。
+実際、$x_{11}=x_{12}=x_{14}=x_{15}=x_{21}=0$ となり、残りは
+\[
+\begin{array}{c|cc|cccc}
+ m&x_8&x_{10}&x_{18}&x_{19}&x_{20}&x_{22}\\ \hline
+ 0&1/2&-3/2&-3-x_{24}/3&-x_{23}/3&3&-x_{24}/3\\
+ 1&-1/2&-1/2&-1-x_{24}&x_{23}&1&0
+\end{array}
+\]
+となる。
+
+\paragraph{重み零部分が消える場合。}
+$\mathrm{SL}_2$ により $(x_{16},x_{17})=(1,0)$ とする。
+最初の十七変数だけの方程式から
+$x_{11}=x_{12}=x_{14}=x_{15}=0$、
+$(x_{13}-1)(x_{13}+1)(x_{13}+3)=4x_{10}^2-x_{13}^2=0$ となる。
+残る組 $(w,y,z)=(2x_8,2x_{10},x_{13})$ と各場合の帰結を次に示す。
+表の右欄は後述の平行移動を行った後のものである。
+\[
+\begin{array}{c|rrr|l}
+ & w&y&z&\text{残る条件}\\\hline
+ 1&1&-1&-1&x_{19}=x_{20}=x_{21}=x_{22}=0\\
+ 2&-3&-1&1&x_9 x_{20}=x_9 x_{21}=x_{22}=0\\
+ 3&-1&1&1&x_{19}=x_{20}=x_{21}=x_{22}=0\\
+ 4&1&3&-3&x_9 x_{22}=x_9 x_{24}=x_{20}-x_{22}=x_{21}
+                            =x_{22}^2-2x_{24}=0
+\end{array}
+\]
+実際、$b$ による $x_9$ の微分が $y+z$ なので、非零なら $x_9=0$ とできる。
+次に $a$ は $x_{18}$ を速度 $2w$ で動かすので、これを零とする。
+$c$ は $x_{18}$ を保ち $x_{19}$ を速度 $2(w+z)$ で動かすので、
+この速度が非零なら $x_{19}=0$ とする。これらは正の重みの順に行う平行移動であり、
+先の規格化を保つ。代入すると表の右欄の式を得る。
+第一、第三行は $c$ が、第四行は $b+x_{22}c/2$ が
+$(r_{\mathrm{Lie}},B)$ を消すので、第二行のみが残る。
+
+\paragraph{二つの極大な族への包含。}
+$(x_9,x_{20},x_{21},x_{23},x_{24})=(p,r,s,q,u)$ とし、
+$B=tB_0$ の倍率を戻す。ここでは $t\ne0$ で $pr=ps=0$ である。
+$\xi=tc+gd$ であり、Euler 表示は
+\[
+ P=-pE_{110}+sE_{111}+uE_{115}+\tfrac g2E_{116}
+    +(r-\tfrac g2)E_{118}+4tE_{119}-(r+\tfrac g2)E_{121}+qE_{124}.
+\]
+従って $p=0$ の場合は定理\ref{thm:fivefold-projection}の
+$\mathcal L_{e_1}$ に含まれる。
+
+$r=s=0$ の場合は、二変数 $i,j$ による次の族を取る。
+\[
+   P+i(4t E_{117}+g E_{114}-p E_{90})+j E_{120}.
+\]
+これは恒等的に Poisson である。
+$(t,p,q,g,u,i,j)=(1,5,7,11,13,17,19)$ において
+全 Jacobi 微分、$G,H$ 軌道、$G$ 作用に族の微分を加えたもの、
+その $(1,2,3,4,5)$ での評価の各階数は
+\[
+                        109,\quad14,\quad15,\quad17,\quad8
+\]
+となる。従って飽和の被約閉包は十七次元の全成分である。
+
+任意のチャート点での評価は、式\eqref{eq:fivefold-capture-relative-invariants}の
+定数記号で $F=G=H=I=J=0$ を満たす。従って
+$\det\mathcal M=\Psi=0$ であり、
+$\partial_J\Psi=C^2(CD^2-BDE+AE^2)$ である。
+上の標本で $\Delta\,\partial_J\Psi\ne0$ だから、
+定理\ref{thm:fivefold-qstar-fifth}と同じ相対不変性により
+全成分の評価は $\Theta_8$ に入る。
+評価階数が八なので同じ定理の既約性と
+補題\ref{lem:fivefold-constant-intersection-grading}から、
+通常の定数交叉は $\Theta_8$ に等しい。
+よって $q_*$ を含み、定理\ref{thm:fivefold-qstar-fifth}により
+$C^n_{17}$ と一致する。以上の全係数比較と各行の消去は
+\path{scripts/verify_fivefold_fixed_001_rankone.py} で再現できる。
+
+$C^n_{17}$ は一般に $H$ 軌道次元十五で安定化代数が非零冪零元で生成される。
+$C^{\mathrm{pr}}_{19}$ でも極大トーラスは自明である。
+従ってどちらも指標自明な第二十固定平面に対応する成分ではない。
+系\ref{cor:fivefold-fixed-001-last}と定理\ref{thm:fivefold-fixed-001-secant}により
+最後の主張を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-twohundredtwentyfive-components}
+五様体の全 Poisson スキームには少なくとも二百二十五個の相異なる既約成分がある。
+認証した成分の次元分布は
+\[
+ 21,\quad19,\quad18^{\times2},\quad17^{\times8},\quad16^{\times18},
+ \quad15^{\times81},\quad14^{\times114}.
+\]
+一般階数二は五個、一般階数四は二百二十個である。
+このうち $q_*$ を通るものは正確に二百六個、
+$Q_{000}$ を通るものは正確に百七十二個、
+全 $W_0$ を含むものは正確に百五十二個である。
+$q_*$ での被約形式枝の個数は少なくとも二百五十七である。
+\end{corollary}
+\begin{proof}
+系\ref{cor:fivefold-twohundredtwentyfour-components}の次元分布に
+十九はないので、定理\ref{thm:fivefold-projection}により一つ増える。
+$C^{\mathrm{pr}}_{19}$ は全点で階数二以下なので、
+階数四の両点の通過数は変わらない。
+\end{proof}

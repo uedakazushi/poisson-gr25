@@ -1,4 +1,4 @@
-% 2026-12-30 / v0.106
+% 2026-12-30 / v0.107
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月30日\quad v0.106}
+\date{2026年12月30日\quad v0.107}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -105,7 +105,7 @@ $k(N-k)+1-\gcd(N,r+k)$ である。
 
 四様体のPoissonスキームの被約台を正確三十三個の既約成分で尽くす。
 極大トーラスが直線を保つ全解については三つの次元で各ウェイト部分の一般階数と大域包含先を決定する。
-五様体には少なくとも二百二十四個、六様体には少なくとも百八十九個の全既約成分を認証する。
+五様体には少なくとも二百二十五個、六様体には少なくとも百九十個の全既約成分を認証する。
 成分性は全接空間と実際のPoisson族の比較から、相異性は群作用の不変量と全normalizerから証明する。
 特に、零pencilと定数評価ファイバーの七次元枝から一般正則十八次元成分を一つずつ、
 非定数境界のトーラス曲線により一般正則十四次元成分を得る。
@@ -282,6 +282,10 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 一般の方向空間で特異曲線が交わる二直線となり、五つの特殊点の型も決まる。
 この場合を旗多様体への持上げと射影先の階数から除き、
 定理\ref{thm:sixfold-split-flag}で第一係数を三から五に絞る。
+三では定理\ref{thm:sixfold-split-twisted}、
+\ref{thm:sixfold-split-reducible-cubic}により一般葉の方向はねじれ三次曲線である。
+定理\ref{thm:sixfold-split-high}で四と五の随伴系と一般葉の種数を制限し、
+定理\ref{thm:sixfold-split-binary}で二元形式の鉛筆から行列式表示を得る。
 定理\ref{thm:sixfold-prime-unique}は平面切断と随伴公式から
 既約被約な対数的標準退化因子に対する一意復元を与える。
 その解消の不正則数が正なら、
@@ -363,10 +367,10 @@ $Y_n=X\cap\PP^{n+3}$、$n=4,5$である。
 $Y_4$ & 被約台を正確33成分で尽くす &
 $16,11,10,9^{\times3},8^{\times14},7^{\times13}$。
 定理\ref{thm:fourfold-full-reduced-classification}。\\[3pt]
-$Y_5$ & 少なくとも224成分を認証 &
+$Y_5$ & 少なくとも225成分を認証 &
 $21,18^{\times2},17^{\times8},16^{\times18},15^{\times81},14^{\times114}$。
-系\ref{cor:fivefold-twohundredtwentyfour-components}。全尽性は未決。\\[3pt]
-$Y_6$ & 少なくとも189成分を認証 &
+系\ref{cor:fivefold-twohundredtwentyfive-components}。全尽性は未決。\\[3pt]
+$Y_6$ & 少なくとも190成分を認証 &
 $27^{\times3},26^{\times15},25^{\times29},24^{\times94},23^{\times48}$。
 定理\ref{thm:main-count}。混合部分の全尽性は未決。\\
 \bottomrule
@@ -1274,8 +1278,8 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \clearpage
 \part{五様体の成分と全局所模型}\label{part:fivefold}
 
-五様体の全 Poisson スキームには少なくとも二百二十四個の相異なる既約成分がある。
-系\ref{cor:fivefold-twohundredtwentyfour-components}で集計する。全尽性は未決である。
+五様体の全 Poisson スキームには少なくとも二百二十五個の相異なる既約成分がある。
+系\ref{cor:fivefold-twohundredtwentyfive-components}で集計する。全尽性は未決である。
 本部は全百二十六方向の方程式から出発し、定数点の有限模型、
 実際の成分の認証、共鳴点の被約枝、同型・中心・葉を区別して扱う。
 主な依存関係を次の表に示す。
@@ -1327,7 +1331,7 @@ $L/V$ の交叉は同じ $\Xi_8$ であり、全正規化・導手を決定す�
 \end{tabular}
 \end{center}
 
-認証した二百二十四成分のうち正確に百七十二成分が $Q_{000}$ を通る。
+認証した二百二十五成分のうち正確に百七十二成分が $Q_{000}$ を通る。
 百五十二成分は定数十次元空間全体を含み、$L/V/L'$ の通常の定数交叉はそれぞれ $\Xi_8$ である。
 $E,E'$ は全定数空間を含み、$F$ の通常の定数交叉は整九次元の十次超曲面である
 （定理\ref{thm:fivefold-EF-exact-constant-intersections}）。
@@ -1352,7 +1356,10 @@ $C^{b\rho}_{15}$ の定数交叉は六次超曲面であり、その全正規化
 三次元二次超曲面への射影を固定した全持上げを有限射と安定化 Lie 代数に帰着する。
 定理\ref{thm:fivefold-fixed-001-reduction}では残る一般点の同時冪零性を示す。
 定理\ref{thm:fivefold-fixed-001-secant}で割線型を一つの十六次元成分で尽くす。
-さらに系\ref{cor:fivefold-fixed-001-last}で未知成分の候補を一次元の階数一型に絞る。
+さらに系\ref{cor:fivefold-fixed-001-last}で残る一次元の階数一型を
+定理\ref{thm:fivefold-fixed-001-rankone}で処理し、指標自明な場合の尽性を得る。
+定理\ref{thm:fivefold-projection}の十九次元成分は
+定理\ref{thm:sixfold-projection}の二十九次元成分からの制限で支配される。
 第十九固定平面では定理\ref{thm:fivefold-fixed-111}、\ref{thm:fivefold-fixed-111-quartic}、
 \ref{thm:fivefold-fixed-111-zero}で正の層の二成分と非正の層の一成分を得て尽性を示す。
 第九十平面の残る定数交叉は定理\ref{thm:fivefold-plane-values}、\ref{thm:fivefold-plane-closed}で決定する。
@@ -2417,6 +2424,8 @@ $q_*$ での形式枝を少なくとも一つ与える。
 \input{sections/fivefold-fixed-001-secant}
 \input{sections/fivefold-fixed-001-tangent}
 \input{sections/fivefold-fixed-001-ranktwo}
+\input{sections/fivefold-projection}
+\input{sections/fivefold-fixed-001-rankone}
 \input{sections/fivefold-qstar-open-pencil}
 \input{sections/fivefold-e-resonance}
 \input{sections/fivefold-f-jordan-local}
@@ -2857,6 +2866,8 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-cut-mixed}
 \input{sections/sixfold-cut-secant}
 \input{sections/sixfold-cut-tangent}
+\input{sections/sixfold-cut-projection}
+\input{sections/sixfold-projection}
 \input{sections/sixfold-sl2}
 \input{sections/sixfold-sl2-quotient}
 \input{sections/sixfold-cyclic-interior}
@@ -2945,6 +2956,11 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-split-double-conic}
 \input{sections/sixfold-split-two-lines}
 \input{sections/sixfold-split-flag}
+\input{sections/sixfold-split-twisted}
+\input{sections/sixfold-split-reducible-cubic}
+\input{sections/sixfold-split-reducible-flag}
+\input{sections/sixfold-split-high}
+\input{sections/sixfold-split-binary}
 \input{sections/sixfold-heisenberg-singular}
 \input{sections/pure-twenty}
 \input{sections/pure-exhaustiveness}
@@ -3007,7 +3023,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 六様体については全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-純二表現内の被約部分を完全に分類し、全Poissonスキームの189個の相異なる成分を明示した。
+純二表現内の被約部分を完全に分類し、全Poissonスキームの190個の相異なる成分を明示した。
 純部分の20次元成分$\mathcal D_{20}$は
 $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
@@ -3030,7 +3046,7 @@ modular根型が変わる境界の全軌道は残る。
 五様体では定数空間全体の軌道・特別層を保って全局所成分を調べる。
 明示定数点の全28変数模型では、通常二次五十七式と追加重み三四十九式、
 混合障害行列の全階数層、必要完全交叉の正規整性、全局所次元上界二十四を得た。
-認証した二百二十四成分のうち正確に百七十二成分がこの点を通ることも証明した。
+認証した二百二十五成分のうち正確に百七十二成分がこの点を通ることも証明した。
 一方、新成分 $C^{E,1}_{16}$ はこの点を含まないので、全分類には別の定数層も必要である。
 次は十九線形チャート上で、零基底の全正ファイバーの百二十七生成式を分解し、
 零重み三変数への依存を戻して未知成分の捕捉を調べる。
@@ -3213,7 +3229,7 @@ $crs=0$ 境界、二つの $K$ 由来十六次元成分の全有限群、
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
 \item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、
-$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合187成分または新しい族へ対応させる。
+$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合188成分または新しい族へ対応させる。
 孤立族の代表$q+B_2$は84変数・通常次数上限10の問題へ還元される。
 法錐の固定点法の反復、または必要なblow-upと例外変数での飽和を補助的に用いる。
 13変数閉部分の四枝の帰属は全て決定したが、これだけで全94変数の尽性は結論しない。

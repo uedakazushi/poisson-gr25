@@ -1,0 +1,173 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.107
+\subsection{一点からの射影と一般階数二の十九次元成分}
+\label{subsec:fivefold-projection}
+
+五次元空間を $E$、階数四の交代形式を $\ell$、
+根基を $R_0$ とし、$Y=Y_5\subset\Gr(2,E)$ とする。
+$v\in E\setminus R_0$ を取り、
+\[
+   W_v=E/\C v,\qquad
+   p_v:Y\dashrightarrow\Gr(2,W_v),\qquad
+   d_v=v\ell(v,-)
+\]
+と置く。$p_v$ は二平面を商に送る射影である。
+$d_v$ の作る加法群の作用場を $\delta_v$ と書く。
+この小節では $d_v$ に対して $\exp(t d_v)$ の微分を用いる。
+
+\begin{theorem}\label{thm:fivefold-projection}
+$p_v$ による射影が零となる $Y$ 上の正則 Poisson 構造の
+複素点全体は、次の十五次元線形空間である。
+\[
+    \mathcal L_v=\{P_v(X)=\delta_v\wedge\widetilde X:
+                           X\in\mathfrak{sl}(W_v)\}.
+\]
+ここで $\widetilde X$ は $\Gr(2,W_v)$ 上の $X$ の作用場の任意の局所持上げである。
+特に $p_v$ のファイバーに沿う一次元の方向を
+一般点で像に含む階数二の構造は、自動的に $\delta_v$ で不変である。
+
+全 $[v]\in\PP E\setminus\PP R_0$ にわたる和の被約閉包
+$C^{\mathrm{pr}}_{19}$ は、全 Poisson スキームの十九次元の有理既約成分である。
+一般点は全スキームの正則点で、一般 Poisson 階数は二である。
+一般の $G,H$ 安定化群はともに $\exp(\C d_v)$ であり、
+直線安定化群の極大トーラスは自明である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{商への降下。}
+$U\in\Gr(2,W_v)$ で $\alpha=\ell(v,-)|_U\ne0$ とする。
+$E=\C v\oplus W_v$ と分裂させ、$U$ の上の二平面を
+$y\in U^\vee$ のグラフで書く。等方条件は
+\[
+                   \ell|_U+y\wedge\alpha=0 .
+\]
+従ってこの開集合上で $p_v$ はアフィン直線束で、
+平行移動方向が $\alpha$、すなわち $\delta_v$ である。
+除いた集合は、$v$ を含む二平面の二次元族と
+$v^\perp$ 内の等方二平面の三次元族に含まれる。
+ゆえに $P_v(X)$ は持上げによらず全体へ正則に延びる。
+$[\delta_v,\widetilde X]$ は垂直であるから、Jacobi 恒等式も成立する。
+底上の作用は忠実なのでこの線形空間は十五次元である。
+
+逆に射影が零であることは $\delta_v\wedge\pi=0$ と同値である。
+さらに $\pi$ が $\delta_v$ で不変なら、
+$\pi=\delta_v\wedge Z$ の $Z$ は垂直方向を除いて底に降りる。
+底で $\alpha=0$ は余次元二なので、大域ベクトル場を得る。
+これは $\Gr(2,4)$ 上の射影変換から来る。
+
+\paragraph{不変性の強制。}
+$G$ は $[v]$ に推移的だから $v=e_1$ とする。
+第\ref{subsec:fivefold-fixed-001-secant}小節のチャートを
+$(A,B',C,D,R)$ と書く。$\delta_v=\partial_A$ であり、
+$p_v$ は $A$ を忘れ、行列
+$\left(\begin{smallmatrix}B'&C\\D&R\end{smallmatrix}\right)$ を残す。
+百二十六の Euler 基底で $\delta_v\wedge\pi=0$ を課すと、
+後四座標の間の六係数を零にする条件の階数が百七である。
+この十九次元の核で $\pi=\partial_A\wedge Z$ と書き、
+$Z=(Z_B,Z_C,Z_D,Z_R)$ とする。
+係数行列の行簡約で自由列を昇順に取り、初めの四係数を
+$\lambda,\mu,\nu,\rho$ とする。残りは $E_{111},\ldots,E_{125}$ である。
+直接の係数比較で
+\[
+\begin{aligned}
+ \partial_A Z&=(2\lambda C-4\mu B'-4\rho,0,\,
+                  2\lambda R-4\mu D-4\nu,0),\\
+ [B'^2]Z_C&=-4\mu,\qquad [B'R]Z_R=2\lambda,\qquad
+ [B']Z_R=-4\nu,\qquad [D]Z_R-[B']Z_C=4\rho .
+\end{aligned}
+\]
+角括弧は単項式係数を表す。
+Jacobi 条件は $Z\wedge\partial_A Z=0$ である。
+$\partial_A Z\ne0$ なら $Z_C=Z_R=0$ となり、二行目より四係数が全て消えて矛盾する。
+よって $[\delta_v,\pi]=0$ であり、先の降下を使える。
+
+\paragraph{成分とその有理性。}
+$\mathcal L_v$ は $[v]$ に代数的に依存し、
+$\PP E\setminus\PP R_0$ 上の階数十五のベクトル束をなす。
+一般の $X$ では底で $X$ の作用場が一般点において
+$\Hom(U,W_v/U)$ の階数二の元となる。
+固定した $U$ での評価が全射だからである。
+従って双ベクトルの像二平面の中で、
+$\Hom(L,E/L)$ の元として階数一となる方向は
+$\delta_v(L)$ だけである。実際、$L$ は $U$ の上の二平面であり、
+この方向以外は商への射影が階数二である。
+その階数一の写像の像を $E$ に引き戻せば $L+\C v$ を得る。
+一般の $L$ にわたりこれらを交わすと $\C v$ を復元できる。
+実際、商で一般の二平面 $U$ 全ての共通部分は零である。
+従ってベクトル束の全空間から像への射は一般に一対一であり、
+標数零なので双有理である。これで次元十九と有理性を得る。
+
+次の Euler 表示で全 Jacobi 微分の階数は百七となる。
+\[
+ 3E_{111}+17E_{114}+13E_{115}+\tfrac{11}2 E_{116}
+ +19E_{117}-\tfrac72 E_{118}+4E_{119}+23E_{120}
+ -\tfrac{15}2 E_{121}+7E_{124}.
+\]
+全接次元が十九なので、通過する既約成分はただ一つで、その一般点は正則である。
+以上の係数比較と接階数は
+\path{scripts/verify_fivefold_fixed_001_rankone.py} で再現できる。
+
+\paragraph{同型と安定化群。}
+$[v]$ の安定化群から $\PGL(W_v)$ への像は、旗
+\[
+         L_1=(R_0+\C v)/\C v\ \subset\
+         L_3=v^\perp/\C v
+\]
+を保つ放物部分群で、核は $\exp(\C d_v)$ である。
+実際、旗を保つ線形変換 $T$ の $L_3/L_1$ 上の行列式を $m$、
+$W_v/L_3$ 上の倍率を $b_0$ とする。
+基底を $v$、$L_3/L_1$ のシンプレクティック対の代表、根基の元、
+$v$ と対をなす元から取る。
+$v$ を $m v/b_0$ に移すと、最後の元との交代積を $m$ 倍にする条件で
+シンプレクティック対の像に加える $v$ 成分が一意に決まる。
+最後の元の像に加える $v$ 成分だけが自由である。
+従って押出しで $P_v(X)$ は
+\[
+                       P_v\big((m/b_0^2)TXT^{-1}\big)
+\]
+に移る。この処方は $T$ の全体スカラーによらない。
+先の $[v]$ の復元が使える範囲で、これが $G$ 同型の必要十分条件である。
+$H$ 同型ならさらに任意の非零倍を許す。
+一般の $X$ は単純スペクトルで、固有値集合を保つ非自明な倍率はない。
+固有基底で $L_1$ が全成分非零なら、それを保ち $X$ と可換な変換は
+スカラーに限られる。従って両安定化群についての結論が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-projection-constants}
+$C^{\mathrm{pr}}_{19}$ の通常の定数交叉は次の六次元既約錐である。
+原点の接空間を $\operatorname{Sym}^2 U^\vee\oplus U^\vee$ とし、
+その射影空間の中の三次スクロールを
+\[
+                 \Sigma=\overline{\{[(x^2,zx)]:x\in U^\vee\setminus0,\ z\in\C\}}
+\]
+とする。定数交叉は像二平面の射影直線が $\Sigma$ と交わる
+階数二の双ベクトル全体に零を加えたものである。
+\end{corollary}
+\begin{proof}
+$\delta_v$ の原点での非零値の方向は $\Sigma$ に稠密である。
+実際、$x$ は $\ell(v,-)|_U$、$z$ は $v$ の根基成分である。
+各方向について、底でのベクトル場の評価の全射性から
+この方向を含む任意の像二平面と倍率を実現できる。
+射影直線は $\Sigma$ 上の一点を通る三次元族をなす。
+二点を通るものは高々四次元だから接続多様体からの射影は一般に有限であり、
+錐の次元は $2+3+1=6$ となる。
+補題\ref{lem:fivefold-constant-intersection-grading}より
+通常交叉もこの被約錐に等しい。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-projection-center}
+固有値の差が $\Q$ 上で三次元を張る一般の $X$ では、
+$P_v(X)$ の有理中心は固有基底での
+$\Gr(2,W_v)$ の二平面の Plücker 座標を使って
+\[
+                     \C\left(\frac{p_{12}p_{34}}{p_{13}p_{24}}\right)
+\]
+となる。
+\end{corollary}
+\begin{proof}
+有理中心の元はまず $\delta_v$ で消えるので底に降り、
+そこで $X$ の作用場により消える。この条件では
+$\exp(\C X)$ の射影像は対角トーラスに Zariski 稠密である。
+一般の二行四列行列の四列を射影化すると、対角作用と行基本変形による
+有理商は射影直線の順序付き四点の複比で与えられる。
+\end{proof}

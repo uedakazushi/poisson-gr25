@@ -1,0 +1,111 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.107
+\subsection{一点からの射影による延長と法線上の作用}
+\label{subsec:sixfold-cut-projection}
+
+\begin{theorem}\label{thm:sixfold-cut-projection}
+定理\ref{thm:fivefold-projection}の表示のすべての点 $P_v(X)$ は
+六様体に延長できる。一般の $X$ について全延長スキームは
+\[
+                   \Gamma_v(X)+s\,\mu(vv^t,\ell),\qquad s\in\C
+\]
+という被約アフィン直線である。
+全点で一般 Poisson 階数は二であり、切断を忘れて
+六様体の自己同型と非零倍を許しても、異なる点は同値でない。
+\end{theorem}
+
+\begin{proof}
+\paragraph{行列式直線上の持上げ。}
+$W=W_v$、$Z=\Gr(2,W)$、$\mathcal U$ を $Z$ 上の普遍部分束とする。
+六様体で $v$ を含まない二平面の開集合は、$E=\C v\oplus W$ と分裂させれば
+$\mathcal U^\vee$ の全空間となる。底への射影を $p$ と書く。
+交代形式 $\ell$ の制限は
+\[
+    F:\operatorname{Tot}(\mathcal U^\vee)
+          \longrightarrow\operatorname{Tot}(\det\mathcal U^\vee),\qquad
+    (U,y)\longmapsto (U,\ell|_U+y\wedge\alpha),\qquad
+                 \alpha=\ell(v,-)|_U
+\]
+と見なせる。$\alpha\ne0$ の開集合でこの射は滑らかで、
+一次元の垂直接空間を $\delta_v$ が張る。
+$X$ の $\det\mathcal U^\vee$ 上の作用場を $\widehat X$ とし、
+その $F$ による局所持上げ $T$ を取って
+\[
+                           \Gamma_v(X)=\delta_v\wedge T
+\]
+と置く。$[\delta_v,T]$ は垂直であり、持上げの選択にも
+分裂の選択にも依存しない Poisson 構造となる。
+実際、$F$ は二平面と $U$ の間の同型で交代形式を移す内在的な写像である。
+$\widehat X$ は零切断に接するので、$Y_5$ への制限は $P_v(X)$ である。
+除いた二平面の集合は余次元二以上で、全体へ正則に延びる。
+$\widehat X$ に任意の定数倍のファイバー Euler 場を加えることもできる。
+
+具体的に $v=e_1$ とし、根基の基底を $e_0$ とする。
+平面の二列を
+\[
+ \begin{pmatrix}A&B'-h\\ B'&C\\ D&R\\1&0\\0&1\end{pmatrix}
+          \quad\text{（行の順は $e_1,e_2,e_0,f_1,f_2$）}
+\]
+と表示する。$\ell$ の値は $h$ で、底の座標は
+$Z_0=\left(\begin{smallmatrix}B'&C\\D&R\end{smallmatrix}\right)$ となる。
+$X$ の底上の場を $X_Z$ とし、行列式直線の枠で
+$\widehat X=X_Z+\theta_X(Z_0)h\partial_h$ と書けば
+\[
+\begin{aligned}
+ \Gamma_v(X)&=\partial_A\wedge(X_Z+\theta_X h\partial_h),\\
+ K_v=\mu(vv^t,\ell)&=-h\partial_A\wedge\partial_h,\qquad
+ K_0=\mu(e_0 e_0^t,\ell)=h\partial_D\wedge\partial_R .
+\end{aligned}
+\]
+従って Euler 場の自由度で定理の直線が得られる。
+この構成とその Jacobi 恒等式は、任意の $\Gr(2,N)$ でも
+$v$ を含む平面の余次元 $N-2$ が二以上なら同様に成り立つ。
+
+\paragraph{全延長の決定。}
+定理\ref{thm:linear-section-hyperplane-zero-fiber}の制限核の記述から、
+二つの延長の差は $\mu(Q,\ell)$、$Q\in\operatorname{Sym}^2 E$ である。
+定理\ref{thm:sixfold-cut-obstruction}の一次条件を両者で引けば、
+スキームとして
+\[
+     Q\ell\ \in\ \operatorname{Lie}(\operatorname{Stab}_G(P_v(X)))
+\]
+となる。ここで $Q\ell$ は跡零の代表である。
+
+一般の $P_v(X)$ に対してこの代数は $\C d_v$ であり、
+$Q\mapsto Q\ell$ の核は $\operatorname{Sym}^2R_0$ である。
+従って残る候補はスキームとして
+$\Gamma_v(X)+sK_v+uK_0$ に限られる。
+$K_0$ は Poisson であるから Jacobi 条件は
+$u[\Gamma_v(X)+sK_v,K_0]=0$ となる。
+上のチャートで $\partial_A\wedge\partial_{B'}\wedge\partial_R$
+の係数は符号を除いて
+$u h\,\partial_D(X_Z B')$ である。この微分は一般の $X$ で
+恒等的には消えない。例えば $e_0$ を $e_2$ に送る行列単位では一である。
+従って $u=0$ であり、全延長スキームの主張が従う。
+
+\paragraph{切断を忘れた同値判定。}
+$X_Z$ は一般の二平面上で階数二の接写像だから、任意の $s$ で
+$\Gamma_v(X)+sK_v$ は一般 Poisson 階数二である。
+定理\ref{thm:fivefold-projection}と同じ像二平面の議論で、
+六様体上でも唯一の階数一方向から $[v]$ を復元できる。
+さらにこの方向の核は各二平面と $v^\perp$ との交線であり、
+一般の二平面を動かせば $v^\perp$ も復元できる。
+
+従って同型は $W$ 上で $v^\perp/\C v$ を保つ射影変換を誘導する。
+このとき $\delta_v$ は定数倍に移る。双ベクトルの
+$\delta_v$ を因子とする表示を $p$ により底へ降ろせば、
+この射影変換は $X$ を非零倍に移す。
+一般の $X$ ではスペクトルを保つ倍率は一だけであり、
+固有基底で超平面の方程式の各係数が非零である。
+従って誘導された射影変換は恒等変換である。
+元の変換は $E$ 上の代表を選べば $W$ 上で恒等、$v$ 上で
+ある倍率 $a$ とできる。このときチャート上で
+\[
+      Z_0\longmapsto Z_0,\qquad
+      A\longmapsto aA+\phi_1(Z_0),\qquad
+      h\longmapsto ah+\phi_2(Z_0).
+\]
+底方向の係数を合わせると双ベクトルの倍率は定まり、
+残る $\partial_A\wedge\partial_h$ の係数の $h$ の一次項を比較して
+$\theta_X-s=\theta_X-s'$ を得る。よって $s=s'$ である。
+\end{proof}

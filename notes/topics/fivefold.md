@@ -1,20 +1,24 @@
 # 五様体：全成分尽性の現行課題
 
-2026-12-30 / v0.106
+2026-12-30 / v0.107
+
+**[一点からの射影による十九次元成分](../fivefold_projection.md)** は一般階数二で、一般点の直線安定化群は加法群である。根基外の一点から Gr(2,4) への射影が双ベクトルを零に送るとき、底の射影変換とファイバーの平行移動から全解を構成できる。[六様体の二十九次元成分](../sixfold_projection.md) からの制限でこの成分を支配でき、一般の全延長スキームは一本の被約アフィン直線となる。
+
+**第20固定平面の尽性を証明した。** 一般点の直線安定化群の極大トーラスがこの平面を与え、指標が自明な全成分は [割線型の十六次元成分](../fivefold_fixed_001_secant.md) 一つである。[最後の一次元の階数一型](../../papers/sections/fivefold-fixed-001-rankone.tex) は上の十九次元成分と [通常定数交叉が Θ₈ の十七次元成分](../fivefold_qstar_fifth.md) の和に含まれ、どちらも一般点の極大トーラスが自明である。
 
 第20固定平面の [接線型の全延長](../sixfold_cut_tangent.md) は各符号の一般点で交わらない二直線である。正符号は全て一般階数四、負符号は各直線の一点を除いて一般階数六となる。特殊ファイバーには二次錐も現れる。
 
-[第20固定平面の有限射と同時冪零性](../fivefold_fixed_001_finite.md) により、一般点でこの平面が極大トーラスを与え指標自明な成分では、補正は非零平方零、水平成分の安定化 Lie 代数は非零で全元が平方零である。その Lie 代数は可換で一次元二型と二次元二型に限られる。[二次元の割線型](../fivefold_fixed_001_secant.md) は一つの16次元成分で尽くした。[接線型の両符号](../fivefold_fixed_001_tangent.md) と [一次元の階数二型](../fivefold_fixed_001_ranktwo.md) も未知成分の候補から除いた。残るのは一次元の階数一型である。
+[第20固定平面の有限射と同時冪零性](../fivefold_fixed_001_finite.md) により、一般点でこの平面が極大トーラスを与え指標自明な成分では、補正は非零平方零、水平成分の安定化 Lie 代数は非零で全元が平方零である。その Lie 代数は可換で一次元二型と二次元二型に限られる。[二次元の割線型](../fivefold_fixed_001_secant.md) は一つの16次元成分で尽くした。[接線型の両符号](../fivefold_fixed_001_tangent.md) と [一次元の階数二型](../fivefold_fixed_001_ranktwo.md) も未知成分の候補から除いた。
 
 [第20固定平面](../fivefold_fixed_001.md) が極大トーラスを与え指標自明な成分の一般点では、三角型も非零修正型も除かれ、補正と括弧がともに非零となる。個々の点での対称性とは区別する。[六様体への延長](../sixfold_cut_sp.md) は修正型では全ファイバーを記述できる。
 
-[第20固定平面の二つの射影](../fivefold_fixed_001.md) を使う。射影三空間側は高々二つの補正と一次式で判定でき、二次超曲面側では [水平射影の射影像の次元は高々11](../fivefold_fixed_001_spinor.md) である。安定化代数による一次式の解空間の跳躍を含めた尽性が残る。
+[第20固定平面の二つの射影](../fivefold_fixed_001.md) を使う。射影三空間側は高々二つの補正と一次式で判定でき、二次超曲面側では [水平射影の射影像の次元は高々11](../fivefold_fixed_001_spinor.md) である。固定部分のスキーム構造や特殊点の全軌道は未決である。
 
-直線安定化群の極大トーラスが一般点で一次元で、指標が第89平面を与える成分は [高々一次の三成分](../fivefold_plane_affine.md)、[二次の四成分](../fivefold_plane_quadratic.md)、[三次の五成分](../fivefold_plane_fermat_fibers.md) の合計十二成分で尽きる。指標が自明な場合は [最初の十五平面](../fivefold_fixed_planes.md) と [第15](../fivefold_fixed_short_root.md)・[第17](../fivefold_fixed_113.md) に続き、[第16](../fivefold_fixed_101.md) と [第18の正の層](../fivefold_fixed_100.md) を完了した。[第18の非正の層](../fivefold_fixed_100_lower.md) と [第19の正の層](../fivefold_fixed_111.md) も解いた。第19の非正の層は [四次式非零](../fivefold_fixed_111_quartic.md) と [四次式零](../fivefold_fixed_111_zero.md) に分けた。残るのは第20全体である。
+直線安定化群の極大トーラスが一般点で一次元で、指標が第89平面を与える成分は [高々一次の三成分](../fivefold_plane_affine.md)、[二次の四成分](../fivefold_plane_quadratic.md)、[三次の五成分](../fivefold_plane_fermat_fibers.md) の合計十二成分で尽きる。指標が自明な場合は [最初の十五平面](../fivefold_fixed_planes.md) と [第15](../fivefold_fixed_short_root.md)・[第17](../fivefold_fixed_113.md) に続き、[第16](../fivefold_fixed_101.md) と [第18の正の層](../fivefold_fixed_100.md) を完了した。[第18の非正の層](../fivefold_fixed_100_lower.md) と [第19の正の層](../fivefold_fixed_111.md) も解いた。第19の非正の層は [四次式非零](../fivefold_fixed_111_quartic.md) と [四次式零](../fivefold_fixed_111_zero.md) に分けた。[第20の最後の型](../fivefold_projection.md) も解き、指標自明な場合の全固定平面を扱った。
 
 五様体では [第85平面を除外](../fivefold_plane_eightyfive.md) し、第86・87平面は [正の層が零の場合](../fivefold_plane_lower.md) と [残りの層](../fivefold_plane_upper.md) を合わせ、それぞれ十成分、六成分で尽くした。[第89・90平面の複体](../fivefold_plane_ninety.md) と [第90平面の候補](../fivefold_plane_lie.md) に続き、第90平面では [指標 p₀ または p₁ の場合](../fivefold_plane_open.md) を二十成分で尽くし、[指標 p₂・p₃](../fivefold_plane_closed.md) まで含む全体は二十一成分となる。対象は一般点で直線を保つ極大トーラスが一次元かつ直線への作用が非自明な場合である。
 
-五様体では **224成分以上**、q* では **257形式枝以上** を認証した。[第90平面の四つの定数交叉](../fivefold_plane_values.md)を決定し、[指標 p₂・p₃](../fivefold_plane_closed.md)の解析から一般長16の十四次元成分を加えた。第89平面では [二次のアンカー](../fivefold_plane_algebroid.md) の[十六候補を全て除外](../fivefold_plane_quadratic.md)し、[高々一次](../fivefold_plane_affine.md) を三成分で尽くした。[三次のアンカー](../fivefold_plane_anchor.md) のうち [三単根型](../fivefold_plane_fermat.md) から二成分を加えた。認証した224成分のうち q* を通るものは206個、Q000 を通るものは172個、全 W₀ を含むものは152個である。一般点で直線を保つ最大トーラスが一次元で、その作用が非自明な場合、[三単根型の例外値](../fivefold_plane_fermat_fibers.md) を解決し、第89平面の全十二成分を確定した。点を固定する場合も [固定空間が22次元以下の十五平面](../fivefold_fixed_planes.md) で五成分、[第15固定平面](../fivefold_fixed_short_root.md) と [第17固定平面](../fivefold_fixed_113.md) で三成分を加えた。[第16固定平面](../fivefold_fixed_101.md) を全て除外し、[第18固定平面の正の層](../fivefold_fixed_100.md) から六成分を得た。[第18固定平面の非正の層](../fivefold_fixed_100_lower.md) を全て除外し、[第19固定平面の正の層](../fivefold_fixed_111.md) から二成分を加えた。第19固定平面の非正の層では [二元四次式が非零の場合](../fivefold_fixed_111_quartic.md) を除外し、[零の場合](../fivefold_fixed_111_zero.md) からさらに一成分を得た。
+五様体では **225成分以上**、q* では **257形式枝以上** を認証した。[第90平面の四つの定数交叉](../fivefold_plane_values.md)を決定し、[指標 p₂・p₃](../fivefold_plane_closed.md)の解析から一般長16の十四次元成分を加えた。第89平面では [二次のアンカー](../fivefold_plane_algebroid.md) の[十六候補を全て除外](../fivefold_plane_quadratic.md)し、[高々一次](../fivefold_plane_affine.md) を三成分で尽くした。[三次のアンカー](../fivefold_plane_anchor.md) のうち [三単根型](../fivefold_plane_fermat.md) から二成分を加えた。認証した225成分のうち q* を通るものは206個、Q000 を通るものは172個、全 W₀ を含むものは152個である。一般点で直線を保つ最大トーラスが一次元で、その作用が非自明な場合、[三単根型の例外値](../fivefold_plane_fermat_fibers.md) を解決し、第89平面の全十二成分を確定した。点を固定する場合も [固定空間が22次元以下の十五平面](../fivefold_fixed_planes.md) で五成分、[第15固定平面](../fivefold_fixed_short_root.md) と [第17固定平面](../fivefold_fixed_113.md) で三成分を加えた。[第16固定平面](../fivefold_fixed_101.md) を全て除外し、[第18固定平面の正の層](../fivefold_fixed_100.md) から六成分を得た。[第18固定平面の非正の層](../fivefold_fixed_100_lower.md) を全て除外し、[第19固定平面の正の層](../fivefold_fixed_111.md) から二成分を加えた。第19固定平面の非正の層では [二元四次式が非零の場合](../fivefold_fixed_111_quartic.md) を除外し、[零の場合](../fivefold_fixed_111_zero.md) からさらに一成分を得た。
 
 [第71・77・80平面の判定](../fivefold_plane_cubic.md) で、通常定数交叉が三次超曲面の十六次元成分を得た。[せん断型五平面](../fivefold_plane_pivots.md) で得た七成分のうち三つは既出である。[第66平面の四成分](../fivefold_plane_pivot_orbits.md) と [第78平面の三成分](../fivefold_plane_last_shear.md) を重複を除いて加えた。[対数的標準な六様体からの制限](../sixfold_smooth_residue.md) の像閉包は八成分である。
 
@@ -79,7 +83,7 @@
 
 十四次元では [一般長3の二成分](../fivefold_omega8_small_orbits.md) と [正則な開 H 軌道を持つ四成分](../fivefold_omega8_samples.md) を得る。残る十曲面は [横断曲線による五つの排除](../fivefold_omega8_transverse.md)、[P₃](../fivefold_omega8_p3.md)、[E₁ と E₇](../fivefold_omega8_e17.md)、[E₃ と E₈](../fivefold_omega8_tori.md) に分けて判定した。
 
-**全126方向で認証済みの全成分は少なくとも224個で、全尽性は未決である。** 次元分布は `21,18×2,17×8,16×18,15×81,14×114`。既知の一般階数四の220成分のうち正確に206成分がq*を通る。q*の全完成環を9平滑因子・33法変数・137式で表示し、全29正模型・7二次CI・三次延長障害・純2閉cut四直線と平方零socleを決定した。全局所環と完成環は非被約・非CMで、次元は18。L/V/L′の通常の定数交叉はΞ8。新17成分と全四pencilの帰属、一般階数四の全220成分の通常定数交叉を決定した。十七次元以下の通過成分の尽性、全相対準素分解、q* を通らない成分の捕捉が残る。[22変数開の標本](../fivefold_qstar_open.md)の正確な全局所次元15とSp1/新14二成分帰属・非被約非CM性、[捕捉閉集合の正規化・導手](../fivefold_constant_capture_reduction.md)、[新17表示族の全群・同型・有理体と葉閉包](../fivefold_qstar_new17.md)を次の分解入力に使う。
+**全126方向で認証済みの全成分は少なくとも225個で、全尽性は未決である。** 次元分布は `21,19,18×2,17×8,16×18,15×81,14×114`。一般階数二は5成分、一般階数四は220成分であり、後者のうち正確に206成分がq*を通る。q*の全完成環を9平滑因子・33法変数・137式で表示し、全29正模型・7二次CI・三次延長障害・純2閉cut四直線と平方零socleを決定した。全局所環と完成環は非被約・非CMで、次元は18。L/V/L′の通常の定数交叉はΞ8。新17成分と全四pencilの帰属、一般階数四の全220成分の通常定数交叉を決定した。十七次元以下の通過成分の尽性、全相対準素分解、q* を通らない成分の捕捉が残る。[22変数開の標本](../fivefold_qstar_open.md)の正確な全局所次元15とSp1/新14二成分帰属・非被約非CM性、[捕捉閉集合の正規化・導手](../fivefold_constant_capture_reduction.md)、[新17表示族の全群・同型・有理体と葉閉包](../fivefold_qstar_new17.md)を次の分解入力に使う。
 
 **[q* を通る十八次元成分](../fivefold_qstar_top_exhaustion.md) は C^Ω₁₈ と Cᶻ₁₈ で尽きる。** 両成分の q* での完成は整域で、十八次元形式枝も正確に二つである。前者は正則、後者は特異であり、[全環の重複度](../fivefold_z_special_fiber.md) は 1 + 43 = 44 である。[q* に退化できる定数点](../fivefold_constant_boundary.md) を含む W₀ のある開集合では、局所次元は18で、十八次元形式枝は Ω₈ 上で二つ、その他で一つである。この尽性は q* を通らない十八次元成分の有無を決めない。
 
@@ -101,7 +105,7 @@
 
 q* の各通過成分でまず一枝を数える。上の二十四成分に加え、V(r) を通常定数交叉に持つ六成分でも各二枝以上がある。第66平面の追加四成分に順に4,2,2,1枝、第78平面の十四次元の二成分に各二枝がある。[第81平面](../fivefold_plane_eightyone.md) で V(r) 上の D₅ を除くと、D₄、T₄、T₅、T₆ に各二枝以上がある。ここまでで **206 + 24 + 6 + 5 + 2 + 4 = 247** 枝を得る。
 
-さらに [第70平面の成分](../fivefold_plane_axis.md) では、通常定数交叉 V(Ψ) の q* での完成環が [通常二重点と平滑八変数の積](../fivefold_brho_constants.md) である。定数の包含が評価の切断を与えるので、交叉の完成環は成分の完成環へ単射で入る。従って二つの冪零でない元の積が零となり、成分の完成環の被約化も整域にはならない。この成分に少なくとも二枝があり、上で数えた一枝との差は一枝である。さらに [第90平面の三超曲面](../fivefold_plane_values.md) と [追加の十四次元成分](../fivefold_plane_closed.md) で一、四、二、二枝を得る。さらに [点固定の五成分](../fivefold_fixed_planes.md) 中の R,3 と R,4 でも各二枝である。[第18固定平面](../fivefold_fixed_100.md) の V(Ψ) 上の二成分も各二枝以上を持つ。基準の一枝ずつを超える五枝と二枝と二枝を加えると形式枝の下界は **247 + 1 + 5 + 2 + 2 = 257** となる。既知224成分のうち Q000 を通るものは正確に172個、全 W₀ を含むものは152個である。全成分の尽性は未決である。
+さらに [第70平面の成分](../fivefold_plane_axis.md) では、通常定数交叉 V(Ψ) の q* での完成環が [通常二重点と平滑八変数の積](../fivefold_brho_constants.md) である。定数の包含が評価の切断を与えるので、交叉の完成環は成分の完成環へ単射で入る。従って二つの冪零でない元の積が零となり、成分の完成環の被約化も整域にはならない。この成分に少なくとも二枝があり、上で数えた一枝との差は一枝である。さらに [第90平面の三超曲面](../fivefold_plane_values.md) と [追加の十四次元成分](../fivefold_plane_closed.md) で一、四、二、二枝を得る。さらに [点固定の五成分](../fivefold_fixed_planes.md) 中の R,3 と R,4 でも各二枝である。[第18固定平面](../fivefold_fixed_100.md) の V(Ψ) 上の二成分も各二枝以上を持つ。基準の一枝ずつを超える五枝と二枝と二枝を加えると形式枝の下界は **247 + 1 + 5 + 2 + 2 = 257** となる。既知225成分のうち Q000 を通るものは正確に172個、全 W₀ を含むものは152個である。全成分の尽性は未決である。
 
 **b*の全被約枝と通過成分は正確に六つで尽くされる。** 十五次元のSp1・Torus・Ga・S3の四枝と十四次元の二枝であり、各被約大域成分の完成全体が対応する一つの正則枝になる。全環の次元は15、接次元22、Hilbert–Samuel重複度13、深さ13である。[全接錐と準素分解](../fivefold_bstar_cone.md)により、九法環の最小関係式27本、接錐の最小斉次生成元42本、六極小素と四埋込素、冪零指数7を決定した。四埋込素の台は L 軸、P1 軸、Ga と Torus の共通軸、九法原点である。全接錐の被約台は四つの既知接平面であり、第五の必要平面は現れない。全15組の通常交叉も決定した。S4/S5はb*を含まない。p_a/p_oには、一般に全Poisson環が正則な新しい14次元成分も通り、別の尽性証明で正確七つとなる。 [全尽性と負軸](../fivefold_s45_boundary.md)・[軸一意性](../fivefold_bstar_branches.md) を参照する。
 
@@ -200,7 +204,7 @@ D_L≅A4、D_V≅(A3/±1)×A1、その被約Gorenstein和集合・Vの二重切�
 
 ### 定数交叉と別点の局所上界
 
-認証した224成分の通常の定数交叉を集計する。各点の通過数は認証済みの成分内で正確である。全W0を含む成分は [13次元のG飽和閉包](../fivefold_constant_core.md) も含む。
+認証した225成分の通常の定数交叉を集計する。各点の通過数は認証済みの成分内で正確である。全W0を含む成分は [13次元のG飽和閉包](../fivefold_constant_core.md) も含む。
 
 | 通常の定数交叉 | 成分 | 個数 | Q000 | q* |
 | --- | --- | ---: | --- | --- |
@@ -227,6 +231,7 @@ D_L≅A4、D_V≅(A3/±1)×A1、その被約Gorenstein和集合・Vの二重切�
 | Ξ6 | [E型第一16次元成分](../fivefold_e_zero_constants.md) | 1 | 含まない | 含む |
 | Ω8 | [E型第二16次元成分](../fivefold_e_zero_constants.md)・[17次元成分](../fivefold_qstar_local.md)・[第二の18次元成分](../fivefold_qstar_omega18.md)・[十五次元二成分](../fivefold_omega8_open.md)・[十四次元六成分](../fivefold_omega8_vertical.md) | 11 | 含まない | 含む |
 | 二次超曲面 V(Δ) | [ker(a³b) の十四次元成分](../fivefold_a3b_component.md) | 1 | 含まない | 含まない |
+| 三次スクロールに交わる直線の六次元錐 | [一点からの射影による十九次元成分](../fivefold_projection.md) | 1 | 含まない | 含まない |
 | 階数二以下のPfaffian錐 | [Gaussian成分](../fivefold_constant_core.md)、[B(t)](../fivefold_nonvertical_e5.md)、[D(8,0) と D(9,1)](../fivefold_mixed_geometry.md) | 4 | 含まない | 含まない |
 
 L/V の被約定数交叉は、二元二次式 U と三次式 T の可除性を閉包した同じ Ξ8 である（[定数交叉](../fivefold_constant_intersection.md)）。全定数 A10 は含まない。Ξ8 は既約8次元・次数6・Cohen–Macaulay・非正規で、被約特異集合は A7、全正規化は3×3階数一行列錐×A3、導手は U の三係数 ideal である（[行列式構造と全正規化](../fivefold_constant_determinantal.md)）。7変数の中核では正規化環を元の環で割った加群が、T の四係数環上の次数1・階数2の自由加群となる。Ξ8 全体ではさらに自由三変数を付加する。
@@ -235,7 +240,7 @@ U=0 で T が三単根を持つ点の完成環は、七つの平滑変数と三�
 
 別の実 Poisson 点 `p=Q000+E32+E67` では全接29、G/H 軌道11/12、安定化単位成分 Ga4、全 H 法17で、14二次と真正な追加35三次初期式から全局所次元≤20を得た（[x4 軸上の点](../fivefold_x4_point.md)）。七閉集合は二次障害の被覆であり全形式枝ではない。この上界は **p における上界**で、Q000 の上界24を変更しない。
 
-## 認証済み224成分と一般幾何への入口
+## 認証済み225成分と一般幾何への入口
 
 B 曲線とその射影トーラス飽和では [全同型・安定化群](../fivefold_b_orbits.md) と [双有理型・全葉](../fivefold_b_geometry.md) を決定した。[−32/3](../fivefold_b_special.md) は全接次元23、[局所次元16](../fivefold_b_special_plane.md) であり、[通過十五成分と形式枝数の上下界](../fivefold_b_special_branches.md) を得た。直線安定化群では [根部分群を含む中央化群](../fivefold_projective_roots.md) にも注意する。[第一の五次族の全葉](../fivefold_quintic_geometry.md) は第二の五次族との双有理比較にも使える。
 
@@ -243,7 +248,8 @@ B 曲線とその射影トーラス飽和では [全同型・安定化群](../fi
 
 | 成分群 | 個数・次元 | 現行結果の入口 |
 | --- | --- | --- |
-| 第20固定平面の割線型 | 1×16 | [全割線型と一般同型](../fivefold_fixed_001_secant.md)。全 W₀ を含み、一般の G,H 軌道次元は12,13。全平面の尽性は未決。 |
+| 一点からの射影 | 1×19 | [一般階数二の有理成分](../fivefold_projection.md)。一般点は全スキームの正則点で、G,H 軌道次元は14,15。一般の全安定化群はともに加法群。 |
+| 第20固定平面の割線型 | 1×16 | [全割線型と一般同型](../fivefold_fixed_001_secant.md)。全 W₀ を含み、一般の G,H 軌道次元は12,13。[指標自明な第20固定平面の尽性](../fivefold_projection.md) を証明した。 |
 | 第19固定平面 | 3×15 | [正の層の二成分](../fivefold_fixed_111.md) と [非正の層の一成分](../fivefold_fixed_111_zero.md)。いずれも全 W₀ を含む。正の層の開 H 軌道では倍率の符号を同一視する |
 | 第18固定平面 | 6×15 | [根基ウェイト正の層](../fivefold_fixed_100.md) と [非正の層の除外](../fivefold_fixed_100_lower.md)。五成分が q* と Q000 を通る。 [第16固定平面](../fivefold_fixed_101.md) は全て除外 |
 | 第15・17固定平面 | 2×15、1×14 | [第15の二成分](../fivefold_fixed_short_root.md)・[第17の一成分](../fivefold_fixed_113.md)。全て q* と Q000 を通る |

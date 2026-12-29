@@ -1,0 +1,161 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.107
+\subsection{三直線の場合の二つの臨界値}
+\label{subsec:sixfold-split-reducible-flag}
+
+\begin{proposition}\label{prop:sixfold-split-reducible-flag}
+定理\ref{thm:sixfold-split-reducible-cubic}の可約の場合、
+$\PP V$ への射影 Poisson 構造 $\eta$ は一般階数二で、
+二つの代数的に独立な有理カシミール関数 $\rho_1,\rho_2$ を持つ。
+方向の二次式の比に延長した $F$ の二つの臨界値がこれらの関数である。
+さらに $Z_3$ の一般の直線上で $\rho_1^2/\rho_2$ は定数であり、
+$Z_3$ は超平面の鉛筆を持つ型か、二次元の平面族内の全直線を取る型である。
+\end{proposition}
+
+\begin{proof}
+定理\ref{thm:sixfold-split-flag}の証明の相対微分の議論はそのまま適用できる。
+実際、ここでも方向の二次式は互いに素である。
+同じ $r,s$ と $\widetilde\pi$ を使い、
+前節の $y'$ を $u$ と略記して
+\[
+      A=uz+a_0 xh,\quad B=uz+b_0 xh,\quad
+      R=\rho_1 A/B,\qquad \rho_2=\rho_1 a_0/b_0
+\]
+と書く。ここで $a_0,b_0$ は $\kappa+1,\kappa-1$ を適切な順に取ったものであり、
+いずれも零でない。必要に応じて $\alpha,\beta$ も交換して
+$f=lAB+x^2z(\alpha A+\beta B)$ とする。
+二つの臨界値は有理的に区別できる。
+実際、鉛筆内の階数二の元は $xh,uz$ に限り、
+前者だけが二直線 $C_1,C_2$ の張る平面を含む。
+三直線は異なる $Z_i$ から来るので、これは底体上の区別である。
+
+$\PP V$ のアフィン座標で、$p$ を通る直線の方向を $v$ とし、
+$v$ を固定して $p$ を $v$ 方向に動かす微分を $\partial$ とする。
+これは $r$ の相対接方向である。
+ある非零の $c=c(p)$ について
+\[
+                       \partial\log R=c\, f/(AB)
+\]
+となる。$x=h=0$ では $\rho_1$、$u=z=0$ では $\rho_2$ が
+$R$ の値であり、これらの直線の一般点で $AB f\ne0$ である。
+ここで $l_h l_u\ne0$ を使った。
+それぞれの直線上では底方向を含めて $d\log R=s^*\xi_i$ である。
+ただし $\xi_i=d\log\rho_i$ とする。
+従って $\xi_i$ は $\eta^\sharp$ の核に入り、しかも対応する直線上で
+$\xi_i(v)=c\,l(v)$ だから非零である。
+
+定理\ref{thm:sixfold-split-flag}の証明の単射により、
+$\xi\in\ker\eta_p^\sharp$ に対し
+$X_\xi=\widetilde\pi^\sharp s^*\xi$ は $M_p$ で $R$ を保つ
+射影ベクトル場となり、$\xi$ を決定する。
+この Lie 代数は $xh,uz$ を同時に固定するものを取ればよく、
+$(x,h,u,z)$ に対する重みが $(i,-i,j,-j)$ の対角作用で尽くされる。
+従って核の次元は二である。
+$X_{\xi_1}$ は $x=h=0$ で零だから $j=0$、
+$X_{\xi_2}$ は $u=z=0$ で零だから $i=0$ である。
+これで二つのカシミール関数の独立性も分かった。
+
+\paragraph{留数による微分の決定。}
+上の対角作用の微分を $E$ と書くと、
+全ての $\xi\in\ker\eta_p^\sharp$ に共通な非零の定数 $t=t(p)$ に対して
+\[
+                     E l-(2i-j)l=t\,\xi(v)
+\]
+が成り立つ。実際 $r^*\omega$ と $X_\xi$ の縮約は、符号を除き
+\[
+              s^*\xi-\frac{\xi(v)AB}{c f}\,d\log R
+\]
+である。両辺とも $\partial$ を消し、$R$ 一定の接空間上では
+持上げの定義により一致するからである。
+これに $f$ を掛けて $r^*D$ の滑らかな一般点の接空間に制限する。
+留数が $d\log F$ の非零定数倍なので、左辺は
+$(E f)d\log F$ の非零定数倍となる。
+ここで $F$ は引戻しであり、$v$ の代表の取り方による差は $f$ の倍数で消える。
+さらに
+\[
+                  E f=(2i-j)f+\big(E l-(2i-j)l\big)AB
+\]
+である。よって所望の一次式の等式は $S_p$ 上で成り立ち、
+従って恒等式である。
+
+$l=l_x x+l_h h+l_u u+l_z z$ と書く。
+先の臨界直線上での $\xi_i(v)$ と比較すると、
+$X_{\xi_1}$ の $i$ は $-ct/2$、$X_{\xi_2}$ の $j$ は $ct$ であり、
+\[
+ \begin{aligned}
+ \xi_1(v)&=c\left(\tfrac12 l_x x+\tfrac32 l_h h+l_u u+l_z z\right),\\
+ \xi_2(v)&=c\left(l_x x+l_h h+2l_u u\right).
+ \end{aligned}
+\]
+従って $2\xi_1-\xi_2$ は $C_3$ の方向全てを消す。
+一般の $Z_3$ の直線では一般点でこれを適用できるから、
+$\rho_1^2/\rho_2$ はその上で定数である。
+命題\ref{prop:sixfold-split-directrix}の証明の最後の議論が適用でき、
+$Z_3$ の型も従う。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-split-reducible-flag}
+四本目の基線 $C_4=(h=u=0)$ を一般の $p$ について動かせば $D$ を掃う。
+$F$ の $C_4$ 上の値を $\rho_4$ とすると、これは $\PP V$ 上の
+非定数有理関数であり、
+\[
+                   \rho_1^2\rho_2\rho_4^2\in\C^*
+\]
+となる。特に $\rho_2$ は有理関数の平方である。
+\end{corollary}
+
+\begin{proof}
+$C_4$ の動く軌跡を旗多様体内で $\mathcal B_4$ と書く。
+これは $\PP V$ の開集合上の $\PP^1$ 束で、$r^*D$ に入る。
+その一般点では $A,B$ が独立な法座標であり、
+$r^*D$ の方程式は法一次項 $x^2z(\alpha A+\beta B)$ を持つ。
+また相対微分の等式は
+\[
+   AB\,\partial\log\rho_1+B\,\partial A-A\,\partial B=cf
+\]
+である。その一次項から $\partial A,\partial B$ はともに零でない。
+従って $r$ の $\mathcal B_4$ への制限は一般に有限であり、$D$ を支配する。
+$R$ を $r^*D$ に制限すれば $\mathcal B_4$ 上で
+$\rho_4=-\rho_1\beta/\alpha$ となる。従ってこれは有理的に定まり非定数である。
+
+$\mathcal B_4$ は $\widetilde\pi$ の階数が四以下の台の既約成分なので
+Poisson 部分多様体である。実際、補題\ref{lem:sixfold-flag-lift}の証明で用いた
+最高次形式と $\widetilde\pi^3$ の縮約は
+$B\,d(\rho_1 A)-\rho_1 A\,dB$ の非零定数倍であり、
+一般点付近ではこの零点集合がちょうど $\mathcal B_4$ である。
+$D$ 上の $F$ はカシミール関数で、制限した $r$ は一般の点で局所同型だから、
+$\widetilde\pi^\sharp s^*d\log\rho_4$ は $\mathcal B_4$ で零である。
+よって $d\log\rho_4$ は $\eta^\sharp$ の核に入り、
+対応する対角作用は $i=-j$ を満たす。
+前命題の重みの値より
+\[
+                   d\log\rho_4=k(2\xi_1+\xi_2)
+\]
+となる。
+
+一方 $Z_3$ 上の二枝における $F$ の値の積は $\rho_2\rho_4$ である。
+実際、$C_3$ の一般点での二次部を $r'=A/B$ で表せば
+\[
+         l r'+\frac{x^2(a_0-b_0 r')(\alpha r'+\beta)}
+                            {(a_0-b_0)u}=0
+\]
+となるため、二根の積に $\rho_1^2$ を掛ければよい。
+従って $\rho_2\rho_4$ は一般の $Z_3$ の直線上で定数であり、
+$\xi_2+d\log\rho_4$ は $C_3$ の全方向を消す。
+そこでは $\xi_2(v)=2\xi_1(v)$、$\xi_1(v)$ は恒等的には零でないから
+$k=-1/2$ であり、主張を得た。
+\end{proof}
+
+なお、方向空間内の五つの特別な点に対応する直線上で、
+次の関数がそれぞれ定数になる。
+\[
+\begin{array}{c|ccccc}
+ \text{点}& C_1\cap C_2&C_2\cap C_3&T(0,0)& I\!I(2)&T(1,1)\\\hline
+ \text{関数}&\rho_1^2/\rho_2^3&\rho_1^2/\rho_2&
+               \rho_1^2/\rho_2&\rho_2&\rho_4
+\end{array}
+\]
+実際、$\xi_1,\xi_2$ の式にこれらの方向を代入すると、
+対応する対数微分は零である。これらの点は一般の $M_p$ が
+特異台の三次元の層を横断的に切る点であるから、
+同じ直線上で $p$ を一般に動かしてもその局所型と所属成分は変わらない。
