@@ -1,0 +1,200 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.104
+\subsection{第二十固定平面の割線型とその一般同型類}
+\label{subsec:fivefold-fixed-001-secant}
+
+$V$ のシンプレクティック基底を $e_1,e_2,f_1,f_2$ とする。
+$L_0=\langle e_1,e_2\rangle$ とおくと
+$\operatorname{Sym}^2 L_0\subset\mathfrak s$ の射影平面で
+階数一の元は二次曲線をなす。
+二次曲線の割線に対応する二次元空間はすべて
+$\mathfrak n=\langle b,d\rangle$ に共役である。
+ここで $b,d$ は命題\ref{prop:fivefold-fixed-001-bivectors}の根ベクトルであり、
+以下ではチャート座標を大文字で書く。
+
+\begin{theorem}\label{thm:fivefold-fixed-001-secant}
+第二十固定平面で $B\ne0$ かつ $\mathfrak z_\sigma$ が
+$\mathfrak n$ に共役なすべての解を考える。
+その $G$ 飽和の被約閉包は五様体の全 Poisson スキームの
+十六次元既約成分 $C^{\mathrm{sec}}_{16}$ である。
+一般点は全スキームの正則点であり、一般 Poisson 階数は四、
+通常の定数交叉は全 $W_0$ である。
+
+対称行列と根基への写像を
+$\left(\begin{smallmatrix}A&B'\\B'&C\end{smallmatrix}\right),(D,R)$ とする。
+次の七次元族の $G$ 飽和は上記の解をすべて含み、この成分に稠密である。
+パラメータは $\alpha,\beta,p,q,t,u,g,l$ で、$t\ne0$、
+$\alpha q=\beta p$ とする。添字を $(A,B',C,D,R)$ の辞書順に取り、
+上三角の係数を次で与える。
+\begin{equation}\label{eq:fivefold-fixed-001-secant}
+\begin{aligned}
+ (\pi_{12},\pi_{13},\pi_{14},\pi_{15})
+  &=(q-\beta B',\,u+4tB',\,-D(2\beta/3+l),\,4tD+R(\beta/3-l)),\\
+ (\pi_{23},\pi_{24},\pi_{25})
+  &=(p-\alpha B',\,0,\,-D\alpha),\\
+ (\pi_{34},\pi_{35},\pi_{45})
+  &=(D(2\alpha/3-g),\,-R(\alpha/3+g),\,0).
+\end{aligned}
+\end{equation}
+一般の全 $G,H$ 安定化群はいずれも
+$S\times\exp\mathfrak n\simeq\mathbb G_m\times\mathbb G_a^2$ である。
+$\alpha\beta U\ne0$、$U=u+4tp/\alpha$ で
+$G,H$ 軌道次元がそれぞれ $12,13$ である開集合では、次の四量の一致が
+$G$ 同型の必要十分条件であり、初めの三量の一致が $H$ 同型の必要十分条件となる。
+\[
+                 \frac{g}{\alpha},\qquad\frac{l}{\beta},\qquad
+                 \frac{\alpha\beta}{t^2},\qquad\frac{U}{t^2}.
+\]
+各々の有理商体は対応する量で自由に生成される。
+\end{theorem}
+
+\begin{proof}
+\paragraph{二方向の対称性による消去。}
+定理\ref{thm:fivefold-fixed-001-finite}より
+$(r,B)$ は $\mathfrak n$ で消え、$\xi=-\partial r/6+gb+ld$ と書ける。
+$\Omega=\left(\begin{smallmatrix}0&I\\-I&0\end{smallmatrix}\right)$ とし、
+$1\le i\le j\le4$ の辞書順に
+$(E_{ij}+(1-\delta_{ij})E_{ji})\Omega$ を
+$T_0,\ldots,T_9$ と書く。
+$B_0=(E_{12}-E_{21})\Omega,\ B_4=\operatorname{diag}(1,-1,1,-1)$ とする。
+両作用の核は十一次元である。
+$B=zB_0+sB_4$ とし、$T_i\wedge T_j$ の係数のうち次のものだけを許す。
+\[
+\begin{array}{c|rrrrrrrrrrr}
+ij&01&02&04&05&12&13&14&15&16&34&46\\\hline
+r_{ij}&q&\beta&u&2w&w&h&p&i'&-y/2&y&j'
+\end{array}
+\]
+実際、二つの Lie 作用を縦に重ねると階数三十九で、
+この十一方向を消す。
+
+まず $\xi=-\partial r/6$ としてよい。二次式の線形包から
+$s^2=0$ を得るので複素点では $s=0$、従って $z\ne0$ である。
+同じく次の式を得る。
+\[
+\begin{aligned}
+ 0&=(2w-y)(2z+2w+y)=2z^2+4w^2+8wy+y^2,\\
+ 0&=-4z^2+(2w+y)^2-8hi'=i'(i'-j'),\\
+ 0&=4zj'+(2w-y)(2i'-j'),\\
+ 0&=(2w+3y)\beta-(20w+6y)h=(12w+10y)i'-(6w+y)j'.
+\end{aligned}
+\]
+$2w=y$ なら $j'=i'=0$、さらに $(2w+y)^2=4z^2$ となり
+一行目に反する。従って $2w=-2z-y$ であり、
+$(y-z)(y+3z)=0$ を得る。
+$e_1,e_2$ と $f_1,f_2$ を同時に交換すると
+$(z,2w,y)$ は $(-z,-y,-2w)$ になる。
+そこで $y=z=t$ に取れ、最後の行から $h=0,\ i'=j'=\alpha$ となる。
+代入後の全式は $\alpha q=\beta p$ に同値である。
+逆にこの式を満たせば $\mathfrak n\subset\mathfrak z_\sigma$ なので、
+$\eta=gb+ld$ は任意に加えられる。
+
+このとき $\partial r=2\beta d+4\alpha b-6tc$ である。
+$Z=\left(\begin{smallmatrix}A&B'\\B'&C\end{smallmatrix}\right)$、
+$v=(D,R)$ とすると、$T^\#$ は
+\[
+  (\dot Z,\dot v)=(ZJ-T_{11}Z-T_{12},\,vJ),\qquad
+             J=T_{21}Z+T_{22}
+\]
+である。ここで $T_{ij}$ はこの式に限り $T$ の二次ブロックを指す。
+また $e=-D\partial_D-R\partial_R$ で、
+\[
+ \Psi_{B_0}=
+ \partial_D\wedge(D\partial_{B'}/2+R\partial_C)
+ -\partial_R\wedge(D\partial_A+R\partial_{B'}/2).
+\]
+実際、$R\ne0$ で $q,w$ の下二座標を $(R,-D),(0,1/R)$ に取ると、
+第\ref{subsec:fivefold-fixed-001}小節の定義から得られる。
+これらの式を合わせると式\eqref{eq:fivefold-fixed-001-secant}となる。
+
+\paragraph{全接空間と成分の分離。}
+パラメータ空間は二次の行列式で定まる既約多様体の開部分である。
+標本
+\[
+              (\alpha,\beta,p,q,t,u,g,l)=(1,2,3,6,1,0,5,7)
+\]
+で次の階数を得る。$O$ は $G$ 軌道の作用列、$T$ は $q=\beta p/\alpha$
+として残りの七変数で微分した列とする。
+\[
+\begin{array}{c|ccccc}
+ &[\pi,{-}]&O&(O,\pi)&(O,T)&(O,T)(1,2,3,4,5)\\\hline
+\text{階数}&110&12&13&16&10
+\end{array}
+\]
+最後はチャート上での評価である。
+\path{scripts/verify_fivefold_fixed_001_secant.py} は上の二次式の所属と代入を検算し、
+チャート多項式の Schouten 括弧で全 Euler 基底百二十六列を用い、
+この表を有理数体上で確認する。
+従って飽和の次元の下界十六が全接次元と一致し、成分性と一般正則性を得る。
+補題\ref{lem:fivefold-constant-evaluation-dominance}を飽和の中の族に適用して
+$W_0$ 全体を得る。定数空間が被約なので通常交叉も全空間である。
+標本の上記評価点で階数四である。
+
+$S\times\exp\mathfrak n$ は表示族の各点を固定するので、
+一般の $G,H$ 軌道次元は上表の値であり、一般の両安定化群の単位成分は
+この直積に等しい。一般の $\mathfrak z_\sigma$ も正確に $\mathfrak n$ である。
+実際、定理\ref{thm:fivefold-fixed-001-finite}より
+$\mathfrak z_\sigma=\mathfrak z(r,B)$ であり、上の標本で
+$(r,B)$ 自身の $\mathfrak s$ による無限小軌道の階数は八である。
+これで割線型そのものの稠密性も従う。
+
+系\ref{cor:fivefold-twohundredtwentythree-components}の十六次元十七成分と比較する。
+$Z_0,Z_1$ では一般点で二次元トーラスがある。
+二つの $K$ 型、$M$、二つの $E$ 型、三つの $U$ 型の一般 $G$ 軌道次元は
+いずれも十三以上である
+（系\ref{cor:fivefold-qstar-unipotent-new}の証明と
+定理\ref{thm:fivefold-E-zero-two-components}、
+\ref{thm:fivefold-qstar-unipotent}）。
+残る七つは定理\ref{thm:fivefold-plane-sixteen}、
+\ref{thm:fivefold-plane-axis}と\ref{thm:fivefold-plane-fiftythree}、
+\ref{thm:fivefold-plane-cubic}、
+\ref{thm:fivefold-plane-affine}、\ref{thm:fivefold-plane-fermat}の
+一、三、一、一、一成分であり、すべて一般 $G$ 軌道次元が十四以上である。
+
+\paragraph{同型と有限部分。}
+指定開の両安定化群の単位成分では $S$ が唯一の極大トーラスである。
+従って同型を与える元は $S$ と $\exp\mathfrak n$ の双方を正規化する。
+根基と補空間を保つ必要があるので、根基の倍率と全体のスカラーを除いて
+$\operatorname{Sp}(V)$ で考えればよい。
+$\mathfrak n$ の階数一の二直線は像がそれぞれ
+$\C e_1,\C e_2$ だから、残る群は
+$\exp\langle b,c,d\rangle$、対角、同時交換で生成される。
+同時交換は上の二条件 $y=z$ と $y=-3z$ を取り替え、
+他の生成元は各条件を保つので、表示間の同型に同時交換は使えない。
+
+押出しで $\exp(sc)$ は $(p,q,u)$ に $s(\alpha,\beta,-4t)$ を加え、
+他のパラメータを固定する。従って $p=q=0$、$u=U$ とできる。
+対角 $(x,y,x^{-1},y^{-1})$ と倍率 $\lambda$ は
+$(\alpha,\beta,t,U,g,l)$ の各々に
+\[
+       \lambda(y^2,x^2,xy,x^2y^2,y^2,x^2)
+\]
+を掛ける。$G$ では $\lambda=1$ である。
+四量が一致すれば、まず $y^2=\alpha'/\alpha$ を解き
+$x=t'/(ty)$ とすればよい。
+$H$ では先に倍率で最後の量を揃えられる。
+自己同型なら $\lambda=1,\ x=y=\pm1$ であり、
+この符号は射影群で根基の倍率に吸収される。
+よって全群も主張通りである。表示上の量は独立であり、
+一般ファイバーで一定だから標数零で飽和へ有理降下する。
+一般軌道を分離するので有理商体も得る。
+\end{proof}
+
+\begin{corollary}\label{cor:fivefold-twohundredtwentyfour-components}
+五様体の全 Poisson スキームには少なくとも二百二十四個の相異なる既約成分がある。
+認証した成分の次元分布は
+\[
+ 21,\quad18^{\times2},\quad17^{\times8},\quad16^{\times18},
+ \quad15^{\times81},\quad14^{\times114}.
+\]
+一般階数四の二百二十個のうち正確に二百六個が $q_*$ を通る。
+認証した二百二十四個のうち全 $W_0$ を含むものは正確に百五十二個、
+$Q_{000}$ を通るものは正確に百七十二個である。
+$q_*$ における被約形式枝の数は少なくとも二百五十七である。
+\end{corollary}
+\begin{proof}
+系\ref{cor:fivefold-twohundredtwentythree-components}に
+定理\ref{thm:fivefold-fixed-001-secant}を加える。
+全 $W_0$ を含むので $q_*,Q_{000}$ を通り、
+$q_*$ での形式枝を少なくとも一つ与える。
+\end{proof}

@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-15 / v0.103。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-30 / v0.104。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 余次元二の特異台と第三 Chern 指標
+
+[Pym, arXiv:1507.05668v1, Theorem 3.1](https://arxiv.org/pdf/1507.05668v1) の (2) は $c_1c_2-c_3$ の台を与える。(3) の基本類との等式にはコンパクト性に加え特異台の次元が $2n-3$ であることが必要である。[特異曲線の補正式](../papers/sections/sixfold-split-cost.tex) の場合には $2n-2$ 次元の特異台を持つ。対数接層の導来双対と通常の双対の差を三様体切断上の有限長層で測り、被約曲線の Euler 標数と併せて局所項を計算する。
+
+[特異直線の排除](../papers/sections/sixfold-split-line.tex) で三重層を吹き上げる際には [Greb–Kebekus–Kovács–Peternell, arXiv:1003.2913v4, Theorem 1.5](https://arxiv.org/pdf/1003.2913v4) を適用する。非 klt 軌跡が退化因子全体なので、対数的解消上でその被約全逆像に沿う対数形式への延長が得られる。例外因子での非退化性は三重層の余次元と最高外冪の位数から別に確認した。下記の正規交差の変形定理を重複度三の一般の特異点に適用してはいない。以上は適用範囲の照合であり、補正式や分類結果の新規性判定は未了である。
 
 ## 退化因子の変動と分裂成分
 

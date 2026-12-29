@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-15 / v0.103
+2026-12-30 / v0.104
+
+[第三 Chern 指標と水平例外曲線](docs/reproduction/sixfold.md)、[割線型の全126方向](docs/reproduction/fivefold.md)、[六様体への全延長の方程式](docs/reproduction/sixfold.md)、[支持六次元の帰属](docs/reproduction/fourfold.md) の検証器を実行した。有限計算と原稿の幾何学的証明を区別する。形式証明、全検証器の再実行、第三者による確認は含まない。
 
 [四様体の支持六次元](docs/reproduction/fourfold.md)、[五様体のスピノル束と有限射](docs/reproduction/fivefold.md)、[混合項の延長](docs/reproduction/sixfold.md) の計四検証器を実行した。[六様体の退化因子の有限性](notes/sixfold_lc_rigidity.md) は原稿による証明であり、未決の有限集合の列挙は行っていない。
 

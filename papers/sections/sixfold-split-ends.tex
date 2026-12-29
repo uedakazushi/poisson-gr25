@@ -1,0 +1,74 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.104
+\subsection{線織面上の導手と第一係数の上下界}
+\label{subsec:sixfold-split-ends}
+
+\begin{theorem}\label{thm:sixfold-split-ends}
+$\mathcal E$ の各点で、四次元特異成分の被約和の第一係数は
+\[
+                              2\le a\le5
+\]
+である。特に、一般の $\mathcal A_{p,H}$ による五次曲線の正規化は
+種数一以上四以下である。
+\end{theorem}
+\begin{proof}
+定理\ref{thm:sixfold-split-line}と系\ref{cor:low-five-axes-closed}より
+$a=6$ を除けばよい。定理\ref{thm:sixfold-split-scroll}の記号を用いる。
+正規化 $Y$ は滑らかである。このとき補題\ref{lem:sixfold-split-local}の
+第二の場合は $m=1$ であり、第四の場合は三角形で $k=3$ に限る。
+実際、後者の解消で平滑化辺があれば、それを含む例外曲線の連結成分では
+全ての自己交点が $-2$ 以下である。
+頂点の自己交点は次数と隣接する平滑化辺数の和の負だからである。
+辺のない孤立頂点でも次数二以上なら同じである。
+滑らかな曲面の点への縮約には自己交点 $-1$ の曲線が必要なので主張を得る。
+残る三重点の解消は正規化上の三点の吹上げである。
+
+四つの局所型の個数を順に $p,t,N,T$ とする。
+$B\sim3L-3f$ なので $B^2=27$ である。
+三重点の上では各点で二本の導手が交わり、全変換から例外曲線を
+一回引くので、解消上の被約境界の自乗は $27-3T$ となる。
+定理\ref{thm:sixfold-split-finite}の証明の Hessian の式と
+定理\ref{thm:sixfold-split-cost}から
+\[
+       p+2t=3+3T,\qquad 3p/2+4t+N-T=10 .
+\]
+従って $7T+2t+2N=11$ より
+\[
+          T=1,\qquad t+N=2,\qquad p=6-2t\ge2 .
+\]
+また特異曲線の正規化の各成分の種数を $g_i$ とすると、導手の随伴から
+\[
+            6+2\sum_i(1-g_i)=p/2+t+2N+3T=6+2N .
+\]
+
+四型の第一は定理\ref{thm:sixfold-split-veronese}で除かれた。
+第二で重複母線がなければ、命題\ref{prop:sixfold-split-conic}の証明より
+特異曲線は有理四次曲線と滑らかな二次曲線である。
+よって $N=2,\ p=6$ となる。しかし分岐は二次曲線の上だけであり、
+その上の導手は滑らかな有理切断である。Riemann--Hurwitz から $p=2$ となり矛盾する。
+
+残る場合は命題\ref{prop:sixfold-split-directrix}の証明の状況である。
+$\Gamma$ の上には二切断、重複母線があればその上には二本のファイバーがある。
+残る直線の上の導手は一つの切断、またはそれと一本のファイバーである。
+従って分岐は多くても二点である。
+しかし全ての特異曲線が有理で本数は二以上なので、$N\ge2$ より
+$N=2,\ p=6$ が必要となり矛盾する。
+これで全ての場合が除かれた。種数は $6-a$ だから最後の主張を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-split-leaf-order}
+定理\ref{thm:sixfold-lc-rigidity}の未決集合 $\mathcal E$ では、
+$Z_i$ の第一係数を $a_i$ と書くと、一般葉の閉包の第一係数は
+\[
+                         \sum_i |u_i|a_i\ge2
+\]
+を満たす。
+\end{corollary}
+\begin{proof}
+不等式の左辺を $d$ とすれば、定理\ref{thm:sixfold-split-lattice}と
+定理\ref{thm:sixfold-split-kummer}の証明により、一般の
+$\mathcal A_{p,H}$ で切った平面五次曲線の正規化上での $F$ の次数は
+$d$ である。$d=1$ ならこの曲線は有理で節点は六個であり、
+全ての $a_i$ が正なので非零二重留数の台は方向空間で一本の直線となる。
+これは定理\ref{thm:sixfold-split-veronese}に反する。
+\end{proof}

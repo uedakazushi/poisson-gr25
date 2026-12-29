@@ -1,8 +1,14 @@
 # 六様体の再現手順
 
-2026-12-15 / v0.103
+2026-12-30 / v0.104
 
-[第一係数一の数値条件](../../notes/sixfold_split_cost.md) はリポジトリの直下で次のように検算する。Python 標準ライブラリで二式に適合する順不同三組を列挙し、出力が四行になることと各行を照合する。幾何学的な導出および実現可能性はこの検算の対象外である。
+[割線型からの延長](../../notes/sixfold_cut_mixed.md) の Jacobi の全係数の線形包の次元12と二つの Pfaffian 恒等式は、以下で検算する。
+
+~~~sh
+python scripts/verify_sixfold_cut_secant.py
+~~~
+
+[第一係数一の数値条件](../../notes/sixfold_split_cost.md) はリポジトリの直下で次のように検算する。Python 標準ライブラリで四組、指数7,5,9,11、水平係数の絶対値と第二の切断での全不適合を検算する。必要条件の幾何学的な導出は原稿による。
 
 ~~~sh
 python scripts/verify_sixfold_split_cost.py

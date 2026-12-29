@@ -1,0 +1,68 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.104
+\subsection{割線型の全延長と同じ因子を持つ二直線}
+\label{subsec:sixfold-cut-secant}
+
+\begin{theorem}\label{thm:sixfold-cut-secant}
+定理\ref{thm:fivefold-fixed-001-secant}の表示の一般点を固定する。
+六様体への全延長スキームは二本のアフィン直線の通常交叉
+\[
+      A=2tc+i b+j d,\qquad j(i+\alpha)=0,\qquad \Gamma_A
+\]
+である。各直線上でただ一点が一般階数四を持ち、他は全て一般階数六である。
+後者は全て同じ退化因子を持ち、五様体を忘れ、自己同型と非零倍を許しても
+異なる点は互いに同値でない。
+\end{theorem}
+\begin{proof}
+$b,c,d$ は五様体の根ベクトルであり、根基の基底はここでは $e_5$ とする。
+$\mathfrak z_\sigma=\langle b,d\rangle$ として
+系\ref{cor:sixfold-cut-mixed-affine}の一次方程式を使うと、
+$A$ は表示の通りとなる。ここまでスキームとして一次消去できる。
+正の重みの項は $L_{v e_1+w e_2}+sK_*$ を調べればよい。
+実際、命題\ref{prop:sixfold-cut-mixed-positive}の証明によれば
+各 $A$ で重み一の式の核の非零元は
+$\im(B\Omega^{-1})=\langle e_1,e_2\rangle$ に属する。
+以下では各 $A$ で核が零になるので、全四列の階数が四であることから
+局所的には四変数を全て消去できる。
+
+定理\ref{thm:sixfold-cut-sp}の大セルで Jacobi の係数を比較する。
+全パラメータに関する二次式の線形包は次の十二式の張る空間に一致する。
+\[
+\begin{gathered}
+ \alpha q-\beta p,\quad j(i+\alpha),\quad
+ \alpha v,\quad(\alpha+3g)w,\quad(2\beta+3l)v,\quad
+ (\beta+3j-3l)w,\\
+ jw-4tv,\quad gv,\quad iv,\quad vw,\\
+ (4\alpha+3i-6g)s-3w^2,\qquad(2\beta+3j-6l)s-3v^2 .
+\end{gathered}
+\]
+従って $\alpha(\alpha+3g)\ne0$ なら重み一の核は零である。
+$j=0$ では $\beta\ne3l$、$i=-\alpha$ では $\alpha\ne6g$ により $s=0$ となる。
+
+次に $q_{\mathrm{vec}}=(1,x,y,z),\ w_{\mathrm{vec}}=(0,L,m,n)$ として
+$h=m+xn-zL$ と置く。$\alpha q=\beta p$ の下で、$6\Gamma_A$ の
+座標順 $(x,y,z,L,m,n)$ での Pfaffian は
+\[
+ -72\alpha z^2(yn-zm)^2 h\cdot
+ \begin{cases}
+ -4\alpha\beta-3\alpha l+3\beta g-(2\beta+3l)i& (j=0),\\
+ (3g-2\alpha)(\beta+j)& (i=-\alpha).
+ \end{cases}
+\]
+以上の二つの係数比較は \path{scripts/verify_sixfold_cut_secant.py} で再現できる。
+二つの一次式は一般に傾きが非零で交点で消えない。
+消える点でも制限により一般階数は四以上である。
+このチャートの座標から通常の大セルへの変換は定数 Jacobian を持ち、
+$z,yn-zm,h$ は順に $p_{45},p_{34},\ell$ の表示である。
+従って一般階数六の場合の因子は
+\[
+                        2Z(p_{45})+2Z(p_{34})+Y .
+\]
+各一次切断は既約で $Y$ だけが重複度一である。よって二つの延長の同型は
+$Y$ を保ち、制限上は定理\ref{thm:fivefold-fixed-001-secant}の全 $H$ 安定化群に属する。
+この群では倍率は一であり、$S$ と $\exp\langle b,d\rangle$ は表示中の
+$r,B,\xi,A$ を保つ。切断を保つ射影変換の制限は忠実である。
+実際、交代形式の根基とその商への作用、および根基へのせん断は
+等方二平面への作用から全体スカラーを除き決まる。
+従って各延長が個別に固定されるので主張を得る。
+\end{proof}

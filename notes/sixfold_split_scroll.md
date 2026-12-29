@@ -1,10 +1,10 @@
 # 一般点を通る直線の五次曲面と非零二重留数
 
-2026-12-15 / v0.103
+2026-12-30 / v0.104
 
 [孤立安定軌道](sixfold_lc_rigidity.md) のうち、一般階数六、既約被約な退化因子 \(D\)、対数的標準、不正則数零、
 閉アフィン軌道、四次元特異成分の被約和の第一係数 \(a=6\) とする。
-以下は必要条件であり、各場合の存在や軌道の尽性は未決である。
+以下の四型はいずれも矛盾に至る。第一型では [超平面の鉛筆](../papers/sections/sixfold-split-pencil.tex) を除き、[節点曲線への降下と平滑化](../papers/sections/sixfold-split-veronese.tex) により開軌道性に反する。第二〜四型では [導手の分岐点数](../papers/sections/sixfold-split-ends.tex) が [第三 Chern 指標](sixfold_split_cost.md) の等式に反する。
 
 ## 非零二重留数の台
 
