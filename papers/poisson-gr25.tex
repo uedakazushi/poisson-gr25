@@ -1,4 +1,4 @@
-% 2026-12-30 / v0.104
+% 2026-12-30 / v0.105
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月30日\quad v0.104}
+\date{2026年12月30日\quad v0.105}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -278,6 +278,8 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 二つの半正定値行列の共通核から求める。
 定理\ref{thm:sixfold-split-cost}の第三 Chern 指標と平面の鉛筆、線織面上の導手を用い、
 定理\ref{thm:sixfold-split-ends}で特異台の第一係数を二以上五以下に制限する。
+第一係数が二なら定理\ref{thm:sixfold-split-degree-two}により、
+一般の方向空間で特異曲線が交わる二直線となり、五つの特殊点の型も決まる。
 定理\ref{thm:sixfold-prime-unique}は平面切断と随伴公式から
 既約被約な対数的標準退化因子に対する一意復元を与える。
 その解消の不正則数が正なら、
@@ -1253,6 +1255,7 @@ $\h$の2平面$\mathfrak a$を、非零の整数指標が$\mathfrak a$上で恒�
 \input{sections/fourfold-euler-support}
 \input{sections/fourfold-euler-six}
 \input{sections/fourfold-euler-six-orbits}
+\input{sections/fourfold-euler-six-intersection}
 \input{sections/fourfold-affine-compression}
 \input{sections/fourfold-affine-escapes}
 \input{sections/fourfold-affine-arcs}
@@ -1347,6 +1350,7 @@ $C^{b\rho}_{15}$ の定数交叉は六次超曲面であり、その全正規化
 三次元二次超曲面への射影を固定した全持上げを有限射と安定化 Lie 代数に帰着する。
 定理\ref{thm:fivefold-fixed-001-reduction}では残る一般点の同時冪零性を示す。
 定理\ref{thm:fivefold-fixed-001-secant}で割線型を一つの十六次元成分で尽くす。
+さらに系\ref{cor:fivefold-fixed-001-last}で未知成分の候補を一次元の階数一型に絞る。
 第十九固定平面では定理\ref{thm:fivefold-fixed-111}、\ref{thm:fivefold-fixed-111-quartic}、
 \ref{thm:fivefold-fixed-111-zero}で正の層の二成分と非正の層の一成分を得て尽性を示す。
 第九十平面の残る定数交叉は定理\ref{thm:fivefold-plane-values}、\ref{thm:fivefold-plane-closed}で決定する。
@@ -2409,6 +2413,8 @@ $q_*$ での形式枝を少なくとも一つ与える。
 \input{sections/fivefold-fixed-001-finite}
 \input{sections/fivefold-fixed-001-reduction}
 \input{sections/fivefold-fixed-001-secant}
+\input{sections/fivefold-fixed-001-tangent}
+\input{sections/fivefold-fixed-001-ranktwo}
 \input{sections/fivefold-qstar-open-pencil}
 \input{sections/fivefold-e-resonance}
 \input{sections/fivefold-f-jordan-local}
@@ -2933,6 +2939,8 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-split-pencil}
 \input{sections/sixfold-split-veronese}
 \input{sections/sixfold-split-ends}
+\input{sections/sixfold-split-double-conic}
+\input{sections/sixfold-split-two-lines}
 \input{sections/sixfold-heisenberg-singular}
 \input{sections/pure-twenty}
 \input{sections/pure-exhaustiveness}

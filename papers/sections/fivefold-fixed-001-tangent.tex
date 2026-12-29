@@ -1,0 +1,181 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.105
+\subsection{第二十固定平面の接線型が入る二つの成分}
+\label{subsec:fivefold-fixed-001-tangent}
+
+第\ref{subsec:fivefold-fixed-001-secant}小節の二次曲線に接する直線は
+すべて $\PP\mathfrak m$、$\mathfrak m=\langle c,d\rangle$ に共役である。
+以下、同小節のチャートと基底を使う。
+
+\begin{theorem}\label{thm:fivefold-fixed-001-tangent}
+第二十固定平面で $B\ne0$、$\mathfrak z_\sigma$ が
+$\mathfrak m$ に共役なすべての解は、次の二族の $G$ 飽和に入る。
+$t\ne0$ とし、$r,s,j,k,t,g,l$ を自由に動かす。
+$f=\pm t$ に応じて表示を $\pi_\pm$ とする。
+\begin{equation}\label{eq:fivefold-fixed-001-tangent}
+\begin{aligned}
+ (\pi_{12},\pi_{13})&=(r-sC,\,jk/f-2jC),\\
+ (\pi_{14},\pi_{15})&=((2j/3-l)D-sR,\,(t+f)D-(4j/3+l)R),\\
+ (\pi_{23},\pi_{24},\pi_{25})
+   &=(k-2fC,\,((f-3t)/6-g)D,\,((3t-5f)/6-g)R),\\
+ (\pi_{34},\pi_{35},\pi_{45})&=((f-t)R,\,0,\,0).
+\end{aligned}
+\end{equation}
+どちらも $G$ 飽和の被約閉包は十五次元の既約多様体であり、
+各々次の成分に真に含まれる。
+\[
+   \overline{G\{\pi_-\}}_{\mathrm{red}}\ \subsetneq\ C^{\mathrm{sec}}_{16},
+   \qquad
+   \overline{G\{\pi_+\}}_{\mathrm{red}}\ \subsetneq\ Z_0.
+\]
+従って接線型から新たな全 Poisson 成分は生じない。
+\end{theorem}
+
+\begin{proof}
+\paragraph{両作用の核。}
+定理\ref{thm:fivefold-fixed-001-finite}により、
+$(r_{\mathrm{Lie}},B)$ には $c,d$ で消える条件を課す。
+ここでは双ベクトルのパラメータ $r$ と区別するため
+$\wedge^2\mathfrak s$ の元を $r_{\mathrm{Lie}}$ と書く。
+二作用を縦に重ねた階数は三十九であり、核を次で与える。
+$B=tB_0+v(E_{14}-E_{41})\Omega$ とし、
+$r_{\mathrm{Lie}}$ の非零を許す位置を次の通りとする。
+\[
+\begin{array}{c|rrrrrrr}
+ ab&01&02&03&04&05&06&12\\\hline
+ (r_{\mathrm{Lie}})_{ab}&r&-j+2h&s&u&-f&j&-f/2\\[2pt]
+ ab&13&14&15&16&34&46&\\\hline
+ (r_{\mathrm{Lie}})_{ab}&h&k&n/2&m&f&n&
+\end{array}
+\]
+有限射の方程式、すなわち $\xi=-\partial r_{\mathrm{Lie}}/6$ での
+二次式の線形包から
+\[
+\begin{aligned}
+ 0&=v^2=n^2=jn+f^2-t^2=sn-4hf,\\
+ 0&=2tm-tf-2vk+jn=2um+uf-2jk
+\end{aligned}
+\]
+を得る。従って複素点で $v=n=0$、$t\ne0$、
+$f=\pm t,\ h=0,\ m=f/2,\ u=jk/f$ である。
+代入すると二次式はすべて消える。
+$\eta=gc+ld$ を加え、第\ref{subsec:fivefold-fixed-001-secant}小節の
+作用場と $\Psi_{B_0}$ を使えば式\eqref{eq:fivefold-fixed-001-tangent}を得る。
+
+\paragraph{次元。}
+標本 $(r,s,j,k,t,g,l)=(2,3,5,7,1,13,11)$ で
+$(r_{\mathrm{Lie}},B)$ の $\mathfrak s$ 作用の階数は両符号とも八である。
+よって $\mathfrak z_\sigma=\mathfrak m$ は両族で開稠密である。
+$G,H$ 軌道次元はそれぞれ十二、十三で、
+$G$ の作用列に表示の七微分を加えた階数は十五である。
+一方、$G$ での $\mathfrak m$ と $S$ の同時正規化群には
+$S$ と $\operatorname{Sp}(V)$ の上三角旗
+$\C e_1\subset L_0$ の安定化群がある。
+これは七次元の連結群である。二族の和は
+$\mathfrak m$ で消える $(r_{\mathrm{Lie}},B)$、$B\ne0$ と
+$\eta\in\mathfrak m$ で定義されるからこの群は各族を保つ。
+従って飽和の次元は $15+7-7=15$ 以下となり、等号を得る。
+
+\paragraph{二つの階数一直線の合流。}
+負符号では、定理\ref{thm:fivefold-fixed-001-secant}の
+$(\alpha,\beta,p,q,t,u,g,l)$ に次を代入する。
+\[
+\begin{gathered}
+ x=2t/z-j,\qquad y=2t/z+j-sz,\qquad a=k/z^3,\\
+      (x,y,a,ay/x,t/z,r/z-a-ay/x,g/z,l-g/z).
+\end{gathered}
+\]
+$z$ は一変数であり、$\alpha q=\beta p$ は恒等的である。
+$L_0$ 上の変換 $\left(\begin{smallmatrix}1&1\\0&z\end{smallmatrix}\right)$
+と双対上の逆転置で押し出す。
+チャートの変換は
+\[
+  (A,B',C,D,R)\longmapsto
+   (A+2B'+C,\,z(B'+C),\,z^2C,\,D+R,\,zR)
+\]
+である。押出しの全係数は $z=0$ で正則であり、
+この値が式\eqref{eq:fivefold-fixed-001-tangent}の $\pi_-$ である。
+実際、最初の二係数は
+$r+szB'-sC$ と $2jzB'-2jC+rz+k(-2j+sz)/(2t-jz)$ となる。
+従って負符号の包含が従う。
+
+\paragraph{トーラス固定点への三次の曲線。}
+正符号では
+$(r,s,j,k,t,g,l)=(1,-2,0,0,1,2/3,1)$ の点を $P_0$ とする。
+次の Euler 係数で $P(z)=\sum_{i=0}^3 z^i P_i$ を定める。
+\[
+\begin{aligned}
+ P_0&=E_{55}-E_{104}-2E_{115}
+     +(E_{116}-E_{118}-E_{121})/2+2E_{119}+E_{124},\\
+ P_1&=E_{19}+4E_{44}-E_{45}-2E_{52}-E_{62}-8E_{74}\\
+    &\qquad{}-2E_{77}-8E_{81}-4E_{86}-4E_{92}+E_{93},\\
+ P_2&=-16E_{10}+32E_{15}-16E_{49}+16E_{56},\qquad P_3=64E_{13}.
+\end{aligned}
+\]
+全七係数で $\sum_{i+j=n}[P_i,P_j]=0$ となる。
+さらに
+\[
+ L=\begin{pmatrix}
+ 1&-1&0&1/8&-1/8\\
+ 0&0&0&-1/8&-1/8\\
+ 0&0&1&0&0\\
+ 0&0&0&1/2&-1/2\\
+ 4&4&0&0&0
+ \end{pmatrix}
+ \quad\text{で}\quad
+ L^*P(1)=8C_a+\tfrac65 C_b-2C_c+16E_{77}.
+\]
+従って定理\ref{thm:fivefold-three-components}の第七直線の記述から
+$P(1)\in Z_0$ である。$P(1)$ と $P(0)$ の両方で全百二十六方向の
+Jacobi 微分は階数百十となる。
+$Z_0$ が十六次元であるため、まず $P(1)$ は全スキームの正則点であり、
+これを通る既約な曲線 $P(z)$ は $Z_0$ に含まれる。
+次に $P(0)$ も同じ理由で正則であり、これを通る正符号の既約族全体が
+$Z_0$ に含まれる。$G$ 不変性から飽和についても従う。
+また $Z_0$ と $C^{\mathrm{sec}}_{16}$ は異なるので、
+正符号の飽和閉包は負符号のものとは異なる。
+
+\path{scripts/verify_fivefold_fixed_001_tangent.py} は二次式の所属、
+両表示、作用と族の微分、負符号の押出しの極限、正符号の曲線の全恒等式、
+両端の接階数と引戻しを有理数体上で検証する。
+\end{proof}
+
+\begin{proposition}\label{prop:fivefold-fixed-001-tangent-orbits}
+式\eqref{eq:fivefold-fixed-001-tangent}において
+\[
+      s_0=s-j^2/(2f),\qquad l_0=l-jg/f,\qquad r_0=r-sk/(2f)
+\]
+とする。$r_0s_0l_0\ne0$ かつ $G,H$ 軌道次元が $12,13$ の開集合では
+全安定化群は両群とも $S\times\exp\mathfrak m$ である。
+符号の一致と
+\[
+             \frac gt,\qquad \frac{l_0^2}{t s_0},\qquad
+             \frac{r_0}{t l_0}
+\]
+の一致が $G$ 同型の必要十分条件である。
+$H$ 同型では符号と最初の二量だけを用いる。
+\end{proposition}
+
+\begin{proof}
+指定開で安定化群の単位成分は $S\times\exp\mathfrak m$ である。
+従って同型を与える元は $S$ と $\exp\mathfrak m$ をともに正規化する。
+前者から根基と補空間を保ち、後者から $L_0$ と
+唯一の階数一直線の像 $\C e_1$ を保つ。
+よって定理の証明の七次元群で尽き、特に符号を保つ。
+
+$\exp(vb)$ による押出しは $(r,k)$ に $v(s,2f)$ を加える。
+$L_0$ 上の変換 $\left(\begin{smallmatrix}1&w\\0&1\end{smallmatrix}\right)$ は
+\[
+ (r,s,j,l)\longmapsto
+ (r+wjk/f+w^2k,\ s+2wj+2fw^2,\ j+2fw,\ l+2gw)
+\]
+で作用する。従って順に $v=-k/(2f),\ w=-j/(2f)$ とすれば
+$j=k=0$ に一意に正規化され、残る係数が $r_0,s_0,l_0,t,g$ となる。
+対角 $(x,y,x^{-1},y^{-1})$ と倍率 $\lambda$ によるこれらの乗数は
+$\lambda(x^3y,x^3/y,x^2,xy,xy)$ である。
+よって三量は対角で不変であり、倍率は最後にだけ逆数で作用する。
+必要なら倍率で最後の量を合わせ、$x^2=l'_0/l_0$ と
+$xy=t'/t$ を解くと残りも一致する。
+自己同型なら $\lambda=1,\ x=y=\pm1$ に限られ、
+符号は根基の倍率に吸収される。
+\end{proof}
