@@ -1,0 +1,131 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.106
+\subsection{接線型からの二本の延長直線と特殊ファイバー}
+\label{subsec:sixfold-cut-tangent}
+
+\begin{theorem}\label{thm:sixfold-cut-tangent}
+式\eqref{eq:fivefold-fixed-001-tangent}の各符号で、
+命題\ref{prop:fivefold-fixed-001-tangent-orbits}の変換により
+$j=k=0$ としておく。$f=\pm t$、$t\ne0$ とする。
+一般の五様体の点に対する六様体への全延長スキームは
+\[
+     \Gamma_A,\qquad A=ic+Jd,\qquad i\in\{0,2f\},\quad J\in\C
+\]
+という互いに交わらない二本の被約直線である。
+切断を保つ自己同型と非零倍の下で異なる点は同値でない。
+正符号では全て一般階数四である。
+負符号では各直線の一点ずつが一般階数四で、残りは全て一般階数六である。
+この最大階数の部分は同じ退化因子
+\[
+                 2Z(p_{35})+2Z(p_{34})+Y
+\]
+を持ち、切断を忘れても異なる点は同値でない。
+\end{theorem}
+
+\begin{proof}
+特殊化も追えるよう、まず五様体のすべてのパラメータで式を求める。
+$H_0=\operatorname{diag}(1,-1,-1,1)$ とする。
+$\partial r_{\mathrm{Lie}}=-2fc$ で
+$\xi=(g+f/3)c+ld$ である。
+$\mathfrak z_\sigma$ は $\langle c,d,H_0\rangle$ に含まれる。
+実際、$(r_{\mathrm{Lie}},B)$ への無限小作用の行列で、
+第\ref{subsec:fivefold-fixed-001-tangent}小節の零始まりの番号を使い
+行 $1,4,6,7,11,12,14$ と列 $2,3,4,5,7,8,9$ を取ると
+行列式は $-16f^7$ で、同じ行で $c,d,H_0$ の作用は消える。
+従って系\ref{cor:sixfold-cut-mixed-affine}の一次式により
+\[
+    A=ic+Jd+hH_0,\qquad
+    \Gamma_A+L_{ve_1+we_2+ae_3+be_4}+u K_*
+\]
+だけを調べればスキームとして十分である。
+
+大セルの Jacobi 二次式の線形包に $ta,tb$ が入るので $a=b=0$ とする。
+この後の二次式の線形包は、両符号に共通の
+\[
+\begin{gathered}
+   i(i-2f),\qquad h\cdot(h,i-2f,J,r,s,l,v,w,u),\\
+   lv+sw,\qquad(i+2t)v-Jw,\qquad w^2,\\
+   (3i-6g-2f)u-3vw,\qquad (J-2l)u-v^2
+\end{gathered}
+\]
+と次の各行の式で張られる。
+\[
+\begin{array}{c|l}
+ f=-t& tw,\quad gw,\quad lw,\quad iw,\quad (3g-i)v+Jw\\
+ f=t& (2t-i)w,\quad (6g+i)w,\quad iv-Jw+lw,\quad (6g-i)v+Jw
+\end{array}
+\]
+特に $l\ne0$、$3g\notin\{-2t,-t,t,2t\}$ なら
+各直線で順に $h=w=v=u=0$ を得る。五様体の一般階数は
+$l\ne0$ なら四である。実際、第一から第四座標の Pfaffian の $CD$ の係数が
+$2fl$ である。
+
+第\ref{subsec:sixfold-cut-secant}小節の座標で $6\Gamma_{ic+Jd}$ の
+Pfaffian は、正符号なら恒等的に零であり、負符号なら
+\[
+    144t\, y^2(yn-zm)^2(m+xn-zL)\big((4t-3g)J+3li\big)
+\]
+となる。ここまでの行列式、二次式の線形包、Pfaffian は
+\path{scripts/verify_sixfold_cut_tangent.py} で直接検証できる。
+よって $4t\ne3g$ のとき負符号では各直線で一点ずつでのみ
+一般階数が四に落ちる。最大階数なら $y=p_{35}$ の表示から所望の因子を得る。
+
+命題\ref{prop:fivefold-fixed-001-tangent-orbits}により
+切断を保つ同型の候補は倍率一で $S\times\exp\langle c,d\rangle$ に限られる。
+これは $r_{\mathrm{Lie}},B,\xi,A$ の全てを保つので各延長を固定する。
+また負符号の最大階数の場合、$Y$ は唯一の重複度一の成分であるため、
+定理\ref{thm:sixfold-cut-secant}と同様に切断を忘れても結論は変わらない。
+\end{proof}
+
+\begin{corollary}\label{cor:sixfold-cut-tangent-special}
+同じ正規形で $t\ne0$ のすべての特殊ファイバーは次の通りである。
+まず $h=0$ の部分を取る。二直線のそれぞれで、以下の例外を除けば
+$v=w=u=0$ である。
+\begin{enumerate}
+\item $3i=6g+2f$ なら、次の項の場合を除き
+$v=w=0,\ (J-2l)u=0$ となる。
+\item $f=-t,\ i=-2t,\ 3g=-2t,\ l=0$ なら
+$w=0,\ Ju=v^2$ という二次錐になる。
+\item $f=t,\ i=2t,\ 3g=-t,\ l^2+2ts=0$ なら
+$u=0,\ v=lw/(2t),\ w^2=(J-2l)w=0$ となる。
+\end{enumerate}
+さらに $i=2f,\ r=s=l=0$ のときだけ
+$h^2=hJ=hv=hw=hu=0$ を満たす変数 $h$ を加える。
+\end{corollary}
+\begin{proof}
+$i(i-2f)=0$ は二つに分離する。
+負符号では $w=0$ なので $(i+2t)v=(3g-i)v=lv=0$ が残る。
+正符号では $i=0$ なら $w=v=0$ であり、
+$i=2t$ なら $4tv=Jw$ と $(2l-J)w=0$ から $v=lw/(2t)$ となる。
+よって $(3g+t)w=(l^2+2ts)w=0$ であり、$w^2=0$ を使うと
+残りは表示の通りである。$h$ の条件も共通式から直ちに従う。
+\end{proof}
+
+\begin{proposition}\label{prop:sixfold-cut-tangent-ranks}
+さらに全係数を $t$ で割り $t=1$ とする。
+複素点での延長のうち一般階数が四以下のものは
+$h=w=0$ と次の表の各行の式の消滅で尽きる。
+表には延長に必要な条件も含めている。
+\[
+\begin{array}{cc|l}
+ f&i&\text{消滅式}\\ \hline
+ -1& 0&(3g-4)J,\quad(3g-1)u,\quad lu,\quad Ju,\quad v\\
+ -1&-2&(3g-4)J+6l,\quad v,\quad u\\
+  1& 0&(3g+1)u,\quad lu,\quad Ju,\quad v\\
+  1& 2&v,\quad u
+\end{array}
+\]
+一般階数二は第一行の $r=3g-4=l=J=v=u=0$ に限り、逆も成り立つ。
+特に正符号でも特殊ファイバーでは一般階数六の延長が生じる。
+\end{proposition}
+\begin{proof}
+複素点では $h=w=0$ である。これを代入した延長の式に、
+六行または四行の主小行列の Pfaffian のチャート単項式に関する
+全係数を加える。変数順 $(r,s,g,l,J,v,u)$ の辞書式順序で
+被約 Gröbner 基底を取ると、前者では表の各行を首項係数一にしたもの、
+後者では第一行で $(r,g-4/3,l,J,v,u)$、他で $(1)$ となる。
+この検証も \path{scripts/verify_sixfold_cut_tangent.py} に含めた。
+五様体の $\pi_{23}=-2fC$ から階数零はない。
+例えば $f=1,\ i=2,\ 3g=2,\ J=2l$ では $u\ne0$ とでき、
+表の最終行に入らないので一般階数六である。
+\end{proof}

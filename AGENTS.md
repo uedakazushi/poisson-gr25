@@ -1,8 +1,8 @@
 # poisson-gr25 の作業・保存指示
 
-2026-12-30 / v0.105
+2026-12-30 / v0.106
 
-六様体の未決の有限集合で [第一係数が2なら方向曲面の特異点の型は一通り](notes/sixfold_split_degree_two.md) で、一般葉の方向曲線は滑らかな種数1の四次曲線となる。五様体では第20固定平面の [接線型](notes/fivefold_fixed_001_tangent.md) を既知成分に帰属させ、[一次元の階数二型](notes/fivefold_fixed_001_ranktwo.md) も未知成分の候補から除いた。四様体では [支持六次元での三次・四次の九次元成分の通常交叉](notes/fourfold_euler_six_intersection.md) は正則な既約八次元因子である。
+六様体では [旗多様体への持上げで第一係数2を排除した](notes/sixfold_split_flag.md)。五様体の第20固定平面では [接線型の両符号](notes/fivefold_fixed_001_tangent.md) の一般点の [全延長は交わらない二直線](notes/sixfold_cut_tangent.md) である。未知成分の候補は指標自明の場合 [一次元の階数一型](notes/fivefold_fixed_001_ranktwo.md) に絞った。四様体では [支持六次元での九次元二成分の通常交叉](notes/fourfold_euler_six_intersection.md) を決定した。
 
 **研究の主軸は六様体 Gr(2,5) の構造定理と完全分類である。** 持上げ、混合条件、退化因子による共通構成と尽性を優先する。五様体の完了を待たない。 [研究方針](00_research_plan.md) の目安は六様体50%、五様体30%、制限・延長10%、四様体の公表準備10%。未知成分を許す範囲と一般化可能な原理を明記する。
 
@@ -14,7 +14,7 @@
 
 **六様体の [正則な留数を持つ全構造を四族で分類した](notes/sixfold_normal_bring.md)。** 一般階数六、退化因子が既約被約で対数的標準なら、解消の不正則数が正であることと全二重留数が零であることは同値である。不正則数が正の場合、正規なら Bring、非正規なら [楕円型三族](notes/sixfold_linear_leaves.md) の尖点外となる。トーラス対称性や軌道の閉性は仮定しない。正規な場合は特異台から平面族を取り出して Heisenberg 対称性を証明した。一般の有理斉次多様体でも Picard 数一なら正則留数から軌道閉性を導ける。
 
-**未決の有限集合** では、[特異台の第一 Schubert 係数は2以上5以下](notes/sixfold_split_cost.md) である。[第一係数2](notes/sixfold_split_degree_two.md) なら、特異方向は交わる二直線であり、二重留数の整数係数の絶対値は全て2、第二係数は5以下となる。次は方向空間で得た五次式とカシミール関数を同時に大域化できるか調べる。零錐、低階数、対数的標準でない因子の尽性も残る。
+**未決の有限集合** では特異台の第一 Schubert 係数は3〜5に限る。[第三 Chern 指標と二つの切断](notes/sixfold_split_cost.md) で両端を除き、[第一係数2で残った一つの局所型](notes/sixfold_split_degree_two.md) は [旗多様体での正則性と射影先の階数](notes/sixfold_split_flag.md) に矛盾する。次は第一係数3〜5で特異方向の形と一般葉を調べる。零錐、低階数、対数的標準でない因子の尽性も残る。
 
 五様体の [第20固定平面での有限射と冪零性](notes/fivefold_fixed_001_finite.md) により、一般点の極大トーラスがこの平面を与え指標自明なら、補正 B は非零で平方零、水平射影の安定化 Lie 代数は非零で全データが同時に零へ退化する。[混合補正を持つ延長](notes/sixfold_cut_mixed.md) では一般階数六の二つの非同値な延長を持つ族を得た。四様体の [Euler 支持六次元](notes/fourfold_euler_six.md) は七つの支持軌道に分かれ、全て一般階数四である。
 

@@ -1,10 +1,10 @@
 # 特異曲線の Jacobian スキームと第三 Chern 指標
 
-2026-12-30 / v0.105
+2026-12-30 / v0.106
 
-[第一係数2での方向曲面と一般葉](sixfold_split_degree_two.md) を制限した。特異方向は交わる二直線で、第二係数は5以下、一般葉の閉包の類は特異台の2倍となる。実現性は未決である。
+[第一係数2での方向曲面と一般葉](sixfold_split_degree_two.md) を一つの型に絞り、[旗多様体上で排除した](sixfold_split_flag.md)。
 
-[孤立安定軌道](sixfold_lc_rigidity.md) の候補について、$X=\operatorname{Gr}(2,5)$、$D$ は既約、一般階数六、対数的標準、$q=0$ とする。特異台の第一 Schubert 係数は **2以上5以下** であり、一般の点とそれを含む一般の超平面を指定して得る平面切断の正規化の種数は1〜4となる。[上下界の証明](../papers/sections/sixfold-split-ends.tex) を参照。これらの数値範囲での存在は主張しない。
+[孤立安定軌道](sixfold_lc_rigidity.md) の候補について、$X=\operatorname{Gr}(2,5)$、$D$ は既約、一般階数六、対数的標準、$q=0$ とする。特異台の第一 Schubert 係数は **3以上5以下** であり、一般の点とそれを含む一般の超平面を指定して得る平面切断の正規化の種数は1〜3となる。[両端の排除](../papers/sections/sixfold-split-ends.tex) と [第一係数2の排除](../papers/sections/sixfold-split-flag.tex) を参照。これらの数値範囲での存在は主張しない。
 
 ## 二つの切断に共通する式
 

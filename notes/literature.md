@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-30 / v0.104。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-30 / v0.106。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 旗多様体の相対次元一の射と水平持上げ
+
+[Pym, arXiv:1701.08852v1](https://arxiv.org/pdf/1701.08852v1) の Exercise 2.11 の直後（19頁）、Exercise 3.11（36〜37頁）と第5節を確認した。射影直線束上の Poisson 構造を底の Poisson 構造と Poisson 加群から構成する原理、特に曲面上で退化因子に沿って極を持つ平坦接続から正則な水平持上げを得る構成は先行する。Pym が参照する Polishchuk, *Algebraic geometry of Poisson brackets*, §6 はこの比較では二次資料経由である。[Gualtieri–Pym, arXiv:1203.4293v1](https://arxiv.org/pdf/1203.4293v1) の §4.1 は平坦 Poisson 接続を定義し、§4.2 は可逆な Poisson 加群から双対直線束の全空間への括弧を与える。
+
+[本稿の持上げ](../papers/sections/sixfold-split-flag.tex) では、相対次元一の滑らかな射と指定した関数の比から出発する。必要な正則性を、相対微分の零因子と底の逆形式の留数によって、底が任意偶数次元のときに判定する十分条件を証明した。さらに点と直線の旗で、別の射影の余接核が各方向空間の有理関数の安定化 Lie 代数に入ることを使う。底の開集合に縮めるのはこの別の射影に関してであり、もとの射影直線束全体で正則な平坦接続を得たとは限らない。この照合で持上げそのものの新規性は主張しない。
 
 ## 余次元二の特異台と第三 Chern 指標
 

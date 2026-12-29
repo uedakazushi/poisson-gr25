@@ -1,4 +1,4 @@
-% 2026-12-30 / v0.105
+% 2026-12-30 / v0.106
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月30日\quad v0.105}
+\date{2026年12月30日\quad v0.106}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -280,6 +280,8 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 定理\ref{thm:sixfold-split-ends}で特異台の第一係数を二以上五以下に制限する。
 第一係数が二なら定理\ref{thm:sixfold-split-degree-two}により、
 一般の方向空間で特異曲線が交わる二直線となり、五つの特殊点の型も決まる。
+この場合を旗多様体への持上げと射影先の階数から除き、
+定理\ref{thm:sixfold-split-flag}で第一係数を三から五に絞る。
 定理\ref{thm:sixfold-prime-unique}は平面切断と随伴公式から
 既約被約な対数的標準退化因子に対する一意復元を与える。
 その解消の不正則数が正なら、
@@ -2854,6 +2856,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-cut-sp}
 \input{sections/sixfold-cut-mixed}
 \input{sections/sixfold-cut-secant}
+\input{sections/sixfold-cut-tangent}
 \input{sections/sixfold-sl2}
 \input{sections/sixfold-sl2-quotient}
 \input{sections/sixfold-cyclic-interior}
@@ -2941,6 +2944,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-split-ends}
 \input{sections/sixfold-split-double-conic}
 \input{sections/sixfold-split-two-lines}
+\input{sections/sixfold-split-flag}
 \input{sections/sixfold-heisenberg-singular}
 \input{sections/pure-twenty}
 \input{sections/pure-exhaustiveness}

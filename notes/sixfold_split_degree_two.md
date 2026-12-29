@@ -1,8 +1,8 @@
 # 特異台の第一係数が2のときの方向曲面と一般葉
 
-2026-12-30 / v0.105
+2026-12-30 / v0.106
 
-[未決の有限集合](sixfold_lc_rigidity.md) $\mathcal E$ の点を仮定する。すなわち $X=\operatorname{Gr}(2,5)$、一般階数六、退化因子 $D$ は既約被約で対数的標準、解消の不正則数零、アフィン軌道は閉である。四次元特異台 $Z$ の類を $a\sigma_2+b\sigma_{11}$ とする。[既知の上下界](sixfold_split_cost.md) は $2\le a\le5$ である。ここでは $a=2$ での必要条件を与える。存在や同型類の個数は未決である。
+[未決の有限集合](sixfold_lc_rigidity.md) $\mathcal E$ の点を仮定する。すなわち $X=\operatorname{Gr}(2,5)$、一般階数六、退化因子 $D$ は既約被約で対数的標準、解消の不正則数零、アフィン軌道は閉である。四次元特異台 $Z$ の類を $a\sigma_2+b\sigma_{11}$ とする。[既知の上下界](sixfold_split_cost.md) は $2\le a\le5$ である。ここでは $a=2$ での必要条件を与える。この条件から得た最後の型も [旗多様体への持上げ](sixfold_split_flag.md) により排除され、第一係数は3〜5となる。
 
 ## 結論
 
@@ -37,4 +37,4 @@ python3 scripts/verify_sixfold_split_two_lines.py
 
 [二次曲線](../scripts/verify_sixfold_split_double_conic.py) と [二直線](../scripts/verify_sixfold_split_two_lines.py) の検証器は有理数で候補を列挙する。局所方程式の変換、降下、葉の幾何は原稿で証明している。
 
-次は $f(p,v)=f(p+sv,v)$ と $F$ の降下を併用し、この五次式の係数が $p$ とともに動く条件を調べる。特に四次曲線を切る二次式の鉛筆が、同じ四次元の直線族から全ての一般点で生じる必要がある。方向曲面ごとの表示だけでは大域的な Poisson 構造を構成できない。
+二次式の比は方向空間に一意に延長する。これを使った [最後の排除](../papers/sections/sixfold-split-flag.tex) は、点を動かしたときの正則な Poisson 構造と方向空間での臨界点の両立不能性による。
