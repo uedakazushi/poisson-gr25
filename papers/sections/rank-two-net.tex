@@ -1,0 +1,427 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.110
+\subsection{一次中心に含まれる三次元空間}
+\label{subsec:rank-two-net}
+
+\begin{theorem}\label{thm:rank-two-net}
+$X=\Gr(2,V)$、$\dim V=5$ とする。一般階数二で
+$\mathfrak t_\pi=0$ なら、一次独立な Poisson 超平面が三つあるとき
+$\pi$ は Euler 族に属する。従って一次中心の次元は $0,1,2,5$ のいずれかである。
+\end{theorem}
+
+一次中心に含まれる三次元空間を $L\subset A=\wedge^2V^\vee$ とする。
+定理\ref{thm:rank-two-homogeneous-center}により、三つの一次式は
+錐上の発散零の持上げで消される。
+定理\ref{thm:global-tangent-fields}から、一点からの射影で
+一般点の葉の像の次元が二未満になることはない。
+以下、二つの補題の後に定理を証明する。
+
+\begin{lemma}\label{lem:rank-two-net-exterior}
+$\alpha\in\wedge^5 A$ が $\det L$ を外積因子に持つなら、
+定理の結論が成り立つか、三次元空間 $T^\vee\subset V^\vee$ により
+$L=\wedge^2 T^\vee$ と書ける。
+\end{lemma}
+\begin{proof}
+$\alpha=\det L\wedge\beta$ と書く。最高外積の生成元の選択は省略する。
+$\beta$ は七次元空間 $A/L$ の第二外冪に入り、
+階数二なら結論が成り立つ。一般の錐接空間では $\alpha$ の制限が非零なので
+三つの中心の微分は独立であり、その共通核に制限すると
+$\beta$ は階数二である。従って $\det L\wedge\beta^2$ は
+全ての錐接空間で消える。体積で双対化した三ベクトル
+$P\in\wedge^3 L^\perp$ の像は、全ての二平面 $U\subset V$ で
+$\wedge^3(\wedge^2(V/U))$ において零となる。
+実際、錐接空間は $U\wedge V$ である。
+
+$\beta$ の階数が四のとき $P$ は可分解で、その支持 $D$ は
+一般の $U$ で $U\wedge V$ と交わる。
+固定した $[b]\in\PP D$ に対し $b\in U\wedge V$ なら、
+$b$ が階数四のとき $U$ は $b$ の像の Lagrange 平面で三次元族、
+階数二のときその像に交わる四次元族である。
+従って六様体を覆うには $D$ の全ての元が可分解である。
+対応する二平面は共通直線を含むか、固定した三次元空間に入り、
+後者は一般の $U$ に交わらない。
+よって $D=v\wedge\ker h$、$h(v)=0$ である。
+$\alpha$ に現れる全ての一次式は $D$ を消す。
+$v\otimes h$ の錐上の作用場は $D$ に値を取るから、
+葉に接する非零大域場を得て矛盾する。
+
+階数六なら $P=r\wedge Q$ と書ける。
+ここで $r$ は $L^\perp$ 上の二形式 $\beta$ の根基の生成元であり、
+$Q$ は $L^\perp/\C r$ で階数六である。
+$Q$ を $\wedge^2((\wedge^2V)/\C r)$ の元と見る。
+$r$ が階数四なら射影後の消滅から $Q=0$ である。
+階数二なら $r=e_0\wedge e_1$、$V=Z\oplus T$、
+$Z=\langle e_0,e_1\rangle$ とし、$\dim T=3$ とする。
+このとき $Q$ は
+\[
+ \operatorname{Sym}^2 Z\otimes\wedge^2 T
+ \ +\ Z\otimes\det T
+ \quad\subset\quad
+ \wedge^2\big((Z\otimes T)\oplus\wedge^2 T\big)
+\]
+に入る。第二項の埋込みには $\det T\to T\otimes\wedge^2 T$ を用いる。
+
+この二つの線形計算を明記する。
+$r=e_0\wedge e_1$ または $e_0\wedge e_1+e_2\wedge e_3$ とし、
+三行五列行列による射影の第二外冪を $M$ とする。
+$e_0\wedge e_1$ を除く九個の座標基底 $b_i$ を取り、
+$\det(Mr,Mb_i,Mb_j)$、$i<j$ を一行とする。
+付属検算器 \texttt{verify\_rank\_two\_net.py} の七十行で
+整数行列の階数は順に $25,36$ である。
+前者では表示した十一個の独立な元が核に入る。
+実際、$Z$ が単射に写るとき、$Mr$ を法とした $Z\otimes T$ の像は
+$z\otimes t\mapsto a(t)z$ の形である。
+第一項は交代性で消え、第二項は
+$\det T$ の $a$ による縮約が $\wedge^2\ker a$ に入るため消える。
+これで全射影に対する主張を得る。
+
+第二項が零なら $P$ の支持は $\wedge^2 Z+Z\wedge T$ であり、
+$L=\wedge^2 T^\vee$ となる。非零なら第二項の $Z$ 方向を $e_0$ とする。
+$Q$ は根基を除いた $\beta$ の逆の非零定数倍である。
+実際、六次元での非退化二形式の平方の体積双対はその逆の定数倍となる。
+$Q$ で $(\wedge^2 T)^\vee$ を写すと像は $e_0\wedge T$ 全体である。
+対応する対角ブロックは零なのでこの像は $\beta$ に関して等方的であり、
+根基 $r$ を加えると $e_0\wedge V\subset L^\perp$ 全体が等方的である。
+一般の $U$ で錐接空間内の三つの微分の共通核は四次元であり、
+ここに制限した $\beta$ は階数二である。
+従って等方的な二平面 $e_0\wedge U$ は制限の核と非自明に交わる。
+この核が持上げの像だから、$[e_0]$ からの射影で $\pi$ は零に写り、
+定理\ref{thm:global-tangent-fields}に反する。
+\end{proof}
+
+\begin{lemma}\label{lem:rank-two-net-radical}
+$L$ の全ての元の根基が $0\ne e\in V$ を含むとする。
+$L$ が三次元空間の第二外冪でなければ、定理の結論が成り立つ。
+\end{lemma}
+\begin{proof}
+$V=\C e\oplus W$ と書き、錐の点を $\xi+e\wedge z$、
+$\xi\in\wedge^2 W$ は可分解、$z\in U=\operatorname{im}\xi$ と表す。
+$W$ に体積を固定し $\langle \xi,r\rangle=\xi\wedge r$ とする。
+$R\subset\wedge^2W$ を $L$ の零化空間とする。
+補題\ref{lem:rank-two-cubic}により $\ell\wedge\alpha=K(c_\ell)$ と書く。
+一般の $\ell$ が階数四なら $c_\ell$ は $e^3$ の倍数である。
+
+\paragraph{共通核上の二形式。}
+まず全ての $c_\ell$ が $e^3$ の倍数の場合を考える。
+$\alpha$ のうち $dz$ を含む項は $\det L$ を因子に持つ。
+残る五形式は $\wedge^2W$ の体積とあるベクトルとの縮約である。
+$\det L$ をくくった純水平な項もこの五形式に含める。
+一般点で $\alpha$ を三つの中心の微分の外積で割ると、
+共通核上に二形式を得る。その接ベクトルを $(r,u)=(\delta\xi,\delta z)$ とすると
+\[
+ r\in S=R\cap\xi^\perp,\qquad \xi\wedge u+r\wedge z=0 .
+\]
+二形式の値は、固定した $D\in\wedge^2 W$、
+$B:R\to W^\vee$、$C\in\wedge^2W^\vee$ により
+\[
+ \langle\xi,D\rangle+B(r_1)(u_2)-B(r_2)(u_1)+C(u_1,u_2)
+ \tag{*}
+\]
+となる。ただし第一項の表示では $R$ にも体積を取り、
+$r_1\wedge r_2$ が $\langle\xi,-\rangle|_R$ に対応するよう規格化する。
+実際、水平五形式は $\xi^\perp$ への制限で
+$\langle\xi,D\rangle$ 倍の体積を与え、この規格化は
+$\wedge^2 W\to L^\vee$ の三つの持上げと合わせた体積の規格化である。
+第一項は $S$ 上の交代形式として使う。
+$D\in R$ なら全ての $c_\ell$ が零で前補題が使える。
+$C=0$ なら階数二の二形式の核の水平像は高々一次元であるから、
+一点からの射影の条件より $C\ne0$ である。
+
+\paragraph{垂直変数の一次の条件。}
+二形式の平方が零である条件を、二つの持上げと垂直平面 $U$ の基底に課す。
+$z$ の二次項から $C^2=0$ である。
+実際、一般の $z\in W$ で $R\cap(z\wedge W)=0$ となる。
+$R$ の可分解元が真閉集合なら対応する二平面の合併は高々三次元であり、
+全て可分解なら $R=\wedge^2 W'$、$\dim W'=3$ である。
+もう一つの型 $R=v\wedge W$ は $L$ への仮定で除かれる。
+$\xi=z\wedge y$ とすると $S$ の二つの元から定まる $u_i\bmod U$ は
+$R\cap(z\wedge W)=0$ により独立である。
+
+$\iota_{\nu(r)}\operatorname{vol}_W=C\wedge B(r)$ と置く。
+$z$ の一次項から
+\[
+                \nu(r_1)\wedge r_2=\nu(r_2)\wedge r_1
+                \qquad(r_1,r_2\in R) .                 \tag{**}
+\]
+実際、一次項は $(C\wedge B(r_1))(\xi,u_2)-(C\wedge B(r_2))(\xi,u_1)$
+の定数倍なので、$\xi\wedge u_i=-r_i\wedge z$ より両辺と $z$ の外積が一致する。
+一般の $z$ を固定して $y$ を動かせば $S$ は $R$ の任意の二平面になるから
+この等式を得る。実際、$W/\C z\to R^\vee$、
+$y\mapsto\langle z\wedge y,-\rangle|_R$ は上の交わりが零なので同型である。
+
+\paragraph{定数項と大域場。}
+$K_0=\ker C$ とする。$C$、$B_i\wedge B_j$ に体積で対応する
+二ベクトルをそれぞれ $c,b_{ij}$ とし、$B_i=B(r_i)$ とする。
+$R$ の基底 $r_1,r_2,r_3$ に対し $z=0$ での条件は
+\[
+                cD=r_1 b_{23}+r_2 b_{31}+r_3 b_{12}
+               \pmod{\C q},                              \tag{***}
+\]
+ただし二ベクトルは $\langle\xi,-\rangle$ による一次式、
+$q=\langle\xi,\xi\rangle$ である。基底の体積による共通の非零定数は
+$D$ に吸収した。これは $(*)$ の混合項の二次小行列式を展開したものである。
+
+$\nu$ の像は $K_0$ に入る。$\nu=0$ なら $B_i\in K_0^\perp$ なので
+全ての $b_{ij}$ は $c$ の倍数であり、$(***)$ から $D\in R$ を得る。
+以下 $D\notin R$ とする。残る二つの場合に共通して、基底を選び直せば
+\[
+         r_3=c,\qquad B_3=0,\qquad r_2\in K_0\wedge W             \tag{1}
+\]
+となることを示す。
+
+$\nu$ の階数が一なら $\nu(r_1)=v\ne0$、$\nu(r_2)=\nu(r_3)=0$ とする。
+$(**)$ より $r_2,r_3\in v\wedge W$ である。
+$b_{23}$ は $c$ の倍数、$b_{31},b_{12}$ は $v\wedge W$ に入る。
+$(***)$ で $q$ の係数は零である。実際、
+$v\wedge W$ とその補空間との間で $q$ の混合項は階数三であり、
+$b_{23}$ の項を左辺に移すと混合項の階数は高々一である。
+$c$ が $r_2,r_3$ の張る空間の外なら、この二つの一次式を法として
+$D\in R$ を得る。従って $r_3=c$ としてよい。
+すると $b_{31}$ は $c$ の倍数となり、
+$B_1\notin K_0^\perp$、$B_3\in K_0^\perp$ より $B_3=0$ である。
+
+階数二なら $\nu(r_i)=v_i$、$i=1,2$ を $K_0$ の基底、
+$\nu(r_3)=0$ とする。$(**)$ より $r_3=c$ とでき、
+$\wedge^2K_0$ を法として
+\[
+       r_1=v_1\wedge a+v_2\wedge b,\qquad
+       r_2=v_1\wedge d-v_2\wedge a
+\]
+である。ここで $a,b,d\in W/K_0$ とした。
+$B_3\in K_0^\perp$ なので $c$ を法として $b_{i3}=v_i\wedge h$ と書け、
+$h\in W/K_0$ は $B_3$ と同時に零となる。
+実際、$\iota_h C=-B_3$ とすればよい。
+$(***)$ に $c=q=0$ を満たす点、すなわち
+$v_i\wedge a'$ の値が $x_i y(a')$ となる階数一の混合座標を代入すると
+\[
+                y(h)\,y(2x_1x_2a+x_2^2b-x_1^2d)=0 .
+\]
+第二因子は恒等的に零でないので $h=0$ となる。これで (1) を得た。
+
+$\xi$ に対する線形作用
+\[
+           \delta\xi=\langle\xi,c\rangle r_2-\langle\xi,r_2\rangle c
+\]
+は $W/K_0\to K_0$ のある非零行列 $A_0$ の作用である。
+実際、$r_2=v\wedge w$、$v\in K_0$ の場合に
+$v\otimes\langle c,w\wedge -\rangle$ の作用と符号を除き一致し、
+一般の場合は線形性による。
+$A_0$ を $V$ に延長し、さらに $W\to\C e$ の成分を選ぶと
+$\delta z=A_0z\pm\iota_{B_2}\xi$ とできる。
+$\iota_{B_2}\xi$ と $U$ 上の $C$ の縮約は符号を除き
+$\langle\xi,c\rangle B_2|_U$ である。
+従って符号を選べば $(*)$ でこの場と垂直平面との対は零になる。
+$C|_U$ は一般点で非退化、二形式全体の階数は二なので
+場はその核に入る。これは葉に接する非零大域場を与えて矛盾する。
+
+\paragraph{全ての一次式が可分解な場合の補正。}
+残りは $W=\C s\oplus T$、$\dim T=3$、
+$L=s^\vee\wedge T^\vee$ の場合である。$\ell=s^\vee\wedge b$ に対し
+$c_\ell\in\operatorname{Sym}^3(\C e+\ker b)$ だから
+\[
+              c_\ell=\lambda(b)e^3+e^2 M b,\qquad
+              M:T^\vee\to T\ \text{は交代的}
+\]
+と書ける。実際、$T$ の次数が二以上の係数は、引数 $b$ と最初の縮約変数に
+交代的、後ろの二つの縮約変数に対称なので零である。
+
+$\xi=s\wedge x+y$、$z=ts+u$ と書き、
+$y\in\wedge^2T=T^\vee$ と同一視する。以下、三次元の体積による
+外積を $\times$ と書く。$M b=m\times b$ と置き、定数倍は $m$ に吸収する。
+$x\ne0$ の開集合で $y=a\times x$ と書けば $U=\langle x,s+a\rangle$、
+$S=\{r\in T^\vee:r(x)=0\}$ である。
+ここでは点の垂直座標を $z=\tau(s+a)$ に取り、
+$a,x$ を固定して $\tau$ を動かす。この直線上では
+$(*)$ の混合項に $B$ の代わりに
+\[
+ B_a(r)(ts+u)= B(r)(ts+u)+r(a)m(u)+m(a)r(u)-r(a)m(a)t      \tag{2}
+\]
+を用いればよい。右辺の $ts+u$ は垂直接ベクトルの座標であり、
+点の座標とは独立である。水平二形式と $C$ は変わらない。
+
+式 (2) を確認する。$x_i,y_i$ に関する六次体積を $\Theta$ と書き、
+座標方向の縮約を $\iota_{x_i},\iota_{y_i}$ と略記する。
+根基を $e+f$ に動かしたときの六形式は
+$\Theta$ の $x,y$ を $x+tf,y-f\times u$ に置き換えて得られる。
+その一次変分の $f=M_i=M e_i^\vee$ に対する値を
+$dx_i$ との外積で実現する五形式は、共通の符号を除き
+\[
+ \frac12\sum_{ij}M_{ji}\iota_{x_i}\iota_{x_j}\Theta\wedge dt
+ -\sum_{iljk}\varepsilon_{ljk}M_{ji}
+       \iota_{x_i}\iota_{y_l}\Theta\wedge du_k .
+\]
+点を $z=\tau(s+a)$ と取ったので、$dx$ の三つの持上げは
+$dy=a\times dx$、$dz=0$ と取れる。
+従って縮約方向 $e_i$ は $y$ 側で $-a\times e_i$ に置き換わる。
+$dt$ の係数は $-m(a)r(a)$、
+$du$ の係数は
+$\sum_i (M_i\times u)\times(a\times e_i)=m(u)a+m(a)u$
+と $r$ の対となり、(2) が従う。
+
+$C=0$ は先と同じ射影の理由で除かれる。
+実際、$a,x,\tau$ を動かすと $x\ne0$ で $z$ が $x$ の倍数でない全ての点が得られる。
+$R=\wedge^2 T$ と $(s+a)\wedge W$ が交わらないので、
+$\tau$ の二次項より $C^2=0$ を得る。
+$C=s^\vee\wedge l+\iota_p\operatorname{vol}_T$ と書く。
+$\iota_{\nu_a(r)}\operatorname{vol}_W=C\wedge B_a(r)$ から
+$\nu_a(r)$ を $s+a$ に沿って $T$ に射影した写像 $N_a:T^\vee\to T$ は
+\[
+       N_a(r)=-l\times b_a-b'_a p-a\,b_a(p),\qquad
+       b_a=B_a(r)|_T,\quad b'_a=B_a(r)(s).
+\]
+$\tau$ の一次項で $(**)$ の導出と同様に両辺と $s+a$ の外積を取ると、
+$r_1(x)=r_2(x)=0$ の下で
+$r_1(N_a r_2)=r_2(N_a r_1)$ となる。
+$a$ を固定して $x$ を動かせるので $N_a$ は対称である。
+$a$ の二次項の交代部分は定数倍を除き $m(a)p\wedge a$ である。
+$m\ne0$ なら $p=0$ となる。次に一次項は
+\[
+                      -r(a)(l\times m)-m(a)(l\times r).
+\]
+$a\in\ker m$ での対称性から $l\times m=0$、
+全ての $a$ での対称性から $l=0$ となり、$C\ne0$ に反する。
+従って $m=0$ であり、既に扱った場合に帰着する。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:rank-two-net}の証明]
+一般の形式が階数四で根基が動くなら系\ref{cor:rank-two-linear-center}と
+補題\ref{lem:rank-two-net-exterior}が使える。
+根基が一定のときと、全て可分解で共通一次因子を持つときは
+補題\ref{lem:rank-two-net-radical}で扱った。
+残る $L=\wedge^2T^\vee$ の場合を考える。
+$V=T\oplus Z$、$\dim Z=2$ とする。
+
+\paragraph{垂直双ベクトルの次数。}
+$X$ の開集合を $\Gr(2,T)$ 上の束
+$\mathcal E=\mathcal U^\vee\otimes Z$ の全空間とする。
+点は $U\subset T$ と線形写像 $X_0:U\to Z$ のグラフである。
+錐ではさらに $\xi\in\det U$ の非零元を取る。
+$\xi$ の三座標は中心に入るので、持上げは $X_0$ の方向だけを持つ。
+重み零より係数は $\xi$ の倍率によらない。
+錐の体積は $\Hom(T,Z)$ の平行移動で不変だから、各ファイバーの
+定数体積に対して発散も零である。
+
+双ベクトルを $X_0$ の次数で $P_0+P_1+P_2$ と書ける。
+ここで $D_0=\Hom(T,Z)$ として、各項は順に
+\[
+ \wedge^2D_0,\qquad D_0\otimes\operatorname{End} Z,\qquad
+                    \wedge^2\operatorname{End} Z
+\]
+から、平行移動 $s|_U$ と線形場 $A X_0$ の外積で一意に得られる。
+実際、次数 $k$ は
+$H^0(\wedge^2\mathcal E\otimes\operatorname{Sym}^k\mathcal E^\vee)$ に入る。
+$\wedge^2\mathcal E$ の $\mathcal U$ 側の因子は
+$\operatorname{Sym}^2\mathcal U^\vee$ と $\det\mathcal U^\vee$ である。
+$\operatorname{Sym}^j\mathcal U^\vee(-b)$ は $b>0$ で大域切断を持たない。
+実際、固定した非零ベクトルで評価すると、それを含む二平面の射影直線で
+負次数の切断となる。$b=0$ のとき同じ評価で切断空間は
+$\operatorname{Sym}^j T^\vee$ である。
+従って Cauchy 分解と階数二のテンソル積の分解で、
+$k=0,1,2$ の次元は $15,24,6$、$k>2$ では零となる。
+上記の写像の単射性は、定数項では $T$ の任意の二つのベクトルを
+同じ二平面に取れること、二次項では $X_0$ の可逆性から従う。
+一次項については次の行列が係数を復元する。
+
+$P_1=\sum s_i|_U\wedge A_iX_0$ とし、
+\[
+              F(t,w)=\sum s_i(t)\otimes A_iw
+               \qquad(t\in T,\ w\in Z)
+\]
+と置く。$X_0$ が $U$ の基底 $t,t'$ を $0,w$ に送るとき、
+$P_1$ の二列間のブロックは $F(t,w)$ である。
+また一次項の発散零は
+\[
+                      \sum(A_i-2\operatorname{tr}(A_i)I)s_i=0 .        \tag{3}
+\]
+
+\paragraph{二次項。}
+$X_0$ の二行を $x,y$ とし、成分の計算では各々を縦に並べる。
+$P_2\ne0$ なら可逆な $X_0$ での階数から $P_2=AX_0\wedge BX_0$ となる。
+発散零より
+$BA-AB+2\operatorname{tr}(A)B-2\operatorname{tr}(B)A=0$ である。
+$A,B$ がともに跡零なら可換となり独立性に反する。
+$\operatorname{tr}(B)=0$ とすれば $B$ は非零固有値に属する
+$\operatorname{ad}A$ の固有ベクトルであり、基底と倍率を選んで
+$A=\operatorname{diag}(3,-1)$、$B=E_{12}$ とできる。
+
+行ごとの二次元空間に関する双ベクトルの二つの対角成分を $f,g$、
+混合ブロックを $M$ とする。下添字は次数を示す。
+$[x,y]=x_1y_2-x_2y_1$ として
+\[
+ f_2=3[x,y],\quad M_2=yy^t,\quad g_2=0,\qquad
+ M_1=xa^t+bx^t+yc^t+dy^t,\quad g_1=[x,u]+[y,v].
+\]
+発散零から $2a+b=-v$ である。
+$fg=\det M$ の三次項は $3g_1=-[y,a+b]$ を与えるから
+$u=0$、$5a+2b=0$ となる。
+二次項で $y=0$ とすると $[x,a][x,b]=0$、従って $a=b=v=0$ である。
+さらに二次項の $x$ を含む部分から $g_0=0$ となる。
+すると $Z$ の第一方向から射影した双ベクトルが零となって矛盾する。
+
+\paragraph{一次項。}
+$P_2=0$、$P_1\ne0$ とする。先の $0,w$ を列とする $X_0$ では
+第一列内の $P_1$ 成分が零であり、$P_1^2=0$ から $\det F(t,w)=0$ を得る。
+多項式環は一意分解整域なので $F$ は二つの双斉次ベクトルのテンソル積である。
+実際、非零の一列の最大公約因子を除いた原始ベクトルは他の列も割る。
+双次数 $(1,1)$ より次の四通りで尽くされる。
+\begin{enumerate}
+\item $F=M_t w\otimes v$、$v\in Z$ は固定とする。
+$v$ を第一基底ベクトルとすると (3) は
+$(\operatorname{tr}M_t)v=2M_t v$ なので
+$M_t=\left(\begin{smallmatrix}m&n\\0&m\end{smallmatrix}\right)$ であり、
+$m,n$ は $t$ の一次式である。従って
+\[
+                P_1=(m,0)\wedge(x,0)+(n,m)\wedge(y,0)
+\]
+である。ここで一次式は $U$ に制限した。
+\item $F=v\otimes M_t w$ なら (3) は $M_t v=2(\operatorname{tr}M_t)v$ であり、
+$M_t=\left(\begin{smallmatrix}-2m&n\\0&m\end{smallmatrix}\right)$、
+\[
+                P_1=(m,0)\wedge(-2x,y)+(n,0)\wedge(y,0)
+\]
+である。
+\item $F=s(t)\otimes Aw$ で両写像の階数が二なら、
+(3) は $A=2(\operatorname{tr} A)I$ となり不可能である。
+\item $F=Aw\otimes s(t)$ で両写像の階数が二なら、
+(3) は $(\operatorname{tr} A)I=2A$ となる。
+従って $A=I$ とできる。$s=(p,q)$ として
+\[
+ P_1=(p,0)\wedge(x,0)+(0,p)\wedge(y,0)
+                  +(q,0)\wedge(0,x)+(0,q)\wedge(0,y).
+\]
+\end{enumerate}
+初めの二つの場合は $g_1=0$ である。
+$m\ne0$ なら $y=0$ で $x$ を、$m=0$ なら $y$ を動かして、
+$P_1$ は第一行内の非零双ベクトルを値に取る。
+よって $P_0\wedge P_1=0$ から $g_0=0$ となり、先と同じ矛盾を得る。
+
+最後の場合、一般の $U$ 上で $p,q$ を双対基底に取ると
+$P_1$ の値は $d(x_1+y_2)$ の核の第二外冪を張る。
+実際、三つの独立な係数は $x_2,y_1,x_1-y_2$ である。
+従って $P_0\wedge P_1=0$ により $P_0$ も同じ第二外冪に入る。
+すると $(x\wedge q+p\wedge y)(\xi)$ は錐上の中心である。
+これはグラフの混合 Pl\"ucker 座標の一次式で、$L$ に含まれない。
+定理\ref{thm:rank-two-four-hyperplanes}が適用できる。
+
+\paragraph{定数項。}
+最後に $P_0\in\wedge^2D_0$ だけが残る。
+$D_0\to\Hom(U,Z)$ の核は $Z\otimes a$、
+$a\in T^\vee$ は $U$ の方程式である。
+$P_0$ の階数が二なら平行移動が葉に接する。
+階数四なら四次元の支持が全ての $Z\otimes a$ に交わる。
+支持の二つの方程式を $Z\otimes a$ に制限した二次正方行列は
+$a$ について一次で行列式が恒等的に零だから、固定した右核か左核がある。
+左核は二式の独立性に反し、右核 $v$ があれば支持は $v\otimes T^\vee$ を含む。
+このとき $v$ から射影すると双ベクトルは零である。
+
+階数六なら逆形式を $\omega$ とする。
+商への射影の階数が二であることから $Z\otimes a$ は $\omega$ に関し
+等方的で、葉方向の逆像はその直交空間である。
+体積により $\xi$ から $a$ を取ると、各 $v\in Z$ に対して
+$\omega(v\otimes a,\widetilde X_0)$ は $X_0$ の延長
+$\widetilde X_0:T\to Z$ によらない中心となる。
+これは $a$ と $\widetilde X_0$ の各行との交代双線形形式なので
+混合 Pl\"ucker 座標の一次式である。
+非退化性から $v\ne0$ なら非零で、再び四つの超平面の定理が使える。
+これで全ての場合を尽くした。
+\end{proof}

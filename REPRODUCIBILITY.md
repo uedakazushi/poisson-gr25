@@ -1,6 +1,8 @@
 # 再現手順と検証範囲
 
-2026-12-30 / v0.104
+2026-12-30 / v0.110
+
+[六様体](docs/reproduction/sixfold.md) の滑らかな鉛筆、三つの一次中心、余次元二の最小捩り、第一係数五の収縮先と、[五様体](docs/reproduction/fivefold.md) の二つの一次中心について、五本の検算器を実行した。最小捩りでは整数行列の素数1009での階数2485から標数零の下界を得た。線形射影への帰着と任意次元への延長は [別ノート](notes/rank_four_minimal.md) に証明案を置く。[階数四の葉の代数性](notes/rank_four_algebraic.md) と [中心の生成](notes/rank_four_center.md) は理論証明である。主原稿は LuaLaTeX で1876頁に組版し、追加箇所のページと相互参照、文献、SyncTeX を確認した。既存の全検算器の再実行、形式証明、外部査読は行っていない。
 
 [第三 Chern 指標と水平例外曲線](docs/reproduction/sixfold.md)、[割線型の全126方向](docs/reproduction/fivefold.md)、[六様体への全延長の方程式](docs/reproduction/sixfold.md)、[支持六次元の帰属](docs/reproduction/fourfold.md) の検証器を実行した。有限計算と原稿の幾何学的証明を区別する。形式証明、全検証器の再実行、第三者による確認は含まない。
 

@@ -1,8 +1,8 @@
 # 旗多様体への持上げと第一係数2の排除
 
-2026-12-30 / v0.109
+2026-12-30 / v0.110
 
-**未決の有限集合** では [第一係数2](sixfold_split_flag.md) を排除した。第一係数3では [三直線を排除](sixfold_split_chain.md) し、[二元形式の鉛筆の次数](sixfold_split_poles.md) を2、4、6に絞った。[第一係数4の二型](sixfold_split_four.md) は射影の一般階数が二と四で区別できる。第一係数5では [七標点](sixfold_split_quintic.md) から [射影四空間の Poisson 構造と支配的有理写像による必要十分条件](sixfold_split_dual.md) を得た。各型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
+**未決の有限集合** では [第一係数2](sixfold_split_flag.md) を排除した。第一係数3では [三直線を排除](sixfold_split_chain.md) し、[二元形式の鉛筆の次数](sixfold_split_poles.md) を2、4、6に絞った。[第一係数4の二型](sixfold_split_four.md) は射影の一般階数が二と四で区別できる。第一係数5では [七標点](sixfold_split_quintic.md) から [射影四空間の Poisson 構造と支配的有理写像による必要十分条件](sixfold_split_dual.md) を得た。[分岐と退化の収縮先](sixfold_split_dual_center.md) は一つの平面に限られ、写像の次数は六以上、方向を表す行列の次数は七以上である。各型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
 
 [未決の有限集合](sixfold_lc_rigidity.md) $\mathcal E$ では四次元特異台の第一 Schubert 係数は **3、4、5** に限る。一般の点とそれを含む一般の超平面で指定した平面切断の正規化の種数は1〜3である。有限集合の空性は未決である。
 

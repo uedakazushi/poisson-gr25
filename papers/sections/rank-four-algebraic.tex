@@ -1,0 +1,217 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.110
+\subsection{階数四の葉の代数性と階数二の部分葉層}
+\label{subsec:rank-four-algebraic}
+
+\begin{theorem}\label{thm:rank-four-algebraic}
+$Y$ は $Y_5$ または $\Gr(k,N)$、
+$N\ge5$、$2\le k\le N-2$ とし、$n=\dim Y$ とする。
+一般階数四の正則 Poisson 構造 $\pi$ に対して
+\[
+     \mathfrak a_\pi=\{\xi\in H^0(Y,T_Y):\xi\wedge\pi\wedge\pi=0\}
+\]
+と置く。$\mathfrak a_\pi=0$ ならば葉層 $\mathcal F$ は代数的に可積分で、
+有理中心の超越次数は $n-4$ である。さらに
+$\pi\wedge\pi$ に零因子がなければ $\mathcal F$ は半安定であり、
+次のいずれかである。
+\begin{enumerate}
+\item $\mathcal F$ は安定で代数的ホロノミー群は $\operatorname{Sp}_4$ である。
+\item 同じ葉に接する一般階数二の Poisson 構造 $\sigma$ があり、
+$\mathfrak t_\sigma=0$、$[\sigma,\pi]=0$ である。
+$\sigma$ の葉層とその $\mathcal F$ 内の商の反射的包は
+ともに階数二、安定、行列式自明である。
+\end{enumerate}
+\end{theorem}
+
+半安定な場合に対称冪の消滅を葉層全体について要求すると、
+二つの安定因子のテンソル積が障害になり得る。
+そこで既に代数的な部分葉に沿う二点の関係を使う。
+
+\begin{lemma}\label{lem:relative-leaf-jets}
+滑らかな $n$ 次元射影多様体 $Y$ 上の飽和葉層
+$\mathcal A\subset\mathcal F\subset T_Y$ を取り、
+$\mathcal A$ は階数 $a$ で代数的に可積分とする。
+$\mathcal B=(\mathcal F/\mathcal A)^{**}$ の階数を $b>0$ とする。
+非常に豊富な $H$ と定数 $c$ に対して、$i\ge0,j>0$ で
+\[
+ h^0\bigl(Y,(\operatorname{Sym}^i\mathcal B^\vee)^{**}(jH)\bigr)
+ \ \le\ c(i+1)^{b-1}(j+1)^n,\qquad
+ i>cj\ \text{なら左辺は零}
+\]
+ならば $\mathcal F$ も代数的に可積分である。
+\end{lemma}
+\begin{proof}
+$\mathcal A$ の一般葉の閉包をファイバーとする有理商を取り、
+一般の余次元 $a$ の線形切断 $S$ を取る。$S$ から商への写像は
+支配的かつ生成有限である。同じ一般ファイバーの点
+$(x,s)\in Y\times S$ のなす関係の閉包を $R$ とする。
+幾何学的一般ファイバーの既約性から $R$ は既約で、
+$p:R\to Y$ は生成有限、$R\to S$ は支配的である。
+
+$R$ の一般の点から、第二変数を固定し、第一変数を $\mathcal F$ の
+局所的な葉の中で動かす。得られる芽の合併の Zariski 閉包を $Z$ とする。
+$H_1,H_2$ を両因子の偏極の引戻しとする。
+十分大きい $t$ で $\OO_Z(t(H_1+H_2))$ の切断を周囲へ延ばし、
+第一変数だけを葉方向に微分して $R$ に制限する。
+$i$ 次未満まで零のとき、$i$ 次の係数は
+\[
+ H^0\bigl(p^{-1}(U),p^*\operatorname{Sym}^i\mathcal B^\vee
+                              \otimes\OO_R(t(H_1+H_2))\bigr)
+\]
+に入る。ここで $U\subset Y$ は三層と包含・商が束となる
+余次元二以上の補集合を持つ開集合である。
+実際、低次項の消滅から局所自明化に依存せず、括弧閉性から微分の順序にも
+依存しない。$\mathcal A$ の場を最後に作用させれば、
+これは $R$ に接する場であって直前の項は $R$ 上零だから結果は零である。
+この計算は $R$ の一般点で十分で、微分自体は $p^{-1}(U)$ 上正則である。
+特に商の不定点で分母を導入しない。全次数が零なら葉に沿う解析接続と
+$Z$ の定義から切断は零である。
+
+固定した $m$ を十分大きく取ると $mH_1-H_2$ は $R$ 上で非零切断を持つ。
+実際 $p_*\OO_R(-H_2)$ は正の階数を持つ。また $p_*\OO_R$ は捩れがなく
+有限個の $\OO_Y(mH)$ の直和に埋め込める。従って上の空間は
+その切断の $t$ 乗を掛け、射影公式を使うことで、
+仮定の $j=(m+1)t+m$ に対する空間の固定個の直和に入る。
+全次数の上界を足すと $O(t^{n+b})$ となり、$\dim Z\le n+b$ を得る。
+よって一般の $s$ で $Z_s$ は次元高々 $a+b$ であり、
+一般の $(x,s)\in R$ で $x$ を通る $\mathcal F$ の葉の芽を含む。
+その閉包の次元も $a+b$ である。$p$ が支配的だから結論を得る。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:rank-four-algebraic}の証明]
+$\mathcal F$ は $\pi^\sharp$ の像の飽和で、
+$H^0(\mathcal F)=\mathfrak a_\pi=0$ である。
+$\pi$ は $(\wedge^2\mathcal F)^{**}$ の切断であり、
+$\pi\wedge\pi$ から $\det\mathcal F=\OO_Y(dH)$、$d\ge0$ となる。
+$\mathcal F^\vee\to\mathcal F$ は一般点で同型なので
+$H^0(\mathcal F^\vee)=0$ でもある。
+
+\paragraph{小階数の部分層。}
+飽和した階数一部分層の次数は負、階数一の捩れのない商の次数は正である。
+さらに階数二の部分層の次数は正にならない。実際、正なら行列式を取り、
+必要なら切断を掛けて $\wedge^2 T_Y(-1)$ の一般階数二の切断を得る。
+Grassmannian では定理\ref{thm:rank-two-grassmann}の冒頭の計算から
+その像に接する非零大域場があり矛盾する。
+
+五様体では補題\ref{lem:fivefold-twisted-rank-two}の証明で水平成分は零である。
+ここまでに可積分性を使わない。定理\ref{thm:global-tangent-fields}の
+根基からの射影 $p$ による混合項の分解を一次捩ると、混合項が非零なら
+\[
+ H^0(p^*\mathcal U^\vee(-k))\ne0,\qquad
+ H^0(p^*T_Z(k-1))\ne0
+\]
+となる。前者から $k\le0$、後者から $k\ge1$ となり矛盾する。
+垂直成分だけなら根基方向の平行移動が葉に接し、やはり矛盾する。
+
+$d>0$ なら以上から全ての正階数の捩れのない商の次数が正である。
+従って最小傾きが正であり、定理\ref{thm:rank-two-algebraic}と同じく
+\cite[Proposition~8.4]{Druel16leaves}が使える。
+実際、一般完全交叉曲線に Harder--Narasimhan 濾過の各半安定因子を
+半安定のまま制限し、双対の対称冪の最大傾きを評価すればよい。
+
+\paragraph{行列式自明の場合。}
+$d=0$ なら上の次数条件から $\mathcal F$ は半安定である。
+局所自由な所で $\pi$ は非退化であり、双対との同型を与える。
+$\mathcal F$ が安定でないとき、等傾きの真の飽和部分層
+$\mathcal A$ は階数二に限られる。$\mathcal A$ と
+$\mathcal B=(\mathcal F/\mathcal A)^{**}$ は行列式自明で安定である。
+実際、前者に次数非負の直線部分層はなく、後者にそのような部分層があれば
+余次元一で逆像を取り飽和して次数非負の階数三部分層を得てしまう。
+
+$\det\mathcal A$ の生成元から双ベクトル $\sigma$ を得る。
+$\mathcal F$ が括弧で閉じるため、$[\sigma,\sigma]$ も $[\sigma,\pi]$ も
+\[
+        H^0((\wedge^3\mathcal F)^{**})=H^0(\mathcal F^\vee)=0
+\]
+に入る。よって $\mathcal A$ は $\sigma$ の葉層であり、
+$\mathfrak t_\sigma=0$ だから定理\ref{thm:rank-two-algebraic}で
+代数的に可積分である。$\mathcal B$ は命題\ref{prop:rank-two-jet-count}の
+仮定を満たす。一般の Grassmannian でも定理\ref{thm:rank-two-grassmann}の
+直線の議論がそのまま使える。従って補題\ref{lem:relative-leaf-jets}が適用できる。
+
+\paragraph{安定な場合。}
+Balaji--Kollár \cite[Definition~19, Theorem~20]{BalajiKollar06}
+を反射的層 $\mathcal F$ に適用する。
+局所自由な開集合は余次元三以上の部分を除いて得られ単連結である。
+従って構造群を連結成分群で割って得る有限エタール被覆は自明で、
+恒等成分への縮小が可能である。同定理 (3) の最小性から
+代数的ホロノミー群は連結となる。安定性から既約に作用し、
+非退化な交代形式を保つ。従って同論文の階数四のリストから
+$\operatorname{Sp}_4$ または $\operatorname{SL}_2$ の三次対称冪である。
+後者では表現が忠実なので、局所自由な開集合で構造群を縮小すると
+行列式自明の階数二の束が得られる。これを反射的に延長して
+$\mathcal D$ とすれば $\mathcal F=(\operatorname{Sym}^3\mathcal D)^{**}$ である。
+次数非負の直線部分層があれば三乗で安定性に反するので $\mathcal D$ も安定である。
+補題\ref{lem:rank-two-jump}とその Grassmannian 版で、
+分解型が $(k,-k)$、$k>0$ となる被覆直線族を取る。
+局所自由でない集合は余次元三以上であり、その集合に会う直線は
+直線の空間で余次元二以上なので、分解型の変わる因子の一般の直線はこれを避ける。
+被覆性から包含が退化する場所に直線全体が入ることはない。
+この直線上で $\OO(3k)$ から周囲の射影空間の接束へ非零写像を得るが、
+最大の次数は二であり不可能である。
+
+従ってホロノミー群は $\operatorname{Sp}_4$ となる。
+標準表現の全対称冪は既約だから、同論文 Theorem~20(1) の
+一般点を通る十分高次数の非常に一般の完全交叉曲線への制限により
+全反射的対称冪は安定である。さらに定理\ref{thm:rank-two-algebraic}の
+曲面への制限と同じ理由で $c_2(\mathcal F)H^{n-2}>0$ である。
+Höring--Peternell \cite[Corollary~1.2]{HoringPeternell18}により
+一般葉の代数性を得る。いずれの場合も、一般葉の閉包を取る有理商から
+中心についての結論が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:rank-four-fiber}
+定理\ref{thm:rank-four-algebraic}の多様体で $\mathfrak a_\pi=0$ となる
+一般階数四の構造は、次のデータで重複なく構成できる。
+\begin{enumerate}
+\item $\C(Y)$ 内で相対代数閉な超越次数 $n-4$ の部分体 $K$ を取り、
+$K$ を消す飽和葉層 $\mathcal F$ が $H^0(\mathcal F)=0$ を満たすとする。
+\item $\det\mathcal F$ の非零切断 $\delta$ を倍率を除いて取り、
+その零因子を $D$ とする。
+\item $W_\mathcal F=H^0((\wedge^2\mathcal F)^{**})$ 内で
+\[
+        d_\mathcal F(\iota_v\delta^{-1})=0,\qquad
+                v\wedge v\in\C^\times\delta
+\]
+を満たす $v$ を取る。$\delta^{-1}$ は $\delta$ と対をなす
+有理最高次形式、$d_\mathcal F$ は葉に沿う外微分である。
+\end{enumerate}
+同型はこれら三つのデータへの $\operatorname{Aut}(Y)$ の同時作用で判定する。
+$D=0$ なら最後の空間は次の表で尽きる。
+\[
+\begin{array}{c|c|c}
+  \mathcal F &\dim W_\mathcal F &\text{除く集合}\\ \hline
+  \text{安定} &1&\text{原点}\\
+  \mathcal A\oplus\mathcal B,\ \mathcal A\not\simeq\mathcal B &2&
+             \text{二直線}\\
+  \mathcal A\oplus\mathcal A &3&\text{二次錐}\\
+  \text{非分裂の真に半安定な場合}&2&\text{一直線}
+\end{array}
+\]
+ここで直和は反射的層として取り、表は構造が存在する場合のものである。
+\end{corollary}
+\begin{proof}
+外積平方の条件から $\iota_v\delta^{-1}$ は一般葉上で逆形式の非零定数倍である。
+従って第一式は線形で、第二式の下で Jacobi 条件と同値である。
+有理中心は $K$ の相対代数閉包なので $K$ 自身であり、
+$D$ は外積平方の因子として一意に決まる。逆方向は直前の定理による。
+
+$D=0$ では証明中の三重ベクトルの消滅から $W_\mathcal F$ の全元が
+互いに両立する。安定なら自己双対性と単純性より次元は一である。
+直和なら外積の分解と安定性から、異なる二因子のとき各最高外積の二直線、
+同じ因子のとき重複空間上の対称行列が得られる。
+それぞれ二係数の積、対称行列の行列式が階数低下を測る。
+
+残る場合、上の $\sigma$ と $v$ の外積が非零なら、
+$\mathcal A$ とその斜交直交補空間に分裂する。
+実際、一般点での非退化性は定数の非消滅であり余次元一でも成り立つので、
+射影は反射性により延びる。任意の階数二の元についても像を飽和すると行列式に非零切断があり、
+半安定性により次数零なので同じ議論が使える。従って全ての階数二の元は
+$v$ と直交する。外積による対称形式で $v^\perp$ の元に平方が非零のものがあれば、
+$v$ を加えた適当な線形結合がこれに反する。
+よって $v^\perp$ は全等方的である。
+相異なる二つの飽和した階数二の等傾き部分層は一般点で横断的である。
+実際、階数一の交わりは負次数なので和の次数が正になってしまう。
+従って $v^\perp$ の全非零元の像の飽和は同じ $\mathcal A$ となり、
+$\det\mathcal A$ が自明なのでこの空間は $\C\sigma$ である。
+\end{proof}

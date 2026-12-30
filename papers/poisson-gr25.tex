@@ -1,4 +1,4 @@
-% 2026-12-30 / v0.109
+% 2026-12-30 / v0.110
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月30日\quad v0.109}
+\date{2026年12月30日\quad v0.110}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -294,6 +294,7 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 第一係数五では定理\ref{thm:sixfold-split-quintic}で七標点の変動を記述し、
 定理\ref{thm:sixfold-split-dual}と\ref{thm:sixfold-split-dual-converse}で
 射影四空間上の構造と有理写像による逆構成を与える。
+定理\ref{thm:sixfold-split-dual-center}ではその分岐因子の像を一つの平面に限る。
 一般階数二で葉に接する非零大域場を持つ場合は
 定理\ref{thm:global-tangent-fields}と\ref{thm:sixfold-affine-pairs}で
 六様体の四成分を、定理\ref{thm:fivefold-affine-pairs}で五様体の五成分を得る。
@@ -306,8 +307,21 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 定理\ref{thm:rank-two-construction}で次数四十八以下の斉次式からの
 構成と重複判定を与える。定理\ref{thm:rank-two-grassmann}では一般の
 Grassmannian にも次元に応じた上界を与える。
+葉に接する非零大域場がない場合、五様体で二つ、六様体で三つの
+一次独立な Poisson 超平面があれば Euler 族に入る
+（定理\ref{thm:fivefold-central-pair}と\ref{thm:rank-two-net}）。
+六様体で滑らかな四様体を切る二つの一次中心があれば、大域場の有無を問わず
+定理\ref{thm:rank-two-pencil}の二族で尽くされる。
 五様体からの階数二を保つ延長は、
 定理\ref{thm:rank-two-unique-extension}の一次式により空または被約一点である。
+
+一般階数四で葉に接する非零大域場がない場合にも、
+定理\ref{thm:rank-four-algebraic}により一般葉は代数的である。
+この結果は一般の Grassmannian にも及ぶ。部分葉に沿う二点の関係に対し、
+補題\ref{lem:relative-leaf-jets}で横方向の微分の増大を評価する。
+系\ref{cor:rank-four-fiber}では有理中心と階数低下の因子を固定した構成を与え、
+定理\ref{thm:rank-four-cubic}では一次中心を使って三次の第一積分を復元する。
+
 定理\ref{thm:sixfold-prime-unique}は平面切断と随伴公式から
 既約被約な対数的標準退化因子に対する一意復元を与える。
 その解消の不正則数が正なら、
@@ -2902,7 +2916,12 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/rank-two-degree}
 \input{sections/rank-two-cone}
 \input{sections/rank-two-central-cut}
+\input{sections/rank-two-pencil}
+\input{sections/rank-two-net}
+\input{sections/fivefold-central-pair}
 \input{sections/rank-two-grassmann}
+\input{sections/rank-four-algebraic}
+\input{sections/rank-four-center}
 \input{sections/sixfold-sl2}
 \input{sections/sixfold-sl2-quotient}
 \input{sections/sixfold-cyclic-interior}
@@ -3004,6 +3023,7 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-split-four-poles}
 \input{sections/sixfold-split-dual}
 \input{sections/sixfold-split-dual-branch}
+\input{sections/sixfold-split-dual-center}
 \input{sections/sixfold-heisenberg-singular}
 \input{sections/pure-twenty}
 \input{sections/pure-exhaustiveness}

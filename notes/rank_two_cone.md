@@ -1,6 +1,6 @@
 # 錐の第一積分による階数二構造の有限次数表示
 
-2026-12-30 / v0.109
+2026-12-30 / v0.110
 
 [全点での大域場の判定](rank_two_algebraic.md) ・ [次数の上界](rank_two_degree.md) ・ [構成の証明](../papers/sections/rank-two-cone.tex) ・ [一次中心と延長の証明](../papers/sections/rank-two-central-cut.tex)
 
@@ -18,7 +18,7 @@ $Y=Y_n$ は五・六様体、$W$ は Plücker 一次式の空間とする。双�
 
 ## 一次中心からの制限と延長
 
-六様体で $A=\wedge^2 V^\vee$ とする。錐の接空間への制限が全て零となる六形式は、体積の選択を除き $\operatorname{Sym}^3 V$ である。そのうち $\ell\in A$ を外積因子とするものは $\operatorname{Sym}^3(\ker\ell)$ に一致する。一次中心 $L$ が根基の異なる二つの階数四形式を含めば $\det L$ は $\alpha$ の外積因子である。一般階数二で $\mathfrak t_\pi=0$ なら、一次独立な Poisson 超平面が四つあれば Euler 族に入り、一次中心は五次元になる。従って Euler 族以外の候補は $\dim L\le3$ に限る。
+六様体で $A=\wedge^2 V^\vee$ とする。錐の接空間への制限が全て零となる六形式は、体積の選択を除き $\operatorname{Sym}^3 V$ である。そのうち $\ell\in A$ を外積因子とするものは $\operatorname{Sym}^3(\ker\ell)$ に一致する。一次中心 $L$ が根基の異なる二つの階数四形式を含めば $\det L$ は $\alpha$ の外積因子である。一般階数二で $\mathfrak t_\pi=0$ なら、[三つの超平面](rank_two_net.md) または [滑らかな鉛筆](rank_two_pencil.md) で Euler 族に入り、一次中心は五次元になる。
 
 五様体の $\mathfrak t_\beta=0$ なる一般階数二の構造の、六様体への階数二を保つ延長スキームは空または被約一点である。安定化 Lie 代数の消滅は不要である。[延長の一次条件](../papers/sections/sixfold-cut-criterion.tex) を持上げの階数と組み合わせ、根基の平方による補正だけに絞る。これに対し葉に接する場がある場合は [二つの異なる階数への延長](sixfold_affine_extension.md) や [延長が直線をなす例](fivefold_radical_projection.md) がある。
 
@@ -26,4 +26,4 @@ $Y=Y_n$ は五・六様体、$W$ は Plücker 一次式の空間とする。双�
 
 [一般の Gr(k,N) の次数定理](../papers/sections/rank-two-grassmann.tex) は $N\ge5,\ 2\le k\le N-2$ に適用できる。体積形式の重みは $N$、微分の外積の零因子の次数は $(n-1)m-N$ となる。次数評価と第一積分からの復元には全双ベクトルの外冪表示を要しない。六様体での三次対称テンソルの同定には五次元自然表現を使う。
 
-さらに [一次中心に滑らかな鉛筆がある場合](rank_two_pencil.md) は、一次独立な Poisson 超平面が三つあれば Euler 族に入る。従って六様体で $\dim L=3$ の候補は、全ての鉛筆が階数二形式に会うものに限る。平面 $L$ が定根基または階数二の形式だけからなる場合の例外項、一次中心が零の領域も残る。
+五様体では [二つの超平面](fivefold_central_pair.md) で十分である。未知の一般階数二成分の一般点に残る一次中心は五・六様体でそれぞれ高々一、二次元である。六様体の二次元の鉛筆では階数二形式に会うものだけが残る。

@@ -1,6 +1,14 @@
 # 五様体の再現手順
 
-2026-12-30 / v0.109
+2026-12-30 / v0.110
+
+## 階数二の一次中心
+
+[二つの超平面](../../notes/fivefold_central_pair.md) の判定を SymPy と python-flint で検算する。二つの退化型で混合項を消去した後の水平項の階数はいずれも五である。
+
+~~~sh
+python3 scripts/verify_fivefold_central_pair.py
+~~~
 
 ## 葉に接する大域場を持つ一般階数二
 

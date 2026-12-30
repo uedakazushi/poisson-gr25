@@ -1,6 +1,14 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-30 / v0.109。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-30 / v0.110。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 階数四のホロノミーと相対的な代数性判定
+
+[Balaji–Kollár, Holonomy groups of stable vector bundles, arXiv:math/0601120v1](https://arxiv.org/pdf/math/0601120v1) の Definition 19、Theorem 20 と階数四の表を照合した。反射的層の局所自由な開集合で構造群を縮小し、その開集合の単連結性と Theorem 20(3) の最小性から連結性を得る。連結かつ既約で斜交形式を保つときの候補は標準表現と二次元表現の三次対称冪である。後者の排除にはこの研究の [直線族](rank_two_degree.md) を用いた。
+
+[Höring–Peternell, Algebraic integrability of foliations with numerically trivial canonical bundle, arXiv:1710.06183v2](https://arxiv.org/pdf/1710.06183v2) の Theorem 1.1 と Corollary 1.2 を照合した。後者は単連結な滑らかな射影多様体で、第一 Chern 類が零、第二 Chern 類が非零、全反射的対称冪が安定な可積分反射的部分層に適用する。単に半安定なときはこの系を適用できない。[相対的な判定](rank_four_algebraic.md) では Druel の対角に沿う方法を、代数的な部分葉と横断切断の関係に変更し、商の対称冪だけを評価する。
+
+[余次元二の次数零](rank_four_minimal.md) について下記 Benedetti–Kuster–Muniz の v2 本文第12〜13頁と第14頁の Question 5.1 を再確認した。第13頁冒頭で述べられた Theorem B の第二の場合の期待に対し、通常の Gr(2,N) で余次元二の葉層が線形射影から来ることの証明案を与えた。次元五での接空間の張る線形空間の計算、任意次元への延長は別ノートで証明する。これらの結果の新規性の最終判断は保留する。
 
 ## 安定な階数二葉層の代数的可積分性
 

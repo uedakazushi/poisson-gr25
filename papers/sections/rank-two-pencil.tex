@@ -1,0 +1,61 @@
+% !TeX root = ../poisson-gr25.tex
+\subsection{滑らかな四様体を切る一次中心と二つの延長族}
+\label{subsec:rank-two-pencil}
+
+\begin{theorem}\label{thm:rank-two-pencil}
+$X=Y_6$ 上で滑らかな $Y_4$ を切る二次元の線形系 $L$ を固定する。
+発散零の持上げが $L$ を消す階数二以下の Poisson 構造の被約台は
+\[
+                  s_L(\mathcal G_4)\ \cup\ s_L(\mathcal C_{11})
+\]
+であり、次元はそれぞれ十六、十一である。
+制限はこの和と四様体上の対応する和を同型に写す。
+特に一般階数二で $\mathfrak t_\pi=0$ ならば、
+二つの Poisson 超平面が滑らかな四様体を切るだけで Euler 族に入る。
+\end{theorem}
+\begin{proof}
+$L$ を $\ell_0=p_{03}+p_{14}$、$\ell_1=p_{13}+p_{24}$ の張る鉛筆に取る。
+根基が動くので系\ref{cor:rank-two-linear-center}から
+$\alpha=\ell_0\wedge\ell_1\wedge\gamma$ であり、逆にこの式で両者は中心に入る。
+命題\ref{prop:linear-section-euler-splitting}によりこれは制限 $\beta$ の
+Euler 延長 $s_L\beta$ にほかならない。
+制限は Poisson で階数二以下である。四様体の自己同型の作用は
+鉛筆を保つ射影変換から来て、この延長と可換である。
+
+定理\ref{thm:fourfold-rank-two-exhaustiveness}の証明で得た
+各点の正規形を使う。$\mathcal G_4$ なら $\gamma$ が可分解で十分である。
+$\mathcal C_{11}$ では純立方に対応する
+$\langle\Theta_{46},\ldots,\Theta_{55}\rangle$ を調べればよい。
+実際、純立方の直線を動かす閉入射の射影は固有であり、全ての境界点も得られる。
+その全延長は Jacobi 式を満たし、$p_{34}$ セルで第一座標の並進、
+すなわち $E_{03}$ の作用場を共通因子に持つ。
+
+残りの点について、四様体の開加法軌道の記号を用い、
+次の各行の線形結合の延長を取る。右二列にはその外積平方の全係数が
+張る二次式の空間の次元と、そこに含まれる単項式を記す。
+$u,v$ は各行の先頭から順に取った係数である。
+\[
+\begin{array}{l|c|l}
+\text{四様体上の列}&\dim&\text{必要な単項式}\\\hline
+ \partial_b\wedge(h,z,\partial_a,\partial_c,\partial_d)&4&u^2\\
+ h\wedge z&1&u^2\\
+ e\wedge h,\ e\wedge z,\ e\wedge\partial_a,\ \partial_d\wedge(h+z)&7&u^2,uv,v^2
+\end{array}
+\]
+第一行は括弧内の各場との外積を表す。
+計算は \texttt{verify\_rank\_two\_pencil.py} による。
+五十六個の Euler 延長の制限を全て照合し、上の各列をその基底に移す。
+六変数の大セル上で四添字ごとに Pfaffian を取り、各冪単項式の係数を
+行として有理数上で消去する。純立方についても全混合項を含めて確認する。
+
+実際、次数一以下では定理\ref{thm:fourfold-affine-rank-two}と
+命題\ref{prop:fourfold-constant-factor-fibers}から残るのは二重根型の第一行である。
+$u=0$ なら定理\ref{thm:fourfold-constant-factor-locus}の
+$\mathcal E_7\subset\mathcal G_4$ に入る。
+非零二次最高項については $G_7$ 型が定理\ref{thm:fourfold-g7-corrections}で
+既に扱った二族に入る。$L_3,T_3$ 型は定理\ref{thm:fourfold-lt-corrections}により
+並進と共役の後に第二、第三行に入る。第三行には冪零元と $z$ の外積も、
+二つの共鳴での追加方向も含めた。いずれも非零の最高項は残らない。
+これで閉包の一般点に限らず全点を尽くす。二成分の区別と次元は四様体から従い、
+最後に定理\ref{thm:rank-two-homogeneous-center}を使えばよい。
+\end{proof}

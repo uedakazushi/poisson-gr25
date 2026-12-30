@@ -1,6 +1,17 @@
 # 六様体の再現手順
 
-2026-12-30 / v0.109
+2026-12-30 / v0.110
+
+## 階数四の葉層と階数二の一次中心
+
+[余次元二の最小捩り](../../notes/rank_four_minimal.md) では整数で外積を計算し、素数1009による階数下界2485を得る。[有理商の定理](../../notes/rank_four_algebraic.md) と [中心環](../../notes/rank_four_center.md) は理論証明である。
+[滑らかな鉛筆](../../notes/rank_two_pencil.md) は四様体の基底を照合し、外積平方の係数空間の次元4、1、7、0を確認する。[任意の三つの一次中心](../../notes/rank_two_net.md) では三次元商での二つの階数25、36と恒等式を確認する。Python 3.10 以上、SymPy、python-flint を使う。
+
+~~~sh
+python3 scripts/verify_rank_four_minimal.py
+python3 scripts/verify_rank_two_pencil.py
+python3 scripts/verify_rank_two_net.py
+~~~
 
 ## 錐上の中心と階数二の構成
 
@@ -20,6 +31,7 @@ python3 scripts/verify_fivefold_affine_pairs.py
 python3 scripts/verify_sixfold_affine_extension.py
 python3 scripts/verify_sixfold_split_four.py
 python3 scripts/verify_sixfold_split_dual.py
+python3 scripts/verify_sixfold_split_dual_center.py
 ~~~
 
 [割線型からの延長](../../notes/sixfold_cut_mixed.md) の Jacobi の全係数の線形包の次元12と二つの Pfaffian 恒等式は、以下で検算する。
