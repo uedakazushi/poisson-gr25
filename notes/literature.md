@@ -1,6 +1,12 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-30 / v0.111。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-30 / v0.112。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 一次中心とアフィン平面のコンパクト化
+
+[商曲面の開部分](rank_four_affine.md) について、[Palka, arXiv:0806.3110v4](https://arxiv.org/pdf/0806.3110v4) の Proposition 3.3(iii) を確認した。特異な有理ホモロジー平面で滑らかな部分の対数小平次元が負の場合の二つの選択肢を使う。滑らかな場合の宮西・杉江の定理は [Dubouloz–Kishimoto, arXiv:1408.1328v1](https://arxiv.org/pdf/1408.1328v1) Theorem 2 とその証明によって確認した。宮西・杉江の原論文の本文は未確認である。
+
+[Mondal, arXiv:1307.5577v4](https://arxiv.org/pdf/1307.5577v4) の Definition 2.8、Theorem 3.2、Proposition 3.4、Theorems 4.6, 7.2 による原始コンパクト化の記述、座標の正規形、標準因子の公式を用いる。ここでは境界による全切断環であることを確認し、商の重複度による根を加え、最高極の計算から境界の四次式を得る。さらに [制限した二次式の鉛筆に対する条件](rank_four_quadratic_lift.md) は Poisson 括弧の一次変形から導いた。
 
 ## 不変素因子と最小捩りの葉層
 

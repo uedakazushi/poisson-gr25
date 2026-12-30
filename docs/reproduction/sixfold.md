@@ -1,6 +1,14 @@
 # 六様体の再現手順
 
-2026-12-30 / v0.111
+2026-12-30 / v0.112
+
+## 方向空間と商の境界、第一係数四
+
+[方向空間と線形作用](../../notes/rank_four_directions.md)、[中心の完全交叉表示](../../notes/rank_four_affine.md)、[二次中心の持上げ](../../notes/rank_four_quadratic_lift.md) は理論証明である。[第六行の基点](../../notes/sixfold_split_four_base.md) のサイクルと付値比較の恒等式は SymPy で確認する。第六行の存在や排除を検算器からは判定しない。
+
+~~~sh
+python3 scripts/verify_sixfold_split_four_base.py
+~~~
 
 ## 商曲面、一次中心、第一係数五の排除
 
@@ -633,3 +641,11 @@ Singularの `sat` と `sat_with_exp` の返り値を区別する。4.4.1では `
 六様体の四次計算は `verify_sixfold_intrinsic_step.py` に保持する。全五次の再現先は `verify_sixfold_q30_completion.py` であり、全五次初期ideal K5=K4+x7²(x3,x4)³+x4²x6x7(x3,x4) を決定する。法Hilbert関数は(1,8,34,96,214,404)、軌道22方向を加えた全環では(1,30,463,4892,39770,265196)。実装は全法二次括弧と全Jacobi線形化で既存辞書表示との一致を確認し、FLINTで有理数の全計算を行う。標数65521の六次Hilbert値678は有限体の観察にとどまり、標数0の証明書には含めない。[四線形式の切断](../../notes/sixfold_q30_dimension.md)が与える上界26と、型(3,3)成分への実退化の下界26が一致する。[共変量による判定](../../notes/sixfold_q30_candidates.md)と[第二の成分](../../notes/sixfold_q30_new_component.md)の構成から、既知34成分中で通るものは C26,Ga³ と C26,* の二つだけで、通常の交叉は正則25次元。全完成環と未知成分の有無は未決。
 
 六様体の全二重環・境界環は、全双数族の接同型からのI⊂(d²)、非零二次障害による逆包含、重み付き全像消去・Nakayama・形式Morseを本文と独立監査で確認した。全完成環を有限jetだけから推測しない。全五次jetの通常照合は約5分で、Q上の全再計算と証明書照合がPASSしている。形式証明器・外部査読・包括的新規性確認は未実施。
+
+## 第六行の標準形の候補
+
+[研究ノートの証明案](../../notes/sixfold_split_four_normal.tex) の末尾の一候補について、SymPy で Jacobian の係数4と一般の Hamilton 直線の加速度の消滅を確認する。標準形の導出と実現可能性はこの計算の対象外である。
+
+~~~sh
+python3 scripts/verify_sixfold_split_four_normal.py
+~~~
