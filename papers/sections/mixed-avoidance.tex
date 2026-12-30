@@ -1,0 +1,139 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.114
+\section{混合成分の尽性を判定する二直線と四点}\label{sec:mixed-avoidance}
+
+$X=Y_6$とする。定理\ref{thm:sixfold-stabilizer-cut}の第一項で尽くした
+九十成分の和を$K_2$とする。以下の議論では一般階数も退化因子の特異性も仮定しない。
+
+\begin{theorem}\label{thm:mixed-avoidance}
+$K_2$に含まれない混合既約成分$D$は、次の集合と交わる。
+\[
+ \mathcal B=R_I(\A^1)\cup R_J(\A^1)\cup\{S_{I,0},S_{J,0},T_I,T_J\}.
+\]
+記号は式\eqref{eq:pencil-RI}、\eqref{eq:pencil-RJ}、
+\eqref{eq:fixed-pencil-six-points}による。
+\end{theorem}
+
+\subsection{二つの開部分を避ける条件}
+
+$Y=D\cap\mathcal S$とし、式\eqref{eq:mixed-product-slice}の積表示を用いる。
+$D$は被約とし、$Y$も積表示により被約既約である。
+$T_qY$は商を通じて$T_qD/T_qO\subset N$と同一視できるので
+$U_+\rtimes T_0$の部分表現となる。ここで$\mathcal S$自体の
+$U_+$不変性は必要ない。
+
+\begin{lemma}\label{lem:mixed-avoidance-module}
+$D$が$L_1^\circ$を避ければ$\dim T_qY\le24$、
+$L_3^\circ$を避ければ$\dim T_qY\le27$である。
+両方を避ければ$\dim T_qY\le5$であり、
+$C=\{\operatorname{diag}(1,1,c,1,1)\}$が$Y$を各点ごとに固定する。
+\end{lemma}
+
+\begin{proof}
+命題\ref{prop:mixed-four-retractions}の縮約は$Y$を保つ。
+従って$L_1^\circ$を避ければ$B_{23},B_{28}$の座標が$Y$上で恒等的に零、
+$L_3^\circ$を避ければ$B_{53},B_{72}$の座標が恒等的に零である。
+微分すれば、命題\ref{prop:mixed-fixed-normal-directions}の次数二の基底で
+それぞれ$v_1,v_2$または$v_4,v_5$の成分が消える。
+
+$M_2$をこの条件を満たす$N_2$の部分空間とする。
+単純正根の作用$A_i=E_{i,i+1}$は次数を一つ下げるから、
+この条件を満たす最大の次数付き部分加群の次数$j>2$の部分は
+\[
+ M_j=\{w\in N_j\mid A_iw\in M_{j-1}\ (1\le i\le4)\}
+\]
+である。実際この和は単純正根および$T_0$で安定であり、逆の包含は帰納的に従う。
+各段で前段の消滅空間の行を四つの作用行列に掛けて縦に並べ、
+核を取ると次を得る。
+\[
+\begin{array}{c|rrrrrrr|r}
+ \text{避ける開部分}\backslash j&2&3&4&5&6&7&8&\text{合計}\\\hline
+ L_1^\circ&5&7&9&3&0&0&0&24\\
+ L_3^\circ&5&7&9&4&2&0&0&27\\
+ L_1^\circ,\ L_3^\circ&3&2&0&0&0&0&0&5
+\end{array}
+\]
+最後の行の自由座標は全て$c$の指数が零である。
+\path{scripts/verify_mixed_fixed_directions.py}の有理作用行列から
+\path{scripts/verify_mixed_avoidance.py}で指標ごとにこの計算を検証できる。
+従って最後の場合$C$は余接空間にも自明に作用する。
+正次数付き環$\C[Y]$では、余接空間の斉次固有基底を同じ指標で持ち上げると
+環を生成する。実際、極大イデアルの二乗に入る差は低い次数の積で書ける。
+ゆえに$C$は$Y$上で自明に作用する。
+\end{proof}
+
+\begin{proof}[定理\ref{thm:mixed-avoidance}の証明]
+まず$D$が両方を避けると仮定する。$D$の稠密開集合は$Y$の$H$移動で覆われるので、
+一般の$p\in Y$を$K_2$の外に取れる。$V=E\oplus\C e_3$、
+$E=\langle e_1,e_2,e_4,e_5\rangle$と置く。
+積表示で$p$における$Y$方向と二つの対角方向は$C$の重み零であり、
+残りは下三角冪単群の十方向である。
+従って重み$-1$の接空間は$E_{43}p,E_{53}p$で、
+重み$1$の接空間は$E_{31}p,E_{32}p$で張られる。
+これらにそれぞれ$E_{13}p,E_{23}p$および$E_{34}p,E_{35}p$も入るので、
+$\g_p$はある二次元部分空間$U\subset E$、$F\subset E^*$について
+$U\otimes e_3^*$と$e_3\otimes F$を含む。
+
+$u\in U,f\in F$で$f(u)\ne0$なら、交換子
+$u\otimes f-f(u)E_{33}$を$f(u)$で割ると固有値$1,-1,0$の半単純元を得る。
+これは$C$と可換で、$E$上スカラーでないため$C$と独立な一トーラスを与え、
+$p\notin K_2$に反する。ゆえに$F=U^\perp$である。
+今度は交換子から$U\otimes F$も得る。従って$\g_p$は旗
+$U\subset H'=U+\C e_3\subset V$に対応する型$(2,1,2)$の放物部分代数の
+冪零根基を含む。
+
+この根基の$W$における不変空間は
+$\rho_2(\wedge^2\Hom(V/H',U))$に等しい。
+実際、標準旗で考えると、式\eqref{eq:wdecomp}の各直和因子の不変空間は
+最高ウェイトベクトルが生成する既約Levi加群である。
+Leviの各既約成分の最高ウェイトベクトルは全体でも最高ウェイトとなるからである。
+両端の二行二列のブロックの最高ウェイトの差はそれぞれ$(2,0),(0,2)$なので次元は$3+3$、
+表示した外積の像は根基で固定され両方の最高ウェイトベクトルを含む。
+
+旗を動かした像の閉包は次元高々$8+6=14$であり、$H$不変だから$D$を含む。
+この閉包は、$U$だけを動かして$\rho_2(\wedge^2\Hom(V/U,U))$を取った
+既約なPoisson族の閉包に含まれる。対応する行列は互いに可換であり、
+固定した$U$だけでも像の次元は$15$である。実際、$U$の補空間内の全二平面での
+評価は$\Hom(V/U,U)$の各二平面への制限であり、外積の像から任意の二入力と
+任意の二つの出力側の共変ベクトルによる縮約を読めるので単射である。
+従って$D$の極大性に矛盾する。
+
+以上から$D$は$L_1^\circ$または$L_3^\circ$に会う。
+定理\ref{thm:mixed-two-pencil-representatives}の証明の記号を使う。
+$\kappa=0$なら基点が除かれているので$R$または$T$でよい。
+$\kappa\ne0$で非対称なら、$u$を固定した曲面
+\[
+ I:\ z=uy^2,\qquad J:\ z=u(x+y)^2-xy
+\]
+のうち非対称かつ$\kappa\ne0$の開集合はそれぞれ同じ軌道に入る。
+よって$D$は対応する曲面全体を含む。
+$I$では$y=1,\ x^2+x+u=0$、$J$では$x+y=1,\ xy=u$とすれば、
+基点以外で$\kappa=0$となる。$u=1/4$でも$T$が残る。
+最後に対称で$\kappa\ne0$なら、行列式が零の場合は$S_{I,0}$または$S_{J,0}$である。
+行列式が非零の場合も、同一軌道に入る稠密開部分からそれぞれ平面
+$y=0$または$x+y=0$の全体を得る。
+ここで$(x,y,z)=(1,0,0)$または$(1,-1,1)$とすれば
+$\kappa\ne0$のまま行列式が零になる。
+\end{proof}
+
+\begin{corollary}\label{cor:mixed-residual-test}
+既知成分の和$K$が純成分と$K_2$を含むとする。Jacobiイデアルを$I$とすると
+\[
+ \Pois(X)_{\rm red}=K\quad\Longleftrightarrow\quad
+ V(I:I(K)^\infty)\cap\mathcal B=\varnothing .
+\]
+\end{corollary}
+\begin{proof}
+左辺の等号に対する残りの被約成分の和は$\Pois(X)\setminus K$の閉包であり、
+これは飽和の零点集合である。各残存成分に定理\ref{thm:mixed-avoidance}を適用する。
+\end{proof}
+飽和は周囲の空間で行ってから制限する。$\mathcal B\subset K$だけでは
+未知の成分と既知の成分との交わりを検出できない。
+
+特に一般階数二の残存成分に限れば、調べる集合は
+\[
+ \{R_I(0),R_I(1),R_J(0),S_{I,0}\}
+\]
+で足りる。実際、階数二以下は閉条件であり、
+命題\ref{prop:mixed-pencil-rank-strata}によって$\mathcal B$のうち
+階数二以下の点はこの四点で尽きる。

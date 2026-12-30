@@ -1,6 +1,22 @@
 # 再現手順と検証範囲
 
-2026-12-30 / v0.113
+2026-12-30 / v0.114
+
+## 一般点での評価と境界による尽性判定
+
+リポジトリ直下で次を実行する。初めの三つは Python 標準ライブラリ、末尾二つには SymPy 1.14.0 を使用した。
+
+```sh
+python3 scripts/verify_mixed_fixed_directions.py
+python3 scripts/verify_mixed_fixed_atlas.py
+python3 scripts/verify_mixed_avoidance.py
+python3 scripts/verify_sixfold_rank_jets.py
+python3 scripts/verify_fivefold_rank_jets.py
+```
+
+五つを実行して照合した。三番目は既存の法表現の証明書から、二開部分を避ける条件による上界24、27、両方で5と残る指標を検算する。末尾二つは全大域切断の斉次部分と線形条件、二次場による像の包含と階数を有理数上で検算する。非線形残余や未知成分の存否は判定しない。新二節の論証を点検し、主原稿のプリアンブルで二節をまとめて LuaLaTeX で組版、外部参照先のラベルはソースと照合した。主原稿の全体再組版、既存全証明の監査、形式証明、新規性の確認は行っていない。
+
+## その他の検算と再現手順
 
 [六様体の第六行の具体式と非閉軌道](docs/reproduction/sixfold.md)、[五様体の底の外の特異切断](docs/reproduction/fivefold.md) の二検算器を実行した。[安定性と固定点](notes/sixfold_split_four_exclusion.md)、[三重点と焦点曲面](notes/sixfold_split_twisted_frame.md)、[奇数冪の平方による二次中心の持上げ](notes/rank_four_quadratic_lift.md) は主原稿の理論証明である。[焦点曲面の排除案](notes/sixfold_split_twisted_focus.md) と [二超平面の特性直線](notes/sixfold_split_twisted_two.md) は未統合である。LuaLaTeX 全1931頁、16–17、1440–1451、1763–1771頁の表示、参照と文献、SyncTeX、成分集計を確認した。既存の全検算器の再実行、形式証明、外部査読は含まない。
 
@@ -235,7 +251,7 @@ TEXMFVAR="$PWD/build/texmf-var" TEXMFCACHE="$PWD/build/tex-cache" latexmk
 | [q*の全33相対模型](scripts/verify_fivefold_qstar_full.py) | `--write` と通常照合PASS。全126=9+33+84直和、4零変数依存の全像行列・原点単元、零重みを含む全Euler対の標的と次微分、366残余・137保持係数を再計算。相対再帰の有理標本でも全像射影消滅を確認。全生成性・軌道平滑因子は本文の形式逆写像・固定残余部分空間でのBianchi帰納をrootと別担当が独立点検 |
 | [q*の全29正模型](scripts/verify_fivefold_qstar_positive.py) | `--write`・通常照合・root独立通常照合PASS。全137式を再構成し、7二次CI、全通常二次80式、純2閉cutのideal等式・全準素分解、四実pencilの全Jacobi・全接/G/H、任意126方向での三次非延長を再計算。通常二次錐のdim15から全局所上界28を証明。rootは閉cut・CI・三次障害・上界の論理を独立読解。有限jetから全idealを同定しない |
 | [q*の成分所属と定数接層](scripts/verify_fivefold_qstar_geometry.py) | `--write`・通常照合・root独立通常照合PASS。全定数接層38/39/40/42を多項式単元消去・境界全minor ideal・Smith形で確認。L′の全評価恒等式・優越族・明示定数退化、E/F評価を再計算。全34既知rank4成分通過とL/V/L′の通常scheme交叉Ξ8は既存の全群評価・閉性・非負grading証明も併用し、rootで独立読解 |
-| [Ω8のrank4全軌道とΞ6境界](scripts/verify_fivefold_e_zero_boundary.py) | `--write`・通常照合・rootと別担当の独立通常照合PASS。全残余作用、rank除外条件、全15 Lie軌道rank、冪零行列の共通核、Ξ6四軌道・四退化曲線を再計算。全G/H→L還元とU=Ga5の内部的一意性をroot・別担当が独立読解。水平零rank2全分類と未知成分捕捉は主張しない |
+| [Ω8のrank4全軌道とΞ6境界](scripts/verify_fivefold_e_zero_boundary.py) | `--write`・通常照合・rootと別担当の独立通常照合PASS。全残余作用、rank除外条件、全15 Lie軌道rank、冪零行列の共通核、Ξ6四軌道・四退化曲線を再計算。全G/H→L還元とU=Ga5の内部的一意性をroot・別担当が独立読解。この検算器は水平零rank2全分類と未知成分捕捉を扱わない |
 | [新二成分の正確な定数交叉と軌道](scripts/verify_fivefold_e_zero_constants.py) | `--write`・通常照合・rootの独立通常照合PASS。全三族の九小行列式、全L共変式、q*への全Euler収縮・軌道minor−20、第二の全四族・全126共役・正則標本・全Pfaffian・評価minor−32、κ族のminor−60、全κのG軌道minor−120と四特殊軌道を再計算。q*の全接42・G/H軌道9・次数別接核と全群生成元のEuler固定も確認。整なscheme交叉は非負grading、全上界は点安定化群の一次jet・閉性、全群と軌道の尽性は本文の群論を併用する。これらの本文証明、Ω8の素性・正規性、半単純層の全群還元はrootと別担当が独立読解点検した。独立実装で第一の上界・収縮、第二の元の全二平面のPfaffian、q*全接を照合した |
 | [E型θ=0の全完成環](scripts/verify_fivefold_e_zero_local.py) | `--write`・通常照合・別担当の独立通常照合PASS。全126方向、四実族/三実族の全Jacobi、原点単元分母、正確法座標、108像への全補正所属と次数、初期式・最小素交叉・正則列のcolonを検証。rootと別二担当が全初期ideal両包含、gradingによる正確交叉、bc/a補正の同時平坦化、全環とdepthを独立読解。全idealは有限jet外挿によらない |
 | [新16二成分とQ000不包含](scripts/verify_fivefold_e_zero_components.py) | `--write`・通常照合・別担当の独立通常照合PASS。実二族・全正則標本・全パラメータLie核・flattening全4核とrank32・旧M/K/Z標本・Sp2への全Euler共役を検証。別実装でも全Jacobi・群階数・flattening核・比較標本を照合。全正三族の垂直二Pfaffian恒等零とQ000の両−1を再計算し、G同変根基射影による全H不変閉条件・全成分性・分離・非包含を独立読解点検 |
@@ -281,7 +297,7 @@ E/F二成分の全成分性と分離には、全正則点・実際の族・一�
 
 既存の交叉一般node・大域境界・頂点・七座標閉制限、L/V成分・全評価fiber、共通定数退化・全正規化・全syzygy等の確認範囲は、[五様体の手順](docs/reproduction/fivefold.md)と各証明書に保持する。全既存検証器を今回一括再実行したとは扱わない。E/F三標本の補助検証器も保持し、全族への延長には別の全パラメータ検証器を用いる。
 
-q*の全相対準素分解・未知成分を含む捕捉、Ω8外と水平零rank2の定数軌道、新16二成分の一般点・境界の全群・同型・中心・葉、T*型第1/6/7共通平面のuw=0と他の境界局所環・第6・7以外の除外パラメータと射影境界の全葉、L/Vのh=0特殊部分とk=0,A=±B層、頂点の低次元枝・埋込素、E′の全群・葉、F+の全群・全大域同型・射影境界の葉、E/F/E′の表示族外の特殊軌道、L′境界の全局所環、全x19開・全正fiberの尽性、全零重み相対primary構造は未決である。E型θ_E=0,±1は全uの全環・全通過成分まで解決済みである。全Poissonの一般nodeを、P+の正確node開全体へ延長したとは主張しない。包括的新規性確認・外部査読・VS Code UIでの操作も未実施である。
+q*の全相対準素分解・未知成分を含む捕捉、Ω8外の残る階数四の定数軌道と階数二各軌道上の全成分、新16二成分の一般点・境界の全群・同型・中心・葉、T*型第1/6/7共通平面のuw=0と他の境界局所環・第6・7以外の除外パラメータと射影境界の全葉、L/Vのh=0特殊部分とk=0,A=±B層、頂点の低次元枝・埋込素、E′の全群・葉、F+の全群・全大域同型・射影境界の葉、E/F/E′の表示族外の特殊軌道、L′境界の全局所環、全x19開・全正fiberの尽性、全零重み相対primary構造は未決である。E型θ_E=0,±1は全uの全環・全通過成分まで解決済みである。全Poissonの一般nodeを、P+の正確node開全体へ延長したとは主張しない。包括的新規性確認・外部査読・VS Code UIでの操作も未実施である。
 
 本版の組版にはLuaHBTeX 1.18.0と日本語組版用のTeX Liveパッケージを用いた。不足分は作業領域にローカル展開し、リポジトリの組版設定は変更していない。全旧証明の一括監査・形式証明器による検証・外部査読は行っていない。
 

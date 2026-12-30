@@ -1,6 +1,8 @@
 # 公表用原稿の構成
 
-2026-12-30 / v0.104
+2026-12-30 / v0.114
+
+主原稿の [二直線と四点](sections/mixed-avoidance.tex) が六様体の混合尽性の判定、[一般点の評価](sections/evaluation-jets.tex) が五・六様体の次数別の消去を与える。[全体の方針](../00_research_plan.md) を参照。
 
 [特異台の第一係数の上下界](sections/sixfold-split-ends.tex) は [第三 Chern 指標](sections/sixfold-split-cost.tex) と [特異直線の排除](sections/sixfold-split-line.tex)、線織面の四型の排除をまとめる。[五様体の割線型](sections/fivefold-fixed-001-secant.tex) と [その全延長](sections/sixfold-cut-secant.tex) は非被約退化因子の復元の限界を示す。[四様体の支持六次元の帰属](sections/fourfold-euler-six-orbits.tex) は独立した全点被覆に用いる。
 
@@ -55,8 +57,6 @@
 六様体では [退化因子と巡回境界](sections/sixfold-divisor-recovery.tex) の一般定理、[持上げの障害と上限](sections/sixfold-lift-obstruction.tex)、[混合括弧と射影ファイバー](sections/sixfold-mixed-projection.tex)、[線形切断の旗と五様体の非延長性](sections/sixfold-cut-criterion.tex) が構造別の入口である。先行研究の既知の入力と本稿で証明する範囲は [比較ノート](../notes/literature.md) に区別する。
 
 第 sec:fivefold-planes-with-roots 節の [十七次元成分](sections/fivefold-plane-seventeen.tex) は共通定数点を避ける。系 cor:fivefold-onehundredsixtytwo-components に続き、[第66平面の四成分](sections/fivefold-plane-pivot-orbits.tex) と [第78平面の三成分](sections/fivefold-plane-last-shear.tex) の追加と重複排除を系 cor:fivefold-onehundredsixtynine-components にまとめる。独立原稿の候補を四様体の全被約分類、五様体の構成と尽性、六様体の構造定理、非被約モジュライの四本とし、各々で定理・構成・網羅性・比較・再現性の順を検討する。
-
-**研究の主軸は六様体 Gr(2,5) の構造定理と完全分類である。** 持上げ、混合条件、退化因子による共通構成と尽性を優先する。五様体の完了を待たない。 [研究方針](../00_research_plan.md) の目安は六様体50%、五様体30%、制限・延長10%、四様体の公表準備10%。未知成分を許す範囲と一般化可能な原理を明記する。
 
 第 sec:fivefold-binary 節では [三次式](sections/fivefold-binary-cubic.tex)、[四次式の三根以上](sections/fivefold-binary-quartic.tex)、[重根型](sections/fivefold-binary-repeated.tex)、[四次式零](sections/fivefold-binary-quadratics.tex) を調べる。[四十平面](sections/fivefold-plane-regular.tex) と [三つの横断切片](sections/fivefold-plane-negative.tex) を合わせた条件付きの全成分数は系 cor:fivefold-torus-line-count、[特殊点からの十五次元成分](sections/fivefold-jump-plane.tex) も含む下界135は系 cor:fivefold-onehundredthirtyfive-components にある。[B(−32/3)](sections/fivefold-b-special-branches.tex) を通る全成分も確定した。
 
