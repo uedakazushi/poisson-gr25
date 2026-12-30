@@ -1,6 +1,19 @@
 # 六様体の再現手順
 
-2026-12-30 / v0.110
+2026-12-30 / v0.111
+
+## 商曲面、一次中心、第一係数五の排除
+
+[商の構成と中心環](../../notes/rank_four_quotient.md) と [最小次数の葉層のスキーム](../../notes/rank_four_minimal.md) は理論証明である。商曲面が滑らかな場合の必要条件を整数で列挙する。一次中心のある一行を除くと十八通りである。
+[三つの一次中心](../../notes/rank_four_net.md) では九十点での必要条件の階数40、41を、滑らかな鉛筆で階数が下がる場合は全 Jacobi 接空間の次元23、25を得る。
+[第一係数五の排除](../../notes/sixfold_split_dual_exclusion.md) では方向切断の Hessian 行列式256、対称性、主係数、留数を検算する。Python 3.10 以上、SymPy、python-flint を使う。
+
+~~~sh
+python3 scripts/verify_rank_four_plane.py
+python3 scripts/verify_rank_four_net.py
+python3 scripts/verify_rank_four_pencil.py
+python3 scripts/verify_sixfold_split_dual_exclusion.py
+~~~
 
 ## 階数四の葉層と階数二の一次中心
 

@@ -1,6 +1,14 @@
 # Gr(2,5) Poisson: current literature comparison
 
-確認日・版: 2026-12-30 / v0.110。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+確認日・版: 2026-12-30 / v0.111。一次資料本文・定理・版を確認したものを以下に記す。BibTeX項目は [references.bib](../papers/references.bib) に置く。未検証の比較・推論は、その箇所で区別する。楕円FOの階数公式・Čech式・theta groupによる純CG成分との同定の証明と更新した文献比較は [elliptic_geometry.md](elliptic_geometry.md) および主原稿 `sec:elliptic` を正本とする。
+
+## 不変素因子と最小捩りの葉層
+
+[Campana, Orbifoldes géométriques spéciales et classification biméromorphe des variétés kählériennes compactes, arXiv:0705.0737v8](https://arxiv.org/pdf/0705.0737v8) の Définition 3.2 では、射の底の素因子を支配する成分の重複度の下限から基底因子を定める。[階数四の商](rank_four_quotient.md) では有理写像の定義域で支配する成分がただ一つになるモデルを選んだ。解消で生じる例外因子の重複度を加える操作はしていない。法層の行列式は元の多様体で余次元一の計算により求めた。
+
+[Hausen–Süß, The Cox ring of an algebraic variety with torus action, arXiv:0903.4789v4](https://arxiv.org/pdf/0903.4789v4) の Theorem 1.1 はトーラス作用の幾何学的商から元の Cox 環を記述する。素因子の式に根を加える関係は共通する。ここで復元する環は錐の斉次中心であり、トーラスの作用を仮定していない。次数の完全列から重複度の互いに素性と表示の単射性を直接導いた。
+
+[次数零の葉層](rank_four_minimal.md) について、Benedetti–Kuster–Muniz の Theorem 4.1 と Theorem 4.3(ii) 直後の記述を区別した。後者が用いる余次元二の有理写像について、線形射影との双有理同値を示した。Borel 固定点で相対一形式を積分する証明は射影スキームの一致も与える。余次元二の Lagrange Grassmannian は同文献 §5.2 の射影から反例を構成できる。独立の先行結果の有無については引き続き調査する。
 
 ## 階数四のホロノミーと相対的な代数性判定
 

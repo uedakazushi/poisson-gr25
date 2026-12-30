@@ -1,0 +1,95 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.111
+\subsection{滑らかな Poisson 超平面上で階数が下がる場合}
+\label{subsec:fivefold-rank-four-smooth}
+
+\begin{theorem}\label{thm:fivefold-rank-four-smooth}
+五様体の一般階数四で $\mathfrak a_\pi=0$ とする。
+滑らかな Poisson 超平面切断上で階数が二以下になる構造は、
+定理\ref{thm:fivefold-plane-regular}の $A_{38,5}$ の開 $G$ 軌道で尽きる。
+特に非零倍率を同一視しなくても一軌道である。
+この条件は一次中心が一次元で、その生成元が滑らかな切断を定め、
+系\ref{cor:rank-four-polynomial}の $m$ が二となることと同値である。
+\end{theorem}
+\begin{proof}
+命題\ref{prop:rank-four-invariant}と定理\ref{thm:fivefold-rank-four-pencil}から
+切断の式 $l$ が一次中心を生成する。
+$\iota_{P\wedge P}\Omega=Q\,dl\wedge dT$ を用いる。
+$T|_{l=0}$ は恒等的に零ではない。実際、零なら $T/l$ も中心に入り、
+生成次数の最小性に反する。
+従って錐の動径と縮約して底の外積平方を取れば、
+$l=0$ 上の一般点での消滅は $Q$ が $l$ で割れることと同値である。
+$m=2,3$ のうち前者だけが該当する。
+
+第\ref{sec:fourfold-cut-extension}節の座標に戻り、滑らかな四様体を
+$Y=Z(\ell_0,\ell_1)$、五様体を $M_{[s:t]}=Z(s\ell_0+t\ell_1)$ とする。
+$\pi$ は $\beta=\pi|_Y$ の Euler 延長に等しい。
+実際、Euler 延長も $l$ を錐上で消すから、
+命題\ref{prop:fourfold-cut-obstruction}の補正空間の
+対数 Hamilton 導分による単射より差は零となる。
+従って $X=Y_6$ への Euler 延長 $S$ を計算し、これを $M_{[s:t]}$ に制限すればよい。
+
+定理\ref{thm:rank-two-pencil}の証明により、
+$\beta\in\mathcal G_4\cup\mathcal C_{11}$ なら $S$ 自身が階数二以下なので除ける。
+残りの全点については、同じ証明の表の三行を用いる。
+自己同型は五様体の添字 $[s:t]$ にも作用させる。
+以下の係数と階数は \path{scripts/verify_fivefold_rank_four_smooth.py}
+で有理数上の全係数から検算する。
+
+第一行は $\partial_b\wedge(h,z,\partial_a,\partial_c,\partial_d)$ の線形結合である。
+この場合、$p_{34}$ セルで $E_{03}$ による第一座標の並進を
+$S\wedge S$ に外積すると恒等的に零となる。
+この場は全五様体に接するので、仮定から第一行は除ける。
+
+残る二行では $[S,S]$ の法方向の微分を用いる。
+$[S,S]=\ell_0J_0+\ell_1J_1$ とすると $sJ_1-tJ_0$ が零でなければならない。
+$Y$ への制限を計算するには、大セルの六座標
+$(x_0,x_1,x_2,x_3,x_4,x_5)$ で $x_4,x_2$ による偏微分を取り、
+次に $x_2=x_1,\ x_4=x_3$ を代入すればよい。
+第二行 $u h\wedge z$ ではこの係数は $su^2,tu^2$ をともに張る。
+よって $u=0$ である。
+
+第三行を
+\[
+      e\wedge(u h+v z+w\partial_a)+r\partial_d\wedge(h+z)
+\]
+と書く。ここでは $(u,v)\ne(0,0)$ であり、
+定理\ref{thm:fourfold-lt-corrections}から
+$w\ne0$ は $v=-3u/5$、$r\ne0$ は $v=u$ のときだけである。
+上の微分の係数は七次元で、特に
+\[
+                 s(u-v)^2,\qquad t(u-v)(11u-5v)
+\]
+を張る。$s=0$ で $v=u$ なら $S\wedge S$ が $M_{[0:1]}$ で消える。
+$s=0$ で $5v=11u$ なら $w=r=0$ で、
+$E_{03}$ の場と $S\wedge S$ との外積が $M_{[0:1]}$ で消える。
+従っていずれも除ける。
+
+よって $s\ne0$、$v=u\ne0$ として
+\[
+                   \beta=u(e+\tau\partial_d)\wedge(h+z)
+\]
+が残る。$e+\tau\partial_d$ は $\beta$ を固定し、
+その指数写像の鉛筆への作用は $e$ のものと同じなので、
+$M_{[1:0]}$ に移せる。
+$\tau=0$ のとき $\operatorname{diag}(6,1,-4,-4,1)$ の誘導場は
+この五様体に接し、$S\wedge S$ との外積が零である。
+$\tau\ne0$ では $z$ の作用で $\tau=1$ に規格化できる。
+実際、この作用は鉛筆の各点を固定し、$e,h,z$ を保ち、
+$\partial_d$ を非自明な指標で動かす。
+
+最後に $u=\tau=1$ に対し $[S,S]=0$ であり、
+$M_{[1:0]}$ への制限 $q$ は一般階数四である。
+十五次元の大域場から $\xi\wedge q\wedge q$ と $[\xi,q]$ への線形写像は
+ともに階数十五で、全百二十六方向の Jacobi 微分の階数は百十一である。
+従って $\mathfrak a_q=0$ であり、この点は正則な十五次元成分の開軌道にある。
+$\operatorname{diag}(2,1,0,-2,-1)$ の誘導場での Lie 微分は $-q$ なので
+全ての非零倍も同じ軌道に入る。
+直線の安定化 Lie 代数はこの方向そのものとなる。
+そのトーラスは正則で、Weyl 群による規格化後の平面は
+$(2,1,0,1)$、すなわち第 $38$ 平面である。
+ここで支持のウェイトは平面を張る。そうでなければ直線の安定化群に
+二次元以上のトーラスが入るからである。
+定理\ref{thm:fivefold-plane-regular}よりこの平面の十五次元で
+一般に正則な開軌道型は $A_{38,5}$ だけである。
+\end{proof}

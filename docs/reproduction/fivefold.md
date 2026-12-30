@@ -1,6 +1,15 @@
 # 五様体の再現手順
 
-2026-12-30 / v0.110
+2026-12-30 / v0.111
+
+## 階数四の斉次中心と超平面
+
+[商が曲線となる場合の多項式環](../../notes/rank_four_quotient.md) は理論証明である。[鉛筆の二つの標準形と滑らかな切断での階数低下](../../notes/fivefold_rank_four_pencil.md) では SymPy と python-flint を使う。前者では四通りの残余式と実現例、後者では法方向の式の次元2、7と全 Jacobi 微分の階数111を検算する。
+
+~~~sh
+python3 scripts/verify_fivefold_rank_four_pencil.py
+python3 scripts/verify_fivefold_rank_four_smooth.py
+~~~
 
 ## 階数二の一次中心
 

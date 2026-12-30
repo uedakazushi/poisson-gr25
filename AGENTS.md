@@ -1,8 +1,10 @@
 # poisson-gr25 の作業・保存指示
 
-2026-12-30 / v0.110
+2026-12-30 / v0.111
 
-**一般階数四で葉に接する非零大域場がなければ、[一般葉は代数的](notes/rank_four_algebraic.md) である。** 五様体と一般の Gr(k,N)（N≥5、2≤k≤N−2）に適用できる。有理中心と外積平方の零因子を固定した復元を与えた。五・六様体で [一次中心がそれぞれ一つ、二つ以上](notes/rank_four_center.md) なら、大域場の有無を問わず、斉次中心はそれらと次数三以下の一式の多項式環になる。外積平方の零因子の次数は二以下で、等号なら [線形射影の葉層](notes/rank_four_minimal.md) を得る。
+**五・六様体の一般階数四で、葉に接する非零大域場がない場合の [有理商と中心環](notes/rank_four_quotient.md) を記述した。** 不変素因子と一対一に対応する素因子を持つ商を構成し、商の Cox 環に重複度に応じた根を加えると錐の斉次中心が得られる。外積平方の零因子の次数は高々一である。五様体の中心は生成次数 (1,2)、(1,3)、(2,2) の多項式環に限られる。滑らかな四様体への階数低下は [五様体では一軌道](notes/fivefold_rank_four_pencil.md)、[六様体では切断の二式が中心にあれば二軌道](notes/rank_four_net.md) である。
+
+[一般葉の代数性](notes/rank_four_algebraic.md) は同じ大域場の消滅を仮定して一般の Gr(k,N)（N≥5、2≤k≤N−2）にも及ぶ。五・六様体で [一次中心がそれぞれ一つ、二つ以上](notes/rank_four_center.md) あれば、大域場の有無を問わず中心は一次式と次数三以下の一式の多項式環となる。外積平方の零因子の次数は一般に高々二で、等号では [線形射影の葉層](notes/rank_four_minimal.md) となる。余次元一・二の次数零葉層のスキームを、余次元二の Lagrange Grassmannian を除く Picard 数一の既約 cominuscule 等質空間で決定した。
 
 **五・六様体の [一般階数二の構成と重複判定](notes/rank_two_cone.md)** を得た。[葉に接する非零大域場](notes/rank_two_algebraic.md) がない全点は、錐上の [共通次数48以下の第一積分](notes/rank_two_degree.md) から復元できる。一般葉の閉包の次数は五様体で30以下、六様体で37以下。この場合、独立な Poisson 超平面が [五様体で二つ](notes/fivefold_central_pair.md)、[六様体で三つ](notes/rank_two_net.md) あれば Euler 族に入る。六様体では [滑らかな四様体を切る二つ](notes/rank_two_pencil.md) でも十分である。五様体からの階数二を保つ延長は空または被約一点である。一般の Gr(k,N) にも次元に応じた次数評価がある。この有限次数の表示でどの既約成分が現れるかは未決である。
 
@@ -18,7 +20,7 @@
 
 **六様体の [正則な留数を持つ全構造を四族で分類した](notes/sixfold_normal_bring.md)。** 一般階数六、退化因子が既約被約で対数的標準なら、解消の不正則数が正であることと全二重留数が零であることは同値である。不正則数が正の場合、正規なら Bring、非正規なら [楕円型三族](notes/sixfold_linear_leaves.md) の尖点外となる。トーラス対称性や軌道の閉性は仮定しない。正規な場合は特異台から平面族を取り出して Heisenberg 対称性を証明した。一般の有理斉次多様体でも Picard 数一なら正則留数から軌道閉性を導ける。
 
-**未決の有限集合** では [第一係数2](notes/sixfold_split_flag.md) を排除した。第一係数3では [三直線を排除](notes/sixfold_split_chain.md) し、[二元形式の鉛筆の次数](notes/sixfold_split_poles.md) を2、4、6に絞った。[第一係数4の二型](notes/sixfold_split_four.md) は射影の一般階数が二と四で区別できる。第一係数5では [七標点](notes/sixfold_split_quintic.md) から [射影四空間の Poisson 構造と支配的有理写像による必要十分条件](notes/sixfold_split_dual.md) を得た。[分岐と退化の収縮先](notes/sixfold_split_dual_center.md) は一つの平面に限られ、写像の次数は六以上、方向を表す行列の次数は七以上である。各型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
+一般階数六で退化因子が対数的標準な場合の **未決の有限集合では第一係数は3と4に限る。** [第一係数2](notes/sixfold_split_flag.md) に続き、[第一係数5を排除した](notes/sixfold_split_dual_exclusion.md)。[七標点](notes/sixfold_split_quintic.md) による [逆構成](notes/sixfold_split_dual.md) と [分岐の収縮先](notes/sixfold_split_dual_center.md) を使い、方向五次式の被約性と留数の比較から矛盾を得る。第一係数3では [三直線を除き](notes/sixfold_split_chain.md)、[鉛筆の次数](notes/sixfold_split_poles.md) は2、4、6に限る。[第一係数4の二型](notes/sixfold_split_four.md) は射影の一般階数が二と四で区別できる。残る型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
 
 五様体の [第20固定平面での有限射と冪零性](notes/fivefold_fixed_001_finite.md) により、一般点の極大トーラスがこの平面を与え指標自明なら、補正 B は非零で平方零、水平射影の安定化 Lie 代数は非零で全データが同時に零へ退化する。[混合補正を持つ延長](notes/sixfold_cut_mixed.md) では一般階数六の二つの非同値な延長を持つ族を得た。四様体の [Euler 支持六次元](notes/fourfold_euler_six.md) は七つの支持軌道に分かれ、全て一般階数四である。
 

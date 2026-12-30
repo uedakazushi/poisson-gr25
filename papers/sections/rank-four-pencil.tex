@@ -1,0 +1,57 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.111
+\subsection{六様体で滑らかな鉛筆の基底上に階数低下がある場合}
+\label{subsec:rank-four-pencil}
+
+\begin{theorem}\label{thm:rank-four-pencil}
+六様体で滑らかな四様体 $Y$ を切る鉛筆 $L$ が一次中心に入るとする。
+一般階数四で $Y$ 上の階数が二以下となる構造は、$\PGL_5$ の作用を除き
+ちょうど次の二つである。記号は定理\ref{thm:fivefold-rank-four-smooth}と同じとする。
+\[
+        S_\tau=s_L\big((e+\tau\partial_d)\wedge(h+z)\big),
+                    \qquad \tau=1,\ 0 .
+\]
+いずれも $\mathfrak a_\pi=0$ で、外積平方の零因子は $M_{[0:1]}$ である。
+$S_1$ の軌道は定理\ref{thm:sixfold-plane-regular}の
+$C^{\mathrm{reg}}_{21}$ の開軌道であり、
+$S_0$ の軌道はその境界にあり、この成分の中で余次元一である。
+
+特に $\mathfrak a_\pi=0$ で $L$ が上記の条件を満たす場合、
+外積平方の零因子が非零なら必ずこの二軌道に入る。
+\end{theorem}
+\begin{proof}
+$\ell_0,\ell_1$ の根基は相異なるから、系\ref{cor:rank-two-linear-center}より
+構造は制限の Euler 延長である。定理\ref{thm:rank-two-pencil}の証明と同様に
+$\mathcal G_4,\mathcal C_{11}$ は階数から除かれ、同じ表の三行に帰着する。
+\path{scripts/verify_rank_four_pencil.py} で六変数の大セル上で
+Jacobi 式の全係数を取る。これらの張る二次式の空間は順に
+\[
+           \langle u^2,uv\rangle,\qquad \langle u^2\rangle,\qquad
+           \langle u(u-v),v(u-v),r(u-v),wr\rangle
+\]
+である。第一行で $u=0$ なら Gaussian 族に入る。
+第二行も除かれ、第三行では $(u,v)\ne(0,0)$ なので $u=v\ne0$ である。
+従って共鳴条件より $w=0$ であり、上の形の非零倍だけが残る。
+$h$ の作用は $e$ を非自明な指標で動かし、$z$ の作用は $e$ を固定して
+$\partial_d$ を非自明な指標で動かす。従って倍率を含めて規格化できる。
+
+直接計算で両代表の外積平方は非零であり、$M_{[0:1]}$ 上では消える。
+また $S_\tau^2$ との外積、Lie 微分、全 Jacobi 微分を計算すると
+\[
+\begin{array}{c|rrr}
+ \tau &\dim\mathfrak a_{S_\tau}&\dim(\PGL_5 S_\tau)&\dim T_{S_\tau}\Pois(Y_6)\\\hline
+ 1&0&23&23\\
+ 0&0&22&25
+\end{array}
+\]
+となる。定理\ref{thm:rank-four-net}より零因子の次数は一である。
+$S_1$ の $M_{[1:0]}$ への制限は定理\ref{thm:fivefold-rank-four-smooth}の開軌道に入る。
+この軌道での全延長は系\ref{cor:sixfold-cut-generic-fibers}より一つの被約点であり、
+これが番号二十一の延長である。パラメータを零にすれば $S_0$ への退化を得る。
+
+最後に $\mathfrak a_\pi=0$ なら、外積平方の非零の零因子は
+一次中心の元で定まる。実際、次数は一であり、
+Hamilton 場で不変なので命題\ref{prop:rank-four-invariant}が使える。
+定理\ref{thm:rank-four-net}より一次中心は $L$ に等しいから、
+この因子は $Y$ を含む。従って $Y$ 上で階数が下がり、結論が従う。
+\end{proof}

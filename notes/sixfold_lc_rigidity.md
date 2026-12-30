@@ -1,12 +1,12 @@
 # 退化因子の変動と孤立安定軌道
 
-2026-12-30 / v0.110
+2026-12-30 / v0.111
 
-**未決の有限集合** では [第一係数2](sixfold_split_flag.md) を排除した。第一係数3では [三直線を排除](sixfold_split_chain.md) し、[二元形式の鉛筆の次数](sixfold_split_poles.md) を2、4、6に絞った。[第一係数4の二型](sixfold_split_four.md) は射影の一般階数が二と四で区別できる。第一係数5では [七標点](sixfold_split_quintic.md) から [射影四空間の Poisson 構造と支配的有理写像による必要十分条件](sixfold_split_dual.md) を得た。[分岐と退化の収縮先](sixfold_split_dual_center.md) は一つの平面に限られ、写像の次数は六以上、方向を表す行列の次数は七以上である。各型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
+一般階数六で退化因子が対数的標準な場合の **未決の有限集合では第一係数は3と4に限る。** [第一係数2](sixfold_split_flag.md) に続き、[第一係数5を排除した](sixfold_split_dual_exclusion.md)。[七標点](sixfold_split_quintic.md) による [逆構成](sixfold_split_dual.md) と [分岐の収縮先](sixfold_split_dual_center.md) を使い、方向五次式の被約性と留数の比較から矛盾を得る。第一係数3では [三直線を除き](sixfold_split_chain.md)、[鉛筆の次数](sixfold_split_poles.md) は2、4、6に限る。[第一係数4の二型](sixfold_split_four.md) は射影の一般階数が二と四で区別できる。残る型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
 
 [第一係数2での方向曲面と一般葉](sixfold_split_degree_two.md) を一つの型に絞り、[旗多様体上で排除した](sixfold_split_flag.md)。
 
-[第三 Chern 指標と二つの切断](sixfold_split_cost.md) から、孤立安定軌道では特異台の第一係数が2〜5となり、さらに上の排除で3〜5となる。有限集合そのものの空性は未決である。
+[第三 Chern 指標と二つの切断](sixfold_split_cost.md) から、孤立安定軌道では特異台の第一係数が2〜5となり、さらに二つの排除により3、4に限られる。有限集合そのものの空性は未決である。
 
 ## 六様体での結論
 
