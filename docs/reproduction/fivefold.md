@@ -1,6 +1,15 @@
 # 五様体の再現手順
 
-2026-12-30 / v0.104
+2026-12-30 / v0.109
+
+## 葉に接する大域場を持つ一般階数二
+
+[二次元 Lie 代数の外積](../../notes/fivefold_affine_pairs.md) と [延長](../../notes/sixfold_affine_extension.md) の検算には Python 3、SymPy、python-flint を使う。大域接場がない場合の次数計算は [六様体と共通](sixfold.md) である。
+
+~~~sh
+python3 scripts/verify_fivefold_affine_pairs.py
+python3 scripts/verify_sixfold_affine_extension.py
+~~~
 
 ## 第20固定平面の割線型
 

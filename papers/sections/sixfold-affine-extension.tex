@@ -1,0 +1,171 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.109
+\subsection{非可換二次元 Lie 代数の第二の延長}
+\label{subsec:sixfold-affine-extension}
+
+前小節の外積表示は六様体に自動的に延びる。
+交代形式と対称形式を使うと、階数の変わる第二の延長が得られる。
+以下、$\rho(M)$ は二本の列に左から $\exp(tM)$ を作用させた微分を表す。
+二つの場の外積は両方の符号を逆に取っても変わらない。
+
+\begin{lemma}\label{lem:affine-correction}
+$E$ の次元は任意とし、$\ell\in\wedge^2 E^\vee$、
+$Q\in\operatorname{Sym}^2 E$、$T\in\End E$ に対し
+\[
+ T^t\ell+\ell T=0,\qquad TQ+QT^t=\lambda Q,\qquad N=Q\ell
+\]
+とする。このとき $\Gr(2,E)$ 上で
+\[
+    \rho(T)\wedge\rho(N),\qquad
+    \rho(T)\wedge\rho(N)+\lambda\mu(Q,\ell)
+\]
+はともに Poisson で、$\ell$ の超平面切断に接し、そこで一致する。
+\end{lemma}
+\begin{proof}
+二列 $x,y$ の空間で $l=x^t\ell y$、
+$\Theta=\sum Q_{ij}\partial_{x_i}\wedge\partial_{y_j}$ と置く。
+$K=l\Theta$ は列の基底変換に不変で $\mu(Q,\ell)$ に降りる。
+$\Theta(dl,-)$ は二列に $N$ を施す場 $n$ である。
+$T$ の場を $h$ と書くと、定数双ベクトルの括弧と行列の作用から
+\[
+ [K,K]/2=-n\wedge K,\quad [n,K]=0,\quad [h,K]=-\lambda K,
+ \qquad [h,n]=-\lambda n
+\]
+を得る。実際、$NQ+QN^t=0$ であり $N$ も $\ell$ を保つ。
+従って $h\wedge n+sK$ の自己括弧の半分は
+$s(\lambda-s)n\wedge K$ となる。接性と制限は式から明らかである。
+\end{proof}
+
+\begin{theorem}\label{thm:sixfold-affine-extension}
+第\ref{subsec:fivefold-affine-pairs}小節の表の $A,B,C,D,F,G$ の各行で、
+パラメータは一般に取る。$Q_N$ を $Q_N\ell=N$、
+$(Q_N)_{22}=0$ で定まる対称行列とする。
+五様体の外積 $q$ の全延長スキームは
+\[
+   \Pi_0=\rho(T)\wedge\rho(N),\qquad
+   \Pi_+=\Pi_0+2\mu(Q_N,\ell)
+\]
+の二点を台とする。$G$ 行の $\Pi_0$ のみが長さ二で、他は全て被約である。
+$\Pi_0$ の一般階数は二、$\Pi_+$ は $A$ では四、他は六である。
+特に五様体の外積が稠密な三成分の一般点で、それぞれ二つの延長は
+六様体上で切断を忘れ倍率を許しても同値にならない。
+\end{theorem}
+
+\begin{proof}
+$Q_N$ は $-N\ell$ の添字二の列を
+添字二の行の転置で置き換えた行列である。
+$T$ は対角なので $TQ_N+Q_N T^t=2Q_N$ が成り立つ。
+二点が解となることは補題\ref{lem:affine-correction}による。
+
+定理\ref{thm:sixfold-cut-obstruction}により、
+延長の差 $\mu(Q,\ell)$ は $Q\ell$ の場が $q$ を固定するものに限られる。
+表の各行でこの安定化代数は $\C N$ と、
+$N$ と可換な対角代数の和である。
+実際、これらが固定することは明らかで、$t=39$ において
+五様体上の軌道次元は $A,B$ で十四、$C,D,F,G$ で十三である。
+この計算は前小節の検証器に含めた。
+$Q\ell$ は根基で零となるので、対角方向が残るのは $G$ 行だけで、
+このとき $P=D(0,1,0)$ を取れる。
+
+$K_N=\mu(Q_N,\ell)$、$K_0=\mu(E_{22},\ell)$ とし、
+$G$ 行では $K_P$ を $K_N$ と同様に取る。
+従って一般の延長候補は
+\[
+        \Pi_0+s K_N+uK_0+vK_P
+\]
+となる。$G$ 行以外では $v$ の項は省く。
+$N$ と $P$ は可換で、$NQ_P+Q_P N^t=0$ も成り立つ。
+補題の自己括弧の公式を $Q=sQ_N+uE_{22}+vQ_P$ に適用し、
+$\Pi_0$ との括弧を加えると、Jacobi 式は次の五項の和となる。
+\[
+\begin{aligned}
+ &s(2-s)\rho(N)\wedge K_N+u(2c-s)\rho(N)\wedge K_0\\
+ &\quad-sv(\rho(N)\wedge K_P+\rho(P)\wedge K_N)
+  -uv\rho(P)\wedge K_0-v^2\rho(P)\wedge K_P .
+\end{aligned}
+\]
+ここで $c$ は $T$ の根基上の固有値である。
+これらの三重ベクトルの独立性は $t=39$ での係数検査で得られる。
+$c$ は一般に零でも一でもないから、$u=0$、
+$s(2-s)=0$、さらに $G$ 行で $sv=v^2=0$ を得る。
+階数の検査は同じパラメータで大セルの点 $(1,3,5,7,11,13)$ を使う。
+$A$ の階数上界四については、$Q_N$ の場合を直接検算する。
+\end{proof}
+
+\begin{theorem}\label{thm:sixfold-affine-extension-components}
+前定理の $D,F,C$ の $\Pi_+$ の族の六様体上での飽和閉包を順に
+\[
+ C^{\mathrm{ext}}_{4,1},\qquad C^{\mathrm{ext}}_{3,2},\qquad
+ C^{\mathrm{ext}}_{2,2,1}
+\]
+とする。これらは相異なる二十三次元混合既約成分で、
+いずれも零錐に含まれ、一般階数は六、一般 $G,H$ 軌道次元はともに二十二である。
+一般の安定化群の単位成分は $\mathbb G_a\times\mathbb G_m$ であり、
+添字は自然表現でのトーラスの重複度を表す。
+前二者は一般に正則で、第三の一般点での全完成局所環は
+$\C[[x_1,\ldots,x_{23},z]]/(z^2)$ である。
+一方、$B$ の $\Pi_+$ を通る成分は $\mathcal C_{25,\mathrm{irr}}$ だけである。
+\end{theorem}
+
+\begin{proof}
+\paragraph{三本の直線。}
+$Q(t)=\Pi_+(t)$ と書く。
+$N$ の加法群と対角行列 $T'(t)$ の生成するトーラスが固定する。
+後者の対角は順に
+\[
+ (0,0,1,0,0),\quad(1,-1,-1,-1,1),\quad(0,1,1,0,-1).
+\]
+また $T(0)$ による整数重みで双ベクトルは重み二だから、
+零に収縮でき、非零倍も軌道内にある。
+$t=39$ での作用列 $A$ に $Q'$ を加えた列を $B$、
+全 Jacobi 微分を $J$ と書くと、階数は次の通りである。
+\[
+\begin{array}{c|rrrrr}
+ & A & B &(B,W)& J &(J,[W,W])\\\hline
+ D&22&23&23&229&229\\
+ F&22&23&23&229&229\\
+ C&22&23&24&228&229
+\end{array}
+\]
+$W$ は $C$ のみで用いる $t$ の三次式である。
+$[Q(t),W(t)]=0$ は次数四以下なので五点で確かめる。
+補題\ref{lem:tangent-square-zero}により成分性と完成環が従う。
+軌道次元二十二から、先の可換な二群で安定化群の単位成分を尽くす。
+特に三者は相異なる。定理\ref{thm:pure-exhaustiveness}から混合である。
+既出の二十三次元で一般階数六の成分には、一般軌道次元二十三、
+または二次元以上の固定トーラス、または二次元の冪単安定化代数があり、
+いずれとも異なる。
+
+\paragraph{二十五次元成分への帰属。}
+$B$ 行の第二延長を $q_{00}$ とする。
+Jacobi 微分の階数は二百二十七、作用列の階数は二十三である。
+作用列に二方向 $q_{10},q_{01}$ を加えると全接空間を張る。
+定理\ref{thm:sixfold-affine-pairs}の四桁の記号で
+\[
+\begin{aligned}
+ q_{10}={}&[1430]+[1213]+[0110]-[0214]-[1331]-[1221],\\
+ q_{01}={}&[4300]+[0100]+[0340]-[1330]-[1341]-[2130]-[2342]\\
+   &-\tfrac12([0122]+[0111]+[1220]+[1022]+[1000]+[0331]+[0430]+[2141])\\
+   &+\tfrac12([0133]+[1033]+[0312]+[0204]+[2040]+[2031]).
+\end{aligned}
+\]
+これを初期値とし、$q(x,y)=\sum_{i+j\le5}x^iy^j q_{ij}$ が
+Poisson となるように前小節の $A$ と同じ漸化式を二変数で解く。
+全行列単位の外積列を検証器の順に並べ、Jacobi 微分での独立列だけを使う。
+総次数六から十までの残りの自己括弧も全て消える。
+これで $q_{00}$ を通る唯一の二十五次元成分を得る。
+$q(1,1)$ の $G,H$ 軌道次元は $24,25$ であり、一般安定化群は有限である。
+
+$q(1,0)$ の一般階数は六、軌道次元は二十三で、
+第\ref{sec:sixfold-lift-obstruction}節の記号を用いた不変式
+$\tr(R_A^2)-\frac25\tr(b(A)^2)$ は $-2$ となる。
+ここで $\rho_2(A)=q(1,0)$ である。
+よってこの点は狭義半安定である。
+定理\ref{thm:sixfold-strict-semistable}で得た百十八成分のうち
+二十五次元で一般階数六かつ一般安定化群が有限なのは
+系\ref{cor:sixfold-axis-distinct}の $\mathcal C_{25,\mathrm{irr}}$ のみなので、
+この成分に一致する。
+
+全ての係数検査と $W$ の表は
+\path{scripts/verify_sixfold_affine_extension.py} にある。
+\end{proof}

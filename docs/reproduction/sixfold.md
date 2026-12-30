@@ -1,6 +1,26 @@
 # 六様体の再現手順
 
-2026-12-30 / v0.104
+2026-12-30 / v0.109
+
+## 錐上の中心と階数二の構成
+
+[次数の上界](../../notes/rank_two_degree.md) では交点式と対角の切断数の先頭項を SymPy で検算する。[一次中心の解析](../../notes/rank_two_pencil.md) では錐の接空間で六形式と七形式を評価する。整数行列を python-flint で厳密に処理する。有限個の点での階数から使うのは階数の下界である。
+
+~~~sh
+python3 scripts/verify_rank_two_degree.py
+python3 scripts/verify_rank_two_central_cut.py
+~~~
+
+## 非可換二次元 Lie 代数と最大階数の候補
+
+[第二の延長](../../notes/sixfold_affine_extension.md) は五様体の作用の分類と併せて全252方向で調べる。[第一係数4](../../notes/sixfold_split_four.md) と [第一係数5](../../notes/sixfold_split_dual.md) は局所恒等式と有理関数の検算である。候補の実在を判定するものではない。Python 3、SymPy、python-flint を使う。
+
+~~~sh
+python3 scripts/verify_fivefold_affine_pairs.py
+python3 scripts/verify_sixfold_affine_extension.py
+python3 scripts/verify_sixfold_split_four.py
+python3 scripts/verify_sixfold_split_dual.py
+~~~
 
 [割線型からの延長](../../notes/sixfold_cut_mixed.md) の Jacobi の全係数の線形包の次元12と二つの Pfaffian 恒等式は、以下で検算する。
 

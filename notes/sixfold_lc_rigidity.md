@@ -1,8 +1,8 @@
 # 退化因子の変動と孤立安定軌道
 
-2026-12-30 / v0.108
+2026-12-30 / v0.109
 
-**未決の有限集合** では [第一係数2の排除](sixfold_split_flag.md) に続き、[第一係数3で三直線を排除](sixfold_split_chain.md) した。特異方向はねじれ三次曲線に限り、[二元形式の鉛筆の次数](sixfold_split_poles.md) は2、4、6に絞られる。[第一係数4](sixfold_split_quintic.md) ではねじれ三次曲線とその割線の二成分からなる二型だけが残る。第一係数5では特異台への有理 Poisson 写像の一径数族を得た。各型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
+**未決の有限集合** では [第一係数2](sixfold_split_flag.md) を排除した。第一係数3では [三直線を排除](sixfold_split_chain.md) し、[二元形式の鉛筆の次数](sixfold_split_poles.md) を2、4、6に絞った。[第一係数4の二型](sixfold_split_four.md) は射影の一般階数が二と四で区別できる。第一係数5では [七標点](sixfold_split_quintic.md) から [射影四空間の Poisson 構造と支配的有理写像による必要十分条件](sixfold_split_dual.md) を得た。各型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
 
 [第一係数2での方向曲面と一般葉](sixfold_split_degree_two.md) を一つの型に絞り、[旗多様体上で排除した](sixfold_split_flag.md)。
 

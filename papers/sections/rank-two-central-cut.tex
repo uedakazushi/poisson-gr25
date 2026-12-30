@@ -1,0 +1,139 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.109
+\subsection{一次中心の表現と階数二を保つ延長の一意性}
+\label{subsec:rank-two-central-cut}
+
+$X=\Gr(2,V)$、$\dim V=5$、$A=\wedge^2 V^\vee$ とする。
+$\pi_\alpha$ の発散零の持上げが一次式 $\ell$ を消す条件は、
+$\alpha\wedge\ell\in\wedge^6 A$ が錐の各接空間で零になることである。
+ここでは外積因子からのずれを測る。
+
+\begin{lemma}\label{lem:rank-two-cubic}
+体積の規約を固定する。$\wedge^6 A$ のうち錐の全ての接空間で零になる
+部分空間は、次の三次写像を線形化した単射 $K$ の像である。
+\[
+ \operatorname{Sym}^3 V\longrightarrow\wedge^6 A,\qquad
+     v^3\longmapsto K(v^3)\in\det(\wedge^2 v^\perp).
+\]
+$v\ne0$ なら右辺は生成元である。さらに $0\ne\ell\in A$ に対し
+\[
+           K(c)\wedge\ell=0
+         \quad\Longleftrightarrow\quad
+           c\in\operatorname{Sym}^3(\ker\ell).
+\]
+\end{lemma}
+\begin{proof}
+$\wedge^6 A$ を体積により $\wedge^4(\wedge^2 V)$ と同一視し、
+$v,u_1,\ldots,u_4$ を体積一の基底として
+$K(v^3)=\bigwedge_{i=1}^4(v\wedge u_i)$ とする。
+選択によらず、$v$ に関して原点外で正則かつ三次斉次なので多項式である。
+双対の記述が従い、$V$ から $V/\C v$ への射影で錐は
+$\Gr(2,4)$ の五次元の錐に写るので、この六形式は消える。
+一方、外積の指標を展開すると
+\[
+ \wedge^4(\wedge^2 V)=
+ \mathbb S_{(4,1,1,1,1)} V\oplus\mathbb S_{(3,2,2,1)} V .
+\]
+実際、最高重みベクトルは $e_{ij}=e_i\wedge e_j$ として、
+$e_{12},e_{13},e_{14},e_{15}$ の外積と
+$e_{12},e_{13},e_{14},e_{23}$ の外積であり、
+Weyl の次元公式で次元は $35,175$ である。
+第一項は $K$ の像で、制限は七次元の接空間で恒等的には零でない。
+よって核は第一項に一致する。
+
+最後の同値の十分性は生成元の式から従う。
+必要性のため、$0\ne w\in V^\vee$、$0\ne u\in\ker w$ を取り、
+$w,b_1,b_2,b_3$ を $u^\perp$ の基底とする。
+四ベクトル表示の $K(v^3)$ に
+$\ell,w\wedge b_1,w\wedge b_2,w\wedge b_3$ を代入すると
+$v$ によらない非零定数倍を除いて
+\[
+                            w(v)^2\ell(v,u)
+\]
+となる。実際、$w(v)\ne0$ で $u_i$ を $\ker w$ 内に取り
+$u_1=u$ とすれば、三つの行から $w(v)^3$ が出て、
+体積の規格化により残りの小行列式が $w(v)^{-1}$ に比例する。
+従って $K(c)\wedge\ell=0$ なら
+$\ell(c(w,w,-),-)$ は $w$ に比例する。
+前者は常に $\ker\ell$ を消すから、一般の $w$ で零である。
+偏極と対称性から結論が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:rank-two-linear-center}
+$0\ne\alpha\in\wedge^5 A$、$L\subset A$ は発散零の持上げが消す一次式の空間とする。
+$L$ が根基の異なる二つの階数四の形式を含むなら、
+$\alpha$ は $\det L$ を外積因子に持つ。
+階数四の形式を含み、一般の根基が一定なら、
+少なくとも $L$ の余次元一の部分空間の最高外積を因子に持つ。
+\end{corollary}
+\begin{proof}
+$\alpha\wedge\ell=K(c_\ell)$ と書くと $c_\ell$ は $\ell\in L$ に線形である。
+階数四の $\ell$ では $c_\ell$ はその根基の三乗に入る。
+三次 Veronese 像は直線を含まないから、この線形写像の階数は高々一であり、
+非零なら一般の根基が一定である。核の元は全て $\alpha$ の外積因子となる。
+\end{proof}
+
+\begin{theorem}\label{thm:rank-two-four-hyperplanes}
+六様体の一般階数二で $\mathfrak t_\pi=0$ とする。
+一次独立な Poisson 超平面が四つ存在すれば $\pi$ は Euler 族に入る。
+従って錐の一次中心の次元は $0,1,2,3,5$ のいずれかである。
+\end{theorem}
+\begin{proof}
+定理\ref{thm:rank-two-homogeneous-center}により
+$L=Z_1(\pi)$ の次元が四の場合を除けばよい。
+$L$ の最高外積が $\alpha$ を割れば、残りは一次なので $\alpha$ は可分解となり、
+一次中心の次元が五となって矛盾する。
+よって前の系から、$L$ に階数四の形式があれば一般の根基 $\C v$ は一定である。
+このとき $L\subset\wedge^2 v^\perp$ である。
+錐から $\Gr(2,V/\C v)$ の錐への射影を考える。
+後者は六次元空間の非退化二次超曲面で、余法線は全空間を張るから、
+四つの一次式の微分は一般点で独立である。
+従って $\widehat\pi$ の像はこの五次元の錐へ高々一次元でしか写らない。
+底での双ベクトルの射影も零となり定理\ref{thm:global-tangent-fields}に反する。
+
+残る場合は $L$ の非零元が全て可分解なので $L=w\wedge V^\vee$ である。
+実際、対応する二平面は互いに交わる。異なる二平面を固定すると、
+他の平面は共通直線を含むか、固定した二つの和の中に入る。
+既約性から片方だけで覆われ、後者では $\dim L\le3$ である。
+$U=\ker w$ とし、$b\in U^\vee$ に対し
+$\alpha\wedge w\wedge b=K(c_b)$ と書く。
+補題\ref{lem:rank-two-cubic}から $c_b\in\operatorname{Sym}^3 U$ で
+$c_b(b,x,y)=0$ となる。四重線形形式 $c_b(a,x,y)$ は最初の二変数に
+交代的で後ろの三変数に対称である。隣接互換の組紐関係から零である。
+よって再び $\det L$ が $\alpha$ を割り、矛盾を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:rank-two-unique-extension}
+$Y=Z(\ell)$ を滑らかな五様体とし、$\beta$ をその一般階数二の
+Poisson 構造とする。$\mathfrak t_\beta=0$ なら、$X$ への Poisson 延長のうち
+階数二以下のもののスキームは空または被約一点である。
+具体的に $\ker\ell=\C v$、$P=\widehat{s_L\beta}$、$B=\widehat{\mu(v^2,\ell)}$
+とすれば、全条件は次の一変数の連立一次方程式となり、係数は非零である。
+\[
+                         P\wedge P+2zP\wedge B=0 .
+\]
+\end{theorem}
+\begin{proof}
+定理\ref{thm:sixfold-cut-obstruction}の $\pi=s_L\beta+\mu(Q,\ell)$ を使う。
+命題\ref{prop:rank-two-cone}から普遍解上で
+$\widehat\pi\wedge\widehat\pi=0$ である。$d\ell$ で縮約し $\ell$ で割ると、
+対数 Hamilton 導分と持上げの外積が零になる。
+ここで $\ell$ は係数環を拡大しても非零因子である。
+式\eqref{eq:sixfold-cut-logarithmic}から
+$\rho(Q\ell)|_Y\wedge\beta=0$ となるので、仮定から
+$\rho(Q\ell)|_Y=0$ である。作用は忠実で $Q\ell$ は跡零だから
+$Q\ell=0$、従って対称性から $Q=zv^2$ となる。
+この削減には $\beta$ の安定化 Lie 代数の消滅を要しない。
+
+$\mu(v^2,\ell)$ は階数二の Poisson 構造であり、
+$B\wedge B=0$ である。従って同じ命題で残りは表示の式と同値である。
+もし $P\wedge B=0$ なら、底に射影して $\ell$ で割り、$Y$ に制限すると
+$\beta\wedge\tau_{v^2}=0$ となる。
+一般点で $\tau_{v^2}$ は根基からの射影の二次元の垂直接空間の
+最高外積を生成する。従って $\beta$ の射影が零となって
+定理\ref{thm:global-tangent-fields}に反する。
+\end{proof}
+
+特に Euler 族で $\mathfrak t_\beta=0$ なら、階数二を保つ延長は
+定理\ref{thm:linear-section-euler}のものに限られる。
+より高い階数での延長は別の問題である。

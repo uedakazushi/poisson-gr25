@@ -1,4 +1,4 @@
-% 2026-12-30 / v0.108
+% 2026-12-30 / v0.109
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月30日\quad v0.108}
+\date{2026年12月30日\quad v0.109}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -105,7 +105,7 @@ $k(N-k)+1-\gcd(N,r+k)$ である。
 
 四様体のPoissonスキームの被約台を正確三十三個の既約成分で尽くす。
 極大トーラスが直線を保つ全解については三つの次元で各ウェイト部分の一般階数と大域包含先を決定する。
-五様体には少なくとも二百二十六個、六様体には少なくとも百九十二個の全既約成分を認証する。
+五様体には少なくとも二百二十六個、六様体には少なくとも百九十五個の全既約成分を認証する。
 成分性は全接空間と実際のPoisson族の比較から、相異性は群作用の不変量と全normalizerから証明する。
 特に、零pencilと定数評価ファイバーの七次元枝から一般正則十八次元成分を一つずつ、
 非定数境界のトーラス曲線により一般正則十四次元成分を得る。
@@ -289,12 +289,25 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 さらに定理\ref{thm:sixfold-split-chain}で三直線を除き、
 系\ref{cor:sixfold-split-local-four}で第一係数四を二行に絞る。
 定理\ref{thm:sixfold-split-poles}で鉛筆の次数を決定し、
-定理\ref{thm:sixfold-split-quintic}で第一係数五の七標点の変動を記述する。
+第一係数四の二行は射影の階数が相異なる
+（命題\ref{prop:sixfold-split-four-third}、定理\ref{thm:sixfold-split-four-sixth}）。
+第一係数五では定理\ref{thm:sixfold-split-quintic}で七標点の変動を記述し、
+定理\ref{thm:sixfold-split-dual}と\ref{thm:sixfold-split-dual-converse}で
+射影四空間上の構造と有理写像による逆構成を与える。
 一般階数二で葉に接する非零大域場を持つ場合は
 定理\ref{thm:global-tangent-fields}と\ref{thm:sixfold-affine-pairs}で
-四成分を得る。このような大域場のない場合、Druel の判定を用い、
+六様体の四成分を、定理\ref{thm:fivefold-affine-pairs}で五様体の五成分を得る。
+五様体の非可換な作用から得る第二の延長は、六様体の一般階数六の
+三成分を与える（定理\ref{thm:sixfold-affine-extension-components}）。
+このような大域場のない場合、Druel の判定を用い、
 定理\ref{thm:rank-two-algebraic}と系\ref{cor:rank-two-quotient}で
-五・六様体の一般階数二の全構造を有理商の問題に帰着する。
+五・六様体の一般階数二の構造を有理商の問題に帰着する。
+さらに定理\ref{thm:rank-two-degree}で一般葉の次数と有理中心の生成次数を評価し、
+定理\ref{thm:rank-two-construction}で次数四十八以下の斉次式からの
+構成と重複判定を与える。定理\ref{thm:rank-two-grassmann}では一般の
+Grassmannian にも次元に応じた上界を与える。
+五様体からの階数二を保つ延長は、
+定理\ref{thm:rank-two-unique-extension}の一次式により空または被約一点である。
 定理\ref{thm:sixfold-prime-unique}は平面切断と随伴公式から
 既約被約な対数的標準退化因子に対する一意復元を与える。
 その解消の不正則数が正なら、
@@ -379,8 +392,8 @@ $16,11,10,9^{\times3},8^{\times14},7^{\times13}$。
 $Y_5$ & 少なくとも226成分を認証 &
 $21,19^{\times2},18^{\times2},17^{\times8},\allowbreak16^{\times18},15^{\times81},14^{\times114}$。
 系\ref{cor:fivefold-twohundredtwentysix-components}。全尽性は未決。\\[3pt]
-$Y_6$ & 少なくとも192成分を認証 &
-$29,27^{\times3},26^{\times15},25^{\times29},\allowbreak24^{\times94},23^{\times50}$。
+$Y_6$ & 少なくとも195成分を認証 &
+$29,27^{\times3},26^{\times15},25^{\times29},\allowbreak24^{\times94},23^{\times53}$。
 定理\ref{thm:main-count}。混合部分の全尽性は未決。\\
 \bottomrule
 \end{tabular}
@@ -2882,7 +2895,14 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/fivefold-radical-projection}
 \input{sections/global-tangent-fields}
 \input{sections/sixfold-affine-pairs}
+\input{sections/fivefold-affine-pairs}
+\input{sections/sixfold-affine-extension}
 \input{sections/rank-two-algebraic}
+\input{sections/rank-two-lines}
+\input{sections/rank-two-degree}
+\input{sections/rank-two-cone}
+\input{sections/rank-two-central-cut}
+\input{sections/rank-two-grassmann}
 \input{sections/sixfold-sl2}
 \input{sections/sixfold-sl2-quotient}
 \input{sections/sixfold-cyclic-interior}
@@ -2980,6 +3000,10 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-split-binary}
 \input{sections/sixfold-split-poles}
 \input{sections/sixfold-split-quintic}
+\input{sections/sixfold-split-four-directions}
+\input{sections/sixfold-split-four-poles}
+\input{sections/sixfold-split-dual}
+\input{sections/sixfold-split-dual-branch}
 \input{sections/sixfold-heisenberg-singular}
 \input{sections/pure-twenty}
 \input{sections/pure-exhaustiveness}
@@ -3042,7 +3066,7 @@ Picard群が$\mathbb Z$の偶数次元Fano多様体で、
 \subsection{分類の未解決部分}
 
 六様体については全$T$固定部分と全$H_5$固定部分をスキームとして分類し、
-純二表現内の被約部分を完全に分類し、全Poissonスキームの192個の相異なる成分を明示した。
+純二表現内の被約部分を完全に分類し、全Poissonスキームの195個の相異なる成分を明示した。
 純部分の20次元成分$\mathcal D_{20}$は
 $C_{\mathrm{nil}}$、$C_4$、$C_{25,4}$、$C_{25,4}^{\mathrm{nl}}$に真に含まれるため、
 全体の成分数に加算しない。
@@ -3248,7 +3272,7 @@ $crs=0$ 境界、二つの $K$ 由来十六次元成分の全有限群、
 純部分の尽性と$\mathcal D_{20}$の混合成分への包含は解決しており、
 純42・38変数問題の全面的なGr\"obner分解は全成分の尽性の前提ではない。
 \item 定理\ref{thm:mixed-actual-fixed-atlas}の四つの実際の線形Poisson族について、
-$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合190成分または新しい族へ対応させる。
+$H$作用で代表と特殊値を整理し、それらの点で全局所枝を既知の混合193成分または新しい族へ対応させる。
 孤立族の代表$q+B_2$は84変数・通常次数上限10の問題へ還元される。
 法錐の固定点法の反復、または必要なblow-upと例外変数での飽和を補助的に用いる。
 13変数閉部分の四枝の帰属は全て決定したが、これだけで全94変数の尽性は結論しない。

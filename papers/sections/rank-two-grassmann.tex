@@ -1,0 +1,63 @@
+% !TeX root = ../poisson-gr25.tex
+% 2026-12-30 / v0.109
+\subsection{一般の Grassmannian に対する次数定理}
+\label{subsec:rank-two-grassmann}
+
+\begin{theorem}\label{thm:rank-two-grassmann}
+$X=\Gr(k,V)$、$N=\dim V\ge5$、$2\le k\le N-2$、
+$n=k(N-k)$ とする。一般階数二の正則 Poisson 構造で
+$\mathfrak t_\pi=0$ ならば零因子がなく、一般葉は代数的である。
+一般葉の閉包の Pl\"ucker 次数 $d$ とその Chow 点への写像の次数 $b$ は
+\[
+ d\le b,\qquad
+ 2\binom{n+2}2d+\sum_{s=3}^{n-1}\binom{n+2}s b
+                       \le 2^{n+1}(n+1)(n+4)
+\]
+を満たす。定理\ref{thm:rank-two-construction}の構成と重複判定は、
+$m$ の上界をこの式で $d=1$ と置いたときの $b$ の上界に、
+微分の外積の零因子の類を $((n-1)m-N)H$ に替えて成り立つ。
+\end{theorem}
+\begin{proof}
+双対を取って $k\le N-k$ とする。
+$\mathcal S,\mathcal Q$ を普遍部分束と商束とすると、
+$\wedge^2T_X(-1)$ の二項の最高重みは
+\[
+\begin{aligned}
+ &(1,(-1)^{k-1}\mid 0^{N-k-2},-1,-1),\\
+ &(0,0,(-1)^{k-2}\mid 0^{N-k-1},-2).
+\end{aligned}
+\]
+ここで $(-1)^a$ は $-1$ を $a$ 回並べる記号である。
+実際、$\mathcal S^\vee\otimes\mathcal Q$ の外積平方に
+$\det\mathcal S$ を掛けたものである。
+Borel--Weil により切断を持つのは $k=2$ での第二項だけで、
+その切断空間は $\operatorname{Sym}^2 V$ である。
+$U$ での値は $V/U$ への射影であるから、対称テンソルの階数が
+$r$ なら対応する双ベクトルの一般階数は $2\min(r,N-2)$ である。
+零因子があれば一次の捩りを一つ除いてこの場合に帰着し、$r=1$ となる。
+しかし $v^2$ なら $v$ への階数一の行列の作用場が葉に接する。
+\par
+
+定理\ref{thm:rank-two-algebraic}により一般葉は代数的であり、
+葉層は安定で行列式が自明である。
+補題\ref{lem:rank-two-jump}では
+$(k-1,k+1)$ 次元の旗の空間を用いる。普遍直線の評価は滑らかで、
+各ファイバーは $\PP^{k-1}\times\PP^{N-k-1}$ である。
+一般直線の法束は次数 $N-2$ で零と一の直和であり、
+評価の相対接束の直線への制限は $\OO(-1)^{N-2}$ である。
+実際、法束の切断数は $n+N-3$ で旗の空間の次元に一致する。
+各因子の直線が与える鉛筆は、
+$(k-2,k+1)$ または $(k-1,k+2)$ 次元の旗で定まる二種の平面を掃く。
+この二平面の類は二次元 Schubert サイクルの基底をなす。
+従って $c_2(\mathcal F)H^{n-2}>0$ なら一方の鉛筆で分解型の変わる因子の
+次数が非零となり、同じ被覆の議論が使える。
+
+よって補題\ref{lem:rank-two-fixed-divisor}はそのまま成り立ち、
+命題\ref{prop:rank-two-jet-count}の先頭項の五を $H^n$ に替えればよい。
+定理\ref{thm:rank-two-degree}でも $M_2=H^n d$、$M_3=H^n b$ なので
+$H^n$ が消えて表示の式を得る。
+最後に体積形式の重みは $N$ である。
+定理\ref{thm:rank-two-homogeneous-center}の第一、第二の主張の証明と
+定理\ref{thm:rank-two-construction}には外冪表示を使わない。
+したがってこの重みの変更だけで構成と重複判定も従う。
+\end{proof}

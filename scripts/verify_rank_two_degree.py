@@ -1,4 +1,4 @@
-"""Arithmetic only for the proposed effective bound in notes/rank_two_degree.md."""
+"""Arithmetic of both degree bounds. See notes/rank_two_degree.md."""
 from fractions import Fraction
 from math import comb
 import sympy as S
@@ -17,3 +17,22 @@ for n, expected in [(5, 16934), (6, 17368)]:
     ratio = Fraction(total, series)
     assert int(ratio) == expected
     print(n, ratio, int(ratio))
+
+# Leading term of the sum of diagonal jets, including the fixed divisor.
+for n, expect in [(5, (42, 70, 3456, 30, 48)),
+                  (6, (56, 182, 8960, 37, 48))]:
+    t = S.symbols("t", positive=True, integer=True)
+    jets = ((2*t)**n*S.summation(i+1, (i, 0, 2*t))
+            + S.summation((i+1)*i**n, (i, 0, 2*t-1)))
+    volume = S.Poly(jets*(n+2)*(n+1), t)
+    assert volume.degree() == n+2
+    bound = 2**(n+1)*(n+1)*(n+4)
+    assert volume.LC() == bound
+    a = 2*comb(n+2, 2)
+    b = sum(comb(n+2, s) for s in range(3, n))
+    possible = [(d, m) for m in range(1, 1+bound//b)
+                for d in range(1, m+1) if a*d+b*m <= bound]
+    result = (a, b, bound, max(d for d, m in possible),
+              max(m for d, m in possible))
+    assert result == expect
+    print("dimension, coefficients, bound, leaf degree, Chow degree:", n, *result)
