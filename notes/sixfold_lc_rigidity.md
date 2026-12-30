@@ -1,8 +1,8 @@
 # 退化因子の変動と孤立安定軌道
 
-2026-12-30 / v0.112
+2026-12-30 / v0.113
 
-一般階数六で退化因子が対数的標準な場合の **未決の有限集合では第一係数は3と4に限る。** [第一係数2](sixfold_split_flag.md) に続き、[第一係数5を排除した](sixfold_split_dual_exclusion.md)。[七標点](sixfold_split_quintic.md) による [逆構成](sixfold_split_dual.md) と [分岐の収縮先](sixfold_split_dual_center.md) を使い、方向五次式の被約性と留数の比較から矛盾を得る。第一係数3では [三直線を除き](sixfold_split_chain.md)、[鉛筆の次数](sixfold_split_poles.md) は2、4、6に限る。[第一係数4の二型](sixfold_split_four.md) は射影の一般階数が二と四で区別できる。後者は [三次因子とその中の二平面](sixfold_split_four_base.md) を必要とする。残る型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
+一般階数六で退化因子が対数的標準な場合の **未決の有限集合では、特異台の第一係数3と第一係数4の第三行だけが残る。** [第一係数2](sixfold_split_flag.md)、[第一係数5](sixfold_split_dual_exclusion.md) に加え、[固定点を通る直線に沿う重複度](sixfold_split_four_exclusion.md) から第一係数4の第六行を除いた。具体的な四関数は [既知の非閉軌道への変換](sixfold_split_four_orbit.md) でも検算した。第三行では [射影は一般階数二](sixfold_split_four.md) である。第一係数3では [五つの三重点から標構を復元](sixfold_split_twisted_frame.md) し、鉛筆の次数4・6なら焦点曲面が必要となる。[焦点曲面の排除](sixfold_split_twisted_focus.md) は研究ノートの証明案である。次数2と第三行の実現、対数的標準でない場合、零錐、低階数の尽性は未決である。
 
 [第一係数2での方向曲面と一般葉](sixfold_split_degree_two.md) を一つの型に絞り、[旗多様体上で排除した](sixfold_split_flag.md)。
 

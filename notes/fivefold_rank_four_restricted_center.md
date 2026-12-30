@@ -1,6 +1,8 @@
 # 滑らかな五様体に制限した斉次中心と対数 Hamilton 場
 
-2026-12-30 / v0.112
+2026-12-30 / v0.113
+
+二素因子の場合は [二次中心の持上げ](rank_four_quadratic_lift.md) で除いた。三素因子以上については以下の検討を続ける。
 
 検討用の証明案。[一次中心の完全交叉表示](rank_four_affine.md) と [補正写像](../papers/sections/sixfold-cut-criterion.tex) を使い、[二次中心の持上げ](rank_four_quadratic_lift.md) に関連する制限を調べる。
 

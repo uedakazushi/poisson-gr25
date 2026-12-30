@@ -1,6 +1,8 @@
 # 旗多様体上の二元形式の鉛筆と退化因子の行列式表示
 
-2026-12-30 / v0.108
+2026-12-30 / v0.113
+
+以下の表は二元形式を使う段階の候補を示す。[第一係数五の排除](sixfold_split_dual_exclusion.md) と [四の第六行の排除](sixfold_split_four_exclusion.md) を経ると、二元形式の定理が必要なのは [第一係数三](sixfold_split_twisted_frame.md) である。
 
 対象は [対数的標準な退化因子を持つ未決の有限集合](sixfold_lc_rigidity.md) の元である。$Z$ を四次元特異台、$W$ を一般葉の閉包、類をそれぞれ $(a,b),(a_W,b_W)$ とする。方向空間 $M_p$ は $\mathbb P^4$ の一般点 $p$ を通る直線の空間である。
 
@@ -45,6 +47,8 @@ python3 scripts/verify_sixfold_split_high.py
 [二元形式の検証器](../scripts/verify_sixfold_split_binary.py) は SymPy により次数1〜6の Wronskian の線形表示、二次の極性、三次の平方の恒等式、Chern 根の式と Catalan 数を検算する。交点理論、飽和、持上げの極の議論は本文の証明による。
 
 ## 次数二に固有の追加条件
+
+[二つの超平面内での特性直線の制約](sixfold_split_twisted_two.md) も参照。
 
 $m=2$ で $g=l_1l_2$ と書き、$t=l_1/l_2$ とする。$H_c=(l_1=c l_2)$ と書く。底の射影 Poisson 構造 $\eta$ に対し、一般の $c$ で **$X_t=\eta^\sharp dt$ は $H_c$ 上の正則な射影ベクトル場に延びる**。さらに、一般の旗を $p\in H_c$, $q\in H_{-c}$ の順序付き二点で表すと、$R$ の制限は
 $$

@@ -1,4 +1,4 @@
-% 2026-12-30 / v0.112
+% 2026-12-30 / v0.113
 % LuaLaTeX はリポジトリの .latexmkrc で指定する。
 \RequirePackage{fix-cm}
 \documentclass[a4paper,11pt]{ltjsarticle}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\Stab}{Stab}
 \title{次数5 del Pezzo多様体のPoisson構造：\\四様体の全被約成分と五・六次元の分類}
 \author{}
-\date{2026年12月30日\quad v0.112}
+\date{2026年12月30日\quad v0.113}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -300,7 +300,11 @@ $W=H^0(X,\wedge^2T_X)$とおき、
 定理\ref{thm:sixfold-split-dual-center}ではその分岐因子の像を一つの平面に限る。
 最後に、方向五次式の被約性と分岐因子上の留数の比較から
 定理\ref{thm:sixfold-split-dual-exclusion}で第一係数五を排除する。
-従って未決集合で残る第一係数は三と四である。
+定理\ref{thm:sixfold-split-four-exclusion}では固定部分空間に対する
+重複度の不等式により、四で射影が階数四となる第六行を排除する。
+従って未決集合で残るのは第一係数三の場合と第一係数四の第三行である。
+三では定理\ref{thm:sixfold-split-twisted-frame}で
+五つの三重点から底の Hamilton 標構を復元する。
 
 
 一般階数二で葉に接する非零大域場を持つ場合は
@@ -337,12 +341,17 @@ Grassmannian にも次元に応じた上界を与える。
 このとき外積平方の零因子は高々一次である
 （定理\ref{thm:rank-four-net}、\ref{thm:fivefold-rank-four-pencil}）。
 五様体の斉次中心の生成次数は $(1,2),(1,3),(2,2)$ に限られる。
+$(1,2)$ で一次中心が特異な切断を定める場合の二つの族を
+定理\ref{thm:fivefold-singular-pole}と\ref{thm:fivefold-singular-mixed}で記述する。
 定理\ref{thm:fivefold-rank-four-smooth}と\ref{thm:rank-four-pencil}では、
 滑らかな四様体への階数低下を既知の軌道と結び付ける。
 六様体では定理\ref{thm:rank-four-directions}で方向空間の第一積分を延長し、
 定理\ref{thm:rank-four-linear-action}で外積平方が因子上で消える場合を決定する。
 一次中心が一つだけの場合、定理\ref{thm:rank-four-affine-plane}と
 \ref{thm:rank-four-key}でアフィン平面のコンパクト化から中心の完全交叉表示を得る。
+定理\ref{thm:fivefold-quadratic-square}の等方直線の二次切断の性質を使い、
+定理\ref{thm:rank-four-quadratic-lift}で滑らかな切断にも大域接場がないとき
+両方の中心を決定する。
 
 定理\ref{thm:sixfold-prime-unique}は平面切断と随伴公式から
 既約被約な対数的標準退化因子に対する一意復元を与える。
@@ -2954,7 +2963,10 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/rank-four-directions}
 \input{sections/rank-four-linear-action}
 \input{sections/rank-four-affine}
+\input{sections/fivefold-quadratic-square}
+\input{sections/rank-four-quadratic-lift}
 \input{sections/fivefold-singular-pole}
+\input{sections/fivefold-singular-mixed}
 \input{sections/sixfold-sl2}
 \input{sections/sixfold-sl2-quotient}
 \input{sections/sixfold-cyclic-interior}
@@ -3059,6 +3071,8 @@ $W$への像の26次小行列式が$65521$を法として11431であることを
 \input{sections/sixfold-split-dual-center}
 \input{sections/sixfold-split-dual-exclusion}
 \input{sections/sixfold-split-four-base}
+\input{sections/sixfold-split-four-exclusion}
+\input{sections/sixfold-split-twisted-frame}
 \input{sections/sixfold-heisenberg-singular}
 \input{sections/pure-twenty}
 \input{sections/pure-exhaustiveness}

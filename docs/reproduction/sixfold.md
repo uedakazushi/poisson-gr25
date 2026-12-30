@@ -1,6 +1,18 @@
 # 六様体の再現手順
 
-2026-12-30 / v0.112
+2026-12-30 / v0.113
+
+## 安定性の不等式と五つの三重点
+
+[第六行の排除](../../notes/sixfold_split_four_exclusion.md) は理論証明である。これとは別に、[四関数から既知の非閉軌道への変換](../../notes/sixfold_split_four_orbit.md) を Python 3.10 以上、SymPy と python-flint で検算する。
+
+~~~sh
+python3 scripts/verify_sixfold_split_four_orbit.py
+~~~
+
+二錐、Wronskian、Jacobi、Pfaffian、旗上の括弧を確認する。軌道、倍率を加えた軌道、接空間の次元は 24、25、25 となる。対角行列 (2,−2,2,2,1) による変換後の全係数を既存証明書の L5 と照合する。これは四関数の標準形の一意性を検証するものではない。
+
+[第一係数三の標構、極、焦点数と曲面の次数](../../notes/sixfold_split_twisted_frame.md) と [滑らかな五様体での二次中心の持上げ](../../notes/rank_four_quadratic_lift.md) は主原稿の理論証明である。[焦点曲面の排除](../../notes/sixfold_split_twisted_focus.md) と [次数二の特性直線](../../notes/sixfold_split_twisted_two.md) は研究ノートである。
 
 ## 方向空間と商の境界、第一係数四
 

@@ -1,8 +1,10 @@
 # 再現手順と検証範囲
 
-2026-12-30 / v0.112
+2026-12-30 / v0.113
 
-[方向空間での延長と線形作用](notes/rank_four_directions.md)、[商曲面のコンパクト化](notes/rank_four_affine.md) は主原稿で、[二次中心の持上げ](notes/rank_four_quadratic_lift.md) は研究ノートで証明した。[五様体の特異切断](docs/reproduction/fivefold.md) と [六様体の第六行](docs/reproduction/sixfold.md) の検算器二本に加え、第六行の標準形の候補について恒等式を検算した。[標準形の証明案](notes/sixfold_split_four_normal.tex) は別途五頁に組版した。[切断の対数 Hamilton 場](notes/fivefold_rank_four_restricted_center.md) とともに主原稿に未統合である。主原稿は LuaLaTeX で全1917頁を組版、16–17、1430–1446、1751–1756頁の表示、参照、文献、SyncTeX と成分集計を確認した。形式証明、外部査読、既存の全検算器の再実行は含まない。
+[六様体の第六行の具体式と非閉軌道](docs/reproduction/sixfold.md)、[五様体の底の外の特異切断](docs/reproduction/fivefold.md) の二検算器を実行した。[安定性と固定点](notes/sixfold_split_four_exclusion.md)、[三重点と焦点曲面](notes/sixfold_split_twisted_frame.md)、[奇数冪の平方による二次中心の持上げ](notes/rank_four_quadratic_lift.md) は主原稿の理論証明である。[焦点曲面の排除案](notes/sixfold_split_twisted_focus.md) と [二超平面の特性直線](notes/sixfold_split_twisted_two.md) は未統合である。LuaLaTeX 全1931頁、16–17、1440–1451、1763–1771頁の表示、参照と文献、SyncTeX、成分集計を確認した。既存の全検算器の再実行、形式証明、外部査読は含まない。
+
+v0.112 では [方向空間での延長と線形作用](notes/rank_four_directions.md)、[商曲面のコンパクト化](notes/rank_four_affine.md) は主原稿で、[二次中心の持上げ](notes/rank_four_quadratic_lift.md) は研究ノートで証明した。[五様体の特異切断](docs/reproduction/fivefold.md) と [六様体の第六行](docs/reproduction/sixfold.md) の検算器二本に加え、第六行の標準形の候補について恒等式を検算した。[標準形の証明案](notes/sixfold_split_four_normal.tex) は別途五頁に組版した。[切断の対数 Hamilton 場](notes/fivefold_rank_four_restricted_center.md) とともに主原稿に未統合である。主原稿は LuaLaTeX で全1917頁を組版、16–17、1430–1446、1751–1756頁の表示、参照、文献、SyncTeX と成分集計を確認した。形式証明、外部査読、既存の全検算器の再実行は含まない。
 
 v0.111 では [六様体](docs/reproduction/sixfold.md) の階数四の平面商の数値条件、三つの一次中心、滑らかな鉛筆、最大階数の第一係数五の排除と、[五様体](docs/reproduction/fivefold.md) の階数四の鉛筆と滑らかな切断を六本の検算器で確認した。[葉層のスキーム](notes/rank_four_minimal.md) と [商からの中心環の復元](notes/rank_four_quotient.md) は理論証明である。主原稿は LuaLaTeX で全1896頁を組版し、追加箇所と概要のページ、参照、文献、SyncTeX を確認した。[方向空間での支配性](notes/rank_four_directions.md) と商曲面の格子による Chow 次数は研究ノートに証明を置いた。これらについての独立査読、形式証明、全既存検算器の再実行は含まない。
 

@@ -1,10 +1,10 @@
 # poisson-gr25 の作業・保存指示
 
-2026-12-30 / v0.112
+2026-12-30 / v0.113
 
-**六様体の一般階数四で、一般葉に接する非零大域場がないとする。外積平方が因子上で消えることと、錐の斉次中心が重み (1,1,2) の多項式環であることは同値である。** [方向空間からの第一積分の延長](notes/rank_four_directions.md) と線形作用の解析で示した。一次中心が一つだけなら、[商はアフィン平面のコンパクト化](notes/rank_four_affine.md) で、中心は重み (1,2,2) の多項式環または重み付き完全交叉である。[滑らかな五様体への制限](notes/rank_four_quadratic_lift.md) で大域接場がなお零なら、後者には非正規な二次切断が必要となる。
+**六様体の一般階数四で、一般葉に接する非零大域場がないとする。外積平方が因子上で消えることと、錐の斉次中心が重み (1,1,2) の多項式環であることは同値である。** [方向空間からの第一積分の延長](notes/rank_four_directions.md) と線形作用の解析で示した。一次中心が一つだけなら、[商はアフィン平面のコンパクト化](notes/rank_four_affine.md) で、中心は重み (1,2,2) の多項式環または重み付き完全交叉である。[滑らかな五様体への制限](notes/rank_four_quadratic_lift.md) で大域接場がなお零なら、[等方直線の二次切断](notes/fivefold_quadratic_square.md) の平方根の性質により前者に限られ、二つの二次生成元が制限の全中心を生成する。
 
-五・六様体で同じ大域場の消滅の下、[有理商の Cox 環と重複度](notes/rank_four_quotient.md) から中心を復元する。五様体の生成次数は (1,2)、(1,3)、(2,2) に限る。(1,2) で一次中心が根基射影の底から来て括弧が底に降りない全点は [八変数の族と自己同型](notes/fivefold_singular_pole.md) で尽きる。滑らかな四様体への階数低下は [五様体では一軌道](notes/fivefold_rank_four_pencil.md)、[六様体では中心の鉛筆による切断で二軌道](notes/rank_four_net.md) である。
+五・六様体で同じ大域場の消滅の下、[有理商の Cox 環と重複度](notes/rank_four_quotient.md) から中心を復元する。五様体の生成次数は (1,2)、(1,3)、(2,2) に限る。(1,2) で一次中心が根基射影の底から来て括弧が底に降りない全点は [八変数の族と自己同型](notes/fivefold_singular_pole.md) で尽きる。底の外で切断が特異なら、根基を含む二平面上で四形式が非零の全点は [九変数の族とその移動](notes/fivefold_singular_mixed.md) で尽き、閉包は既知の十八次元成分となる。滑らかな四様体への階数低下は [五様体では一軌道](notes/fivefold_rank_four_pencil.md)、[六様体では中心の鉛筆による切断で二軌道](notes/rank_four_net.md) である。
 
 [一般葉の代数性](notes/rank_four_algebraic.md) は同じ大域場の消滅を仮定して一般の Gr(k,N)（N≥5、2≤k≤N−2）にも及ぶ。五・六様体で [一次中心がそれぞれ一つ、二つ以上](notes/rank_four_center.md) あれば、大域場の有無を問わず中心は一次式と次数三以下の一式の多項式環となる。外積平方の零因子の次数は一般に高々二で、等号では [線形射影の葉層](notes/rank_four_minimal.md) となる。余次元一・二の次数零葉層のスキームを、余次元二の Lagrange Grassmannian を除く Picard 数一の既約 cominuscule 等質空間で決定した。
 
@@ -22,7 +22,7 @@
 
 **六様体の [正則な留数を持つ全構造を四族で分類した](notes/sixfold_normal_bring.md)。** 一般階数六、退化因子が既約被約で対数的標準なら、解消の不正則数が正であることと全二重留数が零であることは同値である。不正則数が正の場合、正規なら Bring、非正規なら [楕円型三族](notes/sixfold_linear_leaves.md) の尖点外となる。トーラス対称性や軌道の閉性は仮定しない。正規な場合は特異台から平面族を取り出して Heisenberg 対称性を証明した。一般の有理斉次多様体でも Picard 数一なら正則留数から軌道閉性を導ける。
 
-一般階数六で退化因子が対数的標準な場合の **未決の有限集合では第一係数は3と4に限る。** [第一係数2](notes/sixfold_split_flag.md) に続き、[第一係数5を排除した](notes/sixfold_split_dual_exclusion.md)。[七標点](notes/sixfold_split_quintic.md) による [逆構成](notes/sixfold_split_dual.md) と [分岐の収縮先](notes/sixfold_split_dual_center.md) を使い、方向五次式の被約性と留数の比較から矛盾を得る。第一係数3では [三直線を除き](notes/sixfold_split_chain.md)、[鉛筆の次数](notes/sixfold_split_poles.md) は2、4、6に限る。[第一係数4の二型](notes/sixfold_split_four.md) は射影の一般階数が二と四で区別できる。後者は [三次因子とその中の二平面](notes/sixfold_split_four_base.md) を必要とする。残る型の存在、零錐、低階数、対数的標準でない因子の尽性は未決である。
+一般階数六で退化因子が対数的標準な場合の **未決の有限集合では、特異台の第一係数3と第一係数4の第三行だけが残る。** [第一係数2](notes/sixfold_split_flag.md)、[第一係数5](notes/sixfold_split_dual_exclusion.md) に加え、[固定点を通る直線に沿う重複度](notes/sixfold_split_four_exclusion.md) から第一係数4の第六行を除いた。具体的な四関数は [既知の非閉軌道への変換](notes/sixfold_split_four_orbit.md) でも検算した。第三行では [射影は一般階数二](notes/sixfold_split_four.md) である。第一係数3では [五つの三重点から標構を復元](notes/sixfold_split_twisted_frame.md) し、鉛筆の次数4・6なら焦点曲面が必要となる。[焦点曲面の排除](notes/sixfold_split_twisted_focus.md) は研究ノートの証明案である。次数2と第三行の実現、対数的標準でない場合、零錐、低階数の尽性は未決である。
 
 五様体の [第20固定平面での有限射と冪零性](notes/fivefold_fixed_001_finite.md) により、一般点の極大トーラスがこの平面を与え指標自明なら、補正 B は非零で平方零、水平射影の安定化 Lie 代数は非零で全データが同時に零へ退化する。[混合補正を持つ延長](notes/sixfold_cut_mixed.md) では一般階数六の二つの非同値な延長を持つ族を得た。四様体の [Euler 支持六次元](notes/fourfold_euler_six.md) は七つの支持軌道に分かれ、全て一般階数四である。
 
